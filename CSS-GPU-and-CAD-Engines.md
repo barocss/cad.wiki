@@ -444,3 +444,20 @@ required. [OCCT's surface reference](https://occt3d.com/dev/doc/refman/html/clas
 documents first partials and local C1 interval requirements. #507 remains blocked on #505's
 exact postcheck/closure and final API reconciliation; it has not been dispatched. No standing
 Review, release or GPU dependency is added.
+
+### Camera merge observed; actual construction consumer prepared
+
+#506 local no-ff merge is `2bea9fbb3e9b433e81b0c5bacf26a2ec28dfd111`, task
+`60592fe849ee095bff97eeb8d2b0e971b40bc81c`, pre-merge `fc24655d`. GPU reports merged-head
+checks in progress; the Issue remains running and completion is not inferred from the merge.
+#505 still awaits its separately sent serial integration/postcheck.
+
+[#508](https://github.com/barocss/barocss/issues/508) prepares the next example-only GPU slice:
+explicit source-v1 selection -> actual compileConstruction -> selected native surface -> real
+CAD packet -> GPU view/pixels -> the accepted/downloaded native IGES -> independent OCP readback.
+The inspected #506 controller still parses v0 only; setCamera already reuses accepted geometry
+and separates viewRevision. This is the observed gap; independently constructed fixtures alone
+do not prove those source operations reach the screen. Source/feature/model/packet/view/PNG/export
+lineage, two meaningful construction edits and legacy transactional/lifecycle regressions are
+required. #508 is blocked on BOTH #505/#506 postchecks and final combined API reconciliation;
+no dispatch yet. #507 remains the disjoint CAD-native derivative follow-up, blocked on #505.
