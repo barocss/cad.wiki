@@ -423,3 +423,24 @@ integrates any later verified CAD handoff before its exact-head postcheck and cl
 NEXT candidates: actual constructed-source preview after #505; typed bounded source parameters
 from measured editing gaps; object selection/inspection; bounded trim/oriented topology after
 construction evidence. Closed-solid STEP remains gated by independently validated topology.
+
+### CAD construction ready for serial integration; native tangent follow-up
+
+[#505 committed-head evidence](https://github.com/barocss/barocss/issues/505#issuecomment-6000149548)
+is ready at `7c9db0755bf7de52820b768691842cb9e68dc669`, clean branch with mandatory precheck
+exit0, 46 tests and three actual constructed IGES/OCP fixtures. The known asymmetric C0 warning
+is retained and explained by actual native/transferred knots and degree; all other diagnostics
+remain rejected. Planner handed the exact task/evidence to GPU once. #505 stays running until
+GPU serial integration and exact merged-head postcheck; this is not completion or constructed
+GPU pixel evidence. #506 remains active and independently owns camera work.
+
+[#507](https://github.com/barocss/barocss/issues/507) prepares the next CAD-only slice: original
+analytic first derivatives, strict original-parameter scale and explicit local C0 failure policy.
+The existing evaluator has point APIs only and preview normals are triangle averages. Native
+tangents support later orientation/topology analysis without inventing a solid or normal guarantee.
+Endpoint derivatives use the interior span; exact interior C0 knots reject, while adjacent spans
+remain queryable. Independent analytic and actual exported OCP local-span derivative controls are
+required. [OCCT's surface reference](https://occt3d.com/dev/doc/refman/html/class_geom___b_spline_surface.html)
+documents first partials and local C1 interval requirements. #507 remains blocked on #505's
+exact postcheck/closure and final API reconciliation; it has not been dispatched. No standing
+Review, release or GPU dependency is added.
