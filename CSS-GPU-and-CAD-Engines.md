@@ -36,7 +36,7 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 |---|---|---|
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); both dispatched and active, tests pending |
-| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | NEXT; bounded consumer Issue after both M2 postchecks |
+| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | Prepared [#504](https://github.com/barocss/barocss/issues/504), blocked on both M2 postchecks and final API reconciliation |
 | M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NEXT candidate, no standing framework build |
 | M5 | Supported original construction, trim/edge/face/shell topology with independent checks | LATER; research and bounded slices |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
@@ -345,3 +345,16 @@ kiosk recordings. The blocked #495 live-model experiment retains its own authori
 
 These sources explain mechanisms. They do not prove a new engine's correctness, interoperability,
 performance, AI authoring benefit or suitability for manufacturing.
+
+## Monitor checkpoint: M2 claims and M3 preparation
+
+#501 and #502 are both open v3:running with compact active Work acknowledgements. Local integration
+remains `6e0dd51e`; no new task completion or verification failure has been recorded at this check.
+CAD recorded the shared flat preview fixture in
+[#502](https://github.com/barocss/barocss/issues/502#issuecomment-5999369780), and Planner passed
+that concrete replay evidence to GPU once. This is coordination, not verified joint rendering.
+
+[#504](https://github.com/barocss/barocss/issues/504) now holds the bounded real CAD-to-GPU
+consumer plan and nonempty verification commands. It is **blocked**, not v3:ready or dispatched,
+until #501/#502 exact-head postchecks pass and Planner reconciles the final exports.
+Proposed browser tests must be implemented; preparation does not count as passing them.
