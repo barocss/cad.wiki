@@ -35,9 +35,9 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | Stage | Gate | State |
 |---|---|---|
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
-| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
-| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | NOW [#504](https://github.com/barocss/barocss/issues/504): dependencies/API boundary reconciled at `61853961`, dispatched and active; real joint pixels pending |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NEXT candidate, no standing framework build |
+| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
+| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NOW [#506](https://github.com/barocss/barocss/issues/506), bounded optional camera and host views; preserve native/model/packet identity, separate view revisions |
 | M5 | Supported original construction, trim/edge/face/shell topology with independent checks | First construction slice [#505](https://github.com/barocss/barocss/issues/505) active; topology and solids remain later gated work |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
@@ -392,8 +392,34 @@ canonical version0 geometry; legacy `parseModel` remains strict v0. Operation/so
 actual extracted consumer and independently read constructed IGES are required. It adds no caps,
 B-Rep, closed-solid or STEP claim. Both Works acknowledged active execution.
 
-Current disjoint owners: GPU #504 (`examples/cad-preview/**`), CAD #505 (CAD package/example only).
+Current disjoint owners: GPU #506 (GPU package and `examples/cad-preview/**`), CAD #505 (CAD package/example only).
 GPU alone serially integrates both; no private-package publication or Release0.12.2 change.
 Useful NEXT candidates stay gated: source parameters from actual consumer editing gaps, host
 camera/selection from observed preview needs, trim/topology after bounded construction evidence,
 and one closed-solid STEP fixture after validated topology. No filler Issue is made ready.
+
+### M3 complete; camera inspection prepared from the real consumer
+
+[#504 exact-head result](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450)
+passed at `fc24655d67e160cb8724384e830b20e37032ec24`. Both actual built engines compose
+in `examples/cad-preview`: source -> native model -> actual CAD tessellation -> GPU update ->
+readPixels PNG, with accepted source/native/packet/report/IGES and exact module/hash lineage.
+Twelve application tests, eleven actual framebuffer states, two meaningful source edits, eight
+rejection controls, lifetime checks and unchanged OCP exchange passed both required checks.
+Software SwiftShader is functional evidence only; sampled deviation is not a global bound.
+
+[#506](https://github.com/barocss/barocss/issues/506) addresses the observed fixed-camera gap.
+Explicit bounded view poses must leave source/native geometry/packet/IGES and model revision
+unchanged. The committed controller currently recomputes CAD on apply; the new view-only entry
+must reuse the accepted packet and transactionally track a separate view revision. Packed types,
+independent camera math, actual pixels and legacy composition/resource regressions are required.
+Planner reconciled these APIs and the completed dependency before marking the Issue ready.
+
+CAD #505 remains running and incomplete. Its last packed consumer/exchange command exited 1;
+Planner requested recovery of the actual error, scoped correction and Issue evidence once. No
+integration-ready SHA or constructed-output framebuffer claim is accepted yet. GPU alone serially
+integrates any later verified CAD handoff before its exact-head postcheck and closure.
+
+NEXT candidates: actual constructed-source preview after #505; typed bounded source parameters
+from measured editing gaps; object selection/inspection; bounded trim/oriented topology after
+construction evidence. Closed-solid STEP remains gated by independently validated topology.
