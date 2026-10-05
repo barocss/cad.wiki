@@ -8,15 +8,62 @@ rendering. CAD owns geometric computation and interchange. The earlier GL compon
 proposal is not the selected direction. These are new experimental product lanes, not changes
 to the five-component `@barocss/render` contract.
 
-This page is a proposed language and implementation plan. No parser, GPU runtime, NURBS kernel,
-exchange file, benchmark or third-party consumer result has been implemented or verified by
-this planning pass. Package names are workspace targets, not claims of npm availability.
-The authoritative first implementation scope is in the linked Issue bodies below.
+The first engine implementations are verified and locally integrated. #499 and #500 are closed
+v3:done at local develop `6e0dd51e524d7eb109db2e153e602d21d974d171`; their Issues retain
+pre/post checks, actual software-WebGL pixels and independent OCP IGES read-back. Both packages
+remain private experimental and are not npm availability or hardware-performance claims.
+The wider language remains a design horizon; completed first slices do not establish topology,
+solids, STEP or GPU/CAD preview interoperability.
 
 Source baseline: local develop `0c1d3c828e2e58e3b6035a85b107b94bef0e34a0`.
 Its CSS utility parser is not a scene/model stylesheet parser. Existing local browser tests
 provide real Chromium automation; they do not establish GPU behavior for the proposed engine.
 No matching GPU/CAD/NURBS/GSS Issue was found in the scoped issue search.
+
+## Final goal and continuous delivery (2026-10-06)
+
+[Goal tracker #503](https://github.com/barocss/barocss/issues/503) is the authoritative roadmap.
+The owner asked Planner to continuously prepare next Issues against an explicit final goal.
+
+Deliver two independent CSS-shaped authoring libraries that compute their own supported results
+and compose in a repeatable local application: author model -> native CAD geometry -> bounded
+preview mesh -> GPU pixels -> host parameter edits/inspection -> independently verified CAD export.
+Native geometry remains authoritative. The longer-term v1 target includes one bounded original
+construction/topology path to a validated closed-solid STEP example; this is gated future work,
+not a claim of an existing solid kernel or a ready omnibus implementation assignment.
+
+| Stage | Gate | State |
+|---|---|---|
+| M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
+| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); both dispatched and active, tests pending |
+| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | NEXT; bounded consumer Issue after both M2 postchecks |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NEXT candidate, no standing framework build |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | LATER; research and bounded slices |
+| M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
+| M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
+
+Planner compares verified results with this tracker, checks existing Issues, prepares about one
+ready task per free lane and keeps three to five explicit candidates. It dispatches ready work
+without routine owner prompts and records each handoff to prevent duplicates. No meaningless
+busywork, fabricated test success or closure before exact-head postchecks. Necessary scope,
+priority and dependency changes are recorded in the child Issue, with evidence and limitations.
+
+The owner extended the same parallel ownership to #501/#502: Execute GPU owns its package/example,
+shared root/policy and sole serial local integration; Execute CAD owns its own package/example and
+integration-ready branch. CAD does not merge shared develop. New goal stages do not enlarge running
+child Issues. Actual joint preview is selected before a third `@barocss/3d` convenience package.
+
+The shared preview packet v0 contract is identical in #501 and #502. It retains mm coordinates,
+right-handed +Y-up axes, CCW winding, explicit positions/normals/indices/UV, bounds, surface ID and
+host revision. CAD uses bounded uniform grids and area-weighted preview normals; its reported
+finite sampled deviation is not a global tolerance guarantee. GPU receives explicit host unit
+scale/translation, validates/copies packet data and proves indexed drawing with actual pixels.
+Neither independently prepared analytic fixture nor metadata alone proves cross-package use.
+
+Monitoring: one Planner heartbeat checks both Works every ten minutes. It coordinates real
+failures/integration readiness and prepares the next executable Issue on completion. Other old
+schedules remain paused. No automatic product push, live-model experiment, deployment, package
+publication, additional permanent Work or interference with active Release 0.12.2.
 
 ## Package boundaries
 
@@ -223,16 +270,17 @@ Automatic healing or tolerance changes must be reported, not silently used to cl
 
 ## Implementation queue and ownership
 
-NOW: two independent first slices implemented concurrently in separate Works/branches under the
-owner's updated 2026-10-06 decision. Each body owns exact scope, priority and verification.
+M1 below is complete. M2 is the current queue: #501 GPU triangle preview and #502 CAD tessellation.
+Both run in separate Works/branches; each body owns exact scope, priority and verification.
 
 | Priority | Issue | First measurable result |
 |---|---|---|
 | 10 | [#499 GPU scene engine](https://github.com/barocss/barocss/issues/499) | Authored source compiled to own WebGL2 shader, actual framebuffer pixels and built consumer evidence |
 | 20 | [#500 CAD NURBS and exchange](https://github.com/barocss/barocss/issues/500) | Own rational curve/surface evaluation, own IGES files and independent OCCT geometric read-back |
 
-Both are prepared for Execute. Creation/readiness does not mean implementation or verification
-has passed. First package implementations remain private and local.
+Both first slices are closed after their mandatory postchecks. GPU merge `efe88d4a` precedes
+CAD merge `6e0dd51e`. GPU used SwiftShader software WebGL; CAD retains the documented OCCT raw
+domain-accessor limitation. First package implementations remain private and local.
 
 | Work | Assigned scope | Shared integration authority |
 |---|---|---|
@@ -270,7 +318,7 @@ these tools into the product runtime. Missing consumer/import failure remains a 
 No consumer installation or model execution was performed during planning.
 
 Planner owns this specification, Issues and interpretation. The owner explicitly authorized the
-separate CAD Execute Work; the former one-implementer rule is superseded for #499/#500 only.
+separate CAD Execute Work; the former one-implementer rule is superseded for the assigned GPU/CAD lanes. Current M2 assignments are #501/#502.
 The respective Execute owns package code/evidence/commits, and GPU Execute owns shared integration.
 No routine remote product push/PR, package publication, deployment, live model run or Release 0.12.2
 change is authorized by this queue. Start as private experimental workspace packages; publication
