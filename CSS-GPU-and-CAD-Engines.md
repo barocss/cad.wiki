@@ -34,6 +34,27 @@ Do not create a third published package or a generic parser framework in the fir
 GPU and CAD have separate typed data and capability versions. A later CAD preview adapter may
 use GPU without making geometric computation or file export depend on the preview runtime.
 
+### Future GPU/CAD compatibility boundary
+
+Combining the roles can form a model-to-screen pipeline, but does not establish automatic binary,
+API or geometric compatibility. GPU v0 raymarches primitive SDFs; CAD v0 evaluates NURBS and exports
+IGES. The first GPU renderer cannot consume arbitrary CAD tessellation. Neither ready Issue claims
+integrated rendering, CAD-to-SDF conversion or a supported shared geometry API.
+
+The proposed later connection is `CAD geometry -> bounded tessellation -> GPU mesh rendering`.
+Before implementing it, define and version a host geometry-transfer contract: positions, normals,
+triangle indices, face/part IDs for selection, units and explicit scale conversion, coordinate
+handedness/winding, bounds, revisions, ownership/lifetime and a geometric approximation tolerance.
+CAD retains authoritative curves/surfaces/topology; preview triangles are derived data. GPU will
+need an explicitly tested mesh path in addition to its first SDF path. Do not pass triangle buffers
+to the current primitive compiler and call them compatible.
+
+No `@barocss/3d` package is selected now. First demonstrate one real consumer that computes a CAD
+shape, tessellates it under a measured deviation limit and displays it through a documented GPU
+mesh adapter. A later convenience package may combine scene/model loading, camera, selection and
+updates if that consumer reveals repeated integration work. It would compose the two engines,
+not become a third geometry/render kernel. This is a design candidate, not an expansion of #499/#500.
+
 ## Proposed common language rules
 
 CSS-shaped means braces, declarations, comments, identifiers, selectors and at-rules. It does
@@ -202,8 +223,8 @@ Automatic healing or tolerance changes must be reported, not silently used to cl
 
 ## Implementation queue and ownership
 
-NOW: two independent first slices; Execute selects one at a time and integrates serially.
-Each body owns exact scope, priority and verification.
+NOW: two independent first slices implemented concurrently in separate Works/branches under the
+owner's updated 2026-10-06 decision. Each body owns exact scope, priority and verification.
 
 | Priority | Issue | First measurable result |
 |---|---|---|
@@ -212,6 +233,18 @@ Each body owns exact scope, priority and verification.
 
 Both are prepared for Execute. Creation/readiness does not mean implementation or verification
 has passed. First package implementations remain private and local.
+
+| Work | Assigned scope | Shared integration authority |
+|---|---|---|
+| Execute GPU — `01a0cc08-dfb5-7142-90d9-77574034103d` | #499, GPU package/example and shared operation-policy/root registration | Sole local develop integrator for both results |
+| Execute CAD — `01a10cee-3bbd-7012-abb7-bc09b2d6048c` | #500, CAD package/example and isolated test consumer | Dedicated branch/worktree only; records integration-ready evidence in #500 |
+
+GPU Execute does not implement/claim CAD work. CAD Execute does not edit root manifests/lockfiles,
+operation policy or shared develop. Any necessary shared registration is proposed through the
+Issue for the integrator. Both may use bounded transient helpers with disjoint ownership.
+Implementation does not wait for the other engine. Integration remains one verified no-ff merge
+at a time; the integrator may integrate a ready CAD branch while GPU work remains unfinished on
+its own branch. Completion requires the corresponding mandatory post-merge verification.
 
 NEXT (design candidates; no automatic implementation or readiness claim):
 
@@ -236,9 +269,10 @@ dependencies. Record resolved requirements and hashes; do not modify global Pyth
 these tools into the product runtime. Missing consumer/import failure remains a failed gate.
 No consumer installation or model execution was performed during planning.
 
-Planner owns this specification, Issues and interpretation. Execute owns product code, test
-artifacts, local commits, pre/post verification and sole serial integration. No new permanent Work,
-routine remote product push/PR, package publication, deployment, live model run or Release 0.12.2
+Planner owns this specification, Issues and interpretation. The owner explicitly authorized the
+separate CAD Execute Work; the former one-implementer rule is superseded for #499/#500 only.
+The respective Execute owns package code/evidence/commits, and GPU Execute owns shared integration.
+No routine remote product push/PR, package publication, deployment, live model run or Release 0.12.2
 change is authorized by this queue. Start as private experimental workspace packages; publication
 and release registration are separate later work. Preserve inherited dirty render metadata and
 kiosk recordings. The blocked #495 live-model experiment retains its own authority boundary.
