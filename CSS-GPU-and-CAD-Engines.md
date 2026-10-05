@@ -37,7 +37,7 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera slice DONE #506 at `2bea9fbb`; NOW [#508](https://github.com/barocss/barocss/issues/508) actual construction source/inspection/export consumer; selection/typed parameters remain future slices |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; selection/typed parameters remain future slices |
 | M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; NOW [#507](https://github.com/barocss/barocss/issues/507) native tangents/continuity; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
@@ -503,3 +503,31 @@ NEXT candidates, not ready tasks: typed bounded host construction parameters aft
 native parameter-boundary curves after #507 derivative evidence; a supported trim/edge/face
 validity subset after native boundary reconciliation. Closed-solid STEP remains a later topology
 gate. Keep privacy/release/model boundaries and no routine owner prompt.
+
+### Actual construction-to-screen/export completed; derivative handoff and boundary preparation
+
+[#508 exact-head result](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119)
+passed at `ea560dcf23750ea8ad0328f172751e1629cffc83`: 18 host tests, 22 actual framebuffer
+captures (15 legacy, 7 construction), two real source edits, same-native-identity camera views
+and seven actual browser-downloaded IGES files. Each download is independently read at153
+positions; intended entity128/root, units/domains and source/feature/native/pixel/export hashes
+are linked to exact built modules/HEAD. Maximum reader/native difference1.4212589332811784e-14mm
+on selected fixtures. Wrong input-curve export, altered pole, stale HEAD and changed module
+controls fail. Software pixels and open surfaces only; no global/manufacturing/solid claim.
+
+[#507 clean task handoff](https://github.com/barocss/barocss/issues/507#issuecomment-6005414187)
+at `153e9bd81329ad20d976c5ad597a9f5272baf235` passes committed precheck, 59 tests, eleven
+actual exported derivative files/1139 independent queries, and57 unchanged legacy artifacts.
+Planner sent the exact SHA/evidence to GPU once. #507 stays running through serial postcheck.
+The additive CAD index exports derivatives.js while the current example server omits that exact
+route; a bounded local GET returns404. Planner added a narrow GPU-only integration exception in
+#507 for exact module registration plus a route assertion. Native exact-head checks AND actual
+host browser/captured-IGES checks on the final corrected head are required; no wildcard serving,
+verified CAD task rewriting, widened parser or standing Review gate. GPU acknowledged correction.
+
+[#509](https://github.com/barocss/barocss/issues/509) prepares the next CAD slice: extract four
+exact parameter-boundary curves from the existing clamped tensor-product surface, with explicit
+caller IDs, native knots/weights and fixed parameter-rectangle traversal. Position/D1 orientation,
+independent actual entity126 exports, reflection arithmetic and collapsed boundaries need controls.
+This is native geometric boundary data, not a topological wire/trimmed face/solid. #509 stays blocked
+on #507's postcheck/closure and final derivative API reconciliation; no dispatch yet.
