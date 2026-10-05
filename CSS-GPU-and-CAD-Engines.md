@@ -37,8 +37,8 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; selection/typed parameters remain future slices |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; NOW [#507](https://github.com/barocss/barocss/issues/507) native tangents/continuity; topology/solids remain gated |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; NOW [#510](https://github.com/barocss/barocss/issues/510) native object inspector/explicit surface selection; typed parameters next |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; NOW [#509](https://github.com/barocss/barocss/issues/509) oriented native parameter boundaries; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -392,7 +392,7 @@ canonical version0 geometry; legacy `parseModel` remains strict v0. Operation/so
 actual extracted consumer and independently read constructed IGES are required. It adds no caps,
 B-Rep, closed-solid or STEP claim. Both Works acknowledged active execution.
 
-Current disjoint owners: GPU #508 (`examples/cad-preview/**` only), CAD #507 (CAD package and `examples/cad-nurbs/**`).
+Current disjoint owners: GPU #510 (`examples/cad-preview/**` only), CAD #509 (CAD package and `examples/cad-nurbs/**`).
 GPU alone serially integrates both; no private-package publication or Release0.12.2 change.
 Useful NEXT candidates stay gated: source parameters from actual consumer editing gaps, host
 camera/selection from observed preview needs, trim/topology after bounded construction evidence,
@@ -531,3 +531,34 @@ caller IDs, native knots/weights and fixed parameter-rectangle traversal. Positi
 independent actual entity126 exports, reflection arithmetic and collapsed boundaries need controls.
 This is native geometric boundary data, not a topological wire/trimmed face/solid. #509 stays blocked
 on #507's postcheck/closure and final derivative API reconciliation; no dispatch yet.
+
+### Native first derivatives complete; boundaries and explicit inspection started
+
+[#507 final exact-head result](https://github.com/barocss/barocss/issues/507#issuecomment-6005563969)
+passed at `a344d75623753a6e7d2471b48828912c85e01eca`, preserving CAD task153e9bd8 and
+registration candidatebb3c7f80. Native59 tests/11 exports/1139 independent derivative queries
+and57 unchanged legacy artifacts passed. Same-head actual host18 tests/22 framebuffer states/
+7 captured IGES exports passed after exact derivatives route registration. The previous404
+is resolved on the verified head; no wildcard serving or weakened gate. Derivatives are native
+first partials in original knot units, not unit normals or a regularity/topology guarantee.
+
+Planner inspected final D1 result/continuity, accepted controller source/version/feature/model/
+packet/report/options and report.grid semantics, and the corrected module route. Dependencies
+are satisfied. [#509 CAD](https://github.com/barocss/barocss/issues/509) and
+[#510 GPU](https://github.com/barocss/barocss/issues/510) were made ready and dispatched once.
+CAD extracts four native parameter-boundary curves with fixed traversal and independent
+position/tangent/export proof. GPU provides bounded native object inspection and explicit
+surface selection using accepted source, camera/grid and stable IDs, including multi-object
+actual pixels/selected download evidence. Curves are inspect-only; there is no picking/line
+renderer or inferred topology. Writes stay disjoint.
+
+#509 now plans its exact ESM module registration handoff: CAD records filenames/proposal,
+GPU alone may add exact static host routes/request assertions during serial integration and
+verify actual-host/export compatibility on the corrected merged head. No CAD preview-file edits,
+wildcard serving, task rewrite or concurrent shared-file helper ownership.
+
+NEXT named follow-ups remain candidates: typed bounded construction parameter controls from
+actual #510 editing needs; native boundary/first-partial vs preview inspection after #509/#510;
+a supported oriented edge/face validity subset after independently verified boundaries; one
+bounded closed-solid/STEP example only after genuine face/shell topology and validity gates.
+No candidate is a blanket implementation assignment or manufacturing claim.
