@@ -1,0 +1,265 @@
+# CSS-syntax GPU and CAD engines
+
+## Owner decision and status (2026-10-06)
+
+The owner requested two independent packages: `@barocss/gpu` and `@barocss/cad`.
+Both use CSS-shaped declarations as their authoring language. GPU owns scene compilation and
+rendering. CAD owns geometric computation and interchange. The earlier GL component-template
+proposal is not the selected direction. These are new experimental product lanes, not changes
+to the five-component `@barocss/render` contract.
+
+This page is a proposed language and implementation plan. No parser, GPU runtime, NURBS kernel,
+exchange file, benchmark or third-party consumer result has been implemented or verified by
+this planning pass. Package names are workspace targets, not claims of npm availability.
+The authoritative first implementation scope is in the linked Issue bodies below.
+
+Source baseline: local develop `0c1d3c828e2e58e3b6035a85b107b94bef0e34a0`.
+Its CSS utility parser is not a scene/model stylesheet parser. Existing local browser tests
+provide real Chromium automation; they do not establish GPU behavior for the proposed engine.
+No matching GPU/CAD/NURBS/GSS Issue was found in the scoped issue search.
+
+## Package boundaries
+
+| Package | Authoring input | Authoritative result | Responsibility |
+|---|---|---|---|
+| `@barocss/gpu` | Scene declarations and object styles | Scene data, generated shader and rendered pixels | Shapes, camera, shading, future animation/input |
+| `@barocss/cad` | Model declarations and geometric operations | Curves/surfaces, future B-Rep solids and assemblies | Units, geometry, topology, tolerances, interchange |
+
+Neither package requires React, JSX, Three.js, GSS or `@barocss/render`. The first GPU slice
+generates and executes its own shader. The first CAD slice evaluates rational B-splines itself.
+An independent CAD library may read exported evidence files; it is not the product kernel.
+
+Parser infrastructure may be shared internally later if actual duplication justifies it.
+Do not create a third published package or a generic parser framework in the first slices.
+GPU and CAD have separate typed data and capability versions. A later CAD preview adapter may
+use GPU without making geometric computation or file export depend on the preview runtime.
+
+## Proposed common language rules
+
+CSS-shaped means braces, declarations, comments, identifiers, selectors and at-rules. It does
+not promise browser CSS compatibility, full CSS functions, GSS compatibility or CSS utility
+class semantics. The earlier conversation examples were sketches; this page narrows executable
+v0 separately from the wider language horizon.
+
+- Require a language version and one scene/model per document. Each object has a unique ID.
+- Parse into a typed intermediate representation with source spans; reject unsupported syntax,
+  properties, object kinds, references and values with a code and line/column.
+- Reject duplicate IDs, unknown references and dependency cycles. Do not silently clamp invalid
+  geometric dimensions or replace a failed calculation with a different shape.
+- Numeric values are finite. Degrees, weights and knots are dimensionless; coordinates and
+  geometric tolerances have explicit unit semantics. GPU v0 uses scene units and degrees.
+  CAD v0 canonicalizes lengths to millimetres; its NURBS array coordinates use the model unit.
+- Bound source size, object count, array dimensions and generated workloads. Publish the limits
+  and test the boundary and over-limit cases before accepting untrusted source.
+- No embedded JS/JSX, arbitrary shader text, `eval`, source-triggered network requests, imports
+  or filesystem access in v0. Host code owns loading and saving files.
+- The first GPU cascade supports type and ID selectors: ID wins, source order breaks ties.
+  Unknown selectors fail. Full cascade, inheritance, custom properties, functions and pseudo
+  classes remain future capabilities until explicit tests and semantics exist.
+- CAD geometry comes from named declarations and explicit input references. Appearance selectors
+  cannot change topology. Future hover/selection styling affects display, not manufacturing shape.
+
+## Wider grammar horizon
+
+The following vocabulary is a design horizon, not v0 acceptance or a ready implementation queue.
+
+| Area | Proposed forms | Required semantics |
+|---|---|---|
+| Context | `@scene`, `@model`, `@settings` | Version, coordinate system, units, tolerance |
+| Parameters | `@params`, `var()`, `calc()` | Types, dimensions, bounded expression evaluation |
+| GPU objects | `sphere`, `box`, `group`, later other primitives | Identity, placement, shape composition |
+| GPU appearance | Selectors, material/light properties | Cascade, color space, rendering behavior |
+| GPU behavior | `@keyframes`, transitions, host input states | Clock, picking, lifecycle and update bounds |
+| CAD references | `@point`, `@axis`, `@plane` | Frames and stable references |
+| CAD sketches | `@sketch`, `@constraint` | Lines/arcs, dimensions and solved/unsolved constraints |
+| CAD geometry | `@curve`, `@surface` | Analytic/Bézier/NURBS geometry, domains and continuity |
+| CAD construction | `@extrude`, `@revolve`, `@loft`, `@sweep` | Explicit feature inputs and computed outputs |
+| CAD editing | `@boolean`, `@trim`, `@fillet`, `@chamfer`, `@shell` | Valid topology, operation order and error bounds |
+| CAD repetition | `@pattern`, `@mirror` | Instances or copied geometry, explicit transforms |
+| CAD assembly | `@assembly`, `@instance`, `@mate` | Parts, placements and solved/unsolved relations |
+| Interchange | `@export`, `@check` | Format capabilities, geometry checks and loss reports |
+
+A declaration should state intent instead of requiring mesh vertices or shader code. This is a
+product hypothesis. CSS familiarity alone does not prove better AI output, lower cost or easier
+authoring. Those claims require later observed use, not generated examples or passing math tests.
+
+## GPU v0: actual shader output
+
+Proposed v0 authoring example:
+
+```css
+@scene demo {
+  version: 0;
+  sphere #orb;
+  box #block;
+}
+
+scene {
+  background: #0f172a;
+}
+
+sphere { color: #6366f1; }
+#orb { radius: 1; translate: -1.2 0 0; }
+#block { size: 1 1 1; translate: 1.2 0 0; color: #f59e0b; }
+```
+
+This grammar sketch declares objects inside `@scene`; the entries are object declarations, not
+ordinary CSS properties. The implementation must publish the exact accepted grammar and defaults.
+Start with sphere/box, translation, opaque hexadecimal colors, a fixed documented perspective
+camera and fixed documented lighting. Camera configuration is a later capability. Generate
+bounded WebGL2 GLSL SDF raymarching code and render it directly.
+Document box `size` as full extents, camera handedness/up axis, field of view, near/far distance,
+ray step ceiling, hit epsilon, color conversion and overlap tie behavior.
+
+First acceptance includes a real browser compile/link/draw/readPixels chain, recognizable sphere
+and box regions, background controls and a visible source-driven color/translation update.
+Record browser/version, GPU backend, canvas dimensions and capture provenance. Software WebGL
+is valid functional evidence but must be named; it is not hardware performance evidence.
+GLSL snapshots, mocks and CPU pictures alone cannot close the browser gate.
+
+Invalid source updates preserve the previous accepted scene; unavailable WebGL2 and shader/context
+failures produce explicit errors. Disposal releases only owned resources. No animation, picking,
+textures, shadows, custom GLSL, WebGPU, CAD operations or broad framework support is implied by v0.
+
+## CAD v0: own NURBS computation and independent file read-back
+
+Proposed v0 authoring example (array coordinates are in the declared model length unit):
+
+```css
+@model canopy {
+  version: 0;
+  length-unit: mm;
+
+  @surface #roof {
+    type: nurbs;
+    degree-u: 2;
+    degree-v: 2;
+    knots-u: [0, 0, 0, 1, 1, 1];
+    knots-v: [0, 0, 0, 1, 1, 1];
+    control-points: [
+      [[0, 0, 0], [0, 50, 20], [0, 100, 0]],
+      [[50, 0, 20], [50, 50, 60], [50, 100, 20]],
+      [[100, 0, 0], [100, 50, 20], [100, 100, 0]]
+    ];
+    weights: [[1, 1, 1], [1, 1, 1], [1, 1, 1]];
+  }
+}
+```
+
+Implement clamped, open, nonperiodic rational B-spline curves and untrimmed tensor-product surfaces.
+Validate degrees, control point/weight dimensions, positive finite weights, nondecreasing knots,
+knot multiplicities and nonempty parameter domains. Evaluate within the declared domain with
+documented endpoint behavior; outside-domain input fails instead of extrapolating silently.
+
+Own math checks must include a rational quadratic quarter-circle with the known midpoint
+`(sqrt(0.5), sqrt(0.5), 0)`, non-unit weights, a planar patch, a nonplanar weighted patch,
+nonuniform knots, endpoint/interior-knot cases and invalid data. Exact knot/control equality is
+not the interoperability criterion: equivalent geometric representations can differ.
+
+Write IGES rational B-spline curve entity 126 and surface entity 128 from this internal model.
+Retain open curves and open surfaces as such. Do not claim watertight solids, STEP, trimming,
+booleans, constraint solving, assemblies or exportable manufacturing parts from this first result.
+Retain units, parameter limits, source identity, format version, output digest and an export report.
+Unsupported required entities fail explicitly; do not turn them into triangulations silently.
+
+Independent verification reads the actual IGES bytes with OCCT, checks entity kinds/domains/units
+and compares evaluated positions to analytic controls and the source geometry within a documented
+distance tolerance. A writer validated only by its own reader does not establish exchange.
+The first reader proves one consumer path; other CAD applications need their own import evidence.
+An isolated, explicitly versioned consumer tool is test-only and must not enter the product runtime.
+
+## Data and interchange architecture
+
+```text
+GPU source -> typed scene -> own shader -> rendered pixels
+
+CAD source -> parameter/feature graph -> own geometry/topology
+                                        |-> preview tessellation
+                                        |-> IGES curve/surface writer
+                                        |-> later STEP B-Rep/assembly writer
+```
+
+Keep native authoring data separate from evaluated geometry and preview triangles. Future B-Rep
+needs vertex/edge/loop/face/shell/solid orientation and adjacency, trimmed surface parameter curves,
+3D boundaries and unit/tolerance context. Retain analytic geometry where appropriate; converting
+every plane/cylinder into NURBS is not required by the engine direction.
+
+Native files preserve parameters, feature order, constraints and stable IDs. Exchange files aim
+to preserve resulting geometry and supported product data. Importing an exchanged body does not
+reconstruct the native feature tree or mate solver. Sidecar provenance can link original/exported
+artifacts but cannot guarantee IDs survive editing in another CAD tool.
+
+STEP is the proposed later solid/assembly exchange path, with an explicit tested subset of AP242
+or another supported schema. IGES is the first curve/surface path. STL is triangle output for a
+mesh workflow, not preservation of NURBS; STL units require an explicit external convention.
+Every future exporter records preserved, approximated and dropped information and rejects lost
+required capabilities. Export metadata cannot create accuracy that the kernel has not achieved.
+
+For solid exchange, validate in an independent consumer: units/bounding dimensions, closed-solid
+status, orientation, geometric distance and area/volume against absolute/relative tolerances.
+Face/edge counts can legitimately differ after splitting/healing and are diagnostics, not equality.
+Automatic healing or tolerance changes must be reported, not silently used to claim correctness.
+
+## Implementation queue and ownership
+
+NOW: two independent first slices; Execute selects one at a time and integrates serially.
+Each body owns exact scope, priority and verification.
+
+| Priority | Issue | First measurable result |
+|---|---|---|
+| 10 | [#499 GPU scene engine](https://github.com/barocss/barocss/issues/499) | Authored source compiled to own WebGL2 shader, actual framebuffer pixels and built consumer evidence |
+| 20 | [#500 CAD NURBS and exchange](https://github.com/barocss/barocss/issues/500) | Own rational curve/surface evaluation, own IGES files and independent OCCT geometric read-back |
+
+Both are prepared for Execute. Creation/readiness does not mean implementation or verification
+has passed. First package implementations remain private and local.
+
+NEXT (design candidates; no automatic implementation or readiness claim):
+
+1. GPU host-controlled picking, selection and material updates after pixel/lifecycle evidence.
+2. CAD trim boundaries and topology after independent curve/surface exchange passes.
+3. CAD closed-shell/solid construction and a bounded STEP exchange fixture after topology exists.
+4. GPU/CAD preview integration after both package contracts have observed consumer behavior.
+
+### Confirmed test tooling prerequisites
+
+The bundled Node executable is
+`/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node`.
+Use it with bundled pnpm on PATH for the mandatory verifier; a system Node 18 is not an adequate
+substitute for the current workspace. For GPU evidence, use existing Playwright modules and the
+explicit installed Chrome executable; the default bundled Playwright browser binary is absent.
+Missing browser/WebGL2 must fail the evidence gate, not silently install or skip it.
+
+The inspected Homebrew Python has no OCP/FreeCAD. The CAD Issue may prepare an isolated test-only
+venv with `cadquery-ocp==8.0.1.1.0`, whose macOS arm64 Python 3.13 wheel is available. Its pinned
+proxy and VTK dependencies make the two native wheels approximately 170 MB before transitive
+dependencies. Record resolved requirements and hashes; do not modify global Python or introduce
+these tools into the product runtime. Missing consumer/import failure remains a failed gate.
+No consumer installation or model execution was performed during planning.
+
+Planner owns this specification, Issues and interpretation. Execute owns product code, test
+artifacts, local commits, pre/post verification and sole serial integration. No new permanent Work,
+routine remote product push/PR, package publication, deployment, live model run or Release 0.12.2
+change is authorized by this queue. Start as private experimental workspace packages; publication
+and release registration are separate later work. Preserve inherited dirty render metadata and
+kiosk recordings. The blocked #495 live-model experiment retains its own authority boundary.
+
+## Source evidence and limits
+
+- [GSS official documentation](https://www.gss-lang.dev/docs.html): CSS-shaped scene language,
+  shader compilation and rendering. Referenced for concepts; no source/vendor copying or runtime
+  benchmark was performed.
+- [OCCT modeling data](https://occt3d.com/dev/doc/overview/html/occt_user_guides__modeling_data.html):
+  curve/surface data and geometric/topological representations.
+- [OCCT modeling algorithms](https://occt3d.com/dev/doc/overview/html/occt_user_guides__modeling_algos.html):
+  intersections, Boolean operations, fillets and tolerance-sensitive sewing.
+- [OCCT IGES translator](https://occt3d.com/dev/doc/overview/html/occt_user_guides__iges.html):
+  curve 126/surface 128 and geometric/topological mapping; the export design still needs tests.
+- [OCCT STEP translator](https://occt3d.com/dev/doc/overview/html/occt_user_guides__step.html):
+  geometry/topology, assembly, schema options and supported product data; not a full feature-history promise.
+- [Library of Congress STL description](https://www.loc.gov/preservation/digital/formats/fdd/fdd000504.shtml):
+  triangle representation and absence of defined scale units.
+- [Pinned OCP consumer metadata](https://pypi.org/pypi/cadquery-ocp/8.0.1.1.0/json) and
+  [pinned VTK metadata](https://pypi.org/pypi/vtk/9.6.2/json): isolated test-tool availability.
+
+These sources explain mechanisms. They do not prove a new engine's correctness, interoperability,
+performance, AI authoring benefit or suitability for manufacturing.
