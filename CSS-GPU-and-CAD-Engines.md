@@ -37,8 +37,8 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NOW [#506](https://github.com/barocss/barocss/issues/506), bounded optional camera and host views; preserve native/model/packet identity, separate view revisions |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | First construction slice [#505](https://github.com/barocss/barocss/issues/505) active; topology and solids remain later gated work |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera slice DONE #506 at `2bea9fbb`; NOW [#508](https://github.com/barocss/barocss/issues/508) actual construction source/inspection/export consumer; selection/typed parameters remain future slices |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; NOW [#507](https://github.com/barocss/barocss/issues/507) native tangents/continuity; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -392,7 +392,7 @@ canonical version0 geometry; legacy `parseModel` remains strict v0. Operation/so
 actual extracted consumer and independently read constructed IGES are required. It adds no caps,
 B-Rep, closed-solid or STEP claim. Both Works acknowledged active execution.
 
-Current disjoint owners: GPU #506 (GPU package and `examples/cad-preview/**`), CAD #505 (CAD package/example only).
+Current disjoint owners: GPU #508 (`examples/cad-preview/**` only), CAD #507 (CAD package and `examples/cad-nurbs/**`).
 GPU alone serially integrates both; no private-package publication or Release0.12.2 change.
 Useful NEXT candidates stay gated: source parameters from actual consumer editing gaps, host
 camera/selection from observed preview needs, trim/topology after bounded construction evidence,
@@ -476,3 +476,30 @@ GPU then serially merged #505 at `1ca1c432dd07502162193b6c5ba8691971500078` with
 `2bea9fbb` and task `7c9db075`. Its exact postcheck/closure still remains pending at this
 checkpoint. #507 and #508 stay blocked on that evidence; #508's #506 dependency is satisfied.
 Do not redispatch #505 or equate the local merge with completion.
+
+### Extrusion exact-head completion; disjoint next lanes dispatched
+
+[#505 exact-head result](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131)
+passed at `1ca1c432dd07502162193b6c5ba8691971500078`: 46 CAD tests, packed consumer, legacy
+and three actual constructed IGES/OCP fixtures. The authored-v0 host interoperability gate
+also passed 13 tests/15 actual frames after additive module exports. This does not supply
+constructed-source pixels. Known C0 diagnostic and raw-domain-accessor limitation remain explicit.
+No solid/topology/STEP or universal/manufacturing accuracy claim is made.
+
+Planner reconciled the final combined APIs and imported the exact merged checkout's built
+engines. Actual cylinder/asymmetric source-v1 compilation, selected surface tessellation, GPU
+validation/preparation with explicit camera and intended entity128 export passed; this bounded
+probe is API readiness only. Installed OCP8 exposes curve/surface D1/LocalD1 for independent
+derivative controls. Both dependencies and executable scope are now satisfied.
+
+[#507 CAD](https://github.com/barocss/barocss/issues/507) and
+[#508 GPU](https://github.com/barocss/barocss/issues/508) were made ready and dispatched once to
+their existing owners. CAD owns original analytic first derivatives, native parameter scale and
+local continuity; GPU owns only the actual constructed-source preview and browser-export lineage.
+No same-file ownership overlap. GPU remains sole serial integrator/postchecker.
+
+NEXT candidates, not ready tasks: typed bounded host construction parameters after measured
+#508 editing evidence; object selection/native approximation inspection after #508; four oriented
+native parameter-boundary curves after #507 derivative evidence; a supported trim/edge/face
+validity subset after native boundary reconciliation. Closed-solid STEP remains a later topology
+gate. Keep privacy/release/model boundaries and no routine owner prompt.
