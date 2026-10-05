@@ -35,7 +35,7 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | Stage | Gate | State |
 |---|---|---|
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
-| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); both dispatched and active, tests pending |
+| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); GPU #501 closed with exact-head postchecks at `a88b4bc0`; CAD #502 preverified and integration-ready at `a7b415f6`, postcheck pending |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | Prepared [#504](https://github.com/barocss/barocss/issues/504), blocked on both M2 postchecks and final API reconciliation |
 | M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NEXT candidate, no standing framework build |
 | M5 | Supported original construction, trim/edge/face/shell topology with independent checks | LATER; research and bounded slices |
@@ -358,3 +358,16 @@ that concrete replay evidence to GPU once. This is coordination, not verified jo
 consumer plan and nonempty verification commands. It is **blocked**, not v3:ready or dispatched,
 until #501/#502 exact-head postchecks pass and Planner reconciles the final exports.
 Proposed browser tests must be implemented; preparation does not count as passing them.
+
+### M2 integration checkpoint
+
+GPU [#501 postcheck](https://github.com/barocss/barocss/issues/501#issuecomment-5999576298)
+passed at local merge `a88b4bc03f71931fea8642add14f1e189707eae6`: 27 unit tests,
+two packed consumers and two real browser tests, with 11 mesh and seven primitive frames.
+The actual backend is software SwiftShader. Actual CAD-output joint rendering is not established.
+
+CAD [#502 handoff](https://github.com/barocss/barocss/issues/502#issuecomment-5999600010)
+records clean commit `a7b415f6303e3d704edca9f207daf17f311cd3bc`, 29/29 unit tests,
+packed replay and unchanged OCP IGES gates, with mandatory committed precheck exit0.
+Planner requested one serial integration from GPU; #502 remains running until its exact-head
+postcheck. #504 remains blocked. Sampled preview distance is finite evidence, not a global bound.
