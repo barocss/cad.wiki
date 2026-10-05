@@ -35,10 +35,10 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | Stage | Gate | State |
 |---|---|---|
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
-| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); GPU #501 closed with exact-head postchecks at `a88b4bc0`; CAD #502 preverified and integration-ready at `a7b415f6`, postcheck pending |
-| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | Prepared [#504](https://github.com/barocss/barocss/issues/504), blocked on both M2 postchecks and final API reconciliation |
+| M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | NOW [#501 GPU](https://github.com/barocss/barocss/issues/501), [#502 CAD](https://github.com/barocss/barocss/issues/502); DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
+| M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | NOW [#504](https://github.com/barocss/barocss/issues/504): dependencies/API boundary reconciled at `61853961`, dispatched and active; real joint pixels pending |
 | M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | NEXT candidate, no standing framework build |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | LATER; research and bounded slices |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | First construction slice [#505](https://github.com/barocss/barocss/issues/505) active; topology and solids remain later gated work |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -371,3 +371,29 @@ records clean commit `a7b415f6303e3d704edca9f207daf17f311cd3bc`, 29/29 unit test
 packed replay and unchanged OCP IGES gates, with mandatory committed precheck exit0.
 Planner requested one serial integration from GPU; #502 remains running until its exact-head
 postcheck. #504 remains blocked. Sampled preview distance is finite evidence, not a global bound.
+
+### M2 complete; independent next lanes dispatched
+
+CAD [#502 merged-head evidence](https://github.com/barocss/barocss/issues/502#issuecomment-5999699410)
+passed at `6185396138c91c6971943410de690e296837dd09`: 29 unit tests, packed preview consumer,
+independent OCP exchange, root library/package checks and exact-head verifier. M2 is complete.
+Planner imported the verified built CAD and GPU artifacts: actual cylinder17x9, flat2x2 and
+weighted9x9 CAD packets pass GPU validation/preparation; wrong unit rejects. This is structural
+interoperability readiness, not joint pixels. Native/source geometry remains unchanged.
+
+[#504](https://github.com/barocss/barocss/issues/504) was reconciled, marked ready and dispatched
+once to Execute GPU. It owns only `examples/cad-preview/**` and must prove actual CAD-to-GPU
+pixels, current source/revision lineage, meaningful edits and failure/resource handling.
+
+[#505](https://github.com/barocss/barocss/issues/505) was prepared and dispatched once to Execute
+CAD. Its independent construction is exact linear extrusion of a <=16-pole rational curve into
+an open NURBS surface. A separate `compileConstruction` version1 entry resolves to the unchanged
+canonical version0 geometry; legacy `parseModel` remains strict v0. Operation/source provenance,
+actual extracted consumer and independently read constructed IGES are required. It adds no caps,
+B-Rep, closed-solid or STEP claim. Both Works acknowledged active execution.
+
+Current disjoint owners: GPU #504 (`examples/cad-preview/**`), CAD #505 (CAD package/example only).
+GPU alone serially integrates both; no private-package publication or Release0.12.2 change.
+Useful NEXT candidates stay gated: source parameters from actual consumer editing gaps, host
+camera/selection from observed preview needs, trim/topology after bounded construction evidence,
+and one closed-solid STEP fixture after validated topology. No filler Issue is made ready.
