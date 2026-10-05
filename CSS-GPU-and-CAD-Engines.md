@@ -461,3 +461,18 @@ do not prove those source operations reach the screen. Source/feature/model/pack
 lineage, two meaningful construction edits and legacy transactional/lifecycle regressions are
 required. #508 is blocked on BOTH #505/#506 postchecks and final combined API reconciliation;
 no dispatch yet. #507 remains the disjoint CAD-native derivative follow-up, blocked on #505.
+
+### Camera exact-head verification completed
+
+[#506 completion](https://github.com/barocss/barocss/issues/506#issuecomment-6005096541)
+confirms committed-task and exact merged-head verifier exit0 at `2bea9fbb`. Thirty-eight GPU
+unit tests, two packed consumers, three real browser gates and thirteen CAD host tests passed.
+Twenty camera and fifteen actual CAD host framebuffer states retain view/source geometry
+lineage. Front/side/oblique cameras preserve native/packet/report/IGES and model revision; only
+view revisions/pixels differ. Default fixed-reference maximum channel delta is zero.
+Software SwiftShader only; no physical GPU or manufacturing guarantee.
+
+GPU then serially merged #505 at `1ca1c432dd07502162193b6c5ba8691971500078` with parent
+`2bea9fbb` and task `7c9db075`. Its exact postcheck/closure still remains pending at this
+checkpoint. #507 and #508 stay blocked on that evidence; #508's #506 dependency is satisfied.
+Do not redispatch #505 or equate the local merge with completion.
