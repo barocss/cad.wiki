@@ -829,3 +829,23 @@ separate per-face Models under existing bounds. No premature ready flags or dupl
 claim. Later product shell/solid then original bounded STEP/read-back are gated by
 actual native validity, not reader IsValid/counts alone. These engine stages progress
 in parallel with practical authoring; no additional permanent Work or release dispatch.
+
+### Orthogonal research completed; original implementation dispatched
+
+[#518 final result](https://github.com/barocss/barocss/issues/518#issuecomment-6008299854)
+is closed research-only: five commands exit0,227 audit-stage hashes and238final hashes
+checked by Planner; exact515 input/archive unchanged.12pairs/24actual faces/228shared
+and1824boundary queries plus11source/7graph/7independent reader-graph negatives passed.
+Reader maximum point8.881784197001252e-16mm, scaledD1error0, areaerror2.3684757858670006e-16.
+Coplanar product compatibility and current orthogonal rejection remained unchanged.
+Two individual exact regular rectangles meet at an orthogonal crease; there is no one
+smooth shared normal, sewing/IsSame/global solid or serialized shared topology claim.
+
+[#519](https://github.com/barocss/barocss/issues/519) is ready/dispatched once to CAD:
+separate buildOrthogonalRectangleAdjacency/validateOrthogonalRectangleAdjacency,
+frozen exact-orthogonal-axis-rectangles-v0/open report, qualified fixed mapping and
+bounded owned snapshots, fresh packed/native/actual reader/negative controls.515 final
+native+host integration is complete. GPU alone receives exact module proposal and
+performs current host registration/serial integration/postchecks. GPU521 practical
+creation stays active in disjoint preview files. Box closure/solid research520 remains
+blocked519; project round-trip522 blocked521. No public release authority change.
