@@ -17,11 +17,11 @@ flowchart LR
 
 Format choice is an adapter/profile option. Each adapter declares supported native entities/operations, units, identity mapping and retained/approximated/unrepresentable information. Successful geometry export does not automatically mean feature history, constraints or every application property was exported. Original saved projects retain the authoritative editing data.
 
-## Product compiler pipeline — active implementation
+## Current compiler checkpoint
 
-[Compiler feature543](https://github.com/barocss/barocss/issues/543) is active from integrated524/525 baseline56f851df. The owner now requires one compileCadModel API and removal of the freshly introduced legacy layer and old names; see the [superseding owner decision](https://github.com/barocss/barocss/issues/543#issuecomment-6010247142). The revised native930a143 precheck,133 tests,packed archive and independent exchange pass; final GPU current-host integration/postcheck remains pending. The product pipeline is source -> AST/source map -> name/type/unit semantics -> own versioned model IR -> original native lowering -> optional format adapter.
+#543 is CLOSED and integrated at e62930f5; #545 is CLOSED and integrated at a79f33c1. `compileCadModel(source,{sourceVersion:0|1|2})` is the one source compiler API. Source is parsed to a ranged own AST, checked for names/types/units/dependencies, resolved to versioned IR and lowered to original native geometry. Old parseModel/compileConstruction entry points and the legacy layer were removed by owner decision.
 
-The compiler preserves source-v0/v1 language semantics, native-v0 geometry, construction provenance and numerical precision. It removes parseModel/compileConstruction names, historical exception replay and virtual wrapper parsing, and migrates current consumers to structured results/diagnostics. Earlier d37c4dea native precheck evidence is superseded as a final handoff. It adds a reusable data AST/resolvedIR and diagnostics without inventing all future language forms. [Typed parameters/expressions545](https://github.com/barocss/barocss/issues/545) follows as a separate agreed functional extension with an explicit new source/version contract. Original feature/constraint nodes then use that same compiler architecture. Research is reserved for concrete algorithm/protocol blockers; ordinary compiler work proceeds directly with accepted tests.
+Source0/1 retain IR1 semantics and native Model0; source2 adds bounded typed length/scalar parameters, mm/cm/m units, arithmetic and references, dependency/cycle diagnostics and IR2. Native Model remains0. Existing project1 still accepts source0/1 only. Native feature document #557 is a separately scoped authoring orchestration child; it does not add another source compiler or unsupported source statements. Historical preparation sections below retain chronology; this checkpoint and the latest status section govern current claims.
 
 ## Current implemented native geometry contract
 
@@ -43,7 +43,7 @@ The native evaluator computes original rational geometry and D1; sampling/tessel
 
 ## Current own authoring languages
 
-Source-v0 accepts our CSS-shaped `@model`/`@curve`/`@surface` grammar. Source-v1 accepts the additive `@curve`/`@extrude` grammar. Both compile to original native geometry-v0 with source/construction provenance. The active543 migration exposes both through `compileCadModel(source,{sourceVersion:0|1})`; previous parseModel/compileConstruction APIs are being removed. Until revised native and GPU host gates pass, local develop still uses the prior APIs.
+Source0 accepts `@model`, `@curve`, `@surface`. Source1 adds open-surface `@extrude`. Source2 admits the supported declarations with typed `@parameter`, `$references`, bounded arithmetic and mm/cm/m length units through the same `compileCadModel` API. Length/scalar types, division failures, missing/cyclic references and allocation budgets are checked before native lowering. Degree/weights/knots remain dimensionless.
 
 ```css
 @model part {
@@ -57,7 +57,7 @@ Source-v0 accepts our CSS-shaped `@model`/`@curve`/`@surface` grammar. Source-v1
 }
 ```
 
-This example is an open extruded surface. The source version and native geometry version are distinct; source-v1 does not imply native-v1 or a STEP version. Source supports no arbitrary executable expressions/imports. Future expressions require an original bounded typed parser/contract, not eval.
+This source1 example produces an open surface. The separate #555 API compiles a parameter-bound curve and six outward surfaces and applies original restricted box validity. Neither route implies a general solid/source feature declaration. Source versions, native Model version, native feature document version and external format versions are separate contracts. No eval, arbitrary executable functions or imports are admitted.
 
 ## Current topology and solid subsets
 
@@ -108,7 +108,7 @@ Read-only baseline evidence: `packages/barocss-cad/src/types.ts`, `compiler.ts`,
 
 ## Prepared next parameter feature545
 
-[545 frozen source-v2 parameter contract](https://github.com/barocss/barocss/issues/545) is prepared BLOCKED by543 exact final integration. It specifies length/scalar @parameter declarations, original bounded arithmetic with $references,mm/cm/m normalization,explicit dimensional rules,original dependency/cycle analysis and schema2 resolved IR parameters/bindings. Current source0/1 emit schema1; native Model stays0. CAD parameters are authoritative own data, not export schema or GPU render IR. Current project version1 remains source0/1 and rejects2 until a separate document migration child. No parameter GUI or implemented source2 capability is claimed from the plan.
+[545 frozen source-v2 parameter contract](https://github.com/barocss/barocss/issues/545) is prepared BLOCKED by543 exact final integration. It specifies length/scalar `@parameter` declarations, original bounded arithmetic with $references,mm/cm/m normalization,explicit dimensional rules,original dependency/cycle analysis and schema2 resolved IR parameters/bindings. Current source0/1 emit schema1; native Model stays0. CAD parameters are authoritative own data, not export schema or GPU render IR. Current project version1 remains source0/1 and rejects2 until a separate document migration child. No parameter GUI or implemented source2 capability is claimed from the plan.
 
 
 545 isolated development is now assigned from verified native930a143 while GPU finishes its serial host gates; see [sequencing correction](https://github.com/barocss/barocss/issues/545#issuecomment-6010774865). Source2 is still unimplemented/unintegrated until its own evidence passes. Earlier blanket wait-before-code statements above are superseded only for isolated development; final integration/closure gates remain.
@@ -117,3 +117,15 @@ Read-only baseline evidence: `packages/barocss-cad/src/types.ts`, `compiler.ts`,
 ## Verified compiler/app checkpoint543
 
 543 is fully integrated/verified CLOSED at e62930 with133native/44host/55actualframes/20exactserved modules and retained original physical/framebuffer/output parity. Source0/1 application uses only compileCadModel; oldCAD names/routes removed by explicit owner decision. Native545source2precheck is independently verified but genuine host/pixel/reader/finalintegration remains pending.553nativeXYprofiles now implements the next agreed sketch geometry child. No parameter GUI/newproject admission or released package follows from these checkpoints.
+
+## Current owner capability review and next native document — 2026-10-06
+
+The owner review in Execute CAD completed against actual native #555 code and the current application. Current source0/1/2 can express NURBS curves/surfaces, bounded length/scalar expressions and open surface extrusion. Native profile/arc/capped-rectangle APIs are separate supported constructions; latest #553/#554/#555 prechecks pass, but their final GPU current-host integration remains pending. Source2 compiler support does not admit source2 into existing project1 files.
+
+The concrete remaining gap is editable high-level intent: #555's generated source2 and Model0 contain a curve and six surfaces; source alone does not restore the original extrusion feature. [#557](https://github.com/barocss/barocss/issues/557) is the executable native child of #551 at verified immutable #555 d5a44c06. Its frozen single-feature document retains five actual length parameters, profile/feature/body references, atomic dimension batches and deterministic authoring-only serialization. Evaluation uses the existing constructor and single source compiler, then fresh native validity. It is prepared/dispatched, not implemented or integrated.
+
+Document format `barocss-axis-rectangle-feature` version0 is separately named and bounded to one integer XY rectangle extruded in +Z. It is not Model0, source3, project1, a universal feature graph or an external exchange file. Proposed `@workplane`, `@sketch`, `@constraint`, `@dimension`, `@feature`, `@part`, `@instance`, `@assembly` remain unsupported syntax proposals. The broader agreed feature inventory already covers document/units, workplanes/sketches/constraints, features, B-Rep/intersections/Boolean/detail operations, NURBS continuity, measurement, assemblies, exchange and recovery/performance. Solve its bounded children in dependency order.
+
+Commercial readiness remains an end-to-end task criterion: create a useful part, edit dimensions and dependent features, recover from invalid edits, save/reopen editable intent, and exchange geometrically matching supported output. Current small native budgets and restricted box validity are foundation controls, not commercial capability claims. STEP #527's recorded blockers remain unchanged.
+
+Current GPU #556 camera correction continues. CAD #557 owns package/cad-nurbs only. GPU alone integrates #553 -> #554 -> #555 -> #557 after exact native/current-host gates; no duplicate parent merge. GUI work belongs in `/workspace.html`, retaining minimal root gallery. Named follow-ups remain #546 whole-body workspace/project migration, #549 driving dimensions, #550 actual bounded constraint/DOF/failure contract, #551 multi-feature dependencies/reference failure handling, and #534 general closed-profile extrusion/rotation after region/trim feasibility.
