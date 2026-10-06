@@ -2,27 +2,26 @@
 
 Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
 
-## Current executable GPU language plan (2026-10-06)
+## Current executable GPU language plan
 
-The owner's latest direct request is to continue original GPU features/grammar, using gss-lang as a reference horizon and this Wiki next plan. This takes priority over immediately resuming queued native CAD integration. Completed own compiler552 and camera556 remain foundations; completed568 editor is preserved. Older next-queue/full-test paragraphs below are chronological history, not current dispatch instructions.
+The owner's latest direct request is to continue original GPU features/grammar using gss-lang as a reference horizon and this Wiki next plan. Execute GPU read the current Wiki and selected rigid rotation as the immediate syntax gap. Planner's earlier unclaimed cylinder proposal was revised in the same570 card before implementation; cylinder is now NEXT. Completed552 compiler,556 camera and568 editor remain foundations. Older queues/full-test paragraphs below are chronological history, not current dispatch instructions.
 
-**NOW — [#570 capped cylinder language](https://github.com/barocss/barocss/issues/570)** is ready and assigned to Execute GPU. Add original `cylinder #id;`, radius/full height/translation/color, a new typed cylinder discriminator in the own semantic/IR/execution pipeline and an actual SDF Example. Cylinder is centered on Y, radius default1, full height default2; dimensions are positive finite<=1000 with valid Float32 radius/half-height. `radius` applies sphere/cylinder, `height` cylinder only, `size` box only. Old sphere/box records and generated shader bytes remain unchanged. Root remains canvas+Example. Implement -> affected GPU build -> one short actual cylinder source-edit/invalid-retention/browser run -> next feature. Broad validation is deferred.
+**NOW — [#570 versioned rigid rotation](https://github.com/barocss/barocss/issues/570)** is ready and assigned to Execute GPU. Source1 adds rotate-x/rotate-y/rotate-z explicit deg literals[-360,+360] with absent angles0. Right-handed centered local rotations apply X thenY thenZ: column-vector `R=Rz*Ry*Rx`; translation follows rotation. SDF lowering evaluates `transpose(R)*(world-translate)` and uses its original world-distance gradient/shading. Source0/default calls, Scene0, IR1 and old generated shader bytes stay unchanged. Source1 SDF uses IR2; mesh stays IR1. Root remains canvas+Example with one actual **GPU · Rotated box**.
 
 ```css
-@scene posts {
-  version: 0; background: #101820;
-  cylinder #post; box #block;
+@scene tilted {
+  version: 1; background: #101820;
+  box #block; sphere #ball;
 }
-cylinder { radius: 0.6; height: 2; color: #e08040; }
-#post { translate: -1 0 0; }
-#block { size: 1 1 1; translate: 1 0 0; color: #4090e0; }
+#block { size: 1 2 0.8; rotate-x: 20deg; rotate-y: 35deg; rotate-z: -10deg; color: #e08040; }
+#ball { radius: 0.6; translate: 1.4 0 0; color: #4090e0; }
 ```
 
-This is planned syntax until570's actual committed build/run/visible result is recorded. It is an original GPU primitive, not a CAD native cylinder, GSS dependency or GSS parity claim. Planner's direct official reference URL read was unavailable; the executable contract is grounded in the actual own sphere/box AST/IR/SDF pipeline and the Wiki GPU-primitive horizon, without delaying implementation for a generic research task.
+This is planned syntax until570's actual committed build/run/visible result is recorded. Explicit API opt-in: `parseScene(source,{sourceVersion:1})`, `compileGpu({kind:'scene',source,sourceVersion:1})`, and optional fourth sourceVersion argument to `mountScene(canvas,source,camera,{sourceVersion:1})`. Existing third camera argument remains. Source/header mismatch and unsupported units reject; source1 update uses that renderer's fixed selected version. Typed own Scene1/IR2 rotation data do not add fields to old source0/IR1 outputs.
 
-**NEXT — gated named candidates:** local primitive rotation with explicit order/angle/normal semantics; capped capsule primitive with explicit segment/radius bounds; actual native polygon-shell edge consumer from569; workplane sketch authoring UI547. Each needs a bounded contract and real dependency before ready status. Group transforms/instances, typed scene parameters/expressions, authored cameras/materials, CSG and animation remain wider planned language stages; no blanket implementation or compatibility claim.
+**NEXT — gated named candidates:** capped cylinder primitive (radius/full Y height); capsule primitive (segment/radius); actual native polygon-shell edge consumer from569; workplane sketch UI547. Each needs its own bounded contract and dependencies before ready. Group transforms/instances, typed scene parameters/expressions, authored cameras/materials, CSG and animation remain wider planned stages, without blanket implementation/compatibility claims.
 
-Immutable native566/567/569 handoffs remain in the serial GPU integration queue for suitable checkpoints. CAD569 currently owns actual shell Surface/Curve-to-packet/original-edge production. GPU570 owns only the independent language slice; avoid duplicate CAD construction or another editor claim. Development stays local/private and the owner's build/run-only policy preserves old full evidence and separate Release0.12.2.
+GPU570 owns original parser/semantics/IR/SDF plus one affected build/short real rotation/source-edit/invalid-retention/browser run. Comprehensive validation remains deferred. GSS functionality is a reference horizon, not an import/dependency/code copy/parity commitment. GPU reported its official reference inspection; this contract is independently grounded in the actual own AST/IR/SDF pipeline. Native566/567/569 handoffs remain queued at suitable serial checkpoints. CAD571 implements native original-shell face ray queries; GPU picking is not implied. Development stays local/private and Release0.12.2 remains separate.
 
 ## Owner decision and current implementation
 
