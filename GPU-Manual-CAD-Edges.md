@@ -1,5 +1,11 @@
 # CAD edges with shaded GPU geometry
 
+## Original circular shell598 — prototype integrated
+
+Select **CAD · Original circle prism shell + edges** at the local root (`/#cad-native-circle-shell`) and drag to orbit. Actual595/596 original CAD cap/ruled-wall packet is consumed by the existing GPU mesh compiler/renderer; THREE original paths comprise bottom/top boundaries and one vertical parameter seam. One seam path retains two opposite same-wall native UV uses; cap spokes and wall triangle diagonals are not CAD edges. Fixedk8 gives194vertices/128triangles and33/33/2path points within existing64point overlay limit. Native world mm/right-handed-y-up/ccw and whole packet/paths share one fitted transform/camera.
+
+[Exact integration receipt](https://github.com/barocss/barocss/issues/598#issuecomment-6025369061): task2b8c3721 → merged5e06e88f, affected builds/one actual buffer-and-pixel smoke pre21.8s/post27.3s exit0. Actual seam on/off pixel change/restoration, complete binding refusal, native radius3/height8 candidate and orbit preservation passed; original accepted buffers are read back. Faceted midpoint-D1 normals and Float32 display refusal remain actual limits. Software SwiftShader GL0/pageerrors[]; broad validation deferred. [Usage and pipeline](CAD-Manual-Extrusion#actual-gpu-circle-extrusion-display598--prototype-integrated). No height editor, Save/Open GUI or solid certificate in598; planned600 depends on599 native intent.
+
 [GPU manual](GPU-Manual) · [CAD preview](CAD-Manual-Preview-and-Workspace) · [Actual transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability

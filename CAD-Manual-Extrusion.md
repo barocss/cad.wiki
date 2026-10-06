@@ -45,7 +45,7 @@ After editing generated source, compile fresh geometry and rebuild/validate its 
 
 ## Original circular candidate shell595 — prototype integrated
 
-Status: **prototype integrated**. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. GPU integrated once as task `09bccc04b653a59d64a6dbb80c95881c6cadf2f2` and merge `663fb183848cf65b2d17879d779192efdcb4ddc6`. Exact affected CAD build/same actual native demo/focused host API import passed pre/post0 (17.9s/24.1s);49 served module bytes match the immutable native proposal and48 runtime modules load under existing CSP. [Integration receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482). This API has no circle-prism mesh or editing screen yet.
+Status: **prototype integrated**. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. GPU integrated once as task `09bccc04b653a59d64a6dbb80c95881c6cadf2f2` and merge `663fb183848cf65b2d17879d779192efdcb4ddc6`. Exact affected CAD build/same actual native demo/focused host API import passed pre/post0 (17.9s/24.1s);49 served module bytes match the immutable native proposal and48 runtime modules load under existing CSP. [Integration receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482). The separate596 mesh and598 actual GPU gallery consumer are prototype-integrated; an editable-height document/UI remains under599/600.
 
 ### Create and inspect
 
@@ -115,7 +115,21 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-shell-preview-demo.mjs /tmp/barocss-circle-prism-shell-preview-prototype
 ```
 
-GPU [598 actual circle-prism/THREE-edge consumer](https://github.com/barocss/barocss/issues/598) is now ready/dispatched after the real596 handoff; 596 is integrated, and598 now creates actual source/bundle/packet/GPU/PNG lineage. Its first short consumer run is reported passed; exact merged-head raster completion remains pending.
+### Actual GPU circle-extrusion display598 — prototype integrated
+
+[598 integration receipt](https://github.com/barocss/barocss/issues/598#issuecomment-6025369061). Task `2b8c3721f018da3e7c53224174c31cb2bc08b1d6` → local develop `5e06e88fdf786bbdbe2e334918bb87db5066916e`; exact affected CAD/GPU build and one actual native→packet→compiler→WebGL upload→pixel run passed before/after integration (21.8s/27.3s). Planner inspected the actual merged-head oblique PNG. Fresh IAB13 shows the verified route; broader validation remains deferred.
+
+Procedure: open the existing local root, select **CAD · Original circle prism shell + edges**, or use `http://127.0.0.1:51208/#cad-native-circle-shell` while that approved local host runs. Drag the canvas to orbit. The original circle caps and ruled wall display with three CAD edge paths: bottom boundary, top boundary and one vertical parameter seam. The root retains canvas+Example. This slice has no centre/radius/height editing fields or native Save/Open UI; [600 editor](https://github.com/barocss/barocss/issues/600) is blocked until599 actual native intent handoff.
+
+Seed centre[2,-3]/radius4/height6 calls actual595/596 with explicitk8:194vertices/128triangles,3original face ranges,33/33/2path points. The same-wall opposite U4/U0 seam uses remain in provenance, but draw one path. Exact original millimetre arrays, original source/Curve/Surface/topology and matching accepted WebGL Float32 position/normal/index/edge buffers are recorded. Top centre has material pixels, supporting-square corner is background, actual wall SurfaceD1 sample is material; seam on/off changes observed pixels and restores the same frame. Camera/overlay do not alter accepted original native data. A real radius3/height8 API candidate refreshes complete native/packet/path data; this is API evidence, not authoring UI.
+
+Display limits: faceted native midpoint-D1 wall normals; exact C0 knot derivatives remain refused. Native-valid distant small circles may fail world Float32 display and retain the prior frame/native model. Invalid height/stale complete binding similarly refuse adoption. Software SwiftShader GL0/pageerrors[] is the recorded backend; physical-GPU speed is not measured. Candidate incidence remains not-certified/topologyCertified:false/solid:false. No general solid/periodicity or commercial certificate.
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/circle-prism-consumer-smoke.mjs
+```
 
 ### Authored circle extrusion feature599 — planned
 
