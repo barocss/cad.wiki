@@ -150,7 +150,7 @@ Native build/demo and integrated affected build/API-file/import receipts passed 
 
 ## Original circular planar face590
 
-**Native implemented; GPU integration pending**. Clean native `b5606dc22eb939588b8004cef7ad9818e66edd26`, immutable589 base `920c915c9980015c1aaeaae0a0735f805669edd5`. Actual affected CAD build and same construction/query/file demo passed, including decimal correction and18 invalid-input controls. [Native handoff](https://github.com/barocss/barocss/issues/590#issuecomment-6023948834). This is not yet a visible disk or a cylinder.
+**Prototype-integrated** at merge `c7abc147df27d5b338716a9bb56e68cd99e4105f`, reconciled task `c73280e8b67f2b6fc7fe8b11596beb2d5b3f8775`. Exact affected build/actual native demo/focused host import pre/post0 (24.0s/20.2s),47served/46runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/590#issuecomment-6024015918). Clean native `b5606dc22eb939588b8004cef7ad9818e66edd26`, immutable589 base `920c915c9980015c1aaeaae0a0735f805669edd5`. Actual affected CAD build and same construction/query/file demo passed, including decimal correction and18 invalid-input controls. [Native handoff](https://github.com/barocss/barocss/issues/590#issuecomment-6023948834). This is not yet a visible disk or a cylinder.
 
 ```js
 import { buildXYCirclePlanarFace, validateXYCirclePlanarFaceBundle,
