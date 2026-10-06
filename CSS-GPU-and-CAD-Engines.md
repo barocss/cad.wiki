@@ -8,7 +8,7 @@ freeform surfaces, assemblies, reliable exchange and measured product quality. C
 box/file milestones are its foundation. See [Commercial CAD product vision](Commercial-CAD-Product-Vision)
 and [live goal503](https://github.com/barocss/barocss/issues/503) for current priorities and final
 acceptance. The chronological status sections below retain historical evidence; their old NOW
-references are superseded by the live tracker. Current GPU525/CAD524 claims and release boundaries
+references are superseded by the live tracker. Current GPU525/CAD527 claims and release boundaries
 continue; no blanket feature implementation or commercial parity is claimed.
 
 ## Owner decision and status (2026-10-06)
