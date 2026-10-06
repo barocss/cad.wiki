@@ -1,5 +1,12 @@
 # Independent GPU compiler and render IR
 
+## Latest visible own GPU torus597
+
+[GPU · Torus](http://127.0.0.1:51208/#torus) is prototype-integrated at `232f445302210f1afaecde227a4378a23f1594ba`, taskd6991ff5. Original source1 major/minor-radius parser/cascade/Scene1/IR2/generated ring SDF, actual hole/annulus-thickness/rotation pixels and source-editor failure retention passed affected build/one actual run pre/post0 (23.0s/20.6s). Actual source0 shader bytes remain exact; software SwiftShader GL0/pageerrors[]. Fresh IABtab12 shown, Planner inspected actual ring PNG. [Syntax, usage and limits](GPU-Manual-Scene-Language#source1-ring-torus597--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/597#issuecomment-6025183503). Broader validation deferred; this own GPU primitive is separate from native CAD geometry.
+
+CAD596 actual cap/wall packet remains active. [598 actual original CAD circle-prism and THREE-edge consumer](https://github.com/barocss/barocss/issues/598) has a frozen bounded plan but is BLOCKED by596's real clean build/demo handoff; no readiness or dispatch yet. It will use actual595/596 source/bundle/packet/GPU/PNG lineage and repeated same-wall seam use provenance. GPU has no duplicate functional claim while this dependency is unfinished. Earlier checkpoint sections retain chronology.
+
+
 ## Current disjoint implementation checkpoint
 
 Native595 is prototype-integrated once at `663fb183848cf65b2d17879d779192efdcb4ddc6`, task09bccc04/native2bac84e2. Exact affected CAD build/same actual cap-wall-seam artifact demo/focused host API import pre/post0 (17.9s/24.1s),49 served/48 runtime modules. [Receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482) · [Native function usage](CAD-Manual-Extrusion#original-circular-candidate-shell595--prototype-integrated). This native construction adds no circle-prism raster or certified solid.

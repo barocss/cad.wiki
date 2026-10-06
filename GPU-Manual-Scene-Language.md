@@ -118,6 +118,39 @@ node examples/gpu-scene/rounded-box-smoke.mjs
 ```
 
 
-## Assigned ring torus597 — planned
+## Source1 ring torus597 — prototype integrated
 
-[597 original source1 ring torus](https://github.com/barocss/barocss/issues/597) is ready/dispatched to GPU after completed595 integration. **Planned, not accepted syntax yet.** It will extend the original parser/cascade/Scene1/renderIR2 pipeline with a centred localY-axis torus whose ring is inXZ. Planned `major-radius` means centreline radius, `minor-radius` tube radius; defaults1/.25, finite0<minor<major and sum<=1000 including represented Float32 admission. Existing rigid rotation/color/translation remain. Source0 and generic radius/size/height aliases will reject this new type. Native CAD596 is independent; an own GPU SDF torus does not implement CAD torus/NURBS/solid or substitute for actual CAD cap/wall packets. One actual affected build/source-editor-hole/annulus-pixel smoke is planned; broader validation deferred. Implementation and visible evidence are pending.
+Choose [GPU · Torus](http://127.0.0.1:51208/#torus) from the root Example menu. Native CAD data is not involved in this own GPU primitive. Task `d6991ff5e899ec2b85f7799febb11b33c0d21062`, local merge `232f445302210f1afaecde227a4378a23f1594ba`. [Actual receipt](https://github.com/barocss/barocss/issues/597#issuecomment-6025183503). Exact affected GPU build and one source/API/helper-distance/pixel/editor run passed pre/post0 (23.0s/20.6s); broader validation deferred. Fresh supported IABtab12 was shown and Planner inspected actual ring PNG/source/IR/pixel lineage.
+
+### Syntax and compiler use
+
+```css
+@scene ring { version:1; torus #ring; }
+#ring { major-radius:1; minor-radius:.25; color:#7cd8ca; }
+```
+
+```js
+import {parseScene, compileGpu} from './packages/barocss-gpu/dist/index.js';
+const source='@scene ring{version:1;torus #ring;}#ring{major-radius:1;minor-radius:.25;color:#7cd8ca;}';
+const scene=parseScene(source,{sourceVersion:1});
+const compiled=compileGpu({kind:'scene',source,sourceVersion:1});
+console.log(scene.objects[0].majorRadius,scene.objects[0].minorRadius); // 1,.25
+console.log(compiled.ok); // true
+```
+
+Original tokens/AST/cascade/Scene1/renderIR2 and structured shader path retain the same radii and rigid rotation. Major radius measures origin-to-tube-centreline distance; minor radius measures tube radius. Defaults1/.25 in scene units. The ring lies in localXZ with localY axis. Full outer X/Z extent=2*(major+minor), full Y extent=2*minor, hole radius=major-minor. Existing color/translate/rotate-x/y/z apply; source1 explicit opt-in remains. Scene common radius/size fields are compatibility placeholders, not accepted torus properties.
+
+### Edit and diagnose
+
+In the original GPU source editor select the Torus preset and explicit source version1, then **Apply scene**. Changing minor-radius from.25 to.4 widens the annulus. Cross-version Apply prepares a complete candidate renderer before replacing the accepted canvas. Malformed source, header/version mismatch or rejected radii retain the prior accepted view and camera; correct the source and apply again. Drag the gallery canvas to orbit without changing authored source.
+
+Require finite0<minor<major and major+minor<=1000. Represented Float32 radii must remain positive/finite with minor<major and sum<=1000; collapsed ring holes are refused. The final selector cascade is admitted after type rules/ID overrides. Radius0, equal/oversized minor, extent overflow/nonfinite values and generic radius/size/height/start/end properties reject for torus. New major/minor properties reject on old primitives. Source0/default calls reject torus; old source0 fragment bytes stayed exact in the actual run. No silent clamp, horn/spindle family or version migration.
+
+### Actual evidence and limits
+
+Generated original GLSL helper controls observed approximately.75,-.25,0,.25 distance (RGBA8 observation tolerance2/255). Actual centre/exterior stayed background, tube interior was material and .4 filled an inner-ring pixel left open by.25. Rotate-X90 with corresponding camera and orbit retained original rotation/source. Actual malformed/cross-version editor candidate failures preserved prior scene/camera/hash. GL0/pageerrors[] on software SwiftShader. These are bounded functional observations, not numerical/performance certification. Own GPU torus does not implement native CAD torus/NURBS/B-Rep/solid or substitute for596 curved CAD mesh.
+
+```sh
+pnpm --filter @barocss/gpu build:library
+node examples/gpu-scene/torus-smoke.mjs
+```
