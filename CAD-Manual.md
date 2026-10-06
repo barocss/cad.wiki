@@ -1,5 +1,9 @@
 # CAD feature manual
 
+## Current visible circle editor600
+
+[600 original circle extrusion editor](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated at8e9cf6f7. Open root **Circle prism · Create / Edit** or `/workspace.html#circle-prism`: centre/radius/height Apply, Discard/New, original three edges, display sampling2..15, Fit/orbit and real native accepted-only Save/Open. Actual file/native/display-failure smoke passed on committed/merged heads; deeper validation deferred. Faceted wall/noncertified solid limits remain.601 shared-height native graph is active;602 corresponding multiple-feature editor is planned/blocked.
+
 ## Latest visible circle-face prototype594
 
 [Circle face · Create / Edit](http://127.0.0.1:51208/workspace.html#circle-face) is prototype-integrated at local `140a909bf600d79b5bd21637332ee48c7a4d5faa`, task11f6cd4c. Actual original587 intent →590 trim →592 Surface/pcurve packet and ONE edge →GPU display, accepted-only native Save/Open, finite centre/radius edits, quality2..15, orbit and Fit passed affected builds/one actual file-pixel run pre/post0 (14.6s/47.8s). Planner inspected actual committed circle PNG/source/packet lineage; fresh supported IABtab11 was shown. [Function procedure and limits](CAD-Manual-Profiles-and-Arcs#visible-original-circle-face-workspace594--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/594#issuecomment-6025013436). Broader validation deferred; software SwiftShader functional evidence, not commercial parity or physical performance.

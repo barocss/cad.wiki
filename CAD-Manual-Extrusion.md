@@ -4,7 +4,7 @@
 
 ## Availability
 
-Open `extrudeCurve`/source1 is integrated. Native capped rectangle #555 passed prechecks; final GPU host integration is pending. Use native #557 `5f23c77b` for the capped example.
+Open `extrudeCurve`/source1 and the capped rectangle constructor are available locally. Original circular construction595, packet596, native intent599 and editable viewer600 are prototype-integrated. Use the matching function procedure below; broader validation remains deferred.
 
 Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
 
@@ -45,7 +45,7 @@ After editing generated source, compile fresh geometry and rebuild/validate its 
 
 ## Original circular candidate shell595 — prototype integrated
 
-Status: **prototype integrated**. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. GPU integrated once as task `09bccc04b653a59d64a6dbb80c95881c6cadf2f2` and merge `663fb183848cf65b2d17879d779192efdcb4ddc6`. Exact affected CAD build/same actual native demo/focused host API import passed pre/post0 (17.9s/24.1s);49 served module bytes match the immutable native proposal and48 runtime modules load under existing CSP. [Integration receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482). The separate596 mesh and598 actual GPU gallery consumer are prototype-integrated; an editable-height document/UI remains under599/600.
+Status: **prototype integrated**. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. GPU integrated once as task `09bccc04b653a59d64a6dbb80c95881c6cadf2f2` and merge `663fb183848cf65b2d17879d779192efdcb4ddc6`. Exact affected CAD build/same actual native demo/focused host API import passed pre/post0 (17.9s/24.1s);49 served module bytes match the immutable native proposal and48 runtime modules load under existing CSP. [Integration receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482). The separate596 mesh and598 actual GPU gallery consumer are prototype-integrated; the editable-height document599 and actual editor600 are prototype-integrated below.
 
 ### Create and inspect
 
@@ -119,7 +119,7 @@ node examples/cad-nurbs/circle-prism-shell-preview-demo.mjs /tmp/barocss-circle-
 
 [598 integration receipt](https://github.com/barocss/barocss/issues/598#issuecomment-6025369061). Task `2b8c3721f018da3e7c53224174c31cb2bc08b1d6` → local develop `5e06e88fdf786bbdbe2e334918bb87db5066916e`; exact affected CAD/GPU build and one actual native→packet→compiler→WebGL upload→pixel run passed before/after integration (21.8s/27.3s). Planner inspected the actual merged-head oblique PNG. Fresh IAB13 shows the verified route; broader validation remains deferred.
 
-Procedure: open the existing local root, select **CAD · Original circle prism shell + edges**, or use `http://127.0.0.1:51208/#cad-native-circle-shell` while that approved local host runs. Drag the canvas to orbit. The original circle caps and ruled wall display with three CAD edge paths: bottom boundary, top boundary and one vertical parameter seam. The root retains canvas+Example. This slice has no centre/radius/height editing fields or native Save/Open UI; [600 editor](https://github.com/barocss/barocss/issues/600) is blocked until599 actual native intent handoff.
+Procedure: open the existing local root, select **CAD · Original circle prism shell + edges**, or use `http://127.0.0.1:51208/#cad-native-circle-shell` while that approved local host runs. Drag the canvas to orbit. The original circle caps and ruled wall display with three CAD edge paths: bottom boundary, top boundary and one vertical parameter seam. The root retains canvas+Example. This slice has no centre/radius/height editing fields or native Save/Open UI; the separate [600 editor](#original-circle-extrusion-editor600--prototype-integrated) supplies those implemented controls.
 
 Seed centre[2,-3]/radius4/height6 calls actual595/596 with explicitk8:194vertices/128triangles,3original face ranges,33/33/2path points. The same-wall opposite U4/U0 seam uses remain in provenance, but draw one path. Exact original millimetre arrays, original source/Curve/Surface/topology and matching accepted WebGL Float32 position/normal/index/edge buffers are recorded. Top centre has material pixels, supporting-square corner is background, actual wall SurfaceD1 sample is material; seam on/off changes observed pixels and restores the same frame. Camera/overlay do not alter accepted original native data. A real radius3/height8 API candidate refreshes complete native/packet/path data; this is API evidence, not authoring UI.
 
@@ -133,7 +133,7 @@ node examples/cad-preview/circle-prism-consumer-smoke.mjs
 
 ### Authored circle extrusion feature599 — prototype integrated
 
-Native `38a5201dfa7ce55563e24d5b8748f71f9506b514`, immutable596 parent. [Clean native handoff](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695). Planner inspected clean exactHEAD/ancestor base/four CAD-only paths, final CAD build and one actual native edit/file/separate-packet demo exit0. GPU integrated this native child once: task `bcaa26220042964c70d9d6861a712ef6bdbebb2b` → local develop `ad8100e70eb49c50ffd52eb4332819cbb345d5cf`. Exact affected build/same real native-file demo/focused host API import passed pre/post0 (14.6s/21.0s);51 served modules match immutable proposal and50 runtime modules load. [Integration receipt](https://github.com/barocss/barocss/issues/599#issuecomment-6025572858).600 editable UI remains active, with no final visible completion claim. Broader validation deferred.
+Native `38a5201dfa7ce55563e24d5b8748f71f9506b514`, immutable596 parent. [Clean native handoff](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695). Planner inspected clean exactHEAD/ancestor base/four CAD-only paths, final CAD build and one actual native edit/file/separate-packet demo exit0. GPU integrated this native child once: task `bcaa26220042964c70d9d6861a712ef6bdbebb2b` → local develop `ad8100e70eb49c50ffd52eb4332819cbb345d5cf`. Exact affected build/same real native-file demo/focused host API import passed pre/post0 (14.6s/21.0s);51 served modules match immutable proposal and50 runtime modules load. [Integration receipt](https://github.com/barocss/barocss/issues/599#issuecomment-6025572858).The separate600 original centre/radius/height editor is now prototype-integrated; procedure and actual limits are below. Broader validation deferred.
 
 After building the actual599 native checkout, save this Node ES-module example at its root:
 
@@ -169,4 +169,30 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-document-demo.mjs /tmp/barocss-circle-prism-document-prototype
 ```
 
-[600 actual centre/radius/height editor](https://github.com/barocss/barocss/issues/600) is ready/dispatched to GPU after this real dependency: integrate599 once, then original599→595/596→598 compiler/mesh/THREE-edge transfer and actual accepted native Save/Open GUI. [601 original circle feature graph/shared fractional heights](https://github.com/barocss/barocss/issues/601) is ready/dispatched to CAD from immutable599. Both are planned active implementation slices, not completed UI/general-feature/commercial capability.601 preserves old rectangle graph and separates original native validity from display limits.
+[600 actual centre/radius/height editor](#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated and retains original599→595/596→GPU compiler/mesh/THREE-edge transfer and actual accepted native Save/Open GUI. [601 original circle feature graph/shared fractional heights](https://github.com/barocss/barocss/issues/601) is ready/dispatched to CAD from immutable599. 600 is a completed bounded UI;601 is still an active planned graph implementation, not completed general-feature/commercial capability.601 preserves old rectangle graph and separates original native validity from display limits.
+
+### Original circle extrusion editor600 — prototype integrated
+
+[600 receipt](https://github.com/barocss/barocss/issues/600#issuecomment-6027052723). Task `a88ed2ece6b6833071fd1179546c800189b5514f` → local develop `8e9cf6f78cc95b4b357536ff97f1a67a87698dd2`, after599. Exact affected CAD/GPU builds plus one actual editor/native/packet/IR/accepted WebGL upload/download/read/Open/pixel flow passed pre20.2s/post14.1s exit0. Planner inspected the merged-head editor PNG. Fresh IAB14 displays verified600; older owner draft tabs stay intact. Prototype checkpoint only, broader validation deferred.
+
+#### Use the editor
+
+1. In the existing local root, choose **Circle prism · Create / Edit**, or open `http://127.0.0.1:51208/workspace.html#circle-prism` while the local host runs.
+2. Enter **Centre X**, **Centre Y**, **Radius** and **Height** in millimetres. Choose **Apply prism** to accept one complete original native candidate. **Discard draft** restores the accepted numbers. Native IDs remain stable through numeric edits.
+3. Drag the canvas to orbit. Change **Segments per quarter**2..15 for display-only sampling; default8. These actions preserve pending numeric fields and accepted native intent. **Fit view** reframes accepted geometry; Apply/Open preserve the camera. **Show three original edges** displays bottom/top Curve boundaries and one parameter seam, with original same-wall opposite UVuses.
+4. **Save** downloads actual599 accepted authored intent. Unapplied numbers, mesh/sampling/camera/report/draft are excluded. **Open** reads the real file with actual599 parser/evaluator and stages the native mesh display before adoption. New/Open/navigation protect pending edits through the existing Apply/Discard gate. **New circle prism** restores/fits the valid seed.
+5. A native/schema/file error or **Display rejected** leaves the prior accepted document, camera and frame available. Correct the draft or discard it. Native-valid but Float32-unrenderable files remain valid for native599 Save/Open, although this viewer refuses adoption; no recenter/clamp/heal is applied automatically.
+
+#### Actual supported flow and limits
+
+Seed[2,-3]/r4/h6 calls actual599→original595 caps/ruled wall→596 k8 packet→existing GPU compiler/renderer:194vertices/128triangles/3native faces/33,33,2paths. Radius3/height8 atomic edit has bounds[-1,-6,0]..[5,0,8] and all nine authored identities unchanged. Centre[30,1]+Fit and decimal[.2,.2]/r.1/h.3 native/display/Fit passed. Pendingheight9 survived quality8→2→8 and orbit while acceptedheight8 remained; actual downloaded accepted file then real uploaded Open restored authored numbers/IDs/native output without changing camera. Edges/off/on, height0/malformed file/stale whole binding refusal and native-valid[9000,9000]/r.001/h6 display rejection preserved prior accepted state. Original source/packet/IR/upload/frame/file lineage is retained in prototype-600-post.
+
+Radius/height finite fractional0.001..10000mm and actual original centre/pole bounds apply. This is one circle extrusion with stable authored intent; no formulas, feature lifecycle/graph, arbitrary sketch drawing or format migration. Wall normals remain faceted native interior-midpoint D1; native C0 knot derivatives are refused. Reference volume is reference-only, triangle boundary area approximate, observed chord deviation not certified. Native candidate flags remain not-certified/topologyCertified:false/solid:false. GL0/pageerrors[] on software SwiftShader; no physical-GPU performance measurement or commercial solid certificate.
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/circle-prism-workspace-smoke.mjs
+```
+
+Next [602 shared-height circle graph workspace](https://github.com/barocss/barocss/issues/602) has a bounded executable plan but remains BLOCKED by601's real native graph handoff.601 is active; multiple-feature edit/Save/Open UI is not implemented in600. Original typed radius driving and lifecycle remain separate follow-ups.
