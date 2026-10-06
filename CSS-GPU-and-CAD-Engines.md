@@ -626,3 +626,25 @@ four-file local design is reference-only, not an adopted result. Preserve that c
 reconcile useful visual pieces onto verified #512 develop instead of copying stale app/browser
 files. No engine/schema change, product push, new Work, deployment or publication is authorized.
 Planner recorded one scope notice to the existing GPU Work; #513 has not been dispatched or claimed.
+
+### Next validity research: bounded recognition before a general certificate
+
+Planner retained a candidate axis-aligned degree1/unit-weight rectangular face subset,
+with exact integer poles and normalized knots, as a possible small analytic regularity/
+injectivity proof. This is an inference for a restricted represented family; no new gate
+has passed and no implementation Issue is ready. #511 incidence and arbitrary surfaces
+remain geometrically uncertified. First reconcile its final API and independently test
+actual exports/negative controls before assignment.
+
+[OCCT Boolean Operations](https://occt3d.com/dev/doc/overview/html/specification__boolean_operations.html)
+distinguishes analyzer validity from self-interference freedom.
+[Check diagnostics](https://occt3d.com/dev/doc/refman/html/class_b_rep_algo_a_p_i___check.html)
+provide a separate independent reader check; installed SetData/Perform/IsValid/Result
+bindings were confirmed. These are consumer diagnostics, not the original runtime engine
+or a universal surface proof. No healing/fuzzy tolerance override is planned.
+
+A later box cannot silently flatten six surfaces plus12 curves into Model:18 objects
+would exceed the current16-object bound (six full face bundles would contain30).
+Shared-edge geometry references/ownership and actual adjacency/orientation need a bounded
+representation decision before shell/STEP readiness. Six separately accepted surfaces
+are not a closed solid. Keep this research separate from running #511/#512 and queued #513.
