@@ -791,3 +791,10 @@ an executable518 recommendation. CAD does not edit/integrate product code here.
 NEXT: accepted native D1/boundary queries517; bounded orthogonal incidence after518;
 exact six-face global closure/orientation and original solid validity; original bounded
 STEP/read-back only after validated solid. Packages remain private experimental.
+
+Update: [owner vertical correction passed](https://github.com/barocss/barocss/issues/516#issuecomment-6008110154)
+at `aae886eee978cd432a027e3bc835f83d5f5c84c3`, task768106f6. Exact pre/post0/29tests,
+actual corrected mouse/pixels/native invariance and existing selected export gates passed;
+retained log hashes verified. Loopback51208 serves corrected view. GPU now performs515
+serial registration/native+host integration; CAD518 is claimed/active.517 remains held
+for that current integration and final host reconciliation.
