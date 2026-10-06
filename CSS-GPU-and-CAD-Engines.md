@@ -667,3 +667,21 @@ is now ready (priority20). Existing GPU finishes the already-running #511 exact 
 registration/native+host integration gate before claiming it; preserve all newly
 verified typed controls. Stopped independent WIP remains reference-only.
 #511's native committed precheck is ready, but merged-head completion is still pending.
+
+### CAD continues with isolated executable feature research
+
+The owner clarified that CAD must continue feature research; the initial native geometry
+and one-face incidence slices do not complete #503. [#514](https://github.com/barocss/barocss/issues/514)
+is the assigned CAD research task: actual restricted rectangle/D1/boundary/IGES evidence,
+unsupported folded/weighted/general cases and a two-face common-edge/opposite-traversal
+feasibility experiment. A global shared-edge descriptor is a proposal, not a delivered
+sewn shell or serialized topology. Reconcile the16-object bound before a six-face box.
+
+The exact native #511 prechecked917f4bf6 is a read-only experiment input. Standalone scripts
+and artifacts remain private; CAD edits no product/preview/policy and preserves #511's
+integration-ready branch/claim. GPU completes current #511 integration/native+host gates
+and then #513. This independent research can progress during that role dependency.
+Planner will adopt one evidence-backed next product slice after its dependencies pass.
+Later stages remain restricted valid faces -> shared-edge topology -> validated closed
+shell/solid -> bounded original STEP with independent read-back. No generic geometry,
+manufacturing, publication or runtime-kernel guarantee follows from research completion.
