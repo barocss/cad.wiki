@@ -88,7 +88,7 @@ pnpm --filter @barocss/gpu build:library
 node examples/cad-preview/cutout-face-selection-smoke.mjs
 ```
 
-Exact integrated head `7ae8baec2b12cc13a5f3ccfcc12c8461714e975d`; private pre/post receipts and `prototype-584-post2/index.json`, actual top/inner-wall PNGs preserve original source/packet/face/range/Surface/camera/click/pixel lineage. Planner inspected the actual selected-top PNG. The supported interaction is the cutout workspace only; edge/vertex/marquee/touch/general feature selection and whole-CAD naming remain future work.
+[584 completion receipt](https://github.com/barocss/barocss/issues/584#issuecomment-6022146010), CLOSED/v3:done. Exact integrated head `7ae8baec2b12cc13a5f3ccfcc12c8461714e975d`; private pre/post receipts and `prototype-584-post2/index.json`, actual top/inner-wall PNGs preserve original source/packet/face/range/Surface/camera/click/pixel lineage. Planner inspected the actual selected-top PNG. The supported interaction is the cutout workspace only; edge/vertex/marquee/touch/general feature selection and whole-CAD naming remain future work.
 
 ## Native original ray query581 (prototype-integrated)
 
