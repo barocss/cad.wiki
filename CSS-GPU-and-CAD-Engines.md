@@ -965,3 +965,29 @@ project-roundtrip/captured-export/CSP gates before closure. LocalFaceBundles rem
 not-certified; new exact closed-boundary report solid:false/solidProductImplemented:false.
 CAD524 stays blocked until those final523 gates; prechecked shell is not a completed
 solid API/STEP or yet a genuine multi-face GPU box preview.
+
+### Original closed-boundary API integrated; distinct solid validity next
+
+[#523 final](https://github.com/barocss/barocss/issues/523#issuecomment-6009122086)
+is closed at6be6998d44ba749f1d7f818c45fb0a0b1755576d, native5e3d2082, hostc500d8b4,
+premerge3252212b. Exact combined pre/post0/106CAD/35host tests/42frames/27project-host
+exports and original4box/24face/912common/1824boundary/negative suite pass. Two retained
+logs and unchanged original shell source verified; exact /box-shell.js/current project/
+primitive/corrected orbit/CSP gates intact. Report remains solid:false and locally
+not-certified. No claim of public volume/solid/STEP from the shell operation.
+
+[#524](https://github.com/barocss/barocss/issues/524) is ready/dispatched once toCAD:
+original validateAxisBoxSolid with distinct exact restricted filled-box validity and
+integer volume/area/bounds, one owned snapshot -> actual shell validation -> same-copy
+calculation. No cached proof/repeated caller read/abs of invalid signed volume; old shell
+and localface reports stay unchanged. Exact source/types/private snapshot/module guard
+plan reconciled; fresh actual native/archive/reader/negative evidence and GPU-only current
+project/history host integration must precede closure. GPU525 history is claimed/active.
+
+Later original STEP scope must select an actual protocol/schema and close its entity/unit/
+orientation dependencies before writer readiness. Primary [MIM solid definition](https://www.steptools.com/stds/stp_aim/html/t_manifold_solid_brep.html)
+and [published geometry/topology resource](https://steptools.com/stds/smrl/data/resource_docs/geometric_and_topological_representation/sys/6_schema.htm)
+clarify outward closed-boundary requirements; module ARM versus MIM serialized layouts are
+distinct. These reference notes are planning only, not a FILE_SCHEMA selection or standards
+compliance result. Practical box UI/genuine six-face derived mesh transfer and local file/
+history compatibility also need their own bounded actual-native-output plan. No release.
