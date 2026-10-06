@@ -42,7 +42,7 @@ Each path has a unique ASCII `id` and XYZ `points` in original mm coordinates. T
 - Plain own JSON data and dense arrays only. A stale overlay or malformed candidate fails before adoption. The real same-ID/same-revision changed-packet run rejected it and retained prior document/frame.
 - Shared candidate depth uses filled mesh polygon offset 1/1 followed by one-pixel unlit line strips with LEQUAL depth. Lines use the same placement, camera and projection as the mesh. [Khronos WebGL specification](https://registry.khronos.org/webgl/specs/1.0/) describes line/depth state; implementation evidence comes from the actual run below.
 
-Source grammar, compiler IR, PreviewPacket, options and saved-file schemas are unchanged. Wide lines, dashed hidden edges, silhouettes, picking and selection highlighting are planned follow-ups. Resource-failure, numerical, compatibility and broader browser validation remain deferred.
+Source grammar, compiler IR, PreviewPacket, options and saved-file schemas are unchanged. Wide lines, dashed hidden edges, silhouettes and general picking remain planned. Bounded original cutout face picking/highlighting584 is now integrated; see the usage below. Resource-failure, numerical, compatibility and broader browser validation remain deferred.
 
 ## Reproduce the prototype run
 
@@ -70,6 +70,20 @@ These two native topology examples are read-only gallery consumers, not sketch/f
 
 [Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.
 
-## Cutout editor checkpoint582 and next screen selection584
+## Cutout editor582 and original face selection584
 
-[Cutout prism editor](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at553c61cefdf5892ae24dfcac50e74d0840a5c784: whole original outer/hole/height edits, real accepted-only download/Open, original24-edge view/orbit, camera/native/frame failure retention and cross-tool accepted-state preservation. Actual CAD/GPU build/focused editor-file/browser pre/post exit0 (12.3s/13.1s), current actual IAB shown. [Receipt](https://github.com/barocss/barocss/issues/582#issuecomment-6021660332). [Cutout function manual](CAD-Manual-Cutout-Parts) gives procedures, examples and file/input limits. Native581 ray is integratedaa8d9d2d with actual build/API/current-host import smoke; GPU584 screen selection/highlight is assigned separately and not implemented yet. CAD583 native sketch editing remains active. Broader validation deferred; software SwiftShader, private experimental.
+[Cutout prism editor](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at553c61cefdf5892ae24dfcac50e74d0840a5c784: whole original outer/hole/height edits, real accepted-only download/Open, original24-edge view/orbit, camera/native/frame failure retention and cross-tool accepted-state preservation. Actual CAD/GPU build/focused editor-file/browser pre/post exit0 (12.3s/13.1s), current actual IAB shown. [Receipt](https://github.com/barocss/barocss/issues/582#issuecomment-6021660332). [Cutout function manual](CAD-Manual-Cutout-Parts) gives procedures, examples and file/input limits. Native581 ray is integratedaa8d9d2d with actual build/API/current-host import smoke; GPU584 original-face selection/highlight is prototype-integrated at `7ae8baec2b12cc13a5f3ccfcc12c8461714e975d`, exact affected CAD/GPU build and actual pointer/pixel pre/post smoke exit0 (28.8s/36.9s). Choose Select face, click visible material, inspect the original face/Surface/native-mm point and blue highlight, then Clear selection or Orbit. Hole/outside clear and ambiguous rim is explicit. [Selection usage and limits](CAD-Manual-Cutout-Parts#select-an-original-face584). CAD583/585 native handoffs are queued for GPU integration; CAD586 feature lifecycle implementation is active. Broader validation deferred; software SwiftShader, private experimental.
+
+## Display-only face highlight584
+
+GPU exports `MeshFaceHighlight` and the mesh renderer accepts an optional fifth mount argument, optional fourth update argument and atomic `setFaceHighlight(highlightOrNull)`. `faceHighlight` returns owned accepted state. Highlight is display data; the host resolves actual original CAD face identity to its exact mesh face index range. GPU does not import a CAD query engine.
+
+```ts
+renderer.setFaceHighlight({
+  version:0, packet:renderer.packet, faceId:nativeHit.faceId,
+  indexRange:actualFaceRange.indexRange, color:[0.1,0.4,1],
+});
+renderer.setFaceHighlight(null);
+```
+
+This is an API usage pattern, not an additional executed snippet. Bind the complete accepted packet/revision/content exactly, use one nonempty whole-triangle index range within the actual index buffer, ASCII face ID1..128 and finite RGB0..1. Host must resolve its original face range; GPU validates display binding/range, not CAD semantics. Stale or invalid candidate rejects before replacing accepted resources/frame. Omitted update highlight is retained only for the same complete packet and clears for a new packet. Highlight reuses the accepted vertex/index/camera/depth pipeline with depth EQUAL and no depth write; original edges render afterward. Disposer/atomic resource ownership remains. Actual584 pointer/pixel receipt and scope are linked above; broader validation is deferred.
