@@ -4,7 +4,7 @@
 
 [599](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695) is prototype-integrated from native38a5201d atad8100e7: exact taskbcaa2622/merge affected build/native-file demo/host import pre14.6s/post21.0s exit0,51served/50runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/599#issuecomment-6025572858).[600 UI](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is now prototype-integrated with real numeric edit/accepted-only file/native-GPU display evidence. [Actual API, format, usage and limits](CAD-Manual-Extrusion#authored-circle-extrusion-feature599--prototype-integrated). One original circle and authored positive fractional height; atomic centre/radius/height edits, real native Save/Open and stable nine authored identities. Native-valid input may persist even when separately596 refuses Float32 display; native admission has no preview dependency.599 is a single-feature document, not a general dependency graph.
 
-[601](https://github.com/barocss/barocss/issues/601) is ready/dispatched for a distinct original circle sketch graph with1..8 fractional length literal/offset parameters driving1..4 original circle extrusion features, atomic parameter/sketch/suppression edits and authored Save/Open. It will reuse actual587/599 projected native outputs; original source0 Model container names stay scoped per result, shared height/profile references remain deliberate bindings, no synthetic cylinder. This is planned syntax/API until the clean implementation/smoke handoff; no completed UI/assembly/solid claim. Existing585/586/589 rectangle graph schemas stay strict. Broader validation remains deferred.
+[601 native graph](#original-circle-feature-graph601--native-implemented) now has actual clean native implementation/build/file evidence.602 original graph editor and603 native feature lifecycle are ready/dispatched after that dependency; both remain implementations in progress. Existing585/586/589 rectangle schemas stay strict and broader validation deferred.
 
 [Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
@@ -268,3 +268,58 @@ node examples/cad-preview/rectangle-feature-workspace-smoke.mjs
 ```
 
 Broader validation remains deferred. Actual task/merged receipts and native/source/range/packet/path/camera/file/pixel/PNG evidence are retained at `~/.barocss-ai/v3/prototype-588-pre` and `prototype-588-post`. The first details-panel opening timeout was corrected; initial receipts remain. Only a focused cutout-return navigation was exercised, not a whole workspace/gallery campaign. Private/local prototype; no release or commercial parity claim.
+
+## Original circle feature graph601 — native implemented
+
+Clean native `fa508153429ab96832ad3b622d744a2bb3eb7458`, immutable599 `38a5201dfa7ce55563e24d5b8748f71f9506b514`. [Native handoff](https://github.com/barocss/barocss/issues/601#issuecomment-6027094983). Planner checked clean exactHEAD/ancestor base/four CAD-only paths/matching final hashes; affected build and ONE real graph/native/file/separatepacket demo exit0. GPU received this child once before602. Final host integration and multiple-feature UI remain pending; broad validation deferred.
+
+### Create shared-height original features
+
+After building actual601 checkout, save this Node ES-module example at its root:
+
+```js
+import {evaluateSketchCircleFeatureGraph,updateSketchCircleFeatureGraph,
+  serializeSketchCircleFeatureGraph,parseSketchCircleFeatureGraph}
+  from './packages/barocss-cad/dist/index.js';
+const circle=(id,centerMM,r)=>({id,kind:'circle',centerId:id+'_centre',centerMM,
+  radius:{id:id+'_radius',valueMM:r},seamId:id+'_seam'});
+const doc={format:'barocss-sketch-circle-feature-graph',version:0,
+  id:'circles_document',lengthUnit:'mm',
+  sketch:{format:'barocss-xy-arc-sketch',version:0,id:'circles_sketch',
+    lengthUnit:'mm',workplane:'xy',profiles:[
+      circle('circle_A',[2,-3],4),circle('circle_B',[20,1],3)]},
+  parameters:[{id:'base_height',type:'length',definition:{kind:'literal',valueMM:6}},
+    {id:'raised_height',type:'length',definition:{kind:'offset',
+      parameterId:'base_height',offsetMM:.5}}],
+  features:[{id:'feature_A',kind:'xy-circle-extrude',profileId:'circle_A',
+      shellId:'shell_A',distanceParameterId:'base_height',suppressed:false},
+    {id:'feature_B',kind:'xy-circle-extrude',profileId:'circle_B',
+      shellId:'shell_B',distanceParameterId:'raised_height',suppressed:false}]};
+const seed=evaluateSketchCircleFeatureGraph(doc);
+const next=updateSketchCircleFeatureGraph(seed.document,{parameterEdits:[
+  {parameterId:'base_height',definition:{kind:'literal',valueMM:8}}]});
+console.log(next.features.map(f=>f.evaluation?.report.bindings.heightMM)); // [8,8.5]
+console.log(next.report.parameterOrder); // ['base_height','raised_height']
+const text=serializeSketchCircleFeatureGraph(next.document);
+const opened=evaluateSketchCircleFeatureGraph(parseSketchCircleFeatureGraph(text));
+console.log(opened.report.activeShellIds); // ['shell_A','shell_B']
+```
+
+Evaluate/update return owned `{document,sketchEvaluation,parameters,features,report}`. Full sketch is actual unmodified587 with0..8 circles/quarters. Used features must reference circles; valid unreferenced quarters remain. Parameters1..8 are typed length literal or parameter+offset, finite fractional authored/resolved±10000mm. Native dependency order selects first authored ready parameter; forward references supported, missing/type/self/cycle/nonfinite/overflow rejected even in unused/suppressed dependencies. Feature count1..4, positive resolved height0.001..10000mm. Radius/centre remain original literal sketch fields; no radius expression/dimension-binding authority in601.
+
+Each feature projects an explicit derived actual599 one-circle intent retaining graph/sketch/feature/profile/shell/height-parameter identities. Its actual original587 source/Curve bindings match the full sketch; native599→590trim/595 world Curves/Surfaces/topology/UV outputs remain authoritative. Active `feature.evaluation` is the full actual599 result; suppressed evaluation is null after complete native candidate/reference/ID admission, with original bindings retained. Binding kind is `derived-one-circle-projection`, not a second persisted radius/height document. Source0's fixed Model name profile remains scoped per original native result, not a global selectable identity. Shared original profile Curve and shared height parameter references are intentional aliases; distinct generated/other-role collisions refuse. No rename/heal or synthetic cylinder.
+
+### Edit and persist
+
+Update supports exact optional parameterEdits0..8 (existing definitions), sketchEdits0..8 (actual587 transaction) and featureEdits0..4 (existing suppression), at least one operation and unique targets. Entire final graph resolves/adopts as one native candidate. Referenced profile removal, invalid/quarter/missing reference, cyclic dependency or suppressed invalid native input refuses with previous intent/source/results reusable. This function does not create/delete/rebind parameters/features; planned603 supplies a separate lifecycle entry point.
+
+Save contains canonical exact graph/sketch/authored parameter definitions/features/order/−0/booleans only; no resolved cache/derived projection/source/geometry/report/mesh/quality/camera/history. Parse≤128KiB UTF-8 performs bounded decoded duplicate-key admission before JSON.parse then full native graph evaluation. Own snapshot/text8192values/depth10/array64/record12/string128; no getters/symbols/hidden/sparse/foreign/nonfinite.599/587/585 old formats remain strict and distinct, no migration.
+
+Actual A[2,-3]/r4 andB[20,1]/r3 with6/6.5 heights give reference96π/58.5π; base8 recomputes8/8.5. Atomic A[30,1]/r3/base2 givesAheight2/B2.5 and stable authored/native IDs. Suppress/restoreB, repeat original source profile for a fresh shell, original unreferenced quarter and decimal[.2,.2]/r.1/h.3 passed. Real saved/read/parsed file restores authored definitions/native geometry/bindings and unused−0. Separate596k8 yields194vertices/128triangles/3paths per active shell. Native-valid distant tiny circle graph Save/Open succeeds even when separate high-sampling596 refuses Float32 display; native graph imports no preview.24 bounded controls plus display-only refusal passed, getter0. WholeGraphCertified:false/not-certified/topologyCertified:false/solid:false, references only/separate shells/no union or assembly certificate.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/sketch-circle-feature-graph-demo.mjs /tmp/barocss-sketch-circle-feature-graph-prototype
+```
+
+[602 corresponding graph workspace](https://github.com/barocss/barocss/issues/602) is now ready/dispatched after the clean native dependency: GPU integrates601 once, then actual source/native/per-feature packet/compiler/accepted upload/editor/file/PNG. [603 circle feature lifecycle](https://github.com/barocss/barocss/issues/603) is ready/dispatched to CAD from immutable601; planned unique upsert/remove/reference repair retains old graph/file semantics. Both slices remain implementation work, not completed GUI/lifecycle/commercial capability.
