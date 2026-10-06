@@ -98,6 +98,53 @@ This separately named document0 is not source2, Model0 or application project1. 
 
 Existing examples: `examples/cad-nurbs/axis-rectangle-feature-document.json`, `axis-rectangle-feature-document-demo.mjs`.
 
-## Assigned native multi-feature child585
+## Native multi-feature graph585
 
-[585](https://github.com/barocss/barocss/issues/585) freezes a distinct native graph format: embedded actual583 XY sketch,1..8 typed length literal/offset parameters with stable topological dependency order,1..4 original555 rectangle extrusion features and separate body identities. Shared height edits and actual sketch numeric changes rebuild all active outputs in one candidate; suppression retains references, missing/cyclic/deleted/unsupported inputs reject before publication. Native file stores intent only. CAD owns this isolated native child froma6705795; final GPU integration waits583. This first551/534 foundation is assigned/dispatched, not an implemented generic feature graph, Boolean union, UI tree or assembly. Broader validation remains deferred.
+**Native implemented; integration queued; UI planned; broader validation deferred.** [Actual585 handoff](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is clean `8308374bb528becbef6916930ae96aa3c9d95597`, based on native583 `a6705795`. The final committed affected build and original API/file demo passed exit0. GPU serial integration remains pending after583; this API is not yet claimed on the current preview host.
+
+Use the585 native checkout for this bounded API. It retains an actual583 XY sketch,1..8 typed length parameters (literal or another parameter plus offset),1..4 original555 rectangle extrusion features and separate body IDs. Forward references resolve in stable dependency order. Shared heights rebuild all dependent bodies. No generic expressions, Boolean union, assembly, graph UI or whole-graph solid certificate is provided.
+
+### Run the actual example
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/sketch-rectangle-feature-graph-demo.mjs /tmp/barocss-feature-graph-prototype
+```
+
+The demo writes original authored intent, actual source0/source2/Models/IR/FaceBundles/shells, bindings and a real saved/reopened file. Starting rectangles A4x3/B2x5 and shared heights6/8 give volumes72/80 mm3. Base height8 gives96/100. One batch changes Awidth5/base9 to135/110. SuppressingA retains onlyB; real Save/Open and unsuppression restore bodyA/volume135 with the same IDs.19 concrete invalid-input receipts passed in the same short demo. A first demo dependency-report schema assumption failed; its receipt is retained and the final corrected demo passed. No new broad campaign was run.
+
+### Edit heights, suppression and files
+
+After generating the example above, use the native585 module:
+
+```js
+import {readFileSync,writeFileSync} from 'node:fs';
+import {parseSketchRectangleFeatureGraph,evaluateSketchRectangleFeatureGraph,
+  updateSketchRectangleFeatureGraph,serializeSketchRectangleFeatureGraph}
+  from './packages/barocss-cad/dist/index.js';
+const document = parseSketchRectangleFeatureGraph(
+  readFileSync('/tmp/barocss-feature-graph-prototype/original.intent.json','utf8'));
+const accepted = evaluateSketchRectangleFeatureGraph(document);
+const edited = updateSketchRectangleFeatureGraph(accepted.document,{
+  parameterEdits:[{parameterId:'baseHeight',definition:{kind:'literal',valueMM:8}}],
+  featureEdits:[{featureId:'feature_A',suppressed:true}],
+});
+writeFileSync('/tmp/my-rectangle-graph.json',
+  serializeSketchRectangleFeatureGraph(edited.document));
+const reopened = evaluateSketchRectangleFeatureGraph(parseSketchRectangleFeatureGraph(
+  readFileSync('/tmp/my-rectangle-graph.json','utf8')));
+console.log(reopened.report.activeBodyIds); // body_B only
+console.log(reopened.features[1].evaluation.solidReport.volumeMM3); // 100
+```
+
+This usage follows the implemented API and actual demo; the combined snippet is documentation, not an additional executed validation claim. `parameterEdits` replaces an existing length definition, `sketchEdits` uses actual583 upsert/remove operations, and `featureEdits` changes existing suppression only. Optional arrays must be nonempty. Build one complete candidate; if any profile/reference/parameter/native output fails, retain the prior accepted result. Do not copy partially rebuilt output into application state.
+
+### Bounds and identity
+
+Literal/offset/resolved lengths are finite integers within +/-10000mm. Extrusion height is1..10000mm and profiles must satisfy the actual555 integer rectangle family; native583 line/polyline/fractional sketches cannot become solids through this graph. All authored graph/sketch/profile/point/parameter/feature/body IDs are globally distinct ASCII1..64. The original source0 Curve matches each actual source2 extrusion input Curve; generated `_rect_*` parameter IDs remain local to each body Model. Suppressed features still admit their references and native geometry.
+
+Save/Open uses distinct `barocss-sketch-rectangle-feature-graph` version0/mm and executes the original candidate. Files contain authored intent only and preserve order/minus-zero. UTF-8<=128KiB, own/parser budgets8192 values/keys,depth10,arrays64,records12,strings128; duplicate decoded JSON keys reject before JSON.parse. Missing/self/cyclic parameters, invalid height, deleted/unsupported profiles, global/native derived-ID collisions and repeated edits reject with context. No migration of557/583/Box/polygon/cutout files.
+
+### Next assigned child586
+
+[586 feature creation/removal/rebinding](https://github.com/barocss/barocss/issues/586) is ready/dispatched from native585. Its separate additive API keeps existing body identity, admits new features and whole-candidate reference repair, and retains graph0 bounds1..4 features. It is planned, not implemented. Workplane547 and feature-tree551 UI remain separate future consumers.

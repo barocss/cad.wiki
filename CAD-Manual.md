@@ -1,5 +1,10 @@
 # CAD feature manual
 
+## Latest native feature checkpoint
+
+[585 original sketch/rectangle feature graph](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is native implemented at `8308374bb528becbef6916930ae96aa3c9d95597`: actual shared-height dependencies, atomic sketch/parameter/suppression edits, original583/555 geometry and real intent Save/Open passed affected build/API-file smoke. GPU received this child once after current584 and pending583; final host integration is pending. CAD now owns ready/dispatched [586 atomic feature creation/removal/rebinding](https://github.com/barocss/barocss/issues/586) from this immutable native parent. GPU584 original-face screen selection/highlight remains active. [Usage, examples and actual limits](CAD-Manual-Feature-Documents#native-multi-feature-graph585). These are bounded native prototypes; UI/commercial parity and broader validation remain unclaimed.
+
+
 ## Visible original topology checkpoint578
 
 [Original L shell + edges](http://127.0.0.1:51208/#cad-native-l-shell) and [planar face with hole + edges](http://127.0.0.1:51208/#cad-native-hole-face) are prototype-integrated at local `08a43e2692f766a72015f08648ec23df0b3dd522`, task `4049ac03e03ef31aa3280871aa63b42885bfdfda`. Actual CAD/GPU build plus focused mounted-gallery run passed at task/merged head (8.7s/9.3s). [Completion receipt](https://github.com/barocss/barocss/issues/578#issuecomment-6020266789).
