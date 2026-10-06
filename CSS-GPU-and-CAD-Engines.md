@@ -900,3 +900,28 @@ reconciliation: buildAxisBoxShell/validateAxisBoxShell, exact6face/8vertex/12edg
 27global IDs and fixed outward table with closed:true/solid:false report. No product
 volume/solid certificate here; original restricted solid validity/volume then bounded
 STEP remain later scoped stages. 522 practical project implementation remains active.
+
+### Exact box research complete; original shell implementation next
+
+[#520 final](https://github.com/barocss/barocss/issues/520#issuecomment-6008751020)
+is closed research-only. Fivecommands0,223audit-stage/233final hashes checked; pinned519
+archive/tree unchanged. Fourboxes/24actualfaces/912common/1824boundaryqueries plus12native/
+13reader negatives pass. Original integer/half-space/outward geometry and independent
+native/reader flux give volumes1/30/216/6 and areas6/62/228/22. Reader pointmax3.5527e-15mm,
+scaledD1/flux-volumeerror0; oldlimits unchanged. No sewing/productsolid implemented.
+Current snapshot1796values/depth10 fits oldbudgets. Fixed519 API directly accepts3of12edges;
+separate box coefficient mapping retains immutable outward face loops and Model16.
+
+[#523](https://github.com/barocss/barocss/issues/523) is ready/dispatched once toCAD:
+original buildAxisBoxShell/validateAxisBoxShell with fixed6face/8vertex/12edge/24use/
+27explicitIDs, exact plain owned data/qualified references/outward geometry and report
+closed:true/solid:false/solidProductImplemented:false.519 exact final product gates are
+satisfied. Fresh actual native/archive/reader controls and GPU-only current host integration
+must precede product closure. GPU522 practical Save/Open remains active and disjoint.
+
+[#524](https://github.com/barocss/barocss/issues/524) is BLOCKED523: separate original
+restricted filled axis-box validity/volume/area/bounds report, using one owned snapshot
+validated and calculated consistently. Existing shell and local face statuses remain
+unchanged; generic incidence/reader IsValid/positive volume cannot certify arbitrary solids.
+Bounded original STEP and practical box preview are later explicit scopes after actual
+valid native product capability; no blanket writer/kernel or public release commitment.
