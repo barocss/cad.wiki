@@ -169,7 +169,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-document-demo.mjs /tmp/barocss-circle-prism-document-prototype
 ```
 
-[600 actual centre/radius/height editor](#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated and retains original599→595/596→GPU compiler/mesh/THREE-edge transfer and actual accepted native Save/Open GUI. [601 original circle feature graph/shared fractional heights](https://github.com/barocss/barocss/issues/601) is ready/dispatched to CAD from immutable599. 600 is a completed bounded UI;601 is still an active planned graph implementation, not completed general-feature/commercial capability.601 preserves old rectangle graph and separates original native validity from display limits.
+[600 actual centre/radius/height editor](#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated and retains original599→595/596→GPU compiler/mesh/THREE-edge transfer and actual accepted native Save/Open GUI. [601 original circle feature graph/shared fractional heights](https://github.com/barocss/barocss/issues/601) is ready/dispatched to CAD from immutable599. 600 is a completed bounded UI;601 is native implemented with real build/file evidence in the [graph manual](CAD-Manual-Feature-Documents#original-circle-feature-graph601--native-implemented). The corresponding602 GUI and603 lifecycle remain active implementation, not completed general-feature/commercial capability.601 preserves old rectangle graph and separates original native validity from display limits.
 
 ### Original circle extrusion editor600 — prototype integrated
 
@@ -195,4 +195,4 @@ pnpm --filter @barocss/gpu build:library
 node examples/cad-preview/circle-prism-workspace-smoke.mjs
 ```
 
-Next [602 shared-height circle graph workspace](https://github.com/barocss/barocss/issues/602) has a bounded executable plan but remains BLOCKED by601's real native graph handoff.601 is active; multiple-feature edit/Save/Open UI is not implemented in600. Original typed radius driving and lifecycle remain separate follow-ups.
+Next [602 shared-height circle graph workspace](https://github.com/barocss/barocss/issues/602) is ready/dispatched after601's real clean native graph/file handoff; GPU first integrates601 once. Multiple-feature edit/Save/Open UI is not implemented in600. Original typed radius driving and lifecycle remain separate follow-ups.
