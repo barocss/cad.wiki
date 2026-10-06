@@ -32,7 +32,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-preview-demo.mjs /tmp/barocss-filled-region-prototype
 ```
 
-[Native handoff](https://github.com/barocss/barocss/issues/562#issuecomment-6017096803). GPU raster/integration is queued, not yet proved by this native run. Broader validation remains deferred.
+[Native handoff](https://github.com/barocss/barocss/issues/562#issuecomment-6017096803). Local prototype integration is complete at `58cc3743e30034bcc3b13ca552df08370682c8fb`; affected build and short actual native/browser import runs passed. [Integration receipt](https://github.com/barocss/barocss/issues/562#issuecomment-6018075227). Visible gallery raster remains #565, not proved by this native/import run. Broader validation remains deferred.
 
 ## Capped prism prototype #563 runs natively
 
@@ -45,7 +45,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-prism-demo.mjs /tmp/barocss-polygon-prism-prototype
 ```
 
-[Native handoff](https://github.com/barocss/barocss/issues/563#issuecomment-6017447056). `closedMesh:true` describes geometric closure of a display mesh with duplicated hard-normal vertices; `topologyCertified:false` and `solid:false` remain explicit. This is not a generic trimmed B-Rep cap, kernel solid, STEP or whole-solid IGES claim. Actual GPU raster and serial integration are queued in [#565](https://github.com/barocss/barocss/issues/565); native output files alone do not prove visible interoperability. Broader validation is deferred.
+[Native handoff](https://github.com/barocss/barocss/issues/563#issuecomment-6017447056). `closedMesh:true` describes geometric closure of a display mesh with duplicated hard-normal vertices; `topologyCertified:false` and `solid:false` remain explicit. This is not a generic trimmed B-Rep cap, kernel solid, STEP or whole-solid IGES claim. Local prototype integration is complete at `16adcde15ada1d658ead52240228634f33455457`; affected build and short actual native/browser import runs passed. [Integration receipt](https://github.com/barocss/barocss/issues/563#issuecomment-6018322581). Actual visible GPU raster remains in [#565](https://github.com/barocss/barocss/issues/565); native output files alone do not prove visible interoperability. Broader validation is deferred.
 
 ## Editable own prism intent document #564 runs natively
 
@@ -71,8 +71,29 @@ node examples/cad-nurbs/xy-polygon-prism-document-demo.mjs /tmp/barocss-polygon-
 
 [Native handoff](https://github.com/barocss/barocss/issues/564#issuecomment-6017817527): actual build/demo passed. L height6 volume42/area110; height8 volume56/area142; replacement4x3 at height8 volume96/area136; saved/reopened then height10 volume120. Stable IDs and packet bounds update, old L remains intact, and bowtie/zero-height/mismatched references/duplicate JSON reject. GPU integration/editor and broader validation remain pending.
 
-## Next original topology and visible authoring increments
+## Original planar trim face #566 runs natively
 
-[#566](https://github.com/barocss/barocss/issues/566) is assigned to CAD for an original Surface-backed polygon planar face with actual segment Curves, directed trim-loop/pcurve incidence and exact integer point classification. It is planned/dispatched, not yet available; existing four-natural-boundary FaceBundle remains unchanged. [#565](https://github.com/barocss/barocss/issues/565) is active for real filled-L and capped-prism Example choices and original packet/PNG lineage. Native #564 enables a later actual editor increment under #551. Existing Box workspace and CAD edge renderer remain integrated; an already-open older tab needs to load the current screen code to adopt the edge UI.
+Native `c323d51b7d959b738d7561cef9c65e7716c854ab` implements actual Surface-backed planar polygon faces, original segment Curves and directed trim-loop/pcurve incidence. Use the original #561 Curve with 3..12 vertices at Z0:
+
+```ts
+const { bundle, report } = buildXYPolygonPlanarFace(profile, { faceId: 'l_face' });
+const incidence = validateXYPolygonPlanarFaceBundle(bundle);
+const query = classifyXYPolygonPlanarFacePoint(bundle, [2, 2, 0]);
+```
+
+The point query accepts integer XY within +/-10000 mm at Z0 and reports inside, outside or boundary, actual face/Surface identity, affine UV and original segment/range hits. It uses original trim geometry rather than display triangles. Authored CW data remain intact while directed uses give the +Z face orientation. Each face owns its bounding-plane Surface, original profile and actual boundary Curves; the existing four-natural-boundary FaceBundle family is unchanged.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-planar-face-demo.mjs /tmp/barocss-planar-trim-face-prototype
+```
+
+[Actual native handoff](https://github.com/barocss/barocss/issues/566#issuecomment-6018250838): affected build and real demo passed. L has 8 native objects and 6 edges/uses; triangle has 5 objects and 3 edges. L [2,2,0] is outside its notch; [1,1,0] is boundary with two original segment hits. CW preservation, scaled-L inside classification, corrupt pcurve and endpoint rejection were demonstrated. Good caller data remain usable after rejection.
+
+Status is native implemented, with serial GPU integration queued. `incidenceValid:true`, `geometricValidity:'not-certified'`, `topologyCertified:false` and `solid:false` distinguish bounded original trim incidence from a generic kernel solid. General curved trims, Boolean operations, manufacturing tolerances and trimmed interchange are not covered. Broader validation remains deferred.
+
+## Next topology and visible authoring increments
+
+[#567](https://github.com/barocss/barocss/issues/567) is assigned to CAD for actual placed/reversed trim caps, lateral NURBS faces and qualified shared-edge polygon prism shell incidence. It is planned/dispatched, not available yet; complete shell incidence will not imply a generic solid certificate. [#565](https://github.com/barocss/barocss/issues/565) remains the visible GPU checkpoint for triangle/L regions and prisms plus the existing GPU-source Sphere. #564 native intent supports a later actual editor increment under #551. Existing Box workspace and CAD edge renderer remain integrated; an older open tab needs current screen code to adopt the new controls.
 
 These bounded prototypes support the [commercial CAD roadmap](Commercial-CAD-Product-Vision). General feature graphs, B-Rep/intersections/trims/Boolean, freeform surfaces and assemblies remain tracked; integer preview families are not the final product ceiling.
