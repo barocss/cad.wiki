@@ -6,6 +6,10 @@
 
 Users should design, dimension, modify, assemble, validate, save/reopen and exchange useful parts and freeform shapes in one coherent interactive tool. Original @barocss/cad native geometry/features and @barocss/gpu rendering form the foundation. CSS-shaped source and structured native data remain documented authoring interfaces; routine users operate modelling tools without having to hand-write CSS. Actual native geometry is authoritative and screen triangles are derived views.
 
+## Functional backlog and own modelling language
+
+Owner2026-10-06 chose a feature-first delivery policy: [15capability groups/129required items](CAD-Feature-Backlog) and linked bounded feature Issues define the queue. Research is attached to a concrete blocker of an agreed feature. [Own native model specification](CAD-Native-Model-Spec) is authoritative; external file schemas are adapters. Next native implementation is [compiler543](https://github.com/barocss/barocss/issues/543), AST/semanticIR/original lowering, then typed parameters/expressions545. Current527 and525 finish their authorized scope.
+
 ## Delivery sequence
 
 | Stage | Product capability | Readiness gate |

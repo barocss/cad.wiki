@@ -1,0 +1,273 @@
+# CAD functional backlog and delivery order
+
+## Owner decision (2026-10-06)
+
+Plan required features up front, then implement and close bounded feature Issues in dependency/priority order. Research is attached only to a concrete unknown blocking an agreed feature. Standard parser/compiler/UI tasks proceed directly from known contracts and tests; a new unrelated specification experiment is not the default next task. Current #525 modelling history and #527 bounded STEP prototype finish their authorized scopes. After that, original compiler #543 priority5 is the next CAD task.
+
+The final target is BOTH commercial-class parametric part design and NURBS/freeform design, with parts first. [Goal503](https://github.com/barocss/barocss/issues/503) and [product vision](Commercial-CAD-Product-Vision) define the full target. [Own native modelling specification](CAD-Native-Model-Spec) is authoritative for model versus source/document/export boundaries.
+
+This inventory contains 15 capability groups and 129 required feature items. Epic trackers are not executable blanket assignments. Linked feature cards are the units that can be narrowed, verified and closed. A checklist remains open for unimplemented broader capability even when a bounded foundation exists.
+
+## Execution order
+
+1. Finish current #525 and pending native #524 exact gates; preserve active #527 prototype input/evidence.
+2. Complete original source AST/symbol-type-unit analysis/own IR/lowering #543, with compatible old languages and data.
+3. Add typed named parameters/expressions #545; execute actual box native-to-GPU transfer #526 and practical Box authoring #546 when their gates pass.
+4. Implement planar profile tools #547/#548, driving dimensions #549 and first bounded geometric constraints #550.
+5. Implement editable feature/dependency tree #551, then the agreed extrusion/revolve/Boolean/detail features from their capability trackers.
+6. Expand NURBS/freeform authoring, assemblies and engineering output; interchange/reliability remain continuous scoped work.
+
+Within each existing lane: one claim, highest-priority eligible feature, exact pre/post gates, closed result then next ready feature. No repeated owner prompt or extra permanent Work. Every ready task includes actual supported data/API/units/identity, invalid behaviour and nonempty reproduce commands. Missing concrete dependencies stay blocked.
+
+## Nearest feature cards
+
+| Feature | Issue | Status / dependency |
+|---|---|---|
+| compiler | [#543](https://github.com/barocss/barocss/issues/543) | READY next CAD after active527 |
+| native-spec | [#544](https://github.com/barocss/barocss/issues/544) | Planner documentation (current baseline) |
+| parameters | [#545](https://github.com/barocss/barocss/issues/545) | PLANNED; #543 |
+| box-tool | [#546](https://github.com/barocss/barocss/issues/546) | PLANNED; #526 |
+| sketch-lines | [#547](https://github.com/barocss/barocss/issues/547) | PLANNED; #546 |
+| sketch-arcs | [#548](https://github.com/barocss/barocss/issues/548) | PLANNED; #547 |
+| dimensions | [#549](https://github.com/barocss/barocss/issues/549) | PLANNED; #545, #547, #548 |
+| linear-constraints | [#550](https://github.com/barocss/barocss/issues/550) | PLANNED; #549 |
+| feature-tree | [#551](https://github.com/barocss/barocss/issues/551) | PLANNED; #543, #545, #549 |
+
+Current linked implementation foundations: #500 nativeNURBS/IGES,#505 extrusion,#507D1,#509boundaries,#513workspace,#516orbit,#521creation,#522localprojects,#523shell. #524restrictedsolid and #525history still carry their own final native/current-host gates. #527 research does not itself complete product STEP export.
+
+## Full required feature inventory
+
+### CAN — Canonical native modelling specification
+
+[Epic#528](https://github.com/barocss/barocss/issues/528) · Owner:Planner; native children CAD, host/document children GPU · Product priority:P0
+
+- [ ] **CAN-01** Current original geometry/construction/topology contract and exporter boundary — [#544](https://github.com/barocss/barocss/issues/544)
+- [ ] **CAN-02** Versioned product document with bodies, features and stable IDs
+- [ ] **CAN-03** Explicit units, coordinate frames and transform semantics
+- [ ] **CAN-04** Owned native geometry/topology references and persistent identity
+- [ ] **CAN-05** Feature/constraint/parameter records separate from derived caches
+- [ ] **CAN-06** Schema validation, migration and backward compatibility
+- [ ] **CAN-07** Exporter capability/loss/diagnostic and source-ID mapping contract
+- [ ] **CAN-08** Canonical saved source versus computed geometry versus preview distinction — [#544](https://github.com/barocss/barocss/issues/544)
+
+Related bounded foundations/current tasks: #500, #505, #523, #524. These do not imply full completion of the group.
+
+### UI — Workspace, view and selection
+
+[Epic#529](https://github.com/barocss/barocss/issues/529) · Owner:GPU · Product priority:P1
+
+- [ ] **UI-01** Viewport-first workspace and accepted versus staged state
+- [ ] **UI-02** Orbit, pan, zoom and explicit frame selection
+- [ ] **UI-03** Screen picking and body/face/edge/vertex selection
+- [ ] **UI-04** Multi-selection and selection filters
+- [ ] **UI-05** Object/part/feature tree and properties
+- [ ] **UI-06** Workplane/grid/axes and snapping feedback
+- [ ] **UI-07** Direct manipulation handles and precise numerical input
+- [ ] **UI-08** Keyboard shortcuts, contextual tools and readable errors
+
+Related bounded foundations/current tasks: #510, #513, #516, #526. These do not imply full completion of the group.
+
+### DOC — Documents and modelling history
+
+[Epic#530](https://github.com/barocss/barocss/issues/530) · Owner:GPU · Product priority:P1
+
+- [ ] **DOC-01** New/open/save and accepted local project round trip
+- [ ] **DOC-02** Atomic modelling Undo/Redo with primitive editability
+- [ ] **DOC-03** Multiple bodies and named objects with stable references
+- [ ] **DOC-04** Whole-box and later multi-part document encoding — [#546](https://github.com/barocss/barocss/issues/546)
+- [ ] **DOC-05** Autosave, crash recovery and explicit unsaved changes
+- [ ] **DOC-06** Copy/duplicate/delete and dependent-feature diagnostics
+- [ ] **DOC-07** Document version migration and imported-data provenance
+- [ ] **DOC-08** Reusable templates and repeatable example/gallery files
+
+Related bounded foundations/current tasks: #521, #522, #525. These do not imply full completion of the group.
+
+### SK — Planar sketch and profile tools
+
+[Epic#531](https://github.com/barocss/barocss/issues/531) · Owner:GPU UI; CAD native geometry · Product priority:P1
+
+- [ ] **SK-01** XY workplane sketch document and native curve identity — [#547](https://github.com/barocss/barocss/issues/547)
+- [ ] **SK-02** Line, polyline and rectangle profile tools — [#547](https://github.com/barocss/barocss/issues/547)
+- [ ] **SK-03** Circle and arc profile tools — [#548](https://github.com/barocss/barocss/issues/548)
+- [ ] **SK-04** Bezier/NURBS sketch curve tool
+- [ ] **SK-05** Endpoint/midpoint/centre/grid snapping — [#547](https://github.com/barocss/barocss/issues/547)
+- [ ] **SK-06** Trim/extend/split and closed-profile detection
+- [ ] **SK-07** Construction geometry and sketch layers
+- [ ] **SK-08** Profile selection, edit/commit and part-feature handoff — [#547](https://github.com/barocss/barocss/issues/547)
+
+### CON — Sketch dimensions and geometric constraints
+
+[Epic#532](https://github.com/barocss/barocss/issues/532) · Owner:CAD solver; GPU UI · Product priority:P2
+
+- [ ] **CON-01** Driving linear dimensions — [#549](https://github.com/barocss/barocss/issues/549)
+- [ ] **CON-02** Radius/diameter and angular dimensions — [#549](https://github.com/barocss/barocss/issues/549)
+- [ ] **CON-03** Coincident, horizontal, vertical and fixed constraints — [#550](https://github.com/barocss/barocss/issues/550)
+- [ ] **CON-04** Parallel/perpendicular and equal-length constraints
+- [ ] **CON-05** Tangent, concentric and symmetry constraints
+- [ ] **CON-06** Under/over/fully constrained diagnostics — [#550](https://github.com/barocss/barocss/issues/550)
+- [ ] **CON-07** Bounded solve, degeneracy and contradiction detection — [#550](https://github.com/barocss/barocss/issues/550)
+- [ ] **CON-08** Interactive drag with accepted-state rollback — [#550](https://github.com/barocss/barocss/issues/550)
+- [ ] **CON-09** Constraint selection/edit/delete and source provenance
+- [ ] **CON-10** Solver tolerances, residuals and deterministic regression corpus
+
+### PAR — Parameters and editable feature graph
+
+[Epic#533](https://github.com/barocss/barocss/issues/533) · Owner:CAD graph; GPU UI/document · Product priority:P2
+
+- [ ] **PAR-01** Named parameter table and dimensional units — [#545](https://github.com/barocss/barocss/issues/545)
+- [ ] **PAR-02** Bounded original expression parser with no eval — [#545](https://github.com/barocss/barocss/issues/545)
+- [ ] **PAR-03** Dependency/cycle detection and deterministic recomputation — [#545](https://github.com/barocss/barocss/issues/545)
+- [ ] **PAR-04** Editable feature tree and construction provenance — [#551](https://github.com/barocss/barocss/issues/551)
+- [ ] **PAR-05** Suppression, reorder and dependent-feature handling — [#551](https://github.com/barocss/barocss/issues/551)
+- [ ] **PAR-06** Stable topology references after parameter changes — [#551](https://github.com/barocss/barocss/issues/551)
+- [ ] **PAR-07** Configuration/parameter sets and selective rebuild
+- [ ] **PAR-08** Atomic failed-feature recovery with Undo/project compatibility — [#551](https://github.com/barocss/barocss/issues/551)
+
+Related bounded foundations/current tasks: #505, #508, #512. These do not imply full completion of the group.
+
+### PART — Core parametric part features
+
+[Epic#534](https://github.com/barocss/barocss/issues/534) · Owner:CAD; GPU tools · Product priority:P2
+
+- [ ] **PART-01** Practical closed-box create/update and native preview — [#546](https://github.com/barocss/barocss/issues/546)
+- [ ] **PART-02** Solid profile extrusion with explicit cap/validity subset
+- [ ] **PART-03** Revolve feature
+- [ ] **PART-04** Sweep feature
+- [ ] **PART-05** Loft feature
+- [ ] **PART-06** Additive/subtractive profile operations
+- [ ] **PART-07** Linear/circular feature patterns
+- [ ] **PART-08** Mirror and transformed feature copies
+- [ ] **PART-09** Reusable primitive/feature presets
+- [ ] **PART-10** Multi-body feature results with identity and rebuild
+
+Related bounded foundations/current tasks: #524, #526. These do not imply full completion of the group.
+
+### BREP — Intersections, trims and solid Boolean operations
+
+[Epic#535](https://github.com/barocss/barocss/issues/535) · Owner:CAD · Product priority:P3
+
+- [ ] **BREP-01** General native edge/face/loop/shell/body representation
+- [ ] **BREP-02** Curve-curve and curve-surface intersections
+- [ ] **BREP-03** Surface-surface intersection and trim curves
+- [ ] **BREP-04** Trimmed-face/pcurve ownership and orientation
+- [ ] **BREP-05** Solid union/subtraction/intersection
+- [ ] **BREP-06** Topology sewing/join with explicit policy
+- [ ] **BREP-07** Manifold, self-intersection and degeneracy validation
+- [ ] **BREP-08** Persistent edge/face naming and geometric matching
+- [ ] **BREP-09** Tolerance policy and hard failure/unsupported diagnostics
+
+Related bounded foundations/current tasks: #509, #511, #515, #519, #523, #524. These do not imply full completion of the group.
+
+### DETAIL — Detailed solid modelling operations
+
+[Epic#536](https://github.com/barocss/barocss/issues/536) · Owner:CAD; GPU tools · Product priority:P3
+
+- [ ] **DETAIL-01** Fillet on supported edges
+- [ ] **DETAIL-02** Chamfer
+- [ ] **DETAIL-03** Holes and bounded countersink/counterbore features
+- [ ] **DETAIL-04** Shell/thickness/offset
+- [ ] **DETAIL-05** Draft on supported faces
+- [ ] **DETAIL-06** Face move/offset and direct-edit semantics
+- [ ] **DETAIL-07** Split body and section-derived features
+- [ ] **DETAIL-08** Feature failure limits and editable dimension history
+
+### SURF — NURBS curve and surface authoring
+
+[Epic#537](https://github.com/barocss/barocss/issues/537) · Owner:CAD; GPU tools · Product priority:P3
+
+- [ ] **SURF-01** Control-point and rational-weight editing
+- [ ] **SURF-02** Knot insertion/removal and degree operations
+- [ ] **SURF-03** Curve interpolation/fit with explicit error controls
+- [ ] **SURF-04** Ruled/lofted/swept/revolved surfaces
+- [ ] **SURF-05** Surface control net editing and local selection
+- [ ] **SURF-06** G0/G1/G2 continuity and derivative inspection
+- [ ] **SURF-07** Trim/join/extend/fill supported surface boundaries
+- [ ] **SURF-08** Iso-curves, curvature and surface-analysis displays
+- [ ] **SURF-09** Freeform surface to supported closed body
+- [ ] **SURF-10** Native accuracy/continuity/singularity and exchange regression
+
+Related bounded foundations/current tasks: #500, #502, #507, #509, #517. These do not imply full completion of the group.
+
+### ASM — Parts, instances and assemblies
+
+[Epic#538](https://github.com/barocss/barocss/issues/538) · Owner:CAD identity/solver; GPU host · Product priority:P4
+
+- [ ] **ASM-01** Part instances and shared versus copied geometry
+- [ ] **ASM-02** Transform and coordinate-frame hierarchy
+- [ ] **ASM-03** Assembly document save/reopen and external part references
+- [ ] **ASM-04** Bounded align/coincident/concentric mates
+- [ ] **ASM-05** Mate degrees-of-freedom and contradiction diagnostics
+- [ ] **ASM-06** Multi-part selection/edit and dependency refresh
+- [ ] **ASM-07** Exploded/section views and visibility controls
+- [ ] **ASM-08** Assembly scale/performance and identity regression
+
+### XCHG — Interchange and format adapters
+
+[Epic#539](https://github.com/barocss/barocss/issues/539) · Owner:CAD exporters/importers; GPU file UI · Product priority:P1 then P4
+
+- [ ] **XCHG-01** Select export target independently of native modelling spec
+- [ ] **XCHG-02** Original bounded solid STEP export
+- [ ] **XCHG-03** Supported STEP geometry/topology import
+- [ ] **XCHG-04** Retained NURBS curve/surface IGES export
+- [ ] **XCHG-05** Supported IGES import
+- [ ] **XCHG-06** Mesh export such as STL with approximation reporting
+- [ ] **XCHG-07** Planar drawing/profile export such as DXF/SVG
+- [ ] **XCHG-08** Per-format capability, loss, unit and entity-ID reports
+- [ ] **XCHG-09** Round-trip, corrupt-file and schema/reader regression
+
+Related bounded foundations/current tasks: #500, #527. These do not imply full completion of the group.
+
+### ENG — Measurement, properties and engineering drawings
+
+[Epic#540](https://github.com/barocss/barocss/issues/540) · Owner:CAD measures; GPU host · Product priority:P4
+
+- [ ] **ENG-01** Native distance/angle/radius measurements
+- [ ] **ENG-02** Area, volume, bounds and centre-of-mass properties
+- [ ] **ENG-03** Material density and mass/inertia with unit semantics
+- [ ] **ENG-04** Section planes and native section curves
+- [ ] **ENG-05** Orthographic and isometric drawing views
+- [ ] **ENG-06** Dimensions, annotations and drawing sheets
+- [ ] **ENG-07** Supported PDF/SVG/drawing export
+- [ ] **ENG-08** Measurement accuracy and source-geometry identity checks
+
+Related bounded foundations/current tasks: #517, #524. These do not imply full completion of the group.
+
+### QA — Product reliability and measured performance
+
+[Epic#541](https://github.com/barocss/barocss/issues/541) · Owner:Both lanes, disjoint tasks · Product priority:Continuous
+
+- [ ] **QA-01** Explicit supported/unsupported capability matrix
+- [ ] **QA-02** Native math/solver/topology regression and negative controls
+- [ ] **QA-03** Real user-task UI/project/export regression corpus
+- [ ] **QA-04** Accepted-state failure recovery and resource lifetime
+- [ ] **QA-05** File migration and long-session recovery
+- [ ] **QA-06** Adaptive preview/LOD with honest approximation bounds
+- [ ] **QA-07** Large-part/assembly timing and memory comparisons
+- [ ] **QA-08** Desktop/mobile/keyboard usability and accessible labels
+- [ ] **QA-09** Packed consumers, docs and separately authorized release gates
+
+Related bounded foundations/current tasks: #500, #504, #513, #521, #522, #525. These do not imply full completion of the group.
+
+### COMP — Compiler front end, semantic model IR and lowering
+
+[Epic#542](https://github.com/barocss/barocss/issues/542) · Owner:CAD; GPU host/integration · Product priority:P0
+
+- [ ] **COMP-01** Reusable lexical/parser AST with source ranges — [#543](https://github.com/barocss/barocss/issues/543)
+- [ ] **COMP-02** Explicit semantic symbol, kind and unit checking — [#543](https://github.com/barocss/barocss/issues/543)
+- [ ] **COMP-03** Versioned own model IR and original native lowering — [#543](https://github.com/barocss/barocss/issues/543)
+- [ ] **COMP-04** Compatible legacy source-v0/v1 front ends — [#543](https://github.com/barocss/barocss/issues/543)
+- [ ] **COMP-05** Typed parameters and bounded expression language — [#545](https://github.com/barocss/barocss/issues/545)
+- [ ] **COMP-06** Feature-node registry and dependency diagnostics
+- [ ] **COMP-07** Structured diagnostic/source-map/compiler tooling
+- [ ] **COMP-08** Document/module version and deterministic compile caching policy
+
+Related bounded foundations/current tasks: #500, #505. These do not imply full completion of the group.
+
+## Planning and acceptance rules
+
+- Keep an agreed feature list stable; reorder with explicit dependency/user priority evidence and preserve existing work.
+- Prepare design details inside the selected feature Issue. Use a research-only child only when a named solver/geometry/protocol/compatibility uncertainty blocks that feature, with a bounded output and exit condition.
+- Implement original model semantics first; exporters/importers map actual supported own data and report capability/loss/identity/units. No target schema determines the native authoring model.
+- Distinguish research, native implementation, actual interactive workflow and separately authorized release. Check features from exact validated evidence, not a list of proposed names.
+- Close each bounded child when its actual acceptance/postchecks pass. Update the epic checklist; do not leave completed implementation Issues open or close a whole epic from a small prototype.
+- Planner owns backlog/native-document policy. CAD owns native/compiler/solver/kernel and GPU owns host/viewport/shared/serial integration. Exact native+current UI/file/export gates and private/release/model/download boundaries remain intact.
