@@ -1,5 +1,7 @@
 # Independent GPU compiler and render IR
 
+Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
+
 ## Owner decision and current implementation
 
 Owner2026-10-06 asked GPU to own grammar, parser, compiler and transformers beyond CAD support. Execute GPU confirmed actual scene.ts/parseScene, compiler.ts/compileScene and mesh-packet.ts/prepareMesh on develop56f851df. The current `@scene` language supports bounded spheres/boxes and styles; its original GLSL backend and independent indexed-mesh backend are already implemented. AST/explicit semantic analysis/common render IR are the next bounded architecture feature.

@@ -1,0 +1,38 @@
+# GPU feature manual
+
+Last checked: 2026-10-06. [Other engine manual](CAD-Manual) · [Shared transfer](CAD-GPU-Manual-Transfer)
+
+## Start here
+
+Use [the current gallery](http://127.0.0.1:51208/) for examples and [the CAD workspace](http://127.0.0.1:51208/workspace.html) for existing authoring tools on the running local host. Both packages are private experimental; do not use a public npm install command for them. API snippets run from a local checkout containing the stated implementation.
+
+Build the local package before saving a Node snippet at the repository root:
+
+```sh
+pnpm --filter @barocss/gpu build:library
+```
+
+Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packed/installed consumer uses the public package specifier `@barocss/gpu`. Browser samples use the host-served module URL and a dedicated canvas.
+
+## Feature pages
+
+| Task | Manual | Availability |
+|---|---|---|
+| Scene language and styles | [Scene language and styles](GPU-Manual-Scene-Language) | Integrated |
+| Compiler and diagnostics | [Compiler and diagnostics](GPU-Manual-Compiler-and-Diagnostics) | Integrated |
+| Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
+| Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
+| Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |
+| Real CAD packet transfer | [Real CAD packet transfer](CAD-GPU-Manual-Transfer) | Integrated supported consumers |
+
+## Version and verification checkpoint
+
+Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #557 `5f23c77b`, including #553/#554/#555. Those native children await GPU serial current-host integration. #558 sketch constraints is active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+
+## Manual update rule
+
+Every feature page uses Availability → Purpose/procedure → Example/expected result → Input/errors → Limits → Evidence. Mark planned, active implementation, native verified and integrated separately. Native prechecks do not establish application availability. A closed Issue alone is insufficient without exact final gates.
+
+On each native handoff, Planner updates the bounded API/manual example and evidence. On exact integration completion, Planner updates availability/current-host steps and remaining limits. A changed schema/API/failure rule requires a matching manual change. Examples must be checked against the stated committed package; browser claims cite actual browser/readback gates. Keep English Wiki content, source syntax in code fences/inline code, original units/IDs/version boundaries and private/release status. Do not document planned syntax as accepted.
+
+Related direction: [Native model specification](CAD-Native-Model-Spec) · [Feature backlog](CAD-Feature-Backlog) · [Compiler architecture](GPU-Compiler-Pipeline) · [Goal #503](https://github.com/barocss/barocss/issues/503).

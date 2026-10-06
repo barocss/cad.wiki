@@ -1,5 +1,7 @@
 # BaroCSS native modelling specification and export boundary
 
+Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
+
 ## Architecture decision
 
 The original BaroCSS modelling specification is the source of truth. External file formats are adapters. Selecting STEP/AP214, IGES or a later supported format must not select or redefine the native modelling language, geometry or feature identity.

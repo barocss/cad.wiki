@@ -1,0 +1,66 @@
+# Surface boundaries, face incidence, adjacency and restricted solids
+
+[Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
+
+## Availability
+
+Boundary/face/adjacency/axis-box shell and separate restricted solid validators are integrated. Their validity scopes differ.
+
+Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
+
+## Purpose and procedure
+
+Extract oriented boundary curves, build explicit face incidence, then use only the supported adjacency/shell family. Compute a solid report separately after actual shell validation.
+
+```js
+import { extractSurfaceBoundary, buildParametricFace, validateFaceBundle }
+  from './packages/barocss-cad/dist/index.js';
+const surface = {
+  kind: 'surface', id: 'patch', degreeU: 1, degreeV: 1,
+  knotsU: [0,0,1,1], knotsV: [0,0,1,1],
+  controlPoints: [[[0,0,0],[0,5,0]],[[10,0,0],[10,5,0]]],
+  weights: [[1,1],[1,1]],
+};
+const edge = extractSurfaceBoundary(surface,{boundary:'v-min',id:'bottom'});
+const face = buildParametricFace(surface,{
+  faceId:'face',loopId:'loop',
+  vertexIds:['v0','v1','v2','v3'],edgeIds:['e0','e1','e2','e3'],
+  curveIds:['c0','c1','c2','c3'],
+});
+console.log(edge.controlPoints,validateFaceBundle(face));
+```
+
+Expected bottom line poles `[0,0,0]` and `[10,0,0]`; report incidenceValid true, geometricValidity `not-certified`, solid false.
+
+| Function | Supported result | Main condition |
+|---|---|---|
+| `extractSurfaceBoundary` | Exact oriented native Curve | Open-clamped endpoint boundary |
+| `buildParametricFace` / `validateFaceBundle` | Fixed four-edge incidence and original pcurves | C1+ interiors; distinct corners and valid exact mappings |
+| `buildRectangleAdjacency` / `validateRectangleAdjacency` | One shared edge, open two-face pair | Exact supported coplanar axis rectangles |
+| `buildOrthogonalRectangleAdjacency` / corresponding validator | One shared orthogonal edge | Exact perpendicular rectangle family |
+| `buildAxisBoxShell` / `validateAxisBoxShell` | Six-face closed boundary | Canonical outward integer axis box |
+| `validateAxisBoxSolid` | Separate filled-box validity, volume, area and bounds | Same validated restricted box snapshot |
+
+## Input rules and errors
+
+Boundary order is v-min, u-max, v-max, u-min. The latter two reverse curve poles/weights and reflect original knots. Face IDs are explicit; surface, face, loop, four vertex IDs, four edge IDs and four curve IDs are distinct. Topology references must reach the actual geometry; wrong order, boundary mapping, missing/duplicate references and foreign data fail.
+
+The shell requires six complete outward canonical faces in x-min/x-max/y-min/y-max/z-min/z-max order. Integer origin/sides and bounded corners define its restricted family. Each of12 global edges has two opposite qualified uses. Counts or a positive calculated volume alone do not establish validity.
+
+## Limits and report meaning
+
+A FaceBundle report checks incidence and selected mappings; it does not certify arbitrary folded surfaces. A shell report is closed true and solid false. `validateAxisBoxSolid` recognizes only the exact supported box and returns solid true plus `volumeMM3`, `areaMM2`, `boundsMM`. Existing face/shell reports are not promoted by that result.
+
+Use the existing end-to-end example from a built checkout:
+
+```sh
+node examples/cad-nurbs/box-solid-demo.mjs examples/cad-nurbs/axis-box.css examples/cad-nurbs/box-shell-input.json /tmp/barocss-box-manual
+```
+
+It writes six per-face IGES files and separate shell/solid reports. Those files do not serialize a global shared-edge solid. General trimming, sewing, rotated bodies and Boolean operations remain separate features.
+
+## Evidence and related work
+
+[#509 boundaries](https://github.com/barocss/barocss/issues/509) · [#511 faces](https://github.com/barocss/barocss/issues/511) · [#515 coplanar](https://github.com/barocss/barocss/issues/515) · [#519 orthogonal](https://github.com/barocss/barocss/issues/519) · [#523 shell](https://github.com/barocss/barocss/issues/523) · [#524 solid](https://github.com/barocss/barocss/issues/524).
+
+Existing examples: `boundary-demo.mjs`, `face-demo.mjs`, `adjacency-demo.mjs`, `orthogonal-demo.mjs`, `box-shell-demo.mjs`, `box-solid-demo.mjs` in `examples/cad-nurbs`.

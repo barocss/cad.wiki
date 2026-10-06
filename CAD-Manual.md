@@ -1,0 +1,43 @@
+# CAD feature manual
+
+Last checked: 2026-10-06. [Other engine manual](GPU-Manual) · [Shared transfer](CAD-GPU-Manual-Transfer)
+
+## Start here
+
+Use [the current gallery](http://127.0.0.1:51208/) for examples and [the CAD workspace](http://127.0.0.1:51208/workspace.html) for existing authoring tools on the running local host. Both packages are private experimental; do not use a public npm install command for them. API snippets run from a local checkout containing the stated implementation.
+
+Build the local package before saving a Node snippet at the repository root:
+
+```sh
+pnpm --filter @barocss/cad build:library
+```
+
+Local examples import `./packages/barocss-cad/dist/index.js`. A separately packed/installed consumer uses the public package specifier `@barocss/cad`. Browser samples use the host-served module URL and a dedicated canvas.
+
+## Feature pages
+
+| Task | Manual | Availability |
+|---|---|---|
+| Source and parameters | [Source and parameters](CAD-Manual-Source-and-Parameters) | Integrated |
+| Curves/surfaces and D1 | [Curves/surfaces and D1](CAD-Manual-Curves-and-Surfaces) | Integrated |
+| XY profiles and arcs | [XY profiles and arcs](CAD-Manual-Profiles-and-Arcs) | Native verified; host integration pending |
+| Open/capped extrusion | [Open/capped extrusion](CAD-Manual-Extrusion) | Open integrated; capped native verified |
+| Topology and restricted solids | [Topology and restricted solids](CAD-Manual-Topology-and-Solids) | Integrated bounded families |
+| Preview and workspace | [Preview and workspace](CAD-Manual-Preview-and-Workspace) | Integrated |
+| Projects and Undo/Redo | [Projects and Undo/Redo](CAD-Manual-Projects-and-History) | Integrated source0/1 project1 |
+| Feature documents and edits | [Feature documents and edits](CAD-Manual-Feature-Documents) | Native verified; host integration pending |
+| IGES and STEP | [IGES and STEP](CAD-Manual-IGES-and-STEP) | IGES integrated; STEP blocked |
+| Sketch constraints | [Sketch constraints](CAD-Manual-Sketch-Constraints) | Active implementation #558 |
+| CAD→GPU transfer | [CAD→GPU transfer](CAD-GPU-Manual-Transfer) | Integrated supported consumers |
+
+## Version and verification checkpoint
+
+Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #557 `5f23c77b`, including #553/#554/#555. Those native children await GPU serial current-host integration. #558 sketch constraints is active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+
+## Manual update rule
+
+Every feature page uses Availability → Purpose/procedure → Example/expected result → Input/errors → Limits → Evidence. Mark planned, active implementation, native verified and integrated separately. Native prechecks do not establish application availability. A closed Issue alone is insufficient without exact final gates.
+
+On each native handoff, Planner updates the bounded API/manual example and evidence. On exact integration completion, Planner updates availability/current-host steps and remaining limits. A changed schema/API/failure rule requires a matching manual change. Examples must be checked against the stated committed package; browser claims cite actual browser/readback gates. Keep English Wiki content, source syntax in code fences/inline code, original units/IDs/version boundaries and private/release status. Do not document planned syntax as accepted.
+
+Related direction: [Native model specification](CAD-Native-Model-Spec) · [Feature backlog](CAD-Feature-Backlog) · [Compiler architecture](GPU-Compiler-Pipeline) · [Goal #503](https://github.com/barocss/barocss/issues/503).

@@ -1,0 +1,59 @@
+# CAD preview, inspection and local workspace
+
+[Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
+
+## Availability
+
+Integrated real CAD→GPU preview and default gallery. Closed-box authoring #546 and interactive sketch tools #547/#548 remain planned.
+
+Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
+
+## Open the tool
+
+The existing local preview is `http://127.0.0.1:51208/`. The root displays only the canvas and Example selector. Choose a sphere, box or CAD example; left-button drag changes the camera. Reload after a verified local preview update.
+
+Open `http://127.0.0.1:51208/workspace.html` for current CAD authoring/inspection tools. A new local instance can be started from a built checkout:
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/server.mjs
+```
+
+Use the URL printed by that process. This does not change the existing preview process.
+
+## Edit and inspect
+
+1. Choose a fixture and its explicit source version.
+2. Edit source, then Apply source. Typing alone stages data.
+3. Inspect an object to see IDs, degrees, original domains, poles, weights and control-point bounds.
+4. Use Show surface to display an accepted supported Surface. Inspection does not itself change the displayed object.
+5. Change grid counts for preview detail; scale/translation/color for placement/display; camera for the view.
+6. Use Create Sheet or Quarter-cylinder wall for current mm dimension tools. Apply or discard pending source before Create/Update.
+
+Create tool dimensions are1..300 mm and may be decimal. These two tools produce open surfaces along +Z. The existing native-box gallery fixture does not establish a Box creation tool.
+
+## Native tessellation API
+
+```js
+import { tessellateSurface } from './packages/barocss-cad/dist/index.js';
+const surface = {
+  kind: 'surface', id: 'patch', degreeU: 1, degreeV: 1,
+  knotsU: [0,0,1,1], knotsV: [0,0,1,1],
+  controlPoints: [[[0,0,0],[0,5,0]],[[10,0,0],[10,5,0]]],
+  weights: [[1,1],[1,1]],
+};
+const {packet,report} = tessellateSurface(surface,{countU:3,countV:3,revision:1});
+console.log(packet.positions.length/3,packet.indices.length/3);
+console.log(report.certified,report.maxSampledDeviationMM);
+```
+
+Expected nine vertices/eight triangles; `certified:false` and zero sampled deviation for this plane. Counts are2..64 per direction and product≤4096. Packet positions stay native mm and original UV. Preview normals average incident triangle normals. Bounds are sampled position bounds, separate from control-point bounds.
+
+## Errors and limits
+
+Compiler, tessellation, invalid display/camera, context or GPU transaction failure retains the last accepted document when the context remains usable. Context loss cannot preserve a usable framebuffer; a fresh mount is required. Folded/collapsed triangles and cancelling normals reject. `maxSampledDeviationMM` checks five probes per cell and is not a global certified tolerance. See [transfer](CAD-GPU-Manual-Transfer) for units/axes/winding and resource ownership.
+
+## Evidence and related work
+
+[#504 actual transfer](https://github.com/barocss/barocss/issues/504) · [#510 inspection](https://github.com/barocss/barocss/issues/510) · [#521 practical tools](https://github.com/barocss/barocss/issues/521) · [#526 native box view](https://github.com/barocss/barocss/issues/526) · [#556 drag](https://github.com/barocss/barocss/issues/556). Reference: `examples/cad-preview/README.md`, `src/preview.ts`.

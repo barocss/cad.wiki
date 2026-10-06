@@ -1,5 +1,7 @@
 # CAD functional backlog and delivery order
 
+Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
+
 ## Owner decision (2026-10-06)
 
 Plan required features up front, then implement and close bounded feature Issues in dependency/priority order. Research is attached only to a concrete unknown blocking an agreed feature. Standard parser/compiler/UI tasks proceed directly from known contracts and tests; a new unrelated specification experiment is not the default next task. Current #525 modelling history and #524 native solid gates are complete. #527 bounded STEP prototype recorded three strict proof blockers and is OPEN blocked. Original compiler #543 priority5 and actual box transfer #526 are now claimed.
