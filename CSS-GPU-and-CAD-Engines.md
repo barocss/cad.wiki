@@ -11,6 +11,10 @@ acceptance. The chronological status sections below retain historical evidence; 
 references are superseded by the live tracker. Current GPU525/CAD527 claims and release boundaries
 continue; no blanket feature implementation or commercial parity is claimed.
 
+## Current feature-first delivery policy (2026-10-06)
+
+Use [CAD functional backlog](CAD-Feature-Backlog) for the prelisted required capabilities and child order. [Own modelling specification](CAD-Native-Model-Spec) separates authoring/native data from target adapters. Preserve current525/527; next CAD implementation543 builds a proper AST/name-type-unit/resolvedIR/native-lowering pipeline. Typed parameters/expressions545 follow. New research is limited to a concrete blocking unknown attached to an agreed feature, with a bounded exit; no default recurring specification experiment. The chronological engine research below remains history.
+
 ## Owner decision and status (2026-10-06)
 
 The owner requested two independent packages: `@barocss/gpu` and `@barocss/cad`.
