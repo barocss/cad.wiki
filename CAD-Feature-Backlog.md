@@ -25,7 +25,7 @@ Within each existing lane: one claim, highest-priority eligible feature, exact p
 |---|---|---|
 | compiler | [#543](https://github.com/barocss/barocss/issues/543) | RUNNING CAD native compiler |
 | native-spec | [#544](https://github.com/barocss/barocss/issues/544) | DONE documented current native baseline and adapter boundary |
-| parameters | [#545](https://github.com/barocss/barocss/issues/545) | PLANNED; #543 |
+| parameters | [#545](https://github.com/barocss/barocss/issues/545) | READY isolated native implementation at verified930a143; final integration gated543 |
 | box-tool | [#546](https://github.com/barocss/barocss/issues/546) | PLANNED; #526 |
 | sketch-lines | [#547](https://github.com/barocss/barocss/issues/547) | PLANNED; #546 |
 | sketch-arcs | [#548](https://github.com/barocss/barocss/issues/548) | PLANNED; #547 |
@@ -281,3 +281,8 @@ Related bounded foundations/current tasks: #500, #505. These do not imply full c
 ## Next native parameter card reconciliation
 
 545 now has a frozen executable source2 grammar/type/unit/dependency/IR2/limits/failure/verification plan based on actual revised543 source-ast/semantic-model/model-compiler code. It remains BLOCKED until543 exact native/current-host postchecks. CAD is idle with verified930a143 native handoff; GPU is completing526 postcheck and then543 host migration. No duplicate claim or research-only wakeup is needed.
+
+
+## Parallel native implementation sequencing correction
+
+[Planner545 readiness](https://github.com/barocss/barocss/issues/545#issuecomment-6010774865) splits the native development dependency from final integration. Verified clean543930a143 supplies actual API/full/archive/native evidence, and36 checked545 preparation files supply the fixed quantity/IR/budget/oracle plan.545 is now ready/assigned once for a separate native-only branch at that SHA under existing owner disjoint parallel authorization. Earlier no-product-edit-before543closure was Planner-only ordering, now superseded. GPU preserves526 then revised543 host migration/serial integration.545 cannot integrate or close until543 final exact gates plus fresh545-only delta/full/native/current-host tests pass. No owner denial/final validation criterion is bypassed; explicit owner answer to wait overrides this plan.

@@ -109,3 +109,6 @@ Read-only baseline evidence: `packages/barocss-cad/src/types.ts`, `compiler.ts`,
 ## Prepared next parameter feature545
 
 [545 frozen source-v2 parameter contract](https://github.com/barocss/barocss/issues/545) is prepared BLOCKED by543 exact final integration. It specifies length/scalar @parameter declarations, original bounded arithmetic with $references,mm/cm/m normalization,explicit dimensional rules,original dependency/cycle analysis and schema2 resolved IR parameters/bindings. Current source0/1 emit schema1; native Model stays0. CAD parameters are authoritative own data, not export schema or GPU render IR. Current project version1 remains source0/1 and rejects2 until a separate document migration child. No parameter GUI or implemented source2 capability is claimed from the plan.
+
+
+545 isolated development is now assigned from verified native930a143 while GPU finishes its serial host gates; see [sequencing correction](https://github.com/barocss/barocss/issues/545#issuecomment-6010774865). Source2 is still unimplemented/unintegrated until its own evidence passes. Earlier blanket wait-before-code statements above are superseded only for isolated development; final integration/closure gates remain.
