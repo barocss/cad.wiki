@@ -1177,3 +1177,9 @@ Owner requested edges alongside shaded CAD geometry. [#560](https://github.com/b
 ## Native filled region handoff and next polygon prism
 
 #562 native `c49691f876db89a9c5de439e1ebb2b7886573e7c` completed affected build and actual demo, with original triangle/L-region packet data and one crossed-input rejection. It is queued once to the active GPU560 Work; no actual GPU raster or broad-validation result is claimed. CAD now implements ready563 capped concave polygon-prism preview at that immutable parent, using actual cap triangles and outward side quads, existing PreviewPacket0 and truthful source/metric provenance. The next real demo is Larea7 atheight6 ->volume42/area110. This follows the owner implementation-first build/run policy; keep moving and defer full/unit/reader/parity campaigns. Box546 remains the current visible prototype; edge560 is active.
+
+## Prototype checkpoint: native edges and next editable prism (2026-10-06)
+
+[#560](https://github.com/barocss/barocss/issues/560) is locally integrated at `ce436765107d8784e39ceaf81b84e67826217a28`: working Box has twelve unique actual native edges, display toggle/orbit, measured rear occlusion and stale complete-packet rejection. Affected builds and short real browser runs passed; broader validation is deferred. [Edge manual](GPU-Manual-CAD-Edges) contains usage and actual limits.
+
+Native [#563](https://github.com/barocss/barocss/issues/563) has a working concave capped prism at `32cc78832d6559ed4948085a801c47068a8bb68e`, pending GPU integration. One next claim per lane: CAD [#564](https://github.com/barocss/barocss/issues/564) own editable prism intent/Save/Open; GPU [#565](https://github.com/barocss/barocss/issues/565) actual region/prism gallery rendering and serial ancestor integration. Their ownership is disjoint. General commercial feature graph/topology/Boolean/surface/assembly scope remains in #503 and the feature backlog.
