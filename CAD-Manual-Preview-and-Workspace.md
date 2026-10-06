@@ -88,3 +88,7 @@ Native577 actual through-hole shell mesh completed at `120ed833e8a87e050c31501de
 ## Actual cutout parts and next workspace
 
 [Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.
+
+## Cutout editor checkpoint582 and next screen selection584
+
+[Cutout prism editor](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at553c61cefdf5892ae24dfcac50e74d0840a5c784: whole original outer/hole/height edits, real accepted-only download/Open, original24-edge view/orbit, camera/native/frame failure retention and cross-tool accepted-state preservation. Actual CAD/GPU build/focused editor-file/browser pre/post exit0 (12.3s/13.1s), current actual IAB shown. [Receipt](https://github.com/barocss/barocss/issues/582#issuecomment-6021660332). [Cutout function manual](CAD-Manual-Cutout-Parts) gives procedures, examples and file/input limits. Native581 ray is integratedaa8d9d2d with actual build/API/current-host import smoke; GPU584 screen selection/highlight is assigned separately and not implemented yet. CAD583 native sketch editing remains active. Broader validation deferred; software SwiftShader, private experimental.

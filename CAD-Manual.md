@@ -96,3 +96,7 @@ Current visible prototype: [Box workspace](http://127.0.0.1:51208/workspace.html
 ### Native cutout intent integration checkpoint579
 
 Native579 edit/Save/Open is prototype-integrated at `5baa58a044d465f93da67e21e689023f4e6120de`, exact affected build/native API-file/current-host import pre/post exit0 (10.5s/6.8s). [Receipt](https://github.com/barocss/barocss/issues/579#issuecomment-6021470911). [Cutout parts manual](CAD-Manual-Cutout-Parts) records actual API limits and active581 acceptance reconciliation; workspace582 remains implementation in progress. Broader validation is deferred.
+
+## Cutout editor checkpoint582 and next screen selection584
+
+[Cutout prism editor](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at553c61cefdf5892ae24dfcac50e74d0840a5c784: whole original outer/hole/height edits, real accepted-only download/Open, original24-edge view/orbit, camera/native/frame failure retention and cross-tool accepted-state preservation. Actual CAD/GPU build/focused editor-file/browser pre/post exit0 (12.3s/13.1s), current actual IAB shown. [Receipt](https://github.com/barocss/barocss/issues/582#issuecomment-6021660332). [Cutout function manual](CAD-Manual-Cutout-Parts) gives procedures, examples and file/input limits. Native581 ray is integratedaa8d9d2d with actual build/API/current-host import smoke; GPU584 screen selection/highlight is assigned separately and not implemented yet. CAD583 native sketch editing remains active. Broader validation deferred; software SwiftShader, private experimental.
