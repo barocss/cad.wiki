@@ -1,5 +1,7 @@
 # CSS-syntax GPU and CAD engines
 
+Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
+
 ## Current final product direction — commercial CAD (2026-10-06)
 
 Owner selected BOTH parametric part design and NURBS curve/surface design, with part design first.
