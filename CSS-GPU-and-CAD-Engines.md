@@ -37,8 +37,8 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; NOW [#510](https://github.com/barocss/barocss/issues/510) native object inspector/explicit surface selection; typed parameters next |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; NOW [#509](https://github.com/barocss/barocss/issues/509) oriented native parameter boundaries; topology/solids remain gated |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; NOW [#512](https://github.com/barocss/barocss/issues/512) bounded typed vector/weight controls with explicit canonical source |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; NOW [#511](https://github.com/barocss/barocss/issues/511) bounded face incidence, geometric validity explicitly uncertified; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -392,7 +392,7 @@ canonical version0 geometry; legacy `parseModel` remains strict v0. Operation/so
 actual extracted consumer and independently read constructed IGES are required. It adds no caps,
 B-Rep, closed-solid or STEP claim. Both Works acknowledged active execution.
 
-Current disjoint owners: GPU #510 (`examples/cad-preview/**` only), CAD #509 (CAD package and `examples/cad-nurbs/**`).
+Current disjoint owners: GPU #512 (`examples/cad-preview/**` only), CAD #511 (CAD package and `examples/cad-nurbs/**`).
 GPU alone serially integrates both; no private-package publication or Release0.12.2 change.
 Useful NEXT candidates stay gated: source parameters from actual consumer editing gaps, host
 camera/selection from observed preview needs, trim/topology after bounded construction evidence,
@@ -562,3 +562,45 @@ actual #510 editing needs; native boundary/first-partial vs preview inspection a
 a supported oriented edge/face validity subset after independently verified boundaries; one
 bounded closed-solid/STEP example only after genuine face/shell topology and validity gates.
 No candidate is a blanket implementation assignment or manufacturing claim.
+
+### Native boundaries and object selection complete; next bounded authoring/incidence lanes
+
+[#510 result](https://github.com/barocss/barocss/issues/510#issuecomment-6005877940) passed
+at `9896e283`: 20 host tests, 28 actual frames, six object-selection states and13 captured
+IGES exports. Selection ignores pending editor values, preserves accepted source/native/feature
+identity/camera/grid, and exports the displayed native surface. Curve inspection changes no
+geometry/pixels/export/revision. Initial committed precheck failed on serialized span prototypes;
+every serialized field is compared after correction, with unchanged geometry/hashes/tolerances
+and fresh exact pre/post verification.
+
+[#509 result](https://github.com/barocss/barocss/issues/509#issuecomment-6006943792) passed
+at `5f51b5fef49ddf850c9d15b17e655eae0b1008b7`, preserving task37d37ed2 and combined static
+registration05ef9a3f. Native72 tests,28 actual entity126 boundary curves/587 independent queries,
+123 unchanged artifacts and exact current host20 tests/28 frames/13 selected exports passed.
+Boundary curves remain geometry, not a topological wire or valid solid. The explicit boundary
+route and request controls were reconciled with the inspector; no wildcard serving or task rewrite.
+
+[#511 CAD](https://github.com/barocss/barocss/issues/511) and
+[#512 GPU](https://github.com/barocss/barocss/issues/512) are reconciled, ready and dispatched
+once to existing owners. CAD adds a fixed one-face/four-edge/four-vertex incidence descriptor
+with original-domain pcurves and actual graph-to-export comparisons. Incidence-valid ALWAYS
+remains distinct from geometricValidity:not-certified; no arbitrary trim/sewing/shell/STEP.
+GPU exposes accepted-feature vector/weight numeric controls through visible canonical existing
+source-v1, with exact semantic decimal roundtrip, shared-input provenance, pending-editor
+protection and actual typed-action pixels/download/reader evidence. Writes stay disjoint.
+
+Planner researched independent face checks using
+[OCCT Analyzer](https://occt3d.com/dev/doc/refman/html/class_b_rep_check___analyzer.html) and
+[surface properties](https://occt3d.com/dev/doc/refman/html/class_b_rep_g_prop.html). On the
+already exported cylinder/oblique plane, installed OCP8 reports a valid open face with one wire,
+four edges/four distinct vertices and expected area. This is reader feasibility on existing
+geometry, not proof of new native incidence or topology serialization. OCP8 lacks the older
+IndexedMap alias; bounded unique counts work with Explorer/IsSame. A separate actual built
+compiler probe replays accepted cylinder/asymmetric records as canonical v1 with identical
+native geometry/operation semantics; it does not prove the future general numeric formatter.
+Both new tasks must supply their own complete implementation/negative/exact-head evidence.
+
+NEXT candidates: native first-partial/boundary inspection on accepted objects after #511/#512;
+explicit geometric-validity controls for the supported face subset; bounded multi-face shared-edge
+incidence only after one-face evidence; closed-solid/STEP only after genuine face/shell validity.
+No generic CAD or manufacturing guarantee and no release/model-experiment authority is added.
