@@ -1,5 +1,14 @@
 # CSS-syntax GPU and CAD engines
 
+## Current checkpoint: parameter authoring and original curved face
+
+[591 parameter Add/Delete GUI](https://github.com/barocss/barocss/issues/591#issuecomment-6023954368) is prototype-integrated at74261d012dae27cca111e1be3150a6a9472b274c. Exact affected build/UI-file/pixel pre/post0, real accepted-only Save/Open, draft preservation and explicit reference repair passed; original two-body display retained. [Usage and limits](CAD-Manual-Feature-Documents#visible-parameter-authoring591).
+
+[590 original rational-circle planar face](https://github.com/barocss/barocss/issues/590#issuecomment-6023948834) is native implemented atb5606dc22eb939588b8004cef7ad9818e66edd26; actual build/query/file demo including corrected decimal UV witness passed. GPU received one native integration handoff; integrated status pending. [592 original-circle face mesh](https://github.com/barocss/barocss/issues/592) is ready/dispatched to CAD. [593 own GPU rounded-box source1](https://github.com/barocss/barocss/issues/593) is ready/dispatched after queued590 integration, with explicit outer-size/radius semantics. These assignments are planned implementations, not completed features.
+
+Next named follow-ups: actual592 CAD packet/edge GPU disk consumer; visible XY sketch authoring547; circle/quarter-arc authoring548; feasible original curved-profile cap/wall extrusion; bounded feature-profile lifecycle. Freeze each useful subset before ready. Broader validation remains deferred. Private local prototype; no physical GPU performance, commercial parity or release claim. Older sections retain chronology.
+
+
 ## Current visible feature prototype588 and next authoring
 
 [Rectangle feature editor](http://127.0.0.1:51208/workspace.html#rectangle-features) is prototype-integrated at local `79e044b8bef44866bee0e3627e56ba58b95c0542`, task `bbdb7356ea7a1f55279235265f7b2ce3d1515bb6`. Planner checked exact affected CAD/GPU build/editor/native-file/pixel pre/post0 (14.7s/16.1s), original source/native/packet lineage and actual edited-bodies PNG. Actual fresh IAB tab8 was shown. Shared height changes rebuild both bodies, feature Add/Delete/rebind/suppression retains original IDs, and actual accepted-only downloaded graph Open restores native geometry. [Completion receipt](https://github.com/barocss/barocss/issues/588#issuecomment-6023508068) · [Function procedures and limits](CAD-Manual-Feature-Documents#visible-rectangle-feature-workspace588). Root stays canvas+Example; separate bodies, no union/assembly/full551 completion.
