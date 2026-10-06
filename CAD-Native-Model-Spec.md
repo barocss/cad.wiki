@@ -17,11 +17,11 @@ flowchart LR
 
 Format choice is an adapter/profile option. Each adapter declares supported native entities/operations, units, identity mapping and retained/approximated/unrepresentable information. Successful geometry export does not automatically mean feature history, constraints or every application property was exported. Original saved projects retain the authoritative editing data.
 
-## Product compiler pipeline — next implementation
+## Product compiler pipeline — active implementation
 
-[Compiler feature543](https://github.com/barocss/barocss/issues/543) is ready as the next CAD implementation after current527. Current source-v1 compiler is a bounded curve/extrude parser directly emitting geometry/construction metadata. The product pipeline is source -> AST/source map -> name/type/unit semantics -> own versioned model IR -> original native lowering -> optional format adapter.
+[Compiler feature543](https://github.com/barocss/barocss/issues/543) is active from integrated524/525 baseline56f851df. The owner now requires one compileCadModel API and removal of the freshly introduced legacy layer and old names; see the [superseding owner decision](https://github.com/barocss/barocss/issues/543#issuecomment-6010247142). The revised native SHA and final current-host postcheck are pending. The product pipeline is source -> AST/source map -> name/type/unit semantics -> own versioned model IR -> original native lowering -> optional format adapter.
 
-The first compiler refactor preserves source-v0/v1/native-v0 and their legacy outputs/errors. It adds a reusable data AST/resolvedIR and diagnostics without inventing all future language forms. [Typed parameters/expressions545](https://github.com/barocss/barocss/issues/545) follows as a separate agreed functional extension with an explicit new source/version contract. Original feature/constraint nodes then use that same compiler architecture. Research is reserved for concrete algorithm/protocol blockers; ordinary compiler work proceeds directly with accepted tests.
+The compiler preserves source-v0/v1 language semantics, native-v0 geometry, construction provenance and numerical precision. It removes parseModel/compileConstruction names, historical exception replay and virtual wrapper parsing, and migrates current consumers to structured results/diagnostics. Earlier d37c4dea native precheck evidence is superseded as a final handoff. It adds a reusable data AST/resolvedIR and diagnostics without inventing all future language forms. [Typed parameters/expressions545](https://github.com/barocss/barocss/issues/545) follows as a separate agreed functional extension with an explicit new source/version contract. Original feature/constraint nodes then use that same compiler architecture. Research is reserved for concrete algorithm/protocol blockers; ordinary compiler work proceeds directly with accepted tests.
 
 ## Current implemented native geometry contract
 
@@ -43,7 +43,7 @@ The native evaluator computes original rational geometry and D1; sampling/tessel
 
 ## Current own authoring languages
 
-`parseModel(source)` accepts our CSS-shaped source-v0 `@model`/`@curve`/`@surface` grammar and produces original native geometry with diagnostics/source spans. `compileConstruction(source)` accepts our additive source-v1 `@curve`/`@extrude` grammar and compiles to unchanged native geometry-v0, with separate input/output/vector/source/reference provenance.
+Source-v0 accepts our CSS-shaped `@model`/`@curve`/`@surface` grammar. Source-v1 accepts the additive `@curve`/`@extrude` grammar. Both compile to original native geometry-v0 with source/construction provenance. The active543 migration exposes both through `compileCadModel(source,{sourceVersion:0|1})`; previous parseModel/compileConstruction APIs are being removed. Until revised native and GPU host gates pass, local develop still uses the prior APIs.
 
 ```css
 @model part {
@@ -63,7 +63,7 @@ This example is an open extruded surface. The source version and native geometry
 
 Own FaceBundles, qualified coplanar/orthogonal adjacency and exact outward box-shell descriptors are separate from per-face native geometry Models. Local IDs are qualified by owning wrappers; global edges/vertices/face uses and boundary parameters are our original data, not identifiers borrowed from an export file.
 
-The original restricted axis-box shell has six owned FaceBundles, eight vertices, twelve edges, twenty-four opposite uses and27explicit global IDs. Local geometry/loops remain unchanged. Its report stays `solid:false`/`solidProductImplemented:false`. The additive original `validateAxisBoxSolid` derives a separate restricted filled-box validity/volume/area/bounds report after validating one owned native snapshot. At this checkpoint #524 is native-prechecked and final current-host integration is pending. None of these subsets asserts a general trimmed B-Rep/Boolean or arbitrary solid implementation.
+The original restricted axis-box shell has six owned FaceBundles, eight vertices, twelve edges, twenty-four opposite uses and27explicit global IDs. Local geometry/loops remain unchanged. Its report stays `solid:false`/`solidProductImplemented:false`. The additive original `validateAxisBoxSolid` derives a separate restricted filled-box validity/volume/area/bounds report after validating one owned native snapshot. #524 is integrated at56f851df with exact native and current-host gates passed. None of these subsets asserts a general trimmed B-Rep/Boolean or arbitrary solid implementation.
 
 Full product topology/feature/constraint data belongs to our own document specification as those capabilities are implemented. External readers remain independent consumers; their acceptance cannot replace original native validity.
 

@@ -11,7 +11,7 @@ This inventory contains 15 capability groups and 129 required feature items. Epi
 ## Execution order
 
 1. Finish current #525 and pending native #524 exact gates; preserve active #527 prototype input/evidence.
-2. Complete original source AST/symbol-type-unit analysis/own IR/lowering #543, with compatible old languages and data.
+2. Complete original source AST/symbol-type-unit analysis/own IR/lowering #543, with retained source-v0/v1 geometry/data semantics and the owner-approved single compileCadModel API; old names/exception shims are removed during current-consumer migration.
 3. Add typed named parameters/expressions #545; execute actual box native-to-GPU transfer #526 and practical Box authoring #546 when their gates pass.
 4. Implement planar profile tools #547/#548, driving dimensions #549 and first bounded geometric constraints #550.
 5. Implement editable feature/dependency tree #551, then the agreed extrusion/revolve/Boolean/detail features from their capability trackers.
@@ -255,7 +255,7 @@ Related bounded foundations/current tasks: #500, #504, #513, #521, #522, #525. T
 - [ ] **COMP-01** Reusable lexical/parser AST with source ranges — [#543](https://github.com/barocss/barocss/issues/543)
 - [ ] **COMP-02** Explicit semantic symbol, kind and unit checking — [#543](https://github.com/barocss/barocss/issues/543)
 - [ ] **COMP-03** Versioned own model IR and original native lowering — [#543](https://github.com/barocss/barocss/issues/543)
-- [ ] **COMP-04** Compatible legacy source-v0/v1 front ends — [#543](https://github.com/barocss/barocss/issues/543)
+- [ ] **COMP-04** Unified source-v0/v1 compiler API and current-consumer migration — [#543](https://github.com/barocss/barocss/issues/543)
 - [ ] **COMP-05** Typed parameters and bounded expression language — [#545](https://github.com/barocss/barocss/issues/545)
 - [ ] **COMP-06** Feature-node registry and dependency diagnostics
 - [ ] **COMP-07** Structured diagnostic/source-map/compiler tooling
