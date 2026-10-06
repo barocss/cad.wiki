@@ -147,7 +147,7 @@ Save/Open uses distinct `barocss-sketch-rectangle-feature-graph` version0/mm and
 
 ### Native feature creation, removal and rebinding586
 
-**Native implemented; integration queued; UI planned; broader validation deferred.** [586 handoff](https://github.com/barocss/barocss/issues/586#issuecomment-6022207298) is clean `5351390c78d8da83a15dce57923e6db41b385e62`, immutable native585 parent. Affected CAD build and one actual lifecycle/API-file demo exit0;18 invalid-input receipts. GPU received this child once after585; final586 host integration is pending.
+**Prototype-integrated; UI planned; broader validation deferred.** [586 handoff](https://github.com/barocss/barocss/issues/586#issuecomment-6022207298) is clean `5351390c78d8da83a15dce57923e6db41b385e62`, immutable native585 parent. Affected CAD build and one actual lifecycle/API-file demo exit0;18 invalid-input receipts. GPU integrated this child at `179a306549cdd0c11104bfe1647ff74ff34ffabb`, task `aad87c2405eedc48d32f6f2bebce615d2024a503`; exact affected build/actual lifecycle-file/current-host import pre/post exit0 (19.5s/25.1s),45 served/44 runtime. [586 integration receipt](https://github.com/barocss/barocss/issues/586#issuecomment-6023219261).
 
 `editSketchRectangleFeatureGraphFeatures(document,{featureOperations,parameterEdits?,sketchEdits?})` adds/removes/rebinds supported features in one owned candidate. Each operation is exact `{kind:'upsert',feature}` or `{kind:'remove',featureId}`. Upsert takes the complete existing585 feature record. Existing id/kind/bodyId and authored position stay fixed; profileId/distanceParameterId/suppressed can change. New features append with fresh IDs. Removed identities cannot be recycled in the transaction.1..8 operations target each ID once; final1..4 features. Optional parameter/sketch edits reuse existing585/583 exact edits. No parameter creation/deletion or feature reorder is implemented.
 
@@ -172,3 +172,7 @@ Missing remove, repeated target, changed body identity, recycled identities, inv
 ### Next assigned arc authoring child587
 
 [587](https://github.com/barocss/barocss/issues/587) is ready/dispatched from immutable586. It adds a distinct bounded circle/quarter-arc intent document using actual554 rational Curves with stable authored centre/radius/end-or-seam identities and native Save/Open. It is planned, not implemented, and does not widen existing583 sketch0 or585 graph0. Workplane547/arc548 and feature-tree551 UI remain separate consumers.
+
+### Assigned visible feature workspace588
+
+[588](https://github.com/barocss/barocss/issues/588) is ready/dispatched from integrated586. It will provide `/workspace.html#rectangle-features`: actual native feature list, existing shared height/profile edits, suppression, feature creation/deletion/input rebinding and native accepted-only Save/Open. Display must tessellate the actual585/555 original Surfaces, retain feature/body/face composite mesh ranges and original twelve edges per active body. One-to-four authored features remain separate bodies; all suppressed has an honest empty viewport. Draft Apply/Discard and atomic native/render adoption are required. This is planned, not implemented; no feature-tree GUI is claimed from native integration alone.
