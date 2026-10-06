@@ -1,5 +1,11 @@
 # Commercial-class parametric and NURBS CAD product
 
+## Current executable checkpoint (2026-10-06 UTC)
+
+GPU #570 source1 rotation is prototype-integrated at `917da5ad` with an actual visible Rotated box; GPU now owns ready [573 source1 capped cylinder](https://github.com/barocss/barocss/issues/573). CAD #571 original native shell face-ray queries are implemented at `80fcaef1` with affected build/actual API demo, integration queued after #566/#567/#569. CAD now owns ready [572 one-hole planar trim face](https://github.com/barocss/barocss/issues/572) under #531/#535. [Function manual](CAD-Manual-Polygon-Regions) and [GPU language manual](GPU-Manual-Scene-Language) retain actual usage/limits.
+
+The wider commercial feature inventory stays open. Next named increments: capsule primitive; original-shell GPU edges/selection; one-hole face tessellation; workplane sketch UI #547; feasible hole-profile extrusion. They require their own satisfied native dependencies and bounded contract before ready. Affected build and short actual run are the owner's current prototype checkpoint; broader validation is deferred. Historical full-gate/old NOW assignments below preserve chronology and do not override these current claims or owner policy.
+
 # EFFECTIVE OWNER DIRECTION — IMPLEMENT THE PROTOTYPE FIRST
 
 2026-10-06 direct owner instruction supersedes every contrary test gate in historical Issue bodies, policy headers and earlier narrowed addenda. GPU and CAD must persist with implementation. Build the affected code, perform one short real API/demo/browser run, record the exact committed/merged SHA and actual result, then continue implementation. Fix concrete build/runtime failures.

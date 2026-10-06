@@ -15,7 +15,7 @@ Last checked: 2026-10-06. Both packages remain private experimental. API snippet
 | `{kind:'scene',source}` | Ranged AST→name/type/default/cascade→IR→fixed GLSL | SDF scene/shaders |
 | `{kind:'mesh',packet,options}` | Validated packet/options→IR→Float32/Uint16 preparation | Indexed mesh; AST null |
 
-Success is `{ok:true,ast,ir,execution,diagnostics:[]}`. Failure is only `{ok:false,diagnostics}` with no partial execution. IR schema is `barocss-gpu-render-ir` version1. The pipelines are alternatives, not mixed depth rendering.
+Success is `{ok:true,ast,ir,execution,diagnostics:[]}`. Failure is only `{ok:false,diagnostics}` with no partial execution. IR schema is `barocss-gpu-render-ir`: source0 SDF and indexed mesh use version1; explicit source1 SDF rotation uses version2. The pipelines are alternatives, not mixed depth rendering.
 
 ```js
 import {compileGpu} from './packages/barocss-gpu/dist/index.js';
@@ -38,3 +38,7 @@ Semantics fail before shader/buffer lowering. Float32 collapse is a lowering fai
 ## Evidence and related work
 
 [#552 pipeline](https://github.com/barocss/barocss/issues/552). Reference: `src/gpu-compiler.ts`, `src/scene-front.ts`, `src/gpu-data.ts`.
+
+## Prototype source1 checkpoint570
+
+Explicit `{kind:'scene',source,sourceVersion:1}` requires header1, creates owned frozen Scene1/IR2, and preserves default source0 output. IR2 records `rotationOrder:'X-Y-Z'`, `angleUnit:'deg'` and each draw's `rotateDegrees`. [Usage](GPU-Manual-Scene-Language). [Actual merged build/run receipt](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700). Broader checks remain deferred. Cylinder573 is the next bounded experimental source1/IR2 kind extension; it is not implemented yet.

@@ -1,5 +1,11 @@
 # CAD functional backlog and delivery order
 
+## Current executable checkpoint (2026-10-06 UTC)
+
+GPU #570 source1 rotation is prototype-integrated at `917da5ad` with an actual visible Rotated box; GPU now owns ready [573 source1 capped cylinder](https://github.com/barocss/barocss/issues/573). CAD #571 original native shell face-ray queries are implemented at `80fcaef1` with affected build/actual API demo, integration queued after #566/#567/#569. CAD now owns ready [572 one-hole planar trim face](https://github.com/barocss/barocss/issues/572) under #531/#535. [Function manual](CAD-Manual-Polygon-Regions) and [GPU language manual](GPU-Manual-Scene-Language) retain actual usage/limits.
+
+The wider commercial feature inventory stays open. Next named increments: capsule primitive; original-shell GPU edges/selection; one-hole face tessellation; workplane sketch UI #547; feasible hole-profile extrusion. They require their own satisfied native dependencies and bounded contract before ready. Affected build and short actual run are the owner's current prototype checkpoint; broader validation is deferred. Historical full-gate/old NOW assignments below preserve chronology and do not override these current claims or owner policy.
+
 Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
 
 ## Owner decision (2026-10-06)

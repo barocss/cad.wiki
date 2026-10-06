@@ -23,7 +23,7 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
 | Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |
-| CAD shaded edges | [CAD shaded edges](GPU-Manual-CAD-Edges) | Planned owner request #560 |
+| CAD shaded edges | [CAD shaded edges](GPU-Manual-CAD-Edges) | Prototype integrated #560 |
 | Real CAD packet transfer | [Real CAD packet transfer](CAD-GPU-Manual-Transfer) | Integrated supported consumers |
 
 ## Version and verification checkpoint
@@ -45,3 +45,7 @@ Implement -> affected build -> short real run -> next feature. Older full-gate r
 ## Actual native polygon examples
 
 The local root Example menu now renders actual CAD triangle/L filled-region packets and capped triangle/L prism packets, plus the existing GPU-source Sphere. Box workspace's Preview shape menu opens these choices. [Usage and native limits](CAD-Manual-Polygon-Regions). Local #565 merge `cee26a3f95f2943d490c789ed6c6c3e778c751b2` passed affected builds and a short actual browser run; actual IAB root selection showed Sphere, L prism and triangle prism. Native authoring data remain unchanged on orbit. [Actual receipt](https://github.com/barocss/barocss/issues/565#issuecomment-6018588527). Software SwiftShader evidence does not establish physical GPU performance. Broader validation is deferred; original CAD Sphere/B-Rep support is not implied.
+
+## Latest visible language checkpoint
+
+[#570](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700) adds explicit source1 rigid XYZ degree rotation, Scene1/IR2 and real **GPU · Rotated box** at local merge `917da5ad30799551865a3c8a7805ef75f5afd4e8`. [Syntax, opt-in and limits](GPU-Manual-Scene-Language). Affected build and short real browser run passed; broader validation is deferred. Source0 and its baseline shader bytes remain unchanged. Assigned next [#573](https://github.com/barocss/barocss/issues/573) is source1 capped cylinder, not available yet. Earlier full checkpoints above remain historical evidence.

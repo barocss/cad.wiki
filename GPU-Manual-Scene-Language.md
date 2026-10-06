@@ -1,4 +1,4 @@
-# GPU scene language: spheres, boxes and style rules
+# GPU scene language: spheres, boxes, rigid rotation and style rules
 
 [Manual index](GPU-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
@@ -20,7 +20,7 @@ sphere {radius:1;color:#e08040;}
 #cube {size:1 2 1;translate:1 0 0;color:#4090e0;}
 ```
 
-Exactly one scene with version0. Shape declarations assign unique IDs; style rules select one type or one ID. ID specificity wins over type; later declarations break ties. `size` is a box's full extent. GPU numbers have no mm/cm units; these are scene units.
+Default calls require exactly one scene with version0. Shape declarations assign unique IDs; style rules select one type or one ID. ID specificity wins over type; later declarations break ties. `size` is a box's full extent. GPU numbers have no mm/cm units; these are scene units.
 
 ```js
 import {compileGpu,parseScene,compileScene} from './packages/barocss-gpu/dist/index.js';
@@ -54,8 +54,32 @@ Vectors have exactly three whitespace-separated numbers. Whitespace/comments are
 
 ## Limits and supported scope
 
-Source≤64 KiB UTF-8; objects≤32; rules≤128; style declarations≤512. Coordinates are finite within ±1000; dimensions are positive,≤1000 and remain positive after Float32 conversion. Classes, selector lists/groups/pseudos, URLs, expressions, textures, rotations, CSG and arbitrary shaders are unsupported. Tiny accepted dimensions may be below ray-hit epsilon and not visibly render. Fixed shading uses ambient .35 plus Lambert .65 with world light normalize(-.6,.8,1), gamma2.2 color conversion, and unchanged background color. The mesh path uses supplied world normals, depth LESS and no face culling; the SDF path chooses the smallest distance, with declaration order breaking equal-distance ties.
+Source≤64 KiB UTF-8; objects≤32; rules≤128; style declarations≤512. Coordinates are finite within ±1000; dimensions are positive,≤1000 and remain positive after Float32 conversion. Classes, selector lists/groups/pseudos, URLs, expressions, textures, scale, CSG and arbitrary shaders are unsupported. Tiny accepted dimensions may be below ray-hit epsilon and not visibly render. Fixed shading uses ambient .35 plus Lambert .65 with world light normalize(-.6,.8,1), gamma2.2 color conversion, and unchanged background color. The mesh path uses supplied world normals, depth LESS and no face culling; the SDF path chooses the smallest distance, with declaration order breaking equal-distance ties.
 
 ## Evidence and related work
 
 [#499 scene foundation](https://github.com/barocss/barocss/issues/499) · [#552 own compiler](https://github.com/barocss/barocss/issues/552). Reference: GPU `README.md`, `src/scene-front.ts`, `src/gpu-compiler.ts`.
+
+## Source1 rigid rotation — prototype integrated
+
+At local merge `917da5ad30799551865a3c8a7805ef75f5afd4e8`, explicit source1 adds `rotate-x`, `rotate-y` and `rotate-z` to sphere/box. Each is one finite decimal literal with `deg`, within[-360,+360], default0. Unitless/rad/expressions reject. ID/type specificity and source order apply per axis. Right-handed column vectors rotate X then Y then Z, `R=Rz*Ry*Rx`, then translate. Shader queries use `transpose(R)*(world-translate)`; rigid motion preserves distances. Sphere accepts rotation but its shape is rotationally symmetric.
+
+```js
+import {compileGpu,parseScene,mountScene} from './packages/barocss-gpu/dist/index.js';
+const source=`@scene tilted{version:1;box #block;}
+#block{size:1 2 .8;rotate-x:20deg;rotate-y:35deg;rotate-z:-10deg;}`;
+const result=compileGpu({kind:'scene',source,sourceVersion:1});
+if(!result.ok) throw new Error(result.diagnostics[0].message);
+console.log(result.ir.schemaVersion, result.execution.scene.objects[0].rotateDegrees);
+const scene=parseScene(source,{sourceVersion:1});
+// Browser only; canvas is a dedicated HTMLCanvasElement. Camera remains third.
+// const renderer=mountScene(canvas,source,undefined,{sourceVersion:1});
+```
+
+Expected IR2 and[20,35,-10]. Scene1 objects own `rotateDegrees`; old Scene0 objects do not gain fields. Default calls retain source0/IR1; header/version mismatch rejects. Renderer source1 opt-in is the fourth argument and remains fixed during update. Mesh IR1 remains distinct. Structured Scene1 must supply bounded own rotation data.
+
+Use local root **GPU · Rotated box** at `/#rotated-box`. Actual affected build and short Chrome WebGL2/SwiftShader smoke passed: combined-axis CPU inverse controls, non-cubic-box pixel edits, invalid input retained frame, orbit retained source, and unchanged source0 shader hashes/render. [Exact receipt](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700). Evidence `prototype-570-post/index.json` retains source/AST/IR/execution/camera/PNG/backend/head. Software rendering establishes functional pixels, not physical GPU speed. Broader validation is deferred.
+
+## Next primitive — not available yet
+
+[#573](https://github.com/barocss/barocss/issues/573) is assigned source1 capped cylinder, local Y/full-height/radius with the same rigid rotations. Its build/render result is pending. It will not extend default source0. Capsule, groups, CSG and scale remain planned.

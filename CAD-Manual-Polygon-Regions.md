@@ -150,10 +150,37 @@ node examples/cad-nurbs/xy-polygon-prism-shell-preview-demo.mjs /tmp/barocss-pol
 
 [Actual native handoff](https://github.com/barocss/barocss/issues/569#issuecomment-6018936167): affected build and real demo passed. Triangle20vertices/12triangles/9original paths; L and CW-L36/20/18. Every packet UV is checked against its actual face Surface/D1, and every native path resolves its qualified Curve/global endpoints. Native cap poles are exactly Z0/Z6; evaluated centroid Surface coordinates can retain binary64 roundoff, such as6.000000000000001. The demo uses1e-9mm comparison tolerance without snapping geometry or widening admission. Outward normals/winding, the empty L notch, unchanged CW original and corrupt-reference rejection are demonstrated.
 
-Status is native implemented, integration queued; actual GPU shell-edge raster is not yet claimed. The native shell family is still3..12 points (maximum72display vertices/44triangles/36paths), while the separate editor/document accepts3..63 points. UI consumers must state that distinction and preserve valid larger documents when a shell-only operation is unsupported. Generic solid/trimmed exchange and broader validation remain unproved. [#571](https://github.com/barocss/barocss/issues/571) is the assigned next native face-ray query with explicit display tolerance/ambiguity; it is not available yet.
+Status is native implemented, integration queued; actual GPU shell-edge raster is not yet claimed. The native shell family is still3..12 points (maximum72display vertices/44triangles/36paths), while the separate editor/document accepts3..63 points. UI consumers must state that distinction and preserve valid larger documents when a shell-only operation is unsupported. Generic solid/trimmed exchange and broader validation remain unproved. [#571](https://github.com/barocss/barocss/issues/571) is now native implemented as documented below; serial integration and UI selection remain queued.
 
 ## Next topology and visible authoring increments
 
-[#567](https://github.com/barocss/barocss/issues/567) is native implemented as documented above; integration is queued. [#569](https://github.com/barocss/barocss/issues/569) is native implemented; [#571](https://github.com/barocss/barocss/issues/571) is the next assigned native face-ray query. Complete shell incidence does not imply a generic solid certificate. [#565](https://github.com/barocss/barocss/issues/565) is the completed visible triangle/L region/prism and GPU Sphere checkpoint. #564 native intent supports completed visible editor [#568](https://github.com/barocss/barocss/issues/568) under #551; wider graph operations remain planned. Existing Box workspace and CAD edge renderer remain integrated; an older open tab needs current screen code to adopt the new controls.
+[#567](https://github.com/barocss/barocss/issues/567) is native implemented as documented above; integration is queued. [#569](https://github.com/barocss/barocss/issues/569) is native implemented; [#571](https://github.com/barocss/barocss/issues/571) is native implemented; [#572](https://github.com/barocss/barocss/issues/572) is assigned original one-hole planar trim construction. Complete shell incidence does not imply a generic solid certificate. [#565](https://github.com/barocss/barocss/issues/565) is the completed visible triangle/L region/prism and GPU Sphere checkpoint. #564 native intent supports completed visible editor [#568](https://github.com/barocss/barocss/issues/568) under #551; wider graph operations remain planned. Existing Box workspace and CAD edge renderer remain integrated; an older open tab needs current screen code to adopt the new controls.
 
 These bounded prototypes support the [commercial CAD roadmap](Commercial-CAD-Product-Vision). General feature graphs, B-Rep/intersections/trims/Boolean, freeform surfaces and assemblies remain tracked; integer preview families are not the final product ceiling.
+
+## Original planar-shell ray query571 — native implemented
+
+Native `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`, parent569 `fefeec058a8908ba0993d5a31c09545b1373e55b`, implements:
+
+```js
+const result=queryXYPolygonPrismShellRay(shell,{
+  originMM:[0.5,3,8],direction:[0,0,-1],maxDistanceMM:20
+});
+```
+
+For the actual L shell at height6, this returns the original top face/Surface at t2/Z6/+Z normal. [2,2,8] down through the notch misses; [-1,3,3] +X hits the original lateral face at t1. Actual world Surface/D1 and original qualified boundary Curves are consumed, not packet triangles. Results include owned original body/face/Surface identities, ray parameter tMM, evaluated point/UV/outward normal and any original global edge IDs.
+
+Origin is finite XYZ within +/-10000 mm; direction is authored unit length within1e-9 and never normalized; positive maxDistance<=50000 mm. tMM is the original approximately-unit ray parameter. Display boundary/co-nearest tolerance1e-7 mm, parallel cosine1e-12; these are not construction/manufacturing tolerances. Supporting-plane coplanarity is conservative and does not establish finite-face overlap. Status is miss/unique-hit/ambiguous-nearest/ambiguous-coplanar. Co-nearest hits are retained in deterministic native face order. A coplanar supporting plane prevents a unique result; no fabricated isolated hit.
+
+Actual angled ray[-1,3,7] toward[0,3,6] returns cap and side at sqrt2, both with their original shared edge. The vertical top-edge example also reports side-plane coplanarity. A ray in the top supporting plane through the notch has no isolated hits, ambiguous-coplanar and null nearest distance. CW original data are preserved. Invalid unit direction and corrupt qualified reference reject; previous shell/result stay usable.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-prism-ray-query-demo.mjs /tmp/barocss-polygon-shell-ray-query-prototype
+```
+
+[Actual affected build/demo handoff](https://github.com/barocss/barocss/issues/571#issuecomment-6019241285). Evidence `/Users/user/.barocss-ai/v3/evidence-571-cad` includes original shells/queries/results/policies/exact receipts/37-module import closure. Status is native implemented, GPU integration queued after566/567/569. Browser pointer picking, arbitrary curved intersections, manufacturing accuracy, solids and broader numerical/performance validation are not claimed; broader validation remains deferred.
+
+## Assigned next: one-hole planar trim face572
+
+[#572](https://github.com/barocss/barocss/issues/572) is ready and dispatched from native571. Exactly one strictly interior integer polygon hole, combined outer+hole<=12 vertices, actual shared Surface/original segment Curves/outer CCW and inner CW uses, preserved authored source IDs/order and integer point classification. Separate native family retains566/567/569/571 compatibility and Model0's16-object limit. Crossing/touching/outside holes reject by exact bounded predicates. It is not available yet. Hole tessellation/extrusion, multiple/curved holes and Boolean solids need later explicit contracts.
