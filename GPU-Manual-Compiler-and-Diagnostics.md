@@ -41,4 +41,8 @@ Semantics fail before shader/buffer lowering. Float32 collapse is a lowering fai
 
 ## Prototype source1 checkpoint570
 
-Explicit `{kind:'scene',source,sourceVersion:1}` requires header1, creates owned frozen Scene1/IR2, and preserves default source0 output. IR2 records `rotationOrder:'X-Y-Z'`, `angleUnit:'deg'` and each draw's `rotateDegrees`. [Usage](GPU-Manual-Scene-Language). [Actual merged build/run receipt](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700). Broader checks remain deferred. Cylinder573 is the next bounded experimental source1/IR2 kind extension; it is not implemented yet.
+Explicit `{kind:'scene',source,sourceVersion:1}` requires header1, creates owned frozen Scene1/IR2, and preserves default source0 output. IR2 records `rotationOrder:'X-Y-Z'`, `angleUnit:'deg'` and each draw's `rotateDegrees`. [Usage](GPU-Manual-Scene-Language). [Actual merged build/run receipt](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700). Broader checks remain deferred. Cylinder573 and capsule574 are prototype-integrated; source1 rounded-box593 now follows the same original pipeline. [Usage and exact current evidence](GPU-Manual-Scene-Language#source1-rounded-box593--prototype-integrated).
+
+## Rounded-box compiler checkpoint593
+
+Actual source1 rounded-box uses original ranged AST, final cascade/default/type admission, owned Scene1/IR2 and existing fixed shader lowering. The new draw retains outer size/radius and inverse rotation; semantic and Float32 radius failures occur before adopting a new frame. Old source0 sphere/box shader byte fixtures were observed unchanged in the same short smoke, not a whole-regression result. [Usage and receipt](GPU-Manual-Scene-Language#source1-rounded-box593--prototype-integrated).

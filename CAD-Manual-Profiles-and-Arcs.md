@@ -175,3 +175,30 @@ node examples/cad-nurbs/circle-planar-face-demo.mjs /tmp/barocss-circle-face-pro
 ```
 
 [592 original circle-face display packet and edge provenance](https://github.com/barocss/barocss/issues/592) is ready/dispatched from this native head. Planned actual Curve/pcurve/Surface sampling, fan mesh and ONE native rational edge path must be implemented and integrated before a GPU disk claim. No sampled polygon replaces the native circle. General trims/intersections, cap/wall shells, solid certification and commercial parity remain open.
+
+## Original circle face display packet592
+
+**Native implemented; GPU integration pending** at clean `df166e43fac60c1d532cba0de29d955c3a77ec8b`, base590 `b5606dc22eb939588b8004cef7ad9818e66edd26`. Actual CAD build and one native packet/file demo pass. [Native handoff](https://github.com/barocss/barocss/issues/592#issuecomment-6024188702).
+
+```js
+import {buildXYCirclePlanarFace,tessellateXYCirclePlanarFace} from './packages/barocss-cad/dist/index.js';
+const native=buildXYCirclePlanarFace({kind:'circle',id:'disk_outline',center:[2,-3],radius:4},{faceId:'disk_face'});
+const display=tessellateXYCirclePlanarFace(native.bundle,{meshId:'disk_mesh',revision:0,segmentsPerQuarter:8});
+console.log(display.packet.positions.length/3, display.packet.indices.length/3); // 33,32
+console.log(display.edgePaths.length, display.edgePaths[0].points.length); // 1,33
+```
+
+Each boundary point evaluates actual rational UV pcurve and original SurfaceD1; original world Curve independently supplies the ONE closed edge path. Centre comes from original construction centre/represented plane inverse. Native seam is shared once in fan connectivity; radial diagonals are not CAD edges. Normal/UV/bounds/indices and native face/Curve/Surface/edge/loop/seam/pcurve IDs retain provenance. No analytic disk constructor or supporting-square fill.
+
+Native sampling is uniform parameter, integer2–32 segments per quarter; up to129 vertices/128 triangles/one129-point path. Report records triangle-sum approximate area, analytic circle reference and observed parameter-midpoint chord deviation; these are finite observations, not a certified global error bound. Coarse seed k2 area45.25483399593904/reference50.26548245743669; fine k8 area49.94115333280967. Observed deviation0.3104374083537447→0.02130399970725004mm for this seed only.
+
+Actual decimal centre[.2,.2]/radius.1 passes represented-span correction. Actual590-valid centre[9000,9000]/radius.001 fails k32 display when Float32 fan triangles collapse; native geometry stays valid/unmodified. Ordinary packet JSON file validates; initial strict -0/0 normal parity assertion failed and is retained. Only the artifact comparison now uses ordinary JSON numeric representation, with original native normals unchanged. No signed-zero file/exchange guarantee.
+
+[594 actual disk/edge workspace](https://github.com/barocss/barocss/issues/594) is ready/dispatched after592 integration. Existing GPU overlay admits at most64points per path, so this consumer selects k2–15/default8, at most61points, without truncation/schema change. Native592 remains k2–32. [595 original cap/wall/seam candidate shell](https://github.com/barocss/barocss/issues/595) is separately ready/dispatched to CAD from this native parent; no cylinder/solid is implemented by592.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/circle-planar-face-preview-demo.mjs /tmp/barocss-circle-face-preview-prototype
+```
+
+All broader unit/readers/packed/package/full/numerical/performance/workspace/gallery validation remains deferred. Private local prototype. geometricValidity:not-certified, topologyCertified:false, solid:false.

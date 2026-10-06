@@ -1,5 +1,12 @@
 # CAD functional backlog and delivery order
 
+## Current checkpoint: rounded boxes and original circle packet
+
+[593 own source1 rounded-box](https://github.com/barocss/barocss/issues/593#issuecomment-6024686189) is prototype-integrated at481d946220ae2c3a98daa0c12aee3f1b9ad63f74; exact GPU build/source-compiler-pixel pre/post0 (35.0s/29.6s), visible IABtab10 reported. [Syntax and limits](GPU-Manual-Scene-Language#source1-rounded-box593--prototype-integrated). [592 original circle-face packet](https://github.com/barocss/barocss/issues/592#issuecomment-6024188702) is native implemented atdf166e43fac60c1d532cba0de29d955c3a77ec8b, actual build/packet-file demo0; serial integration handed GPU once, integrated status pending.
+
+Next one functional claim per lane: GPU [594 actual CAD disk/ONEedge workspace](https://github.com/barocss/barocss/issues/594), after592 integration, restricted to actual overlay-compatible sampling2–15. CAD [595 original rational cap/wall/seam candidate shell](https://github.com/barocss/barocss/issues/595), from immutable592 with actual590 trim/extrudeCurve dependencies. Ready/dispatched assignments, not completed circle GUI/cylinder/solid. Broader validation deferred; local/private/no release or commercial parity claim. Earlier checkpoints retain chronology.
+
+
 ## Current checkpoint: parameter authoring and original curved face
 
 [591 parameter Add/Delete GUI](https://github.com/barocss/barocss/issues/591#issuecomment-6023954368) is prototype-integrated at74261d012dae27cca111e1be3150a6a9472b274c. Exact affected build/UI-file/pixel pre/post0, real accepted-only Save/Open, draft preservation and explicit reference repair passed; original two-body display retained. [Usage and limits](CAD-Manual-Feature-Documents#visible-parameter-authoring591).

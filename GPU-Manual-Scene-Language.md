@@ -1,4 +1,4 @@
-# GPU scene language: spheres, boxes, rigid rotation and style rules
+# GPU scene language: primitives, rounded boxes, rigid rotation and style rules
 
 [Manual index](GPU-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
@@ -83,3 +83,36 @@ Use local root **GPU · Rotated box** at `/#rotated-box`. Actual affected build 
 ## Cylinder — prototype integrated
 
 [#573](https://github.com/barocss/barocss/issues/573#issuecomment-6019477932) is integrated at `532d4c9aaddf6983883375e01fe66ebd96d8292d`: explicit source1 cylinder, localY radius/full height, rigid rotation and real **GPU · Cylinder**. Affected build and actual browser smoke passed; broader validation is deferred. [Usage/defaults/version boundaries and actual evidence](GPU-Manual-Cylinders-and-Capsules). Default source0 still rejects cylinder. Capsule574 is now prototype-integrated at `bd7489609c0805e08134b596b378abac8616c66e`; [endpoint/radius usage and actual evidence](GPU-Manual-Cylinders-and-Capsules).
+
+## Source1 rounded box593 — prototype integrated
+
+Task `b6e426027bee09e63c1d54f3839acc5766faece4`, merge `481d946220ae2c3a98daa0c12aee3f1b9ad63f74`. [Completion receipt](https://github.com/barocss/barocss/issues/593#issuecomment-6024686189). Exact affected GPU build and one actual source/compiler/browser run passed before/after integration (35.0s/29.6s). Actual source→ranged AST→semantic cascade→Scene1→IR2→GLSL and software pixels were recorded. Broader validation deferred.
+
+```css
+@scene rounded {
+  version:1;
+  rounded-box #block;
+}
+#block { size:2 2 2; radius:.35; color:#7cd8ca; }
+```
+
+```js
+import {compileGpu,parseScene,compileScene} from './packages/barocss-gpu/dist/index.js';
+const source='@scene rounded{version:1;rounded-box #block;}#block{size:2 2 2;radius:.35;color:#7cd8ca;}';
+const result=compileGpu({kind:'scene',source,sourceVersion:1});
+if(!result.ok) throw new Error(result.diagnostics[0].message);
+const scene=parseScene(source,{sourceVersion:1});
+console.log(scene.objects[0].size, scene.objects[0].radius, result.ir.schemaVersion);
+compileScene(scene);
+```
+
+`size` is full OUTER XYZ extent in scene units. Default size2/2/2, radius.25; require0<radius<=smallest half-extent after complete cascade and represented Float32 admission. Radius0 or an oversized radius rejects; equality is supported. Size2/radius1 produced the same recorded pixels as radius1 sphere. Existing color/translate/rotate-x/y/z and inverse rigid-rotation semantics apply. `height/start/end` are unsupported for rounded-box. Default source0 still rejects the new kind; old box/sphere/cylinder/capsule semantics stay strict.
+
+Local shader distance uses boxDistance(p,size/2-radius)-radius, retaining requested outer size. It does not add radius outside an unchanged box. No implicit radius clamp/rescale. Actual centre pixel stayed material while projected box corner became background, radius.6/orbit worked, and invalid updates kept the accepted source/IR/frame. Observed software backend SwiftShader, GL0/pageerrors[]. No physical GPU performance or CAD fillet/solid certificate.
+
+Use [Rounded box example](http://127.0.0.1:51208/#rounded-box). Execute GPU reported fresh IABtab10 and preserved older intent/draft tabs; Planner inspected actual recorded rounded-box PNG. Reproduce the short checkpoint:
+
+```sh
+pnpm --filter @barocss/gpu build:library
+node examples/gpu-scene/rounded-box-smoke.mjs
+```

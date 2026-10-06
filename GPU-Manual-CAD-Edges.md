@@ -87,3 +87,7 @@ renderer.setFaceHighlight(null);
 ```
 
 This is an API usage pattern, not an additional executed snippet. Bind the complete accepted packet/revision/content exactly, use one nonempty whole-triangle index range within the actual index buffer, ASCII face ID1..128 and finite RGB0..1. Host must resolve its original face range; GPU validates display binding/range, not CAD semantics. Stale or invalid candidate rejects before replacing accepted resources/frame. Omitted update highlight is retained only for the same complete packet and clears for a new packet. Highlight reuses the accepted vertex/index/camera/depth pipeline with depth EQUAL and no depth write; original edges render afterward. Disposer/atomic resource ownership remains. Actual584 pointer/pixel receipt and scope are linked above; broader validation is deferred.
+
+## Planned rational-circle path consumer594
+
+Actual native592 returns ONE rational-edge identity with N+1 originalCurve samples. Existing GPU edge overlay limit64points means the planned consumer uses segmentsPerQuarter2–15/default8 (path9–61points). Native2–32 limits remain unchanged. No truncation, invented radial CAD edges or analytic circle substitute. [Native usage and limits](CAD-Manual-Profiles-and-Arcs#original-circle-face-display-packet592) · [594 frozen actual mesh/path/pixel contract](https://github.com/barocss/barocss/issues/594). GPU raster/native-file compatibility is planned until this exact consumer passes.
