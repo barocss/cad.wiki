@@ -4,7 +4,7 @@
 
 ## Availability
 
-Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo passed; serial GPU integration and actual browser display remain queued. Tessellation consumer #575 is ready and assigned, not available yet. Broader validation is deferred; private experimental.
+Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo passed; serial GPU integration and actual browser display remain queued. Tessellation consumer #575 is now native implemented at `10a7ef7832819508bd48e3af4768c54bd3538ae6`, with affected build and actual API demo passed; GPU raster/integration remain queued. Broader validation is deferred; private experimental.
 
 ## Create and classify a native cutout face
 
@@ -38,6 +38,28 @@ node examples/cad-nurbs/xy-polygon-planar-face-hole-demo.mjs /tmp/barocss-planar
 
 Evidence `/Users/user/.barocss-ai/v3/evidence-572-cad` retains exact source/Model/two-loop topology/query/report/receipts and38-module import closure. GPU alone serially integrates the572-only child after ancestors. Existing566 single-loop and567/569/571 shell/preview/ray APIs stay unchanged; this new hole family is not accepted by them automatically.
 
-## Assigned next: actual native face tessellation575
+## Actual native face tessellation575 — native implemented
 
-[#575](https://github.com/barocss/barocss/issues/575) consumes this real two-loop face, with bounded vertical-slab rational connectivity and actual owning Surface/D1 positions/normals/UV. Planned output is unchanged PreviewPacket0 plus original outer/inner Curve paths/provenance, at most264vertices/132triangles/12paths. Slab splits/triangle diagonals are derived mesh seams, not native edges. Square cutout and concave missing quadrant must stay empty. Affected build and one real API demo are the checkpoint; broader quality validation remains deferred. GPU visible consumer and hole-profile extrusion need later explicit contracts.
+```js
+import {tessellateXYPolygonPlanarFaceWithHole} from './packages/barocss-cad/dist/index.js';
+// bundle is the actual572 two-loop face created above.
+const preview=tessellateXYPolygonPlanarFaceWithHole(bundle,{meshId:'plate_preview',revision:0});
+console.log(preview.edgePaths.length); // 8 original outer/inner native edges
+```
+
+Native `10a7ef7832819508bd48e3af4768c54bd3538ae6` consumes the actual unchanged572 bundle. Original Curve endpoints define at most11 vertical slabs. Checked reduced rational midpoint intersections/pairing create original hole-preserving connectivity; exact collapsed triangle pieces alone are omitted. Each emitted corner's UV comes from its actual native pcurve/parameter fraction, then actual owning SurfaceD1 gives position/+Z unit normal. Actual Curve/rational cut binding uses1e-9mm evaluation comparison. This is real native-to-packet lineage, not an independent analytic fixture.
+
+Output is unchanged PreviewPacket0, original `{id,points}` edgePaths, native edge/Curve/source segment/range/loop-role/use-sense provenance and decomposition/native/display report. Slab seams and triangle diagonals are derived display structure, not native edges. Mesh ID is ASCII1..128 distinct from native IDs/Model name; revision0..2147483647. Input retains16384 values/depth12/arrays128/records16/strings128; display<=66trapezoids/264vertices/132triangles/12two-point paths. Rational numerator<=1.2e9, denominator<=40000 and intermediate operations must stay safe integers. Positive CCW world triangles must remain positive in Float32, otherwise reject without healing. Packet bounds derive from actual positions; invalid input and native mesh-ID collisions reject and retain previous results.
+
+[Actual575 handoff](https://github.com/barocss/barocss/issues/575#issuecomment-6019751624). All four authored square loop orientations retain original native data and produce16vertices/8triangles/8paths with mesh/native area84mm2; [1,1] covered, [5,5] cutout and [11,5] outside empty. Actual concaveL/triangle-hole produces20/10/9 and670mm2, excluding its hole/missing quadrant. Triangular outer/triangle-hole produces16/7/6 and70mm2 with one exactly collapsed piece omitted. Native-vs-display area comparison is1e-8+1e-12*max(1,nativeArea)mm2. Every corner and original path resolves actual native Surface/D1/UV/Curve/source/loop references; corrupt inner pcurve/reference rejects and previous bundle/packet stays reusable.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-planar-face-hole-preview-demo.mjs /tmp/barocss-hole-face-preview-prototype
+```
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-575-cad` contains actual bundles/packets/paths/provenance/slabs/limits/area/coverage/receipts and39-module closure. Status is native implemented, GPU serial integration/raster queued. No extrusion, curved/multiple holes, general constrained triangulation, Boolean/solid or manufacturing certificate. Broader validation remains deferred.
+
+## Assigned next: original through-hole shell576
+
+[#576](https://github.com/barocss/barocss/issues/576) is ready and dispatched from native575. It extrudes the actual572 face into real placed annular caps plus outer/inner lateral Surfaces and shared original edge incidence. CombinedN<=12, +Z integer height1..10000mm, N+2faces/2Nvertices/3Nedges/6Nqualified uses. Hole wall normals point into the void; no triangle welding as native identity. Annular caps contribute0 to weighted Euler and expected shell Euler is0, not the naive disk-face V-E+F=2 check. Closed/incidence are combinatorial only, topologyCertified:false/solid:false remain. Actual shell mesh and GPU display are later consumers; no shell result exists yet.

@@ -69,4 +69,4 @@ Broader numerical/resource/performance/unit/package/full/packed/reader/workspace
 
 ## Next checkpoint
 
-GPU resumes existing native #566 -> #567 -> #569 -> #571 -> #572 serial integration from completed574. Each exact child delta is reconciled once with affected native build/demo and necessary static import smoke. CAD575 actively prepares actual native one-hole face packet/Curve paths. Original-shell edge/selection and a visible cutout face need those native inputs. Rounded-box language remains a named later bounded feature, not a new active claim.
+GPU resumes existing native #566 -> #567 -> #569 -> #571 -> #572 serial integration from completed574. Each exact child delta is reconciled once with affected native build/demo and necessary static import smoke. CAD575 actual native one-hole face packet/Curve paths are complete and queued after572; CAD576 is assigned the original through-hole shell. Original-shell edge/selection and a visible cutout face need those native inputs. Rounded-box language remains a named later bounded feature, not a new active claim.
