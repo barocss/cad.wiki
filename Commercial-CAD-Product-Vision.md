@@ -1,10 +1,23 @@
 # Commercial-class parametric and NURBS CAD product
 
+## Local native integration checkpoint (2026-10-06 15:44 UTC)
+
+These native APIs are now prototype-integrated in local develop. The affected CAD build, each actual committed API demo and focused current-host API import run passed before and after each serial merge. This adds native API availability; a new shell-edge raster or browser pointer-selection flow is not implied. Broader validation remains deferred.
+
+| Feature | Exact local merge | Pre / post run | Receipt |
+| --- | --- | --- | --- |
+| #566 Original planar trim face | `62d87a7923f69b9ce292b298b74576302ba4a5b3` | 5.6s / 5.9s | [Integration result](https://github.com/barocss/barocss/issues/566#issuecomment-6019822651) |
+| #567 Original single-loop prism shell | `f67dde183732c923e8b580e28e9c6fc5f69df3d9` | 5.7s / 6.1s | [Integration result](https://github.com/barocss/barocss/issues/567#issuecomment-6019859042) |
+| #569 Actual shell Surface / Curve mesh and paths | `aa4b20668823f03a0bbf50f5371387b49f7936a5` | 5.8s / 6.1s | [Integration result](https://github.com/barocss/barocss/issues/569#issuecomment-6019900648) |
+| #571 Original shell-face ray query | `88f6e746f5a087d98221b728f127c89fc4dd93c3` | 5.1s / 6.4s | [Integration result](https://github.com/barocss/barocss/issues/571#issuecomment-6019936732) |
+
+Each actual native proposal remains immutable. Shared module routes are registered by Execute GPU. Original geometricValidity:not-certified, topologyCertified:false and solid:false limitations remain. CAD #576 is actively implementing the original through-hole shell; native #572 and #575 remain in the preserved serial queue.
+
 ## Current executable checkpoint (2026-10-06 UTC)
 
-GPU #573 capped cylinder is prototype-integrated at `532d4c9a` with actual cap/side pixels, source edits/orbit/invalid retention and old source0/source1 shader controls. [#574 segment capsule](https://github.com/barocss/barocss/issues/574#issuecomment-6019704687) is now prototype-integrated at `bd748960`, with actual rounded-end pixels/helper probes/edit/orbit/retention and prior shader controls passed. GPU now resumes preserved native566/567/569/571/572 serial integration at this completed language checkpoint. [Primitive usage/manual](GPU-Manual-Cylinders-and-Capsules).
+GPU #573 capped cylinder is prototype-integrated at `532d4c9a` with actual cap/side pixels, source edits/orbit/invalid retention and old source0/source1 shader controls. [#574 segment capsule](https://github.com/barocss/barocss/issues/574#issuecomment-6019704687) is now prototype-integrated at `bd748960`, with actual rounded-end pixels/helper probes/edit/orbit/retention and prior shader controls passed. GPU completed native566/567/569/571 serial integration with affected build/API/browser import smoke; native572/575 are next in the existing queue. [Primitive usage/manual](GPU-Manual-Cylinders-and-Capsules).
 
-CAD #572 original planar face with one strict polygon hole is native implemented at `a6c05ad4`; actual build/demo has net84 square-hole and net670 concave-hole, preserved source/native identities and crossing/touch rejection. [#575 actual one-hole face tessellation](https://github.com/barocss/barocss/issues/575#issuecomment-6019751624) is now native implemented at `10a7ef78`: real SurfaceD1/pcurve/Curve packets and native outer/inner paths, hole/notch excluded, affected build/API demo passed. CAD now owns ready [#576 original through-hole shell](https://github.com/barocss/barocss/issues/576). [Cutout-face usage/manual](CAD-Manual-Planar-Holes). GPU serial native566/567/569/571/572/575 integration stays queued at suitable checkpoints.
+CAD #572 original planar face with one strict polygon hole is native implemented at `a6c05ad4`; actual build/demo has net84 square-hole and net670 concave-hole, preserved source/native identities and crossing/touch rejection. [#575 actual one-hole face tessellation](https://github.com/barocss/barocss/issues/575#issuecomment-6019751624) is now native implemented at `10a7ef78`: real SurfaceD1/pcurve/Curve packets and native outer/inner paths, hole/notch excluded, affected build/API demo passed. CAD actively owns [#576 original through-hole shell](https://github.com/barocss/barocss/issues/576). [Cutout-face usage/manual](CAD-Manual-Planar-Holes). GPU continues the remaining native572/575 serial queue; native566/567/569/571 are already prototype-integrated.
 
 Next named increments: original-shell GPU edges/selection, visible hole-face consumer, feasible hole-profile extrusion, workplane sketch UI547 and bounded GPU rounded-box primitive. These require their own satisfied dependencies/contracts before ready. Wider commercial feature inventory remains open. Affected build and short actual run are the current prototype checkpoint; broader validation is deferred. Historical full-gate/old NOW assignments below preserve chronology, not current instructions.
 

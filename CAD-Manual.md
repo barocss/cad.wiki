@@ -1,5 +1,18 @@
 # CAD feature manual
 
+## Local native integration checkpoint (2026-10-06 15:44 UTC)
+
+These native APIs are now prototype-integrated in local develop. The affected CAD build, each actual committed API demo and focused current-host API import run passed before and after each serial merge. This adds native API availability; a new shell-edge raster or browser pointer-selection flow is not implied. Broader validation remains deferred.
+
+| Feature | Exact local merge | Pre / post run | Receipt |
+| --- | --- | --- | --- |
+| #566 Original planar trim face | `62d87a7923f69b9ce292b298b74576302ba4a5b3` | 5.6s / 5.9s | [Integration result](https://github.com/barocss/barocss/issues/566#issuecomment-6019822651) |
+| #567 Original single-loop prism shell | `f67dde183732c923e8b580e28e9c6fc5f69df3d9` | 5.7s / 6.1s | [Integration result](https://github.com/barocss/barocss/issues/567#issuecomment-6019859042) |
+| #569 Actual shell Surface / Curve mesh and paths | `aa4b20668823f03a0bbf50f5371387b49f7936a5` | 5.8s / 6.1s | [Integration result](https://github.com/barocss/barocss/issues/569#issuecomment-6019900648) |
+| #571 Original shell-face ray query | `88f6e746f5a087d98221b728f127c89fc4dd93c3` | 5.1s / 6.4s | [Integration result](https://github.com/barocss/barocss/issues/571#issuecomment-6019936732) |
+
+Each actual native proposal remains immutable. Shared module routes are registered by Execute GPU. Original geometricValidity:not-certified, topologyCertified:false and solid:false limitations remain. CAD #576 is actively implementing the original through-hole shell; native #572 and #575 remain in the preserved serial queue.
+
 Last checked: 2026-10-06. [Other engine manual](GPU-Manual) · [Shared transfer](CAD-GPU-Manual-Transfer)
 
 ## Start here
