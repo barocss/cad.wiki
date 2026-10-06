@@ -37,8 +37,8 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; Typed vector/weight controls DONE #512 at `3269a63e`; NOW [#513](https://github.com/barocss/barocss/issues/513) ready viewport-centered workspace after current #511 serial integration checks |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; NOW [#511](https://github.com/barocss/barocss/issues/511) bounded face incidence, geometric validity explicitly uncertified; topology/solids remain gated |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; Typed vector/weight controls DONE #512 at `3269a63e`; NOW [#513](https://github.com/barocss/barocss/issues/513) RUNNING viewport-centered workspace after completed #511 serial checks |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; Bounded face incidence DONE #511 at `3b5e3acb`, geometry still uncertified; NOW [#514](https://github.com/barocss/barocss/issues/514) isolated validity/shared-edge research; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -685,3 +685,21 @@ Planner will adopt one evidence-backed next product slice after its dependencies
 Later stages remain restricted valid faces -> shared-edge topology -> validated closed
 shell/solid -> bounded original STEP with independent read-back. No generic geometry,
 manufacturing, publication or runtime-kernel guarantee follows from research completion.
+
+### One-face incidence integrated; both next lanes active
+
+[#511 completion](https://github.com/barocss/barocss/issues/511#issuecomment-6007518151)
+is closed v3:done at `3b5e3acbf9fdb902d2d1381809e7e4edebd2a203`. Preserved native
+task917f4bf6, reconciled static-registration candidate23b8c4a2 and exact native/combined
+prechecks/final postcheck all passed.82 native tests,20 actual IGES entities/304 edge
+queries and four selected reader face checks passed;179 legacy artifacts stayed
+byte-identical. Same merged head passed27 host tests/30 frames/15 captured exports
+with typed controls and /parameters.mjs retained alongside the exact /face.js route.
+Saved logs/reader/host/artifact hashes match the completion record.
+
+Native incidence remains geometricValidity:not-certified/solid:false; a valid reader
+representative is not a universal regularity proof or serialized native topology.
+[#513 GPU](https://github.com/barocss/barocss/issues/513) is claimed from3b5e3acb for
+the requested workspace, while [#514 CAD](https://github.com/barocss/barocss/issues/514)
+is claimed for isolated executable validity/shared-edge research. No duplicate wakeups,
+new product scope or publication authority; both next tasks preserve existing contracts.
