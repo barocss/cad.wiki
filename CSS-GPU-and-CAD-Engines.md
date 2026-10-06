@@ -1019,3 +1019,28 @@ an explicit multi-face local project/history encoding; old single-surface applic
 project-v1/history remain intact. GPU owns example transfer after its current525 claim;
 CAD524 remains active in native package/examples. No new package/protocol/version or
 premature ready flag. Subsequent STEP still requires actual solid/schema/reader gates.
+
+### Original restricted solid prechecked; bounded STEP research next
+
+[#524 handoff](https://github.com/barocss/barocss/issues/524#issuecomment-6009289309)
+is clean49e484c188263013ce7b42d7fdc929f3da65fe62,precheck0/113tests/archive replay,
+all1164retained hashes checked. Original single-owned-snapshot solid report preserves
+old shell/local status/751old artifacts/28old modules. Only new /box-solid.js depends
+on existing box-shell; GPU received one current525 history/project serial gate handoff.
+Final native+host integration remains pending;526 transfer stays blocked524/525.
+
+[#527](https://github.com/barocss/barocss/issues/527) is ready/dispatched isolated CAD
+research on unchanged524archive: one selected AP214/Part21 subset, four original validated
+boxes, ORIGINAL private bounded STEP bytes and installed independent actual shared-topology/
+unit/geometry/area/volume read-back with eight named byte negatives. No kernel writer or
+solid constructor supplies original output. Primary [Part21 header/syntax](https://www.steptools.com/stds/step/IS_final_p21e3.html)
+and [AP schema reference](https://steptools.com/docs/stp_aim/stplib.html) support starting
+protocol research; full edition/entity/unit/orientation/WHERE dependencies still need explicit
+closure before product readiness. Merged schema/ARM examples alone are insufficient.
+
+Installed reader ReadFile/TransferRoots/FileUnits/StepModel/BRepGProp/TopExp/IsSame are
+available; IndexedMap alias is unavailable in this8.x runtime, so bounded identity dedup
+is specified. No dependency download. Private research is independent of pending524 host
+integration; product writer adoption requires final524 AND proven research. Existing525
+claim/focus fixes and original archived inputs preserved. Full commercial CAD remains the
+part-first/BOTH-direction roadmap, with sketch/feature/freeform/assembly stages still gated.
