@@ -604,3 +604,25 @@ NEXT candidates: native first-partial/boundary inspection on accepted objects af
 explicit geometric-validity controls for the supported face subset; bounded multi-face shared-edge
 incidence only after one-face evidence; closed-solid/STEP only after genuine face/shell validity.
 No generic CAD or manufacturing guarantee and no release/model-experiment authority is added.
+
+### Owner-requested workspace redesign queued behind typed authoring
+
+[#513](https://github.com/barocss/barocss/issues/513) records the owner's request for a
+viewport-centered desktop CAD/GPU sample workspace with a visible, tested local screen.
+It is blocked on #512's exact pre/post completion and final control/DOM reconciliation;
+#512 and #511 keep their running claims. Execute GPU alone owns the subsequent
+examples/cad-preview work. CAD native incidence remains disjoint.
+
+The design retains accepted object selection/inspection, actual native creation records,
+source-v0/v1, typed vector/weight authoring, camera/grid/display and selected IGES download.
+Diagnostics collapse; desktop1440x900 and narrow390x844 real screenshots, keyboard/focus
+and overflow checks supplement unchanged actual framebuffer/download/OCP lineage gates.
+Scene labels must describe accepted data even when pending fixture/source edits fail.
+Rounded labels are presentation only; control-point/sample bounds, uncertified deviation,
+software backend and open-geometry limits stay explicit.
+
+The independent chat stopped implementation after the owner's role correction. Its dirty
+four-file local design is reference-only, not an adopted result. Preserve that checkout;
+reconcile useful visual pieces onto verified #512 develop instead of copying stale app/browser
+files. No engine/schema change, product push, new Work, deployment or publication is authorized.
+Planner recorded one scope notice to the existing GPU Work; #513 has not been dispatched or claimed.
