@@ -798,3 +798,34 @@ actual corrected mouse/pixels/native invariance and existing selected export gat
 retained log hashes verified. Loopback51208 serves corrected view. GPU now performs515
 serial registration/native+host integration; CAD518 is claimed/active.517 remains held
 for that current integration and final host reconciliation.
+
+### Usable CAD workflow is the immediate product priority
+
+Owner direction2026-10-06: continuously prepare CAD features and reach a directly usable
+CAD program quickly. The first executable authoring workflow is create dimensioned
+sketch-based surfaces -> edit dimensions -> orbit -> save/reopen -> continue editing
+-> original selected IGES. Existing native construction enables this immediately.
+[#521](https://github.com/barocss/barocss/issues/521) is ready priority10 and dispatched
+once to GPU: explicit Sheet/Quarter-cylinder wall creation and dimension updates with
+actual source/native/frame/export provenance. Geometry is open surfaces; labels remain
+truthful. [#522](https://github.com/barocss/barocss/issues/522) is blocked521,priority15:
+strict bounded local accepted-project file round trip and safe primitive provenance.
+[#517](https://github.com/barocss/barocss/issues/517) diagnostic native queries is held
+priority70 until those same-file lifecycle changes are reconciled.
+
+[#515 final completion](https://github.com/barocss/barocss/issues/515#issuecomment-6008210992)
+passed atedea773beb8b22b3c9eb36bc0858db04ad858bb5:90 CAD tests,29host tests,30actual
+frames,15current selected exports,14reader faces/133common queries,223unchanged old
+artifacts. Seven retained result hashes matched; /adjacency.js registration and corrected
+orbit passed exact combined pre/post. Separate native geometry/incidence remains open,
+not-certified locally, with no sewn shared edge or solid topology interchange claim.
+
+CAD[#518](https://github.com/barocss/barocss/issues/518) continues independent bounded
+orthogonal research. Prepared [#519](https://github.com/barocss/barocss/issues/519)
+is blocked on518 recommendation: additive exact orthogonal common-edge incidence,
+compatibility and strict qualified ownership. [#520](https://github.com/barocss/barocss/issues/520)
+is blocked519: original six-face axis-box closure/orientation/validity research using
+separate per-face Models under existing bounds. No premature ready flags or duplicate
+claim. Later product shell/solid then original bounded STEP/read-back are gated by
+actual native validity, not reader IsValid/counts alone. These engine stages progress
+in parallel with practical authoring; no additional permanent Work or release dispatch.
