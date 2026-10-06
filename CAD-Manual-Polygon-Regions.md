@@ -26,3 +26,18 @@ The existing native smoke/demo and result are recorded in [#561 handoff](https:/
 ## Next implementation
 
 [#562](https://github.com/barocss/barocss/issues/562) actively triangulates these original regions into filled existing GPU preview packets, including concaveL. Source boundary order/collinear vertices remain, output triangles are CCW/+Z, and triangle3 gets one interior centroid to preserve packet0's four-vertex minimum. API output is display geometry with explicit source/affine UV provenance, not a trimmed face/solid or new source grammar. A working short run will update this page; no completed triangulation is claimed yet.
+
+## Filled preview prototype #562 now runs natively
+
+Native `c49691f8` adds `tessellateXYPolygonRegion(curve,{meshId,revision}) -> {packet,region,report}`. Actual CAD build and demo exited0: triangle4vertices/3triangles/area4.5, concaveL6vertices/4triangles/area7 with the missing quadrant left empty, CW source order retained and crossed input rejected. Existing PreviewPacket0 is used, with explicit original vertex/Curve parameter and affine bounding-plane UV provenance. The mesh ID is derived display identity, not an authored Surface ID.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-preview-demo.mjs /tmp/barocss-filled-region-prototype
+```
+
+[Native handoff](https://github.com/barocss/barocss/issues/562#issuecomment-6017096803). GPU raster/integration is queued, not yet proved by this native run. Broader validation remains deferred.
+
+## Next active 3D increment
+
+[#563](https://github.com/barocss/barocss/issues/563) extrudes the real region/cap triangulation along +Z into a capped concave prism preview with outward flat side quads. Its target example Larea7 xdistance6 gives volume42/area110. It remains active implementation, not completed. Generated closed mesh/analytic metrics will not imply generic B-Rep cap/solid/STEP certification.
