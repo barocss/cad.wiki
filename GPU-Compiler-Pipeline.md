@@ -4,7 +4,7 @@
 
 Owner2026-10-06 asked GPU to own grammar, parser, compiler and transformers beyond CAD support. Execute GPU confirmed actual scene.ts/parseScene, compiler.ts/compileScene and mesh-packet.ts/prepareMesh on develop56f851df. The current @scene language supports bounded spheres/boxes and styles; its original GLSL backend and independent indexed-mesh backend are already implemented. AST/explicit semantic analysis/common render IR are the next bounded architecture feature.
 
-[Feature552](https://github.com/barocss/barocss/issues/552) is the authoritative executable contract. It is prepared BLOCKED on running526 exact final native-box/current-host gates and revised543 native integration/current-host compiler caller migration. It is not v3:ready and is not a second current claim. Priority6 precedes practicalBox546 priority10 after these dependencies pass. Planner checks revised actual APIs/evidence before one dispatch.
+[Feature552](https://github.com/barocss/barocss/issues/552) is the authoritative executable contract. It is prepared BLOCKED on completed526 exact native-box/current-host gates at53479e and and revised543 native integration/current-host compiler caller migration. It is not v3:ready and is not a second current claim. 526 is now verified closed; the remaining final gate is543 current-host integration. Priority6 precedes practicalBox546 priority10 after this gate passes. Planner checks revised actual APIs/evidence before one dispatch.
 
 ## First pipeline
 
