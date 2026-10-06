@@ -80,6 +80,6 @@ Expected IR2 and[20,35,-10]. Scene1 objects own `rotateDegrees`; old Scene0 obje
 
 Use local root **GPU · Rotated box** at `/#rotated-box`. Actual affected build and short Chrome WebGL2/SwiftShader smoke passed: combined-axis CPU inverse controls, non-cubic-box pixel edits, invalid input retained frame, orbit retained source, and unchanged source0 shader hashes/render. [Exact receipt](https://github.com/barocss/barocss/issues/570#issuecomment-6019266700). Evidence `prototype-570-post/index.json` retains source/AST/IR/execution/camera/PNG/backend/head. Software rendering establishes functional pixels, not physical GPU speed. Broader validation is deferred.
 
-## Next primitive — not available yet
+## Cylinder — prototype integrated
 
-[#573](https://github.com/barocss/barocss/issues/573) is assigned source1 capped cylinder, local Y/full-height/radius with the same rigid rotations. Its build/render result is pending. It will not extend default source0. Capsule, groups, CSG and scale remain planned.
+[#573](https://github.com/barocss/barocss/issues/573#issuecomment-6019477932) is integrated at `532d4c9aaddf6983883375e01fe66ebd96d8292d`: explicit source1 cylinder, localY radius/full height, rigid rotation and real **GPU · Cylinder**. Affected build and actual browser smoke passed; broader validation is deferred. [Usage/defaults/version boundaries and actual evidence](GPU-Manual-Cylinders-and-Capsules). Default source0 still rejects cylinder. Capsule574 is the assigned next primitive, not available yet.

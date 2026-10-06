@@ -2,9 +2,11 @@
 
 ## Current executable checkpoint (2026-10-06 UTC)
 
-GPU #570 source1 rotation is prototype-integrated at `917da5ad` with an actual visible Rotated box; GPU now owns ready [573 source1 capped cylinder](https://github.com/barocss/barocss/issues/573). CAD #571 original native shell face-ray queries are implemented at `80fcaef1` with affected build/actual API demo, integration queued after #566/#567/#569. CAD now owns ready [572 one-hole planar trim face](https://github.com/barocss/barocss/issues/572) under #531/#535. [Function manual](CAD-Manual-Polygon-Regions) and [GPU language manual](GPU-Manual-Scene-Language) retain actual usage/limits.
+GPU #573 capped cylinder is prototype-integrated at `532d4c9a` with actual cap/side pixels, source edits/orbit/invalid retention and old source0/source1 shader controls. GPU now owns ready [#574 segment capsule](https://github.com/barocss/barocss/issues/574). [Primitive usage/manual](GPU-Manual-Cylinders-and-Capsules).
 
-The wider commercial feature inventory stays open. Next named increments: capsule primitive; original-shell GPU edges/selection; one-hole face tessellation; workplane sketch UI #547; feasible hole-profile extrusion. They require their own satisfied native dependencies and bounded contract before ready. Affected build and short actual run are the owner's current prototype checkpoint; broader validation is deferred. Historical full-gate/old NOW assignments below preserve chronology and do not override these current claims or owner policy.
+CAD #572 original planar face with one strict polygon hole is native implemented at `a6c05ad4`; actual build/demo has net84 square-hole and net670 concave-hole, preserved source/native identities and crossing/touch rejection. CAD now owns ready [#575 actual one-hole face tessellation](https://github.com/barocss/barocss/issues/575). [Cutout-face usage/manual](CAD-Manual-Planar-Holes). GPU serial native566/567/569/571/572 integration stays queued at suitable checkpoints.
+
+Next named increments: original-shell GPU edges/selection, visible hole-face consumer, feasible hole-profile extrusion, workplane sketch UI547 and bounded GPU rounded-box primitive. These require their own satisfied dependencies/contracts before ready. Wider commercial feature inventory remains open. Affected build and short actual run are the current prototype checkpoint; broader validation is deferred. Historical full-gate/old NOW assignments below preserve chronology, not current instructions.
 
 # EFFECTIVE OWNER DIRECTION — IMPLEMENT THE PROTOTYPE FIRST
 

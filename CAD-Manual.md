@@ -48,3 +48,7 @@ Related direction: [Native model specification](CAD-Native-Model-Spec) · [Featu
 Implement -> affected build -> short real run -> next feature. Older full-gate requirements in historical records are superseded for current GPU/CAD prototype development. New entries must say prototype build/run checkpoint or fully validated according to actual evidence. Unit/full/reader/packed/all-browser campaigns are deferred; existing evidence is preserved. Function manuals follow actual implemented usage without blocking development on another proof campaign.
 
 Current visible prototype: [Box workspace](http://127.0.0.1:51208/workspace.html#box), #546 at5f9ff0e8. New integrations use affected build/run only; historical full proofs and deferred validation are separate.
+
+## Original one-hole planar trim feature
+
+[Planar faces with holes](CAD-Manual-Planar-Holes) documents actual native572 construction, two-loop identity and point classification. Native build/demo passed; integration is queued. Assigned575 adds hole-preserving actual Surface/D1 tessellation with original boundary paths. Broader validation is deferred.
