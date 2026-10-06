@@ -759,3 +759,35 @@ NEXT remains bounded native queries (#517), orthogonal-axis two-face adjacency r
 after515, closed-shell/solid validity after global orientation/adjacency, and original
 bounded STEP after validated solid topology. The current515 first slice is coplanar and
 does not establish differently oriented box faces or closed-shell readiness.
+
+### Coplanar adjacency prechecked; orthogonal feature research assigned
+
+[#515 native handoff](https://github.com/barocss/barocss/issues/515#issuecomment-6008019918)
+is clean at4a0ad90a58e51b2063fc32240f86cf1cbff55bc4; mandatory precheck0/90tests,
+14 actual reader faces/133 shared queries and223 unchanged legacy artifacts passed.
+Planner checked all484 retained artifact hashes and exact /adjacency.js registration
+proposal. GPU received one handoff and owns final serial registration/integration and
+same-head native+actual-host/browser/captured-IGES postchecks before closure. This is
+prechecked coplanar incidence, not finished host compatibility or shell/solid topology.
+
+[#516 mouse orbit](https://github.com/barocss/barocss/issues/516#issuecomment-6008021588)
+passed exact29tests/30frames/15exports at0c122ebf, with actual mouse/readPixels change,
+unchanged native geometry/IGES/model revision and capture/cancel/release controls.
+Its six retained result hashes match. Owner then requested vertical direction correction;
+GPU owns this active follow-up first. Do not mark the latest corrected preview ready from
+the earlier result. #517 native queries stays blocked until current view/lifecycle and
+serial515 host integration are reconciled; no concurrent preview owner.
+
+[#518](https://github.com/barocss/barocss/issues/518) is the next dispatched CAD research,
+using unchanged prechecked515 archive, private scripts only. Fixed left O+uA+vB/right
+O+A+uC+vB with A,B,C on mutually different coordinate axes gives a bounded orthogonal
+candidate:12 pairs/24 actual per-face exports, explicit opposite common traversal,
+qualified wrapper/local IDs and independently checked exact coefficients/graph/reader
+controls. Current coplanar API must reject these orthogonal inputs. Research normals
+are perpendicular at the crease, not one smooth shared normal; no sewing/IsSame or
+serialized topology claim. Later product adoption requires completed515 postchecks and
+an executable518 recommendation. CAD does not edit/integrate product code here.
+
+NEXT: accepted native D1/boundary queries517; bounded orthogonal incidence after518;
+exact six-face global closure/orientation and original solid validity; original bounded
+STEP/read-back only after validated solid. Packages remain private experimental.
