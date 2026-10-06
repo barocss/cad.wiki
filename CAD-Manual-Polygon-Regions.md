@@ -4,7 +4,7 @@
 
 ## Availability
 
-#561 native prototype at `d8caaa09` builds and runs; triangle area4.5, concaveL area7 and bowtie rejection were actually checked. Full/unit/packed/independent-reader/replay campaigns are deferred by owner. Prototype integration is queued to GPU.
+#561 native prototype `d8caaa09` is now locally prototype-integrated at `73a952a8e1ab9da105bd5cece890ef9a37d3900d` through task `7a807529e795164acc49b60050e1f2e750967df6`. Affected builds and short actual API/browser import runs passed on task and merged head; triangle area4.5, concave L area7 and bowtie rejection were checked. [Integrated result](https://github.com/barocss/barocss/issues/561#issuecomment-6017620226). Actual filled-L/prism raster remains queued in #565. Full/unit/packed/independent-reader/replay campaigns are deferred by owner.
 
 ## Usage and result
 
