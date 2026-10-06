@@ -42,6 +42,31 @@ Polyline D1 rejects exact internal integer knots. Circle D1 rejects exact intern
 
 [#553 profiles](https://github.com/barocss/barocss/issues/553) · [#554 rational arcs](https://github.com/barocss/barocss/issues/554). References: `src/xy-profile.ts`, `src/xy-arc.ts`.
 
-## Assigned next: editable XY sketch intent583
+## Native editable XY sketch intent583 (integration queued)
 
-[583](https://github.com/barocss/barocss/issues/583) is a ready/dispatched native child of547, not an available editor/API yet. It wraps actual553 original profiles in distinct `barocss-xy-sketch` version0/mm/XY intent with0..8 ordered line/open-polyline/rectangle profiles, combined authored points<=128, stable point/corner IDs, atomic numeric/upsert/remove operations and actual native Save/Open file rebuild. Empty sketch is valid. Existing-profile point count/order/IDs and kind remain stable; changed topology needs a later fresh-ID profile. Existing parent builders, constraints and document formats remain unchanged. CAD owns native implementation; GPU later provides workplane UI. Assigned affected build and actual API/file demo only; broader validation deferred.
+Implemented at immutable `a6705795018500757badfc8b27cd95f74fe18a8d`, parent581 `70b7f4fe47ad994a96dd7c5270b346de5b840030`. Actual affected CAD build and native API/file demo exit0;18 invalid-input families reject with prior caller data reusable. [Native handoff](https://github.com/barocss/barocss/issues/583#issuecomment-6021728508). GPU received this child integration handoff once after active584. Final current-host integration and workplane UI547 remain pending; broader validation deferred.
+
+Use evaluateXYSketchDocument, updateXYSketchDocument, serializeXYSketchDocument and parseXYSketchDocument on distinct barocss-xy-sketch version0/mm/xy. Example:
+
+```js
+const doc = {format:'barocss-xy-sketch',version:0,id:'draft',lengthUnit:'mm',workplane:'xy',profiles:[]};
+const initial = evaluateXYSketchDocument(doc);
+const added = updateXYSketchDocument(initial.document,[{kind:'upsert',profile:{id:'line_A',kind:'line',points:[{id:'a0',xy:[0,0]},{id:'a1',xy:[10,0]}]}}]);
+const text = serializeXYSketchDocument(added.document);
+const reopened = evaluateXYSketchDocument(parseXYSketchDocument(text));
+```
+
+Retain owned document/profiles/report. Each profile evaluation calls actual original553 buildXYProfile and returns source0/Model/Curve/report, pointBindings with authored point/corner ID, original Curve ID, actual pole index and parameter. Rectangle poles0/4 bind the same first authored corner at parameters0/4. C0 join derivative rejection and regionCertified:false/face:false/solid:false remain.
+
+Document admits ordered0..8 profiles, combined authored points/corners<=128, globally distinct ASCII1..64 identities. Lines have2 point records, open polylines2..64; rectangles have originMM,widthMM,heightMM and4 cornerIds. Numeric upsert preserves existing kind, count and point/corner IDs/order; additions append, remove resolves, each target once in1..8-operation whole-candidate batch. Changed topology needs accepted removal followed by a fresh-ID profile. Every remaining profile actually recompiles before adoption. Original builder limits remain finiteXY±10000mm, segments>=0.001mm, rectangle dimensions0.001..10000mm and resulting corners in bounds.
+
+Save/Open execute complete original intent. Actual file preserves coordinate order and authored−0, omits caches/source/Model/metrics/revision/camera/constraints/certificates. UTF-8<=128KiB, bounded lexical duplicate decoded-key guard before JSON.parse,4096values/keys/depth8/arrays64/records12/strings128; exact fields/own dense plain data. Unsupported formats/fields/accessors, zero lines/closed polylines/invalid rectangles/duplicateIDs/missing removals/repeated targets/changed topology reject. Native API availability does not supply screen drawing/snap/constraints or other workplanes.
+
+Actual empty→line/polyline/rectangle add→line endpoint12/rectangle width6→remove polyline→real Save/read/Open→rectangle height5, native points[26,5,0]/[20,5,0] and stable IDs passed. Evidence `/Users/user/.barocss-ai/v3/evidence-583-cad`,44 native module records.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-sketch-document-demo.mjs /tmp/barocss-xy-sketch-prototype
+```
+
+Next CAD child [585](https://github.com/barocss/barocss/issues/585) is assigned, not implemented: actual583 sketch rectangle inputs and555 source2 extrusions, bounded typed length dependencies, stable separate output bodies, atomic rebuild/suppression and native Save/Open. Wider551 tree/constraints/assembly/topology-reference scopes remain planned.

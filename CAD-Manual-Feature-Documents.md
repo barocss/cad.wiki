@@ -97,3 +97,7 @@ This separately named document0 is not source2, Model0 or application project1. 
 [#557 verified native handoff](https://github.com/barocss/barocss/issues/557#issuecomment-6013709078) · [#551 broader feature workflow](https://github.com/barocss/barocss/issues/551). Reference: `src/axis-rectangle-feature-document.ts`.
 
 Existing examples: `examples/cad-nurbs/axis-rectangle-feature-document.json`, `axis-rectangle-feature-document-demo.mjs`.
+
+## Assigned native multi-feature child585
+
+[585](https://github.com/barocss/barocss/issues/585) freezes a distinct native graph format: embedded actual583 XY sketch,1..8 typed length literal/offset parameters with stable topological dependency order,1..4 original555 rectangle extrusion features and separate body identities. Shared height edits and actual sketch numeric changes rebuild all active outputs in one candidate; suppression retains references, missing/cyclic/deleted/unsupported inputs reject before publication. Native file stores intent only. CAD owns this isolated native child froma6705795; final GPU integration waits583. This first551/534 foundation is assigned/dispatched, not an implemented generic feature graph, Boolean union, UI tree or assembly. Broader validation remains deferred.
