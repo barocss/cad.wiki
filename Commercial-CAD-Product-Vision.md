@@ -1,0 +1,50 @@
+# Commercial-class parametric and NURBS CAD product
+
+## Owner-selected final target
+
+2026-10-06: the owner explicitly set a commercial-class CAD tool as the final objective and selected BOTH directions: parametric mechanical part design first, then NURBS curve/surface design. This vision and [live goal #503](https://github.com/barocss/barocss/issues/503) supersede older foundation-only goal wording. Earlier original-engine results remain valid evidence in [CSS GPU/CAD engine history](CSS-GPU-and-CAD-Engines).
+
+Users should design, dimension, modify, assemble, validate, save/reopen and exchange useful parts and freeform shapes in one coherent interactive tool. Original @barocss/cad native geometry/features and @barocss/gpu rendering form the foundation. CSS-shaped source and structured native data remain documented authoring interfaces; routine users operate modelling tools without having to hand-write CSS. Actual native geometry is authoritative and screen triangles are derived views.
+
+## Delivery sequence
+
+| Stage | Product capability | Readiness gate |
+|---|---|---|
+| 1. Usable part workflow | Supported shape creation/dimensions, selection/orbit, Undo/Redo, local project round trip, closed box preview and supported interchange | Actual blank-to-saved-part UI/native/file/PNG/export tasks, resource/failure controls and exact integrated commits |
+| 2. Constrained sketches | Plane-based profile tools, dimensional/geometric constraints and useful editing diagnostics | Original bounded solver contract, under/over/fully constrained states, contradictions/degeneracy and stable IDs |
+| 3. Parametric features | Editable feature tree/recomputation; scoped extrude/revolve/hole/pattern/loft/sweep/Boolean/fillet/chamfer | Each supported operation's original geometry/topology subset, dependency/rollback/persistent reference rules and solid/negative/reader proof |
+| 4. NURBS/freeform design | Control points/weights/knots/degrees, continuity-aware curve/surface construction, supported trimming/join/intersections | Original-domain rational accuracy and singular/continuity/trim/topology controls, actual authoring/export workflows |
+| 5. Assemblies | Part instances/transforms, hierarchy and bounded mates/alignment | Identity/units/document/solver state contracts, real multi-part edits and measured scale/resource behaviour |
+| 6. Exchange and engineering output | Supported original STEP/IGES import/export, migrations/measurements/properties and later supported drawing formats | Primary schema/entity/unit/reference definition, actual writer/reader bytes and identity/geometry/orientation/area/volume/corruption controls |
+| 7. Commercial comparison quality | Coherent part/freeform task completion, reliability, practical interaction and measured performance | Owner-selected reference task corpus, supported capability matrix, long-session/file recovery/regression and controlled timing/memory comparisons |
+
+These stages are product direction, not ready implementation assignments. Larger geometry operations may first require original intersections, trimming, B-Rep, constraint or persistent topology machinery. Each capability is narrowed to an executable researched slice with explicit dependencies before an Execute claim. The two directions can progress independently where actual dependencies and disjoint ownership allow.
+
+## Current foundation and immediate queue
+
+Current completed foundation includes original bounded scene/NURBS engines, actual native-surface-to-GPU drawing, original extrusion/D1/boundaries/fixed incidence, a verified workspace, actual typed creation/editing, local project Save/Open and original restricted outward axis-box shell. The latest shell integration is6be6998d44ba749f1d7f818c45fb0a0b1755576d. It retains solid:false/solidProductImplemented:false; the next derived original solid report remains #524 until its own gates pass.
+
+- NOW GPU: [#525 modelling history](https://github.com/barocss/barocss/issues/525), after exact shell integration, preserving current camera/project schema/primitive editing.
+- NOW CAD: [#524 restricted original solid validity](https://github.com/barocss/barocss/issues/524), one owned snapshot and independent actual native/reader controls.
+- NEXT gated transfer: [#526 six-face native box to GPU](https://github.com/barocss/barocss/issues/526), native source->face->packet->real PNG lineage, units/indices/normals/bounds/resource identity.
+- NEXT after transfer: practical Box Create/Update and explicit whole-box project/history representation, separately scoped from the existing single-surface file.
+- NEXT after validated solid: original bounded STEP schema/writer/read-back feasibility; primary reference notes exist, actual protocol selection and full entity dependencies remain open.
+- NEXT product discovery: smallest useful constrained sketch/profile and editable-feature-graph research based on actual document/native IDs; NURBS authoring remains a named roadmap direction.
+
+Native-query diagnostic [#517](https://github.com/barocss/barocss/issues/517) remains lower priority and needs current history/project lifecycle reconciliation. Routine core/package/consumer milestones do not complete the commercial product goal.
+
+## Acceptance and comparison
+
+Track four evidence levels separately: researched subset, implemented native capability, verified interactive workflow and release-ready product. A foundation box/STEP demonstration proves its supported subset; full product acceptance follows representative task sets covering both owner-selected directions.
+
+Representative future task families include dimensioned mechanical brackets/enclosures, profile-driven feature edits with dependency recomputation, freeform curves/lofts/surfaces, and multi-part alignment. Select actual reference tasks with the owner when the relevant capabilities exist. Measure geometric correctness, whole-task completion, interaction recovery, native/file identity, runtime and memory with controlled same-environment comparisons. Do not declare parity from feature-name lists or fixture counts.
+
+Retain exact source/native/feature/constraint/topology/preview/actual PNG/project/export/reader SHA/hash lineage. Unsupported operations and numerical limits must be explicit. A reader's acceptance, Euler count or positive volume alone cannot certify arbitrary solids. Keep original supported validity distinct from selected floating comparisons and sampled preview accuracy.
+
+## Ownership and operating boundaries
+
+Planner owns final vision, current goal/Issues/Wiki, research adoption and executable scopes. GPU and CAD retain disjoint implementation ownership; GPU alone serially integrates clean prechecked branches and runs exact merged-head native/current UI/file/export checks before closure. Preserve active claims and prepare one genuinely ready task per available lane plus3–5 useful candidates; IDLE at a real dependency is valid.
+
+Development remains local and GPU/CAD packages private experimental until an approved release scope changes. The commercial target adds no automatic product push/PR/deploy/publish, paid/live-model run, download, extra permanent Work/model/supervisor/schedule or inactive Review restart. Existing approved Release0.12.2/inherited render metadata/kiosk recordings remain preserved. Original engine implementation and independent OCP test consumption remain distinct.
+
+All new public records are English. Owner messages are concise Korean and focus on major completion, material failures or actual decisions. Continue preparing the next smallest useful feature against this final product goal without routine approval prompts.
