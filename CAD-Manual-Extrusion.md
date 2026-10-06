@@ -84,9 +84,9 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-shell-demo.mjs /tmp/barocss-circle-prism-shell-prototype
 ```
 
-### Original curved-shell preview596 — native implemented
+### Original curved-shell preview596 — prototype integrated
 
-Clean native SHA `bca36b42708d5323c47cc5bf1e8dd73d857c12a4`, immutable595 parent2bac84e2. Affected CAD build and one actual packet/provenance/artifact demo passed0. [Native handoff](https://github.com/barocss/barocss/issues/596#issuecomment-6025228731). Planner checked clean exact HEAD/base, four CAD/cad-nurbs-only paths and matching build/demo receipt. GPU integration is queued once; native packet admission is separate from actual raster interoperability.
+Clean native SHA `bca36b42708d5323c47cc5bf1e8dd73d857c12a4`, immutable595 parent2bac84e2. Affected CAD build and one actual packet/provenance/artifact demo passed0. [Native handoff](https://github.com/barocss/barocss/issues/596#issuecomment-6025228731). Planner checked clean exact HEAD/base, four CAD/cad-nurbs-only paths and matching build/demo receipt. GPU integrated this child once: task `922e3cc0d0044fba607f3d52dae5addfae142fb7` → local develop `09952a2d71636b20d5a75394535bf5808b2d393b`. Exact affected CAD build, actual packet/artifact demo and focused current-host API import passed at both heads (15.8s/22.9s); 50 served modules match the immutable native proposal and 49 runtime modules load. [Integration receipt](https://github.com/barocss/barocss/issues/596#issuecomment-6025284970). Broader validation is deferred. Native availability and GPU packet admission remain separate from actual raster interoperability.
 
 ```js
 import {buildXYCirclePrismShell,tessellateXYCirclePrismShell}
@@ -115,7 +115,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-shell-preview-demo.mjs /tmp/barocss-circle-prism-shell-preview-prototype
 ```
 
-GPU [598 actual circle-prism/THREE-edge consumer](https://github.com/barocss/barocss/issues/598) is now ready/dispatched after the real596 handoff; it first integrates596, then creates actual source/bundle/packet/GPU/PNG lineage. Its raster completion remains pending.
+GPU [598 actual circle-prism/THREE-edge consumer](https://github.com/barocss/barocss/issues/598) is now ready/dispatched after the real596 handoff; 596 is integrated, and598 now creates actual source/bundle/packet/GPU/PNG lineage. Its first short consumer run is reported passed; exact merged-head raster completion remains pending.
 
 ### Authored circle extrusion feature599 — planned
 
