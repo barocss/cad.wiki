@@ -148,12 +148,30 @@ node examples/cad-nurbs/xy-arc-sketch-document-demo.mjs /tmp/barocss-arc-sketch-
 
 Native build/demo and integrated affected build/API-file/import receipts passed at the recorded exact heads. Unit/reader/packed/archive/package/full/gallery/numerical/performance campaigns remain deferred. A later bounded548 consumer must use these actual Curves and identities before claiming visible arc authoring.
 
-## Assigned original circular planar face590
+## Original circular planar face590
 
-[590](https://github.com/barocss/barocss/issues/590) is ready/dispatched, **planned native implementation** from immutable589. This is a distinct rational-circle planar trim family: actual unchanged554 world Curve, original plane Surface, affine rational UV pcurve, ONE shared seam vertex/closed edge/forward use and bounded native-mm point classification. Current four-boundary FaceBundle and integer polygon face remain strict. A sampled polygon cannot become the original circle boundary. The full exact construction, UV/world units, canonical admission,1e-7mm query tolerances and actual finite native point/D1/file oracles are frozen in the Issue.
+**Native implemented; GPU integration pending**. Clean native `b5606dc22eb939588b8004cef7ad9818e66edd26`, immutable589 base `920c915c9980015c1aaeaae0a0735f805669edd5`. Actual affected CAD build and same construction/query/file demo passed, including decimal correction and18 invalid-input controls. [Native handoff](https://github.com/barocss/barocss/issues/590#issuecomment-6023948834). This is not yet a visible disk or a cylinder.
 
-Later disk/cap display must consume actual admitted Curve/Surface outputs. No circle face/mesh/cylinder/capped solid/general trim/Boolean/commercial certificate is available solely from this assignment. `geometricValidity:not-certified`, topologyCertified:false and solid:false remain planned conservative output limits. Wider curved parts and freeform requirements remain open.
+```js
+import { buildXYCirclePlanarFace, validateXYCirclePlanarFaceBundle,
+  classifyXYCirclePlanarFacePoint } from './packages/barocss-cad/dist/index.js';
+const face = buildXYCirclePlanarFace(
+  {kind:'circle', id:'disk_outline', center:[2,-3], radius:4},
+  {faceId:'disk_face'});
+validateXYCirclePlanarFaceBundle(face.bundle);
+classifyXYCirclePlanarFacePoint(face.bundle, [2,-3,0]); // inside
+classifyXYCirclePlanarFacePoint(face.bundle, [6,-3,0]); // boundary, original edge
+classifyXYCirclePlanarFacePoint(face.bundle, [6,1,0]); // outside, supporting-square corner
+classifyXYCirclePlanarFacePoint(face.bundle, [2,-3,.01]); // off-plane
+```
 
-### Decimal UV correction in active590
+Actual unchanged554 rational world Curve plus original XY degree1 plane Surface and affine rational UV pcurve retain ONE seam vertex/closed edge/forward use. Canonical admission rebuilds exact original coefficients/references. IDs1–64, radius0.001–10000mm and original computed-pole bounds apply. Fractions are supported. Point queries use fixed plane/radial tolerance1e-7mm; outside Surface domain returns surfaceUV:null, without snapping/clamping. Native circle interior-knot D1 refusal remains. Reference area is analytic pi*r*r, not a general certified trim integral. geometricValidity:not-certified, topologyCertified:false, solid:false. Old four-boundary FaceBundle/polygon rules remain strict.
 
-The actual request `center:[0.2,0.2], radius:0.1` exposed a concrete construction failure: dividing by separately calculated `2*r` gave a boundary UV of1.0000000000000002, outside the strict Surface domain. [Failure receipt and correction](https://github.com/barocss/barocss/issues/590#issuecomment-6023864314). The reconciled contract maps original circle poles with the actual represented plane spans `(x1-x0)` and `(y1-y0)`. Original world Curve/Surface poles and domains remain unchanged. No clamp, snap or validator relaxation is allowed. The decimal witness joins the same affected build/native demo; correction completion and integration remain pending. Broader numerical validation is deferred.
+The initial decimal request centre[.2,.2]/radius.1 failed with boundaryUV1.0000000000000002 under ideal2*r division. Its exit1 receipt is retained. The reconciled actual native correction maps through represented Surface spans `(x1-x0),(y1-y0)` and preserves original world Curve/Surface poles and strict domains. Final actual demo passes the decimal witness; broader numerical validation remains deferred. [Failure and correction](https://github.com/barocss/barocss/issues/590#issuecomment-6023864314).
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/circle-planar-face-demo.mjs /tmp/barocss-circle-face-prototype
+```
+
+[592 original circle-face display packet and edge provenance](https://github.com/barocss/barocss/issues/592) is ready/dispatched from this native head. Planned actual Curve/pcurve/Surface sampling, fan mesh and ONE native rational edge path must be implemented and integrated before a GPU disk claim. No sampled polygon replaces the native circle. General trims/intersections, cap/wall shells, solid certification and commercial parity remain open.

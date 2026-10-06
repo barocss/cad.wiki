@@ -175,7 +175,7 @@ Missing remove, repeated target, changed body identity, recycled identities, inv
 
 ### Native typed parameter lifecycle589
 
-**Prototype-integrated**, merge `e4f01fa3731655efa153edbd7e35685283334b0f`, task `018d207601bd56ffff60be028e7d9b57a6e42ca0`, native `920c915c9980015c1aaeaae0a0735f805669edd5`. Planner checked exact affected CAD build/actual parameter API-file/current-host import pre/post0 (8.8s/10.0s),46served/45runtime. [Integration receipt](https://github.com/barocss/barocss/issues/589#issuecomment-6023692233). GUI588 edits existing parameter definitions; Add/Delete GUI591 is assigned and not yet implemented.
+**Prototype-integrated**, merge `e4f01fa3731655efa153edbd7e35685283334b0f`, task `018d207601bd56ffff60be028e7d9b57a6e42ca0`, native `920c915c9980015c1aaeaae0a0735f805669edd5`. Planner checked exact affected CAD build/actual parameter API-file/current-host import pre/post0 (8.8s/10.0s),46served/45runtime. [Integration receipt](https://github.com/barocss/barocss/issues/589#issuecomment-6023692233). GUI591 now adds/deletes parameter rows and repairs references through actual589; see the visible authoring procedure below.
 
 `editSketchRectangleFeatureGraphParameters(document,{parameterOperations,featureOperations?,sketchEdits?})` uses exact nonempty1..8 operations per supplied array. Parameter upsert is `{kind:'upsert',parameter:{id,type:'length',definition}}`; remove is `{kind:'remove',parameterId}`. Each parameter ID occurs once. Existing identity/type/slot stays, new fresh IDs append, final count1..8. Deleted starting identities remain reserved across parameter/profile/point/feature/body categories during the transaction. No rename/reorder/implicit cascade. Every final offset AND active/suppressed feature reference must be repaired or removed explicitly; unused definitions also admit cycles/bounds. Optional original586 feature/583 sketch operations join ONE native final candidate.
 
@@ -213,9 +213,20 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/rectangle-parameter-lifecycle-demo.mjs /tmp/barocss-rectangle-parameters-prototype
 ```
 
-### Assigned visible parameter authoring591
+### Visible parameter authoring591
 
-[591](https://github.com/barocss/barocss/issues/591) is ready/dispatched on integrated589; **planned UI implementation**. It extends the existing588 workspace with fresh-ID parameter Add/Delete, explicit missing-reference repair, retained typed draft fields through structural rerenders, actual589 one-candidate Apply and applied-only native graph download/Open. Existing selected feature/body IDs and original588 Surface/edge display stay. At8, a bounded ninth draft+removal may apply when final8; no auto-retarget/cascade/new file/grammar/constraint/history. [Frozen UI contract and actual runtime oracles](https://github.com/barocss/barocss/issues/591). CAD590 original rational circle face is independent and active.
+**Prototype-integrated** at merge `74261d012dae27cca111e1be3150a6a9472b274c`, task `9b6e2a6d606143dc43467011b75bacd0cbd9f3db`, base589 integration `e4f01fa3731655efa153edbd7e35685283334b0f`. [Exact completion receipt](https://github.com/barocss/barocss/issues/591#issuecomment-6023954368). Affected CAD/GPU builds and one actual UI/native-file/pixel run passed at exact task/merge heads (79.8s/57.6s). Broader validation deferred.
+
+Open [Rectangle features](http://127.0.0.1:51208/workspace.html#rectangle-features). In the parameter section:
+
+1. Add a literal height or a reference-plus-offset definition. The editor creates a fresh `height_N` ID. New/edited/removed rows remain drafts until Apply graph.
+2. To replace a parameter, explicitly select the new ID in every dependent parameter and active or suppressed feature, then Delete the old row. Missing/removed references stay visible; the editor never silently selects another ID.
+3. Apply graph submits one coalesced actual589 transaction, with any feature/sketch repairs. Invalid references, cycles, invalid values or final limits retain the accepted native graph/frame/camera. Discard draft restores accepted rows.
+4. Save accepted graph downloads applied native graph0 only. New rows/removals/pending values are excluded. Open native graph restores that actual downloaded file and native IDs/definitions/order, not a cached mesh.
+
+Actual example: initial A72/B80 mm3; add literal9, repair A and derived height references, delete baseHeight, Apply gives A108/B110. Set A width5 and keep typed offset fields through Add/Delete; A135/B110 and an added offset-driven C165 are observed. Remove that offset and feature together to restore A135/B110. Download, edit to A150/B120, then Open the actual downloaded file restores A135/B110 with stable IDs. Original native Surface/edge display remains.
+
+Limits: final1–8 parameters, at most16 draft rows and8 unique native parameter operations. At8, a temporary ninth plus an explicit removal can apply as final8; final9 or no remaining parameter rejects. New-then-deleted rows generate no native operation. Structural actions preserve typed dimensions, offsets and selected references; malformed numeric fields reject staging while retaining raw text. No rename, reorder, generic expressions, unit conversion, constraints or history. Separate bodies are not a union or assembly. Actual WebGL2/SwiftShader GL0/page errors[]; Planner inspected recorded PNG, and Execute GPU reported fresh IAB tab9 with Add/Delete and a pending new row. Physical GPU performance and broader validation are not established.
 
 ## Visible rectangle feature workspace588
 
@@ -242,7 +253,7 @@ Saved files contain authored graph/sketch/parameters/features only: no mesh, nat
 
 Drag to orbit. **Show original edges** toggles actual canonical CAD Curve paths; camera/view operations do not edit native intent. Accepted Apply/Open retains pose; New resets framing. Each active original555 body supplies its six actual Model Surfaces for2x2 tessellation:24 face-local vertices/12 triangles and12 original shared edges per body. The host concatenates those actual packets with offset indices into one display packet, retaining separate original feature/body/shell face/local FaceBundle/Surface ranges, source2/IR and canonical edge ownership. Two seeded bodies gave48vertices/24triangles/24paths with real filled pixels on each body. All-suppressed display has no fake mesh/PreviewPacket.
 
-Chrome WebGL2/SwiftShader GL error0 and page errors[] were observed. Software functional evidence is not physical GPU performance. Separate body reports do not establish a union, assembly or combined solid certificate. Parameter Add/Delete589, profile creation/removal547, screen body picking, feature reorder, generic expressions/constraints/history/topological downstream features remain later. Current parameter rows only edit existing definitions.
+Chrome WebGL2/SwiftShader GL error0 and page errors[] were observed. Software functional evidence is not physical GPU performance. Separate body reports do not establish a union, assembly or combined solid certificate. Parameter Add/Delete is now available through591. Profile creation/removal547, screen body picking, feature reorder, generic expressions/constraints/history/topological downstream features remain later.
 
 ```sh
 pnpm --filter @barocss/cad build:library

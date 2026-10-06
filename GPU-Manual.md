@@ -53,3 +53,7 @@ The local root Example menu now renders actual CAD triangle/L filled-region pack
 Feature page: [Cylinders and capsules](GPU-Manual-Cylinders-and-Capsules), actual source1 cylinder/capsule usage, limits and exact evidence.
 
 Latest visible primitive checkpoint: [#574 capsule](https://github.com/barocss/barocss/issues/574#issuecomment-6019704687), local merge `bd7489609c0805e08134b596b378abac8616c66e`, affected build and actual browser smoke passed. Next GPU action is the preserved native566/567/569/571/572 serial integration checkpoint; wider validation remains deferred.
+
+## Assigned rounded-box source593
+
+[593](https://github.com/barocss/barocss/issues/593) is ready/dispatched, **planned implementation**. Existing explicit source1/IR2 gains its own rounded-box kind with full outer XYZ size and positive rounding radius at most the smallest half-extent. Existing rotation/cascade/compiler path remains. Radius equals half-extent is allowed; zero/oversized/Float32-invalid values reject. The shader uses the inner box half-size minus radius, then subtracts radius from its distance, preserving outer size. Existing source0/box/sphere/cylinder/capsule semantics remain strict. No native CAD fillet/solid claim. Actual source/compiler/browser evidence must precede prototype-integrated status.
