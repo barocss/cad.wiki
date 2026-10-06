@@ -47,8 +47,32 @@ node examples/cad-nurbs/xy-polygon-prism-demo.mjs /tmp/barocss-polygon-prism-pro
 
 [Native handoff](https://github.com/barocss/barocss/issues/563#issuecomment-6017447056). `closedMesh:true` describes geometric closure of a display mesh with duplicated hard-normal vertices; `topologyCertified:false` and `solid:false` remain explicit. This is not a generic trimmed B-Rep cap, kernel solid, STEP or whole-solid IGES claim. Actual GPU raster and serial integration are queued in [#565](https://github.com/barocss/barocss/issues/565); native output files alone do not prove visible interoperability. Broader validation is deferred.
 
-## Next authoring and display increments
+## Editable own prism intent document #564 runs natively
 
-[#564](https://github.com/barocss/barocss/issues/564) is assigned to CAD for an own intent document with editable polygon points and extrusion distance, stable references, atomic candidate evaluation and intent-only Save/Open. It is planned/dispatched, not yet available. [#565](https://github.com/barocss/barocss/issues/565) is assigned to GPU for real filled-L and capped-prism Example choices, original native packet/PNG lineage and a short actual browser run. Existing Box workspace and CAD edges remain available.
+Native `dd0cf308b17cee87c7af6cc3ff5af20a8ac56530` adds these functions:
+
+```ts
+const accepted = evaluateXYPolygonPrismDocument(document, { revision: 0 });
+const edited = updateXYPolygonPrismDocument(accepted.document,
+  { distanceMM: 8 }, { revision: 1 });
+const text = serializeXYPolygonPrismDocument(edited.document);
+const reopened = parseXYPolygonPrismDocument(text);
+const rebuilt = evaluateXYPolygonPrismDocument(reopened, { revision: 2 });
+```
+
+The own version0 document has format `barocss-xy-polygon-prism-feature`, mm units, one polygon profile and one extrusion feature with stable document/profile/feature/body IDs. `profile.points` is the authored integer XY list; `feature.profileId` resolves the original profile, and `feature.distanceMM` is the positive +Z distance. Evaluation carries original source/Model and actual region/prism/packet data. Update accepts points, distance or both and evaluates the whole candidate before returning owned output. An invalid edit throws and preserves the caller's prior result.
+
+Save contains only exact native intent fields; no compiled source, Model, mesh, metrics, camera, certificate or packet revision. Open is bounded to128 KiB UTF-8; malformed/unsupported fields, duplicate decoded JSON keys and excessive nesting reject before adoption. Negative zero and authored CW order are preserved. Existing rectangle document and project files are unchanged; this is a separate single-feature format, not a general feature graph or project migration.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-prism-document-demo.mjs /tmp/barocss-polygon-prism-document-prototype
+```
+
+[Native handoff](https://github.com/barocss/barocss/issues/564#issuecomment-6017817527): actual build/demo passed. L height6 volume42/area110; height8 volume56/area142; replacement4x3 at height8 volume96/area136; saved/reopened then height10 volume120. Stable IDs and packet bounds update, old L remains intact, and bowtie/zero-height/mismatched references/duplicate JSON reject. GPU integration/editor and broader validation remain pending.
+
+## Next original topology and visible authoring increments
+
+[#566](https://github.com/barocss/barocss/issues/566) is assigned to CAD for an original Surface-backed polygon planar face with actual segment Curves, directed trim-loop/pcurve incidence and exact integer point classification. It is planned/dispatched, not yet available; existing four-natural-boundary FaceBundle remains unchanged. [#565](https://github.com/barocss/barocss/issues/565) is active for real filled-L and capped-prism Example choices and original packet/PNG lineage. Native #564 enables a later actual editor increment under #551. Existing Box workspace and CAD edge renderer remain integrated; an already-open older tab needs to load the current screen code to adopt the edge UI.
 
 These bounded prototypes support the [commercial CAD roadmap](Commercial-CAD-Product-Vision). General feature graphs, B-Rep/intersections/trims/Boolean, freeform surfaces and assemblies remain tracked; integer preview families are not the final product ceiling.
