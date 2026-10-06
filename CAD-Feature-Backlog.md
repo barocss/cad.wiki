@@ -24,7 +24,7 @@ Within each existing lane: one claim, highest-priority eligible feature, exact p
 | Feature | Issue | Status / dependency |
 |---|---|---|
 | compiler | [#543](https://github.com/barocss/barocss/issues/543) | READY next CAD after active527 |
-| native-spec | [#544](https://github.com/barocss/barocss/issues/544) | Planner documentation (current baseline) |
+| native-spec | [#544](https://github.com/barocss/barocss/issues/544) | DONE documented current native baseline and adapter boundary |
 | parameters | [#545](https://github.com/barocss/barocss/issues/545) | PLANNED; #543 |
 | box-tool | [#546](https://github.com/barocss/barocss/issues/546) | PLANNED; #526 |
 | sketch-lines | [#547](https://github.com/barocss/barocss/issues/547) | PLANNED; #546 |
@@ -41,14 +41,14 @@ Current linked implementation foundations: #500 nativeNURBS/IGES,#505 extrusion,
 
 [Epic#528](https://github.com/barocss/barocss/issues/528) · Owner:Planner; native children CAD, host/document children GPU · Product priority:P0
 
-- [ ] **CAN-01** Current original geometry/construction/topology contract and exporter boundary — [#544](https://github.com/barocss/barocss/issues/544)
+- [x] **CAN-01** Current original geometry/construction/topology contract and exporter boundary — [#544](https://github.com/barocss/barocss/issues/544)
 - [ ] **CAN-02** Versioned product document with bodies, features and stable IDs
 - [ ] **CAN-03** Explicit units, coordinate frames and transform semantics
 - [ ] **CAN-04** Owned native geometry/topology references and persistent identity
 - [ ] **CAN-05** Feature/constraint/parameter records separate from derived caches
 - [ ] **CAN-06** Schema validation, migration and backward compatibility
 - [ ] **CAN-07** Exporter capability/loss/diagnostic and source-ID mapping contract
-- [ ] **CAN-08** Canonical saved source versus computed geometry versus preview distinction — [#544](https://github.com/barocss/barocss/issues/544)
+- [x] **CAN-08** Canonical saved source versus computed geometry versus preview distinction — [#544](https://github.com/barocss/barocss/issues/544)
 
 Related bounded foundations/current tasks: #500, #505, #523, #524. These do not imply full completion of the group.
 
