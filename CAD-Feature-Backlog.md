@@ -2,7 +2,7 @@
 
 ## Owner decision (2026-10-06)
 
-Plan required features up front, then implement and close bounded feature Issues in dependency/priority order. Research is attached only to a concrete unknown blocking an agreed feature. Standard parser/compiler/UI tasks proceed directly from known contracts and tests; a new unrelated specification experiment is not the default next task. Current #525 modelling history and #527 bounded STEP prototype finish their authorized scopes. After that, original compiler #543 priority5 is the next CAD task.
+Plan required features up front, then implement and close bounded feature Issues in dependency/priority order. Research is attached only to a concrete unknown blocking an agreed feature. Standard parser/compiler/UI tasks proceed directly from known contracts and tests; a new unrelated specification experiment is not the default next task. Current #525 modelling history and #524 native solid gates are complete. #527 bounded STEP prototype recorded three strict proof blockers and is OPEN blocked. Original compiler #543 priority5 and actual box transfer #526 are now claimed.
 
 The final target is BOTH commercial-class parametric part design and NURBS/freeform design, with parts first. [Goal503](https://github.com/barocss/barocss/issues/503) and [product vision](Commercial-CAD-Product-Vision) define the full target. [Own native modelling specification](CAD-Native-Model-Spec) is authoritative for model versus source/document/export boundaries.
 
@@ -23,7 +23,7 @@ Within each existing lane: one claim, highest-priority eligible feature, exact p
 
 | Feature | Issue | Status / dependency |
 |---|---|---|
-| compiler | [#543](https://github.com/barocss/barocss/issues/543) | READY next CAD after active527 |
+| compiler | [#543](https://github.com/barocss/barocss/issues/543) | RUNNING CAD native compiler |
 | native-spec | [#544](https://github.com/barocss/barocss/issues/544) | DONE documented current native baseline and adapter boundary |
 | parameters | [#545](https://github.com/barocss/barocss/issues/545) | PLANNED; #543 |
 | box-tool | [#546](https://github.com/barocss/barocss/issues/546) | PLANNED; #526 |
