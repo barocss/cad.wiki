@@ -27,12 +27,12 @@ Local examples import `./packages/barocss-cad/dist/index.js`. A separately packe
 | Projects and Undo/Redo | [Projects and Undo/Redo](CAD-Manual-Projects-and-History) | Integrated source0/1 project1 |
 | Feature documents and edits | [Feature documents and edits](CAD-Manual-Feature-Documents) | Native verified; host integration pending |
 | IGES and STEP | [IGES and STEP](CAD-Manual-IGES-and-STEP) | IGES integrated; STEP blocked |
-| Sketch constraints | [Sketch constraints](CAD-Manual-Sketch-Constraints) | Active implementation #558 |
+| Sketch constraints | [Sketch constraints](CAD-Manual-Sketch-Constraints) | #558 native verified; #559 driving extension active |
 | CAD→GPU transfer | [CAD→GPU transfer](CAD-GPU-Manual-Transfer) | Integrated supported consumers |
 
 ## Version and verification checkpoint
 
-Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #557 `5f23c77b`, including #553/#554/#555. Those native children await GPU serial current-host integration. #558 sketch constraints is active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
 
 ## Manual update rule
 

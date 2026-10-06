@@ -27,7 +27,7 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 
 ## Version and verification checkpoint
 
-Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #557 `5f23c77b`, including #553/#554/#555. Those native children await GPU serial current-host integration. #558 sketch constraints is active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
 
 ## Manual update rule
 
