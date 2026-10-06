@@ -991,3 +991,20 @@ clarify outward closed-boundary requirements; module ARM versus MIM serialized l
 distinct. These reference notes are planning only, not a FILE_SCHEMA selection or standards
 compliance result. Practical box UI/genuine six-face derived mesh transfer and local file/
 history compatibility also need their own bounded actual-native-output plan. No release.
+
+### Prepare genuine whole-box geometry-to-pixels transfer
+
+[#526](https://github.com/barocss/barocss/issues/526) is BLOCKED on524originalsolid and
+525history exact final gates/API reconciliation,priority25. Six original source-v0 native
+surfaces stay under Model16; actual face/shell/solid APIs and tessellateSurface generate
+six packets, then an explicitly mapped24vertex/12triangle composite with offset indices,
+unchanged per-face normals/local parameters, exact bounds union/MM/RHYup/CCW/revision.
+Do not weld crease normals or pretend a derived shell/mesh packet ID is a native Surface.
+Actual source->face->packet->realGPU PNG lineage and selected original face reader evidence
+must precede compatibility claims. No synthetic analytic meshes in place of native output.
+
+This is the bounded transfer foundation before separate practical Box Create/Update and
+an explicit multi-face local project/history encoding; old single-surface application/
+project-v1/history remain intact. GPU owns example transfer after its current525 claim;
+CAD524 remains active in native package/examples. No new package/protocol/version or
+premature ready flag. Subsequent STEP still requires actual solid/schema/reader gates.
