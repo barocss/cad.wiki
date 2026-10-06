@@ -15,6 +15,10 @@ continue; no blanket feature implementation or commercial parity is claimed.
 
 Use [CAD functional backlog](CAD-Feature-Backlog) for the prelisted required capabilities and child order. [Own modelling specification](CAD-Native-Model-Spec) separates authoring/native data from target adapters. Preserve current525/527; next CAD implementation543 builds a proper AST/name-type-unit/resolvedIR/native-lowering pipeline. Typed parameters/expressions545 follow. New research is limited to a concrete blocking unknown attached to an agreed feature, with a bounded exit; no default recurring specification experiment. The chronological engine research below remains history.
 
+## Independent GPU compiler axis (2026-10-06)
+
+Owner asked for GPU-owned grammar/parser/compiler/transformers. [Prepared552](https://github.com/barocss/barocss/issues/552) separates current source AST/semantic cascade/render IR/execution lowering and current mesh packet adapter, independent of CAD language. [GPU compiler contract and next queue](GPU-Compiler-Pipeline) records bounds, compatibility and failure controls.552 is BLOCKED on526 and revised543 exact final current-host gates; priority6 then practicalBox546 priority10. Current526 claim/native543 revision stay intact.
+
 ## Owner decision and status (2026-10-06)
 
 The owner requested two independent packages: `@barocss/gpu` and `@barocss/cad`.
