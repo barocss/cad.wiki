@@ -1068,3 +1068,8 @@ with unchanged geometry math/legacy behaviour. GPU526 actual six-face native->GP
 has claimed from the same integrated baseline. Feature-first queue continues; furtherSTEP
 research is restricted to these concrete blockers, with no new dependency/model/consumer/
 release authority inferred. Own modelling specification remains independent of target formats.
+
+
+## Owner compiler API unification — 2026-10-06
+
+The owner explicitly removed the need for a separate legacy layer and chose removal of parseModel/compileConstruction names in favor of one compileCadModel API. [Decision543](https://github.com/barocss/barocss/issues/543#issuecomment-6010247142) supersedes old compatibility-only requirements. CAD is revising the native package/cad-nurbs and its tests/consumers. GPU retains running526 and owns current scene/box caller migration, exact routes and serial integration against the revised clean native SHA. The earlier d37c4dea native handoff is superseded; its1176-file inventory was verified as historical evidence. No final revised precheck or integrated compiler completion is claimed. Source/native geometry, packet/project/history and actual reader/browser proof remain required;545 stays gated by543 final postchecks.
