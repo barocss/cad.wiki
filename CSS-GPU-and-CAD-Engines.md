@@ -1,5 +1,10 @@
 # CSS-syntax GPU and CAD engines
 
+## Latest visible face selection584
+
+[Cutout face selection](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at `7ae8baec2b12cc13a5f3ccfcc12c8461714e975d`. Actual Select face click resolves original581 CAD face/Surface/mm point and blue depth-bound highlight; top/inner-wall, hole/outside, conservative ambiguity, orbit/resize, edit retention/reset and saved-intent omission passed focused CAD/GPU build/browser pre/post smoke exit0 (28.8s/36.9s). Planner inspected actual selected-top PNG/source-packet lineage. [Function usage/limits](CAD-Manual-Cutout-Parts#select-an-original-face584). Broader validation deferred; software SwiftShader functional evidence, not physical performance or commercial parity. Native583/585 remain queued once to GPU; CAD586 lifecycle child is active. Issue584 closure receipt is being recorded by GPU.
+
+
 ## Latest native feature checkpoint
 
 [585 original sketch/rectangle feature graph](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is native implemented at `8308374bb528becbef6916930ae96aa3c9d95597`: actual shared-height dependencies, atomic sketch/parameter/suppression edits, original583/555 geometry and real intent Save/Open passed affected build/API-file smoke. GPU received this child once after current584 and pending583; final host integration is pending. CAD now owns ready/dispatched [586 atomic feature creation/removal/rebinding](https://github.com/barocss/barocss/issues/586) from this immutable native parent. GPU584 original-face screen selection/highlight remains active. [Usage, examples and actual limits](CAD-Manual-Feature-Documents#native-multi-feature-graph585). These are bounded native prototypes; UI/commercial parity and broader validation remain unclaimed.
