@@ -112,3 +112,8 @@ Read-only baseline evidence: `packages/barocss-cad/src/types.ts`, `compiler.ts`,
 
 
 545 isolated development is now assigned from verified native930a143 while GPU finishes its serial host gates; see [sequencing correction](https://github.com/barocss/barocss/issues/545#issuecomment-6010774865). Source2 is still unimplemented/unintegrated until its own evidence passes. Earlier blanket wait-before-code statements above are superseded only for isolated development; final integration/closure gates remain.
+
+
+## Verified compiler/app checkpoint543
+
+543 is fully integrated/verified CLOSED at e62930 with133native/44host/55actualframes/20exactserved modules and retained original physical/framebuffer/output parity. Source0/1 application uses only compileCadModel; oldCAD names/routes removed by explicit owner decision. Native545source2precheck is independently verified but genuine host/pixel/reader/finalintegration remains pending.553nativeXYprofiles now implements the next agreed sketch geometry child. No parameter GUI/newproject admission or released package follows from these checkpoints.
