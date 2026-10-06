@@ -1,0 +1,43 @@
+# Independent GPU compiler and render IR
+
+## Owner decision and current implementation
+
+Owner2026-10-06 asked GPU to own grammar, parser, compiler and transformers beyond CAD support. Execute GPU confirmed actual scene.ts/parseScene, compiler.ts/compileScene and mesh-packet.ts/prepareMesh on develop56f851df. The current @scene language supports bounded spheres/boxes and styles; its original GLSL backend and independent indexed-mesh backend are already implemented. AST/explicit semantic analysis/common render IR are the next bounded architecture feature.
+
+[Feature552](https://github.com/barocss/barocss/issues/552) is the authoritative executable contract. It is prepared BLOCKED on running526 exact final native-box/current-host gates and revised543 native integration/current-host compiler caller migration. It is not v3:ready and is not a second current claim. Priority6 precedes practicalBox546 priority10 after these dependencies pass. Planner checks revised actual APIs/evidence before one dispatch.
+
+## First pipeline
+
+```mermaid
+flowchart LR
+  A[GPU scene source] --> B[Original ranged AST]
+  B --> C[Symbols types defaults cascade]
+  C --> D[GPU render IR]
+  E[Validated packet and explicit view options] --> D
+  D --> F[Existing SDF GLSL lowering]
+  D --> G[Existing indexed mesh preparation]
+  F --> H[Original GPU renderer]
+  G --> H
+```
+
+compileGpu accepts tagged scene-source or mesh-packet/options input. Its result includes independently owned AST (null for packet input), versioned barocss-gpu-render-ir, discriminated execution and structured diagnostics. Render IR explicitly selects SDF0..32 primitives or exactly one indexed-mesh descriptor with packet mm provenance and explicit conversion/material/camera. This first schema does not compose the two pipelines in one frame. No native validity or commercial performance claim follows from a rendered packet.
+
+Syntax parsing does not perform cascade, shader generation or GPU allocation. Semantics resolves actual declarations/ID selectors/types/defaults/cascade before lowering. Rendering uses the same stages. Old GPU parseScene/compileScene/prepareMesh/mount APIs retain current behavior and output; there is no owner instruction to remove those names. The separate CAD owner instruction removes only its parseModel/compileConstruction legacy layer. Native CAD AST/model IR and GPU render IR have different responsibilities and versions.
+
+## Supported bounds and failure controls
+
+Current source64KiB UTF8,32 objects,128 rules,512 declarations and numeric/radius/full-extent/opaque-color behavior stay fixed. Scene coordinates use dimensionless scene units and normalize signedzero as existing parser does. Imported packet keeps mm/native-source metadata with an explicit scale/translation and camera; no automatic fitting/welding/axis rewrite. Token/AST/allocation budgets must be measured against maximum valid source, then documented with boundary/negative controls.
+
+Keep invalid-source/semantic/allocation/shader/link/draw/update/context-loss/disposal and packet-normal/index/winding/bounds/Float32-collapse controls. AST/IR/execution/input/previous outputs cannot alias, including writable typed arrays. Actual primitive pixels/shader bytes, mesh arrays, packed consumers and current real CAD box/history/project/source/selected IGES readers prove behavior at exact committed and merged HEADs. Software SwiftShader proves functional pixels only.
+
+## Named next queue
+
+1. 552: independent GPU AST/semantic render IR/lowering, after526 and revised543 final gates.
+2. 546: practical closed-box authoring/dimension edits/whole-box projects and history, after actual526 foundation; reconcile compiler baseline first.
+3. 547: bounded XY sketch/profile authoring after546, with disjoint native/host ownership.
+4. 517: explicit native point/tangent queries, retained lower priority after current project/history lifecycle reconciliation.
+5. Future render-IR multi-mesh/instances/material/camera authoring: planned domain only; no ready Issue or mixed-render claim until real need and fixed supported draw/identity/lifetime scope.
+
+Typed CAD parameters545, curve profiles548, driving dimensions549, constraints550 and feature graph551 continue in the prelisted CAD functional backlog. GPU compiler ownership is an independent axis and does not replace those native features.
+
+GPU alone owns packages/barocss-gpu/**, examples/gpu-scene/**, examples/cad-preview/** and exact shared/static host integration. CAD retains native package/cad-nurbs. Planner only prepares Issues/Wiki. No package publication, new dependency/download/live model/extra Work/schedule/release is authorized by this compiler feature.

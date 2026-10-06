@@ -271,3 +271,8 @@ Related bounded foundations/current tasks: #500, #505. These do not imply full c
 - Distinguish research, native implementation, actual interactive workflow and separately authorized release. Check features from exact validated evidence, not a list of proposed names.
 - Close each bounded child when its actual acceptance/postchecks pass. Update the epic checklist; do not leave completed implementation Issues open or close a whole epic from a small prototype.
 - Planner owns backlog/native-document policy. CAD owns native/compiler/solver/kernel and GPU owns host/viewport/shared/serial integration. Exact native+current UI/file/export gates and private/release/model/download boundaries remain intact.
+
+
+## Independent GPU compiler foundation
+
+[GPU compiler552](https://github.com/barocss/barocss/issues/552) is a separate owner-requested rendering-language axis: GPU AST -> semantic cascade -> render IR -> existing SDF/mesh execution. CAD is one packet adapter and keeps its own model compiler.552 is prepared blocked by526/revised543 exact final gates, priority6 before practicalBox546 priority10. The129 native/product capability items above remain the CAD inventory;552 does not change their meaning or claim them completed. See [GPU compiler pipeline](GPU-Compiler-Pipeline).
