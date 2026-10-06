@@ -65,3 +65,14 @@ The owner requested [original CAD edges beside shaded faces](GPU-Manual-CAD-Edge
 ## Active Box prototype and current evidence level
 
 [#546](https://github.com/barocss/barocss/issues/546) implements an independent Box tool/body canvas at `/workspace.html#box` using existing native feature-document0. Create, size edit, native intent Save/Open/re-edit and visible whole-body geometry are the first prototype target. Legacy source0/1 surface tools/project1 stay separate. Native mathematical capability and fully tested application workflow are different levels: current new prototype integrations require build plus actual run, with broad numerical/file/history/resource regressions deferred by owner. No completed Box UI is claimed until its real smoke runs.
+
+## Working Box prototype — #546
+
+[Open Box tool on the current local host](http://127.0.0.1:51208/workspace.html#box). #546 is integrated at `5f9ff0e8` with successful affected build and an actual short browser workflow. Root Example includes Box workspace; legacy surface/project1 tools remain separately usable.
+
+1. Enter integer width-X/height-Y/depth-Z and origin-X/Y, then Create. Default40x30x20 gives volume24000mm3 and area5200mm2.
+2. Change width45 and Update:27000mm3/5700mm2. Left-button drag orbits the actual shaded whole body.
+3. Save native document; Open that downloaded intent-only feature.json. Change width50 after reopening:30000mm3/6200mm2.
+4. Invalid width0 reports an error and retains the accepted model/frame. Staged fields are not saved.
+
+The page uses actual source2/native document0, six native Surfaces and24-vertex/12-triangle mesh. This is a prototype build/run checkpoint, not full numerical/file/resource/history validation. Body Undo/Redo/multiple parts/general feature editing/interchange remain later. The next #560 edge display is ready after this working checkpoint and is not yet implemented. [Result](https://github.com/barocss/barocss/issues/546#issuecomment-6016882102).

@@ -4,7 +4,7 @@
 
 ## Availability
 
-The executable prototype contract is frozen in [#560](https://github.com/barocss/barocss/issues/560). Implementation follows [#546 working Box tool](https://github.com/barocss/barocss/issues/546) at `/workspace.html#box`. This is not yet an available edge API/toggle. The owner's current gate is affected build plus a short real browser run; comprehensive validation is deferred.
+The executable prototype contract is frozen in [#560](https://github.com/barocss/barocss/issues/560). The [#546 working Box tool](https://github.com/barocss/barocss/issues/546) at `/workspace.html#box` now satisfies its dependency; #560 is ready/dispatched next. This is not yet an available edge API/toggle. The owner's current gate is affected build plus a short real browser run; comprehensive validation is deferred.
 
 ## Intended display
 

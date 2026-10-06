@@ -20,6 +20,7 @@ Local examples import `./packages/barocss-cad/dist/index.js`. A separately packe
 |---|---|---|
 | Source and parameters | [Source and parameters](CAD-Manual-Source-and-Parameters) | Integrated |
 | Curves/surfaces and D1 | [Curves/surfaces and D1](CAD-Manual-Curves-and-Surfaces) | Integrated |
+| Closed polygon regions | [Closed polygon regions](CAD-Manual-Polygon-Regions) | #561 native build/run; #562 filled preview active |
 | XY profiles and arcs | [XY profiles and arcs](CAD-Manual-Profiles-and-Arcs) | #553 integrated; #554 native verified/integration active |
 | Open/capped extrusion | [Open/capped extrusion](CAD-Manual-Extrusion) | Open integrated; capped native verified |
 | Topology and restricted solids | [Topology and restricted solids](CAD-Manual-Topology-and-Solids) | Integrated bounded families |
@@ -45,3 +46,5 @@ Related direction: [Native model specification](CAD-Native-Model-Spec) · [Featu
 ## Current owner prototype-first gate
 
 Implement -> affected build -> short real run -> next feature. Older full-gate requirements in historical records are superseded for current GPU/CAD prototype development. New entries must say prototype build/run checkpoint or fully validated according to actual evidence. Unit/full/reader/packed/all-browser campaigns are deferred; existing evidence is preserved. Function manuals follow actual implemented usage without blocking development on another proof campaign.
+
+Current visible prototype: [Box workspace](http://127.0.0.1:51208/workspace.html#box), #546 at5f9ff0e8. New integrations use affected build/run only; historical full proofs and deferred validation are separate.

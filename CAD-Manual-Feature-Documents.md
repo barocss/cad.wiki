@@ -4,7 +4,7 @@
 
 ## Availability
 
-Native #557 clean `5f23c77b` passed full/packed/reader checks; final GPU integration is pending. This API is not yet a workspace file loader or feature-tree UI.
+Native #557 clean `5f23c77b` has historical full/packed/reader proof. Prototype integration completed under the owner build/run-only policy. #546 now provides Box Create/Update/native intent Save/Open at `/workspace.html#box`; generic file migration and feature-tree UI remain later.
 
 Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
 
