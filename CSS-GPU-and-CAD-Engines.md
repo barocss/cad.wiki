@@ -1,5 +1,10 @@
 # CSS-syntax GPU and CAD engines
 
+## Latest native feature checkpoint
+
+[585 original sketch/rectangle feature graph](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is native implemented at `8308374bb528becbef6916930ae96aa3c9d95597`: actual shared-height dependencies, atomic sketch/parameter/suppression edits, original583/555 geometry and real intent Save/Open passed affected build/API-file smoke. GPU received this child once after current584 and pending583; final host integration is pending. CAD now owns ready/dispatched [586 atomic feature creation/removal/rebinding](https://github.com/barocss/barocss/issues/586) from this immutable native parent. GPU584 original-face screen selection/highlight remains active. [Usage, examples and actual limits](CAD-Manual-Feature-Documents#native-multi-feature-graph585). These are bounded native prototypes; UI/commercial parity and broader validation remain unclaimed.
+
+
 ## Current cutout implementation checkpoint
 
 [580 through-hole shell display](https://github.com/barocss/barocss/issues/580#issuecomment-6021345263) is prototype-integrated at `089a39190d961e3ac47b165b0e55265cbd1f7d48`: actual577 cap/wall packet64v/32tri and24 original shared paths, real open passage/inner-wall pixels, edge binding/orbit and actual IAB display. Build/focused browser smoke passed at task/merged head8.2s/8.5s. [Function manual](CAD-Manual-Cutout-Parts).
