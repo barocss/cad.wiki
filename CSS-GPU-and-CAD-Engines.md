@@ -1,5 +1,10 @@
 # CSS-syntax GPU and CAD engines
 
+## Latest native sketch and feature checkpoint
+
+583 is prototype-integrated at `c435dc921034eb32ffde083b2dfbe4d3b44362ea`, exact affected build/API-file/host-import pre/post0 (22.5s/13.5s),44 served/43 runtime modules. [583 receipt](https://github.com/barocss/barocss/issues/583#issuecomment-6022190456).585 is prototype-integrated at `f442e5ac3037bc2509ad7e14d4b187b9530a1351`, exact affected build/API-file/host-import pre/post0 (15.2s/21.9s),45 served/44 runtime. [585 receipt](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112).586 native feature creation/removal/rebinding is implemented at `5351390c78d8da83a15dce57923e6db41b385e62`, clean affected build/file demo0 and18 rejections; GPU received one child handoff after585. CAD takes ready/dispatched [587 circle/quarter-arc editing intent](https://github.com/barocss/barocss/issues/587), based on actual integrated554 geometry and immutable586. [Feature API manual](CAD-Manual-Feature-Documents) · [Profile/arc API manual](CAD-Manual-Profiles-and-Arcs). Native APIs are separate from still-planned sketch/feature GUI. Broader validation deferred; historical554 full evidence retained.
+
+
 ## Latest visible face selection584
 
 [Cutout face selection](http://127.0.0.1:51208/workspace.html#cutout-prism) is prototype-integrated at `7ae8baec2b12cc13a5f3ccfcc12c8461714e975d`. Actual Select face click resolves original581 CAD face/Surface/mm point and blue depth-bound highlight; top/inner-wall, hole/outside, conservative ambiguity, orbit/resize, edit retention/reset and saved-intent omission passed focused CAD/GPU build/browser pre/post smoke exit0 (28.8s/36.9s). Planner inspected actual selected-top PNG/source-packet lineage. [Function usage/limits](CAD-Manual-Cutout-Parts#select-an-original-face584). Broader validation deferred; software SwiftShader functional evidence, not physical performance or commercial parity. Native583/585 remain queued once to GPU; CAD586 lifecycle child is active. [584 completion receipt](https://github.com/barocss/barocss/issues/584#issuecomment-6022146010) is CLOSED/v3:done.
