@@ -131,6 +131,42 @@ pnpm --filter @barocss/gpu build:library
 node examples/cad-preview/circle-prism-consumer-smoke.mjs
 ```
 
-### Authored circle extrusion feature599 — planned
+### Authored circle extrusion feature599 — native implemented
 
-[599](https://github.com/barocss/barocss/issues/599) is ready/dispatched from immutable596. Planned explicit one-circle feature intent reuses actual587 sketch and595 construction, with stable feature/shell/height identity, atomic centre/radius/height edits and accepted authored Save/Open. Native intent admission stays separate from596 Float32 display failure. The frozen format/API in the Issue is not implemented syntax yet. Interactive curved-part editor follows the actual native intent and598 consumer evidence; no solver/general feature-graph/solid certificate or silent old-file migration.
+Native `38a5201dfa7ce55563e24d5b8748f71f9506b514`, immutable596 parent. [Clean native handoff](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695). Planner inspected clean exactHEAD/ancestor base/four CAD-only paths, final CAD build and one actual native edit/file/separate-packet demo exit0. GPU received this native child once for serial integration before ready600. Native599 API is implemented; final host integration and600 editable UI remain pending. Broader validation deferred.
+
+After building the actual599 native checkout, save this Node ES-module example at its root:
+
+```js
+import {evaluateXYCirclePrismDocument,updateXYCirclePrismDocument,
+  serializeXYCirclePrismDocument,parseXYCirclePrismDocument}
+  from './packages/barocss-cad/dist/index.js';
+const doc={format:'barocss-xy-circle-prism-feature',version:0,
+  id:'circle_part_document',lengthUnit:'mm',
+  sketch:{format:'barocss-xy-arc-sketch',version:0,id:'part_sketch',
+    lengthUnit:'mm',workplane:'xy',profiles:[{id:'part_circle',kind:'circle',
+      centerId:'part_center',centerMM:[2,-3],
+      radius:{id:'part_radius',valueMM:4},seamId:'part_seam'}]},
+  feature:{id:'circle_extrude',kind:'xy-circle-extrude',
+    profileId:'part_circle',shellId:'part_shell',height:{id:'part_height',valueMM:6}}};
+const seed=evaluateXYCirclePrismDocument(doc);
+const edited=updateXYCirclePrismDocument(seed.document,
+  {centreMM:[30,1],radiusMM:3,heightMM:2});
+console.log(edited.report.boundsMM); // [27,-2,0] .. [33,4,2]
+const text=serializeXYCirclePrismDocument(edited.document);
+const opened=evaluateXYCirclePrismDocument(parseXYCirclePrismDocument(text));
+console.log(opened.report.bindings.heightId); // part_height
+```
+
+Evaluate/update return owned `{document,sketchEvaluation,shell,report}`. Parse returns owned authored document; serialize returns canonical exact intent text. British patch key `centreMM` is distinct from original587 authored `centerMM`. One or more exact numeric patch keys centreMM/radiusMM/heightMM are allowed. Original587 sketch contains EXACTLY ONE circle matching the feature profileId; empty/multiple/quarter/reference mismatch refuses. Standalone587 still supports its earlier native range. Radius/height finite fractional0.001..10000mm; actual native centre/poles stay inside±10000mm. Nine authored slots retain global distinct IDs, used profile/shell≤48, other authored slots≤64; intentional profile/sourceCurve and shell/topology identity references remain. Generated Curve/Surface/topology/Model-name collisions refuse without renaming/healing.
+
+Actual587 evaluation/upsert and595 construction preserve source0/rational coefficients/590 cap/595 world Curves/Surfaces/UV/topology. Native evaluation/file admission never imports/calls596 or Float32 display. Atomic centre/radius/height candidate edits preserve all IDs; refusal retains original input and native output reusable. Exact authored format stores root/sketch/feature/height identity only, with original−0 encoder. Generated source/geometry/report/mesh/quality/revision/camera/draft/history are excluded. Parse≤128KiB UTF-8 checks decoded duplicate keys/bounded lexical input before JSON.parse and complete native admission. Own input4096values/depth10/array64/record12/string128; no getters/symbols/hidden/sparse/foreign/nonfinite. Old587/585/579 schemas remain distinct, with no silent migration.
+
+Actual seed[2,-3]/r4/h6 reference96π and bounds[-2,-7,0]..[6,1,6]; atomic[30,1]/r3/h2 reference18π and bounds above. Height-only2.5, decimal[.2,.2]/r.1/h.3 and real saved/read/reopened authored intent retain original identities/native output. Original−0 survives Object.is on Open. Separate596k8 yields194vertices/128triangles/3paths. Native-valid[9000,9000]/r.001/h6 evaluate/Save/Open succeeds while separate596k32 refuses display collapse.28 concrete bounded schema/edit/file controls passed, getter calls0. This does not certify a solid, solver, general graph, Boolean/exchange or numerical quality; candidate flags remain not-certified/topologyCertified:false/solid:false.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/circle-prism-document-demo.mjs /tmp/barocss-circle-prism-document-prototype
+```
+
+[600 actual centre/radius/height editor](https://github.com/barocss/barocss/issues/600) is ready/dispatched to GPU after this real dependency: integrate599 once, then original599→595/596→598 compiler/mesh/THREE-edge transfer and actual accepted native Save/Open GUI. [601 original circle feature graph/shared fractional heights](https://github.com/barocss/barocss/issues/601) is ready/dispatched to CAD from immutable599. Both are planned active implementation slices, not completed UI/general-feature/commercial capability.601 preserves old rectangle graph and separates original native validity from display limits.

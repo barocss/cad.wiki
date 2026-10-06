@@ -1,5 +1,11 @@
 # Editable native rectangle extrusion documents
 
+## Original circle extrusion intent599 and next graph601
+
+[599](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695) is native implemented at38a5201d with affected build/actual edit/native-file/separatepacket demo0; GPU integration remains queued once before600 UI. [Actual API, format, usage and limits](CAD-Manual-Extrusion#authored-circle-extrusion-feature599--native-implemented). One original circle and authored positive fractional height; atomic centre/radius/height edits, real native Save/Open and stable nine authored identities. Native-valid input may persist even when separately596 refuses Float32 display; native admission has no preview dependency.599 is a single-feature document, not a general dependency graph.
+
+[601](https://github.com/barocss/barocss/issues/601) is ready/dispatched for a distinct original circle sketch graph with1..8 fractional length literal/offset parameters driving1..4 original circle extrusion features, atomic parameter/sketch/suppression edits and authored Save/Open. It will reuse actual587/599 projected native outputs; original source0 Model container names stay scoped per result, shared height/profile references remain deliberate bindings, no synthetic cylinder. This is planned syntax/API until the clean implementation/smoke handoff; no completed UI/assembly/solid claim. Existing585/586/589 rectangle graph schemas stay strict. Broader validation remains deferred.
+
 [Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability
