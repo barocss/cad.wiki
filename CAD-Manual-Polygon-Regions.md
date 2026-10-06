@@ -199,3 +199,12 @@ These native APIs are now prototype-integrated in local develop. The affected CA
 | #571 Original shell-face ray query | `88f6e746f5a087d98221b728f127c89fc4dd93c3` | 5.1s / 6.4s | [Integration result](https://github.com/barocss/barocss/issues/571#issuecomment-6019936732) |
 
 Each actual native proposal remains immutable. Shared module routes are registered by Execute GPU. Original geometricValidity:not-certified, topologyCertified:false and solid:false limitations remain. CAD #576 is actively implementing the original through-hole shell; native #572 and #575 remain in the preserved serial queue.
+
+## Visible original topology checkpoint578
+
+[Original L shell + edges](http://127.0.0.1:51208/#cad-native-l-shell) and [planar face with hole + edges](http://127.0.0.1:51208/#cad-native-hole-face) are prototype-integrated at local `08a43e2692f766a72015f08648ec23df0b3dd522`, task `4049ac03e03ef31aa3280871aa63b42885bfdfda`. Actual CAD/GPU build plus focused mounted-gallery run passed at task/merged head (8.7s/9.3s). [Completion receipt](https://github.com/barocss/barocss/issues/578#issuecomment-6020266789).
+
+Choose these entries in the root Example menu. Root stays canvas+Example. L uses actual569 world Surface mesh36vertices/20triangles and18 original global Curve paths; cutout uses actual572/575 Surface/pcurve mesh16/8 and8 outer/inner paths. Native/source/packet/camera/actual PNG lineage is retained; notch, cutout and outside controls remain background, interiors filled. Actual edge off/on changes outline pixels; stale complete-packet overlay rejects while preserving frame; drag orbit preserves original native data/packet/path provenance. Sphere reselect passed. Actual fresh IAB routes were shown; existing owner intent tabs were preserved. Chrome WebGL2/SwiftShader GL error0 is functional evidence, not physical GPU performance. Broader validation is deferred; no pointer picking or through-hole shell raster is claimed by578.
+
+Native577 actual through-hole shell mesh completed at `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f` with real SurfaceD1 cap/wall and original Curve-path lineage; GPU received its integration handoff once. Next GPU [580](https://github.com/barocss/barocss/issues/580) integrates577 then displays that actual through-hole shell. CAD [579](https://github.com/barocss/barocss/issues/579) independently implements its bounded editable native cutout/extrusion intent and Save/Open, based on immutable577. These are dispatched executable contracts, not completed visible/editing features.
+

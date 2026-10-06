@@ -4,7 +4,7 @@
 
 ## Availability
 
-Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo and exact-head current-host API import passed; native572 is prototype-integrated at `49fa77a1d14882bab2e57ec7c6340a9d21051af6`. Actual new browser raster is assigned578. Tessellation consumer #575 is now native implemented at `10a7ef7832819508bd48e3af4768c54bd3538ae6`, with affected build and actual API demo passed; Native575 is prototype-integrated at `5c1c828ce8bb0af85d38708410d4166be21e5491`; actual GPU raster is assigned578. Broader validation is deferred; private experimental.
+Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo and exact-head current-host API import passed; native572 is prototype-integrated at `49fa77a1d14882bab2e57ec7c6340a9d21051af6`. Actual native575 hole-face raster is prototype-integrated through578; choose CAD · Planar face with hole + edges. Tessellation consumer #575 is now native implemented at `10a7ef7832819508bd48e3af4768c54bd3538ae6`, with affected build and actual API demo passed; Native575 is prototype-integrated at `5c1c828ce8bb0af85d38708410d4166be21e5491`; actual GPU hole-face raster is prototype-integrated through578. Broader validation is deferred; private experimental.
 
 ## Create and classify a native cutout face
 
@@ -58,7 +58,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-planar-face-hole-preview-demo.mjs /tmp/barocss-hole-face-preview-prototype
 ```
 
-Evidence `/Users/user/.barocss-ai/v3/evidence-575-cad` contains actual bundles/packets/paths/provenance/slabs/limits/area/coverage/receipts and39-module closure. Status is prototype-integrated with affected build/API demo/current-host API import smoke passed; actual raster is assigned578. No extrusion, curved/multiple holes, general constrained triangulation, Boolean/solid or manufacturing certificate. Broader validation remains deferred.
+Evidence `/Users/user/.barocss-ai/v3/evidence-575-cad` contains actual bundles/packets/paths/provenance/slabs/limits/area/coverage/receipts and39-module closure. Status is prototype-integrated with affected build/API demo/current-host API import smoke passed; actual hole-face raster is prototype-integrated through578. No extrusion, curved/multiple holes, general constrained triangulation, Boolean/solid or manufacturing certificate. Broader validation remains deferred.
 
 ## Original through-hole shell576 — native implemented
 
@@ -82,3 +82,25 @@ node examples/cad-nurbs/xy-polygon-prism-shell-hole-demo.mjs /tmp/barocss-throug
 ```
 
 [Actual native handoff](https://github.com/barocss/barocss/issues/576#issuecomment-6019995962), evidence `/Users/user/.barocss-ai/v3/evidence-576-cad`. Native build/demo and integrated current-host API smoke passed; local merge `f423bba9437c0461538c944993ec56192b0e69dc`, broader validation deferred. [577](https://github.com/barocss/barocss/issues/577) is the assigned actual-world shell mesh consumer, planned until its real run completes. Existing569/571/575 do not automatically accept this new shell family.
+
+## Actual through-hole shell mesh577 — native implemented
+
+```ts
+const preview = tessellateXYPolygonPrismShellWithHole(construction.shell,
+  { meshId: 'cutout_display', revision: 1 });
+```
+
+The result contains existing PreviewPacket0, contiguous actual faceRanges, original global edgePaths/edgeProvenance and a native/display report. Caps reuse575 connectivity/UV only; every emitted cap position/normal is evaluated on its actual576 placed world SurfaceD1, with original world pcurve/Curve/source binding. Bottom normals/winding reverse; inner wall normals point into the void. Each actual natural wall produces four face-local hard-normal vertices/two triangles. Each global edge appears once from its canonical qualified native Curve, never welding/triangle/slab seams.
+
+Actual square orientations yield64vertices/32triangles/24paths and84mm2 per annular cap, bounds[0,0,0]..[10,10,6]. ConcaveL/triangle hole yields76/38/27 and670mm2 per cap; hole/notch remain empty. Actual evaluatedZ6.000000000000001 is retained, not snapped, and compared to6 within1e-9mm. Corrupt cap/inner-wall reference/opposed use/ID collision/revision reject, prior shell/packet reusable. Limits: <=14faces/576vertices/288triangles/36two-point paths; mesh ID ASCII1..128 distinct from native IDs/Model names, revision0..2147483647. Existing native snapshot/packet limits and uncertified/solid:false reports remain unchanged.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-prism-shell-hole-preview-demo.mjs /tmp/barocss-through-hole-shell-preview-prototype
+```
+
+[Actual577 handoff](https://github.com/barocss/barocss/issues/577#issuecomment-6020215673), native `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f`, evidence `/Users/user/.barocss-ai/v3/evidence-577-cad`. Build/API demo passed; integration handed off, actual through-hole GPU display assigned580. This differs from completed578 planar-hole raster. Broader validation deferred.
+
+## Assigned native cutout intent579 — planned execution
+
+[579](https://github.com/barocss/barocss/issues/579) adds a distinct `barocss-xy-polygon-prism-hole-feature` version0/mm document with original outer/hole integer profiles and one +Z extrusion feature. Planned APIs evaluateXYPolygonPrismHoleDocument, updateXYPolygonPrismHoleDocument, serializeXYPolygonPrismHoleDocument and parseXYPolygonPrismHoleDocument consume actual572/576/577. Whole outer/hole/height edit candidate must succeed before returning; six stable native intent IDs and strict references stay separate from display identity. Save/Open excludes compiled source/native Models/packet/camera/certificates. Existing single-loop/Box/project formats remain unchanged. Assigned/dispatched only; no new native API or workspace editing is claimed until its actual build/run evidence. Subsequent UI is a separate consumer.
