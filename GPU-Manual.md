@@ -41,3 +41,7 @@ Related direction: [Native model specification](CAD-Native-Model-Spec) · [Featu
 ## Current owner prototype-first gate
 
 Implement -> affected build -> short real run -> next feature. Older full-gate requirements in historical records are superseded for current GPU/CAD prototype development. New entries must say prototype build/run checkpoint or fully validated according to actual evidence. Unit/full/reader/packed/all-browser campaigns are deferred; existing evidence is preserved. Function manuals follow actual implemented usage without blocking development on another proof campaign.
+
+## Actual native polygon examples
+
+The local root Example menu now renders actual CAD triangle/L filled-region packets and capped triangle/L prism packets, plus the existing GPU-source Sphere. Box workspace's Preview shape menu opens these choices. [Usage and native limits](CAD-Manual-Polygon-Regions). Local #565 merge `cee26a3f95f2943d490c789ed6c6c3e778c751b2` passed affected builds and a short actual browser run; actual IAB root selection showed Sphere, L prism and triangle prism. Native authoring data remain unchanged on orbit. [Actual receipt](https://github.com/barocss/barocss/issues/565#issuecomment-6018588527). Software SwiftShader evidence does not establish physical GPU performance. Broader validation is deferred; original CAD Sphere/B-Rep support is not implied.
