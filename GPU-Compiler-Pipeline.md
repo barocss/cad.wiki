@@ -41,3 +41,8 @@ Keep invalid-source/semantic/allocation/shader/link/draw/update/context-loss/dis
 Typed CAD parameters545, curve profiles548, driving dimensions549, constraints550 and feature graph551 continue in the prelisted CAD functional backlog. GPU compiler ownership is an independent axis and does not replace those native features.
 
 GPU alone owns packages/barocss-gpu/**, examples/gpu-scene/**, examples/cad-preview/** and exact shared/static host integration. CAD retains native package/cad-nurbs. Planner only prepares Issues/Wiki. No package publication, new dependency/download/live model/extra Work/schedule/release is authorized by this compiler feature.
+
+
+## Completed checkpoint552 and later opt-in view556
+
+552 is CLOSED at46bdb799 with own AST/semantic/render IR/original lowering in both renderers,exact full/packed/browser/native/current-host gates and original byte/value parity. [Final evidence](https://github.com/barocss/barocss/issues/552#issuecomment-6012179085). The original no-camera fixed view is preserved. Separate direct-owner556 now adds opt-in SceneRenderer view data/uniform orbit without authored grammar/IR semantic change; its own final gates are pending. The local default page is the verified minimal12-example gallery;editor tools remain/workspace.html.
