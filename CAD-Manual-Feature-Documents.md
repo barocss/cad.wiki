@@ -100,9 +100,9 @@ Existing examples: `examples/cad-nurbs/axis-rectangle-feature-document.json`, `a
 
 ## Native multi-feature graph585
 
-**Prototype-integrated; UI planned; broader validation deferred.** [Actual585 handoff](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is clean `8308374bb528becbef6916930ae96aa3c9d95597`, based on native583 `a6705795`. The final committed affected build and original API/file demo passed exit0. GPU serial integration completed at `f442e5ac3037bc2509ad7e14d4b187b9530a1351`, task `8c7abd6a55030590134e6463565708b0c41d14ca`; exact affected CAD build/API-file/focused host-import pre/post exit0 (15.2s/21.9s),45 served/44 runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112). This provides native APIs on the preview host; graph UI remains planned.
+**Prototype-integrated; bounded GUI588 integrated; broader validation deferred.** [Actual585 handoff](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is clean `8308374bb528becbef6916930ae96aa3c9d95597`, based on native583 `a6705795`. The final committed affected build and original API/file demo passed exit0. GPU serial integration completed at `f442e5ac3037bc2509ad7e14d4b187b9530a1351`, task `8c7abd6a55030590134e6463565708b0c41d14ca`; exact affected CAD build/API-file/focused host-import pre/post exit0 (15.2s/21.9s),45 served/44 runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112). This provides native APIs on the preview host; bounded graph GUI588 is now integrated below.
 
-Use a local checkout containing585 for this bounded API. It retains an actual583 XY sketch,1..8 typed length parameters (literal or another parameter plus offset),1..4 original555 rectangle extrusion features and separate body IDs. Forward references resolve in stable dependency order. Shared heights rebuild all dependent bodies. No generic expressions, Boolean union, assembly, graph UI or whole-graph solid certificate is provided.
+Use a local checkout containing585 for this bounded API. It retains an actual583 XY sketch,1..8 typed length parameters (literal or another parameter plus offset),1..4 original555 rectangle extrusion features and separate body IDs. Forward references resolve in stable dependency order. Shared heights rebuild all dependent bodies. No generic expressions, Boolean union, assembly or whole-graph solid certificate is provided. Bounded graph GUI588 is documented below.
 
 ### Run the actual example
 
@@ -147,9 +147,9 @@ Save/Open uses distinct `barocss-sketch-rectangle-feature-graph` version0/mm and
 
 ### Native feature creation, removal and rebinding586
 
-**Prototype-integrated; UI planned; broader validation deferred.** [586 handoff](https://github.com/barocss/barocss/issues/586#issuecomment-6022207298) is clean `5351390c78d8da83a15dce57923e6db41b385e62`, immutable native585 parent. Affected CAD build and one actual lifecycle/API-file demo exit0;18 invalid-input receipts. GPU integrated this child at `179a306549cdd0c11104bfe1647ff74ff34ffabb`, task `aad87c2405eedc48d32f6f2bebce615d2024a503`; exact affected build/actual lifecycle-file/current-host import pre/post exit0 (19.5s/25.1s),45 served/44 runtime. [586 integration receipt](https://github.com/barocss/barocss/issues/586#issuecomment-6023219261).
+**Prototype-integrated; bounded GUI588 integrated; broader validation deferred.** [586 handoff](https://github.com/barocss/barocss/issues/586#issuecomment-6022207298) is clean `5351390c78d8da83a15dce57923e6db41b385e62`, immutable native585 parent. Affected CAD build and one actual lifecycle/API-file demo exit0;18 invalid-input receipts. GPU integrated this child at `179a306549cdd0c11104bfe1647ff74ff34ffabb`, task `aad87c2405eedc48d32f6f2bebce615d2024a503`; exact affected build/actual lifecycle-file/current-host import pre/post exit0 (19.5s/25.1s),45 served/44 runtime. [586 integration receipt](https://github.com/barocss/barocss/issues/586#issuecomment-6023219261).
 
-`editSketchRectangleFeatureGraphFeatures(document,{featureOperations,parameterEdits?,sketchEdits?})` adds/removes/rebinds supported features in one owned candidate. Each operation is exact `{kind:'upsert',feature}` or `{kind:'remove',featureId}`. Upsert takes the complete existing585 feature record. Existing id/kind/bodyId and authored position stay fixed; profileId/distanceParameterId/suppressed can change. New features append with fresh IDs. Removed identities cannot be recycled in the transaction.1..8 operations target each ID once; final1..4 features. Optional parameter/sketch edits reuse existing585/583 exact edits. No parameter creation/deletion or feature reorder is implemented.
+`editSketchRectangleFeatureGraphFeatures(document,{featureOperations,parameterEdits?,sketchEdits?})` adds/removes/rebinds supported features in one owned candidate. Each operation is exact `{kind:'upsert',feature}` or `{kind:'remove',featureId}`. Upsert takes the complete existing585 feature record. Existing id/kind/bodyId and authored position stay fixed; profileId/distanceParameterId/suppressed can change. New features append with fresh IDs. Removed identities cannot be recycled in the transaction.1..8 operations target each ID once; final1..4 features. Optional parameter/sketch edits reuse existing585/583 exact edits. This586 API does not create/delete parameters or reorder features; parameter lifecycle589 is separate below.
 
 ```js
 const added = editSketchRectangleFeatureGraphFeatures(accepted.document,{
@@ -171,12 +171,83 @@ Missing remove, repeated target, changed body identity, recycled identities, inv
 
 ### Native arc authoring child587
 
-[587 native handoff](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493) is implemented at clean `20e2f58734aa6139277fd704cd42c98ee063f830`: original554 rational Curves, stable authored centre/radius/end-or-seam IDs and numeric edit/removal/actual SaveOpen. Exact affected CAD build/API-file run0 and23 rejection receipts were checked. It is queued once to GPU after active588; current-host integration and interactive arc UI remain pending. Existing583 sketch0 and585 graph0 remain strict. [Usage, examples and actual limits](CAD-Manual-Profiles-and-Arcs#native-circlequarter-arc-editing-intent587).
+[587](https://github.com/barocss/barocss/issues/587#issuecomment-6023576339) is **prototype-integrated** at `5149e1abc6472a0281bca3d597b8e3eb7ebbf695`, task310975db/native20e2f587. Planner checked exact affected CAD build/real arc-file/focused host import pre/post0 (10.4s/6.4s),46served/45runtime. Actual original rational Curves and stable centre/radius/end-or-seam IDs are available on the host; interactive arc UI remains later. [Arc usage and limits](CAD-Manual-Profiles-and-Arcs#native-circlequarter-arc-editing-intent587).
 
-### Assigned typed parameter lifecycle589
+### Native typed parameter lifecycle589
 
-[589](https://github.com/barocss/barocss/issues/589) is ready/dispatched from immutable native587; **planned implementation, not an available API yet**. Additive `editSketchRectangleFeatureGraphParameters` will create/update/remove typed integer height parameters with optional original586 feature operations and583 sketch edits in one fully admitted candidate. Final1..8 parameters; removed references must all be repaired explicitly, including offsets and suppressed features. Existing IDs/slots remain; new IDs are fresh and append; no implicit cascade or same-transaction identity recycling. Actual585 dependency order/source/native geometry/report and unchanged graph0 Save/Open are required. Old update/feature APIs remain unchanged. CAD/cad-nurbs only; GPU588 remains limited to existing parameter-definition editing. A later GUI child is needed for parameter Add/Delete. [Frozen scope and actual runtime oracles](https://github.com/barocss/barocss/issues/589).
+**Prototype-integrated**, merge `e4f01fa3731655efa153edbd7e35685283334b0f`, task `018d207601bd56ffff60be028e7d9b57a6e42ca0`, native `920c915c9980015c1aaeaae0a0735f805669edd5`. Planner checked exact affected CAD build/actual parameter API-file/current-host import pre/post0 (8.8s/10.0s),46served/45runtime. [Integration receipt](https://github.com/barocss/barocss/issues/589#issuecomment-6023692233). GUI588 edits existing parameter definitions; Add/Delete GUI591 is assigned and not yet implemented.
 
-### Assigned visible feature workspace588
+`editSketchRectangleFeatureGraphParameters(document,{parameterOperations,featureOperations?,sketchEdits?})` uses exact nonempty1..8 operations per supplied array. Parameter upsert is `{kind:'upsert',parameter:{id,type:'length',definition}}`; remove is `{kind:'remove',parameterId}`. Each parameter ID occurs once. Existing identity/type/slot stays, new fresh IDs append, final count1..8. Deleted starting identities remain reserved across parameter/profile/point/feature/body categories during the transaction. No rename/reorder/implicit cascade. Every final offset AND active/suppressed feature reference must be repaired or removed explicitly; unused definitions also admit cycles/bounds. Optional original586 feature/583 sketch operations join ONE native final candidate.
 
-[588](https://github.com/barocss/barocss/issues/588) is ready/dispatched from integrated586. It will provide `/workspace.html#rectangle-features`: actual native feature list, existing shared height/profile edits, suppression, feature creation/deletion/input rebinding and native accepted-only Save/Open. Display must tessellate the actual585/555 original Surfaces, retain feature/body/face composite mesh ranges and original twelve edges per active body. One-to-four authored features remain separate bodies; all suppressed has an honest empty viewport. Draft Apply/Discard and atomic native/render adoption are required. This is planned, not implemented; no feature-tree GUI is claimed from native integration alone.
+Use the original585 example generated earlier; its A4x3/B2x5 profiles have heights6/8. This API pattern replaces their shared height explicitly, preserving original body IDs:
+
+```js
+import {readFileSync} from 'node:fs';
+import {parseSketchRectangleFeatureGraph, evaluateSketchRectangleFeatureGraph,
+  editSketchRectangleFeatureGraphParameters}
+  from './packages/barocss-cad/dist/index.js';
+const graph = parseSketchRectangleFeatureGraph(readFileSync(
+  '/tmp/barocss-feature-graph-prototype/original.intent.json','utf8'));
+const before = evaluateSketchRectangleFeatureGraph(graph);
+const next = editSketchRectangleFeatureGraphParameters(before.document,{
+  parameterOperations:[
+    {kind:'remove',parameterId:'baseHeight'},
+    {kind:'upsert',parameter:{id:'replacementHeight',type:'length',
+      definition:{kind:'literal',valueMM:9}}},
+    {kind:'upsert',parameter:{id:'derivedHeight',type:'length',
+      definition:{kind:'offset',parameterId:'replacementHeight',offsetMM:2}}},
+  ],
+  featureOperations:[{kind:'upsert',feature:{
+    ...before.document.features.find(f=>f.id==='feature_A'),
+    distanceParameterId:'replacementHeight',
+  }}],
+});
+console.log(next.features.map(f=>f.evaluation.solidReport.volumeMM3)); // [108,110]
+console.log(next.report.parameterOrder); // ['replacementHeight','derivedHeight']
+```
+
+This documents actual implemented behavior; it is not an additional executed test claim. Actual589 demo also combined width5/base9→135/110, saved real intent, changedbase10→150/120 and restored135/110 from actual read/parse/evaluation. Add/remove parameter+featureC, unused−0 file preservation, at8 add-before-remove→final8 and29 contextual rejection receipts passed. Old585/586 APIs and graph0 parser/serializer remain strict and compatible; the new API does not accept their parameterEdits/featureEdits aliases. Native original source0/source2/IR/Surfaces/bindings and parent reports remain, wholeGraphCertified:false. Previous caller/native outputs stay exact on failed candidates.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/rectangle-parameter-lifecycle-demo.mjs /tmp/barocss-rectangle-parameters-prototype
+```
+
+### Assigned visible parameter authoring591
+
+[591](https://github.com/barocss/barocss/issues/591) is ready/dispatched on integrated589; **planned UI implementation**. It extends the existing588 workspace with fresh-ID parameter Add/Delete, explicit missing-reference repair, retained typed draft fields through structural rerenders, actual589 one-candidate Apply and applied-only native graph download/Open. Existing selected feature/body IDs and original588 Surface/edge display stay. At8, a bounded ninth draft+removal may apply when final8; no auto-retarget/cascade/new file/grammar/constraint/history. [Frozen UI contract and actual runtime oracles](https://github.com/barocss/barocss/issues/591). CAD590 original rational circle face is independent and active.
+
+## Visible rectangle feature workspace588
+
+**Status: prototype-integrated**, local merge `79e044b8bef44866bee0e3627e56ba58b95c0542`, task `bbdb7356ea7a1f55279235265f7b2ce3d1515bb6`. Exact affected CAD/GPU builds and one actual editor/native-file/pixel run passed at task and merged head, exit0 (14.7s/16.1s). Planner checked both receipts, actual native/source/packet/PNG lineage and viewed the edited-bodies PNG. Actual fresh IAB tab8 was shown; previous intent tabs were preserved. [Completion receipt](https://github.com/barocss/barocss/issues/588#issuecomment-6023508068).
+
+### Open and edit the graph
+
+1. In the root Example menu choose **Rectangle features · Create / Edit**, or open [the workspace](http://127.0.0.1:51208/workspace.html#rectangle-features).
+2. Start with **New graph**. The two original rectangle bodies use baseHeight6 and derivedHeight=baseHeight+2. Their individual native restricted volumes are72mm³ and80mm³.
+3. Expand **Shared length parameters**. Change baseHeight's **Value or offset · mm** from6 to8. Choose **Apply graph**: both original bodies rebuild to96mm³ and100mm³. A literal or offset definition can refer to an existing parameter; the actual DAG detects missing references and cycles.
+4. Expand **Existing rectangle profiles** to edit originX/Y, width or height in whole mm. Width5 for rectangle_A together with baseHeight9 gives actual A135mm³/B110mm³ after Apply. Typing stages a draft; **Discard draft** restores applied fields.
+5. Choose a feature row in **Features · authored order**. Change **Profile**, **Height parameter** or **Suppress feature**, then Apply. This is row selection, not viewport picking. Existing feature/body IDs remain. Suppression hides that body; suppressing all features shows **No active bodies**, while Save/Open and unsuppression remain available.
+6. Expand **Add feature**. Choose an existing rectangle and existing height parameter, then **Add feature to draft** and Apply. The tool generates fresh feature/body IDs. Choose a row and **Delete selected feature**, then Apply to remove it. Deleting the final feature rejects: graph0 requires1..4 authored features.
+
+The actual focused run added C on rectangle_A/derivedHeight, giving165mm³; rebinding the same C body to rectangle_B/baseHeight gave90mm³. Deleting B left A135/C90. No body identity replacement or separate display-box constructor was used.
+
+### Save and open applied intent
+
+Choose **Save accepted graph** to download the applied graph0 JSON. Pending fields are excluded. **Open native graph** reads that actual file, parses and evaluates the complete original graph and redraws the native bodies. A pending replacement by New/Open/destructive Example navigation requires explicit Apply or Discard. After modifying baseHeight to8, the actual downloaded file restored A135/C90 and the original IDs/definition/order. All-suppressed graphs also completed a real download/Open and later geometry restoration.
+
+Saved files contain authored graph/sketch/parameters/features only: no mesh, native caches, row selection or camera. Old unrelated formats, malformed JSON and decoded duplicate keys reject. Invalid candidate height0, cycle, fractional rectangle dimension, final-empty or more than4 features leaves applied native data, frame, pose and file ability intact. Pending deletion retains the selected ID until accepted deletion succeeds.
+
+### View and actual native transfer
+
+Drag to orbit. **Show original edges** toggles actual canonical CAD Curve paths; camera/view operations do not edit native intent. Accepted Apply/Open retains pose; New resets framing. Each active original555 body supplies its six actual Model Surfaces for2x2 tessellation:24 face-local vertices/12 triangles and12 original shared edges per body. The host concatenates those actual packets with offset indices into one display packet, retaining separate original feature/body/shell face/local FaceBundle/Surface ranges, source2/IR and canonical edge ownership. Two seeded bodies gave48vertices/24triangles/24paths with real filled pixels on each body. All-suppressed display has no fake mesh/PreviewPacket.
+
+Chrome WebGL2/SwiftShader GL error0 and page errors[] were observed. Software functional evidence is not physical GPU performance. Separate body reports do not establish a union, assembly or combined solid certificate. Parameter Add/Delete589, profile creation/removal547, screen body picking, feature reorder, generic expressions/constraints/history/topological downstream features remain later. Current parameter rows only edit existing definitions.
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/rectangle-feature-workspace-smoke.mjs
+```
+
+Broader validation remains deferred. Actual task/merged receipts and native/source/range/packet/path/camera/file/pixel/PNG evidence are retained at `~/.barocss-ai/v3/prototype-588-pre` and `prototype-588-post`. The first details-panel opening timeout was corrected; initial receipts remain. Only a focused cutout-return navigation was exercised, not a whole workspace/gallery campaign. Private/local prototype; no release or commercial parity claim.

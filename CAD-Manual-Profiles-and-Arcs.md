@@ -73,7 +73,7 @@ node examples/cad-nurbs/xy-sketch-document-demo.mjs /tmp/barocss-xy-sketch-proto
 
 ## Native circle/quarter-arc editing intent587
 
-**Status: native prototype implemented; current-host integration queued after active588.** Clean native SHA `20e2f58734aa6139277fd704cd42c98ee063f830`, immutable586 parent5351390c. Planner confirmed exact head/base, four CAD/cad-nurbs-only delta paths, clean tree, affected CAD build and actual API/file demo exit0. [Native handoff and observed results](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493). No interactive arc tool or integrated-host availability is claimed yet. Historical554 validation remains separate; broader587 validation is deferred.
+**Status: prototype-integrated.** Clean native SHA `20e2f58734aa6139277fd704cd42c98ee063f830`, immutable586 parent5351390c. Planner confirmed exact head/base, four CAD/cad-nurbs-only delta paths, clean tree, affected CAD build and actual API/file demo exit0. [Native handoff and observed results](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493). GPU integrated this native child at `5149e1abc6472a0281bca3d597b8e3eb7ebbf695`, task310975db. Planner checked exact affected CAD build/actual arc API-file/focused host import pre/post0 (10.4s/6.4s),46served/45runtime. [Integrated receipt](https://github.com/barocss/barocss/issues/587#issuecomment-6023576339). No interactive arc tool is claimed yet. Historical554 validation remains separate; broader587 validation is deferred.
 
 ### Create, edit, save and reopen
 
@@ -146,4 +146,10 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-arc-sketch-document-demo.mjs /tmp/barocss-arc-sketch-prototype
 ```
 
-Native build/demo passed at the recorded SHA. GPU owns one queued serial current-host integration, then its exact affected build/API-file/import receipt. Unit/reader/packed/archive/package/full/gallery/numerical/performance campaigns remain deferred. A later bounded548 consumer must use these actual Curves and identities before claiming visible arc authoring.
+Native build/demo and integrated affected build/API-file/import receipts passed at the recorded exact heads. Unit/reader/packed/archive/package/full/gallery/numerical/performance campaigns remain deferred. A later bounded548 consumer must use these actual Curves and identities before claiming visible arc authoring.
+
+## Assigned original circular planar face590
+
+[590](https://github.com/barocss/barocss/issues/590) is ready/dispatched, **planned native implementation** from immutable589. This is a distinct rational-circle planar trim family: actual unchanged554 world Curve, original plane Surface, affine rational UV pcurve, ONE shared seam vertex/closed edge/forward use and bounded native-mm point classification. Current four-boundary FaceBundle and integer polygon face remain strict. A sampled polygon cannot become the original circle boundary. The full exact construction, UV/world units, canonical admission,1e-7mm query tolerances and actual finite native point/D1/file oracles are frozen in the Issue.
+
+Later disk/cap display must consume actual admitted Curve/Surface outputs. No circle face/mesh/cylinder/capped solid/general trim/Boolean/commercial certificate is available solely from this assignment. `geometricValidity:not-certified`, topologyCertified:false and solid:false remain planned conservative output limits. Wider curved parts and freeform requirements remain open.

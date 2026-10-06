@@ -44,3 +44,11 @@ Revision0..2147483647 is host provenance, not a freshness rule; repeated/decreas
 ## Evidence and related work
 
 [#501 mesh drawing](https://github.com/barocss/barocss/issues/501) · [#506 mesh camera](https://github.com/barocss/barocss/issues/506) · [#552 compiler](https://github.com/barocss/barocss/issues/552). Reference: `src/mesh-packet.ts`, `src/mesh-renderer.ts`.
+
+## Original multi-body feature preview588
+
+**Prototype-integrated**, local merge `79e044b8bef44866bee0e3627e56ba58b95c0542`. [Actual feature editor and transfer receipt](https://github.com/barocss/barocss/issues/588#issuecomment-6023508068) passed exact affected CAD/GPU build and short native-file/editor/pixel pre/post0; no GPU package API/schema change. [Use the editor](CAD-Manual-Feature-Documents#visible-rectangle-feature-workspace588).
+
+Each active actual585/555 body supplies six original Model Surfaces via2x2 native tessellation. The host concatenates original positions/normals/UV with offset indices, exact combined bounds and a display-only surfaceId/revision into existing PreviewPacket0. One body is24vertices/12triangles; maximum4 active bodies96vertices/48triangles. Native feature/body/qualified shell face/local FaceBundle/Surface ranges and source2/IR stay in separate host lineage; they are not inferred from display vertex numbers. Canonical original Curve paths bind the complete composite packet;12 per body, maximum48. No coordinate welding or independent analytic box recreation.
+
+One existing camera/mm transform fits the combined bounds. Accepted edits/Open preserve pose; New resets framing. All-suppressed graph adopts an honest empty background without a fabricated packet or old visible geometry. Actual seeded two-body48vertices/24triangles/24paths had filled pixels on each original body; edge off/on and orbit retained native intent/packet. Software SwiftShader GL0/pageerrors[] is functional evidence only. Separate bodies are not a Boolean union, assembly or combined solid certificate. Broad resource/performance/numerical/gallery validation remains deferred.
