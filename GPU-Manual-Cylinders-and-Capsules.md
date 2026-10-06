@@ -4,7 +4,7 @@
 
 ## Availability
 
-Capped cylinder is prototype-integrated in #573 at local merge `532d4c9aaddf6983883375e01fe66ebd96d8292d`. Affected GPU build and one short actual browser run passed. Capsule #574 is ready and assigned; it is not available yet. Both remain private experimental. Broader validation is deferred.
+Capped cylinder is prototype-integrated in #573 at local merge `532d4c9aaddf6983883375e01fe66ebd96d8292d`. Affected GPU build and one short actual browser run passed. Capsule #574 is now prototype-integrated at `bd7489609c0805e08134b596b378abac8616c66e`, with affected build and actual browser smoke passed. Both remain private experimental. Broader validation is deferred.
 
 ## Cylinder usage
 
@@ -44,6 +44,29 @@ node examples/gpu-scene/cylinder-smoke.mjs
 
 Local `prototype-573-post/index.json`/PNGs retain exact source/AST/IR/execution/camera/head/backend. WebGL2 SwiftShader proves functional pixels, not physical GPU performance. Broader numerical/resource/performance/unit/full/package/packed/reader/workspace/gallery validation remains deferred.
 
-## Planned capsule increment
+## Capsule usage — prototype integrated
 
-[#574](https://github.com/barocss/barocss/issues/574) is assigned explicit source1 capsule with local start/end vectors and radius, current rigid rotation and original projected-segment SDF. Planned defaults start[0,-1,0],end[0,1,0],radius1; endpoints must retain usable nonzero Float32 separation. Start/end are capsule-only; height remains cylinder-only. One real **GPU · Capsule** and short smoke are pending. Do not use this as accepted syntax until its actual committed integration result is recorded.
+```css
+@scene struts { version: 1; capsule #strut; }
+capsule { start: 0 -1 0; end: 0 1 0; radius: 0.4; color: #80d0a0; }
+#strut { rotate-x: 20deg; rotate-z: -20deg; translate: -1.3 0 0; }
+```
+
+Use the same explicit sourceVersion1 compilation/mount API as cylinder. Capsule has two local XYZ segment endpoints and a radius, with defaults start[0,-1,0],end[0,1,0],radius1. Its total extent includes the rounded hemispherical ends; no height-to-segment conversion. Endpoints are finite unitless coordinates within +/-1000; radius is positive<=1000 and stays positive in Float32. Rigid rotation/translation/color and per-property cascade apply. Start/end are capsule-only, height remains cylinder-only and size box-only. Other shapes gain no endpoint fields; capsules gain no height field.
+
+Converted Float32 endpoints must remain noncoincident, with finite positive Float32 dot(delta,delta). Coincident/collapsed/underflow segments reject before lowering. Owned structured Scene1/IR2 capsule vectors reject missing/extra/sparse/accessor data without invoking getters. Old source0/Scene0/IR1 reject capsule. Source1/IR2 is an additive experimental kind extension; older consumers reject it. The original inverse-rotated query projects to the clamped segment and subtracts radius. It has no CSG, arbitrary geometry/B-Rep or manufacturing validity meaning.
+
+Select **GPU · Capsule** at local `/#capsule`: actual oblique view shows rounded ends and side with cylinder/box. Endpoint/radius/rotation/color/translation edits change actual pixels; orbit preserves source. Coincident endpoints, endpoint-on-box and wrong-version input retain the accepted scene/frame. Existing source0/rotation/cylinder shader bytes and actual controls remain unchanged; capsule helper code is emitted only when used.
+
+```sh
+pnpm --filter @barocss/gpu build:library
+node examples/gpu-scene/capsule-smoke.mjs
+```
+
+[#574 exact local receipt](https://github.com/barocss/barocss/issues/574#issuecomment-6019704687): task `aa74256483a230af62379fefc19ef6fb851b9e7d`, base `532d4c9aaddf6983883375e01fe66ebd96d8292d`, merge `bd7489609c0805e08134b596b378abac8616c66e`. Affected build and actual Chrome WebGL2/SwiftShader smoke passed pre7.1s/post7.7s, exit0. Actual generated-helper axis/oblique projection/both-end samples use explicit RGBA8 tolerance2/255, independent CPU intent controls1e-12. Actual IAB Example rendering was observed. Local `prototype-574-post/index.json`/PNGs retain source/AST/IR/execution/camera/backend/head lineage.
+
+Broader numerical/resource/performance/unit/package/full/packed/reader/workspace/gallery validation remains deferred. Software rendering does not establish physical GPU speed. Packages are private experimental; native CAD capsule/solid/B-Rep and commercial parity are not claimed.
+
+## Next checkpoint
+
+GPU resumes existing native #566 -> #567 -> #569 -> #571 -> #572 serial integration from completed574. Each exact child delta is reconciled once with affected native build/demo and necessary static import smoke. CAD575 actively prepares actual native one-hole face packet/Curve paths. Original-shell edge/selection and a visible cutout face need those native inputs. Rounded-box language remains a named later bounded feature, not a new active claim.

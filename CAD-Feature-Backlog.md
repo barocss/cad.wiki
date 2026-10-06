@@ -2,7 +2,7 @@
 
 ## Current executable checkpoint (2026-10-06 UTC)
 
-GPU #573 capped cylinder is prototype-integrated at `532d4c9a` with actual cap/side pixels, source edits/orbit/invalid retention and old source0/source1 shader controls. GPU now owns ready [#574 segment capsule](https://github.com/barocss/barocss/issues/574). [Primitive usage/manual](GPU-Manual-Cylinders-and-Capsules).
+GPU #573 capped cylinder is prototype-integrated at `532d4c9a` with actual cap/side pixels, source edits/orbit/invalid retention and old source0/source1 shader controls. [#574 segment capsule](https://github.com/barocss/barocss/issues/574#issuecomment-6019704687) is now prototype-integrated at `bd748960`, with actual rounded-end pixels/helper probes/edit/orbit/retention and prior shader controls passed. GPU now resumes preserved native566/567/569/571/572 serial integration at this completed language checkpoint. [Primitive usage/manual](GPU-Manual-Cylinders-and-Capsules).
 
 CAD #572 original planar face with one strict polygon hole is native implemented at `a6c05ad4`; actual build/demo has net84 square-hole and net670 concave-hole, preserved source/native identities and crossing/touch rejection. CAD now owns ready [#575 actual one-hole face tessellation](https://github.com/barocss/barocss/issues/575). [Cutout-face usage/manual](CAD-Manual-Planar-Holes). GPU serial native566/567/569/571/572 integration stays queued at suitable checkpoints.
 
