@@ -202,3 +202,37 @@ node examples/cad-nurbs/circle-planar-face-preview-demo.mjs /tmp/barocss-circle-
 ```
 
 All broader unit/readers/packed/package/full/numerical/performance/workspace/gallery validation remains deferred. Private local prototype. geometricValidity:not-certified, topologyCertified:false, solid:false.
+
+
+## Visible original circle-face workspace594 — prototype integrated
+
+Open [Circle face](http://127.0.0.1:51208/workspace.html#circle-face), or choose **Circle face · Create / Edit** from the root Example menu. Local merge `140a909bf600d79b5bd21637332ee48c7a4d5faa`, task `11f6cd4c7cc83d31829b2a1700b270b7242bdf5f`. Exact affected CAD/GPU builds and one actual workspace/file/pixel run passed before/after integration,14.6s/47.8s. [Receipt](https://github.com/barocss/barocss/issues/594#issuecomment-6025013436). Fresh supported IAB tab11 was shown; earlier editor drafts were preserved. Broader validation is deferred.
+
+### Create, edit and save
+
+1. Start with **New circle**. The seed has centre[2,-3]mm and radius4mm.
+2. Enter finite fractional **Centre X**, **Centre Y** and **Radius**. Select **Apply circle** to rebuild the whole native candidate and display it. **Discard draft** restores accepted values.
+3. Select **Fit view** after a large translation or scale change. Apply/Open retain the current camera; fitting is explicit. Drag the canvas to orbit.
+4. Change **Segments per quarter** within2..15, default8. This retessellates the accepted native circle and preserves unapplied centre/radius fields. Selecting the same accepted quality is a no-op. Toggle **Show one original circle edge** without changing native intent.
+5. Select **Save accepted circle**. The downloaded `.barocad.json` contains actual587 accepted authored intent, including original document/profile/centre/radius/seam IDs. Pending fields, camera, display quality, native generated face and mesh are not saved.
+6. Apply or discard pending fields before **Open one-circle intent**, New or navigation. Open an actual saved file to rebuild its original587 Curve,590 face and592 packet. The GUI accepts exactly ONE circle; empty/multiple/quarter-arc files are outside this editor subset even though native587 supports them. Malformed files and identity/display failures retain the previous accepted native state and frame.
+
+### What the screen reports
+
+Actual587 authored circle → original590 rational Curve/plane/UV pcurve trim → actual592 packet and ONE world-Curve edge → existing GPU compiler/renderer. The displayed disk is the sampled trim, not the supporting square or an analytic/SDF disk. k8 produces33vertices/32triangles and one33-point path; k2 produces9vertices/8triangles and one9-point path. One original rational edge is represented by multiple display segments; there are no radial CAD edges.
+
+Reference disk area, approximate triangle area, vertex/triangle counts and **observed**, not certified, chord deviation are separate. Original face/Surface/Curve and display mesh IDs remain distinct. Native sampling2..32 is unchanged; this consumer uses2..15 so its one path has at most61points under the existing64-point overlay limit. No truncation or split-path substitute.
+
+### Actual run and limits
+
+The seed centre rendered material and supporting-square corner[5.8,.8,0] stayed background. Native-inside[5.6,-1.5,0] was outside the coarse sampled polygon and became material at fine quality. This is observed display approximation, not an error certificate. A pending r3 was saved as accepted r4; Apply adopted r3, centre[30,1] moved and Fit reframed it; actual downloaded/read/uploaded intent restored IDs and accepted values. Decimal centre[.2,.2],radius.1 rendered with original represented-plane UV. Edge/orbit and one previous editor navigation preserved authored intent/drafts.
+
+Radius follows native0.001..10000mm with finite centre and computed-pole bounds. Actual590/592 canonical admission and GPU display limits remain authoritative. Native-valid centre[9000,9000],radius.001 high-quality sampling was refused because Float32 world triangles collapse; accepted original native geometry/frame stayed usable. Invalid radius/quality, unsupported files and forged packet controls were refused. No silent recentering, radius repair or geometry healing.
+
+Planner inspected the actual committed `original-circle-face.png` and source/packet/pixel lineage. GL0 and pageerrors[] were recorded on software SwiftShader, not physical GPU performance. Circle-face editing is implemented; cylinder editing, general interactive arc sketches, selection/ray queries, solver, STEP and certified solid/commercial parity remain outside594.
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/circle-face-workspace-smoke.mjs
+```

@@ -1,5 +1,12 @@
 # CAD feature manual
 
+## Latest visible circle-face prototype594
+
+[Circle face · Create / Edit](http://127.0.0.1:51208/workspace.html#circle-face) is prototype-integrated at local `140a909bf600d79b5bd21637332ee48c7a4d5faa`, task11f6cd4c. Actual original587 intent →590 trim →592 Surface/pcurve packet and ONE edge →GPU display, accepted-only native Save/Open, finite centre/radius edits, quality2..15, orbit and Fit passed affected builds/one actual file-pixel run pre/post0 (14.6s/47.8s). Planner inspected actual committed circle PNG/source/packet lineage; fresh supported IABtab11 was shown. [Function procedure and limits](CAD-Manual-Profiles-and-Arcs#visible-original-circle-face-workspace594--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/594#issuecomment-6025013436). Broader validation deferred; software SwiftShader functional evidence, not commercial parity or physical performance.
+
+Native595 cap/wall/seam candidate is implemented and GPU serial integration is active. CAD596 actual original circle-prism packet/three paths is dispatched and acknowledged. No circle-prism raster/solid certificate yet. Five next useful subsets: actual596 packet GPU curved-part workspace; visible XY sketch authoring547; circle/quarter-arc authoring548; bounded feature-profile lifecycle; original circle extrusion intent/feature authoring. Freeze dependencies and executable contracts before ready. Earlier sections retain checkpoint chronology.
+
+
 ## Current checkpoint: parameter authoring and original curved face
 
 [591 parameter Add/Delete GUI](https://github.com/barocss/barocss/issues/591#issuecomment-6023954368) is prototype-integrated at74261d012dae27cca111e1be3150a6a9472b274c. Exact affected build/UI-file/pixel pre/post0, real accepted-only Save/Open, draft preservation and explicit reference repair passed; original two-body display retained. [Usage and limits](CAD-Manual-Feature-Documents#visible-parameter-authoring591).
