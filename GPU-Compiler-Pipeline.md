@@ -2,6 +2,28 @@
 
 Usage reference: [CAD feature manual](CAD-Manual) · [GPU feature manual](GPU-Manual) · [real CAD → GPU transfer](CAD-GPU-Manual-Transfer).
 
+## Current executable GPU language plan (2026-10-06)
+
+The owner's latest direct request is to continue original GPU features/grammar, using gss-lang as a reference horizon and this Wiki next plan. This takes priority over immediately resuming queued native CAD integration. Completed own compiler552 and camera556 remain foundations; completed568 editor is preserved. Older next-queue/full-test paragraphs below are chronological history, not current dispatch instructions.
+
+**NOW — [#570 capped cylinder language](https://github.com/barocss/barocss/issues/570)** is ready and assigned to Execute GPU. Add original `cylinder #id;`, radius/full height/translation/color, a new typed cylinder discriminator in the own semantic/IR/execution pipeline and an actual SDF Example. Cylinder is centered on Y, radius default1, full height default2; dimensions are positive finite<=1000 with valid Float32 radius/half-height. `radius` applies sphere/cylinder, `height` cylinder only, `size` box only. Old sphere/box records and generated shader bytes remain unchanged. Root remains canvas+Example. Implement -> affected GPU build -> one short actual cylinder source-edit/invalid-retention/browser run -> next feature. Broad validation is deferred.
+
+```css
+@scene posts {
+  version: 0; background: #101820;
+  cylinder #post; box #block;
+}
+cylinder { radius: 0.6; height: 2; color: #e08040; }
+#post { translate: -1 0 0; }
+#block { size: 1 1 1; translate: 1 0 0; color: #4090e0; }
+```
+
+This is planned syntax until570's actual committed build/run/visible result is recorded. It is an original GPU primitive, not a CAD native cylinder, GSS dependency or GSS parity claim. Planner's direct official reference URL read was unavailable; the executable contract is grounded in the actual own sphere/box AST/IR/SDF pipeline and the Wiki GPU-primitive horizon, without delaying implementation for a generic research task.
+
+**NEXT — gated named candidates:** local primitive rotation with explicit order/angle/normal semantics; capped capsule primitive with explicit segment/radius bounds; actual native polygon-shell edge consumer from569; workplane sketch authoring UI547. Each needs a bounded contract and real dependency before ready status. Group transforms/instances, typed scene parameters/expressions, authored cameras/materials, CSG and animation remain wider planned language stages; no blanket implementation or compatibility claim.
+
+Immutable native566/567/569 handoffs remain in the serial GPU integration queue for suitable checkpoints. CAD569 currently owns actual shell Surface/Curve-to-packet/original-edge production. GPU570 owns only the independent language slice; avoid duplicate CAD construction or another editor claim. Development stays local/private and the owner's build/run-only policy preserves old full evidence and separate Release0.12.2.
+
 ## Owner decision and current implementation
 
 Owner2026-10-06 asked GPU to own grammar, parser, compiler and transformers beyond CAD support. Execute GPU confirmed actual scene.ts/parseScene, compiler.ts/compileScene and mesh-packet.ts/prepareMesh on develop56f851df. The current `@scene` language supports bounded spheres/boxes and styles; its original GLSL backend and independent indexed-mesh backend are already implemented. AST/explicit semantic analysis/common render IR are the next bounded architecture feature.
