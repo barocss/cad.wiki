@@ -880,3 +880,23 @@ not inferred generic topology.27explicit global IDs stay outside per-face five-o
 Models, without widening Model16. Existing snapshot budget feasibility must be measured.
 519 final host gates remain separate and required for later product adoption. No sewing,
 serialized solid, publication or runtime-kernel claim follows from this research.
+
+### Orthogonal native feature integrated; bounded box-shell scope prepared
+
+[#519 final](https://github.com/barocss/barocss/issues/519#issuecomment-6008721959)
+is closed atb5b77bbaee14f7da2203ec67b53d2687f2ce1ac8, preserved native0f453678,
+reconciled host01a73488/premerge83670ede. Exact pre/post0;99CAD/32host tests/36actual
+frames/21selected exports and12pairs/24faces/228common/1824boundary queries pass.
+Three retained log hashes verified. Exact /orthogonal-adjacency.js route/module/CSP and
+current primitive/orbit gates passed after the first omitted route-list entry was fixed
+and all fresh gates rerun. Native API remains bounded open incidence, not solid topology.
+
+520 private four-box probe/audit/recommendation now reports selected volumes1/30/216/6,
+24actualfaces,912common/1824boundary queries and1796values/depth10 under current budgets.
+Existing519 directly accepts only3of12 box edges; immutable outward box maps need a
+separate bounded operation. Final English research result/inventory/closure is pending.
+[#523](https://github.com/barocss/barocss/issues/523) is prepared BLOCKED on that final
+reconciliation: buildAxisBoxShell/validateAxisBoxShell, exact6face/8vertex/12edge/24use/
+27global IDs and fixed outward table with closed:true/solid:false report. No product
+volume/solid certificate here; original restricted solid validity/volume then bounded
+STEP remain later scoped stages. 522 practical project implementation remains active.
