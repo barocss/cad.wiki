@@ -92,3 +92,7 @@ Current visible prototype: [Box workspace](http://127.0.0.1:51208/workspace.html
 ## Actual cutout parts and next workspace
 
 [Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.
+
+### Native cutout intent integration checkpoint579
+
+Native579 edit/Save/Open is prototype-integrated at `5baa58a044d465f93da67e21e689023f4e6120de`, exact affected build/native API-file/current-host import pre/post exit0 (10.5s/6.8s). [Receipt](https://github.com/barocss/barocss/issues/579#issuecomment-6021470911). [Cutout parts manual](CAD-Manual-Cutout-Parts) records actual API limits and active581 acceptance reconciliation; workspace582 remains implementation in progress. Broader validation is deferred.

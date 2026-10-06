@@ -4,7 +4,7 @@
 
 ## Availability
 
-Native one-hole face572, original shell576 and actual world Surface mesh577 are locally prototype-integrated. [Through-hole shell display580](https://github.com/barocss/barocss/issues/580#issuecomment-6021345263) is prototype-integrated at `089a39190d961e3ac47b165b0e55265cbd1f7d48`; actual affected build and mounted-gallery browser run passed at task/merged head (8.2s/8.5s). Actual supported IAB view was shown. Native intent/edit/Save/Open579 is implemented at `010e6219048712de05b8330a99f95c281b126e9d`, parent577 `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f`, with actual API/file demo passed; serial current-host integration is handed off. Workspace editor582 is dispatched, not yet available. Native original face ray581 is dispatched, not yet available. All broader validation is deferred; private experimental.
+Native one-hole face572, original shell576 and actual world Surface mesh577 are locally prototype-integrated. [Through-hole shell display580](https://github.com/barocss/barocss/issues/580#issuecomment-6021345263) is prototype-integrated at `089a39190d961e3ac47b165b0e55265cbd1f7d48`; actual affected build and mounted-gallery browser run passed at task/merged head (8.2s/8.5s). Actual supported IAB view was shown. Native intent/edit/Save/Open579 is implemented at `010e6219048712de05b8330a99f95c281b126e9d`, parent577 `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f`, with actual API/file demo passed; GPU reconciled task `d37403133078ac1921090bd0ca95e9fdf139af09` and integrated at `5baa58a044d465f93da67e21e689023f4e6120de`. Affected CAD build, actual API/file demo and focused current-host API import passed on task/merged head (10.5s/6.8s), with42 served/41 runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/579#issuecomment-6021470911). Workspace editor582 is dispatched, not yet available. Native original face ray581 is dispatched, not yet available. All broader validation is deferred; private experimental.
 
 ## View the original part
 
@@ -44,7 +44,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-prism-hole-document-demo.mjs /tmp/barocss-through-hole-document-prototype
 ```
 
-[Actual579 handoff](https://github.com/barocss/barocss/issues/579#issuecomment-6020410719), evidence `/Users/user/.barocss-ai/v3/evidence-579-cad`. This is native API/file availability on that immutable checkout, not completed workspace controls or a general dependency graph.
+[Actual579 handoff](https://github.com/barocss/barocss/issues/579#issuecomment-6020410719), evidence `/Users/user/.barocss-ai/v3/evidence-579-cad`. Native API/file availability is now prototype-integrated at `5baa58a044d465f93da67e21e689023f4e6120de`. Workspace controls remain assigned582; no general dependency graph is claimed.
 
 ## Supported limits and failures
 
@@ -54,6 +54,10 @@ geometricValidity:not-certified, topologyCertified:false and solid:false remain 
 
 ## Next assigned consumers
 
-[582 workspace](https://github.com/barocss/barocss/issues/582) integrates579 then adds `/workspace.html#cutout-prism` for whole native outer/hole/height Apply, original edge view, actual Save/Open and atomic draw adoption. Pending drafts need Apply/Discard before Open; actual downloaded bytes/Open/native/frame must be observed. Assigned/dispatched only, not a working editor claim yet. Root stays canvas+Example.
+[582 workspace](https://github.com/barocss/barocss/issues/582) uses integrated579 and adds `/workspace.html#cutout-prism` for whole native outer/hole/height Apply, original edge view, actual Save/Open and atomic draw adoption. Pending drafts need Apply/Discard before Open; actual downloaded bytes/Open/native/frame must be observed. Assigned/dispatched only, not a working editor claim yet. Root stays canvas+Example.
 
 [581 original hole-shell ray](https://github.com/barocss/barocss/issues/581) consumes actual annular caps/walls, excluding the hole and returning original face/Surface/edge identity plus conservative coplanar/co-nearest ambiguity. It changes no UI or integer-only572 admission. Actual screen-ray selection is a later separate contract. Broader unit/readers/packed/package/full/workspace/gallery/numerical/performance validation is deferred.
+
+### Ray acceptance clarification (active581)
+
+The original concave-L triangular hole has a natural wall support plane y20. Ray origin[20,20,8] down lies on that support plane outside the finite wall: require ambiguous-coplanar with zero finite hits under the inherited conservative policy. Adjacent notch[20,21,8] down is a no-hit/no-coplanar miss. Hole[3,23] remains miss; material[1,1] hits the top cap. The first conflicting expectation/demo exit1 remains recorded; revised final-head smoke is pending. [Planner reconciliation](https://github.com/barocss/barocss/issues/581#issuecomment-6021514562). No native geometry, tolerances or query policy changed.
