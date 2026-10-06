@@ -131,9 +131,9 @@ pnpm --filter @barocss/gpu build:library
 node examples/cad-preview/circle-prism-consumer-smoke.mjs
 ```
 
-### Authored circle extrusion feature599 — native implemented
+### Authored circle extrusion feature599 — prototype integrated
 
-Native `38a5201dfa7ce55563e24d5b8748f71f9506b514`, immutable596 parent. [Clean native handoff](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695). Planner inspected clean exactHEAD/ancestor base/four CAD-only paths, final CAD build and one actual native edit/file/separate-packet demo exit0. GPU received this native child once for serial integration before ready600. Native599 API is implemented; final host integration and600 editable UI remain pending. Broader validation deferred.
+Native `38a5201dfa7ce55563e24d5b8748f71f9506b514`, immutable596 parent. [Clean native handoff](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695). Planner inspected clean exactHEAD/ancestor base/four CAD-only paths, final CAD build and one actual native edit/file/separate-packet demo exit0. GPU integrated this native child once: task `bcaa26220042964c70d9d6861a712ef6bdbebb2b` → local develop `ad8100e70eb49c50ffd52eb4332819cbb345d5cf`. Exact affected build/same real native-file demo/focused host API import passed pre/post0 (14.6s/21.0s);51 served modules match immutable proposal and50 runtime modules load. [Integration receipt](https://github.com/barocss/barocss/issues/599#issuecomment-6025572858).600 editable UI remains active, with no final visible completion claim. Broader validation deferred.
 
 After building the actual599 native checkout, save this Node ES-module example at its root:
 
