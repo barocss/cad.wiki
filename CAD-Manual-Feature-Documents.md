@@ -169,9 +169,13 @@ node examples/cad-nurbs/rectangle-feature-lifecycle-demo.mjs /tmp/barocss-featur
 
 Missing remove, repeated target, changed body identity, recycled identities, invalid profile/parameter/native IDs, suppressed invalid references, final empty/>4 and cycles reject without partial adoption. Deleting a referenced profile requires removal/rebinding of every remaining feature in the same final candidate. Original585/583/555 geometry and parent reports are reused; no combined solid certificate, union, assembly, face-dependent operation or UI follows.
 
-### Next assigned arc authoring child587
+### Native arc authoring child587
 
-[587](https://github.com/barocss/barocss/issues/587) is ready/dispatched from immutable586. It adds a distinct bounded circle/quarter-arc intent document using actual554 rational Curves with stable authored centre/radius/end-or-seam identities and native Save/Open. It is planned, not implemented, and does not widen existing583 sketch0 or585 graph0. Workplane547/arc548 and feature-tree551 UI remain separate consumers.
+[587 native handoff](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493) is implemented at clean `20e2f58734aa6139277fd704cd42c98ee063f830`: original554 rational Curves, stable authored centre/radius/end-or-seam IDs and numeric edit/removal/actual SaveOpen. Exact affected CAD build/API-file run0 and23 rejection receipts were checked. It is queued once to GPU after active588; current-host integration and interactive arc UI remain pending. Existing583 sketch0 and585 graph0 remain strict. [Usage, examples and actual limits](CAD-Manual-Profiles-and-Arcs#native-circlequarter-arc-editing-intent587).
+
+### Assigned typed parameter lifecycle589
+
+[589](https://github.com/barocss/barocss/issues/589) is ready/dispatched from immutable native587; **planned implementation, not an available API yet**. Additive `editSketchRectangleFeatureGraphParameters` will create/update/remove typed integer height parameters with optional original586 feature operations and583 sketch edits in one fully admitted candidate. Final1..8 parameters; removed references must all be repaired explicitly, including offsets and suppressed features. Existing IDs/slots remain; new IDs are fresh and append; no implicit cascade or same-transaction identity recycling. Actual585 dependency order/source/native geometry/report and unchanged graph0 Save/Open are required. Old update/feature APIs remain unchanged. CAD/cad-nurbs only; GPU588 remains limited to existing parameter-definition editing. A later GUI child is needed for parameter Add/Delete. [Frozen scope and actual runtime oracles](https://github.com/barocss/barocss/issues/589).
 
 ### Assigned visible feature workspace588
 

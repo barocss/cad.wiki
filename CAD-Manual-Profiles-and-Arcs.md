@@ -71,6 +71,79 @@ node examples/cad-nurbs/xy-sketch-document-demo.mjs /tmp/barocss-xy-sketch-proto
 
 [585](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112) is prototype-integrated at `f442e5ac` with: actual583 sketch rectangle inputs and555 source2 extrusions, bounded typed length dependencies, stable separate output bodies, atomic rebuild/suppression and native Save/Open. Wider551 tree/constraints/assembly/topology-reference scopes remain planned.
 
-## Assigned circle/quarter-arc intent587
+## Native circle/quarter-arc editing intent587
 
-[587](https://github.com/barocss/barocss/issues/587) is ready/dispatched, not implemented. A distinct native arc-sketch document will reuse actual554 circles/four CCW quarter quadrants, authored centre/radius/end or seam identities and actual numeric edits/SaveOpen. The centre is a construction point, not a fabricated NURBS pole. Quarter endpoints map to actual poles0/2 and parameters0/1; circle seam has one authored ID at actual poles0/8 and parameters0/4. No arbitrary angles/periodicity/region/solid/interactive arc UI or old583/graph0 file widening is assigned.
+**Status: native prototype implemented; current-host integration queued after active588.** Clean native SHA `20e2f58734aa6139277fd704cd42c98ee063f830`, immutable586 parent5351390c. Planner confirmed exact head/base, four CAD/cad-nurbs-only delta paths, clean tree, affected CAD build and actual API/file demo exit0. [Native handoff and observed results](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493). No interactive arc tool or integrated-host availability is claimed yet. Historical554 validation remains separate; broader587 validation is deferred.
+
+### Create, edit, save and reopen
+
+Use a built checkout containing native587. This format is distinct from the linear583 sketch and rectangle585 graph. The following uses actual original554 rational Curves:
+
+```js
+import {writeFileSync, readFileSync} from 'node:fs';
+import {evaluateXYArcSketchDocument, updateXYArcSketchDocument,
+  serializeXYArcSketchDocument, parseXYArcSketchDocument, evaluateCurve}
+  from './packages/barocss-cad/dist/index.js';
+
+const empty = {
+  format:'barocss-xy-arc-sketch', version:0, id:'arc_document',
+  lengthUnit:'mm', workplane:'xy', profiles:[],
+};
+const quarter = {
+  id:'quarter_A', kind:'quarter-arc', centerId:'A_center', centerMM:[2,-3],
+  radius:{id:'A_radius',valueMM:4}, quadrant:0, endpointIds:['A_start','A_end'],
+};
+const circle = {
+  id:'circle_B', kind:'circle', centerId:'B_center', centerMM:[20,0],
+  radius:{id:'B_radius',valueMM:2}, seamId:'B_seam',
+};
+const created = updateXYArcSketchDocument(empty,[
+  {kind:'upsert',profile:quarter}, {kind:'upsert',profile:circle},
+]);
+const edited = updateXYArcSketchDocument(created.document,[
+  {kind:'upsert',profile:{...quarter,centerMM:[1,2],
+    radius:{...quarter.radius,valueMM:6},quadrant:2}},
+  {kind:'upsert',profile:{...circle,centerMM:[30,1],
+    radius:{...circle.radius,valueMM:3}}},
+]);
+writeFileSync('arc-intent.json',serializeXYArcSketchDocument(edited.document));
+const opened = evaluateXYArcSketchDocument(
+  parseXYArcSketchDocument(readFileSync('arc-intent.json','utf8')),
+);
+const a = opened.profiles.find(p=>p.profileId==='quarter_A');
+console.log(evaluateCurve(a.evaluation.curve,0)); // [-5,2,0]
+console.log(evaluateCurve(a.evaluation.curve,1)); // [1,-4,0]
+console.log(a.bindings.center, a.bindings.radius, a.bindings.curvePoints);
+const removed = updateXYArcSketchDocument(opened.document,[
+  {kind:'remove',profileId:'circle_B'},
+]);
+console.log(removed.report.profileIds); // ['quarter_A']
+```
+
+Each profile entry retains `evaluation` with actual original source0/Model/degree2 Curve/poles/weights/knots/domain/report. `bindings` resolves separate authored construction centre and radius IDs plus actual Curve endpoint/seam parameters. The centre has pointMM and role:center; it is not a native pole or invented parameter. Quarter endpoint IDs map to poles0/2 and parameters0/1. Circle has ONE seam ID bound to poles0/8 and parameters0/4 at +X. Same authored identity does not create a second seam point. Circle endpoint equality is separate from periodicity; periodic:false remains. Native degree2C0 interior-knot D1 rejection remains unchanged.
+
+### Bounds, edits and failure behavior
+
+| Input | Actual support |
+| --- | --- |
+| Root | Exact format/version/id/lengthUnit/workplane/profiles, arc-sketch0/mm/xy |
+| Profile count | Ordered0..8; empty is valid |
+| Circle | Exact id/kind/centerId/centerMM/radius/seamId |
+| Quarter | Exact id/kind/centerId/centerMM/radius/quadrant/endpointIds |
+| Radius | Exact id/valueMM,0.001..10000mm; fractions allowed |
+| Centre/poles | Finite XY and all actual original computed poles within±10000mm |
+| Quadrant | Integer0..3, original CCW quarter intervals; no arbitrary angles |
+| Authored IDs | Global document/profile/centre/radius/end/seam distinct ASCII1..64 |
+| Operations | Nonempty1..8 upsert/remove, target once; existing kind/IDs/slot fixed, numeric centre/radius/quadrant editable; new profiles append; removal must resolve |
+| Saved file | Canonical authored intent only, order/−0 retained,<=128KiB UTF-8; decoded duplicate-key/budget guard precedes JSON.parse |
+
+A whole candidate executes before output; errors leave the previous caller intent and native output reusable. The actual demo observed23 invalid inputs, stable numeric edits/removal, native point/D1 bindings and real file round trips. Do not silently feed arc bytes to583 linear sketches or585 rectangle graphs. No file migration, interactive sketch UI, snap/solver/radius constraint, wire/region/face/solid, circle extrusion/cylinder, Boolean/STEP or commercial quality certificate is established by this child.
+
+### Reproduce the native prototype
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-arc-sketch-document-demo.mjs /tmp/barocss-arc-sketch-prototype
+```
+
+Native build/demo passed at the recorded SHA. GPU owns one queued serial current-host integration, then its exact affected build/API-file/import receipt. Unit/reader/packed/archive/package/full/gallery/numerical/performance campaigns remain deferred. A later bounded548 consumer must use these actual Curves and identities before claiming visible arc authoring.

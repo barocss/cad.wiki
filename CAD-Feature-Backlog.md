@@ -1,9 +1,14 @@
 # CAD functional backlog and delivery order
 
-## Current visible feature-tree assignment588
+## Current native authoring and visible prototype work
 
-586 is CLOSED/v3done at `179a306549cdd0c11104bfe1647ff74ff34ffabb`, task `aad87c2405eedc48d32f6f2bebce615d2024a503`, native5351390c. Planner confirmed exact affected CAD build/lifecycle API-file/host-import pre/post0 (19.5s/25.1s),45 served/44 runtime. [586 receipt](https://github.com/barocss/barocss/issues/586#issuecomment-6023219261). The native583/585/586 serial queue is complete. GPU now owns ready/dispatched [588 visible rectangle feature workspace](https://github.com/barocss/barocss/issues/588), bounded551/534 child using those actual APIs/native Surfaces/edges and real Save/Open; no independent display-box builder or Boolean union. CAD587 original circle/quarter-arc intent remains active. [Native API usage and assigned GUI limits](CAD-Manual-Feature-Documents). Current visible face-selection584 completion was already reported. Broader validation stays deferred and private/release boundaries unchanged.
+GPU [588 visible feature workspace](https://github.com/barocss/barocss/issues/588) is active: actual integrated583/585/586 graph, original body Surfaces/edges, existing shared-height/profile edits, feature Add/Delete/rebind/suppression and real Save/Open. No new visible completion is claimed yet. Native583/585/586 queue is complete at develop `179a306549cdd0c11104bfe1647ff74ff34ffabb`.
 
+CAD [587 circle/quarter-arc intent](https://github.com/barocss/barocss/issues/587#issuecomment-6023286493) is native implemented at clean `20e2f58734aa6139277fd704cd42c98ee063f830`; exact affected build/actual API-file run0, original Curve/centre/radius/end-or-seam bindings, stable numeric edits and23 rejection receipts. GPU received one queued child handoff after588; current-host integration is pending. [Arc function usage and limits](CAD-Manual-Profiles-and-Arcs#native-circlequarter-arc-editing-intent587).
+
+CAD next owns ready/dispatched [589 typed height parameter authoring/removal and atomic reference repair](https://github.com/barocss/barocss/issues/589), a bounded533/551 child from immutable587 with satisfied native585/586 dependencies. New additive whole-candidate API preserves graph0, old APIs and original geometry; no UI expansion of active588. [Feature function manual/status](CAD-Manual-Feature-Documents). Broader validation remains deferred; private/local prototype availability does not establish commercial parity or release approval.
+
+Next named follow-ups: visible XY sketch authoring547; original circle/quarter-arc authoring548; bounded GPU rounded box; visible parameter Add/Delete after589; feasible parameterized curved-profile construction with original trim/failure controls. Each requires a bounded contract and real dependencies before assignment. Older checkpoint sections below retain chronology and do not supersede this current assignment or the owner implementation-first policy.
 
 ## Latest native sketch and feature checkpoint
 
