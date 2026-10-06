@@ -13,6 +13,8 @@
 3. Toggle Edges off/on and orbit the view. Display changes retain native intent and model revision.
 4. Change dimensions. The host builds fresh native geometry and a newly bound edge overlay.
 
+An already-open tab can retain old #546 screen code and lack the edge control. After the owner reported this, GPU inspected the actual IAB tab, preserved its53 x30 x36 mm body and original tab, and opened a fresh supported tab with current code. The actual fresh-tab screenshot showed outlines and the checked Original CAD edges control. Opening the supported version is required before using the new control. A Saved UI message did not prove a filesystem backup: download-event observation timed out, and no backup is claimed.
+
 The supported Box supplies twelve actual global edges, sampled from canonical qualified FaceBundle/Curve references. Each shared edge appears once. Face-fill triangle diagonals are not supplied as CAD edges. The actual measured front-view patch showed a rear edge hidden by shaded faces. This is a bounded raster observation, not a complete hidden-line drawing system.
 
 ## Surface boundaries
