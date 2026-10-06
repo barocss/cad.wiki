@@ -849,3 +849,34 @@ native+host integration is complete. GPU alone receives exact module proposal an
 performs current host registration/serial integration/postchecks. GPU521 practical
 creation stays active in disjoint preview files. Box closure/solid research520 remains
 blocked519; project round-trip522 blocked521. No public release authority change.
+
+### Practical Create/Update delivered; save/reopen and box research next
+
+[#521 result](https://github.com/barocss/barocss/issues/521#issuecomment-6008491111)
+is closed at83670edeb7fd93bedd6af08bd267b2b17f8a4e3f, task35ef7f4c. Exact pre/post0,
+32tests/36actual frames/21selected files, true GPU create/update failures and loss/disposal
+retention passed. Eight retained hashes checked; Planner viewed actual desktop UI.
+Loopback51208 now serves dimensioned Create/Update for open sheets and quarter-cylinder
+walls. Source/accepted/provenance labels separate pending edits; orbit and original IGES
+remain compatible. This practical geometry is open surfaces, not capped solids/STEP.
+[#522](https://github.com/barocss/barocss/issues/522) is ready/dispatched once: strict local
+project Save/Open with exact accepted source/options/primitive association and one atomic
+apply. Forged metadata rejects before adoption; binary64/signed-zero state is preserved.
+
+[#519 native handoff](https://github.com/barocss/barocss/issues/519#issuecomment-6008517028)
+is clean0f453678eb231ab2238aa46fa86d2bec6b1075a0, precheck0/99tests and actual archive
+replay24faces/228shared/1824boundaryqueries. All702saved hashes checked. One handoff toGPU
+registers only /orthogonal-adjacency.js on current522 host, then serial integration and
+fresh exact native+actual browser/captured-export gates before closure; no final completion
+claim yet. Coplanar code/bytes/259legacy artifacts/24old modules remain unchanged.
+
+[#520](https://github.com/barocss/barocss/issues/520) is ready/dispatched isolated research
+on unchanged exact519 archive. Four bounded boxes/24 actual exported faces use fixed
+outward6face/8vertex/12edge/24use mapping; original axis/half-space/closure/area/volume
+checks and independent negative/reader evidence precede a bounded product recommendation.
+The fixed519 u-max/u-min operation cannot directly cover every box-face local boundary;
+record actual limitation, preserve local loops and evaluate a bounded original box graph,
+not inferred generic topology.27explicit global IDs stay outside per-face five-object
+Models, without widening Model16. Existing snapshot budget feasibility must be measured.
+519 final host gates remain separate and required for later product adoption. No sewing,
+serialized solid, publication or runtime-kernel claim follows from this research.
