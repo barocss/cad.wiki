@@ -84,6 +84,39 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/circle-prism-shell-demo.mjs /tmp/barocss-circle-prism-shell-prototype
 ```
 
-### Next display dependency596 — planned
+### Original curved-shell preview596 — native implemented
 
-[596 actual native cap/wall preview mesh](https://github.com/barocss/barocss/issues/596) is ready and dispatched to CAD from immutable595. It will evaluate the actual circular cap pcurves/Surfaces and original ruled wall into existing PreviewPacket0, with three original edge paths and repeated-wall-seam provenance. Wall panels use native SurfaceD1 at interior parameter midpoints for explicitly faceted display normals; knot point samples do not weaken the existing D1 refusal. Native sampling2..32 is planned; the existing GPU overlay consumer must use2..15 because each path has at most64 points. Native packet implementation, consumer display and actual raster evidence are pending. A future visible consumer must retain actual source/bundle/packet/PNG lineage.
+Clean native SHA `bca36b42708d5323c47cc5bf1e8dd73d857c12a4`, immutable595 parent2bac84e2. Affected CAD build and one actual packet/provenance/artifact demo passed0. [Native handoff](https://github.com/barocss/barocss/issues/596#issuecomment-6025228731). Planner checked clean exact HEAD/base, four CAD/cad-nurbs-only paths and matching build/demo receipt. GPU integration is queued once; native packet admission is separate from actual raster interoperability.
+
+```js
+import {buildXYCirclePrismShell,tessellateXYCirclePrismShell}
+  from './packages/barocss-cad/dist/index.js';
+const part=buildXYCirclePrismShell(
+  {kind:'circle',id:'disk_profile',center:[2,-3],radius:4},
+  {shellId:'disk_shell',heightMM:6});
+const view=tessellateXYCirclePrismShell(part.bundle,
+  {meshId:'disk_preview',revision:1,segmentsPerQuarter:8});
+console.log(view.report.vertexCount,view.report.triangleCount); // 194,128
+console.log(view.edgePaths.map(p=>p.points.length)); // [33,33,2]
+console.log(view.faceRanges.map(f=>f.role)); // bottom-cap,top-cap,wall
+console.log(view.report.sampling.wallNormalMethod); // native-midpoint-faceted
+```
+
+Build the actual596 checkout before this root Node ES-module example. Return fields are `packet`, `faceRanges`, `edgePaths`, `edgeProvenance` and `report`. Existing PreviewPacket0 retains world mm/right-handed-y-up/ccw, original UV and emitted bounds. Cap centre/boundary points and oriented normals come from actual original cap plane SurfaceD1 and rational pcurves. Bottom is reversed once, top+Z. Actual ruled wall emits separate four-vertex display panels with original Surface point evaluation at U boundaries/V0..1. Each panel uses ONE native SurfaceD1 normal at its recorded strict interior midpoint. These are faceted display normals, not smooth endpoint normals. Native C0 knots1/2/3 retain point evaluation and D1 refusal; no nudge, finite difference or radial substitute.
+
+For k=segmentsPerQuarter, N=4*k, counts are6*N+2 vertices/4*N triangles. k2 gives50/32, k8 gives194/128, k32 gives770/512. The THREE original edge paths are bottom/top closed Curves with N+1 points and ONE two-point vertical seam. The seam retains both opposite uses/pcurves on the SAME wall at U4/U0. There are no radial cap/panel-diagonal native edges; native faces remain3. Complete provenance includes actual face/Surface/edge/Curve/loop/use/pcurve IDs and sampled UV bindings.
+
+Options are exact meshId/revision/segmentsPerQuarter. Mesh ID is distinct ASCII1..64; revision integer0..2147483647; k integer2..32. The current GPU overlay allows at most64points per path, so its consumer must select2..15 (at most61). The native report's `withinPathBudget` flag establishes only this path budget, not complete GPU compatibility. Every native/Float32 world triangle must remain finite/nonzero/outward before packet adoption. Native-valid distant small circles can fail display; no automatic recenter/rescale/heal.
+
+Actual runs observed seed k2/k8/k32 counts and native cap/wall/normal/range/three-path bindings, decimal[.2,.2]/radius.1/height.3 and actual587 edited[30,1]/radius3/height2. Ordinary finite packet/provenance JSON file was read under numeric -0→0 semantics; native coefficients were not normalized. Eleven malformed/forged/getter controls and native-valid centre[9000,9000]/radius.001 Float32 collapse were refused with prior results reusable. Native595 candidate flags remain not-certified/topologyCertified:false/solid:false. Area/chord/Curve-Surface observations are not certified mass/error/performance claims. Broader validation deferred.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/circle-prism-shell-preview-demo.mjs /tmp/barocss-circle-prism-shell-preview-prototype
+```
+
+GPU [598 actual circle-prism/THREE-edge consumer](https://github.com/barocss/barocss/issues/598) is now ready/dispatched after the real596 handoff; it first integrates596, then creates actual source/bundle/packet/GPU/PNG lineage. Its raster completion remains pending.
+
+### Authored circle extrusion feature599 — planned
+
+[599](https://github.com/barocss/barocss/issues/599) is ready/dispatched from immutable596. Planned explicit one-circle feature intent reuses actual587 sketch and595 construction, with stable feature/shell/height identity, atomic centre/radius/height edits and accepted authored Save/Open. Native intent admission stays separate from596 Float32 display failure. The frozen format/API in the Issue is not implemented syntax yet. Interactive curved-part editor follows the actual native intent and598 consumer evidence; no solver/general feature-graph/solid certificate or silent old-file migration.

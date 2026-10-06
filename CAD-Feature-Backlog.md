@@ -1,5 +1,12 @@
 # CAD functional backlog and delivery order
 
+## Current actual curved-part handoff and authoring
+
+Native596 original cap/ruled-wall mesh and THREE original paths is implemented at clean `bca36b42708d5323c47cc5bf1e8dd73d857c12a4`, immutable595. Planner checked exact clean four-path delta and affected build/one actual packet-artifact demo0. Explicit k8 yields194vertices/128triangles and33/33/2path points; faceted native midpoint-D1 wall normals retain C0 refusal and both opposite seam uses on one wall. [Handoff](https://github.com/barocss/barocss/issues/596#issuecomment-6025228731) · [Usage and limits](CAD-Manual-Extrusion#original-curved-shell-preview596--native-implemented). Broader validation deferred; native packet is not yet raster/solid certification.
+
+GPU [598 actual original circle-prism gallery/THREE-edge consumer](https://github.com/barocss/barocss/issues/598) is ready/dispatched after this real dependency, first serially integrating596 once. CAD [599 original one-circle extrusion authored intent/edit/SaveOpen](https://github.com/barocss/barocss/issues/599) is ready/dispatched from immutable596 with disjoint ownership. Native-valid intent remains distinct from display-limited Float32 packets. Both new visible consumer and authored feature are implementations in progress, not completed UI/commercial capability. Five useful next subsets: actual599 centre/radius/height workspace; visible XY sketch authoring547; circle/quarter-arc authoring548; bounded feature-profile lifecycle; typed original curved-extrusion feature-graph binding. Freeze actual dependencies/failure contracts before ready. Earlier sections retain chronology.
+
+
 ## Latest visible own GPU torus597
 
 [GPU · Torus](http://127.0.0.1:51208/#torus) is prototype-integrated at `232f445302210f1afaecde227a4378a23f1594ba`, taskd6991ff5. Original source1 major/minor-radius parser/cascade/Scene1/IR2/generated ring SDF, actual hole/annulus-thickness/rotation pixels and source-editor failure retention passed affected build/one actual run pre/post0 (23.0s/20.6s). Actual source0 shader bytes remain exact; software SwiftShader GL0/pageerrors[]. Fresh IABtab12 shown, Planner inspected actual ring PNG. [Syntax, usage and limits](GPU-Manual-Scene-Language#source1-ring-torus597--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/597#issuecomment-6025183503). Broader validation deferred; this own GPU primitive is separate from native CAD geometry.
