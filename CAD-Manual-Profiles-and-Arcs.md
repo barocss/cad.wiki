@@ -178,7 +178,7 @@ node examples/cad-nurbs/circle-planar-face-demo.mjs /tmp/barocss-circle-face-pro
 
 ## Original circle face display packet592
 
-**Native implemented; GPU integration pending** at clean `df166e43fac60c1d532cba0de29d955c3a77ec8b`, base590 `b5606dc22eb939588b8004cef7ad9818e66edd26`. Actual CAD build and one native packet/file demo pass. [Native handoff](https://github.com/barocss/barocss/issues/592#issuecomment-6024188702).
+**Prototype-integrated** at merge `45e38c0e50a8b04e096befca3f3754ec3ea1b3d4`, task `2c325781f43b43d18ca0e580b82446d5d2f4cb0e`. Exact affected build/native packet-file demo/focused host import pre/post0 (6.6s/7.6s),48served/47runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/592#issuecomment-6024747232). Immutable native `df166e43fac60c1d532cba0de29d955c3a77ec8b`, base590 `b5606dc22eb939588b8004cef7ad9818e66edd26`. Actual CAD build and one native packet/file demo pass. [Native handoff](https://github.com/barocss/barocss/issues/592#issuecomment-6024188702).
 
 ```js
 import {buildXYCirclePlanarFace,tessellateXYCirclePlanarFace} from './packages/barocss-cad/dist/index.js';

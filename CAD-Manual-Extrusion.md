@@ -42,3 +42,7 @@ After editing generated source, compile fresh geometry and rebuild/validate its 
 ## Evidence and related work
 
 [#505 open extrusion](https://github.com/barocss/barocss/issues/505) · [#555 rectangle extrusion](https://github.com/barocss/barocss/issues/555). References: `src/extrusion.ts`, `src/axis-rectangle-extrusion.ts`.
+
+## Assigned original circular candidate shell595
+
+[595](https://github.com/barocss/barocss/issues/595) is ready/dispatched from immutable592, **planned native implementation**. It combines actual590 original circular trim, original9-pole rational Curve and actual extrudeCurve ruled wall. A distinct bounded shell family will retain translated top Curve/plane, original bottom plane, two seam vertices, three unique native edges and six oriented uses. The same vertical seam is used twice by the wall at nativeU0 andU4. Exact plane/wall UV pcurves and opposite-sense incidence are frozen in the Issue. This candidate must remain solid:false/topologyCertified:false; analytic volume/area formulae are references, not certified integrated properties. Height0.001–10000mm and fractional finite inputs are planned, with unchanged native domains/interior-knot D1 refusal. No new renderer, STEP, general trim/Boolean or commercial certificate. Native implementation and affected build/demo evidence remain pending.
