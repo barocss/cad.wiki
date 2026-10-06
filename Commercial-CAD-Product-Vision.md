@@ -25,7 +25,7 @@ These stages are product direction, not ready implementation assignments. Larger
 Current completed foundation includes original bounded scene/NURBS engines, actual native-surface-to-GPU drawing, original extrusion/D1/boundaries/fixed incidence, a verified workspace, actual typed creation/editing, local project Save/Open and original restricted outward axis-box shell. The latest shell integration is6be6998d44ba749f1d7f818c45fb0a0b1755576d. It retains solid:false/solidProductImplemented:false; the next derived original solid report remains #524 until its own gates pass.
 
 - NOW GPU: [#525 modelling history](https://github.com/barocss/barocss/issues/525), after exact shell integration, preserving current camera/project schema/primitive editing.
-- NOW CAD: [#524 restricted original solid validity](https://github.com/barocss/barocss/issues/524), one owned snapshot and independent actual native/reader controls.
+- NOW CAD: [#527 isolated bounded STEP research](https://github.com/barocss/barocss/issues/527) on unchanged prechecked524 archive. Original solid524 is integration-ready and awaits GPU-only final current-host gates; its one-owned-snapshot/native/reader evidence is retained.
 - NEXT gated transfer: [#526 six-face native box to GPU](https://github.com/barocss/barocss/issues/526), native source->face->packet->real PNG lineage, units/indices/normals/bounds/resource identity.
 - NEXT after transfer: practical Box Create/Update and explicit whole-box project/history representation, separately scoped from the existing single-surface file.
 - NEXT after validated solid: original bounded STEP schema/writer/read-back feasibility; primary reference notes exist, actual protocol selection and full entity dependencies remain open.
