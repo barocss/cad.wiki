@@ -41,3 +41,7 @@ Polyline D1 rejects exact internal integer knots. Circle D1 rejects exact intern
 ## Evidence and related work
 
 [#553 profiles](https://github.com/barocss/barocss/issues/553) · [#554 rational arcs](https://github.com/barocss/barocss/issues/554). References: `src/xy-profile.ts`, `src/xy-arc.ts`.
+
+## Assigned next: editable XY sketch intent583
+
+[583](https://github.com/barocss/barocss/issues/583) is a ready/dispatched native child of547, not an available editor/API yet. It wraps actual553 original profiles in distinct `barocss-xy-sketch` version0/mm/XY intent with0..8 ordered line/open-polyline/rectangle profiles, combined authored points<=128, stable point/corner IDs, atomic numeric/upsert/remove operations and actual native Save/Open file rebuild. Empty sketch is valid. Existing-profile point count/order/IDs and kind remain stable; changed topology needs a later fresh-ID profile. Existing parent builders, constraints and document formats remain unchanged. CAD owns native implementation; GPU later provides workplane UI. Assigned affected build and actual API/file demo only; broader validation deferred.
