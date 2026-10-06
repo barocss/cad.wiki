@@ -925,3 +925,16 @@ validated and calculated consistently. Existing shell and local face statuses re
 unchanged; generic incidence/reader IsValid/positive volume cannot certify arbitrary solids.
 Bounded original STEP and practical box preview are later explicit scopes after actual
 valid native product capability; no blanket writer/kernel or public release commitment.
+
+### Practical next scope: bounded modelling Undo/Redo
+
+[#525](https://github.com/barocss/barocss/issues/525) is prepared BLOCKED on522 final
+project gates/transaction reconciliation,priority20. One owned accepted-document history
+entry per completed outer modelling transaction (never intermediate primitive-cleared
+apply notifications),max20states/8MiB. Restore once atomically through actual project
+validation, preserve CURRENTcamera, monotonic revisions and matching primitive editability;
+no old GPU/native-resource snapshots. Failed operations retain cursor/redo/native state.
+View/Inspect/Save/typing produce no entries; explicit pending-source guard and real browser
+Save/Open/export/Undo/Redo evidence required. Saved project format remains current document
+only, with no history/debug payload.522/523 remain claimed/active; no extra dispatch or
+premature ready flag. Native solid524 and diagnostic517 retain their separate gates.
