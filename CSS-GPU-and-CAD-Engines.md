@@ -1,5 +1,19 @@
 # CSS-syntax GPU and CAD engines
 
+## Current implementation checkpoint (2026-10-06)
+
+The existing native566/567/569/571/572/575 serial queue is complete on local develop `5c1c828ce8bb0af85d38708410d4166be21e5491`. Each original child was reconciled once with affected CAD build, actual committed demo and focused current-host API import smoke before/after integration. [Final575 receipt](https://github.com/barocss/barocss/issues/575#issuecomment-6020006974). This establishes original native APIs and GPU packet admission; it does not claim new cutout raster or pointer picking.
+
+Native [#576 through-hole shell](https://github.com/barocss/barocss/issues/576#issuecomment-6019995962) is implemented at `5413b1b153e1f12e0cfde96e2f1badf76aa6abc7`, with actual build/demo passed. GPU received its child-only serial integration handoff once. Original annular caps/world Curves/Surfaces and inner/outer walls retain shared native identity. Square height6 has10faces/16vertices/24edges/48uses and weightedEuler0; inner wall normals face into the cutout. Incidence/closed are combinatorial, geometricValidity:not-certified/topologyCertified:false/solid:false.
+
+- CAD owns ready/dispatched [#577 actual through-hole shell mesh](https://github.com/barocss/barocss/issues/577), based on immutable576. Reuse575 cap connectivity only, evaluate actual placed world SurfaceD1 and wall Surfaces, preserve original global Curve paths. No independent analytic extrusion substitution.
+- GPU owns ready/dispatched [#578 original shell and cutout gallery](https://github.com/barocss/barocss/issues/578), after integrating576. Two minimal canvas+Example routes consume already integrated569 L shell and575 one-hole face, including actual original18/8 edge paths, units/camera/depth/resource binding and actual PNG lineage. This display does not wait for577 and adds no pointer picking.
+
+Each lane receives one functional Issue with disjoint ownership. Broader unit/readers/packed/package/full/gallery/workspace/numerical/performance validation stays deferred. Keep implementation, affected build, short actual run, then next. Private local prototype availability is not commercial parity or release authorization.
+
+Next named follow-ups: original-shell screen-ray face selection; visible actual through-hole shell after577; workplane sketch UI547; bounded GPU rounded box; editable native cutout/extrusion intent. Each needs its own contract and satisfied dependencies. Wider commercial feature/topology/Boolean/assemblies/exchange goals remain tracked.
+
+
 # EFFECTIVE OWNER DIRECTION — IMPLEMENT THE PROTOTYPE FIRST
 
 2026-10-06 direct owner instruction supersedes every contrary test gate in historical Issue bodies, policy headers and earlier narrowed addenda. GPU and CAD must persist with implementation. Build the affected code, perform one short real API/demo/browser run, record the exact committed/merged SHA and actual result, then continue implementation. Fix concrete build/runtime failures.
