@@ -1,5 +1,12 @@
 # CAD functional backlog and delivery order
 
+## Latest native circular construction checkpoint
+
+[595 original circle-prism candidate shell](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284) is native implemented on clean `2bac84e24057f8a87945d66b3c0e709836d86df4`. Actual affected build and one original cap/wall/seam construction/artifact demo passed; native counts2vertices/3edges/6uses/3faces remain explicit, with the same seam used twice on one wall. GPU received595 once, queued after active594. Host integration, raster and solid certification are pending. [Usage and actual limits](CAD-Manual-Extrusion#original-circular-candidate-shell595--native-implemented).
+
+GPU [594 original circle-face workspace](https://github.com/barocss/barocss/issues/594) remains active. CAD [596 actual circle-prism cap/wall packet and three native edge paths](https://github.com/barocss/barocss/issues/596) is ready/dispatched from immutable595. Its bounded plan preserves C0 knot-D1 refusal through explicitly recorded native interior-midpoint facet normals. Native packet/GUI completion is not yet claimed. Broader validation deferred; private local prototype, no commercial parity or release claim. Earlier checkpoints below retain chronology.
+
+
 ## Current checkpoint: rounded boxes and original circle packet
 
 [593 own source1 rounded-box](https://github.com/barocss/barocss/issues/593#issuecomment-6024686189) is prototype-integrated at481d946220ae2c3a98daa0c12aee3f1b9ad63f74; exact GPU build/source-compiler-pixel pre/post0 (35.0s/29.6s), visible IABtab10 reported. [Syntax and limits](GPU-Manual-Scene-Language#source1-rounded-box593--prototype-integrated). [592 original circle-face packet](https://github.com/barocss/barocss/issues/592#issuecomment-6024188702) is native implemented atdf166e43fac60c1d532cba0de29d955c3a77ec8b, actual build/packet-file demo0; GPU integrated once at45e38c0e50a8b04e096befca3f3754ec3ea1b3d4, exact affected build/native packet-file/host-import pre/post0 (6.6s/7.6s),48served/47runtime. [Integration receipt](https://github.com/barocss/barocss/issues/592#issuecomment-6024747232).
