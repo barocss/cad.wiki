@@ -1,5 +1,12 @@
 # Independent GPU compiler and render IR
 
+## Current disjoint implementation checkpoint
+
+Native595 is prototype-integrated once at `663fb183848cf65b2d17879d779192efdcb4ddc6`, task09bccc04/native2bac84e2. Exact affected CAD build/same actual cap-wall-seam artifact demo/focused host API import pre/post0 (17.9s/24.1s),49 served/48 runtime modules. [Receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482) · [Native function usage](CAD-Manual-Extrusion#original-circular-candidate-shell595--prototype-integrated). This native construction adds no circle-prism raster or certified solid.
+
+CAD [596 actual original cap/wall packet and three edge paths](https://github.com/barocss/barocss/issues/596) is active from immutable595. GPU [597 own source1 ring torus](https://github.com/barocss/barocss/issues/597) is ready/dispatched with satisfied own compiler dependencies, preserving independent GPU language progress while596 builds the native display dependency. Its bounded radius/Float32/parser-cascade/IR/distance/pixel plan is frozen; syntax/visible completion are planned. Actual CAD curved-part GPU workspace follows596's real handoff, with source/packet/PNG lineage. [Planned torus semantics](GPU-Manual-Scene-Language#assigned-ring-torus597--planned). Broader validation deferred; local/private/release boundaries unchanged. Earlier checkpoints retain chronology.
+
+
 ## Current cutout implementation checkpoint
 
 [580 through-hole shell display](https://github.com/barocss/barocss/issues/580#issuecomment-6021345263) is prototype-integrated at `089a39190d961e3ac47b165b0e55265cbd1f7d48`: actual577 cap/wall packet64v/32tri and24 original shared paths, real open passage/inner-wall pixels, edge binding/orbit and actual IAB display. Build/focused browser smoke passed at task/merged head8.2s/8.5s. [Function manual](CAD-Manual-Cutout-Parts).

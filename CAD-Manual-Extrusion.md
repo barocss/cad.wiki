@@ -43,9 +43,9 @@ After editing generated source, compile fresh geometry and rebuild/validate its 
 
 [#505 open extrusion](https://github.com/barocss/barocss/issues/505) · [#555 rectangle extrusion](https://github.com/barocss/barocss/issues/555). References: `src/extrusion.ts`, `src/axis-rectangle-extrusion.ts`.
 
-## Original circular candidate shell595 — native implemented
+## Original circular candidate shell595 — prototype integrated
 
-Status: **native implemented**, GPU host integration pending after active594. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. This API has no mesh or editing screen yet.
+Status: **prototype integrated**. Clean native SHA `2bac84e24057f8a87945d66b3c0e709836d86df4`; actual affected CAD build and one construction/topology/artifact demo passed. [Native receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284). Broader validation is deferred. GPU integrated once as task `09bccc04b653a59d64a6dbb80c95881c6cadf2f2` and merge `663fb183848cf65b2d17879d779192efdcb4ddc6`. Exact affected CAD build/same actual native demo/focused host API import passed pre/post0 (17.9s/24.1s);49 served module bytes match the immutable native proposal and48 runtime modules load under existing CSP. [Integration receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482). This API has no circle-prism mesh or editing screen yet.
 
 ### Create and inspect
 

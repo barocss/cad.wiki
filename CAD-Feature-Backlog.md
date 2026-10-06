@@ -1,5 +1,12 @@
 # CAD functional backlog and delivery order
 
+## Current disjoint implementation checkpoint
+
+Native595 is prototype-integrated once at `663fb183848cf65b2d17879d779192efdcb4ddc6`, task09bccc04/native2bac84e2. Exact affected CAD build/same actual cap-wall-seam artifact demo/focused host API import pre/post0 (17.9s/24.1s),49 served/48 runtime modules. [Receipt](https://github.com/barocss/barocss/issues/595#issuecomment-6025050482) · [Native function usage](CAD-Manual-Extrusion#original-circular-candidate-shell595--prototype-integrated). This native construction adds no circle-prism raster or certified solid.
+
+CAD [596 actual original cap/wall packet and three edge paths](https://github.com/barocss/barocss/issues/596) is active from immutable595. GPU [597 own source1 ring torus](https://github.com/barocss/barocss/issues/597) is ready/dispatched with satisfied own compiler dependencies, preserving independent GPU language progress while596 builds the native display dependency. Its bounded radius/Float32/parser-cascade/IR/distance/pixel plan is frozen; syntax/visible completion are planned. Actual CAD curved-part GPU workspace follows596's real handoff, with source/packet/PNG lineage. [Planned torus semantics](GPU-Manual-Scene-Language#assigned-ring-torus597--planned). Broader validation deferred; local/private/release boundaries unchanged. Earlier checkpoints retain chronology.
+
+
 ## Latest visible circle-face prototype594
 
 [Circle face · Create / Edit](http://127.0.0.1:51208/workspace.html#circle-face) is prototype-integrated at local `140a909bf600d79b5bd21637332ee48c7a4d5faa`, task11f6cd4c. Actual original587 intent →590 trim →592 Surface/pcurve packet and ONE edge →GPU display, accepted-only native Save/Open, finite centre/radius edits, quality2..15, orbit and Fit passed affected builds/one actual file-pixel run pre/post0 (14.6s/47.8s). Planner inspected actual committed circle PNG/source/packet lineage; fresh supported IABtab11 was shown. [Function procedure and limits](CAD-Manual-Profiles-and-Arcs#visible-original-circle-face-workspace594--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/594#issuecomment-6025013436). Broader validation deferred; software SwiftShader functional evidence, not commercial parity or physical performance.
@@ -9,7 +16,7 @@ Native595 cap/wall/seam candidate is implemented and GPU serial integration is a
 
 ## Latest native circular construction checkpoint
 
-[595 original circle-prism candidate shell](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284) is native implemented on clean `2bac84e24057f8a87945d66b3c0e709836d86df4`. Actual affected build and one original cap/wall/seam construction/artifact demo passed; native counts2vertices/3edges/6uses/3faces remain explicit, with the same seam used twice on one wall. GPU received595 once, queued after active594. Host integration, raster and solid certification are pending. [Usage and actual limits](CAD-Manual-Extrusion#original-circular-candidate-shell595--native-implemented).
+[595 original circle-prism candidate shell](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284) is native implemented on clean `2bac84e24057f8a87945d66b3c0e709836d86df4`. Actual affected build and one original cap/wall/seam construction/artifact demo passed; native counts2vertices/3edges/6uses/3faces remain explicit, with the same seam used twice on one wall. GPU received595 once, queued after active594. Host integration, raster and solid certification are pending. [Usage and actual limits](CAD-Manual-Extrusion#original-circular-candidate-shell595--prototype-integrated).
 
 GPU [594 original circle-face workspace](https://github.com/barocss/barocss/issues/594) remains active. CAD [596 actual circle-prism cap/wall packet and three native edge paths](https://github.com/barocss/barocss/issues/596) is ready/dispatched from immutable595. Its bounded plan preserves C0 knot-D1 refusal through explicitly recorded native interior-midpoint facet normals. Native packet/GUI completion is not yet claimed. Broader validation deferred; private local prototype, no commercial parity or release claim. Earlier checkpoints below retain chronology.
 

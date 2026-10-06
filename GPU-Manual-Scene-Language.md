@@ -116,3 +116,8 @@ Use [Rounded box example](http://127.0.0.1:51208/#rounded-box). Execute GPU repo
 pnpm --filter @barocss/gpu build:library
 node examples/gpu-scene/rounded-box-smoke.mjs
 ```
+
+
+## Assigned ring torus597 — planned
+
+[597 original source1 ring torus](https://github.com/barocss/barocss/issues/597) is ready/dispatched to GPU after completed595 integration. **Planned, not accepted syntax yet.** It will extend the original parser/cascade/Scene1/renderIR2 pipeline with a centred localY-axis torus whose ring is inXZ. Planned `major-radius` means centreline radius, `minor-radius` tube radius; defaults1/.25, finite0<minor<major and sum<=1000 including represented Float32 admission. Existing rigid rotation/color/translation remain. Source0 and generic radius/size/height aliases will reject this new type. Native CAD596 is independent; an own GPU SDF torus does not implement CAD torus/NURBS/solid or substitute for actual CAD cap/wall packets. One actual affected build/source-editor-hole/annulus-pixel smoke is planned; broader validation deferred. Implementation and visible evidence are pending.
