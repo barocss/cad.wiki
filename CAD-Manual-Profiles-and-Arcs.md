@@ -4,7 +4,7 @@
 
 ## Availability
 
-Line/polyline/rectangle #553 is integrated at `c7b958f8` after exact native/current-host gates. Arc/circle #554 is native verified and its final integration is active. Use a checkout containing native #557 `5f23c77b` for the combined examples. Interactive sketch tools remain planned.
+Line/polyline/rectangle #553 is integrated at `c7b958f8` after exact native/current-host gates. Arc/circle #554 is integrated at `78118c71489df2814f7cdda4f31477e9d2ff2783`; historical full/native/reader evidence is preserved. Use a checkout containing native #557 `5f23c77b` for the combined examples. Interactive sketch tools remain planned.
 
 Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
 
@@ -42,9 +42,9 @@ Polyline D1 rejects exact internal integer knots. Circle D1 rejects exact intern
 
 [#553 profiles](https://github.com/barocss/barocss/issues/553) · [#554 rational arcs](https://github.com/barocss/barocss/issues/554). References: `src/xy-profile.ts`, `src/xy-arc.ts`.
 
-## Native editable XY sketch intent583 (integration queued)
+## Editable XY sketch intent583 (prototype-integrated)
 
-Implemented at immutable `a6705795018500757badfc8b27cd95f74fe18a8d`, parent581 `70b7f4fe47ad994a96dd7c5270b346de5b840030`. Actual affected CAD build and native API/file demo exit0;18 invalid-input families reject with prior caller data reusable. [Native handoff](https://github.com/barocss/barocss/issues/583#issuecomment-6021728508). GPU received this child integration handoff once after active584. Final current-host integration and workplane UI547 remain pending; broader validation deferred.
+Implemented at immutable `a6705795018500757badfc8b27cd95f74fe18a8d`, parent581 `70b7f4fe47ad994a96dd7c5270b346de5b840030`. Actual affected CAD build and native API/file demo exit0;18 invalid-input families reject with prior caller data reusable. [Native handoff](https://github.com/barocss/barocss/issues/583#issuecomment-6021728508). GPU integrated this child at `c435dc921034eb32ffde083b2dfbe4d3b44362ea`, task `9762ed3e63775e652982ae6edf77b43a5ff085c4`; exact affected build/API-file/focused host-import pre/post exit0 (22.5s/13.5s),44 served/43 runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/583#issuecomment-6022190456). Workplane UI547 remains planned; broader validation deferred.
 
 Use evaluateXYSketchDocument, updateXYSketchDocument, serializeXYSketchDocument and parseXYSketchDocument on distinct barocss-xy-sketch version0/mm/xy. Example:
 
@@ -69,4 +69,8 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-sketch-document-demo.mjs /tmp/barocss-xy-sketch-prototype
 ```
 
-Next CAD child [585](https://github.com/barocss/barocss/issues/585) is assigned, not implemented: actual583 sketch rectangle inputs and555 source2 extrusions, bounded typed length dependencies, stable separate output bodies, atomic rebuild/suppression and native Save/Open. Wider551 tree/constraints/assembly/topology-reference scopes remain planned.
+[585](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112) is prototype-integrated at `f442e5ac` with: actual583 sketch rectangle inputs and555 source2 extrusions, bounded typed length dependencies, stable separate output bodies, atomic rebuild/suppression and native Save/Open. Wider551 tree/constraints/assembly/topology-reference scopes remain planned.
+
+## Assigned circle/quarter-arc intent587
+
+[587](https://github.com/barocss/barocss/issues/587) is ready/dispatched, not implemented. A distinct native arc-sketch document will reuse actual554 circles/four CCW quarter quadrants, authored centre/radius/end or seam identities and actual numeric edits/SaveOpen. The centre is a construction point, not a fabricated NURBS pole. Quarter endpoints map to actual poles0/2 and parameters0/1; circle seam has one authored ID at actual poles0/8 and parameters0/4. No arbitrary angles/periodicity/region/solid/interactive arc UI or old583/graph0 file widening is assigned.

@@ -100,9 +100,9 @@ Existing examples: `examples/cad-nurbs/axis-rectangle-feature-document.json`, `a
 
 ## Native multi-feature graph585
 
-**Native implemented; integration queued; UI planned; broader validation deferred.** [Actual585 handoff](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is clean `8308374bb528becbef6916930ae96aa3c9d95597`, based on native583 `a6705795`. The final committed affected build and original API/file demo passed exit0. GPU serial integration remains pending after583; this API is not yet claimed on the current preview host.
+**Prototype-integrated; UI planned; broader validation deferred.** [Actual585 handoff](https://github.com/barocss/barocss/issues/585#issuecomment-6021979667) is clean `8308374bb528becbef6916930ae96aa3c9d95597`, based on native583 `a6705795`. The final committed affected build and original API/file demo passed exit0. GPU serial integration completed at `f442e5ac3037bc2509ad7e14d4b187b9530a1351`, task `8c7abd6a55030590134e6463565708b0c41d14ca`; exact affected CAD build/API-file/focused host-import pre/post exit0 (15.2s/21.9s),45 served/44 runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/585#issuecomment-6022251112). This provides native APIs on the preview host; graph UI remains planned.
 
-Use the585 native checkout for this bounded API. It retains an actual583 XY sketch,1..8 typed length parameters (literal or another parameter plus offset),1..4 original555 rectangle extrusion features and separate body IDs. Forward references resolve in stable dependency order. Shared heights rebuild all dependent bodies. No generic expressions, Boolean union, assembly, graph UI or whole-graph solid certificate is provided.
+Use a local checkout containing585 for this bounded API. It retains an actual583 XY sketch,1..8 typed length parameters (literal or another parameter plus offset),1..4 original555 rectangle extrusion features and separate body IDs. Forward references resolve in stable dependency order. Shared heights rebuild all dependent bodies. No generic expressions, Boolean union, assembly, graph UI or whole-graph solid certificate is provided.
 
 ### Run the actual example
 
@@ -145,6 +145,30 @@ Literal/offset/resolved lengths are finite integers within +/-10000mm. Extrusion
 
 Save/Open uses distinct `barocss-sketch-rectangle-feature-graph` version0/mm and executes the original candidate. Files contain authored intent only and preserve order/minus-zero. UTF-8<=128KiB, own/parser budgets8192 values/keys,depth10,arrays64,records12,strings128; duplicate decoded JSON keys reject before JSON.parse. Missing/self/cyclic parameters, invalid height, deleted/unsupported profiles, global/native derived-ID collisions and repeated edits reject with context. No migration of557/583/Box/polygon/cutout files.
 
-### Next assigned child586
+### Native feature creation, removal and rebinding586
 
-[586 feature creation/removal/rebinding](https://github.com/barocss/barocss/issues/586) is ready/dispatched from native585. Its separate additive API keeps existing body identity, admits new features and whole-candidate reference repair, and retains graph0 bounds1..4 features. It is planned, not implemented. Workplane547 and feature-tree551 UI remain separate future consumers.
+**Native implemented; integration queued; UI planned; broader validation deferred.** [586 handoff](https://github.com/barocss/barocss/issues/586#issuecomment-6022207298) is clean `5351390c78d8da83a15dce57923e6db41b385e62`, immutable native585 parent. Affected CAD build and one actual lifecycle/API-file demo exit0;18 invalid-input receipts. GPU received this child once after585; final586 host integration is pending.
+
+`editSketchRectangleFeatureGraphFeatures(document,{featureOperations,parameterEdits?,sketchEdits?})` adds/removes/rebinds supported features in one owned candidate. Each operation is exact `{kind:'upsert',feature}` or `{kind:'remove',featureId}`. Upsert takes the complete existing585 feature record. Existing id/kind/bodyId and authored position stay fixed; profileId/distanceParameterId/suppressed can change. New features append with fresh IDs. Removed identities cannot be recycled in the transaction.1..8 operations target each ID once; final1..4 features. Optional parameter/sketch edits reuse existing585/583 exact edits. No parameter creation/deletion or feature reorder is implemented.
+
+```js
+const added = editSketchRectangleFeatureGraphFeatures(accepted.document,{
+  featureOperations:[{kind:'upsert',feature:{
+    id:'feature_C',kind:'axis-rectangle-extrude',profileId:'rectangle_A',
+    bodyId:'body_C',distanceParameterId:'derivedHeight',suppressed:false,
+  }}],
+});
+```
+
+This usage pattern needs the586 native module and the earlier original585 example; it is documentation, not another executed test claim. Actual demo starts A72/B80 mm3, addsC96, rebindsA to profileB/derived while retainingbodyA, then removesB/profileB and rebindsA in one candidate. New actual profile+feature creation, shared height editing and reference repair produce A108/D36. An at-four add-before-remove candidate succeeds when final count4. Real Save/Open retains native bindings/IDs/order/minus-zero; existing585 schema and suppression-only updater remain unchanged.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/rectangle-feature-lifecycle-demo.mjs /tmp/barocss-feature-lifecycle-prototype
+```
+
+Missing remove, repeated target, changed body identity, recycled identities, invalid profile/parameter/native IDs, suppressed invalid references, final empty/>4 and cycles reject without partial adoption. Deleting a referenced profile requires removal/rebinding of every remaining feature in the same final candidate. Original585/583/555 geometry and parent reports are reused; no combined solid certificate, union, assembly, face-dependent operation or UI follows.
+
+### Next assigned arc authoring child587
+
+[587](https://github.com/barocss/barocss/issues/587) is ready/dispatched from immutable586. It adds a distinct bounded circle/quarter-arc intent document using actual554 rational Curves with stable authored centre/radius/end-or-seam identities and native Save/Open. It is planned, not implemented, and does not widen existing583 sketch0 or585 graph0. Workplane547/arc548 and feature-tree551 UI remain separate consumers.
