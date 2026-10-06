@@ -1048,3 +1048,23 @@ is specified. No dependency download. Private research is independent of pending
 integration; product writer adoption requires final524 AND proven research. Existing525
 claim/focus fixes and original archived inputs preserved. Full commercial CAD remains the
 part-first/BOTH-direction roadmap, with sketch/feature/freeform/assembly stages still gated.
+
+### STEP strict acceptance blocked; agreed compiler and box features continue
+
+[#527 bounded result](https://github.com/barocss/barocss/issues/527#issuecomment-6009653472)
+is an observational/diagnostic pass with strictPassed:false/productReady:false. Four original
+private STEP files transferred shared closed-box topology and selected geometry; eight
+corrupted byte files also returned successfulReadFile and failed later guards. That result
+does not satisfy final schema/no-processing/entity-to-reader identity proof. Planner checked
+72final inventory file hashes; audit explicitly retains three blockers: final AP2142010AIM/
+MIM/global-rule authority; observable zero reader shape-processing; direct nativeID->entity
+->transferred-shape association. Marked OPEN blocked, removed running; never done/ready.
+[#527 disposition](https://github.com/barocss/barocss/issues/527#issuecomment-6010018034)
+preserves actual bytes/reference pins/binding failures and forbids weakening those gates.
+
+#524 native integration is complete independently of these STEP proof gaps. #543 proper
+compiler has claimed at56f851df and is implementing shared AST/semanticIR/native lowering
+with unchanged geometry math/legacy behaviour. GPU526 actual six-face native->GPU feature
+has claimed from the same integrated baseline. Feature-first queue continues; furtherSTEP
+research is restricted to these concrete blockers, with no new dependency/model/consumer/
+release authority inferred. Own modelling specification remains independent of target formats.
