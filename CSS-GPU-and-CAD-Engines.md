@@ -37,7 +37,7 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M1 | Original scene/pixels and NURBS/IGES with own/independent consumers | DONE #499/#500, merged `6e0dd51e` |
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
-| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; Typed vector/weight controls DONE #512 at `3269a63e`; NOW [#513](https://github.com/barocss/barocss/issues/513) RUNNING viewport-centered workspace after completed #511 serial checks |
+| M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; Typed vector/weight controls DONE #512 at `3269a63e`; Workspace DONE #513 at `a26e5533`; NOW owner-requested [#516](https://github.com/barocss/barocss/issues/516) mouse orbit; native-query #517 is blocked on its completion |
 | M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; Bounded face incidence DONE #511 at `3b5e3acb`, geometry still uncertified; Restricted validity/shared-edge research #514 DONE; NOW [#515](https://github.com/barocss/barocss/issues/515) two exact adjacent rectangles with qualified shared-edge incidence; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
@@ -734,3 +734,28 @@ geometry. CAD owns native implementation/precheck/route proposal; GPU #513 stays
 in preview files and alone integrates exact new ESM routes with final native+host gates.
 Three further candidates: native boundary/D1 consumer inspection, bounded closed-shell
 validity after actual adjacency, and original bounded STEP after validated solid topology.
+
+### Verified workspace delivered; preserve owner-requested mouse orbit
+
+[#513 result](https://github.com/barocss/barocss/issues/513#issuecomment-6007793146)
+is closed at `a26e5533a812e30b0b49f1bd4a1087da22c79bbe`, taske61e2b2c. Exact pre/post0,
+27 host tests/30 actual framebuffer states/15 selected downloads and current reader
+gates passed. Four paired real desktop1440x900/mobile390x844 screenshots and an actual
+construction screen retain SHA/source/native/readback/module lineage. Inspector/Show
+focus, accessible collapsed source/diagnostics and no overflow passed; layout preserves
+geometry/pixels and all typed/pending/view/export/lifetime contracts. Saved evidence
+hashes match; Planner viewed actual desktop/mobile images. Delivered pinned loopback
+preview http://127.0.0.1:51208 returned200 from verify-513 at the final SHA. No deployment.
+
+The owner directly requested primary mouse orbit in [#516](https://github.com/barocss/barocss/issues/516);
+existing GPU is active in that claimed preview scope. Preserve it ahead of the prepared
+[#517](https://github.com/barocss/barocss/issues/517) accepted native position/D1/boundary
+query consumer. #517 is blocked on final516 view/DOM/lifecycle reconciliation, and has
+not been dispatched. Native explicit evaluation is separate from zero-CAD Inspect/view
+semantics and never alters accepted source/geometry/frame/export or pending form fields.
+CAD #515 stays active in its package/examples. No concurrent preview edits or new Work.
+
+NEXT remains bounded native queries (#517), orthogonal-axis two-face adjacency research
+after515, closed-shell/solid validity after global orientation/adjacency, and original
+bounded STEP after validated solid topology. The current515 first slice is coplanar and
+does not establish differently oriented box faces or closed-shell readiness.
