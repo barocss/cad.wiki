@@ -938,3 +938,30 @@ View/Inspect/Save/typing produce no entries; explicit pending-source guard and r
 Save/Open/export/Undo/Redo evidence required. Saved project format remains current document
 only, with no history/debug payload.522/523 remain claimed/active; no extra dispatch or
 premature ready flag. Native solid524 and diagnostic517 retain their separate gates.
+
+### Local CAD project round trip delivered; modelling history next
+
+[#522 final](https://github.com/barocss/barocss/issues/522#issuecomment-6008969875)
+is closed at3252212b23ccf6e9a6cde7b4d6c0ca7307cf6d27, taske17427472/premergeb5b77bba.
+Exact pre/post0/35tests/42frames/27actual selected IGES pass. Four real .barocad.json
+files reopen in fresh pages: sheet/quarter-wall and manualv0/v1 selected oblique surface.
+Source/native/settings/pixels/export identity, continued dimension editing, negativezero,
+13file negatives, one-renderer/resource/GPU failure/loss/disposal controls pass. Six log
+hashes and actual index/project-lineage hashes checked. Verified loopback51208 serves
+Local project Save/Open. This file is a local document, not solid topology exchange.
+
+[#525](https://github.com/barocss/barocss/issues/525) is ready/dispatched once after exact
+native523 serial gate. Actual final522 projectState/loadProject and primitive adoption/
+notification paths are reconciled. At most20owned document states/8MiB, one completed
+outer modelling transaction/entry, primitive editability and CURRENTcamera preserved,
+normal monotonic revisions/one atomic restore, no resurrected GPU resources. History
+not captured in announce/internal apply, since Create/Update/load adopt provenance later.
+
+[#523 native handoff](https://github.com/barocss/barocss/issues/523#issuecomment-6008963516)
+is clean5e3d2082689990dc97004e1cd66cd3d713708c08,precheck0/106tests/archive replay and
+all938artifact hashes checked. Only new /box-shell.js exact module/import/index proposal;
+GPU alone registers/integrates on current522 host with same-final-head native+browser/
+project-roundtrip/captured-export/CSP gates before closure. LocalFaceBundles remain
+not-certified; new exact closed-boundary report solid:false/solidProductImplemented:false.
+CAD524 stays blocked until those final523 gates; prechecked shell is not a completed
+solid API/STEP or yet a genuine multi-face GPU box preview.
