@@ -276,3 +276,8 @@ Related bounded foundations/current tasks: #500, #505. These do not imply full c
 ## Independent GPU compiler foundation
 
 [GPU compiler552](https://github.com/barocss/barocss/issues/552) is a separate owner-requested rendering-language axis: GPU AST -> semantic cascade -> render IR -> existing SDF/mesh execution. CAD is one packet adapter and keeps its own model compiler.552 is prepared blocked by526/revised543 exact final gates, priority6 before practicalBox546 priority10. The129 native/product capability items above remain the CAD inventory;552 does not change their meaning or claim them completed. See [GPU compiler pipeline](GPU-Compiler-Pipeline).
+
+
+## Next native parameter card reconciliation
+
+545 now has a frozen executable source2 grammar/type/unit/dependency/IR2/limits/failure/verification plan based on actual revised543 source-ast/semantic-model/model-compiler code. It remains BLOCKED until543 exact native/current-host postchecks. CAD is idle with verified930a143 native handoff; GPU is completing526 postcheck and then543 host migration. No duplicate claim or research-only wakeup is needed.
