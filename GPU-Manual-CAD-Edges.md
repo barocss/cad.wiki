@@ -53,3 +53,7 @@ node examples/cad-preview/model-smoke.mjs --edges
 ```
 
 [Integrated result](https://github.com/barocss/barocss/issues/560#issuecomment-6017415368): task `c345e90407e8c865513fb76cc6ef705eb10e6af2`; premerge `5f9ff0e89ed48cfc0b7c9a402c3886c6c92cd0c6`; merged head `ce436765107d8784e39ceaf81b84e67826217a28`. Pre/post runs exited 0 in 11.43/10.79 seconds. Local evidence: `/Users/user/.barocss-ai/v3/private-560-result.json`, `/Users/user/.barocss-ai/v3/prototype-560-post/index.json`, `box-workspace.png` and `box-front-edges.png`. Installed Chrome used software ANGLE; no physical-GPU performance claim.
+
+## Assigned next: original trimmed shell and cutout examples
+
+[578](https://github.com/barocss/barocss/issues/578) is ready/dispatched, not yet visible-complete. Its `cad-native-l-shell` uses actual integrated569 native cap/lateral Surface mesh and18 original global Curve paths. Its `cad-native-hole-face` uses actual integrated575 one-hole face packet and8 outer/inner native paths; the cutout must remain background and triangulation/slab seams must not appear. Existing complete-packet overlay binding, placement/camera/depth and resource rules apply. Actual source/native/packet/PNG lineage and one short browser run are required before prototype-integrated status. GPU578 does not wait for CAD577, whose through-hole shell display is a later separate consumer. Pointer selection remains planned after a bounded native ray/screen contract.

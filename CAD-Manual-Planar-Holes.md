@@ -4,7 +4,7 @@
 
 ## Availability
 
-Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo passed; serial GPU integration and actual browser display remain queued. Tessellation consumer #575 is now native implemented at `10a7ef7832819508bd48e3af4768c54bd3538ae6`, with affected build and actual API demo passed; GPU raster/integration remain queued. Broader validation is deferred; private experimental.
+Original one-hole planar face #572 is native implemented at `a6c05ad4762f76e6de92a04454d29a23c3170c17`, parent571 `80fcaef1730f080cebe0d2d5f71a0a7dab92bd3d`. Affected build/real native demo and exact-head current-host API import passed; native572 is prototype-integrated at `49fa77a1d14882bab2e57ec7c6340a9d21051af6`. Actual new browser raster is assigned578. Tessellation consumer #575 is now native implemented at `10a7ef7832819508bd48e3af4768c54bd3538ae6`, with affected build and actual API demo passed; Native575 is prototype-integrated at `5c1c828ce8bb0af85d38708410d4166be21e5491`; actual GPU raster is assigned578. Broader validation is deferred; private experimental.
 
 ## Create and classify a native cutout face
 
@@ -36,7 +36,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-planar-face-hole-demo.mjs /tmp/barocss-planar-face-hole-prototype
 ```
 
-Evidence `/Users/user/.barocss-ai/v3/evidence-572-cad` retains exact source/Model/two-loop topology/query/report/receipts and38-module import closure. GPU alone serially integrates the572-only child after ancestors. Existing566 single-loop and567/569/571 shell/preview/ray APIs stay unchanged; this new hole family is not accepted by them automatically.
+Evidence `/Users/user/.barocss-ai/v3/evidence-572-cad` retains exact source/Model/two-loop topology/query/report/receipts and38-module import closure. GPU integrated the572-only child once after ancestors; [receipt](https://github.com/barocss/barocss/issues/572#issuecomment-6019972305). Existing566 single-loop and567/569/571 shell/preview/ray APIs stay unchanged; this new hole family is not accepted by them automatically.
 
 ## Actual native face tessellation575 — native implemented
 
@@ -58,8 +58,27 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-planar-face-hole-preview-demo.mjs /tmp/barocss-hole-face-preview-prototype
 ```
 
-Evidence `/Users/user/.barocss-ai/v3/evidence-575-cad` contains actual bundles/packets/paths/provenance/slabs/limits/area/coverage/receipts and39-module closure. Status is native implemented, GPU serial integration/raster queued. No extrusion, curved/multiple holes, general constrained triangulation, Boolean/solid or manufacturing certificate. Broader validation remains deferred.
+Evidence `/Users/user/.barocss-ai/v3/evidence-575-cad` contains actual bundles/packets/paths/provenance/slabs/limits/area/coverage/receipts and39-module closure. Status is prototype-integrated with affected build/API demo/current-host API import smoke passed; actual raster is assigned578. No extrusion, curved/multiple holes, general constrained triangulation, Boolean/solid or manufacturing certificate. Broader validation remains deferred.
 
-## Assigned next: original through-hole shell576
+## Original through-hole shell576 — native implemented
 
-[#576](https://github.com/barocss/barocss/issues/576) is ready and dispatched from native575. It extrudes the actual572 face into real placed annular caps plus outer/inner lateral Surfaces and shared original edge incidence. CombinedN<=12, +Z integer height1..10000mm, N+2faces/2Nvertices/3Nedges/6Nqualified uses. Hole wall normals point into the void; no triangle welding as native identity. Annular caps contribute0 to weighted Euler and expected shell Euler is0, not the naive disk-face V-E+F=2 check. Closed/incidence are combinatorial only, topologyCertified:false/solid:false remain. Actual shell mesh and GPU display are later consumers; no shell result exists yet.
+[#576](https://github.com/barocss/barocss/issues/576) is native implemented at `5413b1b153e1f12e0cfde96e2f1badf76aa6abc7` from native575. It extrudes the actual572 face into real placed annular caps plus outer/inner lateral Surfaces and shared original edge incidence. CombinedN<=12, +Z integer height1..10000mm, N+2faces/2Nvertices/3Nedges/6Nqualified uses. Hole wall normals point into the void; no triangle welding as native identity. Annular caps contribute0 to weighted Euler and expected shell Euler is0, not the naive disk-face V-E+F=2 check. Closed/incidence are combinatorial only, topologyCertified:false/solid:false remain. Actual native shell build/demo passed; GPU integration is handed off. Actual shell mesh consumer577 is dispatched; its later GPU display remains gated.
+
+## Actual through-hole shell usage and smoke
+
+```ts
+const construction = buildXYPolygonPrismShellWithHole(bundle,
+  { bodyId: 'cutout_plate', distanceMM: 6 });
+const incidence = validateXYPolygonPrismShellWithHole(construction.shell);
+```
+
+`bundle` is the original572 owned one-hole face. The shell returns original `sourceFace`, explicit construction, two caps with validated `local` faces, `placement` and actual `world.geometry/topology`, actual outer/inner natural wall FaceBundles, global vertices/edges with two qualified opposite uses, and a report. Bottom orientation is reverse, top forward. Original source identities and authored CW/CCW data remain unchanged; derived world source IDs/Curves/Surface/pcurves are separately bound.
+
+Actual576 square10x10 minus4x4, height6 gives10faces/16vertices/24edges/48uses, referenceSweptVolumeMM3=504 and weightedEuler0. All four authored loop orientations retain source data. The real inner-left wall normal is+X into the void and outer-left normal-X. ConcaveL/triangle hole gives11/18/27/54 and reference4020; cap hole/notch classification remains empty. Corrupt reference/opposite use/missing or duplicate use/misplaced cap/distance0 reject atomically. These construction references are not certified mass properties.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-prism-shell-hole-demo.mjs /tmp/barocss-through-hole-shell-prototype
+```
+
+[Actual native handoff](https://github.com/barocss/barocss/issues/576#issuecomment-6019995962), evidence `/Users/user/.barocss-ai/v3/evidence-576-cad`. Native build/demo passed; serial integration handed off, broader validation deferred. [577](https://github.com/barocss/barocss/issues/577) is the assigned actual-world shell mesh consumer, planned until its real run completes. Existing569/571/575 do not automatically accept this new shell family.
