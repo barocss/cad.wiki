@@ -20,7 +20,7 @@ Local examples import `./packages/barocss-cad/dist/index.js`. A separately packe
 |---|---|---|
 | Source and parameters | [Source and parameters](CAD-Manual-Source-and-Parameters) | Integrated |
 | Curves/surfaces and D1 | [Curves/surfaces and D1](CAD-Manual-Curves-and-Surfaces) | Integrated |
-| XY profiles and arcs | [XY profiles and arcs](CAD-Manual-Profiles-and-Arcs) | Native verified; host integration pending |
+| XY profiles and arcs | [XY profiles and arcs](CAD-Manual-Profiles-and-Arcs) | #553 integrated; #554 native verified/integration active |
 | Open/capped extrusion | [Open/capped extrusion](CAD-Manual-Extrusion) | Open integrated; capped native verified |
 | Topology and restricted solids | [Topology and restricted solids](CAD-Manual-Topology-and-Solids) | Integrated bounded families |
 | Preview and workspace | [Preview and workspace](CAD-Manual-Preview-and-Workspace) | Integrated |
@@ -32,7 +32,7 @@ Local examples import `./packages/barocss-cad/dist/index.js`. A separately packe
 
 ## Version and verification checkpoint
 
-Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+Current verified application checkpoint: #553 `c7b958f8`, retaining #556 camera behavior and exact full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
 
 ## Manual update rule
 

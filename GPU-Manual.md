@@ -23,11 +23,12 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
 | Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |
+| CAD shaded edges | [CAD shaded edges](GPU-Manual-CAD-Edges) | Planned owner request #560 |
 | Real CAD packet transfer | [Real CAD packet transfer](CAD-GPU-Manual-Transfer) | Integrated supported consumers |
 
 ## Version and verification checkpoint
 
-Current verified application/GPU checkpoint: #556 `1e887191` with full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+Current verified application checkpoint: #553 `c7b958f8`, retaining #556 camera behavior and exact full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
 
 ## Manual update rule
 

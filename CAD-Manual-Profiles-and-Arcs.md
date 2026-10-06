@@ -4,7 +4,7 @@
 
 ## Availability
 
-Native #553/#554 implementations and independent packed/reader checks passed. Final GPU current-host integration remains queued; use a checkout containing native #557 `5f23c77b` for these examples. Interactive sketch tools are planned.
+Line/polyline/rectangle #553 is integrated at `c7b958f8` after exact native/current-host gates. Arc/circle #554 is native verified and its final integration is active. Use a checkout containing native #557 `5f23c77b` for the combined examples. Interactive sketch tools remain planned.
 
 Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
 

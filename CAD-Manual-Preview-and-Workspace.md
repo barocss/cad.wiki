@@ -57,3 +57,7 @@ Compiler, tessellation, invalid display/camera, context or GPU transaction failu
 ## Evidence and related work
 
 [#504 actual transfer](https://github.com/barocss/barocss/issues/504) · [#510 inspection](https://github.com/barocss/barocss/issues/510) · [#521 practical tools](https://github.com/barocss/barocss/issues/521) · [#526 native box view](https://github.com/barocss/barocss/issues/526) · [#556 drag](https://github.com/barocss/barocss/issues/556). Reference: `examples/cad-preview/README.md`, `src/preview.ts`.
+
+## Planned shaded edge view
+
+The owner requested [original CAD edges beside shaded faces](GPU-Manual-CAD-Edges), tracked by [#560](https://github.com/barocss/barocss/issues/560). It is not yet implemented; triangle diagonals must not be presented as CAD edges. The planned toggle is view-only and preserves native/export state.
