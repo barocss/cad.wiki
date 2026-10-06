@@ -1,5 +1,12 @@
 # CSS-syntax GPU and CAD engines
 
+## Latest visible circle-face prototype594
+
+[Circle face · Create / Edit](http://127.0.0.1:51208/workspace.html#circle-face) is prototype-integrated at local `140a909bf600d79b5bd21637332ee48c7a4d5faa`, task11f6cd4c. Actual original587 intent →590 trim →592 Surface/pcurve packet and ONE edge →GPU display, accepted-only native Save/Open, finite centre/radius edits, quality2..15, orbit and Fit passed affected builds/one actual file-pixel run pre/post0 (14.6s/47.8s). Planner inspected actual committed circle PNG/source/packet lineage; fresh supported IABtab11 was shown. [Function procedure and limits](CAD-Manual-Profiles-and-Arcs#visible-original-circle-face-workspace594--prototype-integrated) · [Receipt](https://github.com/barocss/barocss/issues/594#issuecomment-6025013436). Broader validation deferred; software SwiftShader functional evidence, not commercial parity or physical performance.
+
+Native595 cap/wall/seam candidate is implemented and GPU serial integration is active. CAD596 actual original circle-prism packet/three paths is dispatched and acknowledged. No circle-prism raster/solid certificate yet. Five next useful subsets: actual596 packet GPU curved-part workspace; visible XY sketch authoring547; circle/quarter-arc authoring548; bounded feature-profile lifecycle; original circle extrusion intent/feature authoring. Freeze dependencies and executable contracts before ready. Earlier sections retain checkpoint chronology.
+
+
 ## Latest native circular construction checkpoint
 
 [595 original circle-prism candidate shell](https://github.com/barocss/barocss/issues/595#issuecomment-6024969284) is native implemented on clean `2bac84e24057f8a87945d66b3c0e709836d86df4`. Actual affected build and one original cap/wall/seam construction/artifact demo passed; native counts2vertices/3edges/6uses/3faces remain explicit, with the same seam used twice on one wall. GPU received595 once, queued after active594. Host integration, raster and solid certification are pending. [Usage and actual limits](CAD-Manual-Extrusion#original-circular-candidate-shell595--native-implemented).
