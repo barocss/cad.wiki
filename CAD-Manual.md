@@ -88,3 +88,7 @@ Current visible prototype: [Box workspace](http://127.0.0.1:51208/workspace.html
 ## Original one-hole planar trim feature
 
 [Planar faces with holes](CAD-Manual-Planar-Holes) documents actual native572 construction, two-loop identity and point classification. Native build/demo passed; integration is queued. Native575 now adds hole-preserving actual Surface/D1 tessellation with original boundary paths, build/API demo passed and integration queued. Assigned576 adds original annular caps/inner walls/shared through-hole shell incidence. Broader validation is deferred.
+
+## Actual cutout parts and next workspace
+
+[Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.

@@ -104,3 +104,7 @@ node examples/cad-nurbs/xy-polygon-prism-shell-hole-preview-demo.mjs /tmp/barocs
 ## Assigned native cutout intent579 — planned execution
 
 [579](https://github.com/barocss/barocss/issues/579) adds a distinct `barocss-xy-polygon-prism-hole-feature` version0/mm document with original outer/hole integer profiles and one +Z extrusion feature. Planned APIs evaluateXYPolygonPrismHoleDocument, updateXYPolygonPrismHoleDocument, serializeXYPolygonPrismHoleDocument and parseXYPolygonPrismHoleDocument consume actual572/576/577. Whole outer/hole/height edit candidate must succeed before returning; six stable native intent IDs and strict references stay separate from display identity. Save/Open excludes compiled source/native Models/packet/camera/certificates. Existing single-loop/Box/project formats remain unchanged. Assigned/dispatched only; no new native API or workspace editing is claimed until its actual build/run evidence. Subsequent UI is a separate consumer.
+
+## Actual cutout parts and next workspace
+
+[Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.

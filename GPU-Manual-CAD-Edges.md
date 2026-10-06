@@ -65,3 +65,7 @@ Native577 actual through-hole shell mesh completed at `120ed833e8a87e050c31501de
 ## Current display limits
 
 These two native topology examples are read-only gallery consumers, not sketch/feature editing. Edges are enabled by default; renderer API off/on was observed in the focused run. Source dimensions/native IDs/Model geometry are retained during orbit. No slab seams or mesh triangle diagonals become native edges. Other arbitrary curved trim families, silhouettes, wide/dashed hidden lines, picking and general solid certification remain planned. Existing complete-packet binding, input budgets and renderer lifetime rules above apply.
+
+## Actual cutout parts and next workspace
+
+[Cutout parts function manual](CAD-Manual-Cutout-Parts) records completed580 original cap/wall/24-edge GPU display, native579 actual whole-candidate intent/edit/Save/Open and assigned582 workspace plus581 original ray query. Display580 is prototype-integrated; workspace582/ray581 remain active plans. Broader validation is deferred.

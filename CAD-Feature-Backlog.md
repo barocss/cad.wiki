@@ -1,5 +1,14 @@
 # CAD functional backlog and delivery order
 
+## Current cutout implementation checkpoint
+
+[580 through-hole shell display](https://github.com/barocss/barocss/issues/580#issuecomment-6021345263) is prototype-integrated at `089a39190d961e3ac47b165b0e55265cbd1f7d48`: actual577 cap/wall packet64v/32tri and24 original shared paths, real open passage/inner-wall pixels, edge binding/orbit and actual IAB display. Build/focused browser smoke passed at task/merged head8.2s/8.5s. [Function manual](CAD-Manual-Cutout-Parts).
+
+Native579 editable cutout intent completed at `010e6219048712de05b8330a99f95c281b126e9d`; actual original geometry, whole-candidate edits and real Save/Open file demo passed. GPU received its child-only integration handoff once. GPU582 now integrates579 then implements the actual cutout workspace. CAD581 independently queries original annular cap/wall faces with hole exclusion and native ray ambiguity. Both ready/dispatched with disjoint ownership; no workspace/picking/ray completion claim yet. Prototype build/run only; broader validation deferred, private release boundaries unchanged.
+
+Next named follow-ups: original-face screen-ray selection; workplane sketch authoring UI547; bounded GPU rounded box; typed feature dependency graph551; feasible parameterized curved-profile part construction. Each needs its own executable contract/dependencies; no whole-epic implementation assignment.
+
+
 ## Visible original topology checkpoint578
 
 [Original L shell + edges](http://127.0.0.1:51208/#cad-native-l-shell) and [planar face with hole + edges](http://127.0.0.1:51208/#cad-native-hole-face) are prototype-integrated at local `08a43e2692f766a72015f08648ec23df0b3dd522`, task `4049ac03e03ef31aa3280871aa63b42885bfdfda`. Actual CAD/GPU build plus focused mounted-gallery run passed at task/merged head (8.7s/9.3s). [Completion receipt](https://github.com/barocss/barocss/issues/578#issuecomment-6020266789).
