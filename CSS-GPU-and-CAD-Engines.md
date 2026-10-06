@@ -1,5 +1,16 @@
 # CSS-syntax GPU and CAD engines
 
+## Current final product direction — commercial CAD (2026-10-06)
+
+Owner selected BOTH parametric part design and NURBS curve/surface design, with part design first.
+The final goal is a commercial-class usable CAD application with sketches/constraints/features,
+freeform surfaces, assemblies, reliable exchange and measured product quality. Current engine/
+box/file milestones are its foundation. See [Commercial CAD product vision](Commercial-CAD-Product-Vision)
+and [live goal503](https://github.com/barocss/barocss/issues/503) for current priorities and final
+acceptance. The chronological status sections below retain historical evidence; their old NOW
+references are superseded by the live tracker. Current GPU525/CAD524 claims and release boundaries
+continue; no blanket feature implementation or commercial parity is claimed.
+
 ## Owner decision and status (2026-10-06)
 
 The owner requested two independent packages: `@barocss/gpu` and `@barocss/cad`.
