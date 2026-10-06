@@ -99,7 +99,7 @@ pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/xy-polygon-prism-shell-hole-preview-demo.mjs /tmp/barocss-through-hole-shell-preview-prototype
 ```
 
-[Actual577 handoff](https://github.com/barocss/barocss/issues/577#issuecomment-6020215673), native `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f`, evidence `/Users/user/.barocss-ai/v3/evidence-577-cad`. Build/API demo passed; integration handed off, actual through-hole GPU display assigned580. This differs from completed578 planar-hole raster. Broader validation deferred.
+[Actual577 handoff](https://github.com/barocss/barocss/issues/577#issuecomment-6020215673), native `120ed833e8a87e050c31501de9aa2c5f5a0d8f5f`, evidence `/Users/user/.barocss-ai/v3/evidence-577-cad`. Build/API demo and exact-head current-host API import passed; native577 is prototype-integrated at `726635e3bbfd6bc8e38b62c76453849749d6983d`. Actual through-hole GPU display580 remains active; broader validation is deferred. This differs from completed578 planar-hole raster. Broader validation deferred.
 
 ## Assigned native cutout intent579 — planned execution
 
