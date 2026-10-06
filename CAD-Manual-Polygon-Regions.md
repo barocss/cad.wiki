@@ -98,7 +98,23 @@ Open the local preview at `http://127.0.0.1:51208/` and choose **CAD · Triangle
 
 Task `27efcd11d3a2e91af4509b67f13fa2a0f5f8c244` is locally integrated at `cee26a3f95f2943d490c789ed6c6c3e778c751b2`. Affected CAD/GPU builds and one short actual browser run passed on task/merged head (9.58/9.61 seconds). Actual PNGs and original source/Curve/region/prism/packet/options/camera lineage are retained. The existing IAB root tab was refreshed and visibly showed Sphere, L prism and triangle prism. The original edited Box tab/model was preserved. [Receipt](https://github.com/barocss/barocss/issues/565#issuecomment-6018588527).
 
-Renderer evidence uses Chrome ANGLE/SwiftShader software rendering, not measured physical GPU performance. This is a working local/private prototype; broader validation remains deferred. Examples display immutable inputs today. [#568](https://github.com/barocss/barocss/issues/568) is the planned editable point/height workspace with actual native Save/Open; it is not yet available.
+Renderer evidence uses Chrome ANGLE/SwiftShader software rendering, not measured physical GPU performance. This is a working local/private prototype; broader validation remains deferred. Root examples retain fixed creation inputs. The editable workspace from [#568](https://github.com/barocss/barocss/issues/568) is now available as documented below.
+
+## Editable polygon prism workspace #568
+
+Open `http://127.0.0.1:51208/workspace.html#polygon-prism` in a supported new workspace tab. Choose **L** or **Triangle**, edit the numbered X/Y coordinates and **Height**, then select **Apply**. Coordinates and height use integer mm, with3..63 profile vertices; **Add** and **Remove** change the authored point list. The actual native document evaluator rebuilds the entire candidate and original packet before renderer adoption. Invalid input retains the prior accepted shape and document while leaving draft fields available for correction. Orbit changes only the view.
+
+Select **Save** to download the native `.barocad.json` intent document. Select **Open** and choose that file to rebuild its original profile/extrusion, then continue editing. Stable document/profile/feature/body IDs survive edits and Save/Open. The exact polygon format0 is separate from old Surface projects and rectangle intent. Open is bounded to128KiB and rejects unsupported formats, duplicate decoded keys and invalid references. Saved bytes contain native intent only, not camera, mesh or certificates. Do not infer a successful filesystem backup from Saved UI text.
+
+Task `944666c5202f414fad63762cf08ef7a976bc3ef0` is locally prototype-integrated at `c27d170fd66fc270de9781ed83fb57b256df6f52`. Actual affected CAD/GPU builds and short browser runs passed on task/merged head (9.22/9.38 seconds). L height6 volume42/area110; height8 volume56/area142;4x3 profile at8 volume96/area136; actual downloaded intent reopened and edited to height10 volume120. Triangle volume27; height0 rejection retained native data/pixels; orbit retained intent. A separate actual IAB tab visibly applied L height8 with56/142, preserving existing owner Box tabs. [Actual receipt](https://github.com/barocss/barocss/issues/568#issuecomment-6018911227).
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/polygon-workspace-smoke.mjs
+```
+
+Status is local prototype-integrated and visibly demonstrated. This remains one editable polygon extrusion preview with topologyCertified:false/solid:false, not a general feature graph, certified B-Rep or interchange product. Broader validation remains deferred. Original polygon shell edge display is a separate next consumer.
 
 ## Original polygon prism shell #567 runs natively
 
@@ -125,6 +141,6 @@ Status is native implemented with GPU integration queued. `closed:true` and `inc
 
 ## Next topology and visible authoring increments
 
-[#567](https://github.com/barocss/barocss/issues/567) is native implemented as documented above; integration is queued. [#569](https://github.com/barocss/barocss/issues/569) is the next assigned native shell-to-preview/original-edge consumer. Complete shell incidence does not imply a generic solid certificate. [#565](https://github.com/barocss/barocss/issues/565) is the completed visible triangle/L region/prism and GPU Sphere checkpoint. #564 native intent now supports assigned editor child [#568](https://github.com/barocss/barocss/issues/568) under #551. Existing Box workspace and CAD edge renderer remain integrated; an older open tab needs current screen code to adopt the new controls.
+[#567](https://github.com/barocss/barocss/issues/567) is native implemented as documented above; integration is queued. [#569](https://github.com/barocss/barocss/issues/569) is the next assigned native shell-to-preview/original-edge consumer. Complete shell incidence does not imply a generic solid certificate. [#565](https://github.com/barocss/barocss/issues/565) is the completed visible triangle/L region/prism and GPU Sphere checkpoint. #564 native intent supports completed visible editor [#568](https://github.com/barocss/barocss/issues/568) under #551; wider graph operations remain planned. Existing Box workspace and CAD edge renderer remain integrated; an older open tab needs current screen code to adopt the new controls.
 
 These bounded prototypes support the [commercial CAD roadmap](Commercial-CAD-Product-Vision). General feature graphs, B-Rep/intersections/trims/Boolean, freeform surfaces and assemblies remain tracked; integer preview families are not the final product ceiling.
