@@ -23,10 +23,6 @@ node examples/cad-nurbs/xy-polygon-region-demo.mjs examples/cad-nurbs/xy-polygon
 
 The existing native smoke/demo and result are recorded in [#561 handoff](https://github.com/barocss/barocss/issues/561#issuecomment-6016421390). This page cites that run; it does not claim unrun validation.
 
-## Next implementation
-
-[#562](https://github.com/barocss/barocss/issues/562) actively triangulates these original regions into filled existing GPU preview packets, including concaveL. Source boundary order/collinear vertices remain, output triangles are CCW/+Z, and triangle3 gets one interior centroid to preserve packet0's four-vertex minimum. API output is display geometry with explicit source/affine UV provenance, not a trimmed face/solid or new source grammar. A working short run will update this page; no completed triangulation is claimed yet.
-
 ## Filled preview prototype #562 now runs natively
 
 Native `c49691f8` adds `tessellateXYPolygonRegion(curve,{meshId,revision}) -> {packet,region,report}`. Actual CAD build and demo exited0: triangle4vertices/3triangles/area4.5, concaveL6vertices/4triangles/area7 with the missing quadrant left empty, CW source order retained and crossed input rejected. Existing PreviewPacket0 is used, with explicit original vertex/Curve parameter and affine bounding-plane UV provenance. The mesh ID is derived display identity, not an authored Surface ID.
@@ -38,6 +34,21 @@ node examples/cad-nurbs/xy-polygon-preview-demo.mjs /tmp/barocss-filled-region-p
 
 [Native handoff](https://github.com/barocss/barocss/issues/562#issuecomment-6017096803). GPU raster/integration is queued, not yet proved by this native run. Broader validation remains deferred.
 
-## Next active 3D increment
+## Capped prism prototype #563 runs natively
 
-[#563](https://github.com/barocss/barocss/issues/563) extrudes the real region/cap triangulation along +Z into a capped concave prism preview with outward flat side quads. Its target example Larea7 xdistance6 gives volume42/area110. It remains active implementation, not completed. Generated closed mesh/analytic metrics will not imply generic B-Rep cap/solid/STEP certification.
+`buildXYPolygonPrismPreview({bodyId,profile,distanceMM,revision})` uses the actual original region and #562 cap triangles, then adds outward side quads along +Z. Integer distance is 1..10000 mm. Authored CW/CCW order is retained; normals and triangle orientation face outward. The returned profile, region, packet, construction and report retain source IDs, original segment ranges and cap/side provenance.
+
+Native SHA `32cc78832d6559ed4948085a801c47068a8bb68e` passed affected build and actual demo: concave L at distance 6 has 36 vertices/20 triangles, volume 42 mm3, area 110 mm2 and bounds [0,0,0]..[4,4,6]. Triangle at distance 6 has 20 vertices/12 triangles and volume 27 mm3. CW originals remain unchanged. Zero distance rejects.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/xy-polygon-prism-demo.mjs /tmp/barocss-polygon-prism-prototype
+```
+
+[Native handoff](https://github.com/barocss/barocss/issues/563#issuecomment-6017447056). `closedMesh:true` describes geometric closure of a display mesh with duplicated hard-normal vertices; `topologyCertified:false` and `solid:false` remain explicit. This is not a generic trimmed B-Rep cap, kernel solid, STEP or whole-solid IGES claim. Actual GPU raster and serial integration are queued in [#565](https://github.com/barocss/barocss/issues/565); native output files alone do not prove visible interoperability. Broader validation is deferred.
+
+## Next authoring and display increments
+
+[#564](https://github.com/barocss/barocss/issues/564) is assigned to CAD for an own intent document with editable polygon points and extrusion distance, stable references, atomic candidate evaluation and intent-only Save/Open. It is planned/dispatched, not yet available. [#565](https://github.com/barocss/barocss/issues/565) is assigned to GPU for real filled-L and capped-prism Example choices, original native packet/PNG lineage and a short actual browser run. Existing Box workspace and CAD edges remain available.
+
+These bounded prototypes support the [commercial CAD roadmap](Commercial-CAD-Product-Vision). General feature graphs, B-Rep/intersections/trims/Boolean, freeform surfaces and assemblies remain tracked; integer preview families are not the final product ceiling.

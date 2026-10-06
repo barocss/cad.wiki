@@ -4,30 +4,50 @@
 
 ## Availability
 
-The executable prototype contract is frozen in [#560](https://github.com/barocss/barocss/issues/560). The [#546 working Box tool](https://github.com/barocss/barocss/issues/546) at `/workspace.html#box` now satisfies its dependency; #560 is ready/dispatched next. This is not yet an available edge API/toggle. The owner's current gate is affected build plus a short real browser run; comprehensive validation is deferred.
+**Prototype integrated locally.** [#560](https://github.com/barocss/barocss/issues/560) is closed at `ce436765107d8784e39ceaf81b84e67826217a28`. The actual affected CAD/GPU builds and short browser run passed on the committed task and merged head. Comprehensive validation is deferred by the owner; this is not fully validated or commercial parity.
 
-## Intended display
+## Use the visible Box tool
 
-The target is shaded faces plus original CAD edges. An untrimmed Surface contributes its four natural boundaries. The supported axis box contributes twelve global shared edges once. A triangle diagonal used to fill a face is not a CAD edge and must not appear as a modelling edge.
+1. Open [the local Box workspace](http://127.0.0.1:51208/workspace.html#box).
+2. Create a Box or use the initial 40 x 30 x 20 mm body. Shaded faces and edges are on by default.
+3. Toggle Edges off/on and orbit the view. Display changes retain native intent and model revision.
+4. Change dimensions. The host builds fresh native geometry and a newly bound edge overlay.
 
-Sample the actual original boundary Curve in its original parameter domain and retain CAD IDs/mapping. Use accepted tessellation-compatible sampling for the first curved boundary preview. Shared box edges resolve actual canonical qualified face/edge/curve references, with both opposite uses validated. No arbitrary welding or inferred adjacency.
+The supported Box supplies twelve actual global edges, sampled from canonical qualified FaceBundle/Curve references. Each shared edge appears once. Face-fill triangle diagonals are not supplied as CAD edges. The actual measured front-view patch showed a rear edge hidden by shaded faces. This is a bounded raster observation, not a complete hidden-line drawing system.
 
-## Intended controls and failure rules
+## Surface boundaries
 
-CAD gallery examples use shaded-with-edges while retaining the root canvas + Example layout. Workspace has an Edges on/off view control. Edges follow the same explicit mm conversion, placement, camera and clipping as their bound mesh. A view action does not alter native geometry, source/export or model revision.
+Surface tools sample four actual natural boundaries through `extractSurfaceBoundary` and curve sampling, preserving original domains and IDs. The real quarter-cylinder run recorded boundaries v-min, u-max, v-max and u-min with the accepted grid-compatible sampling. These are untrimmed parameter boundaries; arbitrary trim topology remains planned.
 
-First lines are thin dark opaque strokes, one drawing-buffer pixel. Mesh depth hides rear edges; a selected bounded depth-bias policy must pass actual coplanar/occlusion pixel tests. Wide lines, dashed hidden edges, screen silhouettes, picking and selection highlighting are separate follow-ups. [Khronos WebGL specification](https://registry.khronos.org/webgl/specs/1.0/) defines line width/depth state and queried line-width ranges; it does not prove this implementation.
+## Renderer API
 
-Reject stale/wrong-native bindings even if surfaceId/revision are reused. Edge/mesh resource adoption must be one transaction; a bad edge candidate must retain the prior accepted mesh/view/pixels when the context is usable. Loss/disposal remains explicit. Disabling edges must retain the old no-edge renderer behavior and native/export data.
+GPU imports no CAD code. The host supplies an existing PreviewPacket plus an additive `MeshEdgeOverlay` version 0:
 
-## Required evidence
+```ts
+const overlay: MeshEdgeOverlay = { version: 0, packet, paths, color: [0.1, 0.1, 0.1] };
+const renderer = mountMesh(canvas, packet, options, overlay);
+renderer.setEdgeOverlay(null); // display off
+renderer.setEdgeOverlay(overlay); // display on for the same complete packet
+renderer.update(nextPacket, options, nextOverlay);
+```
 
-A flat patch shows four outer borders and no diagonal at multiple tessellation densities. A supported box supplies twelve distinct edge IDs and hides back edges in front/side/oblique poses. A quarter-cylinder follows actual rational boundary samples. Exact source/native/edge/mesh/options/PNG lineage, real readPixels, duplicate/occlusion/stale/F32/failure/resource controls and all existing native/package/workspace/file/history/reader gates are required. An unrelated analytic line drawing is not real CAD interoperability evidence.
+Each path has a unique ASCII `id` and XYZ `points` in original mm coordinates. The complete packet is bound, including metadata, numeric arrays and bounds. IDs/revision alone do not establish freshness. The owned `edgeOverlay` getter returns current accepted data. An omitted overlay on update retains existing edges only for an exactly identical packet; a changed packet drops them unless the host passes fresh paths. Explicit null disables edges.
 
-## Architecture and next step
+## Input limits and failure behavior
 
-GPU remains independent of CAD. The host calls existing `extractSurfaceBoundary`, curve evaluation and box-shell topology; GPU receives bounded sampled line data with explicit binding. No new source grammar, exporter or saved-project schema is implied. The frozen executable API and example will be added here after the actual contract/gates, not guessed from the proposal.
+- 1..64 paths, 2..64 points per path, at most 4096 total points; unique ASCII IDs of length 1..128.
+- Finite native coordinates within +/-1e6 mm, converted scene coordinates within +/-1000, noncollapsed consecutive double/Float32 positions and opaque RGB values in 0..1.
+- Plain own JSON data and dense arrays only. A stale overlay or malformed candidate fails before adoption. The real same-ID/same-revision changed-packet run rejected it and retained prior document/frame.
+- Shared candidate depth uses filled mesh polygon offset 1/1 followed by one-pixel unlit line strips with LEQUAL depth. Lines use the same placement, camera and projection as the mesh. [Khronos WebGL specification](https://registry.khronos.org/webgl/specs/1.0/) describes line/depth state; implementation evidence comes from the actual run below.
 
-## Frozen renderer interface (not yet implemented)
+Source grammar, compiler IR, PreviewPacket, options and saved-file schemas are unchanged. Wide lines, dashed hidden edges, silhouettes, picking and selection highlighting are planned follow-ups. Resource-failure, numerical, compatibility and broader browser validation remain deferred.
 
-`MeshEdgeOverlay` version0 binds a complete original PreviewPacket and contains unique-ID sampled XYZ paths and opaque RGB color. Existing mountMesh/MeshRenderer accept an optional overlay; update accepts overlay/null, setEdgeOverlay toggles it and the owned getter returns current data. Old compiler IR/source/options/packet shapes are retained. A changed mesh requires a fresh exact binding; camera updates may keep edges for the same packet. The shared candidate depth framebuffer draws mesh plus one-pixel unlit line strips, then presents atomically. See the Issue for exact field/count/validation rules. The first visible run targets twelve actual global Box edges; wider Surface boundaries follow implementation.
+## Reproduce the prototype run
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/model-smoke.mjs --edges
+```
+
+[Integrated result](https://github.com/barocss/barocss/issues/560#issuecomment-6017415368): task `c345e90407e8c865513fb76cc6ef705eb10e6af2`; premerge `5f9ff0e89ed48cfc0b7c9a402c3886c6c92cd0c6`; merged head `ce436765107d8784e39ceaf81b84e67826217a28`. Pre/post runs exited 0 in 11.43/10.79 seconds. Local evidence: `/Users/user/.barocss-ai/v3/private-560-result.json`, `/Users/user/.barocss-ai/v3/prototype-560-post/index.json`, `box-workspace.png` and `box-front-edges.png`. Installed Chrome used software ANGLE; no physical-GPU performance claim.
