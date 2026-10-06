@@ -38,7 +38,7 @@ not a claim of an existing solid kernel or a ready omnibus implementation assign
 | M2 | Identical bounded preview packet; CAD tessellation and GPU indexed drawing | DONE: GPU #501 postchecks at `a88b4bc0`, CAD #502 postchecks at `61853961` |
 | M3 | Actual CAD output displayed by GPU; source edits/failure/lifetime and retained source/packet/PNG lineage | DONE [#504](https://github.com/barocss/barocss/issues/504#issuecomment-5999963450), exact-head postchecks at `fc24655d`; actual CAD source/packet/frame lineage, two source edits and failure recovery verified |
 | M4 | Useful parameter authoring and host selection/inspection from observed consumer gaps | Camera DONE #506; actual construction source/inspection/export DONE [#508](https://github.com/barocss/barocss/issues/508#issuecomment-6005416119) at `ea560dcf`; Object inspector/selection DONE #510 at `9896e283`; Typed vector/weight controls DONE #512 at `3269a63e`; NOW [#513](https://github.com/barocss/barocss/issues/513) RUNNING viewport-centered workspace after completed #511 serial checks |
-| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; Bounded face incidence DONE #511 at `3b5e3acb`, geometry still uncertified; NOW [#514](https://github.com/barocss/barocss/issues/514) isolated validity/shared-edge research; topology/solids remain gated |
+| M5 | Supported original construction, trim/edge/face/shell topology with independent checks | Open extrusion DONE [#505](https://github.com/barocss/barocss/issues/505#issuecomment-6005141131) at `1ca1c432`; Native tangents DONE #507 at `a344d756`; Native boundaries DONE #509 at `5f51b5fe`; Bounded face incidence DONE #511 at `3b5e3acb`, geometry still uncertified; Restricted validity/shared-edge research #514 DONE; NOW [#515](https://github.com/barocss/barocss/issues/515) two exact adjacent rectangles with qualified shared-edge incidence; topology/solids remain gated |
 | M6 | One supported closed-solid STEP export with independent validity, unit, geometry, area/volume and negative controls | LATER; real M5 dependency |
 | M7 | Reproducible extracted consumers, gallery, language/API docs and release readiness | Continuous evidence; publication remains separate |
 
@@ -703,3 +703,34 @@ representative is not a universal regularity proof or serialized native topology
 the requested workspace, while [#514 CAD](https://github.com/barocss/barocss/issues/514)
 is claimed for isolated executable validity/shared-edge research. No duplicate wakeups,
 new product scope or publication authority; both next tasks preserve existing contracts.
+
+### Executable restricted validity research completed; original adjacency next
+
+[#514 result](https://github.com/barocss/barocss/issues/514#issuecomment-6007703829)
+completed research only: six reproducible commands exit0, unchanged clean native917f4bf6,
+166 audit-stage artifact hashes verified. Nine exact supported rectangles passed their
+coefficient/axis derivation, native D1/boundary and actual IGES/reader comparisons; nine
+valid-native examples stayed unsupported and one input invalid. Independent reader max
+position2.842170943040401e-14mm and area scaled error1.5616323862859346e-16 stayed
+within existing selected limits. No product API or global certificate was implemented.
+
+Both installed checkers accepted all18 transferred faces, including known folded and
+collapsed geometry. The collapsed face had zero area/three edges/two vertices. This
+actual failed assumption prevents using reader IsValid as general native certification.
+Default fuzzy1e-7mm was recorded, not adjusted or used for native coincidence. Existing
+face bundles remain not-certified/solid:false. Wrong graph geometry fails independently.
+
+The exact two-face experiment found opposite common traversal,2faces/7edges/6vertices.
+[#515](https://github.com/barocss/barocss/issues/515) is the next assigned ready CAD
+implementation: two unchanged per-face bundles plus a separate owned version0 descriptor
+with16 explicit global IDs and qualified wrapper/local refs. Fixed left u-max/right u-min
+full common edge, same signed axes and exact integer rectangle conditions reject fuzzy
+coincidence/overlap/unsupported geometry. Local IDs may repeat safely across namespaces;
+no concatenated names or local curve/loop mutation. The new report names only the exact
+geometry family and open incidence; shells/solids/STEP remain later.
+
+Per-face five-object Models retain the16-object contract without flattening future box
+geometry. CAD owns native implementation/precheck/route proposal; GPU #513 stays active
+in preview files and alone integrates exact new ESM routes with final native+host gates.
+Three further candidates: native boundary/D1 consumer inspection, bounded closed-shell
+validity after actual adjacency, and original bounded STEP after validated solid topology.
