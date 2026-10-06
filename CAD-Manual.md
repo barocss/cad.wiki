@@ -41,3 +41,7 @@ Every feature page uses Availability → Purpose/procedure → Example/expected 
 On each native handoff, Planner updates the bounded API/manual example and evidence. On exact integration completion, Planner updates availability/current-host steps and remaining limits. A changed schema/API/failure rule requires a matching manual change. Examples must be checked against the stated committed package; browser claims cite actual browser/readback gates. Keep English Wiki content, source syntax in code fences/inline code, original units/IDs/version boundaries and private/release status. Do not document planned syntax as accepted.
 
 Related direction: [Native model specification](CAD-Native-Model-Spec) · [Feature backlog](CAD-Feature-Backlog) · [Compiler architecture](GPU-Compiler-Pipeline) · [Goal #503](https://github.com/barocss/barocss/issues/503).
+
+## Current owner prototype-first gate
+
+Implement -> affected build -> short real run -> next feature. Older full-gate requirements in historical records are superseded for current GPU/CAD prototype development. New entries must say prototype build/run checkpoint or fully validated according to actual evidence. Unit/full/reader/packed/all-browser campaigns are deferred; existing evidence is preserved. Function manuals follow actual implemented usage without blocking development on another proof campaign.

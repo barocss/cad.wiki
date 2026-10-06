@@ -1,5 +1,20 @@
 # Commercial-class parametric and NURBS CAD product
 
+# EFFECTIVE OWNER DIRECTION — IMPLEMENT THE PROTOTYPE FIRST
+
+2026-10-06 direct owner instruction supersedes every contrary test gate in historical Issue bodies, policy headers and earlier narrowed addenda. GPU and CAD must persist with implementation. Build the affected code, perform one short real API/demo/browser run, record the exact committed/merged SHA and actual result, then continue implementation. Fix concrete build/runtime failures.
+
+Do not block these prototype children on unit suites, independent CAD readers, packed/archive replay/parity, pnpm check, package-wide guards or whole-gallery/workspace regression. Do not invoke verify-local.py when it injects those deferred campaigns. Existing completed full evidence is preserved, not relabelled. Functional behavior/ownership/bounds remain implementation requirements; exhaustive validation is recorded for later, not claimed as passed now.
+
+GPU alone reconciles and locally integrates each child once. A successful affected build and actual smoke is the current implementation/integration completion gate. State the result as a prototype build/run checkpoint, with broader validation deferred; never describe it as fully validated or commercial parity. Record any untested compatibility/numerical/resource/file cases in the deferred ledger under goal503. Packages remain private/local; approved Release0.12.2 and its unrelated release gates remain unchanged.
+
+Priority: finish queued native integrations promptly, show practical Box creation/size editing/native intent Save/Open in workspace546, then shaded original CAD edges560. CAD finishes its existing functional claim and immediately takes the next executable agreed feature. Final target remains a commercial-grade engine/application with general geometry/topology/features/constraints/documents/assemblies/exchange/robustness/performance; small prototype families are intermediate steps.
+
+No repeat owner confirmation, standing Review, new Work/model/schedule/dependency/download/live-model run or product push/release/deployment is authorized by this change. This addendum is the current policy, not a request to remove functional input validation or hide real failures.
+
+---
+
+
 ## Owner-selected final target
 
 2026-10-06: the owner explicitly set a commercial-class CAD tool as the final objective and selected BOTH directions: parametric mechanical part design first, then NURBS curve/surface design. This vision and [live goal #503](https://github.com/barocss/barocss/issues/503) supersede older foundation-only goal wording. Earlier original-engine results remain valid evidence in [CSS GPU/CAD engine history](CSS-GPU-and-CAD-Engines).

@@ -4,7 +4,7 @@
 
 ## Availability
 
-Owner-requested feature [#560](https://github.com/barocss/barocss/issues/560) is planned. Current mesh rendering displays shaded triangles; this page does not claim a completed edge API or toggle. Exact packet/compiler/renderer binding, visibility and resource compatibility must be frozen before ready. Existing serial native integrations and CAD #559 continue.
+The executable prototype contract is frozen in [#560](https://github.com/barocss/barocss/issues/560). Implementation follows [#546 working Box tool](https://github.com/barocss/barocss/issues/546) at `/workspace.html#box`. This is not yet an available edge API/toggle. The owner's current gate is affected build plus a short real browser run; comprehensive validation is deferred.
 
 ## Intended display
 
@@ -27,3 +27,7 @@ A flat patch shows four outer borders and no diagonal at multiple tessellation d
 ## Architecture and next step
 
 GPU remains independent of CAD. The host calls existing `extractSurfaceBoundary`, curve evaluation and box-shell topology; GPU receives bounded sampled line data with explicit binding. No new source grammar, exporter or saved-project schema is implied. The frozen executable API and example will be added here after the actual contract/gates, not guessed from the proposal.
+
+## Frozen renderer interface (not yet implemented)
+
+`MeshEdgeOverlay` version0 binds a complete original PreviewPacket and contains unique-ID sampled XYZ paths and opaque RGB color. Existing mountMesh/MeshRenderer accept an optional overlay; update accepts overlay/null, setEdgeOverlay toggles it and the owned getter returns current data. Old compiler IR/source/options/packet shapes are retained. A changed mesh requires a fresh exact binding; camera updates may keep edges for the same packet. The shared candidate depth framebuffer draws mesh plus one-pixel unlit line strips, then presents atomically. See the Issue for exact field/count/validation rules. The first visible run targets twelve actual global Box edges; wider Surface boundaries follow implementation.

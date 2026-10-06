@@ -61,3 +61,7 @@ Compiler, tessellation, invalid display/camera, context or GPU transaction failu
 ## Planned shaded edge view
 
 The owner requested [original CAD edges beside shaded faces](GPU-Manual-CAD-Edges), tracked by [#560](https://github.com/barocss/barocss/issues/560). It is not yet implemented; triangle diagonals must not be presented as CAD edges. The planned toggle is view-only and preserves native/export state.
+
+## Active Box prototype and current evidence level
+
+[#546](https://github.com/barocss/barocss/issues/546) implements an independent Box tool/body canvas at `/workspace.html#box` using existing native feature-document0. Create, size edit, native intent Save/Open/re-edit and visible whole-body geometry are the first prototype target. Legacy source0/1 surface tools/project1 stay separate. Native mathematical capability and fully tested application workflow are different levels: current new prototype integrations require build plus actual run, with broad numerical/file/history/resource regressions deferred by owner. No completed Box UI is claimed until its real smoke runs.
