@@ -1,5 +1,11 @@
 # NURBS curves, surfaces and geometry queries
 
+## Planned original revolve surface610
+
+[610](https://github.com/barocss/barocss/issues/610) is assigned to CAD under534/537 and acknowledged active. Frozen input: original positive-radius XZ meridian Curve degree1..3/2..16 poles, full revolution about global Z using actual554 circle coefficients. Adopt the actual compiled source0 tensor-product Surface with inherited meridian domain/weights. Cylinder, frustum and rational curved meridians require actual point/D1 comparisons and real native source-file write/read/recompile in ONE demo. The function is not yet available. No arbitrary axis, apex, caps, trim, shell/solid, feature-document or interactive authoring claim. Broad validation deferred.
+
+
+
 [Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability

@@ -1,5 +1,47 @@
 # Editable native rectangle extrusion documents
 
+## Original driven circle and quarter profile lifecycle609 — native implemented
+
+Use `editDrivenSketchCircleFeatureGraphProfiles` with an accepted driven graph1. Required `profileOperations` accepts1..16 complete-profile upserts or starting-profile removals. Optional `parameterOperations`1..16 and `featureOperations`1..8 stage explicit reference repairs in the same candidate.
+
+```js
+// graph is an accepted original driven graph with a free profile slot.
+import { editDrivenSketchCircleFeatureGraphProfiles,
+  serializeDrivenSketchCircleFeatureGraph }
+  from './packages/barocss-cad/dist/index.js';
+const next = editDrivenSketchCircleFeatureGraphProfiles(graph, {
+  profileOperations: [{kind:'upsert', profile:{
+    id:'circle_C', kind:'circle', centerId:'C_center', centerMM:[40,2],
+    radius:{id:'C_radius', definition:{kind:'literal',valueMM:2.25}},
+    seamId:'C_seam'
+  }}]
+});
+const authoredText = serializeDrivenSketchCircleFeatureGraph(next.document);
+```
+
+Existing kind/IDs/centre dimension/seam or quarter quadrant/endpoints/slot stay fixed; update centre or radius definition only. Fresh complete IDs append in operation order. Circle radius has one literal-or-length-reference authority. Quarter arcs have literal radius only and quadrant0..3. Removing a referenced circle requires explicitly repairing or removing every dependent feature in the same operation batch. Unused profiles and suppressed features still validate. No automatic cascade, retarget or type conversion. Generated native and authored identities remain reserved after removal.
+
+Limits: working16 profiles/16 parameters/8 features, final0..8 profiles/1..8 parameters/1..4 features; final feature references must name actual circles. Full replacement admits the complete final candidate once. Canonical graph1 Save/Open retains only authored definitions/refs/order/IDs/booleans/-0. Old graph0/arc0 remain strict. Native-valid distant tiny geometry does not require Float32 display.
+
+Actual `driven-circle-profile-lifecycle-demo.mjs` passed on clean `5c820a3e2af2a0912155b3418ee7a46d65a1e3ad`: freshC+length+feature, all-A-use repair/removal, shared radius rebuild, numeric C upsert, all literal quarters, unused-quarter removal, eight-for-eight profile replacement with forward parameters/four feature rebindings, all-suppressed bindings, real file write/read/parse and native coefficient/domain/UV/source identity.13 cases/26 limited refusals, getter0; one separate596k8 packet194 vertices/128 triangles/3 paths. Deleted source ID reused as a generated face is refused and previous whole output remains reusable. Evidence `/Users/user/.barocss-ai/v3/evidence-609-cad`; affected build and ONE actual demo exit0; no correction was needed.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/driven-circle-profile-lifecycle-demo.mjs /tmp/barocss-driven-profile-lifecycle
+```
+
+GPU integration remains queued after608/current607; no interactive drawing, snapping, native solid certification or general constraint claim. `wholeGraphCertified:false`, `topologyCertified:false`, `solid:false`; broader validation deferred.
+
+## Native profile lifecycle609 and next revolve child610 — 2026-10-07 KST
+
+[609 native handoff](https://github.com/barocss/barocss/issues/609#issuecomment-6028849847) is clean `5c820a3e2af2a0912155b3418ee7a46d65a1e3ad` from immutable608 `48a23e99963b73c2edff8f07d2830b85ca5680df`. Four CAD/cad-nurbs paths; exact affected CAD build and ONE actual native profile/file demo exit0,13 cases/26 bounded refusals. Circle and literal quarter profile Add/Update/Remove, explicit atomic parameter/feature repairs, eight-for-eight replacement and original curve/UV/generated identity/source/file lineage passed. GPU received609 once after queued608/current607. Native integration and Issue closure are pending; interactive548 drawing remains planned. No solid or commercial certificate; broader validation deferred.
+
+[610 original curve-driven Z-axis revolve surface](https://github.com/barocss/barocss/issues/610) is assigned/dispatched once to existing CAD from immutable609. Parent534 PART-03/537 SURF-04: original degree1..3 XZ meridian with positive radial poles, actual554 rational angular basis and native tensor-product Surface compiled through original literal source0. Only full revolution about global Z, no axis/apex/caps/trim/shell/solid. One affected build and real native/source-file demo will cover cylinder, frustum and curved rational meridians with actual points/D1/source identities. This is a planned implementation, not a completed function or parametric solid revolve feature.
+
+607 height-parameter workspace remains active;605 is the latest visible completed prototype. Next useful work: original radius-driving workspace consumer; visible XY sketch547; interactive circle/quarter authoring548. Commercial constraints, feature/part graphs, general B-Rep/intersections/trims/Boolean/detail, NURBS/freeform, robust exchange and assemblies remain tracked. Earlier entries preserve chronology and full historical evidence. Local/private and approved Release0.12.2 boundaries remain unchanged.
+
+
+
 ## Original driven graph lifecycle608 — native implemented
 
 [608 handoff](https://github.com/barocss/barocss/issues/608#issuecomment-6028765019): clean native `48a23e99963b73c2edff8f07d2830b85ca5680df` from immutable606 `35b62852e9a8b203808d8730c7ed516a719cb1f9`; six CAD/cad-nurbs paths. `editDrivenSketchCircleFeatureGraphParameters` accepts required parameter upsert/remove 1..16, optional original feature operations 1..8 and driven circle edits 1..8. Add new radius/height lengths, explicitly repair all offset/radius/height references and remove old lengths in one candidate. A literal radius switch preserves its dimension ID. Existing types/IDs/shell/order stay stable; fresh items append. Full eight-parameter/four-feature replacement is admitted after all staging; every unused definition/profile and suppressed candidate remains validated. Actual original resolver and587/601/599/595 geometry/UV/identity projection remain authoritative. Canonical real Save/Open stores authored graph1 definitions/refs/order/IDs/-0 only; old formats remain strict. No profile lifecycle in608.
