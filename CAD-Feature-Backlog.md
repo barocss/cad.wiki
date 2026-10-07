@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 integrated native644 → coherent Surface646; convex trim645 active
+
+- Original native644 adopted once: task `c3351340d1b5140aa9fe038aaae8e8819ca5a030`, merge `5918bcdd785f03234929ee9a3b1edbdd3bc69b31` from accepted642. Four native/example paths, immutable parents preserved; task/merged affected build/original source demo/short source-host six exits0. Closed/done, no editor or full-validation claim.
+- [645](https://github.com/barocss/barocss/issues/645) CAD claimed once from native644; preserved earlier API/ID/weighted-triangle preparation now drives actual own convex native Line-loop clipping implementation. No final645 build/run yet.
+- [646](https://github.com/barocss/barocss/issues/646) ready/assigned GPU, dispatched once from merged644. Same coherent Part scene native source0 NURBS Surface objects/pole XYZ-weight edits, real native619/tessellation/parameter boundaries, accepted643 transforms/642 parts and strict scenev1 Save/Open/history/admission. New coherent scene adapter, completed old626/paused629 preserved. No646 implementation/run claim; one affected UI build/short real source browser/native/file flow only.
+
+Five useful follow-ups: coherent Surface646; own convex trim645; native feature/constraint adapters; general trims/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Working plate/transform editor tabs/first failures/inherited work/Release remain. Broader validation and OS Downloads deferred. Earlier644 integration-pending and temporary GitHub failures are historical, preserved and superseded.
+
 ## 2026-10-07 convex native trim-loop645 assigned; GitHub records recovered
 
 GitHub writes recovered after the preserved server failures. [642](https://github.com/barocss/barocss/issues/642) exact saved completion was posted once and marked done/closed; implementation and already-notified local prototype were not repeated. The pending actual641/644/642 function manuals were published docs-only as `4312fad027abf602f9f16a066be03ff841d848c8`.
