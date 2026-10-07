@@ -2,7 +2,7 @@
 
 ## Current visible circle editor600
 
-[600 original circle extrusion editor](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated at8e9cf6f7. Open root **Circle prism · Create / Edit** or `/workspace.html#circle-prism`: centre/radius/height Apply, Discard/New, original three edges, display sampling2..15, Fit/orbit and real native accepted-only Save/Open. Actual file/native/display-failure smoke passed on committed/merged heads; deeper validation deferred. Faceted wall/noncertified solid limits remain.[601 shared-height graph](CAD-Manual-Feature-Documents#original-circle-feature-graph601--native-implemented) is native implemented;602 corresponding multiple-feature editor is ready/dispatched and603 native feature lifecycle is active.
+[600 original circle extrusion editor](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated at8e9cf6f7. Open root **Circle prism · Create / Edit** or `/workspace.html#circle-prism`: centre/radius/height Apply, Discard/New, original three edges, display sampling2..15, Fit/orbit and real native accepted-only Save/Open. Actual file/native/display-failure smoke passed on committed/merged heads; deeper validation deferred. Faceted wall/noncertified solid limits remain.[601 shared-height graph](CAD-Manual-Feature-Documents#original-circle-feature-graph601--native-implemented) is prototype-integrated at eff0da29 ([receipt](https://github.com/barocss/barocss/issues/601#issuecomment-6027969844));602 corresponding multiple-feature editor is ready/dispatched and603 native feature lifecycle is active.
 
 ## Latest visible circle-face prototype594
 
