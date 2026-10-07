@@ -1,5 +1,29 @@
 # Editable native rectangle extrusion documents
 
+## Original circle shared-height workspace602 — prototype integrated
+
+[602 completion](https://github.com/barocss/barocss/issues/602#issuecomment-6028170651): task `fb2eb1759d6765b7794c3c5a2d63891dae50c669` -> local develop `a727399b1978071ae59f94c2ebcd2b37c9122a45`, after actual601 integration. Affected CAD/GPU builds and ONE real editor/file/source-packet/upload/pixel smoke passed pre16.3s/post17.1s exit0. Fresh supported IAB16 shows final editor; existing owner drafts remain. Planner inspected the actual merged seed PNG and exact buffer/material/seam/file records; errors[]/GL0, SwiftShader. Original circle source587 -> actual601/599 graph projection ->595 shell -> each596 packet -> shared GPU display remains explicit.
+
+### Use the editor
+
+1. Open root **Circle features · Shared height / Edit**, or [circle feature workspace](http://127.0.0.1:51208/workspace.html#circle-features).
+2. Select an original feature. Edit its source circle centre/radius and suppression. Existing feature/shell/profile/height IDs remain fixed in602.
+3. Expand **Shared length parameters**. Change an existing literal value, or choose an existing reference plus fractional offset. Displayed applied values and dependency order come from actual601. Seed base6 and raised=base+.5 produce6/6.5; changing base to8 and Apply produces8/8.5. Literal definitions hide the irrelevant reference control.
+4. Apply validates the whole original graph and every active native packet/renderer before adopting it. Invalid references/cycles/nonpositive feature height or native-valid Float32 display failure retain the complete previous graph/frame. Discard restores accepted fields.
+5. Change quality2..15/orbit/edges without changing authored data or pending fields. Same quality is a no-op. Apply/Open retain camera; Fit uses combined bounds. Original bottom/top/seam edges remain, with opposite seam UV uses bound to ONE path; no cap spokes or wall diagonals.
+6. Save downloads only accepted canonical native graph0 text. Read/re-upload/Open a real file to restore original definitions/order/IDs and native outputs. Pending edits, packets, resolved caches, operations, view quality/camera and history are absent. Dirty New/Open/navigation has a guard.
+7. Suppress both features and Apply for a valid empty canvas/status. This actual authored graph can Save/Open and later restore original native geometry. No fake empty mesh. New circle graph uses the seed and explicit dirty guard.
+
+Initial two bodies each use194 vertices/128 triangles/three original paths; combined display388/256/6 paths. Shared original mm mapping/camera, explicit vertex/scalar-index offsets, face ranges, original source/projection/edge bindings and full candidate lifetime remain. The combined GPU packet is not a new native Model or Boolean union. Actual run checks accepted buffer coordinates/normals/indices/provenance, material on both caps/gap background, seam on/off, shared-height and atomic centre/radius edits, real main/empty files, decimal native input, invalid retention and one Circle prism navigation. Native-valid distant tiny graph saves/opens natively but GUI refuses undisplayable geometry; no recenter or healing. The first smoke source-header whitespace assumption and later visible hidden-label CSS issue were corrected with retained first/before-label evidence; final heads above passed.
+
+```sh
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/gpu build:library
+node examples/cad-preview/circle-feature-graph-workspace-smoke.mjs
+```
+
+602 has no feature/profile/parameter lifecycle UI. [605 feature Add/Rebind/Delete](https://github.com/barocss/barocss/issues/605) is now ready/dispatched using native603 after its serial integration; [604 native parameter lifecycle](https://github.com/barocss/barocss/issues/604) is active and independent. Up to4 separate native features,12 original paths, <=64 points/path. Per-feature volume is a reference, boundary areas/facets approximate. Original C0 ruled-wall midpoint-D1 faceting/refusal, wholeGraphCertified:false/topologyCertified:false/solid:false remain. Broader unit/readers/packed/archive/package/full/workspace/gallery/numerical/performance/resource validation deferred, not passed; no commercial/physical-GPU claim.
+
 ## Original circle feature lifecycle603 — native implemented
 
 Native `c42e4a73c29fdf8abdac057a896515898eabc15a` from immutable601 `fa508153429ab96832ad3b622d744a2bb3eb7458` is clean; four CAD/cad-nurbs paths, exact affected build and ONE actual lifecycle/native/file/separate-packet demo exit0. [Native handoff](https://github.com/barocss/barocss/issues/603#issuecomment-6028045455). Host integration is queued once to GPU after current602; this native result does not add feature creation UI.

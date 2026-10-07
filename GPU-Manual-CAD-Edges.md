@@ -1,5 +1,9 @@
 # CAD edges with shaded GPU geometry
 
+## Multiple original circle features602
+
+[602 integrated workspace](CAD-Manual-Feature-Documents#original-circle-shared-height-workspace602--prototype-integrated) uses each actual596 bottom/top/seam path and per-feature native provenance under one original mm camera. Two initial features have six paths; up to four features have12 paths, quality2..15 <=64 points/path. Opposite same-wall seam UV uses share ONE path per feature; no triangulation diagonals or invented topology. Actual accepted edge upload and seam on/off pixels passed at a727399b with GL0/errors[]. All-suppressed uses a valid empty display and restores geometry from actual authored native graph. No native union/solid certification; broader validation deferred.
+
 ## Editable original circle extrusion600
 
 [600 actual editor](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) now keeps original THREE-edge provenance while centre/radius/height edits, native accepted-only real Save/Open, quality/orbit and failed candidate retention use actual599/595/596 output. ONE seam path retains two opposite UVuses on the SAME wall. Defaultk8 paths33,33,2; quality2..15 respects64points/path. Exact source/packet/compiler/accepted upload/pixel/file flow passed task/merge20.2s/14.1s exit0 at8e9cf6f7. No spokes or wall diagonals become native CAD edges; original mm mapping/camera are retained. Faceted midpoint-D1 and native-valid Float32 display refusal remain visible limits; broader validation deferred.
