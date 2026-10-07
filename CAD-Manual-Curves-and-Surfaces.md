@@ -1,5 +1,9 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 next own convex trim-loop645 — planned
+
+[645](https://github.com/barocss/barocss/issues/645) is now assigned CAD and dispatched once from native644 `47bcc66cb5e5e90e44521245b5ebef3fe17a4239`, after GitHub write recovery. It will clip actual positive rational degree1/2 Curve against closed strict-convex3–8native finite Line edges on a genuine affine Plane, retaining original Curve/Line domains, authored orientation, corner/overlap lineage and true native XYZ/dimensionless UV restrictions. Native644/641 actual APIs are dependencies; the private645 contract records admission, capacity and honest refusal limits. **Planned: no645 build/run/API availability or topology/Boolean certification yet.** ONE final affected build/source flow only; broader validation deferred. GPU alone serially integrates original644 after the accepted642 editor. Earlier next-child creation failures/preparation-only entries are historical, preserved and superseded.
+
 ## 2026-10-07 finite Curve/Line644 native checkpoint; Plane clipping641 locally integrated
 
 ### Native644 usage
