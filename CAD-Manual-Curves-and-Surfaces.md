@@ -1,5 +1,19 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 original645 →648 →649 adopted locally — prototype integrated
+
+| Issue / function | Immutable native | Integrated task | Local merge |
+| --- | --- | --- | --- |
+| [645](https://github.com/barocss/barocss/issues/645) / Convex native Line-loop Curve clipping | `03a3b32d975efa5bc238c572396735af22d47375` | `febcd2ca58dc818de0c4752edae58a4c55e26144` | `881c0649eee01a0a61206cbb239dee43e9915ea5` |
+| [648](https://github.com/barocss/barocss/issues/648) / Convex affine Plane trim face and UV classification | `b673877d6b8cd8fa6e119df14c110d7db8fc0c16` | `f900ee7fe6f42cdc4b70af6ae490fc1364d4efa5` | `d472eefe1a9500c662a934b4fffa659182889443` |
+| [649](https://github.com/barocss/barocss/issues/649) / Nonparallel convex Plane face intersection with dual UV | `4c156aba60dc68682e3b302fc19277eed4c90d90` | `b0fa8a84cdd185c34df9d63f1777a7eb4b2463ab` | `db1591a57f1707e45c5e7f4f3951db4946cccd1e` |
+
+Status: **prototype-integrated**, local/private. GPU serially reconciled each original child once. The expected merge parents and four/six/four owned paths were checked. All 18 recorded task/merge commands exited 0: affected CAD library build, each original `examples/cad-nurbs/own-convex-loop-clip-demo.mjs`, `own-convex-planar-face-demo.mjs` or `own-convex-planar-face-intersection-demo.mjs --source` with actual native files, and a short real `cad.js` source-host consumer. The necessary shared648 admission extraction was consumed in this new sequence; no historical parent campaign was rerun. Exact checkpoint: `/Users/user/.barocss-ai/v3/private-native-645-649-checkpoint.json`; individual `private-N-result.json` and `prototype-N-pre/post` receipts remain complete. Final accepted integration head: `db1591a57f1707e45c5e7f4f3951db4946cccd1e`.
+
+Use the existing function examples and limits below: `clipCurveWithConvexLineLoop`, `buildConvexPlanarFace` / `classifyConvexPlanarFaceUV`, and `intersectConvexPlanarFaces` with their rebuild validators. Original coefficients, source order, native parameter domains, dimensionless UV ownership and endpoint contributors remain authoritative. Each source-host run produced a real contained clipped piece, a real trim face, or a real segment respectively. This adoption adds no visible editor workflow or certified solid. The working647 pole editor and existing user scenes/drafts remain preserved.
+
+The first645 malformed negative-example alias and corrected final evidence remain preserved. No new failure was reported in this integration sequence. **Broader validation is deferred**: units, independent readers, packed/archive parity, full repository/package/workspace/gallery campaigns, general precision/performance and commercial certification. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. Original native parents, inherited render manifest/kiosk recordings and approved Release0.12.2 remain unchanged. CAD650 is independently active; its reported first source run is interim evidence, not a final native checkpoint. Earlier integration-pending statuses below are superseded only for645/648/649.
+
 ## 2026-10-08 own nonparallel convex Plane face intersection649 — native implemented
 
 [649](https://github.com/barocss/barocss/issues/649) clean native `4c156aba60dc68682e3b302fc19277eed4c90d90`, immutable648 parent `b673877d6b8cd8fa6e119df14c110d7db8fc0c16`. Exact clean head/ancestor/four CAD-example paths/four frozen receipt hashes/final affected library build and ONE actual source/native-file flow exit0 checked ONCE. [Completion](https://github.com/barocss/barocss/issues/649#issuecomment-6049048602), `/Users/user/.barocss-ai/v3/evidence-649-cad/`. GPU handoff queued ONCE after645→648 at safe owner647 boundary. **Native-implemented only: no649 integrated task/merge/UI/pixel/fully-validated claim.**

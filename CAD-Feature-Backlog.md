@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 queued native645/648/649 integration complete; CAD650 active
+
+The original three queued children are now **prototype-integrated** locally, closed/done per GPU completion receipts. Exact native/task/merge triples and affected build/source/file/source-host evidence are recorded in the function manual. Final integration `db1591a57f1707e45c5e7f4f3951db4946cccd1e`; all18 recorded commands exited0. Each four/six/four child delta and expected merge parents reconciled once; immutable native parents retained. No647 editor replay or broad validation was run. Existing52018 pole editor, user52010/52014 state, paused629, render/kiosk and Release remain preserved.
+
+CAD650 remains active from native649: genuine convex affine Plane outer boundary and1–2 inner-hole loops, original UV material classification. The first source run reports four cases,96D1 bindings,29UV queries and12 refusals, with both native contributors at a hole corner. Final native SHA/build/source/file receipts remain pending. No new dispatch or final650 pass is claimed.
+
+Five useful follow-ups: CAD650 final native holes/classifier and one serial adoption; hole-aware original face intersection/multiple material intervals; coherent-editor use of executable native features and constraints; general own trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Broader validation/commercial quality remain deferred. Earlier integration-pending645/648/649 entries below are historical and superseded only by the actual checkpoint above.
+
 ## 2026-10-08 owner647 visible prototype complete; native sequence resumes
 
 [647](https://github.com/barocss/barocss/issues/647) exact task `f344a52ffd8a295348097003a951a10e77dbd0e3` / merge `cf3f418217178218ecbe3295aeb30f276d7f00a5`, expected646+task parents/eight private paths/inherited render+kiosk/task+merged UIbuild/sourceflow0 reconciled ONCE. Original Surface boundaries/control markers/local XYZ drag on rotated/nonuniform instance, native619 fidelity/UV/normals/buffers/pixels/history/refusal and actual Save Blob/IAB Open passed. [Usable same editor](http://127.0.0.1:52018/workspace.html), final capture inspected. Controlled Escape passed; physical-held Escape/OS Downloads/broader validation deferred. Human52010/52014 state preserved. Native645→648→649 integration resumed existingGPU ONCE at this accepted boundary; no parent/full647 replay. CAD650 independently active/dispatched. Earlier final647 proof-pending entries below are superseded; native/commercial/Boolean certification gaps remain open.
