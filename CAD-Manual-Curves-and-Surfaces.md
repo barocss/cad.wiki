@@ -1,5 +1,21 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 native source-host checkpoint:628 ->630 ->631 integrated once
+
+All three native Issues are CLOSED / **prototype-integrated** on local develop `6e21c6ab711bb7d89899352924b2fa72c0d41638`. Each original four-path CAD child was reconciled once; original immutable native branch/parent heads and full evidence remain preserved. Planner checked exact task/merge receipts, actual affected build/existing --source demo/source-host command exits0, child path deltas, src graphs and closed Issue status without running another test campaign.
+
+| API / completion | Task | Local merge | Actual task/post seconds | CAD src inputs |
+| --- | --- | --- | --- | --- |
+| [628 Surface selected Bezier-axis degree](https://github.com/barocss/barocss/issues/628#issuecomment-6031646390) |825de72112c75df45a05616ac2f4b34f934aa561|009731680b9e8bd13d2df386f4f482ab601d6db6|3.124401916 /3.398591833|66|
+| [630 independent-weight rational ruled](https://github.com/barocss/barocss/issues/630#issuecomment-6031647300) |067feb32c3f5aac151752fbb5d1861ff6fd6d7f2|b5e49c580b1bdf48c4bcf84b8d4d2b8f7f4775cb|3.096828583 /3.240336208|67|
+| [631 explicit Bezier degree matching](https://github.com/barocss/barocss/issues/631#issuecomment-6031648238) |142372bd0e2b61b14b4fa8ac72aa37f1241df37e|6e21c6ab711bb7d89899352924b2fa72c0d41638|3.278989625 /3.197558959|68|
+
+Each exact task and merged head passed its affected CAD library build, original short API/file/5x5 native packet flow and ONE real `/cad.js` source-host adoption of the new API/source0 Model. No dist input/registration inventory gate, parent replay, native correction/runtime failure or unchanged editor rebuild. Per-function usage and limits below remain unchanged. New interactive controls/pixels remain **pending**; these receipts do not prove commercial B-Rep/solids/persistent topology or general multi-span matching.
+
+Existing owner tabs/drafts and live626 checkout remain unchanged; final develop does not automatically replace that live source host. Commercial Part/Sketch/Assembly/Drawing/Recovery design, preserved629 product edits, original editor/native failures, render manifest/kiosk data and approved Release0.12.2 remain. No UI/dependency/general-kernel implementation or browser URL retry. Broader validation is **deferred**, not passed.
+
+634 continues bounded identity/kernel design preparation. Its local OCP file/version metadata and missing examined OpenCascade.js package are feasibility inputs; no import/Boolean/meshing runtime pass is claimed. Supporting632633 remain prepared design candidates, not dispatched or a replacement for the commercial document architecture. Earlier pending/queued text is historical chronology, superseded by the exact integrated receipts above.
+
 ## 2026-10-07 owner design refinement: complete commercial CAD, native identity/kernel preparation634
 
 The owner explicitly asks to redesign the editor completely as a commercial CAD program. The latest local GPU design has five target views: Part/feature, Sketch, Assembly, Drawing and Recovery. Primary architecture is authored native language/typed IR, feature/constraint/dependency engine, an explicit precise B-Rep kernel boundary, native topology/provenance, GPU display, revision-pinned instances/mates and drawings, durable native files/recovery and declared exchange subsets. These are **design targets**, not implemented solids/solvers/mates/drawings or commercial readiness. Earlier Box/Circle scene envelope/limits are preserved integration evidence, not the commercial document architecture. Shadcn remains permitted for the full UI; no dependencies or product code were installed during design.
