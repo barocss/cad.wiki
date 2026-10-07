@@ -1,5 +1,13 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-07 camera Fit correction after633 visible checkpoint
+
+Current editor task is `e2c6b444411c28d0bb138d8c564c978586cce567`; current local integration HEAD is `6346e847ac7192c5aed98912b391776739ea6eec`. A concrete tall-viewport Fit gap seen in the final screenshot was fixed in only `cad-viewport.tsx` and `editor-controller.ts`. Task and merged affected UI builds exited0; focused real source Fit checks on both heads used two actual bodies at normal and tall canvas sizes. All actual projected vertices were inside the frustum (maximum observed |x|0.6741, |y|0.6128; positive w; GL0). Four receipts live in `/Users/user/.barocss-ai/v3/evidence-633-gpu/fit-task/` and `fit-merged/`; final desktop capture was replaced with the corrected view.
+
+The original full editor/native/file/buffer/refusal/compact flows remain successful at original task `ecbc50b33d5a64221e81d08d8587064d6948b594` and merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`. They were preserved, **not rerun or relabeled** at the camera-only correction heads. Changed camera behavior has its own focused evidence. No whole-suite/gallery/workspace replay, native queue integration or Release change. The original desktop/compact checkpoint below is chronological; current prototype-integrated HEAD is6346e847. Broader validation deferred.
+
+
+
 ## 2026-10-07 coherent Part editor633 — prototype integrated
 
 [633](https://github.com/barocss/barocss/issues/633) is **prototype-integrated**, task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`, premerge viewport632 base `3bbb97342720b59f7af0b30fb0866317b2e0c22d`. Exact integration HEAD and32 APP/shared delta paths checked; inherited render manifest hash `33ca72423aa6a57f79761a4973788c7b299b5351fc8e9aa46a6b97230ef7692a3` and kiosk recordings remain preserved. Both final task/merged affected builds and actual editor source flows exited0. Receipts `/Users/user/.barocss-ai/v3/evidence-633-gpu/integration-result.json`, `flow-final/result.json`, `flow-merged/result.json`. Actual merged mixed/compact/display-refusal states have one canvas, GL0/errors[]. Final desktop and compact captures were inspected once. Broader validation is **deferred**, not fully-validated or commercial CAD completion.

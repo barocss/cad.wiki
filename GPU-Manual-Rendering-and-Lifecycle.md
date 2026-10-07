@@ -1,5 +1,13 @@
 # Renderer creation, updates, readback and cleanup
 
+## 2026-10-07 camera Fit correction after633 visible checkpoint
+
+Current editor task is `e2c6b444411c28d0bb138d8c564c978586cce567`; current local integration HEAD is `6346e847ac7192c5aed98912b391776739ea6eec`. A concrete tall-viewport Fit gap seen in the final screenshot was fixed in only `cad-viewport.tsx` and `editor-controller.ts`. Task and merged affected UI builds exited0; focused real source Fit checks on both heads used two actual bodies at normal and tall canvas sizes. All actual projected vertices were inside the frustum (maximum observed |x|0.6741, |y|0.6128; positive w; GL0). Four receipts live in `/Users/user/.barocss-ai/v3/evidence-633-gpu/fit-task/` and `fit-merged/`; final desktop capture was replaced with the corrected view.
+
+The original full editor/native/file/buffer/refusal/compact flows remain successful at original task `ecbc50b33d5a64221e81d08d8587064d6948b594` and merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`. They were preserved, **not rerun or relabeled** at the camera-only correction heads. Changed camera behavior has its own focused evidence. No whole-suite/gallery/workspace replay, native queue integration or Release change. The original desktop/compact checkpoint below is chronological; current prototype-integrated HEAD is6346e847. Broader validation deferred.
+
+
+
 ## 2026-10-07 empty/mesh viewport632 and coherent source editor633 checkpoint
 
 [632](https://github.com/barocss/barocss/issues/632) task `1b3de8ec63f97c634694ff51ddf8fde42110a5a5` is merged once as `3bbb97342720b59f7af0b30fb0866317b2e0c22d`, exact parents6e21 and native task verified. GPU reports its merged actual source empty/Box/refusal/resource run exit0, GL0/errors[]. It supplies the framework-independent true empty/mesh viewport used by [633](https://github.com/barocss/barocss/issues/633), task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`.

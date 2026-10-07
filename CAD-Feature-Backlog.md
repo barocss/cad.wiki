@@ -1,5 +1,10 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current editor633 camera correction
+
+Current task `e2c6b444411c28d0bb138d8c564c978586cce567`, local merge `6346e847ac7192c5aed98912b391776739ea6eec`. Final tall-view Fit defect fixed in two private editor camera/aspect files; affected task/merge UI builds0 and focused actual normal/tall two-body projected-vertex Fit witnesses passed (inside frustum/positivew/GL0). Earlier full functional flows remain preserved at original ecbc50b3/2496cfbb; no claim they were rerun at this camera correction head. Native queue636..639/635 and CAD640 active status unchanged; broader validation deferred. Original visible checkpoint already notified once.
+
+
 ## 2026-10-07 visible own Part editor633 prototype checkpoint
 
 [633](https://github.com/barocss/barocss/issues/633) is prototype-integrated: task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`, actual final task/merged affected builds and source editor flows0. Coherent New-empty/Box+Circle/qualified selection/native properties/MoveXY/UndoRedo/genuine SaveOpen and refusal/camera/draft/compact results recorded; actual GL0/errors[]/one canvas and final desktop/compact captures checked once. Official shadcn private example, native source-first CAD/GPU, inherited work unchanged. Prototype four-object scene envelope; no commercial grammar/solid/parity/full-validation claim. Broader validation deferred.
