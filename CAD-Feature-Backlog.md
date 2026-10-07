@@ -1,5 +1,12 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 visible own Part editor633 prototype checkpoint
+
+[633](https://github.com/barocss/barocss/issues/633) is prototype-integrated: task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`, actual final task/merged affected builds and source editor flows0. Coherent New-empty/Box+Circle/qualified selection/native properties/MoveXY/UndoRedo/genuine SaveOpen and refusal/camera/draft/compact results recorded; actual GL0/errors[]/one canvas and final desktop/compact captures checked once. Official shadcn private example, native source-first CAD/GPU, inherited work unchanged. Prototype four-object scene envelope; no commercial grammar/solid/parity/full-validation claim. Broader validation deferred.
+
+Useful next work: serially adopt native636->637->638->639 and real635 own-face display; implement active640 original multi-span Curve/Plane; add own trim/sewing/Boolean535; extend this single editor with own native freeform and feature/constraint adapters; commercial assembly/drawing/exchange503/537. Native handoffs are already queued once; no duplicate dispatch or broad check gate. Older active633 status below is chronological evidence superseded by this visible checkpoint.
+
+
 ## 2026-10-07 current own curve-plane checkpoint639 ->640
 
 - [639](https://github.com/barocss/barocss/issues/639): native-implemented clean `b586cfdae9b7b66844823e369dddcd7f37f30b43`, immutable638 parent. Six CAD/example paths, four selected frozen receipts and final affected build/source/event-file exits0 checked once; GPU handoff once. Actual rational degree1/2 Bezier versus skew/tilted affine Surface, original points/UV/domain distinctions and explicit uncertain-tangent refusal. Concrete coefficient-underflow guard and first successful receipts preserved; no solid/global tolerance/fully-validated claim.

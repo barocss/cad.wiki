@@ -1,5 +1,22 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-07 coherent Part editor633 — prototype integrated
+
+[633](https://github.com/barocss/barocss/issues/633) is **prototype-integrated**, task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`, premerge viewport632 base `3bbb97342720b59f7af0b30fb0866317b2e0c22d`. Exact integration HEAD and32 APP/shared delta paths checked; inherited render manifest hash `33ca72423aa6a57f79761a4973788c7b299b5351fc8e9aa46a6b97230ef7692a3` and kiosk recordings remain preserved. Both final task/merged affected builds and actual editor source flows exited0. Receipts `/Users/user/.barocss-ai/v3/evidence-633-gpu/integration-result.json`, `flow-final/result.json`, `flow-merged/result.json`. Actual merged mixed/compact/display-refusal states have one canvas, GL0/errors[]. Final desktop and compact captures were inspected once. Broader validation is **deferred**, not fully-validated or commercial CAD completion.
+
+### Run and use
+Run `pnpm dev:cad`; open `/workspace.html` on the printed local URL (default52002). The actual deliverable is running at `http://127.0.0.1:52002/workspace.html`; old owner tabs/drafts remain intact. Root `/` retains canvas+Example.
+
+New empty -> Add Box -> Add Cylinder -> select tree or viewport -> edit selected dimensions/native XYZ placement -> Apply -> Move XY -> Undo/Redo -> Save/Open accepted scene. Box and rational circle-prism documents share one model tree/canvas/property pane. Circle is a native sketch/extrusion, not a separate external engine. Dimensions change native shape; placement moves it. One accepted drag creates one history command; final pointer position is applied. Escape cancels; pending raw input resolves by Apply/Discard/Cancel. MMB or Alt+LMB orbits; Shift+MMB/Alt+Shift+LMB/Space+LMB pans; wheel zooms. Camera changes do not create modeling history. Fit/frame selected and original boundary display remain available.
+
+Actual final flows recorded empty/Box+Circle/selected edit/drag/UndoRedo/native refusal/Open/display refusal/camera-draft/compact. Genuine downloaded native intent and actual file-open preserved signed-zero; drafts/helper meshes/history are excluded. Invalid native dimensions and genuine Float32 display refusal retain accepted scene/frame/selection/history. The corrected compact labels, drawer focus return and pointer-end behavior were rerun on changed final code.
+
+Genuine official shadcn Radix/new-york-v4 components, React/ReactDOM19.2.3, Tailwind4.3.3 and Vite8.3.1 are recorded in `shadcn-provenance.json`. Existing lock importer versions/package entries are retained; the final new importers are private examples/cad-preview and the workspace CAD package. Initial registry-alias/lock-parser/compact failures are preserved. CAD/GPU remain framework-independent, own source-first packages; local dev consumes src without rebuilding dist per edit.
+
+Limits: four objects,512KiB host-private scenev0 file,20 accepted history states/8MiB,4096 display vertices/7938 triangles,64 edge paths/4096 edge points, native Box/Circle family limits. Native Z-up rotates once to GPU `[x,z,-y]`. scenev0 supports this prototype and is not public commercial Part/Assembly/Drawing grammar. General constraints/assemblies/drawings/Boolean/freeform adapters and native636..639 adoption/635 face proof remain separately tracked. No external kernel, certified solid or unrun suite claim. Earlier chronological planned/active633 entries below are superseded.
+
+
+
 ## 2026-10-07: own circular-hole plate636 native implementation
 
 Status: **native-implemented; prototype integration and GPU browser proof pending**. [Native handoff](https://github.com/barocss/barocss/issues/636#issuecomment-6032571624): clean `4cc4f08e2f2ffe6623ce0591b15873a1933515ee` from coherent `6e21c6ab711bb7d89899352924b2fa72c0d41638`, five CAD/example paths. Planner checked exact clean head/base/delta, seven selected frozen receipt/DTO hashes and actual final build.exit/demo.exit0. One affected CAD build plus one real --source API/file/mesh flow consumed70 CAD src inputs, without CAD dist or per-demo library build. No external kernel/tessellator was used and no first build/runtime failure was reported.

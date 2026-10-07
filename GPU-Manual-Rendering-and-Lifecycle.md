@@ -1,5 +1,17 @@
 # Renderer creation, updates, readback and cleanup
 
+## 2026-10-07 empty/mesh viewport632 and coherent source editor633 checkpoint
+
+[632](https://github.com/barocss/barocss/issues/632) task `1b3de8ec63f97c634694ff51ddf8fde42110a5a5` is merged once as `3bbb97342720b59f7af0b30fb0866317b2e0c22d`, exact parents6e21 and native task verified. GPU reports its merged actual source empty/Box/refusal/resource run exit0, GL0/errors[]. It supplies the framework-independent true empty/mesh viewport used by [633](https://github.com/barocss/barocss/issues/633), task `ecbc50b33d5a64221e81d08d8587064d6948b594`, merge `2496cfbbebb765dcbe01a5c2aca4a6994c104345`.
+
+633 final task and merged affected example builds/source UI flows exited0. Actual New-empty, same scene original Box/Circle, qualified selection, native selected edits, placement drag/one UndoRedo, real file SaveOpen, invalid native/Float32 frame retention and compact/camera/draft states were recorded. Merged states use one real GPU canvas and report GL0/errors[]. Desktop/compact final captures were inspected once. Receipt `/Users/user/.barocss-ai/v3/evidence-633-gpu/integration-result.json` and actual `flow-merged/`.
+
+Run `pnpm dev:cad`, open `/workspace.html` at the printed local port. React/shadcn belongs to the private example; own GPU/CAD source entries and original renderer remain framework-independent. The viewport supports real empty state, atomic mesh candidates/clear and native qualified scene selection. No placeholder patch or external engine supplies empty geometry. Native geometry/placement and camera remain separate, original native boundaries retained. Root canvas+Example and inherited work remain.
+
+This is **prototype-integrated**, not fully-validated.632 isolated lifecycle receipt is a reported lane result;633 actual merged scene/frame witness was read directly. Broad package/unit/readers/parity/gallery/workspace/performance campaigns remain deferred. Existing full evidence preserved, no Release/product publish. Clean635 own face bridge and real636 native pixel proof are still queued; this editor checkpoint does not establish their integration.
+
+
+
 [Manual index](GPU-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability
