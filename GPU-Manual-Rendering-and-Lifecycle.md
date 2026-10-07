@@ -1,5 +1,28 @@
 # Renderer creation, updates, readback and cleanup
 
+## 2026-10-08 visible Surface boundaries and native pole XYZ handles647 — prototype integrated
+
+[647](https://github.com/barocss/barocss/issues/647) task `f344a52ffd8a295348097003a951a10e77dbd0e3`, merge `cf3f418217178218ecbe3295aeb30f276d7f00a5`, base646 `fbed24f73e43f7ee74b351ef465e1df6924985a0`. Expected merge parents/eight private example paths/inherited render+kiosk/final task+merge UI builds and short actual flows0 checked ONCE. [Completion](https://github.com/barocss/barocss/issues/647#issuecomment-6049054996); exact receipts `/Users/user/.barocss-ai/v3/evidence-647-gpu/integration-result.json`, `flow-isolated/`, `flow-merged/`. [Usable editor](http://127.0.0.1:52018/workspace.html); actual final screenshot `editor-poles-final.jpg` inspected once. **Prototype-integrated; closed/done reported. Broader validation deferred.**
+
+### Use the controls
+
+Select an original NURBS Surface, then **Poles · P**. Click a labeled U/V control marker or choose its indexed Properties pair. Drag the selected pole's local native X/Y/Z handle. The X-ray control net displays original coefficients and straight neighbor lines; these are not Surface points or native boundary Curves. Four actual native parameter boundaries use contrasting color and the **Edges** view control. Near-tied projected marker positions refuse ambiguous selection; the indexed list resolves that choice.
+
+Original619 replaces ONLY the selected original local coordinate. Pointer movement inverse-maps existing instance rotation/positive nonuniform scale; it does not write world placement into native source. Weight/other poles/knots/degrees/domains/IDs/other parts remain unchanged. Actual native Surface/source/UV/faceted normals/four original boundaries/transformed buffers/bounds regenerate during drag. One accepted gesture is ONE history command; Undo/Redo retains native identity. Pending numeric drafts use Apply/Discard; cancellation restores accepted source/frame/history. No pole addition/refinement/weight dragging/B-Rep edge or solid certification.
+
+### Actual checkpoint / limitations
+
+Task/merged real pointer flows passed3local axis drags on a rotated/nonuniform-scaled native Surface, marker/corner selection, unchanged unrequested bits and weights/parts, actual UV/normals/boundaries/buffers/bounds and changed pixels, one-command UndoRedo, bounds refusal retaining accepted state, onecanvas/GL0/errors[]. Cancellation evidence is a trusted held drag with a **controlled Escape handler event**; physical Escape during held drag remains unrun/deferred.
+
+Actual accepted Save Blob bytes/hash/read and supported IAB Open restored accepted source/IDs/placements; pending fields were excluded. SHA256 `881a1ffb1cc31db6eb3e0eedeefb8e6c27e5781a821e789f616d45640b179f30` checked. Chrome extension file-URL upload permission was unavailable and unchanged; OS Downloads delivery remains deferred. Earlier denied native app inspection was not retried. Original52010/52014 human edits/tabs/servers were preserved; real pointer proof used isolated Chrome. Original uncontrolled input/timeout/partial gesture evidence remains preserved; no product failure was inferred from those collector interruptions.
+
+```sh
+pnpm --filter @barocss/cad-editor-example build
+BAROCSS_POLE_GIZMO_EVIDENCE=<fresh-output-dir> node examples/cad-preview/scene-surface-pole-gizmo-smoke.mjs
+```
+
+Native646 degree/grid/coordinate/weight and scene/display/history admission limits remain. This is an open directly authored Surface, not a certified topology/solid. Full numerical/reader/parity/guard/gallery/whole-workspace/Review/release campaigns remain deferred. After this visible checkpoint, GPU original645→648→649 serial integration resumed ONCE; no parent647 browser replay requested. CAD650 inner-hole native trim is independent. Earlier pending647 entries below are superseded by these exact actual prototype receipts; full historical evidence stays unchanged.
+
 ## 2026-10-08 coherent native Surface646 — prototype integrated
 
 [646](https://github.com/barocss/barocss/issues/646) task `dc07aa9c568a73c6bf327a7436beffd51e5e8c91`, merge `fbed24f73e43f7ee74b351ef465e1df6924985a0` from accepted native644 `5918bcdd785f03234929ee9a3b1edbdd3bc69b31`. Exact merge parents/eight private example paths/inherited render+kiosk and final task/merge affected UI build/source-browser-flow exits0 checked once. [Completion](https://github.com/barocss/barocss/issues/646#issuecomment-6041653485); `/Users/user/.barocss-ai/v3/evidence-646-gpu/integration-result.json`, `flow-corrected/`, `flow-merged/`. **Prototype-integrated, broader validation deferred.**

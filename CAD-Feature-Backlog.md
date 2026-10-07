@@ -1,5 +1,9 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 owner647 visible prototype complete; native sequence resumes
+
+[647](https://github.com/barocss/barocss/issues/647) exact task `f344a52ffd8a295348097003a951a10e77dbd0e3` / merge `cf3f418217178218ecbe3295aeb30f276d7f00a5`, expected646+task parents/eight private paths/inherited render+kiosk/task+merged UIbuild/sourceflow0 reconciled ONCE. Original Surface boundaries/control markers/local XYZ drag on rotated/nonuniform instance, native619 fidelity/UV/normals/buffers/pixels/history/refusal and actual Save Blob/IAB Open passed. [Usable same editor](http://127.0.0.1:52018/workspace.html), final capture inspected. Controlled Escape passed; physical-held Escape/OS Downloads/broader validation deferred. Human52010/52014 state preserved. Native645→648→649 integration resumed existingGPU ONCE at this accepted boundary; no parent/full647 replay. CAD650 independently active/dispatched. Earlier final647 proof-pending entries below are superseded; native/commercial/Boolean certification gaps remain open.
+
 ## 2026-10-08 native dual-face intersection649 complete → native inner-hole face650
 
 - [649](https://github.com/barocss/barocss/issues/649) native-implemented `4c156aba60dc68682e3b302fc19277eed4c90d90` from immutable648. Exact clean ancestor/four owned paths/four hashes/final build+actual source/native-file exits0 checked once. Four finite native segments/one exact point/one disjoint, dual original UV/native D1/18contributors/16source0files and9refusals passed; no unexpected first failure. GPU queued once after645→648 safe owner647 boundary; no integrated649/solid/certification claim.
