@@ -1,5 +1,19 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 own intersections637..640 — locally prototype integrated
+
+These native own-engine APIs are now available in local develop `cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5`; usage/limits and immutable native receipts below remain authoritative. Each child was reconciled once and its task/merged affected CAD build, original source demo and short source-host API exited0. This is an API build/run checkpoint, not a pixel/editor/fully-validated/general-intersection certification.
+
+| Child | Immutable native SHA | Reconciled task SHA | Local merge SHA |
+|---|---|---|---|
+|636 circular-hole plate|4cc4f08e2f2ffe6623ce0591b15873a1933515ee|900c8e3d378fa92036e64efedb3f7e29a2034ce7|f585c4f6b1bd39e67ef6f2c44c4a0d5cb6114fec|
+|637 plane/cylinder full section|0cddfb49eb37885b4ff1c2f25d643fead7df3966|98001b18288c21c6266a359c13ec061c3a39fa29|d936409e88a084d1d95e060212bc15206e5137af|
+|638 finite cylinder-wall clip|d2b4c008756f4e23ed2dab9df1979810dc41a9d0|9936583a72c1e1e9c9433695428a3b7847ddf58a|a896d0ec500351599365cc75aa5bbeb35b3a93c8|
+|639 single-Bezier/affine-plane|b586cfdae9b7b66844823e369dddcd7f37f30b43|ff52a7a2615e49af01a860c4757f40d810d553d5|9d5a7b5505ff76fe60429d400550385f8dd1fe6e|
+|640 original multi-span Curve/Plane|6e15173110a309e8bb6b658a25ec2da9ca5b65c5|73ff47ef5cdeaa72986b42fcd76b29f12582ac3c|cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5|
+
+Exact combined/per-child receipts `/Users/user/.barocss-ai/v3/private-native-635-640-checkpoint.json` and `private-{636..640}-result.json`. The first640 additional host call omitted required derivedSpanIds while original native code/build/demo passed. First failure is preserved; only that host adapter call was corrected; merged build/demo/host all0. No native implementation change or repeated parent campaign. CAD [641](https://github.com/barocss/barocss/issues/641) is actively claimed from immutable640, resolving finite rectangular Plane-domain clipping for coincident Curve spans with actual native UV; no641 successful run is claimed. Own scalar root limits, C0/endpoint/seam/uncertainty and not-certified/solid:false remain. Broader validation deferred. Earlier queued integration statuses below are chronological and superseded.
+
 ## 2026-10-07 multiple-span Curve/Plane640 — native implemented, finite coincidence clipping641 planned
 
 [640](https://github.com/barocss/barocss/issues/640) is **native-implemented**, exact clean task `6e15173110a309e8bb6b658a25ec2da9ca5b65c5`, immutable639 parent `b586cfdae9b7b66844823e369dddcd7f37f30b43`. Four owned CAD/example paths; exact HEAD/clean/ancestry/delta, four selected frozen receipts and final affected build/source exits0 checked once. [Native handoff](https://github.com/barocss/barocss/issues/640#issuecomment-6033879970), evidence `/Users/user/.barocss-ai/v3/evidence-640-cad/`. GPU active serial636..640 queue and real635 display remain separate; no640 pixel/integration claim. Public637/638/639/root/evaluator/compiler parents were unchanged.

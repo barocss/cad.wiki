@@ -1,5 +1,32 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-07 own plate/face bridge635 + native636..640 — prototype integrated
+
+Current local develop is `cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5`. Own native636..640 were reconciled once; each final task and merge affected CAD build, original source demo and short real source-host API exited0. Immutable native parents and original evidence remain. Exact receipts `/Users/user/.barocss-ai/v3/private-native-635-640-checkpoint.json` and `private-{636..640}-result.json`. No unit/readers/packed/archive/whole-workspace/numerical/performance campaigns; broader validation deferred.
+
+Own GPU [635](https://github.com/barocss/barocss/issues/635) original clean task `32e897c70660868d85b884806be1e6627e7dbb97`, reconciled task `bf0f4609e00bfa82b2a5aa2329db8391c77bd761`, merge `62910c8ba1931ec77162f7a14c9decd4269d5b5a`. Both affected GPU builds and ONE actual source browser flow on each head exited0, consuming recorded genuine636 DTOs without rerunning the native kernel. Actual R[x,z,-y] position/normal GL uploads, genuine UV/ranges/winding, initial-cut/face-selection/width100 rebuild pixels and native ray/face binding passed. Old-context face refusal, old pinned-context resolution and a real Float32 zero-area display refusal retained accepted frame/context/packet. GL0/errors[]; observed Apple M3 Max ANGLE Metal backend. Receipts `/Users/user/.barocss-ai/v3/evidence-635-gpu/integration-result.json`, `flow-merged/result.json`; captures `flow-merged/{initial-cut,selected-face,rebuilt-width100}.png`. This is a prototype display/selection capability, not general topology/solid/precision/hardware certification.
+
+### Usage and actual limits
+```js
+const native = cad.buildOwnPlateCircularHole({
+  bodyId: 'plate_body', featureId: 'plate_hole',
+  parameterIds: {width:'plate_width', height:'plate_height', thickness:'plate_thickness',
+    centerX:'hole_center_x', centerY:'hole_center_y', radius:'hole_radius'},
+  widthMM:80, heightMM:40, thicknessMM:8, centreMM:[40,20], radiusMM:5,
+});
+const sampled = cad.tessellateOwnPlateCircularHole(native.bundle, {
+  context, segmentsPerQuarter:4, // genuine bounded document/body/revision/task context
+});
+const preview = gpu.prepareKernelFacePreview(sampled.mesh, {
+  displayId:'plate_display', packetRevision:1,
+});
+// Use the original MeshRenderer/face bindings; no external engine or fake Model object.
+```
+Context fields are documentId/bodyId/documentRevision/kernelResultRevision/topologyRevision/taskToken, bounded ASCII1..48. `resolveKernelFaceReference` requires the exact original context; repeated face token ordinals in a rebuilt context do not restore a stale reference. Native636 uses safe integer plate dimensions1..10000mm, positive native radius within its own bound and strict represented containment, actual seven Surfaces/15 shared original edges, rational cap trims/cavity wall and native UV. Sampling2..8 per quarter; display limits64chunks/4096vertices/7938triangles and native partXYZ/mm with genuine normals/UV. Native report remains not-certified, topologyCertified:false, solid:false; reference volume is the analytic authored-family formula only. It is not a general Boolean kernel.
+
+### Current editor availability
+The existing coherent633 Box/Cylinder editor remains available at `http://127.0.0.1:52002/workspace.html`, source-first. **Plate-hole UI is planned/assigned [642](https://github.com/barocss/barocss/issues/642), dispatched once**, not yet an available Add/property/file flow.642 adds own636 request creation/dimensions/placement/face selection/native Save/Open in this SAME scene using635; no second editor. CAD641 finite coincidence clipping proceeds independently. Original full633 functional flows remain at ecbc50b3/2496cfbb; camera-only e2c6b444/6346e847 has its focused Fit evidence. No full633 replay at later develop is claimed. Historical pending635 statuses below are superseded; original evidence and owner tabs/drafts/live626 remain preserved.
+
 ## 2026-10-07 camera Fit correction after633 visible checkpoint
 
 Current editor task is `e2c6b444411c28d0bb138d8c564c978586cce567`; current local integration HEAD is `6346e847ac7192c5aed98912b391776739ea6eec`. A concrete tall-viewport Fit gap seen in the final screenshot was fixed in only `cad-viewport.tsx` and `editor-controller.ts`. Task and merged affected UI builds exited0; focused real source Fit checks on both heads used two actual bodies at normal and tall canvas sizes. All actual projected vertices were inside the frustum (maximum observed |x|0.6741, |y|0.6128; positive w; GL0). Four receipts live in `/Users/user/.barocss-ai/v3/evidence-633-gpu/fit-task/` and `fit-merged/`; final desktop capture was replaced with the corrected view.
