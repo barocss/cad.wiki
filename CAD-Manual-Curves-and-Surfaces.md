@@ -1,5 +1,46 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 native checkpoint: Bezier Curve elevation627 complete; Surface-axis elevation628 prepared
+
+[627 durable handoff](https://github.com/barocss/barocss/issues/627#issuecomment-6030884098) is **native-implemented** at clean `4d197ef55c1638d142529699afdc78468a10d86d`, immutable625 parent `2da3d9dd907214fe4766a2ddb3042a9247317f23`. Planner checked the exact head, clean tree, four owned paths and frozen native-head/verification/build.exit/demo.exit/summary hashes. ONE final affected CAD artifact build and ONE actual --source API/file/small consumer flow passed exit0. Ten cases/11 bounded controls,47 native point and47 actual D1 demo observations,29 constructor D1 queries/four genuine tiny-domain arithmetic refusals,15 original/elevated extrusion Surface point witnesses and one5x5 native UV/packet JSON consumer.65 actual CAD src inputs, no CAD dist import or per-demo dependency build. No actual runtime/build correction occurred. No new verification campaign was run by Planner.
+
+GPU received this child once after already queued625, preserving current626 visible Surface editor work. Exact host integration and interactive degree controls/pixels remain **pending**. General multi-span elevation/continuity reconstruction remains unsupported; local observations are not global shape/tangent/solid certification. Broader validation is **deferred**, not passed. Existing full evidence and approved Release0.12.2 remain preserved.
+
+[628 frozen Surface-axis child](https://github.com/barocss/barocss/issues/628) is **planned / assigned**, not native-implemented yet. `elevateSurfaceBezierAxisDegree(surface,{axis,targetDegree})` uses actual627 per selected-axis strip for ONE1->2 or2->3 step. Only the selected axis must be single-span; the other native degree1..3 axis may retain2..16 poles/multi-span/C0 knots. Planned output is3 or4 selected poles by at most16 other poles (<=64), with original SurfaceID/domains/nonselected coefficients/knot bits and selected endpoint rows/columns/weights/-0 retained through actual whole-net source0 adoption. Native C0/D1 refusal statuses remain separate. Future GUI controls belong in the existing unified Surface tool. General multi-span degree/freeform/loft/sweep/trim/intersection/Boolean/feature-graph/assembly/exchange/measured quality remain tracked under503/537.
+
+### One-step rational Bezier Curve degree elevation627
+
+Status: **native-implemented**; exact host integration and interactive controls pending. The operation directly edits original single-span Curve coefficients; it does not repair linked sketch/meridian/Surface feature inputs.
+
+```ts
+import { elevateBezierCurveDegree } from '@barocss/cad';
+const curve = {
+  kind: 'curve' as const, id: 'weighted_profile', degree: 2,
+  knots: [-0, 0, 0, 1, 1, 1],
+  controlPoints: [[-0, 0, 0], [3, 4, 2], [8, 0, 1]] as [number, number, number][],
+  weights: [1, 0.5, 1],
+};
+const result = elevateBezierCurveDegree(curve, { targetDegree: 3 });
+// result.elevated: original ID/domain, four cubic poles, actual generated weights.
+// result.source/sourceVersion/model: accepted literal source0 and compiled native Model.
+// result.provenance: direct endpoint, old/new knot and homogeneous interior origins.
+// result.report.derivativeObservations: real native evaluated/refused statuses.
+```
+
+Explicit1->2 or2->3 only. For1->3, make two explicit calls; cubic/no-op/skipped target and multi-span Curves refuse. Input exactlydegree+1 poles and2*(degree+1) clamps, finite positive represented original domain span; ASCII ID1..48, XYZ +/-10000 mm, native weights1e-6..1e6, own-data snapshot1024 values/depth6/arrays64/records8/strings128. Original endpoints/weights copy with Object.is including -0, old knots remain in order/bits, added clamps use actual domain bits. Interior coefficients use homogeneous Bernstein elevation and divide once by actual positive weight. They are calculated binary64 values, not exact-real or retained-bit claims. Entire native candidate and actual single-Curve source0 Model adopt only after full coefficient/ID/degree/knot/domain comparison.
+
+Run in the native627 checkout without a per-demo CAD build:
+
+```sh
+node examples/cad-nurbs/bezier-curve-degree-elevation-demo.mjs --source
+```
+
+Source mode uses installed in-memory esbuild and actual src. Native tiny positive domain point/source admission can succeed while endpoint D1 arithmetic refuses; the actual statuses are retained. Constant/coincident coefficients may be admitted without certifying regularity. Generic display normal/Float32 and packet approximations remain independent limits. No general multi-span degree/removal/reduction/fit, continuity/solid certificate or reverse-feature update.
+
+### Planned Surface selected-axis degree elevation628
+
+`elevateSurfaceBezierAxisDegree(surface,{axis:'u'|'v',targetDegree:2|3})` is assigned, **not yet implemented or validated**. It reuses627 across original `[u][v]` strips; selected original degree1..2 must have a single clamped span, target exactlyoriginal+1. Other original degree1..3 axis may retain bounded multi-span/C0 data and2..16 poles. Both represented domain spans must be finite positive. Planned output <=64 poles and source0 whole-Surface Model adoption; direct endpoints/old knots/nonselected domain-degree-knot bits remain authoritative. ONE affected final CAD build and ONE source API/file/5x5 native consumer are planned. General multi-span elevation and GUI degree controls remain backlog. Broader validation deferred.
+
 ## 2026-10-07 native checkpoint: original3D Curve edits625 implemented; Bezier elevation627 active
 
 [625 durable native handoff](https://github.com/barocss/barocss/issues/625#issuecomment-6030724749) is **native-implemented**, clean `2da3d9dd907214fe4766a2ddb3042a9247317f23` from immutable624 `1edbbedf4510aaccba2436acddb2f11f7d963bd4`. Four owned CAD/cad-nurbs paths. Final affected CAD artifact build and ONE original --source API/file/edited-Curve extrusion5x5packet flow exit0, frozen native-head/verification/build/demo hashes checked without reruns.12 cases/13 limited controls passed,71 actual native point and35 D1 observations; actual554/621/624 input reuse, all16-pole edits, complete source0 file adoption, shared native coefficient/unchanged bits/equal-value patches/getter0/prior result reuse.64 actual CAD src inputs/no CADdist import-write/per-demo build; historical65 artifact modules are evidence only. No actual native build/runtime correction. MIN_VALUE-domain native point/source remains accepted while four actual before/after endpoint D1 arithmetic refusal statuses are reported separately; no invented tangent or coefficient validity denial.
