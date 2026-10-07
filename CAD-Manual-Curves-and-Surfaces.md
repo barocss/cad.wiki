@@ -1,5 +1,39 @@
 # NURBS curves, surfaces and geometry queries
 
+## Use original revolve Surface preview613 — native-implemented
+
+[Native613](https://github.com/barocss/barocss/issues/613#issuecomment-6029399064) is clean `394089d811794b6e4cecec4bbfdd644d7c3230ad` from612. Affected CAD build and ONE actual `z-axis-revolve-preview-demo.mjs` passed, exit0, in the native613 checkout. Host integration, source-first editor consumption and actual raster UI are pending. The existing610 construction and612 authored meridian remain the authorities.
+
+```js
+import { tessellateZAxisRevolvedSurface } from '@barocss/cad';
+
+const meridian = {
+  kind: 'curve', id: 'meridian', degree: 1,
+  knots: [0, 0, 1, 1],
+  controlPoints: [[4, -0, 0], [4, 0, 6]],
+  weights: [1, 1],
+};
+const display = tessellateZAxisRevolvedSurface(meridian, {
+  surfaceId: 'revolved_surface', meshId: 'revolve_mesh', revision: 0,
+  segmentsPerMeridianSpan: 2, segmentsPerQuarter: 4,
+  orientation: 'forward',
+});
+// display.native: actual original610 construction/source/Model/Curve/Surface.
+// display.packet: original PreviewPacket0; display.panels: UV/range/normal bindings.
+// display.boundaryPaths/provenance: exactly three parameter boundaries.
+// display.report: counts, sampled bounds, domains, options and actual limits.
+```
+
+The actual cylinder fixture above has32 panels/128 vertices/64 triangles and17/17/3 path points. U sampling splits every distinct original meridian knot span before subdivision1..2; V splits original circle quarters before subdivision2..8. Each four-vertex panel has one strictly interior native midpoint-D1 normal. Forward uses du cross dv; reverse changes the normal and triangle winding. These names do not certify global outward orientation. C0 point evaluation remains valid; D1 is not queried at guarded knots. The two endpoint rings retain distinct roles and one meridian seam retains both V0/V4 UV bindings. These are parameter boundaries, not invented Edge/Face/coedge incidence.
+
+Maximum15 meridian spans *2 U cells *32 V cells gives960 panels/3840 vertices/1920 triangles; ring paths have at most33 points and the seam31. Original610 degree1..3/poles2..16/positive-radius XZ/full global-Z/native weight limits apply. Surface ID1..48, mesh ID1..64 distinct from native IDs, revision0..2147483647, exact own-data options. Bounds are sampled vertex extrema, not a guaranteed bound on the unsampled rational Surface. Periodic:false, certified:false, topologyCertified:false, geometricValidity:not-certified and solid:false remain explicit.
+
+Native and represented world-Float32 triangles must retain finite nonzero area/winding; collapsed subdivisions or unsafe normals refuse display. Three actual native-valid display refusals were separately evaluated and saved/reopened through610/612 in the demo. Keep the authored meridian/accepted native state when display fails; a display refusal does not revoke native-file validity. Packet/provenance JSON is ordinary numeric display evidence and cannot replace the signed-zero-preserving authored612 file or original source0 authority.
+
+The actual demo covered eight native cases, original parameter/point/D1/panel/winding bindings, actual612 edited input, maximum counts, actual source0 file compilation and packet/provenance readback. Ten bounded option/input controls and three native-valid display refusals passed. Broader numerical/resource/reader/parity validation is deferred. GPU received the exact native child once; editable pole/file controls and real source-to-pixel use belong inside unified editor615. No new standalone modelling page is planned.
+
+[Next616](https://github.com/barocss/barocss/issues/616) is an assigned compatible two-original-curve ruled Surface constructor, not completed general loft functionality. [Current editor/source-first priority](CAD-Manual#owner-priority615--one-editor-and-source-first-local-development).
+
 ## Authored revolve612 — prototype integrated locally
 
 [612 integration](https://github.com/barocss/barocss/issues/612#issuecomment-6029228024): native `293e6473e09863732479f51ec6ac94dea56718ab` -> task `7a0db528bab7f5685a7e16583a0a50249317c179` -> local merge `e088e7b476874ba1394badf1b9c67d480b1001a6`, after610. Exact affected CAD build, actual authored pole/native/source-file demo and ONE focused original host API import passed pre6.794951208s/post7.27200525s exit0.56 served proposal modules/55 runtime.612 is CLOSED/prototype-integrated. [Native usage and actual limits](CAD-Manual-Feature-Documents#use-authored-revolve-document612--native-implemented) now also apply on the current host. Full-turn global Z, authored positive-radius XZ Curve and unique1..16 pole radius/Z/weight edits preserve original IDs/knots/count/order/fixedY/-0; accepted authored-only files recompute sole610 geometry. No editable revolve GUI/caps/face/shell/solid certificate or full PART-03 completion.
