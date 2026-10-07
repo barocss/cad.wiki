@@ -2,7 +2,7 @@
 
 ## 2026-10-07 native645 complete → native trim face648; owner Surface handles647
 
-- Native[645](https://github.com/barocss/barocss/issues/645) clean `03a3b32d975efa5bc238c572396735af22d47375` from immutable644,4owned paths/four selected receipts/final build-source0 checked once. Actual convex finite Line loop clipping/CW-CW/corner/seam/overlap/source bindings; first malformed DEMO alias failure and correction preserved, native leaf unchanged. GPU handoff once, no integrated645 UI claim.
+- Native[645](https://github.com/barocss/barocss/issues/645) clean `03a3b32d975efa5bc238c572396735af22d47375` from immutable644,4owned paths/four selected receipts/final build-source0 checked once. Actual convex finite Line loop clipping/CCW-CW/corner/seam/overlap/source bindings; first malformed DEMO alias failure and correction preserved, native leaf unchanged. GPU handoff once, no integrated645 UI claim.
 - CAD[648](https://github.com/barocss/barocss/issues/648) ready/assigned/dispatched once from645: nonrectangular affine Plane face/convex native Line trim topology/pcurves/oriented use ownership and actual UV classification. No648 implementation/run yet; generic holes/nonconvex/curved trims/sewing/Boolean certification remain open.
 - Direct human Surface request verified. GPU[647](https://github.com/barocss/barocss/issues/647) smallest owner follow-up frozen/dispatched once after current646 exact checkpoint: visible four true parameter boundaries and selected native pole XYZ handles/control markers, actual619/643/scene history. Preserve52010 edits, all other hosts/scenes/paused629. No647 implementation/run yet; no repeat646/old editor campaigns.
 
