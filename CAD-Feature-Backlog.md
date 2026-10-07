@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 native645 complete → native trim face648; owner Surface handles647
+
+- Native[645](https://github.com/barocss/barocss/issues/645) clean `03a3b32d975efa5bc238c572396735af22d47375` from immutable644,4owned paths/four selected receipts/final build-source0 checked once. Actual convex finite Line loop clipping/CW-CW/corner/seam/overlap/source bindings; first malformed DEMO alias failure and correction preserved, native leaf unchanged. GPU handoff once, no integrated645 UI claim.
+- CAD[648](https://github.com/barocss/barocss/issues/648) ready/assigned/dispatched once from645: nonrectangular affine Plane face/convex native Line trim topology/pcurves/oriented use ownership and actual UV classification. No648 implementation/run yet; generic holes/nonconvex/curved trims/sewing/Boolean certification remain open.
+- Direct human Surface request verified. GPU[647](https://github.com/barocss/barocss/issues/647) smallest owner follow-up frozen/dispatched once after current646 exact checkpoint: visible four true parameter boundaries and selected native pole XYZ handles/control markers, actual619/643/scene history. Preserve52010 edits, all other hosts/scenes/paused629. No647 implementation/run yet; no repeat646/old editor campaigns.
+
+Five useful follow-ups:646 checkpoint then owner647 pole movement;648 affine native convex trim face; native feature/constraint adapters; general trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Broader validation/OS Downloads deferred, own engines only, immutable parents/full and first-failure evidence/render+kiosk/Release retained. Earlier active645/only-numeric646 chronology is superseded where stated by the owner follow-up; existing actual evidence remains unchanged.
+
 ## 2026-10-07 integrated native644 → coherent Surface646; convex trim645 active
 
 - Original native644 adopted once: task `c3351340d1b5140aa9fe038aaae8e8819ca5a030`, merge `5918bcdd785f03234929ee9a3b1edbdd3bc69b31` from accepted642. Four native/example paths, immutable parents preserved; task/merged affected build/original source demo/short source-host six exits0. Closed/done, no editor or full-validation claim.
