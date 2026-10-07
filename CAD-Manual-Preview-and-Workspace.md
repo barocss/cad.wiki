@@ -163,3 +163,65 @@ final affected GPU artifact build exit0. Original first signed-zero witness fail
 is retained: its JSON-normalized expected data lost -0 while the actual authored
 file was correct; the corrected original-snapshot comparison passed. No product
 push, PR, publication, deployment or release.
+
+## Direct Surface control-net editor626
+
+The existing [Surface tool](http://127.0.0.1:51208/workspace.html#surface) now
+starts with one nonplanar weighted degree2 3×3 source0 patch. Use `pnpm dev:cad`;
+New creates this actual original directly authored project. Select a bounded
+original U/V pole pair in the left list, then edit X/Y/Z mm or dimensionless
+weight in Object. Select further pairs and Apply atomically sends only explicit
+fields, up to16 unique pairs, to original native619 editSurfaceControlNet.
+Original Surface ID/degrees/knots/domains/count/order and unrequested coefficient
+bits/-0 remain. Applied and pending values are separate. Discard clears drafts.
+
+Direct editing requires exactly one supported source0 Surface, degrees1–3,
+2–16 poles per axis/max256, native coordinates ±10000mm and positive native
+weights1e-6..1e6. Existing source1/multi-object or unsupported projects keep their
+source/inspection/view/files and show direct controls unavailable. Coefficient
+copies are detached authority, without reverse-writing meridian/ruled/sketch
+ancestors. No Add/Remove pole, knot/refinement/split/iso/degree or drag gizmo.
+
+The existing strict `barocss-cad-project` version1 file remains authoritative:
+accepted literal source0 coefficients, original grid/options/camera and
+primitive:null. Save excludes pole/source drafts and generated packet/cache.
+Open uses actual bytes, original300KiB/source256KiB limits, strict parser/sign
+serializer, source compiler, native tessellation/boundaries and original GPU
+upload before atomic adoption. Source1 genuine Save/Open remains supported.
+Native data errors and native-valid Float32/normal/display refusals are distinct;
+previous accepted native/frame/camera and staged pole fields remain on refusal.
+
+View grid2–64 per axis, Fit/orbit/wheel/resize and boundary visibility keep the
+accepted literal native data and drafts. Four original509 oriented parameter
+boundary Curves provide display lineage, not interior grid/triangle diagonals or
+fabricated B-Rep edges. Existing area-weighted faceted normals and finite sampled
+deviation are approximation observations, without global normal/accuracy/solid
+certificates. The original bounded GPU renderer transaction releases old buffers
+and framebuffer after success; one active canvas remains.
+
+Focused actual source/native/project/file/upload/pixel check:
+
+```sh
+PW_DIR=<installed-playwright-runtime> CHROME=<installed-chrome> BAROCSS_SURFACE_NET_EVIDENCE=<fresh-output-dir> node examples/cad-preview/surface-control-net-editor-smoke.mjs
+```
+
+No unchanged CAD dependency build/dist gate or previous editor campaign. One
+final affected GPU artifact build is separate. The flow records actual619
+coefficients/source/packet/position upload and changed pixels, original signs,
+real pending-excluding files, view/dirty/error retention, one source1 file
+compatibility observation, resource release, GL0/backend and desktop/compact
+captures. It does not test all256 poles/4096 vertices or commercial correctness.
+Broader unit/check/readers/packed/parity/full/numerical/performance/resource
+validation remains deferred.
+
+Exact local task `079652f0e16e881e0ea1e92678f5e380435a2532` -> serial merge `73180d975f18998b80468426947c09d3c9c9ae9d`.
+Source-only actual flow pre/post exit0 and final GPU artifact build exit0.
+[Completion receipt](https://github.com/barocss/barocss/issues/626#issuecomment-6030910762). First source1 compatibility failure
+is retained: the existing accepted parameter projection rejected controller
+edgeLineage metadata. Only that known optional own-data field was admitted;
+required source/construction/accessor guards and native/project schemas remain.
+The unchanged source1 file observation passed after the minimal correction.
+No dependency, native kernel/schema, product push/PR/publication/deployment or
+release change.
+
+The initial supported visible Apply also exposed a selection reset to(0,0). The final adapter retains the original in-range selected pair for the same Surface across successful Apply; explicit New resets to(0,0). The SAME focused flow asserts this, and the final supported tab retained(1,1) after Z7/weight1.8 Apply. Initial exact receipts and the visible failure/correction record remain preserved.
