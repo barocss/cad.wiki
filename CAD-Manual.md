@@ -1,5 +1,13 @@
 # CAD feature manual
 
+## Driven parameter lifecycle608 — prototype integrated
+
+[608 integration](https://github.com/barocss/barocss/issues/608#issuecomment-6028945377): immutable native `48a23e99963b73c2edff8f07d2830b85ca5680df` reconciled once as task `d384d2d83a870c273a30d1a3220e890277ae4dc0` -> local merge `56bc541ebb7f0eae1dfed01d78832ee57d616e61`, after607. Exact affected CAD build, actual driven parameter lifecycle/native-file demo and one focused original host API import passed pre7.909490791s/post8.26955825s exit0.54 served modules match original native proposal;53 runtime modules load, browser errors[]. Initial generated-ID reuse failure and corrected both-map role-reservation evidence remain preserved. [Native API usage/limits](CAD-Manual-Feature-Documents#original-driven-graph-lifecycle608--native-implemented) remain applicable. Native lifecycle is prototype-integrated; this adds no new radius GUI or solid certificate. Broader validation deferred.
+
+609 profile lifecycle integration is active next.611 radius workspace assignment is acknowledged for after the native queue; it remains planned GUI.610 revolve surface affected build is reported passed and the actual native/source-file demo is in progress, so no final native completion claim yet.607 remains the latest visible completed prototype. Local/private/Release boundaries unchanged; older entries retain chronology.
+
+
+
 ## Height parameter workspace607 — prototype integrated; radius workspace611 assigned
 
 [607 completion](https://github.com/barocss/barocss/issues/607#issuecomment-6028893560): task `86cbb3f035e014c1057ff00265a8ed317318295b` -> local merge `13d27554ffdb026db3e164f548c5d0f90e63f377`. Five examples/cad-preview paths. Exact affected CAD/GPU builds and ONE real `circle-parameter-lifecycle-workspace-smoke.mjs` passed pre16.920268958s/post16.610576s exit0. Actual accepted file download/read/upload/Open, all-suppressed empty file/restore, eight-for-eight parameter replacement and whole native/display rejection retention passed; GL0/errors[], SwiftShader. Planner inspected actual merged PNG with Add length parameter controls and two original cylinders;388 vertices/256 triangles/6 original paths. Fresh IAB2 shows607 and existing owner tab/draft is preserved.
