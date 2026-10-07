@@ -1,5 +1,43 @@
 # NURBS curves, surfaces and geometry queries
 
+## Use original Curve knot insertion617 — native-implemented
+
+[Native617](https://github.com/barocss/barocss/issues/617#issuecomment-6029883628) is clean `d8627a0cce75ac8e931ae5f52a672f0a36409cce` from616. Final affected artifact build and ONE actual source API/file flow passed, exit0; integration after616 and unified control-polygon UI are pending. It refines the original rational Curve control polygon through homogeneous insertion while retaining its original ID, degree and parameter domain.
+
+```js
+import { insertCurveKnot } from '@barocss/cad';
+
+const original = {
+  kind: 'curve', id: 'line', degree: 1,
+  knots: [-2, -2, 3, 3],
+  controlPoints: [[-0, 0, 0], [6, 3, 2]], weights: [1, 1],
+};
+const result = insertCurveKnot(original, { knot: 0, insertions: 1 });
+// result.original: admitted original coefficients, not mutated.
+// result.refined: same original ID/degree/domain, three poles and one added knot.
+// result.source/sourceVersion/model: real adopted source0 and compiled Curve.
+// result.provenance: unchanged index mappings and actual insertion steps/alpha.
+// result.report: counts/multiplicity/domains, guarded knots and point observations.
+```
+
+Run the actual native demo from its checkout with existing installed dependencies:
+
+```sh
+node examples/cad-nurbs/curve-knot-insertion-demo.mjs --source /tmp/barocss-curve-refinement
+```
+
+The demo transforms src/index.ts with installed esbuild in memory write:false.58 CAD source inputs, no CAD dist imports/writes and no per-demo library build. The separate final artifact checkpoint used existing pnpm --filter @barocss/cad build:library once; isolated checkout tooling can use existing REPO_DEPS_ROOT. Historical59 emitted artifact modules do not create a per-source-edit registration requirement.
+
+Limits: original degree1..3, final poles<=16, ASCII ID1..48, finite coordinates within +/-10000mm and native positive weights1e-6..1e6. Requested knot is strictly inside the actual original parameter domain; insertions integer1..3 and final numeric multiplicity<=degree. No endpoint insertion, automatic snap/rebase, degree raise, weight normalization or resampling. Mathematical knot equality counts +0/-0 together; untouched old knot/pole/weight bits are copied directly. Newly generated coefficients follow actual binary64 homogeneous interpolation and full native finite/range admission. Repeated insertion retains homogeneous state across steps. Unsafe/nonfinite denominators and native output range failures are refused without repair.
+
+The actual six-case demo covered original554 rational quarter, quadratic/cubic/line, signed-zero existing/repeated knot and15-to16 pole refinement, with56 observed original/refined points,38 smooth native D1 witnesses, full original/source-file coefficient adoption and unaffected bits. Original610 and616 consumers retained45/25 observed Surface points with compatible refined basis.13 bounded refusals include a native-valid1e308 unsafe denominator case and getterCalls0; inputs/prior results remain reusable. These observations are not a global numerical error bound. Conservative native guards can refuse D1 at a newly inserted degree-multiplicity knot even when shape is preserved; no continuity certification or guard relaxation is added. GeometricValidity:not-certified, topologyCertified:false and solid:false remain explicit.
+
+No general knot removal/degree operations, Surface refinement, general loft compatibility, control-net UI or certified solid is completed. Broader reader/parity/numerical/performance/resource/workspace validation is deferred. [619](https://github.com/barocss/barocss/issues/619) is the next assigned direct Surface coordinate/weight transaction, not an implemented operation yet.
+
+## Current native preview integration613
+
+[613 exact integration](https://github.com/barocss/barocss/issues/613#issuecomment-6029873858) task `6508a36533188dcc753cb440c9bee3926cc61ba4` -> merge `309f88385e65eda4243f69694a86f4643bdcb3fb` passed original affected build/demo/actual source-host API before/after, exit0.613 is now CLOSED/prototype-integrated as the original native Surface/packet/three-parameter-boundary API. The existing usage below applies to the integrated source graph. Editable meridian/files/raster consumer remains separately prepared, deferred while direct owner618 zoom/selected properties is active. No caps/solid/full PART03 claim.
+
 ## Use compatible original two-curve ruled Surface616 — native-implemented
 
 [Native616](https://github.com/barocss/barocss/issues/616#issuecomment-6029703554) is clean `141ee972a8347cb5f666895cc1653e5adfc5f39d` from613. The exact affected artifact build and ONE actual source API/file demo passed, exit0. GPU received the child once for serial integration after613; exact host integration and unified-editor consumer remain pending. It builds a ruled Surface between two separate original 3D rational Curves with the same authored basis.
