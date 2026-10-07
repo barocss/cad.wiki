@@ -1,5 +1,33 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 own convex affine Plane face with inner holes650 — native implemented
+
+[650 completion](https://github.com/barocss/barocss/issues/650#issuecomment-6049217477): clean native `416cdece944f4f87e909003ec3d6b20c690f085f` from immutable649 `4c156aba60dc68682e3b302fc19277eed4c90d90`. Four owned paths, parent ancestry, four selected receipt hashes, final affected CAD build and actual source/native-file exits0 were checked once. GPU received this original child ONCE at integrated649 `db1591a57f1707e45c5e7f4f3951db4946cccd1e`; task/merge/current-host adoption is pending. Status: **native-implemented**, not fully validated.
+
+### Use and original geometry
+
+```ts
+const face = buildConvexPlanarFaceWithHoles(plane, outerLoop, holeLoops, {
+  faceId, evaluationId, resultIdPrefix, orientation: 'forward',
+});
+validateConvexPlanarFaceWithHoles(face);
+const hit = classifyConvexPlanarFaceWithHolesUV(face, [u, v]);
+```
+
+`plane` is the original affine degree1×1 NURBS Surface; each loop is `{id, edges}` with actual native degree1 Line Curves. Preserve arbitrary native domains and original coefficients/source order. One convex outer loop and1–2 strictly interior, mutually separated convex inner loops are admitted; each loop has3–8 Lines and the **total is<=15 Lines plus one Plane**, preserving the existing Model16 limit. Actual every-vertex outer halfspaces and all-vertex native-edge-normal separating-axis evidence prove containment/separation. Touching, crossing, overlap, nesting and uncertain numerical admission refuse. Opposite outer/inner edge-use traversal follows face sense without rewriting original authored geometry.
+
+The classifier uses original dimensionless UV: `inside` means material; `inside-hole` returns the actual hole ID and `material:false`; `boundary` owns outer/inner role and all original native contributors, including both edges at corners; `outside` and `outside-domain` remain distinct. A hole-interior Surface point is not a material face hit. Outside-chart point/normal are null, with no out-of-domain Surface evaluation. Native topology, pcurves, source0 and rebuild evidence retain original IDs, domains, full bits and lexical -0; UV is not a millimetre source Curve.
+
+### Actual examples and limits
+
+Run the existing source example: `node examples/cad-nurbs/own-convex-planar-face-holes-demo.mjs --source <output-directory>`. The final source flow exercised four meaningful cases: tilted/skew one hole; nonrectangular outer with two separated holes and nonunit charts; authored/face-sense reversal; same-ID moved hole with reusable prior result. Observed96D1 bindings,29UV queries,18boundary contributors,64containment observations and one actual separating-axis proof; four original source0 files and full owned-result signed-zero JSON reopened/rebuilt. Twelve concrete expected invalid/altered-data refusals preserved prior result/files. Local maximum Line/Surface point difference `7.691850745534255e-16 mm` is observed seed evidence, not a certified precision bound. No unexpected first failure/correction was reported; helper source flow and final build/source receipts are preserved in `/Users/user/.barocss-ai/v3/evidence-650-cad`.
+
+This constructs authored native inner trims; it does not implement generic BooleanCut or a parametric Hole feature graph. No650 editor/tessellation/ray/solid workflow is claimed. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`; broader units/readers/packed/archive parity/full repository/workspace/gallery/precision/performance/Review remain deferred.
+
+### Planned executable follow-up651
+
+[651](https://github.com/barocss/barocss/issues/651), assigned/dispatched once to existingCAD from this native650, will intersect TWO actual nonparallel hole faces: original common support/chart/outer constraints minus only proven open hole interiors, actual sorted material Lines/dual UV or isolated points/disjoint, with true boundary tangencies/edge overlaps retained. At most four hole intervals imply<=5 material components; original Model16 stays per-parent. Frozen `intersectConvexPlanarFacesWithHoles` / rebuild validator, ONE final affected build and ONE actual source/native-file flow. No651 implementation/run is claimed. General curved/nonconvex trims, coplanar overlap, sewing/manifold/general Boolean, Hole feature graphs, assemblies/drawings/exchange remain open.
+
 ## 2026-10-08 original645 →648 →649 adopted locally — prototype integrated
 
 | Issue / function | Immutable native | Integrated task | Local merge |

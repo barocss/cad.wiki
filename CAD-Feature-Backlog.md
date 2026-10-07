@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 native650 holes complete; original material intersection651 dispatched
+
+[650](https://github.com/barocss/barocss/issues/650#issuecomment-6049217477) **native-implemented** clean `416cdece944f4f87e909003ec3d6b20c690f085f` from immutable649. Actual final affected build/source-native-file exits0, four original cases/96D1 bindings/29UV queries/12 expected refusals and unchanged Model16 are recorded in the function manual. Exact four-path native child/ancestry/four receipt hashes accepted once. SoleGPU integration handoff sent ONCE after completed645/648/649 sequence; no650 task/merge/current-host checkpoint yet.
+
+[651](https://github.com/barocss/barocss/issues/651) **planned/ready/assigned/dispatched once** to existingCAD from650: own dual hole-face original support intersection and proven material interval subtraction, real native Line/dual UV segments or isolated points/disjoint, boundary-only inner tangencies/edge overlaps preserved. Distinct duplicate search found only existing hole/interval foundations. Frozen contract: `/Users/user/.barocss-ai/v3/planner-state/cad-backlog/own-convex-planar-face-holes-intersection-next.md`; actual650/649/648 dependencies,<=5 material components/per-parent16objects, original proof/IDs/files and one affected build/source flow. No651 implementation/run yet.
+
+Five useful follow-ups:650 sole serial adoption;651 native hole-aware material intersection; coherent-editor executable native features/constraints; general own trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Authored650 hole loops are not generic BooleanCut or Hole feature completion. Full evidence/immutable parents/first failures/working647 editor/user states/render/kiosk/Release preserved. Broader validation remains deferred. Earlier active650/final-evidence-pending chronology below is superseded only by the stated exact native checkpoint.
+
 ## 2026-10-08 queued native645/648/649 integration complete; CAD650 active
 
 The original three queued children are now **prototype-integrated** locally, closed/done per GPU completion receipts. Exact native/task/merge triples and affected build/source/file/source-host evidence are recorded in the function manual. Final integration `db1591a57f1707e45c5e7f4f3951db4946cccd1e`; all18 recorded commands exited0. Each four/six/four child delta and expected merge parents reconciled once; immutable native parents retained. No647 editor replay or broad validation was run. Existing52018 pole editor, user52010/52014 state, paused629, render/kiosk and Release remain preserved.
