@@ -1,5 +1,39 @@
 # Editable native rectangle extrusion documents
 
+## Original circle feature workspace605 — prototype integrated
+
+
+Open `/workspace.html#circle-features`. Expand Add, enter fresh feature and shell IDs, choose an existing source circle and height parameter, then add to the draft. Choose an existing row to rebind its profile or height. Feature/shell identity and original slot remain stable. Delete stages removal; Undo restores its accepted row. Cancel removes an unapplied addition. Apply whole graph adopts the complete admitted result. Shared circle changes rebuild every feature that references that circle.
+
+Quality, orbit and edge toggles display the accepted graph and preserve pending structural/numeric edits. Save writes accepted authored graph0 only. Actual file Open rebuilds native geometry and all display packets; dirty guards apply. All-suppressed intent remains a valid empty canvas and can be saved, reopened and restored. An invalid native or display candidate retains the complete accepted model/frame.
+
+Limits: final1..4 features, working8 operations for four-for-four replacement; existing profile/height references; up to12 original paths; quality2..15, at most64 points/path. Bottom/top boundaries and the shared wall seam retain original provenance. Original geometry is rational CAD; the display is faceted. Software SwiftShader smoke is not hardware performance evidence.
+
+Exact affected CAD/GPU builds and `node examples/cad-preview/circle-feature-lifecycle-workspace-smoke.mjs` passed at task17.182211291s and merge18.304117375s. Real Add C / Rebind / Delete / Undo / cancel / four-for-four / accepted-only file roundtrip / empty restore / whole-state rejection retention passed. Actual three-packet upload:582 vertices,384 triangles,9 original paths; positions1746, normals1746, scalar indices1152, edge scalars612; GL0, pageerrors[], actualDownloadReadOpen:true. Original packet/range/upload lineage proves feature identity even where two coincident shells render together.
+
+Evidence: `/Users/user/.barocss-ai/v3/prototype-605-post/index.json`; task/merge private smoke receipts; `three-native-features.png` visually inspected by Planner. Completion: https://github.com/barocss/barocss/issues/605#issuecomment-6028473304 .
+
+## Original circle parameter lifecycle604 — native prototype
+
+`editSketchCircleFeatureGraphParameters` supports explicit original length parameter upsert/remove1..16, optional original feature operations1..8 and sketch edits1..8. Existing parameter IDs/type/order remain stable; final1..8 parameters/1..4 features and full8-for8 replacement are admitted on one final candidate. Removed references require explicit atomic repair; all unused parameters and suppressed features remain validated. Graph0 canonical authored Save/Open remains unchanged. Native `15de86e5316d43d1b32b1a8de05d50051bfa22af` from603; exact affected build and actual sketch-circle-parameter-lifecycle-demo.mjs exit0.27 bounded controls/16-operation full replacement retained. GPU integration is pending; [607](https://github.com/barocss/barocss/issues/607) provides the assigned future GUI. Broader validation deferred.
+
+## Original circle radius driving606 — native prototype
+
+
+Four APIs: evaluateDrivenSketchCircleFeatureGraph, updateDrivenSketchCircleFeatureGraph, serializeDrivenSketchCircleFeatureGraph, parseDrivenSketchCircleFeatureGraph. Distinct driven graph1/mm and driven XY arc-sketch0/xy. Circle radius is one `{id, definition:{kind:'literal',valueMM}}` or `{id, definition:{kind:'parameter',parameterId}}` authority. Length definitions reuse the original601 literal/offset resolver; a parameter can drive multiple circles. Quarter arcs retain literal radii. Centres remain literal.
+
+The result distinguishes original authored document, resolved parameters/profile dimensions, explicitly derived old graph0 projection and actual original587/601/599/595 native graph. The projection is not file authority. Atomic existing parameter/radius/centre/suppression edits are admitted after all edits. Save/Open preserves authored references/definitions/order/IDs/-0 only. Old/new parsers remain strict.
+
+Limits:0..8 profiles,1..8 length parameters,1..4 features; every resolved radius0.001..10000mm and actual native coefficient/bounds admission; positive used heights; all unused profiles/parameters and suppressed native candidates admitted. No interactive radius UI, profile/parameter creation API, general constraint solver, Boolean/assembly/exchange or topology certification in this child.
+
+Exact clean six-owned-path native build and `node examples/cad-nurbs/driven-circle-radius-graph-demo.mjs` passed.11 actual native cases: shared radii4->3, base6->8; forward offsets; literal switch; unchanged quarter; atomic reference repair; decimal UV; suppressed native IDs; real file roundtrip; native-valid tiny distant geometry.23 bounded refusal controls, getter0; one separate596k8 packet194 vertices/128 triangles/3 paths. All54 built module hashes/imports are proposed for later GPU registration.
+
+Evidence: `/Users/user/.barocss-ai/v3/evidence-driven-circle-radius-cad/native-handoff.md`, verification-result.json, registration-proposal.json and final prototype logs. Native-only completion does not establish browser integration. WholeGraphCertified:false, topologyCertified:false, geometricValidity:not-certified, solid:false.
+
+## Assigned next circle scopes
+
+[607](https://github.com/barocss/barocss/issues/607) is dispatched to GPU for original height parameter authoring after serial604/606 integration. [608](https://github.com/barocss/barocss/issues/608) is dispatched to CAD for driven parameter/feature lifecycle from immutable606. Both are active implementation, not completed functions.
+
 ## Original circle shared-height workspace602 — prototype integrated
 
 [602 completion](https://github.com/barocss/barocss/issues/602#issuecomment-6028170651): task `fb2eb1759d6765b7794c3c5a2d63891dae50c669` -> local develop `a727399b1978071ae59f94c2ebcd2b37c9122a45`, after actual601 integration. Affected CAD/GPU builds and ONE real editor/file/source-packet/upload/pixel smoke passed pre16.3s/post17.1s exit0. Fresh supported IAB16 shows final editor; existing owner drafts remain. Planner inspected the actual merged seed PNG and exact buffer/material/seam/file records; errors[]/GL0, SwiftShader. Original circle source587 -> actual601/599 graph projection ->595 shell -> each596 packet -> shared GPU display remains explicit.
