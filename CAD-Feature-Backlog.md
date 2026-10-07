@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current own curve-plane checkpoint639 ->640
+
+- [639](https://github.com/barocss/barocss/issues/639): native-implemented clean `b586cfdae9b7b66844823e369dddcd7f37f30b43`, immutable638 parent. Six CAD/example paths, four selected frozen receipts and final affected build/source/event-file exits0 checked once; GPU handoff once. Actual rational degree1/2 Bezier versus skew/tilted affine Surface, original points/UV/domain distinctions and explicit uncertain-tangent refusal. Concrete coefficient-underflow guard and first successful receipts preserved; no solid/global tolerance/fully-validated claim.
+- [640](https://github.com/barocss/barocss/issues/640): ready/assigned CAD, dispatched once from exact639. Extend to original clamped multi-span degree1/2 NURBS Curves using own split/insertion +639; preserve native original domain and both shared-knot contributions, original C0 guards and distinct seam parameters. Mixed coincident-span/outside/isolated/disjoint semantics. One affected build/actual source-file flow; no build/run pass yet.
+
+GPU633 immediate visible editor checkpoint remains active and takes precedence. Native636->637->638->639 integration and real635 face display stay queued once;632 reported viewport merge retained. Useful follow-ups: finish633; serial native/635 display; implement640; own trimmed-face/sewing/Boolean535; native constraint/assembly/drawing/exchange503/537. No additional readers/research/repository campaign. All prior evidence and Release preserved, broader validation deferred, external projects references only. Earlier planned639 chronological entries below are superseded.
+
+
 ## 2026-10-07 current checkpoint: finite clipping638 and reusable curve/plane639
 
 - [638 own finite cylinder-wall section clipping](https://github.com/barocss/barocss/issues/638): native-implemented `d2b4c008756f4e23ed2dab9df1979810dc41a9d0` from immutable637 `0cddfb49eb37885b4ff1c2f25d643fead7df3966`. Six owned paths, four selected frozen receipts and final affected build/source-file-UV exits0 checked once. Explicit native segment/touch/coincident/disjoint outcomes, root brackets and inward approximation limits; first tangent refusals preserved. GPU handoff once; serial636->637->638 remains pending after633. No sewn-cap/Boolean/solid/full-validation claim.

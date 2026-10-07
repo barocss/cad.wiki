@@ -1,5 +1,31 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 reusable Bezier Curve/Plane Surface intersection639 — native implemented
+
+[639](https://github.com/barocss/barocss/issues/639) is **native-implemented**, clean task `b586cfdae9b7b66844823e369dddcd7f37f30b43`, immutable638 parent `d2b4c008756f4e23ed2dab9df1979810dc41a9d0`. Six owned CAD/example paths, four selected frozen receipt hashes, exact clean HEAD/ancestry and final affected build/source-flow exits0 checked once. [Native handoff](https://github.com/barocss/barocss/issues/639#issuecomment-6033557738), evidence `/Users/user/.barocss-ai/v3/evidence-639-cad/`. GPU queue636->637->638->639 is pending after633; no pixel/integration/fully-validated claim.
+
+### Usage and limits
+```js
+// originalCurve and affinePlane are validated native Curve and Surface values.
+const hit = cad.intersectBezierCurveWithAffinePlaneSurface(
+  originalCurve, affinePlane,
+  { evaluationId: 'curve_plane_eval', pointEventIds: ['hit_a', 'hit_b'] },
+);
+cad.validateBezierCurveAffinePlaneIntersection(hit);
+```
+
+Native Curve admission is positive rational nonperiodic clamped single Bezier span, degree1/2. Plane Surface is degree1x1 with four affine poles, equal represented weights and safely independent original U/V axes. Skew and tilted planes are supported. Non-affine patches, higher degree/multiple spans, unsafe Gram arithmetic/IDs and ambiguous roots refuse. IDs remain distinct;1..4 explicit point-event IDs are bounded capacity. No public Part grammar or external engine.
+
+Actual homogeneous Bernstein coefficients and own quadratic/linear root solver retain original parameter/bracket/side evidence. Original Curve points are never projected; actual Surface(uv) binds admitted finite events. Gram UV uses the original nonorthogonal axes and native domains. Support roots outside the finite rectangle remain outside-domain, not face hits. Bracket samples must agree on finite inclusion. Coincident-support reports either original control-hull-contained or finite containment not-proven. A mixed-sign interior tangent remains an explicit numerical uncertainty refusal; it is not an accepted exact tangent capability.
+
+The one actual source flow accepted skew linear, rational two-crossing, smaller finite rectangle, endpoint, contained/unresolved coincidence, disjoint and pole-edit cases. Seven support events yielded five finite events/two outside. Eight actual original Curve+Surface source0 files restored full coefficients/weights/knots/domains/IDs; raw event JSON went through the real validator and lexical -0 survived. Nine expected malformed/ID/UV/bracket/getter/underflow guards retained prior source/results. Code inspection found a possible nonzero coefficient product underflow; initial successful receipts were preserved before the concrete MIN_VALUE/positive-weight guard and changed-head final flow. No failed final build or unexpected runtime exception was reported.
+
+Observed maxima: original parameter bracket7.958078640513122e-13,43 refinement steps, support residual2.524647157997606e-13mm and actual Surface binding2.5258840164739564e-13mm, only for the recorded seeds. Native guarded D1 states remain visible. Narrow638 both-level witness passed after shared root extraction; no parent suite/inventory gate.75 CAD source inputs, no CAD dist/per-demo/helper build. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. General/higher-degree/tangent/coincident clipping/B-Rep/Boolean and commercial quality remain open; broader validation **deferred**.
+
+[640 multi-span rational Curve/affine Plane Surface intersections](https://github.com/barocss/barocss/issues/640) is **planned / assigned**, exact639 parent. Actual original knot-span extraction, shared-knot contributions and circle seam/native D1 distinctions extend the working primitive; max12 original poles/8 spans and inherited16 temporary poles are admission budgets. No640 build/run pass yet. Earlier chronological planned639 entries below are superseded by this checkpoint.
+
+
+
 ## 2026-10-07 own finite-wall section clipping — native implemented, integration pending
 
 [638](https://github.com/barocss/barocss/issues/638) is **native-implemented**, task `d2b4c008756f4e23ed2dab9df1979810dc41a9d0`, immutable637 base `0cddfb49eb37885b4ff1c2f25d643fead7df3966`. Six CAD/example paths; exact clean HEAD/parent ancestry/delta and four selected frozen receipts were checked once. One final affected CAD build and one real `--source` API/file/UV flow exited0. Evidence: `/Users/user/.barocss-ai/v3/evidence-638-cad/`, [native handoff](https://github.com/barocss/barocss/issues/638#issuecomment-6033150257). GPU serial integration636->637->638 remains pending after the current633 editor checkpoint. Native completion does not establish GPU pixels or fully-validated status.
