@@ -1,5 +1,13 @@
 # Renderer creation, updates, readback and cleanup
 
+## 2026-10-07 direct owner priority — actual XYZ transforms643
+
+The owner asked for genuine three-axis Translate, Rotate and Scale, beyond current MoveXY/numeric XYZ placement. [643](https://github.com/barocss/barocss/issues/643) is **planned/ready/assigned GPU, dispatched once** from local cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5. It will extend the SAME coherent633 scene with real XYZ translation handles, XYZ rotation rings, local-axis/uniform scale, numeric Transform properties, one-command gesture Undo/cancel and real Save/Open. **No643 build/run/availability is claimed yet.** Existing editor remains MoveXY plus numeric translation until the implementation checkpoint.
+
+Frozen authored host transform: native-local-origin pivot; world native point = translation + Rz*Ry*Rx*diag(scaleXYZ)*local native point. Normals inverse-transpose; original edges/bounds/face picking/inverse point mapping match actual transformed geometry; proper XYZ-to-GPU axis conversion once. Native dimensions/intents remain local CAD authority; affine instance scaling is owned scene state, not a new CAD dimension/solid/export certification. Explicit scenev1 Save and checked priorv0 identity rotation/scale migration planned. Translation±10000mm/angles±360degrees/positive scale0.001..100 plus actual display admission; zero/negative/reflections unsupported. Broad validation deferred.
+
+[642](https://github.com/barocss/barocss/issues/642) plate-hole UI claim/clean worktree is preserved and suspended before product edits as reported by GPU; resume it after accepted643 transform parent. CAD641 continues independently. Original633/native635..640 receipts, owner tabs/drafts/live626, inherited render/kiosk/Release stay intact. Five useful next items:643 actual transforms;641 native coplanar clip;resume642 plate adapter;own trim/sewing/Boolean535 plus coherent freeform/feature/constraint adapters;commercial assemblies/drawings/exchange503/537. Earlier active642 priority below is superseded by this direct owner steering.
+
 ## 2026-10-07 own plate/face bridge635 + native636..640 — prototype integrated
 
 Current local develop is `cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5`. Own native636..640 were reconciled once; each final task and merge affected CAD build, original source demo and short real source-host API exited0. Immutable native parents and original evidence remain. Exact receipts `/Users/user/.barocss-ai/v3/private-native-635-640-checkpoint.json` and `private-{636..640}-result.json`. No unit/readers/packed/archive/whole-workspace/numerical/performance campaigns; broader validation deferred.
