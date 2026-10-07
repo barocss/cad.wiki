@@ -1,5 +1,35 @@
 # CAD feature manual
 
+## Use the unified source-first editor615
+
+From the local repository root with existing installed dependencies:
+
+```sh
+pnpm dev:cad
+```
+
+Open the loopback address printed by the source server. The root remains canvas + Example; choose **Editor · Create / Edit** to enter the primary /workspace.html editor. Tool selection stays inside that shell. Select a real object/feature in the left list; edit actual selected native properties on the right; inspect the active shaded viewport in the centre. On compact screens the properties follow the viewport. The actual merged desktop layout has one viewport and original native parts with their parameter boundaries.
+
+- **Apply** recomputes native accepted state and the real GPU frame atomically; errors retain the prior accepted native/frame.
+- **Discard** restores applied values. Pending changes block New/tool/home navigation and guide Apply/Discard.
+- **Save** downloads the accepted native document for the active tool. Pending values are excluded visibly. **Open** reads a real file through the active native parser and recomputes/uploads the accepted result.
+- **Fit**, orbit, resize and **Edges** change the current view while retaining native state and pending edits.
+- Use the Tool menu for registered surface, Box, polygon/cutout prism, rectangle features, circle face/prism, circle height features and driven-radius features. Each tool retains its actual native file type and authority; no automatic cross-format/mixed-type project migration is supplied.
+
+Edit CAD/GPU src and reload the browser to consume the change without a dependency library build or source-server restart. Their main/types/exports expose src/index.ts; the existing source host transforms TypeScript and resolves local source imports. This is direct source development, not a dist build watcher. Artifact builds remain separate optional/final evidence checkpoints, and the public/native grammar limits remain tool-specific.
+
+[615 exact task/merge source-only flow](https://github.com/barocss/barocss/issues/615#issuecomment-6029825648) passed representative Box/driven-radius editing, genuine native files, pixel/upload lineage, dirty/error retention, source changes, desktop/compact views and GL0/errors[]. Only one native document/type is active. General multi-body projects/assemblies/gizmos/history, arbitrary revolve/sweep/loft/B-Rep/Boolean and commercial validation remain separate work. Native-valid Float32 display refusal is distinct from invalid native authoring. Broad numerical/performance/reader/parity/workspace validation is deferred; software SwiftShader is not physical-GPU performance evidence.
+
+## Unified source-first editor615 — prototype integrated locally
+
+[615 final completion](https://github.com/barocss/barocss/issues/615#issuecomment-6029825648): final task `2a6e9cdc848c8e60f72f4f7cfe6106a7fa936c47` -> local merge `f28594bc0cca4695cf36761053bf7d791807d14e`. Exact same source-only representative run passed task14.537571417s/merge13.909316167s, exit0; final affected CAD/GPU artifact builds also exit0. Actual CAD/GPU dist were unavailable during the editor run. Same-server original source change appeared after browser reload without library build/server restart, then original source was restored. Actual native Box/radius parameter edits, genuine accepted file download/read/upload/Open, dirty/error/view controls and desktop/compact layout passed. GL0/errors[], actual SwiftShader backend. Planner inspected both exact merged desktop/compact captures. Initial checkbox/layout failures and the later brand-navigation dirty correction remain preserved; earlier task/merge receipts are not substituted for the final corrected head.
+
+615 is CLOSED/**prototype-integrated**, not fully validated. One primary editor contains the native object/feature list, actual common viewport and selected properties. Nine native adapters are registered; the representative completed run exercises Box and driven-radius documents, not every legacy mode or the whole gallery. One native document/type is active at a time; mixed-type project/assembly persistence and full picking/gizmo/history remain backlog. Fresh supported tab5 shows the actual editor at the current loopback source host; previous owner tabs/drafts were preserved.
+
+CAD/GPU package main/types/exports now directly expose ./src/index.ts, matching existing kit/browser/server source entry conventions. `pnpm dev:cad` starts the source-transform editor host and `pnpm dev:gpu` is the configured GPU scene source host. There is no library dist prebuild in these development commands. `pnpm test:editor:source` is the sole representative source-only editor flow. The actual615 run proves the CAD editor source host and both original source dependency graphs; a full independent GPU-scene campaign is not claimed. [Current editor usage and limits](CAD-Manual#use-the-unified-source-first-editor615).
+
+GPU already continues the queued immutable613->616 child integration once, preserving this editor/source checkpoint. The next prepared visible slice edits actual612 meridian poles/files and displays actual613 original revolved Surface/three parameter boundaries inside the same editor; it is not dispatched before a coherent native queue checkpoint. CAD617 knot insertion remains active native implementation. Five useful follow-ups:613 integration/revolve pole tool;616 integration/two-section tool;617 original Curve refinement;547 visible XY sketch;548 circle/quarter authoring. Broader validation deferred; prior full evidence, inherited render manifest/recordings, local/private status and approved Release0.12.2 preserved. Commercial B-Rep/Boolean/detail/graphs/constraints/NURBS/exchange/assemblies and measured quality remain tracked. Earlier sections keep chronology.
+
 ## Original compatible ruled Surface616 ready; Curve refinement617 assigned
 
 [616 native handoff](https://github.com/barocss/barocss/issues/616#issuecomment-6029703554): clean `141ee972a8347cb5f666895cc1653e5adfc5f39d` from immutable613 `394089d811794b6e4cecec4bbfdd644d7c3230ad`, four CAD/cad-nurbs paths. Exact committed affected artifact build and ONE actual source API/file demo exit0. Seven skewed/rational/shifted-C0/max16/coincident/translated-section cases passed, with actual Curve/Surface blend/D1/oriented boundaries and full source0 coefficient/ID/order/-0 file adoption;12 limited refusals/getter0/prior-result reuse. No runtime correction required. The demo consumed57 CAD src inputs through installed esbuild in memory write:false, without CAD dist imports/writes or per-demo library build. The final artifact checkpoint used existing pnpm --filter @barocss/cad build:library; immutable native root has no build:cad alias, and GPU615 retains root/package-entry ownership.
