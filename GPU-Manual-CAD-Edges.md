@@ -1,5 +1,13 @@
 # CAD edges with shaded GPU geometry
 
+## Parameter authoring607 display evidence
+
+[607](https://github.com/barocss/barocss/issues/607#issuecomment-6028893560) is prototype-integrated at `13d27554ffdb026db3e164f548c5d0f90e63f377`, task `86cbb3f035e014c1057ff00265a8ed317318295b`. New native height parameter Add/Remove/reference repair rebuilds actual circle graph/599/595 shells and596 packets before complete renderer/overlay adoption. Quality/orbit/edge toggles preserve pending numeric/structural drafts. Original bottom/top/seam uses and shared upload offsets remain; actual merged two-packet388v/256tri/6paths, GL0/errors[], SwiftShader, real accepted/empty file roundtrips passed in ONE editor smoke. Planner inspected final PNG. UI cycle/reference/native-valid Float32 failure retains whole previous graph/frame/camera; native source file validity is independent. Limits remain quality2..15, <=64 points/path/up to12 paths, faceted midpoint-D1 display, not-certified/solid:false. Broader validation deferred.
+
+[611](https://github.com/barocss/barocss/issues/611) is assigned for original driven graph1 radius UI after native608/609 integration; no radius UI completion or hardware performance claim yet. [CAD parameter usage](CAD-Manual-Feature-Documents#use-height-parameter-addremove607). Earlier sections preserve historical evidence.
+
+
+
 ## Circle feature lifecycle605 — prototype integrated
 
 The existing `/workspace.html#circle-features` now preserves original bottom/top/wall seam lineage across Add/Rebind/Delete/shared-circle edits and whole replacement. Three actual per-feature596 packets194 vertices/128 triangles/3 paths each concatenate in one original-mm camera frame:582 vertices/384 triangles/9 paths; accepted position1746/normal1746/index1152/edge612 scalars exactly match original packet/range data, GL0/pageerrors[]. Planner inspected the actual merged three-native-features.png. Coincident shells require native/range/upload lineage to establish identity; material pixels alone cannot distinguish them. Quality2..15/64 points per path, maximum4 accepted features/12 original paths, accepted-only quality/orbit/edges and complete stale/refusal retention remain. [Actual usage and files](CAD-Manual-Feature-Documents#original-circle-feature-workspace605--prototype-integrated). Exact task4fc8646a44cc5c22d721d55d1454b51e66cbe70b/merge5f247f77ee055bdf755eb7bd5b5cf22554497e9b affected builds and one real smoke passed17.2s/18.3s. Software SwiftShader; facets approximate; broader validation deferred; not-certified/solid:false.607 is the assigned future parameter-authoring GUI; native606 radius-driving integration does not itself add a radius UI.

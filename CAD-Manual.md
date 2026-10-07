@@ -1,5 +1,13 @@
 # CAD feature manual
 
+## Height parameter workspace607 — prototype integrated; radius workspace611 assigned
+
+[607 completion](https://github.com/barocss/barocss/issues/607#issuecomment-6028893560): task `86cbb3f035e014c1057ff00265a8ed317318295b` -> local merge `13d27554ffdb026db3e164f548c5d0f90e63f377`. Five examples/cad-preview paths. Exact affected CAD/GPU builds and ONE real `circle-parameter-lifecycle-workspace-smoke.mjs` passed pre16.920268958s/post16.610576s exit0. Actual accepted file download/read/upload/Open, all-suppressed empty file/restore, eight-for-eight parameter replacement and whole native/display rejection retention passed; GL0/errors[], SwiftShader. Planner inspected actual merged PNG with Add length parameter controls and two original cylinders;388 vertices/256 triangles/6 original paths. Fresh IAB2 shows607 and existing owner tab/draft is preserved.
+
+[611](https://github.com/barocss/barocss/issues/611) is assigned/dispatched once to GPU after queued608->609 serial native integration. It adds explicit driven graph1 `/workspace.html#driven-circle-features` with shared literal/reference circle radius editing and actual native Save/Open. Native606 and608 own evaluation/parameter lifecycle; old graph0 mode remains strict. No profile creation/drawing or implicit migration.611 is planned, not an available completed radius GUI. CAD610 original meridian-driven NURBS revolve remains active. Five useful follow-ups:611 radius GUI;610 native revolve;547 visible XY sketch;548 circle/quarter authoring; later authored revolve part document/caps after610 native feasibility. Commercial B-Rep/Boolean/detail/constraints/assemblies/exchange and measured quality remain tracked; no solid/commercial certificate. Broader validation deferred; local/private/Release0.12.2 unchanged. Older sections retain chronology.
+
+
+
 ## Native profile lifecycle609 and next revolve child610 — 2026-10-07 KST
 
 [609 native handoff](https://github.com/barocss/barocss/issues/609#issuecomment-6028849847): clean `5c820a3e2af2a0912155b3418ee7a46d65a1e3ad` from608 `48a23e99963b73c2edff8f07d2830b85ca5680df`. Four CAD/cad-nurbs paths; affected CAD build and ONE actual native profile/file demo exit0,13 cases/26 bounded refusals. Circle and literal quarter Add/Update/Remove, explicit atomic parameter/feature repairs, eight-for-eight replacement and original curve/UV/generated-ID/source/file lineage passed. [Usage and actual limits](CAD-Manual-Feature-Documents#original-driven-circle-and-quarter-profile-lifecycle609--native-implemented). GPU received609 once after queued608/current607; integration remains pending. Interactive548 authoring and native solid certification remain planned.
