@@ -1,5 +1,48 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 native and design checkpoint: rational ruled630 complete; coherent shadcn scene scopes prepared
+
+[630 native handoff](https://github.com/barocss/barocss/issues/630#issuecomment-6031257696) is **native-implemented**, clean `93b69f184344c593d09778ccf8a423aea7a63180` from immutable628 `9087343f7b195d7a77aaaeac45b89d6004c96f28`. Planner checked clean exact head/four owned paths/frozen build.exit/demo.exit/native-head/verification/summary hashes. ONE final affected CAD artifact build and ONE actual --source API/file/5x5packet flow passed0. Eleven cases/10 guards/getter0,99 native point demo/108 reported blend observations,54 SurfaceD1 records/six genuine refused states, complete direct native coefficient/sourceModel/sign ownership and actual621 endpoint/509 orientation/628 consumer passed. Independent quadratic naive Cartesian midpoint difference0.18506593752993405mm is an actual local observation with no minimum threshold/global bound.67 actualsrc/noCADdist/per-demo build; no actual build/runtime failure, extra review/readers or broad campaign. GPU handoff once after628, preserving current owner design. Host/UI/pixels pending; broader validation deferred, periodic:false/not-certified/topologyCertified:false/solid:false.
+
+[631 explicit Bezier degree matching](https://github.com/barocss/barocss/issues/631) is **planned / assigned CAD** from immutable630. Original single-span degree1..3 sections with equal original domain and explicit target2/3 stage actual627 steps, then actual630 same-basis ruled construction. No knot/weight sign normalization or general multi-span repair. Exact original/matched Curve/step/Surface source provenance remains the planned authority; no implementation pass is claimed yet.
+
+The owner explicitly requested a proper editor design and permits shadcn for the complete UI. Actual proposal and annotated layout are local design artifacts, not live installed components. Planner's canonical host-private scene plan now freezes0..4 original Box/Circle documents, qualified object/subelement identity, native XYZ placement separate from dimensions, derived proper rotation[x,z,-y]/inverse picking, original per-native admission/serialization,512KiB scene limit, aggregate4096vertices/7938triangles/64edgepaths/4096edgepoints and one base color. Native docs/IDs stay unchanged. Public canonical CAD collection grammar is not introduced.
+
+[632 empty/mesh GPU viewport](https://github.com/barocss/barocss/issues/632) and [633 React/shadcn coherent scene](https://github.com/barocss/barocss/issues/633) are **prepared design implementation scopes**, not v3:ready dispatches or validated features.632 owns the additive no-fake-packet empty transaction/lifecycle.633 owns private examples/cad-preview React+TS+Vite source/controller/native adapters/qualified display/files/history/components and the sole shared/workspace/dev registration. Existing CAD/GPU src APIs remain framework-independent. Future genuine shadcn components use one Radix backend/resolved version lock, original stable canvas lifecycle and useSyncExternalStore; no dependencies were installed during design.
+
+New scene/Add Box/Add Circle must retain both in one canvas/list, with actual viewport/list selection, selected-only edit/move, accepted source intent Save/Open and bounded20states/8MiB common history. Existing packet concatenation and real Surface Undo/Redo are reused; earlier mode-switch smoke is not proof of this mixed-scene flow. Saved629 and queued628630 remain preserved. General gizmo/control-net/Curve/Surface/Revolve adapters follow inside THIS scene after the first coherent checkpoint. Native commercial503/537/feature/assembly/exchange/measured quality and full validation remain tracked.
+
+UI setup primary references: [Vite](https://ui.shadcn.com/docs/installation/vite), [Radix Field](https://ui.shadcn.com/docs/components/radix/field), [Radix Resizable](https://ui.shadcn.com/docs/components/radix/resizable). These support setup/component planning; they do not certify this editor or turn the SVG sketch into installed UI.
+
+### Native rational ruled Surface630
+
+Status: **native-implemented**, exact host/interactive/pixels pending. Use independent original positive weight rows while retaining an identical original Curve basis:
+
+```ts
+import { buildRationalRuledSurface } from '@barocss/cad';
+import type { Curve } from '@barocss/cad';
+const first: Curve = {
+  kind:'curve', id:'section_a', degree:2, knots:[0,0,0,1,1,1],
+  controlPoints:[[0,-0,0],[3,4,1],[8,0,0]], weights:[1,.7,1],
+};
+const second: Curve = {
+  kind:'curve', id:'section_b', degree:2, knots:[0,0,0,1,1,1],
+  controlPoints:[[0,1,5],[4,6,7],[9,0,5]], weights:[.5,1.8,1],
+};
+const result = buildRationalRuledSurface(first,second,{surfaceId:'ruled_pair'});
+// result.surface: U is original Curve parameter, V[0,1] has degree1.
+// result.model/source: accepted actual first+second+Surface source0 Model.
+// result.construction/report: direct native rows and actual rational blend/statuses.
+```
+
+Equal original degree1..3/poles2..16 and Object.is knots required; weights may differ and remain unscaled. Original domain span must be finite positive,XYZ +/-10000mm,weights1e-6..1e6,three distinct ASCII IDs1..48. Own-data snapshots1024/depth6/arrays64/records8/strings128. Complete original Cartesian coefficients/weight/knot/-0 direct copy, max16x2/32poles and complete three-object Model bit adoption. At V0/V1 original sections reproduce; at fixed U, V follows a straight segment with rational fraction using actual section denominators. It generally differs from uniform Cartesian interpolation. Existing616 equal-weight API remains unchanged and retains its linear case. Constant/coincident/C0 native data is not a regularity/solid certificate; actual D1 arithmetic/C0 refusals remain statuses after source/coefficient admission.
+
+```sh
+node examples/cad-nurbs/rational-ruled-surface-demo.mjs --source
+```
+
+Actual src imports in memory; no CAD dist/per-demo dependency build. No automatic knot matching/reversal/normalization, general loft/sweep/caps/trims/B-Rep/solid claim.631's degree matching is planned, not yet implemented. New coherent UI design632633 does not make this operation interactive. Broader validation deferred.
+
 ## 2026-10-07 native checkpoint: Surface-axis degree628 complete; rational ruled630 assigned
 
 [628 durable handoff](https://github.com/barocss/barocss/issues/628#issuecomment-6031067371) is **native-implemented** at clean `9087343f7b195d7a77aaaeac45b89d6004c96f28`, immutable627 `4d197ef55c1638d142529699afdc78468a10d86d`. Planner checked clean exact head, four owned paths and frozen native-head/verification/final build.exit/demo.exit/summary hashes. Final ONE affected CAD artifact build and ONE actual --source API/file/5x5 native packet flow passed exit0. Eleven cases/9 bounded controls,96 native Surface point/96 D1 demo observations,32 actual621 iso observations,54 constructor D1 query pairs/eight native refused states, full16 strips and complete source0 Model/coefficient/endpoint/domain/knot/sign adoption passed.66 actual src inputs/no CAD dist import/per-demo build. First source flow hit an actual esbuild parse error before cases (missing outer nested weights Array.from closing parenthesis); core-only correction ac33b631 fixed it. Original helper-logs/demo.initial.* exit1/stdout/stderr remains preserved. No extra review/reader or broad validation campaign.
