@@ -1,5 +1,9 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 coherent own plate-hole642 visible checkpoint
+
+[642](https://github.com/barocss/barocss/issues/642) prototype-integrated: task `6ed13962b9b21c1b31924cc357bf23b01fe6c94e`, merge `5e260515f244f99c89e5bb00fe2d612dbad58614` from integrated641. Real plate dimensions/hole edits, qualified original face selection/shared boundary edges, retained643 transforms/history, invalid native/display state retention and actual Save Blob/Open passed task/merge affected UI build/source flows0. [Usable same editor](http://127.0.0.1:52008/workspace.html); original owner scenes preserved. Native636 specialized own construction, not general BooleanCut. OS download delivery and broader validation deferred; first collector signedzero error preserved and corrected. Exact receipts/manual usage recorded; native644 remains queued once, next convex trim child creation and Wiki publication currently encounter GitHub server write errors. Local documentation/evidence preserved, no new user decision needed. Earlier active642 status below is superseded.
+
 ## 2026-10-07 native641 integrated; native644 complete; next convex trim contract planned
 
 - [641](https://github.com/barocss/barocss/issues/641) API/source prototype-integrated: native `408975ef801110b753fc55a7713a85586897b1e1`, task `d6293e9bc001b267f62568ce53a01d8355ff5c80`, merge `cdedbf5157fd541fd37863a79975601a28c10992`. Task/merged affected CAD build, original source flow and short source-host all0; exact merge parents and inherited work checked once. No pixel or full-validation claim.
