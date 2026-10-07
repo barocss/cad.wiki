@@ -1,5 +1,43 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 own affine Plane trim face648 — native implemented
+
+[648](https://github.com/barocss/barocss/issues/648) clean native `b673877d6b8cd8fa6e119df14c110d7db8fc0c16`, immutable645 parent `03a3b32d975efa5bc238c572396735af22d47375`. Exact clean head/ancestry/six CAD/example paths/four frozen receipt hashes/final affected CAD build and ONE actual source/file flow exit0 checked once. [Native handoff](https://github.com/barocss/barocss/issues/648#issuecomment-6041919783), `/Users/user/.barocss-ai/v3/evidence-648-cad/`. GPU received648 ONCE after queued645 at the safe owner647 boundary. **Native-implemented; no648 integrated task/merge/editor/pixel or fully-validated claim.**
+
+### Usage
+
+```js
+const face = cad.buildConvexPlanarFace(
+  actualAffinePlane,
+  {id:'native_face_loop', edges:orderedOriginalLineCurves},
+  {faceId:'native_face', evaluationId:'face_eval',
+   resultIdPrefix:'face_result', orientation:'forward'},
+);
+cad.validateConvexPlanarFace(face);
+const point = cad.classifyConvexPlanarFaceUV(face, [0.35, 0.5]);
+```
+
+Use the actual tilted/skew degree1x1 Plane with four equal positive weights, safe independent Gram axes and its original U/V domains. Supply3–8 ordered native degree1/two-pole/equal-weight finite Lines with their original arbitrary domains, strict convexity, native chart membership, homogeneous coplanarity and represented-bit XYZ closure. No synthetic Curve validates the face. Distinct caller face/evaluation/prefix identities produce bounded native vertex/edge/use/pcurve roles; prefix1–20 characters. Unsupported/unsafe/open/concave/self-crossed/uncertain input refuses.
+
+The original source0 Model retains Plane-first/authored Lines, complete coefficients/IDs/order/domains/signed zero. Separate owned topology references the genuine original Surface/Curves. Dimensionless UV pcurves keep original Line parameter domains; they are not mm source geometry. Forward face uses traverse CCW in native UV; reverse face uses traverse CW. Only directed use order/sense/vertex traversal changes when required; original authored geometry/source order stays unchanged. Actual LineD1/pcurveD1/SurfaceD1 endpoint and midpoint chains record oriented tangent/normal evidence.
+
+Queries return `inside`, `boundary`, `outside` or `outside-domain`. Chart-admitted points retain actual Surface XYZ/normal; trim-outside has no finite face hit. Outside the chart returns null point/normal without evaluating an out-of-domain Surface. Strict zero determinant identifies an edge; nonzero64-epsilon uncertainty refuses without snapping. Corners retain BOTH original edge/use/native Line-parameter contributors. Example triangle UV[.35,.5] gives XYZ[1.9,2,1.9]mm. Classification is native UV input, not a new screen/ray query.
+
+### Actual checkpoint and limits
+
+Six actual cases cover all four triangle authored-orientation/face-sense combinations, nonrectangular quadrilateral with Plane U[-2,3]/V[4,8] and arbitrary Line domains, and a same-ID boundary edit.57 real point/D1 bindings,30 UV queries, six original source0 and whole owned signed-zero file roundtrips, and12 genuine refusals passed. Seed maxima: point1.5700924586837752e-16mm, tangent1.0949389893418968e-16mm; these are local observations, not general accuracy certificates. One actual645 weighted-triangle consumer in THIS new flow checks the necessary shared-admission import. No parent replay or first build/runtime failure occurred.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/own-convex-planar-face-demo.mjs --source
+```
+
+Source flow consumed81 actual CAD src inputs with no CAD dist/per-demo/helper build; historical module hashes are retained evidence, not a per-edit inventory gate. Bounds:3–8 edges/vertices/uses/pcurves, input4096values/depth8/arrays64/records16; construction/rebuild32768/depth16/arrays256/records32. Getter/altered source/UV/interval/use/face/vertex/lineage refusals preserve accepted native/source. `incidenceValid:true` covers this admitted owned loop; `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. No triangulation/UI/ray/extrusion/holes/nonconvex/curved trim/sewing/Boolean certification. Broader suites/readers/parity/guards/numerical/performance/Review validation remains deferred.
+
+### Next function — planned649
+
+[649](https://github.com/barocss/barocss/issues/649) is assigned/dispatched once from immutable648: TWO genuine nonparallel convex affine Plane faces, common support line clipped by BOTH native UV trim loops, real finite native Line/dual UV curves/original endpoint contributors and honest empty/point/uncertainty results. Contract `own-convex-planar-face-intersection-next.md`; one final affected build/source-file flow. **Planned: no649 implementation/run/API availability yet.** Parallel/coincident overlap, general curved or hole faces, sewing/Boolean and commercial503/535/537 remain open. Earlier planned648 entries below are historical and superseded by this exact native checkpoint; their evidence stays unchanged.
+
 ## 2026-10-07 own convex native Line loop clip645 — native implemented
 
 [645](https://github.com/barocss/barocss/issues/645) clean native `03a3b32d975efa5bc238c572396735af22d47375`, immutable644 ancestor `47bcc66cb5e5e90e44521245b5ebef3fe17a4239`, four CAD/example paths. Exact clean head/ancestor/delta/four selected frozen receipt hashes/final affected build and ONE actual source flow exits0 checked once. [Handoff](https://github.com/barocss/barocss/issues/645#issuecomment-6041380534), `/Users/user/.barocss-ai/v3/evidence-645-cad/`. GPU handoff queued ONCE at safe owner647 boundary after current646; **native-implemented only, no645 task/merge/UI claim**.

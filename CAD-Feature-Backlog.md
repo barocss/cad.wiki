@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 native trim face648 complete → own dual-face intersection649
+
+- [648](https://github.com/barocss/barocss/issues/648) native-implemented clean `b673877d6b8cd8fa6e119df14c110d7db8fc0c16` from immutable645. Exact clean ancestry/six owned paths/four receipts/final build and actual source flow0 checked once: real affine Plane/native Line topology/pcurves/oriented uses,57D1 bindings/30UV queries/six source0+owned signed-zero file roundtrips/12 refusals. One concrete645 consumer covers necessary internal admission reuse. GPU handoff queued ONCE after645 at safe owner647 boundary; no integrated648/UI/certification claim.
+- [649](https://github.com/barocss/barocss/issues/649) planned/ready/assigned/dispatched once from native648. Smallest own BREP-03/04 function: TWO nonparallel convex trimmed affine Plane faces → common support line clipped against BOTH original native UV/Line loops, actual finite Line/dual UV bindings/all endpoint contributors or honest disjoint/exact point. Ill-conditioned/parallel/coincident/uncertain cases refuse; no synthetic probe, snap, mesh/external engine or Boolean certificate. Frozen contract has actual dependencies, ownership/admission/IDs/files and ONE final affected build/source flow. No649 implementation/run yet.
+- GPU646 numeric original Surface edit source/file/refusal smoke reported passed; exact final integrated checkpoint remains pending. Already-dispatched owner647 visible original boundaries/selected-pole native XYZ handles retains immediate priority, preserving52010 scene/drafts. No647 final runtime claim.
+
+Five useful follow-ups:646 checkpoint then owner647 pole movement;649 original dual-face intersection; native feature/constraint adapters; general trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Own engines/prototype-first remain; full evidence/immutable parents/first failures/render+kiosk/Release preserved. Broader validation and OS Downloads deferred. Earlier planned648/active645 chronology is superseded only where stated; no historical evidence removal.
+
 ## 2026-10-07 native645 complete → native trim face648; owner Surface handles647
 
 - Native[645](https://github.com/barocss/barocss/issues/645) clean `03a3b32d975efa5bc238c572396735af22d47375` from immutable644,4owned paths/four selected receipts/final build-source0 checked once. Actual convex finite Line loop clipping/CCW-CW/corner/seam/overlap/source bindings; first malformed DEMO alias failure and correction preserved, native leaf unchanged. GPU handoff once, no integrated645 UI claim.
