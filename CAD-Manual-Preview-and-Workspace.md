@@ -4,9 +4,9 @@
 
 ## Availability
 
-Integrated real CAD→GPU preview and default gallery. Closed-box authoring #546 and interactive sketch tools #547/#548 remain planned.
+Current source-first unified editor includes native Box/circle editing, object selection, XY movement and camera zoom (#615/#618). The dated checkpoints below are preserved history.
 
-Last checked: 2026-10-06. Both packages remain private experimental. API snippets use built local ES modules. Save Node snippets at the repository root after building the relevant package. Browser snippets require their stated host/canvas context.
+Current development uses `pnpm dev:cad` and original package `src/index.ts` imports, transformed in memory by installed esbuild. No CAD dependency build is needed for each edit. The historical built-ESM snippets below retain their separate artifact setup. Both packages remain private experimental.
 
 ## Open the tool
 
@@ -104,3 +104,62 @@ The actual composite mesh uses original per-body Surfaces/normals/UV, qualified 
 ## Parameter GUI checkpoint591
 
 Parameter Add/Delete and explicit reference repair are prototype-integrated at74261d012dae27cca111e1be3150a6a9472b274c. Actual589 transaction, retained structural drafts, accepted-only native file download/Open, original588 Surface/composite packet/edge lineage and software pixels passed exact affected pre/post runs. [Procedures and limits](CAD-Manual-Feature-Documents#visible-parameter-authoring591). No CAD/GPU renderer or schema change, union/assembly/commercial or broader-validation claim.
+
+## Unified native Revolve Surface editor623
+
+Open [Revolve Surface](http://127.0.0.1:51208/workspace.html#revolve), or choose **Revolve Surface** in the unified editor Tool menu. Use the existing source development command:
+
+```sh
+pnpm dev:cad
+```
+
+New creates a degree2 rational XZ meridian with five original poles and three
+knot spans. The left list shows the actual meridian/feature/Surface IDs and pole
+indices. Select a pole; Object edits radius and Z in mm, and dimensionless weight.
+Typing stages fields. Select further poles, then Apply adopts all unique-index
+pole edits atomically through the original native612 document API and native613
+preview. Discard clears drafts. Fixed Y, including -0, original degrees/knots/
+count/order and IDs remain. No pole Add/Remove, knot mutation, resampling or
+weight normalization is included.
+
+View controls sampling U1–2 per original meridian knot span, V2–8 per circle
+quarter and explicit forward/reverse winding/normal orientation. The three
+parameter boundaries are meridian start ring, end ring and ONE meridian seam,
+with both Surface V0/V4 bindings. They are not certified topology edges. Normals
+are actual native midpoint faceted observations. Orbit/zoom/Fit/resize/boundary
+view and sampling preserve the accepted authored document and pending edits.
+
+Save downloads accepted `barocss-z-axis-revolve-feature` version0 intent only,
+visibly excluding drafts and generated Surface/packet/report/cache/view. Open
+reads actual bytes through the strict128KiB native parser/evaluator and adopts
+only after native preview/GPU upload succeeds. Native input errors are distinct
+from native-valid Float32/sampling/display refusal. Rejected files retain the
+old accepted model/frame/camera; a native-valid display-refused file keeps its
+name/bytes and validity in the failed-file record. New/Open/tool/home navigation
+requires Apply/Discard for pending pole edits. Viewport pole picking, gizmos and
+history are not introduced.
+
+Focused source-only rerun with existing installed tooling:
+
+```sh
+PW_DIR=<installed-playwright-runtime> CHROME=<installed-chrome> BAROCSS_REVOLVE_EDITOR_EVIDENCE=<fresh-output-dir> node examples/cad-preview/revolve-editor-smoke.mjs
+```
+
+No CAD/GPU dist prebuild is required by the flow. One final affected GPU artifact
+build is a separate checkpoint. The actual flow covers curved native seed,
+first/interior/end pole selection, atomic edits, native612/613/position-upload
+lineage and changed pixels, genuine authored Save/read/Open/-0, draft/view/dirty
+and native/display/file refusal retention, released old renderer/context, one
+adjacent mode switch and desktop/compact screenshots. Broader validation remains
+deferred. This is software functional evidence, not physical GPU performance.
+
+This is one open global-Z full-turn Surface with positive-radius XZ meridian,
+not an apex/partial/arbitrary-axis/capped/trimmed/shell/solid or general commercial
+NURBS authoring certificate. Later native tools join this same editor.
+
+Completion evidence: [Issue623 completion receipt](https://github.com/barocss/barocss/issues/623#issuecomment-6030572486). Exact local task `bf716b43094fac8bf9bf64c25ba3ef21a358ae2f`,
+serial local develop merge `77c99c723095031004fef399a345fc0ce06bab8d`. Source-first flow pre/post exit0,
+final affected GPU artifact build exit0. Original first signed-zero witness failure
+is retained: its JSON-normalized expected data lost -0 while the actual authored
+file was correct; the corrected original-snapshot comparison passed. No product
+push, PR, publication, deployment or release.
