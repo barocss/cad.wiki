@@ -1,5 +1,11 @@
 # NURBS curves, surfaces and geometry queries
 
+## Authored revolve612 native completion and next preview613
+
+[612 native handoff](https://github.com/barocss/barocss/issues/612#issuecomment-6029143286): clean `293e6473e09863732479f51ec6ac94dea56718ab` from immutable610 `228537e3128769481a7b0ff423ec2ff68ee959c0`; four CAD/cad-nurbs paths. Exact committed affected CAD build and ONE actual native document/pole/source/file demo exit0,10 cases/27 limited refusals. Original cylinder/frustum/rational quadratic/cubic/decimal meridians, atomic two/three-pole and full16-pole edits, complete actual610 equality, shifted original domains, explicit meridian pole-to-Surface row bindings and genuine authored/source file readback passed. No runtime correction required.56 built modules/new z-axis-revolve-document.js and index registration proposal supplied. Native-implemented; GPU received612 once for serial integration after610. Host integration/Issue closure and editable GUI remain pending.
+
+[613 original revolved Surface preview](https://github.com/barocss/barocss/issues/613) is frozen and dispatched once to existing CAD from immutable612. Original610 construction/point/D1, every positive meridian knot span and circle quadrant feed native midpoint-D1 panels and THREE original parameter-boundary paths. No fabricated topology edge IDs. U1..2 per span/V2..8 per quarter bounds3840 vertices/1920 triangles; actual existing GPU packet maximum4096 vertices and64-point/path limit motivated the contract.613 is assigned implementation, not completed preview or GUI. GPU continues610->612; visible611 radius editor remains integrated. Five useful follow-ups:610 integration,612 integration,613 preview/next visible consumer,547 visible XY sketch,548 circle/quarter drawing. Broader validation deferred; general commercial B-Rep/Boolean/detail/graphs/NURBS/exchange/assemblies and measured quality remain tracked. Local/private/Release0.12.2 unchanged; earlier entries preserve chronology.
+
 ## Original full-turn Z-axis revolve610 — native implemented
 
 `buildZAxisRevolvedSurface(meridian, {surfaceId})` accepts one strict original positive-radius XZ Curve. Use the actual built CAD module:

@@ -1,5 +1,38 @@
 # Editable native rectangle extrusion documents
 
+## Authored revolve612 native completion and next preview613
+
+[612 native handoff](https://github.com/barocss/barocss/issues/612#issuecomment-6029143286): clean `293e6473e09863732479f51ec6ac94dea56718ab` from immutable610 `228537e3128769481a7b0ff423ec2ff68ee959c0`; four CAD/cad-nurbs paths. Exact committed affected CAD build and ONE actual native document/pole/source/file demo exit0,10 cases/27 limited refusals. Original cylinder/frustum/rational quadratic/cubic/decimal meridians, atomic two/three-pole and full16-pole edits, complete actual610 equality, shifted original domains, explicit meridian pole-to-Surface row bindings and genuine authored/source file readback passed. No runtime correction required.56 built modules/new z-axis-revolve-document.js and index registration proposal supplied. Native-implemented; GPU received612 once for serial integration after610. Host integration/Issue closure and editable GUI remain pending.
+
+[613 original revolved Surface preview](https://github.com/barocss/barocss/issues/613) is frozen and dispatched once to existing CAD from immutable612. Original610 construction/point/D1, every positive meridian knot span and circle quadrant feed native midpoint-D1 panels and THREE original parameter-boundary paths. No fabricated topology edge IDs. U1..2 per span/V2..8 per quarter bounds3840 vertices/1920 triangles; actual existing GPU packet maximum4096 vertices and64-point/path limit motivated the contract.613 is assigned implementation, not completed preview or GUI. GPU continues610->612; visible611 radius editor remains integrated. Five useful follow-ups:610 integration,612 integration,613 preview/next visible consumer,547 visible XY sketch,548 circle/quarter drawing. Broader validation deferred; general commercial B-Rep/Boolean/detail/graphs/NURBS/exchange/assemblies and measured quality remain tracked. Local/private/Release0.12.2 unchanged; earlier entries preserve chronology.
+
+### Use authored revolve document612 — native implemented
+
+```js
+import { evaluateZAxisRevolveFeatureDocument,
+  updateZAxisRevolveFeatureDocument, serializeZAxisRevolveFeatureDocument,
+  parseZAxisRevolveFeatureDocument } from './packages/barocss-cad/dist/index.js';
+const document = {
+  format: 'barocss-z-axis-revolve-feature', version: 0,
+  id: 'revolve_doc', lengthUnit: 'mm',
+  meridian: { kind: 'curve', id: 'meridian', degree: 1,
+    knots: [0, 0, 1, 1], controlPoints: [[4, -0, 0], [4, 0, 6]],
+    weights: [1, 1] },
+  feature: { id: 'revolve_feature', kind: 'z-axis-revolve', surfaceId: 'revolved_surface' }
+};
+const initial = evaluateZAxisRevolveFeatureDocument(document);
+const edited = updateZAxisRevolveFeatureDocument(initial.document, {
+  poleEdits: [{ index: 0, radiusMM: 3 }, { index: 1, radiusMM: 5, zMM: 8, weight: 0.9 }]
+});
+const text = serializeZAxisRevolveFeatureDocument(edited.document);
+// Write/read text through the caller's real filesystem or file controls.
+const reopened = evaluateZAxisRevolveFeatureDocument(parseZAxisRevolveFeatureDocument(text));
+```
+
+Only the original meridian Curve plus document/feature/surface IDs is authored. Degree1..3,2..16 positive-radius XZ poles; radius0.001..10000mm/Z±10000mm, weight1e-6..1e6 and actual native product-weight validity. IDs distinct ASCII1..48. Updates accept1..16 unique existing pole indices with radius/Z/weight changes, stage all poles before ONE actual610 evaluation, and retain IDs/degree/knots/count/order/fixedY including -0. Failure preserves caller and previous complete native output. No degree/knot/pole insertion, weight normalization, arbitrary axis or generated Surface edit.
+
+Canonical feature0/mm JSON preserves original coefficients/domain/IDs/order/-0, excludes Surface/source/report/helper/history/view/cache, max128KiB. Parser evaluates actual native geometry and refuses unknown schemas/duplicate decoded keys/getters/foreign/sparse/cyclic data. Source0 returned by native610 is a separate geometry source file. These APIs are available in the clean612 native branch; host integration remains pending. No display/Float32 validity gate, caps/trim/shell/solid certification, UI, Boolean/assembly or general parametric part completion. [Existing native revolve limits](CAD-Manual-Curves-and-Surfaces#original-full-turn-z-axis-revolve610--native-implemented).
+
 ## Driven radius workspace611 — prototype integrated locally
 
 [611 completion](https://github.com/barocss/barocss/issues/611#issuecomment-6029117423): task `093107595a5ba625e62b301325b43b374599702f` -> local merge `e63509a38b8778a21a36c545518b91cb3d91d185`. Exact affected CAD/GPU builds and ONE real `driven-circle-radius-workspace-smoke.mjs` passed before/after integration, exit0 in16.25240825s/17.474696875s. Actual accepted graph1 download/read/upload/Open, original radius/height dependency repairs, native/packet/upload lineage, draft/refusal/empty-file lifecycle and adjacent strict graph0 navigation passed. GL0/errors[], SwiftShader. Planner inspected the actual merged PNG: two shaded original parts and six original boundary/seam paths,388 vertices/256 triangles. Fresh supported IAB3 shows the completed driven mode; existing owner tabs remain preserved.
