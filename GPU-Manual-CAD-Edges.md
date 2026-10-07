@@ -1,5 +1,13 @@
 # CAD edges with shaded GPU geometry
 
+## 2026-10-07 native checkpoint: Surface split622 implemented; Curve split624 active
+
+[622 durable native handoff](https://github.com/barocss/barocss/issues/622#issuecomment-6030449513) is **native-implemented**, clean `7d4d9897693d8cd2854a44954d09517fc0eb946e` from immutable621 `be2b3f484351898fcdc627f4b3be414dcfa2d0bf`. Four owned CAD/cad-nurbs paths, final affected CAD artifact build and ONE original `--source` API/file/child-pair packet flow exit0. Actual12 cases/11 limited controls passed:216 point,216 child D1 and60 original621iso/509 opposite-oriented shared-boundary observations; full16x16 already-C0 and near15x16 refinement, actual619/620 inputs, native-valid unsafe refinement/refinement-overflow refusal/getter0/caller reuse.62 actual CAD src inputs, no CAD dist imports/writes/per-demo build; historical63 artifact modules remain evidence only. Exact head/result/build/demo frozen receipt hashes checked, no reruns. No native runtime/build failure occurred.
+
+GPU receives622 once after integrated621 at the coherent active623 editor checkpoint. Host integration and interactive Surface split/pixels are **pending**. GPU623 remains the active unified meridian/revolve editor claim; CAD[624 original Curve parameter split](https://github.com/barocss/barocss/issues/624) is separately frozen/dispatched once from native622 and acknowledged active.624 reuses actual617 insertion/direct-copy semantics and emits one two-Curve source0 Model with distinct IDs and increasing original subdomains. No completed624 native SHA/build/demo is claimed. Broader validation is **deferred**, not fully validated/commercial parity. Original coefficient data and one-sided child versus original/refined interior D1 guards remain honest; no trim/sew/topological edge/G1/G2/solid/global error certificate. All previous full evidence/local-private/Release0.12.2/inherited files are retained.
+
+---
+
 ## Current checkpoint 2026-10-07: native Surface tools integrated; unified revolve editor623 active
 
 This dated checkpoint supersedes earlier pending/active status entries below; retain those entries as implementation history.619/620/621 are CLOSED and **prototype-integrated native APIs**, after616/617, on coherent local merge `3ef562bcbdeb1391254fd1cb94297437a3b68b80`. Each immutable child delta was reconciled once. Affected CAD artifact build, the child's original `--source` demo and one actual source-host API adoption passed at task and merge. No dist inventory gate, parent suite or frontend campaign was run.
