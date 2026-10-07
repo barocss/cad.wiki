@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current native641 handoff -> coplanar Curve/Line644
+
+- [641](https://github.com/barocss/barocss/issues/641) native-implemented `408975ef801110b753fc55a7713a85586897b1e1`, immutable640 parent,4owned paths/four selected frozen receipts/final affected build-source0 checked once. Eight actual source/UV/interval/native-file cases passed; genuine original640 parent/noncoincident events remain, no mm UV source or exact sewn topology claim. GPU handoff once/integration pending after owner643, not-certified/solid:false/broader validation deferred.
+- [644](https://github.com/barocss/barocss/issues/644) ready/assigned CAD, dispatched once from641. Implement reusable own coplanar rational Curve/finite native Line intersections and collinear overlap bindings using actual affine native workplane, homogeneous roots/original domains/native D1/XYZ+dimensionless UV restrictions/owned validator/source files. One affected build and one actual source flow; no pass claimed yet, no generic curve-curve/solid Boolean completion.
+- [643](https://github.com/barocss/barocss/issues/643) active GPU direct-owner XYZ Translate/Rotate/Scale priority; [642](https://github.com/barocss/barocss/issues/642) clean plate-hole UI claim preserved/suspended before edits, resume after accepted transforms. Current working633/native635..640 evidence retained.
+
+Five named follow-ups: GPU643 actual three-axis controls and files/history; CAD644 coplanar finite Curve-Line; GPU serial641 plus preserved642; general own trims/sewing/Boolean535 and coherent freeform/feature/constraint adapters; commercial assemblies/drawings/exchange503/537. Broader validation deferred, no duplicate handoffs/dispatch/native parent campaigns/Release changes. Historical641 active/pending exact-native handoff states below are superseded.
+
 ## 2026-10-07 direct owner priority — actual XYZ transforms643
 
 The owner asked for genuine three-axis Translate, Rotate and Scale, beyond current MoveXY/numeric XYZ placement. [643](https://github.com/barocss/barocss/issues/643) is **planned/ready/assigned GPU, dispatched once** from local cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5. It will extend the SAME coherent633 scene with real XYZ translation handles, XYZ rotation rings, local-axis/uniform scale, numeric Transform properties, one-command gesture Undo/cancel and real Save/Open. **No643 build/run/availability is claimed yet.** Existing editor remains MoveXY plus numeric translation until the implementation checkpoint.

@@ -1,5 +1,30 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 finite coincident Curve clipping641 — native implemented
+
+[641](https://github.com/barocss/barocss/issues/641) clean native SHA `408975ef801110b753fc55a7713a85586897b1e1`, immutable640 parent `6e15173110a309e8bb6b658a25ec2da9ca5b65c5`, four owned paths. Exact clean HEAD/delta, four selected frozen receipts and final affected build/source flow exits0 were checked once. [Native handoff](https://github.com/barocss/barocss/issues/641#issuecomment-6034286603); `/Users/user/.barocss-ai/v3/evidence-641-cad/`, final exits `prototype-logs/{build,demo}.exit`. **Native-implemented; GPU integration queued once, no integrated UI/pixels/merge claim.** GPU643 owner transforms retain priority,642 preserved.
+
+### Usage
+```js
+// Genuine original640 Curve/affine Plane result; IDs must be distinct from all parent IDs.
+const clipped = cad.clipCurvePlaneCoincidentIntervals(parent640, {
+  evaluationId:'plane_clip_eval',
+  pieceIds:Array.from({length:32},(_,i)=>'clip_piece_'+i),
+  contactIds:Array.from({length:64},(_,i)=>'clip_contact_'+i),
+  spanBindingIds:parent640.report.coincidentSpans.map((_,i)=>'clip_span_uv_'+i),
+  pieceBindingIds:Array.from({length:32},(_,i)=>'clip_piece_uv_'+i),
+});
+cad.validateCurvePlaneCoincidentClip(clipped);
+```
+
+The API rebuild-validates640 parent, clips only genuine coincident support spans and retains original noncoincident events unchanged. Original poles/weights/domains produce a rational **dimensionless UV Curve** through actual native Plane Gram axes. Four homogeneous UV rectangle boundary equations use own roots, actual same-domain XYZ/UV split restrictions and original Curve/native Surface evaluation. UV utility coefficients/provenance are not mm source Models. Native geometry files contain actual XYZ Curve and Plane only. All-zero boundary means true overlap; contacts retain original parameter and every boundary contributor. No UV clamp/project/snap, mesh substitute or exact sewn trim topology.
+
+Limits: original positive clamped degree1/2 Curve max12poles/8spans (640);32pieces/64boundary contributions, bounded global IDs/nullable owned result, root64steps/original-width1e-12 and local binding1e-7mm. Explicit inward approximate endpoints retain root estimate/bracket/offset/UV residual, not exact trim vertices. Outcomes include mixed/finite-disjoint/overlap-boundary and unsupported uncertainty. Own result validator reconstructs original geometry, intervals, UV, roots and split lineage. Malformed identities/parent/getters and altered interval/UV/bracket/lineage refuse without changing prior native/source files.
+
+Actual eight-case source flow: rational circle/narrow rectangle4pieces8contacts; weighted nonuniform5/6; same-ID pole edit4/6; boundary overlap line1/2; contained boundary line1/0; disjoint0/0; mixed640 parent1coincident piece and unchanged isolated event; corner line1piece2contacts with four boundary contributions. Totals15coincident spans/17pieces/26contacts/28contributions/24outside intervals/51bindings/26inward approximations. Actual8original+17piece geometry source0 files recompiled full bits; whole-owned lexical-0 JSON reentered validator and dimensionless UV/root/lineage binding checks passed. Seven concrete refusals/getter0 retained files.77CADsrc/noCADdist/no per-demo/helper build, no first failure/correction or parent campaign. Seed-only observed max bracket9.77e-13/max44steps/UV-boundary9.10e-13/original-piece and Surface1.99e-15mm. All sampled original D1 in these seeds evaluated; original C0 kernel/parent-knot lineage retained, no unobserved D1 refusal claim. Not-certified/topologyCertified:false/solid:false; arbitrary trimloops/sewing/Boolean and commercial/numerical quality remain open. Broader validation deferred.
+
+[644](https://github.com/barocss/barocss/issues/644) is **planned/ready/assigned CAD, dispatched once** from641: reusable own coplanar rational Curve/finite native Line intersections and collinear overlaps on actual affine Plane chart. Original Curve/Line parameter/D1 identities, finite-vs-support-line hits, genuine UV/overlap restrictions and native files; maxdegree2/8spans and honest uncertainty. No644 build/run pass yet. General curve-curve/Boolean certification is not implied. Earlier641 planned statuses below are chronological and superseded.
+
 ## 2026-10-07 own intersections637..640 — locally prototype integrated
 
 These native own-engine APIs are now available in local develop `cb4f3bd81707dfdb45e8028b06d8c71f8dbe73a5`; usage/limits and immutable native receipts below remain authoritative. Each child was reconciled once and its task/merged affected CAD build, original source demo and short source-host API exited0. This is an API build/run checkpoint, not a pixel/editor/fully-validated/general-intersection certification.
