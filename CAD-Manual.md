@@ -1,5 +1,25 @@
 # CAD feature manual
 
+## Current checkpoint 2026-10-07: native Surface tools integrated; unified revolve editor623 active
+
+This dated checkpoint supersedes earlier pending/active status entries below; retain those entries as implementation history.619/620/621 are CLOSED and **prototype-integrated native APIs**, after616/617, on coherent local merge `3ef562bcbdeb1391254fd1cb94297437a3b68b80`. Each immutable child delta was reconciled once. Affected CAD artifact build, the child's original `--source` demo and one actual source-host API adoption passed at task and merge. No dist inventory gate, parent suite or frontend campaign was run.
+
+| Native feature | Task SHA | Local merge SHA | Actual pre / post run |
+|---|---|---|---|
+| [619 receipt](https://github.com/barocss/barocss/issues/619#issuecomment-6030293827) | `da4211f01fd3491261ceeeee33a0770b1c753c4c` | `4d96dcc021ffce69968dc1b6f331b85822901aba` | 2.550831s / 3.135921s, exit0 |
+| [620 receipt](https://github.com/barocss/barocss/issues/620#issuecomment-6030312282) | `9f268eef68ccbab8f3cec65b3cd541b312838543` | `c677128fd63519975cdd49cd1656a1673e6e7cfe` | 2.614515s / 3.172143s, exit0 |
+| [621 receipt](https://github.com/barocss/barocss/issues/621#issuecomment-6030338232) | `4fc3d2327628a0c1b769d05bf66cfe1275b0ae3b` | `3ef562bcbdeb1391254fd1cb94297437a3b68b80` | 3.162533s / 2.722599s, exit0 |
+
+Native usage remains the documented original API:619 `editSurfaceControlNet(surface,{poleEdits})` edits1..16 unique pole pairs atomically;620 `insertSurfaceKnot(surface,{axis,knot,insertions})` refines one strictly interior U or V knot using actual617 strips;621 `extractSurfaceIsoCurve(surface,{fixedAxis,parameter,curveId})` returns the increasing original varying-parameter Curve. Source0 adoption, retained coefficient bits and original math/D1 guards remain authority. Degree1..3, grid axes2..16/max256 poles, finite coordinates within +/-10000mm and weights1e-6..1e6 remain native limits. Generated/refined data is not a reverse update to meridian/ruled feature inputs.621's internal basis export does not alter the math body or add basis to the package index; all ten previous public math exports remain. These APIs have no completed interactive Surface editing, trim/sew, solid or global error certificate.
+
+[623 native meridian/revolve editor tool](https://github.com/barocss/barocss/issues/623) is frozen from this exact coherent base, dispatched once to the existing GPU Work and acknowledged active. It uses actual612 authored meridian feature files and613 native Surface preview inside the existing615/618 source-first unified editor. Planned usage: choose Revolve, select an original pole, stage radius/Z/weight changes, Apply, then genuine accepted authored Save/Open. The primary seed is a curved rational quadratic meridian; three paths are parameter boundaries. No completed623 controls or browser results are claimed yet. Existing618 Add/Move XY/selected properties/wheel zoom remains prototype-integrated; original owner tabs/drafts and live51208 verify-618 server are preserved.
+
+CAD[622 original Surface parameter split](https://github.com/barocss/barocss/issues/622) remains active from native621 `be2b3f484351898fcdc627f4b3be414dcfa2d0bf`; no final build/run/native SHA is claimed. Source-first local package imports and existing `pnpm dev:cad` remain the development path.623's checkpoint is an affected GPU artifact build and ONE focused actual source-native-file-upload-pixel browser run, without rebuilding unchanged CAD dependencies per edit.
+
+Broader unit/readers/packed/archive/parity/repository/package/gallery/workspace/numerical/performance/resource validation is **deferred**, not passed. No fully-validated or commercial-parity claim. Commercial503 parts, freeform, B-Rep/intersections/trims/Boolean/detail/feature/constraint/document graphs/assemblies/exchange/measured quality remains tracked. All work is local/private experimental; Release0.12.2, inherited render manifest/recordings and all prior full evidence remain preserved.
+
+---
+
 ## Owner editor618 priority; revolve613 integrated; Curve refinement617 native-ready
 
 Direct owner requests in Execute GPU now prioritize [618 camera wheel zoom, selected-object feedback/properties and accurate fixed lighting context](https://github.com/barocss/barocss/issues/618).618 is the one active GPU/editor claim. It reuses the source-first editor/native documents/accepted packet ranges/camera transactions; one actual Box/rectangle selection/source flow and affected GPU build are required. It is active implementation, not completed zoom/selection functionality. No new adjustable light/shadow engine, mixed native scene persistence or topology-picking certificate is claimed. The separately prepared meridian/revolve UI is deferred after the owner priority and native queue; no duplicate editor Issue or standalone page.
