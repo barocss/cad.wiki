@@ -217,3 +217,40 @@ Sampling uses uniform original parameter spacing, not arc length or equal angle.
 [#500 original geometry](https://github.com/barocss/barocss/issues/500) · [#507 analytic D1](https://github.com/barocss/barocss/issues/507). Reference: `src/types.ts`, `src/math.ts`, `src/derivatives.ts`.
 
 Existing examples: `quarter-circle.css`, `quarter-cylinder.css`, `asymmetric-patch.css`, `derivative-demo.mjs` under `examples/cad-nurbs`.
+# Original Surface control-net edits619 and next axis refinement620
+
+[619 native handoff](https://github.com/barocss/barocss/issues/619#issuecomment-6030042985): clean native `e0072a2f3544af39397c81914a1b9da4250611c6` from immutable617 `d8627a0cce75ac8e931ae5f52a672f0a36409cce`, four owned CAD/cad-nurbs paths. Final exact-head affected CAD artifact build and ONE actual source API/file/existing-packet demo both exit0. Nine cases and14 bounded controls include full16x16/16 unique edits, signed zero, equal-value singular native data, actual619 edited Surface source0 adoption, original D1 guards and oriented boundaries. The one5x5 existing tessellator consumer compared edited native UV positions and ordinary packet-file identity.59 original CAD src inputs, no CAD dist import/write or per-demo dependency build. The earlier successful premature pre-demo-delta build receipt remains preserved; the final receipts include the correct demo delta. No core/runtime defect was reported.619 is **native-implemented**, queued once after616->617 for GPU integration at the owner618 editor checkpoint. Unified control-net UI/raster and broader validation remain pending/deferred.
+
+## Use atomic original Surface control-net edits619 — native implemented
+
+Use `editSurfaceControlNet(originalSurface,{poleEdits})` from `@barocss/cad` in the619 native checkout until the serial integration is complete. The API accepts actual Surface coefficients and edits1..16 unique existing U/V pole pairs. Each edit supplies at least one explicit coordinate or weight. All requested edits are staged and the entire final Surface is validated and compiled before returning an accepted result.
+
+```ts
+import { editSurfaceControlNet, type Surface } from '@barocss/cad';
+const originalSurface: Surface = {
+  kind: 'surface', id: 'patch', degreeU: 1, degreeV: 1,
+  knotsU: [0, 0, 1, 1], knotsV: [0, 0, 1, 1],
+  controlPoints: [ [[0, 0, 0], [0, 4, 0]], [[6, 0, 0], [6, 4, 1]] ],
+  weights: [[1, 1], [1, 1]],
+};
+const accepted = editSurfaceControlNet(originalSurface, {
+  poleEdits: [{ uIndex: 1, vIndex: 1, zMM: 2, weight: 1.25 }],
+});
+// accepted.surface is the actual compiled edited Surface.
+// accepted.source / sourceVersion:0 / model preserve the native coefficients.
+// accepted.provenance distinguishes requested and actually changed fields.
+```
+
+The original ID, U/V degrees, knot vectors, parameter domains, pole ordering/counts and unrequested coordinate/weight bits remain unchanged, including directly copied -0. Degrees1..3; rectangular grids2..16 on each axis/maximum256 poles; coordinates within +/-10000mm; weights1e-6..1e6; ASCII ID1..48. Unknown fields, duplicate indices, missing fields, invalid indices/ranges and getters refuse before adoption. Complete staged validation admits equal requested values and singular/coincident native data when original validators admit it. The source string is literal native source0 and the result Model is compiled from it; ordinary mesh/packet JSON is not authoring authority.
+
+Editing a copied extrusion/revolve/ruled Surface yields a **directly authored detached Surface**. It does not repair or reverse-write the original meridian, section Curves or feature documents. Observed before/after UV point changes describe the effect of coefficient editing. They do not certify global shape bounds, regularity, continuity, normals, topology or a solid. Existing D1 guards and existing faceted/area-weighted preview approximation remain unchanged. `geometricValidity:'not-certified'`, `topologyCertified:false`, `solid:false`.
+
+Actual source-mode example in the native checkout:
+
+```sh
+node examples/cad-nurbs/surface-control-net-demo.mjs --source
+```
+
+The recorded native run writes real original/edited Surface data, source0 files, compiled Models, provenance/reports and one ordinary edited packet. Private receipts: `/Users/user/.barocss-ai/v3/evidence-619-cad`. An affected final artifact build is a completion checkpoint; development source imports do not require per-edit dist builds. No fresh broad campaign was run.
+
+[620 original rational Surface U or V knot insertion](https://github.com/barocss/barocss/issues/620) is frozen and dispatched once from immutable619. Planned `insertSurfaceKnot(surface,{axis:'u'|'v',knot,insertions})` reuses617 on original rational control strips, stages the complete net and adopts actual single-Surface source0. One axis per call, explicit1..3 strictly interior insertions, final multiplicity<=selected degree and final grid<=16x16. Original ID/degrees/domains/nonselected knots and directly unaffected bits remain the contract. This is **assigned implementation**, not completed Surface refinement or shape-preservation evidence. One affected build and one actual source API/file/small existing-packet demo are required; UI and broader validation are deferred. Knot removal/degree/fit/G1/G2, loft/sweep/caps/trims/B-Rep/Boolean/detail/graphs/assemblies/exchange and measured quality remain tracked.
