@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 visible transform643 checkpoint -> native641 and preserved plate editor642
+
+- [643](https://github.com/barocss/barocss/issues/643) prototype-integrated, task `00e25125978b43854dc2952facc35f9520696709`, merge `fb8aa03464702c56f38712f7872f1d1f94149a95`. Actual task/merge UI builds+short source flows0, ten trusted XYZ/ring/axis+uniform drags, one-command UndoRedo/native dimension retention/actual transformed geometry-normals-edges-bounds-face picking/refusal/Save Blob-Open/v0 migration. Usable source editor52006 and final capture inspected; original52002 owner work retained. OS Downloads and physical Escape during held drag unverified/deferred; controlled Escape handler evidence only. Broader validation deferred, no full633 replay or commercial/solid/export claim.
+- GPU existing next phase sent once: serial native[641](https://github.com/barocss/barocss/issues/641) exact clean408975ef801110b753fc55a7713a85586897b1e1 (already handed off once), then resume preserved[642](https://github.com/barocss/barocss/issues/642) own plate-hole UI on accepted643 transforms/scenev1. Retain actual Save Blob/Open evidence policy, no denied-access/download bypass or duplicate claim.
+- CAD [644](https://github.com/barocss/barocss/issues/644) active from immutable641, own coplanar finite Curve/Line intersections and overlap bindings, no final build/run yet.
+
+Five useful follow-ups: preserve completed643 actual three-axis workflow; integrate641/resume642 practical plate adapter; implement644 reusable native intersections; general own trim/sewing/Boolean535 and coherent freeform/feature/constraint adapters; commercial assemblies/drawings/exchange503/537. Native644 independent of GPU integration. Inherited render/kiosk/approved Release0.12.2/full evidence retained. Older active643/suspended642 statuses below are chronological and superseded by this bounded continuation.
+
 ## 2026-10-07 current native641 handoff -> coplanar Curve/Line644
 
 - [641](https://github.com/barocss/barocss/issues/641) native-implemented `408975ef801110b753fc55a7713a85586897b1e1`, immutable640 parent,4owned paths/four selected frozen receipts/final affected build-source0 checked once. Eight actual source/UV/interval/native-file cases passed; genuine original640 parent/noncoincident events remain, no mm UV source or exact sewn topology claim. GPU handoff once/integration pending after owner643, not-certified/solid:false/broader validation deferred.
