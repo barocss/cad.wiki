@@ -1,5 +1,42 @@
 # Editable native rectangle extrusion documents
 
+## Original circle feature lifecycle603 — native implemented
+
+Native `c42e4a73c29fdf8abdac057a896515898eabc15a` from immutable601 `fa508153429ab96832ad3b622d744a2bb3eb7458` is clean; four CAD/cad-nurbs paths, exact affected build and ONE actual lifecycle/native/file/separate-packet demo exit0. [Native handoff](https://github.com/barocss/barocss/issues/603#issuecomment-6028045455). Host integration is queued once to GPU after current602; this native result does not add feature creation UI.
+
+### Add, rebind and remove original features
+
+Import `editSketchCircleFeatureGraphFeatures` from the actual built CAD library. Pass the accepted graph plus required `featureOperations` (1..8); optional `parameterEdits` and `sketchEdits` use existing601 and587 definitions.
+
+```js
+const added = editSketchCircleFeatureGraphFeatures(graph, {
+  featureOperations: [{kind:'upsert', feature:{
+    id:'feature_C', kind:'xy-circle-extrude', profileId:'circle_A',
+    shellId:'shell_C', distanceParameterId:'base', suppressed:false
+  }}]
+});
+const rebound = editSketchCircleFeatureGraphFeatures(added.document, {
+  featureOperations:[{kind:'upsert', feature:{
+    ...added.document.features.find(f => f.id === 'feature_C'),
+    profileId:'circle_B', distanceParameterId:'raised'
+  }}],
+  parameterEdits:[{parameterId:'base', definition:{kind:'literal',valueMM:8}}]
+});
+// This example assumes accepted graph has circle_A/circle_B and base/raised.
+// Use the existing serialize/parse graph0 APIs on rebound.document.
+```
+
+Existing feature id/kind/shellId and slot remain; only profile/height reference and suppression change. Fresh IDs append. Remove uses `{kind:'remove',featureId}` and must name a starting feature once. All feature/parameter/sketch operations apply before final reference/native evaluation, allowing explicit same-batch removal/rebinding repairs. No implicit cascade. Final1..4 features; working<=8 permits four creates and four removals. All-suppressed is valid, empty final graph refuses. Starting authored and generated native IDs remain reserved even after deletion; no identity recycling or automatic rename. Original shared profiles and native derived bindings remain authoritative.
+
+Actual run proves A/B/C shared-height add/rebind; atomic A feature/circle removal; fresh D circle/feature/height edits; full four-for-four replacement; real native file write/read/parse preserving signed zero and IDs;22 limited refusals/getter0/prior-output reuse. One separate596 k8 output has194 vertices/128 triangles/three original paths. Native-valid distant tiny circle does not depend on Float32 preview admission. Graph0 file contains only authored data, no operations/cache/mesh/view/history.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/sketch-circle-feature-lifecycle-demo.mjs /tmp/barocss-circle-feature-lifecycle
+```
+
+Native limits remain8192 values/depth10/arrays64/records12/strings128; JSON128KiB. Separate candidate shells are not certified solids or general topology history: wholeGraphCertified:false, topologyCertified:false, solid:false. Broader validation deferred. [604](https://github.com/barocss/barocss/issues/604) native height-parameter Add/Delete/reference repair is ready/dispatched from603. [605](https://github.com/barocss/barocss/issues/605) corresponding feature Add/Rebind/Delete UI has an executable plan but is blocked until current602 finishes;603 integrates once before that UI. Parameter lifecycle604 is independent of605. Commercial radius driving, general constraints, revolve/sweep/loft, Boolean/detail operations, NURBS editing, STEP and assemblies remain tracked.
+
 ## Original circle extrusion intent599 and next graph601
 
 [599](https://github.com/barocss/barocss/issues/599#issuecomment-6025456695) is prototype-integrated from native38a5201d atad8100e7: exact taskbcaa2622/merge affected build/native-file demo/host import pre14.6s/post21.0s exit0,51served/50runtime modules. [Integration receipt](https://github.com/barocss/barocss/issues/599#issuecomment-6025572858).[600 UI](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is now prototype-integrated with real numeric edit/accepted-only file/native-GPU display evidence. [Actual API, format, usage and limits](CAD-Manual-Extrusion#authored-circle-extrusion-feature599--prototype-integrated). One original circle and authored positive fractional height; atomic centre/radius/height edits, real native Save/Open and stable nine authored identities. Native-valid input may persist even when separately596 refuses Float32 display; native admission has no preview dependency.599 is a single-feature document, not a general dependency graph.

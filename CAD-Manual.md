@@ -1,5 +1,7 @@
 # CAD feature manual
 
+[603 native feature Add/Remove/Rebind usage](CAD-Manual-Feature-Documents#original-circle-feature-lifecycle603--native-implemented) is now available on clean native c42e4a73 with actual API/file smoke; host integration is queued after602.604 native parameter lifecycle is ready/dispatched, and605 feature lifecycle UI is prepared but blocked by602 completion.
+
 ## Current visible circle editor600
 
 [600 original circle extrusion editor](CAD-Manual-Extrusion#original-circle-extrusion-editor600--prototype-integrated) is prototype-integrated at8e9cf6f7. Open root **Circle prism · Create / Edit** or `/workspace.html#circle-prism`: centre/radius/height Apply, Discard/New, original three edges, display sampling2..15, Fit/orbit and real native accepted-only Save/Open. Actual file/native/display-failure smoke passed on committed/merged heads; deeper validation deferred. Faceted wall/noncertified solid limits remain.[601 shared-height graph](CAD-Manual-Feature-Documents#original-circle-feature-graph601--native-implemented) is prototype-integrated at eff0da29 ([receipt](https://github.com/barocss/barocss/issues/601#issuecomment-6027969844));602 corresponding multiple-feature editor is ready/dispatched and603 native feature lifecycle is active.
