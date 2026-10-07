@@ -1,5 +1,9 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 Surface646 integrated; requested pole drag647 active
+
+[646](https://github.com/barocss/barocss/issues/646) exact task `dc07aa9c568a73c6bf327a7436beffd51e5e8c91` / merge `fbed24f73e43f7ee74b351ef465e1df6924985a0`, expected parents/eight private paths/inherited work and task/merged affected build/source-browser flows0 reconciled ONCE. Same coherent Part scene now admits original source0 Surfaces, up to16-pair numeric pole edits, history, real native UV/boundaries/normals/buffers and actual accepted Save Blob/Open. First failures retained/fixed; OS Downloads and broad validation deferred. [647](https://github.com/barocss/barocss/issues/647) owns visible boundaries/selected native pole XYZ handles at this accepted646 base, already dispatched ONCE; wiring/styles reported, final real drag checkpoint pending. Native648 queued once after645; CAD649 already dispatched independently. Earlier646 integration-pending chronology below is superseded; native/commercial/certification limitations remain.
+
 ## 2026-10-08 native trim face648 complete → own dual-face intersection649
 
 - [648](https://github.com/barocss/barocss/issues/648) native-implemented clean `b673877d6b8cd8fa6e119df14c110d7db8fc0c16` from immutable645. Exact clean ancestry/six owned paths/four receipts/final build and actual source flow0 checked once: real affine Plane/native Line topology/pcurves/oriented uses,57D1 bindings/30UV queries/six source0+owned signed-zero file roundtrips/12 refusals. One concrete645 consumer covers necessary internal admission reuse. GPU handoff queued ONCE after645 at safe owner647 boundary; no integrated648/UI/certification claim.
