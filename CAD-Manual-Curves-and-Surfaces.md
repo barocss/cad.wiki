@@ -1,5 +1,34 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 multiple-span Curve/Plane640 — native implemented, finite coincidence clipping641 planned
+
+[640](https://github.com/barocss/barocss/issues/640) is **native-implemented**, exact clean task `6e15173110a309e8bb6b658a25ec2da9ca5b65c5`, immutable639 parent `b586cfdae9b7b66844823e369dddcd7f37f30b43`. Four owned CAD/example paths; exact HEAD/clean/ancestry/delta, four selected frozen receipts and final affected build/source exits0 checked once. [Native handoff](https://github.com/barocss/barocss/issues/640#issuecomment-6033879970), evidence `/Users/user/.barocss-ai/v3/evidence-640-cad/`. GPU active serial636..640 queue and real635 display remain separate; no640 pixel/integration claim. Public637/638/639/root/evaluator/compiler parents were unchanged.
+
+### Usage
+```js
+// Four-span original rational Curve and genuine affine native Plane Surface.
+const hit = cad.intersectCurveWithAffinePlaneSurface(
+  fourSpanCurve, affinePlane, {
+    evaluationId: 'multispan_eval',
+    derivedSpanIds: ['span_a', 'span_b', 'span_c', 'span_d'],
+    pointEventIds: ['hit_a', 'hit_b', 'hit_c', 'hit_d'],
+  },
+);
+cad.validateCurveAffinePlaneIntersection(hit);
+```
+
+Provide enough distinct bounded IDs for the actual span/event capacity; IDs must not collide with original Curve/Surface/evaluation IDs. Supported Curve: positive rational nonperiodic clamped degree1/2, max12 original poles/8 nonzero spans, internal multiplicities up to degree, original native domain. Actual own splitCurveAtParameter produces Bezier spans retaining source coefficients and original-domain provenance; existing639 intersects each with the real affine Plane Surface. Temporary parent split/insertion bound16 poles remains. Unsupported discontinuity/degree/domain/unsafe arithmetic or insufficient identity capacity refuses.
+
+Events are evaluated against the ORIGINAL complete Curve; extraction differences and native Surface UV bindings are observed. Only exactly equal original parameters at shared knots consolidate, retaining both contributions and actual neighboring sides. World-coincident different parameters never merge: actual circle seam0/4 remained separate IDs despite same XYZ/UV. Original whole-curve C0 derivative refusal survives even when a derived endpoint differentiates. Mixed coincidence is reported per-span; control-hull-contained versus finite containment not-proven stays explicit. Root/tangent/UV-domain uncertainty retains639 refusal policy. Limits:32 contributions/16 consolidated events/8 spans, no global topology/accuracy certification.
+
+The one final source flow accepted original circle secant, knot/seam, finite rectangle outside hits, nonuniform weighted native[2,7] Curve, same-ID pole edit, mixed coincident spans, unproven containment and disjoint cases. Recorded17 events/19 contributions/14 finite/3 outside,32 one-sided observations;18 actual native splits/26 spans, at most9 temporary poles. Original/child maximum difference4.649788117795803e-16mm and original plane residual1.7323920076250943e-12mm describe only the seeds. Eight original and26 derived source0 files restored complete native Models, original signedzero/IDs and actual split provenance; lexical-0 owned result JSON went through the actual validator. Eight malformed/altered UV/contribution/getter guards preserved prior source/results.76 CAD src inputs, no CAD dist/per-demo/helper build; no first build/runtime failure or parent campaign.
+
+`geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. Higher degrees, exact tangent predicates, coincident finite-domain interval clipping, arbitrary trim loops/sewing/Boolean/commercial quality remain open. Broader validation **deferred**.
+
+[641 own coplanar Curve interval clipping/native Plane UV bindings](https://github.com/barocss/barocss/issues/641) is **planned / assigned** from exact640 native, dispatched once. It resolves the real finite-containment-not-proven interval using original rational UV Curves/four homogeneous native rectangle boundaries/true XYZ-UV restrictions and explicit numerical endpoint/contact/overlap semantics. It does not implement arbitrary trimmed-face topology or sewing. No641 build/run pass yet. Earlier planned640 chronological entries below are superseded.
+
+
+
 ## 2026-10-07 reusable Bezier Curve/Plane Surface intersection639 — native implemented
 
 [639](https://github.com/barocss/barocss/issues/639) is **native-implemented**, clean task `b586cfdae9b7b66844823e369dddcd7f37f30b43`, immutable638 parent `d2b4c008756f4e23ed2dab9df1979810dc41a9d0`. Six owned CAD/example paths, four selected frozen receipt hashes, exact clean HEAD/ancestry and final affected build/source-flow exits0 checked once. [Native handoff](https://github.com/barocss/barocss/issues/639#issuecomment-6033557738), evidence `/Users/user/.barocss-ai/v3/evidence-639-cad/`. GPU queue636->637->638->639 is pending after633; no pixel/integration/fully-validated claim.

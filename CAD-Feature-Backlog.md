@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current native multispan640 -> finite coincident interval641
+
+- [640](https://github.com/barocss/barocss/issues/640) native-implemented clean `6e15173110a309e8bb6b658a25ec2da9ca5b65c5`, immutable639 parent. Four owned paths/four selected frozen receipts/final affected build-source-file exits0 checked once, GPU handoff once. Actual original-domain Bezier extraction and full Curve/native Surface events; exact shared-knot contributions, original C0 guard and distinct seam0/4 survive. Full original/derived native files and owned result validation passed. No first failure, parent replay or inventory gate; not-certified/solid:false.
+- [641](https://github.com/barocss/barocss/issues/641) ready/assigned CAD, dispatched once from exact640. Resolve actual coincident interval finite-domain uncertainty with own genuine rational UV Curve, four native affine Surface rectangle boundary equations and same-domain XYZ/UV restrictions. Honest overlap/contact/disjoint/numerical endpoint/refusal evidence; finite plane-domain clip is not arbitrary trimmed-face topology/sewing/Boolean. One affected build/source-file flow; no run pass yet.
+
+Useful next work: complete active GPU native636..640 adoption/635 real face display; implement641; extend one coherent633 editor with native freeform/feature adapters; own native trim loops/sewing/Boolean535; commercial constraint/assembly/drawing/exchange503/537. Current working editor HEAD6346e847 and original full receipts remain preserved. Broader validation deferred, no repeated visible notification/dispatch, external references only. Earlier planned640 statuses below are chronological and superseded.
+
+
 ## 2026-10-07 current editor633 camera correction
 
 Current task `e2c6b444411c28d0bb138d8c564c978586cce567`, local merge `6346e847ac7192c5aed98912b391776739ea6eec`. Final tall-view Fit defect fixed in two private editor camera/aspect files; affected task/merge UI builds0 and focused actual normal/tall two-body projected-vertex Fit witnesses passed (inside frustum/positivew/GL0). Earlier full functional flows remain preserved at original ecbc50b3/2496cfbb; no claim they were rerun at this camera correction head. Native queue636..639/635 and CAD640 active status unchanged; broader validation deferred. Original visible checkpoint already notified once.
