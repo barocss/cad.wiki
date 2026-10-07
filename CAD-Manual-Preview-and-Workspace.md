@@ -1,5 +1,40 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-07: own circular-hole plate636 native implementation
+
+Status: **native-implemented; prototype integration and GPU browser proof pending**. [Native handoff](https://github.com/barocss/barocss/issues/636#issuecomment-6032571624): clean `4cc4f08e2f2ffe6623ce0591b15873a1933515ee` from coherent `6e21c6ab711bb7d89899352924b2fa72c0d41638`, five CAD/example paths. Planner checked exact clean head/base/delta, seven selected frozen receipt/DTO hashes and actual final build.exit/demo.exit0. One affected CAD build plus one real --source API/file/mesh flow consumed70 CAD src inputs, without CAD dist or per-demo library build. No external kernel/tessellator was used and no first build/runtime failure was reported.
+
+Usage from the actual native README:
+
+```js
+const native = cad.buildOwnPlateCircularHole({
+  bodyId: 'plate_body', featureId: 'plate_hole',
+  parameterIds: {
+    width: 'plate_width', height: 'plate_height', thickness: 'plate_thickness',
+    centerX: 'hole_center_x', centerY: 'hole_center_y', radius: 'hole_radius',
+  },
+  widthMM: 80, heightMM: 40, thicknessMM: 8,
+  centreMM: [40, 20], radiusMM: 5,
+});
+const preview = cad.tessellateOwnPlateCircularHole(native.bundle, {
+  context: {
+    documentId: 'plate_document', bodyId: 'plate_body',
+    documentRevision: 'document_initial', kernelResultRevision: 'kernel_initial',
+    topologyRevision: 'topology_initial', taskToken: 'task_initial',
+  },
+  segmentsPerQuarter: 4,
+});
+```
+
+`buildOwnPlateCircularHole` returns `{bundle,report}`; preview returns `{mesh,provenance,report}`. Dimensions are safe integers1..10000mm; the inherited native circle radius is **.001..10000mm**, with strict represented clearance from all rectangular sides. There is one contained circular through-hole in a plate at origin/+Z, not arbitrary Boolean. The native bundle retains7 real Surfaces/10 vertices/15 shared edges/9 loops/30 opposite uses, genuine cap rational pcurves and inward cavity wall/seam. Seven face source0 Models write/read/compile actual geometry; owned topology is a separate explicit artifact, not new Part grammar.
+
+The actual initial80x40x8/r5, width100 with unchanged absolute centre/IDs and radius6 runs each generated7 face chunks/256 vertices/128 triangles. Offset-centre run generated7/244/122; sampling2 and8 generated160/80 and448/224 vertices/triangles. Sampling is2..8 per quarter/default4; curved trim display is faceted, original rational circle remains authority. Actual Surface UV/D1 panel normals/sense, incidence, cutout/material and source/file ownership were observed. Five real refused candidates preserved accepted request/native/display/context; a local exact-context example preserved pinned old references and refused rebind into new result. The GPU public resolver/pixels remain635 proof, not established by the native demo.
+
+DTO budgets:64 chunks/4096 aggregate vertices/7938 triangles. Body ID ASCII1..32; feature/parameter IDs1..48, distinct. Native and display acceptance remain separate. Volume/areas are analytic authored-family references only. `geometricValidity:'not-certified'`, `topologyCertified:false`, `solid:false`. No certified solid/manufacturing volume/general intersections/Boolean/persistent naming/commercial parity or fully-validated status. Broader validation is **deferred**; all original evidence/parents/Release remain preserved. Native DTOs were handed to GPU once while immediate633 editor work continues.
+
+[637 own transverse plane-cylinder intersection](https://github.com/barocss/barocss/issues/637) is **planned / assigned** to CAD as the next535 BREP03/04 child from immutable636. It constructs an actual native full section Curve and both genuine plane/wall UV mappings, including rational-parameter/seam handling. Supported affine graph planes and full strictly-contained axial curves only; vertical/partial/touching/general intersections remain unsupported. No637 build/run pass is claimed yet.
+
+
 ## 2026-10-07: actual Part editor implementation started
 
 The owner requests the functional editor now. Existing [633](https://github.com/barocss/barocss/issues/633#issuecomment-6032519235) is **planned / actively implementing**, in isolated `codex/coherent-editor-633` from local develop `6e21c6ab711bb7d89899352924b2fa72c0d41638`. Supporting [632](https://github.com/barocss/barocss/issues/632#issuecomment-6032531851) has one disjoint GPU viewport helper claim. The current contracts supersede their historical design-only notices below. The first three-pane Part screen uses existing own-native Box/Circle intent for one scene, shared qualified selection, selected-only dimensions/placement, bounded common history and genuine accepted Save/Open. This bounded adapter flow does not define the full commercial CAD document model or establish assembly/drawing/solver capability.
