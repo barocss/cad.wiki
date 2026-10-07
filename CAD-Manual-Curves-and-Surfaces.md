@@ -1,5 +1,38 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 own finite-wall section clipping — native implemented, integration pending
+
+[638](https://github.com/barocss/barocss/issues/638) is **native-implemented**, task `d2b4c008756f4e23ed2dab9df1979810dc41a9d0`, immutable637 base `0cddfb49eb37885b4ff1c2f25d643fead7df3966`. Six CAD/example paths; exact clean HEAD/parent ancestry/delta and four selected frozen receipts were checked once. One final affected CAD build and one real `--source` API/file/UV flow exited0. Evidence: `/Users/user/.barocss-ai/v3/evidence-638-cad/`, [native handoff](https://github.com/barocss/barocss/issues/638#issuecomment-6033150257). GPU serial integration636->637->638 remains pending after the current633 editor checkpoint. Native completion does not establish GPU pixels or fully-validated status.
+
+### Usage
+```js
+const shell = cad.buildXYCirclePrismShell(
+  { kind: 'circle', id: 'clip_circle', center: [2, -3], radius: 4 },
+  { shellId: 'clip_shell', heightMM: 6 },
+);
+const clipped = cad.intersectFiniteXYCirclePrismWallWithPlane(shell.bundle, {
+  curveId: 'clip_section', planeId: 'clip_plane',
+  planePcurveId: 'clip_plane_uv', wallPcurveId: 'clip_wall_uv',
+  evaluationId: 'clip_eval_initial',
+  slopeX: 1, slopeY: 0, zInterceptMM: 1,
+});
+cad.validateFiniteXYCirclePrismPlaneIntersection(clipped);
+```
+
+Original circle-cylinder geometry and affine graph plane remain authority. The operation finds the original rational section's intersections with z0 and z=height, then restricts XYZ, planeUV and wallUV Curves to the same original parameter intervals. Public637 still admits only its full strictly contained section. The shared constructor is explicitly derived infinite-support geometry, not an admitted finite-wall result.
+
+Actual outcomes are curve-segments, isolated-touch, coincident-boundary and disjoint. The h6/z=x+1 seed produced4 root events/4 quarter pieces; h10/z=x+6 produced2/4. Edited h6/z=x+1.5 retained authored IDs with a new evaluation. A cardinal tangent produced one touch and two crossings; seam touch retained equal world position with distinct wallUV u0 andu4. Horizontal z0 produced coincident-boundary; z12 was disjoint. These finite examples do not prove arbitrary surface intersections.
+
+Roots use actual quarter homogeneous Bernstein Z-level*W coefficients, stable quadratic estimates and bounded brackets. Strict same-sign coefficient hulls exclude irrelevant interior roots. The first two tangent refusals were preserved in before-tangent-fix outputs; a concrete root-exclusion correction preceded the successful final flow. Distinct close roots are not tolerance-merged. Maximum64 refinements/root, target parameter width1e-12 and local binding comparison1e-7mm are prototype policies. Actual observed maximum bracket width9.094947017729282e-13,40 refinement steps and root residual1.4508793543715165e-12mm describe only the recorded seeds.
+
+Approximate inward endpoints carry bracket/residual/offset evidence and must pass the real native Surface domain. Root estimates outside that domain are marked explicitly; UV/geometry are never clamped or snapped. Max24 events/pieces is an admission budget. Twenty piece and seven support source0 files restored full original Models; raw UV files went through the actual owned validator.100 piece observations,12 inward approximations and84 original derivative guard states retained genuine C0 refusals. Six malformed/altered interval/UV/getter controls preserved prior accepted source/results.
+
+No exact cap sewing, trimmed-face construction, Boolean/solid certification, periodic continuity or global numerical guarantee follows. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`, `periodic:false`. CAD source imports were used; no CAD dist, per-demo/helper library build or inventory gate. Broader unit/reader/parity/repository/gallery/numerical/performance validation is **deferred**.
+
+[639 reusable rational Bezier Curve/affine Plane Surface intersections](https://github.com/barocss/barocss/issues/639) is **planned / assigned**, base638. Degree1/2 single-span positive-weight Curves, actual tilted affine native Surface, original parameter/bracket/UV and finite-domain distinctions advance535 BREP02. Its build/run has not occurred.
+
+
+
 ## 2026-10-07: own transverse plane/cylinder intersection637
 
 Status: **native-implemented; local integration and editor display pending**. [637 handoff](https://github.com/barocss/barocss/issues/637#issuecomment-6032729626) is clean `0cddfb49eb37885b4ff1c2f25d643fead7df3966` from immutable636 `4cc4f08e2f2ffe6623ce0591b15873a1933515ee`, four CAD/example paths. Exact head/base/clean delta, four selected frozen receipt hashes and final build.exit/demo.exit0 were checked. One affected CAD build and one actual source/API/file/UV run consumed71 CAD src inputs, no CAD dist/per-demo/helper build or external engine. GPU handoff delivered once for serial636->637 integration; current633 functional editor priority remains.

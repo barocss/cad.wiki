@@ -1,5 +1,15 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current checkpoint: finite clipping638 and reusable curve/plane639
+
+- [638 own finite cylinder-wall section clipping](https://github.com/barocss/barocss/issues/638): native-implemented `d2b4c008756f4e23ed2dab9df1979810dc41a9d0` from immutable637 `0cddfb49eb37885b4ff1c2f25d643fead7df3966`. Six owned paths, four selected frozen receipts and final affected build/source-file-UV exits0 checked once. Explicit native segment/touch/coincident/disjoint outcomes, root brackets and inward approximation limits; first tangent refusals preserved. GPU handoff once; serial636->637->638 remains pending after633. No sewn-cap/Boolean/solid/full-validation claim.
+- [639 rational Bezier Curve/affine Plane Surface intersections](https://github.com/barocss/barocss/issues/639): ready/assigned CAD from exact638 native, dispatched once. Reusable own degree1/2 single-span Curve versus real tilted affine Surface; homogeneous roots, original native parameters/UV, finite rectangle support distinctions and source-file/owned event flow. This advances535 BREP02 beyond cylinder-specific sections; no build/run pass yet. Contract `own-bezier-curve-plane-intersection-next.md`.
+- [633 actual Part editor](https://github.com/barocss/barocss/issues/633): running at `http://127.0.0.1:52002/workspace.html`. Source flow-pre reports actual same-scene Box/Circle, selection/edit/MoveXY/UndoRedo, native SaveOpen, invalid native/display retention and compact behavior. Official shadcn Radix/new-york-v4 provenance and private importer versions recorded; first registry alias build failure and correction retained. Current source is not a final immutable/merged checkpoint. Final evidence remains pending; preserve owner tabs and immediate UI priority.
+- [632 empty/mesh viewport](https://github.com/barocss/barocss/issues/632): GPU reports task prefix1b3de8ec merged once as `3bbb97342720b59f7af0b30fb0866317b2e0c22d`, source empty/Box/refusal/resource flow exit0 with GL0/errors[]. Exact final receipt reconciliation remains pending alongside633.635 clean own native face bridge remains pending real636 source display evidence.
+
+Useful follow-ups: finish visible633; adopt queued636/637/638 and real635 face display; implement reusable639; later own trim/sewing/native Boolean children535; commercial native constraint/assembly/drawing/exchange503/537. No extra research/readers/whole-workspace validation gate. Broader validation deferred. Own CAD/GPU engines only; external projects remain references. The chronological earlier planned638 entry below is superseded by this checkpoint.
+
+
 ## 2026-10-07 current own intersection children
 
 - [636 own circular-hole plate](https://github.com/barocss/barocss/issues/636): native-implemented4cc4f08e, affected build/source-file-mesh run0; prototype integration/pixels pending, bounded analytic family/not-certified/solid:false.
