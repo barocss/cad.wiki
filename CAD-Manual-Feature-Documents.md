@@ -1,5 +1,9 @@
 # Editable native rectangle extrusion documents
 
+## Original parameter and driven-radius native integrations —2026-10-07 KST
+
+[604 integration](https://github.com/barocss/barocss/issues/604#issuecomment-6028706281): native15de86e5316d43d1b32b1a8de05d50051bfa22af reconciled once as taske0e4853129a6f9e60b06414d642232ab74bf67a6 → merge2b83a8c00240d4da78bf2c597b499a563d2fe576. Exact affected build, actual native lifecycle/file demo and focused original host API import passed11.733464084s/7.392706625s exit0;52 served/51 runtime original modules, errors[]. [606 integration](https://github.com/barocss/barocss/issues/606#issuecomment-6028756326): native35b62852e9a8b203808d8730c7ed516a719cb1f9 reconciled once after604 as task71631cb8155700074ba89216157f997d6b48d5c1 → mergef0245ccadb401389149b4002447d527bba33b030. Exact affected build, actual native radius/file demo and focused original host API import passed7.921131625s/6.912834125s exit0;54 served/53 runtime modules, errors[]. Actual browser invokes native original/edited/repaired or reopened results; all served hashes match immutable proposals. Both Issues CLOSED and native APIs are prototype-integrated; neither integration adds an interactive radius editor.605 remains the latest visible completed workspace.607 parameter authoring GUI and608 native driven lifecycle are active. Usage/limits below remain applicable; broader validation deferred, not-certified/solid:false, local/private/Release boundaries unchanged. Older pending statements below describe earlier chronology.
+
 ## Original circle feature workspace605 — prototype integrated
 
 
