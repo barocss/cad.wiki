@@ -254,3 +254,35 @@ node examples/cad-nurbs/surface-control-net-demo.mjs --source
 The recorded native run writes real original/edited Surface data, source0 files, compiled Models, provenance/reports and one ordinary edited packet. Private receipts: `/Users/user/.barocss-ai/v3/evidence-619-cad`. An affected final artifact build is a completion checkpoint; development source imports do not require per-edit dist builds. No fresh broad campaign was run.
 
 [620 original rational Surface U or V knot insertion](https://github.com/barocss/barocss/issues/620) is frozen and dispatched once from immutable619. Planned `insertSurfaceKnot(surface,{axis:'u'|'v',knot,insertions})` reuses617 on original rational control strips, stages the complete net and adopts actual single-Surface source0. One axis per call, explicit1..3 strictly interior insertions, final multiplicity<=selected degree and final grid<=16x16. Original ID/degrees/domains/nonselected knots and directly unaffected bits remain the contract. This is **assigned implementation**, not completed Surface refinement or shape-preservation evidence. One affected build and one actual source API/file/small existing-packet demo are required; UI and broader validation are deferred. Knot removal/degree/fit/G1/G2, loft/sweep/caps/trims/B-Rep/Boolean/detail/graphs/assemblies/exchange and measured quality remain tracked.
+# Surface axis refinement620 native-ready; parameter iso-Curve621 assigned
+
+[620 native handoff](https://github.com/barocss/barocss/issues/620#issuecomment-6030167368): clean `9b68fcb8d3a15202dd67cd73d3e8262bf069961f` from immutable619 `e0072a2f3544af39397c81914a1b9da4250611c6`, four owned paths. Final affected CAD artifact build and ONE actual source API/file/existing5x5 packet demo exit0. Nine cases/13 controls include nonseparable rational nets, explicit U then V calls, cubic V triple insertion, shifted signed-zero/C0 knots,15x16->16x16, singular native data and actual619/554 consumers.213 native point and149 unguarded D1 observations, full actual617 strip coefficients/provenance, real source0 file identity and packet UV/ordinary JSON readback passed.60 actual CAD src inputs, no dist imports/writes/per-demo library build. No build/runtime correction; existing derivative guards retained.620 is **native-implemented**, handed to GPU once after619; native queue616->617->619->620 and owner618 editor priority remain. UI/raster and broader validation pending/deferred.
+
+## Use original rational Surface axis knot insertion620 — native implemented
+
+Use `insertSurfaceKnot(originalSurface,{axis,knot,insertions})` from `@barocss/cad` in the620 native checkout until serial integration. `axis:'u'` inserts in the original U knot vector, refining each fixed-V control strip; `axis:'v'` refines each fixed-U row. Every strip uses the existing617 rational Curve insertion API. All results are staged and compared before the complete native Surface/source0 Model is adopted.
+
+```ts
+import { insertSurfaceKnot } from '@barocss/cad';
+// originalSurface is an admitted bilinear Surface with U domain [0,1].
+const accepted = insertSurfaceKnot(originalSurface, {
+  axis: 'u', knot: 0.5, insertions: 1,
+});
+// accepted.refined is the actual compiled Surface; U has one additional pole.
+// accepted.source / sourceVersion:0 / model preserve its complete native data.
+// accepted.provenance records actual strip generation and unaffected mappings.
+```
+
+Exactly one selected axis per operation, explicit insertion count1..3, finite strictly interior original parameter, final numeric multiplicity<=that axis degree, degrees1..3 and final grid<=16x16/256 poles. Original ID/degrees/domains/nonselected knot vector and directly unaffected pole/weight bits remain, including -0. Original selected knot bits/order are mapped to the refined vector. Generated binary64 coefficients are admitted calculated values. Coordinates within +/-10000mm and weights1e-6..1e6 remain required. Endpoint/outside knots, invalid axis/count, final grid/multiplicity overflow, unknown/getter data and unsafe strip arithmetic refuse the complete call. Original Surface inputs and prior results remain reusable.
+
+U then V refinement is two explicit calls, not an unimplemented multi-axis transaction. Direct native Surface authority does not reverse-write the original meridian/sections or feature documents. Sampled original/refined agreement uses a local1e-7mm observation comparison; it is not a global shape-error bound. The existing Curve/Surface D1 guards can refuse a newly repeated knot even when sampled geometry is unchanged. No continuity, regularity, topology or solid certificate is claimed. `geometricValidity:'not-certified'`, `topologyCertified:false`, `solid:false`.
+
+Actual native source-mode example:
+
+```sh
+node examples/cad-nurbs/surface-knot-insertion-demo.mjs --source
+```
+
+Private receipts: `/Users/user/.barocss-ai/v3/evidence-620-cad`. Real refined source0 files/compiled Models, original/refined Surface data and strip provenance/reports are retained. One existing5x5 tessellator consumer compared actual refined UV positions; ordinary packet JSON is display evidence, not authoring authority or raster proof. The final artifact build is a prototype completion checkpoint, not a per-edit development requirement.61 historical artifact modules remain evidence only; no fresh broad campaign.
+
+[621 parameter iso-Curve](https://github.com/barocss/barocss/issues/621) is the next frozen/dispatched #537 SURF-08 child from immutable620. Planned `extractSurfaceIsoCurve(surface,{fixedAxis:'u'|'v',parameter,curveId})` holds one original parameter constant and constructs a native rational Curve in increasing order of the other original parameter. Existing math basis is reused; no fitted/sample polyline, replacement evaluator or invented trim/topology edge. Endpoint direct copies and interior homogeneous coefficient contraction, actual source0 Curve adoption, original D1 guard distinctions and one actual source API/file/existing extrusion+packet flow are the contract. **Assigned implementation**, no621 completion evidence yet. Broader refinement/removal/degree/fit/continuity/curvature, loft/sweep/caps/trims/B-Rep/Boolean/detail/graphs/assemblies/exchange and measured quality remain tracked.
