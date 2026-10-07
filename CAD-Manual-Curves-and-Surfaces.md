@@ -1,5 +1,48 @@
 # NURBS curves, surfaces and geometry queries
 
+## Use compatible original two-curve ruled Surface616 — native-implemented
+
+[Native616](https://github.com/barocss/barocss/issues/616#issuecomment-6029703554) is clean `141ee972a8347cb5f666895cc1653e5adfc5f39d` from613. The exact affected artifact build and ONE actual source API/file demo passed, exit0. GPU received the child once for serial integration after613; exact host integration and unified-editor consumer remain pending. It builds a ruled Surface between two separate original 3D rational Curves with the same authored basis.
+
+```js
+import { buildCompatibleRuledSurface } from '@barocss/cad';
+
+const first = {
+  kind: 'curve', id: 'skew_first', degree: 1,
+  knots: [-2, -2, 3, 3],
+  controlPoints: [[-0, -0, -0], [5, 2, 1]], weights: [1, 1],
+};
+const second = {
+  kind: 'curve', id: 'skew_second', degree: 1,
+  knots: [-2, -2, 3, 3],
+  controlPoints: [[1, 3, 2], [4, -1, 8]], weights: [1, 1],
+};
+const result = buildCompatibleRuledSurface(first, second, {
+  surfaceId: 'ruled_surface',
+});
+// result.first/second: original adopted sections; result.surface: actual native Surface.
+// result.model: two original Curves and the Surface compiled from source0.
+// result.source/sourceVersion: actual literal source0 for file write/read/compile.
+// result.construction.rows: original section/pole-to-Surface row bindings.
+// result.report: domains, counts, guarded knots and finite point observations.
+```
+
+Use the actual native demo from the native616 checkout, with already installed dependencies available:
+
+```sh
+node examples/cad-nurbs/compatible-ruled-surface-demo.mjs --source /tmp/barocss-ruled-native
+```
+
+The demo reads src/index.ts through installed esbuild in memory, resolves original .js-to-.ts source imports, and records its real input metafile. It never imports/writes CAD dist or invokes a dependency library build. In an isolated checkout lacking visible installed tools, REPO_DEPS_ROOT points to the existing integration dependency root; no dependency installation is needed. The separately recorded final artifact build used pnpm --filter @barocss/cad build:library once. GPU615 owns complete editor/source-host/live-edit development, and this native demo does not prove that host checkpoint.
+
+Both sections require the same degree, pole count, ordered knots and weights by Object.is. Common shifted U domain is retained; V0..1 interpolates sections. Degree1..3, poles2..16, finite coordinates within +/-10000mm, native weights1e-6..1e6, three distinct ASCII IDs1..48. Exact own-data options/inputs, no getters or unknown fields. Coordinates can be arbitrary 3D; sections need not share a plane. No automatic knot/degree/weight alignment, normalization, reversal, fitting or resampling. Even a +0/-0 common-knot mismatch is explicitly refused under this coefficient compatibility contract.
+
+Each Surface row pairs the two original poles and common original weights. The original evaluator observes Cartesian section interpolation at V0,0.5,1, with bounded knot/end/span-midpoint samples. The actual seven-case demo also compared smooth native D1, original oriented parameter boundaries, actual translated-section extrudeCurve equality, caller/prior-result reuse and complete real source-file coefficient/ID/-0 adoption. Existing boundary extraction reverses v-max/u-min parameter direction; use its real mapping. Parameter boundaries are not certified topological edges. Sampled1e-7mm observations are not global accuracy bounds.
+
+Coincident native sections were accepted as parametric data and yielded a singular section direction, without invented normals or a regularity/solid claim. GeometricValidity:not-certified, topologyCertified:false, periodic:false and solid:false remain explicit. Native-readable construction source/provenance is available; a new authored project/feature file schema, editable two-section UI and raster packet are not supplied by this constructor. Broader numerical/exchange/resource/parity validation is deferred. Future native selection/pole/file consumption belongs inside unified editor615, not another standalone page.
+
+[617](https://github.com/barocss/barocss/issues/617) is the next assigned original rational Curve knot-insertion operation. General compatibility, knot removal/degree operations, loft/sweep/caps/trims/B-Rep/Boolean/assemblies and measured numerical quality remain backlog.
+
 ## Use original revolve Surface preview613 — native-implemented
 
 [Native613](https://github.com/barocss/barocss/issues/613#issuecomment-6029399064) is clean `394089d811794b6e4cecec4bbfdd644d7c3230ad` from612. Affected CAD build and ONE actual `z-axis-revolve-preview-demo.mjs` passed, exit0, in the native613 checkout. Host integration, source-first editor consumption and actual raster UI are pending. The existing610 construction and612 authored meridian remain the authorities.
