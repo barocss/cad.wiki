@@ -1,5 +1,34 @@
 # NURBS curves, surfaces and geometry queries
 
+## Original full-turn Z-axis revolve610 — native implemented
+
+`buildZAxisRevolvedSurface(meridian, {surfaceId})` accepts one strict original positive-radius XZ Curve. Use the actual built CAD module:
+
+```js
+import {buildZAxisRevolvedSurface, compileCadModel}
+  from './packages/barocss-cad/dist/index.js';
+const meridian={kind:'curve',id:'cylinder_meridian',degree:1,
+  knots:[0,0,1,1],controlPoints:[[4,0,0],[4,0,6]],weights:[1,1]};
+const result=buildZAxisRevolvedSurface(meridian,{surfaceId:'cylinder_wall'});
+// result.source is actual generated literal native source0.
+// Write/read that string, then compileCadModel(text,{sourceVersion:0}).
+```
+
+The original meridian is U and actual554 full-circle angular basis is V0..4. Adopted Curve/Surface/Model comes from actual source0 compiler. The tensor product preserves original radius/z poles, knots/domain, degree and weights; IDs remain stable on explicit rebuild. Result includes native source, model/surface/meridian, construction and actual endpoint/seam/boundary observations. Generated geometry source is separate from a future authored feature document.
+
+Limits: degree1..3,2..16 poles; each[r,0,z] with r0.001..10000mm/z±10000mm; weights1e-6..1e6, valid clamped original knots/interior multiplicity<=degree and nonempty domain; distinct ASCII IDs1..48. Native product-weight floor can reject an otherwise admitted meridian; no normalization or healing. Strict own data1024values/depth6/array64/record8/string128. Full rotation about global Z only. Axis/apex/off-plane/constant meridian rejects. Repeated knots retain existing native D1 guard; no derivative invented at C0 interior knots. Seam closure observations do not imply periodic/topological certification.
+
+Clean native `228537e3128769481a7b0ff423ec2ff68ee959c0`; [handoff](https://github.com/barocss/barocss/issues/610#issuecomment-6028990502). Actual cylinder, shifted-domain frustum, rational quadratic/cubic, piecewise line and signed-zero decimal meridians passed six cases.117 point/198 native D1 product-rule witnesses, actual complete source-file write/read/compile, same-ID radius/z/weight rebuild and17 limited controls/getter0/prior-output reuse. Affected build and ONE actual demo exit0; no runtime correction required.55-module native proposal includes newz-axis-revolved-surface.js; GPU integration pending after611.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/z-axis-revolve-surface-demo.mjs /tmp/barocss-z-revolve
+```
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-610-cad`. No caps/trim/face/shell/solid, arbitrary axis, partial rotation, revolve UI or IGES/STEP claim. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`; broader validation deferred. [612](https://github.com/barocss/barocss/issues/612) is the assigned distinct authored feature/pole-file lifecycle child; it is not implemented yet.
+
+
+
 ## Planned original revolve surface610
 
 [610](https://github.com/barocss/barocss/issues/610) is assigned to CAD under534/537 and acknowledged active. Frozen input: original positive-radius XZ meridian Curve degree1..3/2..16 poles, full revolution about global Z using actual554 circle coefficients. Adopt the actual compiled source0 tensor-product Surface with inherited meridian domain/weights. Cylinder, frustum and rational curved meridians require actual point/D1 comparisons and real native source-file write/read/recompile in ONE demo. The function is not yet available. No arbitrary axis, apex, caps, trim, shell/solid, feature-document or interactive authoring claim. Broad validation deferred.
