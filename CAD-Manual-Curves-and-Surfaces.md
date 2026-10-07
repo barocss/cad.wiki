@@ -1,5 +1,41 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07 finite Curve/Line644 native checkpoint; Plane clipping641 locally integrated
+
+### Native644 usage
+
+[644](https://github.com/barocss/barocss/issues/644) is **native-implemented**, clean SHA `47bcc66cb5e5e90e44521245b5ebef3fe17a4239`, immutable641 ancestor `408975ef801110b753fc55a7713a85586897b1e1`. Four owned paths, intermediate native commits preserved. Exact clean HEAD/ancestor/delta and four selected receipt hashes/final build and source exits0 were checked once. [Native handoff](https://github.com/barocss/barocss/issues/644#issuecomment-6040761303), `/Users/user/.barocss-ai/v3/evidence-644-cad/`. GPU received this child once for a safe serial boundary; **no644 merged/editor/pixel claim yet**.
+
+```js
+// Actual original four-span Curve, finite native Line and affine Plane Surface.
+const hits = cad.intersectCoplanarCurveWithLineSegment(
+  fourSpanCurve, nativeFiniteLine, affinePlane, {
+    evaluationId: 'finite_line_eval',
+    derivedSpanIds: ['line_span_a','line_span_b','line_span_c','line_span_d'],
+    pointEventIds: Array.from({length:16},(_,i)=>'line_event_'+i),
+    overlapIds: Array.from({length:32},(_,i)=>'line_overlap_'+i),
+    spanBindingIds: ['line_uv_a','line_uv_b','line_uv_c','line_uv_d'],
+    overlapBindingIds: Array.from({length:32},(_,i)=>'line_overlap_uv_'+i),
+    boundaryContactIds: Array.from({length:64},(_,i)=>'line_contact_'+i),
+  },
+);
+cad.validateCoplanarCurveLineIntersection(hits);
+```
+
+Span and span-binding IDs must match the actual nonzero original span count; all original/evaluation/result identities are distinct. Curve: positive clamped degree1/2, max12 poles/8 spans with inherited domain/knot safeguards. Line: actual equal-weight degree1/two poles, safely nondegenerate, original arbitrary domain, both endpoints inside actual affine Plane rectangle. Plane: genuine tilted/skew degree1x1/four equal-weight poles with safe independent Gram axes. Actual homogeneous coplanarity is required; noncoplanar/unsafe/unsupported data refuses.
+
+The API evaluates original complete Curve and Line parameters. Infinite-support roots outside the finite Line are `outside-segment`; their Line point/D1 fields remain null, avoiding out-of-domain evaluation. Exactly equal original shared-knot parameters consolidate contributions, while world-equal seam0/4 stays separate. Original C0 D1 refusal survives derived span endpoint observations. All-zero signed-line spans produce real XYZ/dimensionless UV overlap restrictions; actual Line range/direction requires rational derivative-numerator Bernstein sign proof. Inward approximate endpoints retain brackets/offsets/residuals; no point projection, clamping, snapping, mesh intersection or exact sewn topology.
+
+The ONE final affected CAD build then ONE actual source API/file flow passed: eight cases,26spans/10point events/8finite/2outside/12point contributors/4overlap pieces/4boundary contacts/12overlap bindings/4inward approximations. Cases included tilted Z=X skew weighted native[2,7] Curve vs Line[-5,11], circle secants, shortened finite Line, shared knot/seam, overlap plus same-ID pole edit, disjoint and an exact quarter-endpoint contact. The quarter case preserves same-side/C0 evidence; it does not prove general tangency. Actual8original+4overlap source0 three-object files preserved full finite bits and lexical signed zero; restored owned numeric artifacts passed actual validator. Nine concrete coplanarity/axes/Line-weight/identity/getter/altered interval/UV/Line parameter/lineage refusals retained prior originals/results.78CADsrc/noCADdist/per-demo/helper build; no first failure/correction or parent campaign.
+
+Bounds:16point events/32overlaps/64boundary contributions/8spans, inherited16temporary poles and explicit owned snapshot limits. Seed-only observed max bracket9.094947017729282e-13/41steps, Curve–Line residual1.732392096562466e-12mm and Plane binding2.1556631856153973e-15mm. These are observed examples, not measured general accuracy guarantees. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. General CurveCurve/SurfaceSurface/trim-loop topology/sewing/Boolean/commercial numerical quality remain open. **Broader validation deferred**.
+
+### Native641 integration status
+
+[641](https://github.com/barocss/barocss/issues/641) is now **locally prototype-integrated at API/source level**: original native `408975ef801110b753fc55a7713a85586897b1e1`, reconciled task `d6293e9bc001b267f62568ce53a01d8355ff5c80`, merge `cdedbf5157fd541fd37863a79975601a28c10992`, actual merge parents accepted643 `fb8aa03464702c56f38712f7872f1d1f94149a95` plus task. Task and merged affected CAD build/original source demo/short source-host all exit0. Receipt `/Users/user/.barocss-ai/v3/private-641-result.json`; inherited render manifest/kiosk recordings unchanged. Original641 usage/limits below remain authoritative. No new editor/pixel/full-validation claim and no parent replay.
+
+Next native functional contract is **planned only**: actual Curve clipping against a strict-convex 3–8-edge native finite Line loop on a genuine affine Plane, extending644 boundary parameters/overlap/split provenance. Contract `/Users/user/.barocss-ai/v3/planner-state/cad-backlog/own-convex-loop-clip-next.md`. Duplicate searches found no matching child. GitHub creation returned server errors and read-back still ends at644; no new Issue/implementation claim yet. CAD may prepare the bounded API/fixture until assignment. This infrastructure issue does not block the active642 editor flow. Earlier641 queued and644 planned statuses below are chronological and superseded by these actual receipts.
+
 ## 2026-10-07 finite coincident Curve clipping641 — native implemented
 
 [641](https://github.com/barocss/barocss/issues/641) clean native SHA `408975ef801110b753fc55a7713a85586897b1e1`, immutable640 parent `6e15173110a309e8bb6b658a25ec2da9ca5b65c5`, four owned paths. Exact clean HEAD/delta, four selected frozen receipts and final affected build/source flow exits0 were checked once. [Native handoff](https://github.com/barocss/barocss/issues/641#issuecomment-6034286603); `/Users/user/.barocss-ai/v3/evidence-641-cad/`, final exits `prototype-logs/{build,demo}.exit`. **Native-implemented; GPU integration queued once, no integrated UI/pixels/merge claim.** GPU643 owner transforms retain priority,642 preserved.
