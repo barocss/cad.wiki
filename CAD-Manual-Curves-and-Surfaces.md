@@ -286,3 +286,37 @@ node examples/cad-nurbs/surface-knot-insertion-demo.mjs --source
 Private receipts: `/Users/user/.barocss-ai/v3/evidence-620-cad`. Real refined source0 files/compiled Models, original/refined Surface data and strip provenance/reports are retained. One existing5x5 tessellator consumer compared actual refined UV positions; ordinary packet JSON is display evidence, not authoring authority or raster proof. The final artifact build is a prototype completion checkpoint, not a per-edit development requirement.61 historical artifact modules remain evidence only; no fresh broad campaign.
 
 [621 parameter iso-Curve](https://github.com/barocss/barocss/issues/621) is the next frozen/dispatched #537 SURF-08 child from immutable620. Planned `extractSurfaceIsoCurve(surface,{fixedAxis:'u'|'v',parameter,curveId})` holds one original parameter constant and constructs a native rational Curve in increasing order of the other original parameter. Existing math basis is reused; no fitted/sample polyline, replacement evaluator or invented trim/topology edge. Endpoint direct copies and interior homogeneous coefficient contraction, actual source0 Curve adoption, original D1 guard distinctions and one actual source API/file/existing extrusion+packet flow are the contract. **Assigned implementation**, no621 completion evidence yet. Broader refinement/removal/degree/fit/continuity/curvature, loft/sweep/caps/trims/B-Rep/Boolean/detail/graphs/assemblies/exchange and measured quality remain tracked.
+# Native ruled/Curve integration616617; iso-Curve621 ready; split622 assigned
+
+[616](https://github.com/barocss/barocss/issues/616#issuecomment-6030258127) is CLOSED/**prototype-integrated** as a native API: immutable native `141ee972a8347cb5f666895cc1653e5adfc5f39d` -> task `39175d258fdf2334e17400b69d4326bc0f3804d2` -> merge `f4d836ab00d57d15d44bdcc82f60648189ffa2b0`. Affected CAD build, existing committed source demo and ONE actual source-host API adoption passed exact task2.481675292s/merge2.523564750s exit0. [617](https://github.com/barocss/barocss/issues/617#issuecomment-6030279288) is likewise CLOSED/**prototype-integrated**: native `d8627a0cce75ac8e931ae5f52a672f0a36409cce` -> task `48ab6a9bd38272dac28ad1210691d2fc1108799c` -> merge `678ce69e70ae6d42ff83a9da137ae1302f3b3817`, same child-only build/source demo/actual source-host flow task3.143560625s/merge2.496000709s exit0. Original Models/point/source identity and real source graph are adopted; no parent replay, dist inventory or frontend campaign. Both visible unified tools remain pending; broader validation deferred.
+
+[621 native handoff](https://github.com/barocss/barocss/issues/621#issuecomment-6030282194): clean `be2b3f484351898fcdc627f4b3be414dcfa2d0bf` from620 `9b68fcb8d3a15202dd67cd73d3e8262bf069961f`, five owned paths. Final affected artifact build and ONE source API/file/existing extrusion+5x5 packet flow exit0. Eighteen bounded native cases,118 point/88 D1 observations and8 controls include both fixed axes/endpoints/nonseparable nets/shifted-C0/full16x16/actual619620554 inputs, fixed-C0 Surface derivative refusal versus available Curve tangent,509 reversed boundary mapping and source/endpoint bits.61 actual CAD src inputs/no CAD dist imports/writes/per-demo library build. Original math basis body/all other math bytes unchanged; internal basis export stays absent from package API while all10 prior public math exports remain. No build/runtime correction or invented unsafe failing witness.621 is **native-implemented**, handed to GPU once after620; UI/pixels and broader validation pending/deferred.
+
+## Use original rational Surface parameter iso-Curve621 — native implemented
+
+Use `extractSurfaceIsoCurve(originalSurface,{fixedAxis,parameter,curveId})` from `@barocss/cad` in the621 native checkout until serial integration. Hold U constant to produce a Curve varying in original V, or hold V constant to vary in original U. The Curve runs in increasing original varying-parameter order.
+
+```ts
+import { extractSurfaceIsoCurve } from '@barocss/cad';
+// originalSurface has V domain [0,1] and a different Surface ID.
+const accepted = extractSurfaceIsoCurve(originalSurface, {
+  fixedAxis: 'v', parameter: 0.5, curveId: 'section',
+});
+// accepted.curve retains original U degree/knots/domain/count/order.
+// source/sourceVersion:0/model contain the actual compiled single native Curve.
+// provenance records the original fixed parameter and coefficient construction.
+```
+
+Finite inclusive fixed-domain parameters are supported, including endpoints. Native degrees1..3, rectangular grids2..16 per axis/maximum256 poles, coordinates within +/-10000mm and weights1e-6..1e6 apply. Original Surface and new Curve IDs are distinct ASCII1..48. Endpoint poles/weights are directly copied including -0; interior coefficients use the existing basis and original rational homogeneous contraction. Generated coefficients require complete finite native Curve/source0 admission, without weight normalization/healing. Invalid axis/parameter/IDs/unknown/getter data refuses; original Surface/caller/prior results remain reusable. No external mesh or sampled polyline is authoring authority.
+
+The iso-Curve is a geometric parameter construction, not a trim edge/wire/intersection or a reverse edit to generating features. Unlike509's reversed u-min/v-max oriented boundaries, its varying parameter always increases. At fixed C0, Surface D1 can refuse while the extracted varying Curve tangent remains available; all inherited guards stay unchanged. Observed Surface/Curve agreement has local1e-7mm comparison, not a global error/continuity/regularity/normal certificate. `geometricValidity:'not-certified'`, `topologyCertified:false`, `solid:false`.
+
+Actual source-mode example in the native checkout:
+
+```sh
+node examples/cad-nurbs/surface-isocurve-demo.mjs --source
+```
+
+Private receipts: `/Users/user/.barocss-ai/v3/evidence-621-cad`. Real Curve source0/compiled Models/construction and one original Curve->extrusion->ordinary packet are retained. The packet consumer checks actual downstream UV positions; no raster/UI or new tessellation guarantee is claimed.62 historical artifact modules are evidence only, not a per-edit dist gate.
+
+[622 native Surface parameter split](https://github.com/barocss/barocss/issues/622) is frozen/dispatched from immutable621. Planned `splitSurfaceAtParameter(surface,{axis,parameter,lowerSurfaceId,upperSurfaceId})` reuses620 to reach selected degree multiplicity (or directly copies already-C0 data), then stages two patches with directly shared control row/column and actual two-Surface source0 adoption. Original increasing subdomains/outer endpoint bits/nonselected knots remain authority; generated patches are not sewed B-Rep or arbitrary trims. **Assigned implementation**, no passing622 result. One affected build/one source API-file-small child-pair packet flow; UI and broad validation deferred. General trims/intersections/join/degree/fit/curvature/continuity, loft/sweep/caps/B-Rep/Boolean/detail/graphs/assemblies/exchange/measured quality remain tracked.
