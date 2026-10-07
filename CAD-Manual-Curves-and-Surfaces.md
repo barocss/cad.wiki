@@ -1,5 +1,11 @@
 # NURBS curves, surfaces and geometry queries
 
+## Original revolve610 — prototype integrated
+
+[610 integration](https://github.com/barocss/barocss/issues/610#issuecomment-6029177429): native `228537e3128769481a7b0ff423ec2ff68ee959c0` -> task `ca738b94ff174af1f1581a948ab5334ab3853326` -> local merge `79adc25584fa06373c4218b912b5f68c2b148a6b`, after visible611. Exact affected CAD build, original native/source-file demo and ONE focused original host API import passed pre7.111485333s/post6.653905791s exit0.55 served modules match original proposal/54 actual runtime modules. The initial host witness omitted required sourceVersion:0 for compileCadModel; consumer call corrected, original native math/source unchanged and initial receipt/log/artifacts retained.610 is CLOSED/prototype-integrated, with original Curve/Surface construction and source file recompilation available. No revolve GUI/caps/shell/solid certificate or full PART-03 completion.
+
+612 native293e6473e09863732479f51ec6ac94dea56718ab has been handed to GPU once for the next serial integration; its exact final host receipt remains pending.613 preview contract is dispatched to CAD. The current visible prototype remains611. Broader validation deferred; prior full evidence and local/private/Release0.12.2 boundaries preserved.
+
 ## Authored revolve612 native completion and next preview613
 
 [612 native handoff](https://github.com/barocss/barocss/issues/612#issuecomment-6029143286): clean `293e6473e09863732479f51ec6ac94dea56718ab` from immutable610 `228537e3128769481a7b0ff423ec2ff68ee959c0`; four CAD/cad-nurbs paths. Exact committed affected CAD build and ONE actual native document/pole/source/file demo exit0,10 cases/27 limited refusals. Original cylinder/frustum/rational quadratic/cubic/decimal meridians, atomic two/three-pole and full16-pole edits, complete actual610 equality, shifted original domains, explicit meridian pole-to-Surface row bindings and genuine authored/source file readback passed. No runtime correction required.56 built modules/new z-axis-revolve-document.js and index registration proposal supplied. Native-implemented; GPU received612 once for serial integration after610. Host integration/Issue closure and editable GUI remain pending.
