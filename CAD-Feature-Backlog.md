@@ -1,5 +1,14 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-07 current own intersection children
+
+- [636 own circular-hole plate](https://github.com/barocss/barocss/issues/636): native-implemented4cc4f08e, affected build/source-file-mesh run0; prototype integration/pixels pending, bounded analytic family/not-certified/solid:false.
+- [637 own transverse plane-cylinder section](https://github.com/barocss/barocss/issues/637): native-implemented0cddfb49, true original quadratic XYZ/planeUV/cubic wallUV; affected build/source0/actual UV file run0. Four owned paths/selected frozen receipts checked; GPU serial636->637 handoff once, no editor delay. Full strict axial hull only; partial/touch refuses; not general BREP-03 completion.
+- [638 finite-wall rational section clipping](https://github.com/barocss/barocss/issues/638): planned/assigned CAD from637. Own homogeneous roots/interval classification/native splitting/dualUV, explicit numerical approximation/refusal/touch/coincident outcomes. No build/run pass yet; no sewn cap loops or Boolean/solid claim.
+
+Functional633 Part editor and disjoint632 true empty/mesh viewport remain active. Ordinary genuine shadcn UI setup follows existing direct owner authorization; own CAD/GPU packages stay source-first/framework-independent. External kernels/projects are references only. Broader reader/unit/parity/check/gallery/workspace/numerical/performance validation remains deferred, while actual affected build/one short source flow records prototype evidence.535 general B-Rep/intersection/trim/Boolean and503 commercial parts/freeform/assembly/drawing/exchange remain open goals; none is completed by these bounded children.
+
+
 ## Current owner rule — 2026-10-07: our own CAD and GPU engine; external projects are references only
 
 The owner clarified directly: we are building our own engine. CAD implements our native language/parser/compiler, geometry/topology, constraints, intersections/trims/Boolean operations. GPU displays our own native results. OCP/OCCT/OpenCascade.js/ClassCAD/Impeller/Pascal are **reference material only**, never our product/prototype backend/runtime dependency. All earlier preferred-external-kernel/feasibility/adoption direction below is SUPERSEDED historical planning evidence. Native own-engine628630631 remain valid and integrated; broader commercial capabilities still require our implementation and evidence.

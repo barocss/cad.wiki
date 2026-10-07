@@ -1,5 +1,27 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-07: own transverse plane/cylinder intersection637
+
+Status: **native-implemented; local integration and editor display pending**. [637 handoff](https://github.com/barocss/barocss/issues/637#issuecomment-6032729626) is clean `0cddfb49eb37885b4ff1c2f25d643fead7df3966` from immutable636 `4cc4f08e2f2ffe6623ce0591b15873a1933515ee`, four CAD/example paths. Exact head/base/clean delta, four selected frozen receipt hashes and final build.exit/demo.exit0 were checked. One affected CAD build and one actual source/API/file/UV run consumed71 CAD src inputs, no CAD dist/per-demo/helper build or external engine. GPU handoff delivered once for serial636->637 integration; current633 functional editor priority remains.
+
+```js
+const shell = cad.buildXYCirclePrismShell({
+  kind: 'circle', id: 'section_circle', center: [2, -3], radius: 4,
+}, {shellId: 'section_shell', heightMM: 10});
+const section = cad.intersectXYCirclePrismWallWithPlane(shell.bundle, {
+  curveId: 'intersection_curve', planeId: 'intersection_plane',
+  planePcurveId: 'intersection_plane_uv', wallPcurveId: 'intersection_wall_uv',
+  evaluationId: 'evaluation_oblique', slopeX: .2, slopeY: -.1, zInterceptMM: 4.5,
+});
+```
+
+Supported plane is `z=slopeX*x+slopeY*y+zInterceptMM`; slopes[-1,1], intercept[-10000,10000]mm; explicit unique curve/plane/pcurve/evaluation ASCII IDs1..48. Full native section retains original degree2/9 poles/knots/weights/domain and affinely lifted Z; plane has degree1 and genuine quadratic UV. Cylinder UV is genuine degree3/13 poles using own homogeneous `(q+s)*W(s)` multiplication and degree elevation, retaining U=t and seam0/4. Parameter is not angle. Positive-weight axial control hull admits only strict FULL section minZ>0/maxZ<height. Entirely above/below is conservatively disjoint; touching/mixed/partial hulls refuse. Vertical planes/arbitrary NURBS/axial clipping/trim sewing/Boolean remain outside637.
+
+The actual horizontalz5/oblique.2,-.1,4.5/same-ID intercept5 cases each recorded17 native point/UV/D1 observations. Each section/pcurve/wallSurface D1 has14 actual successes and3 honest C0 quarter-knot refusals; planeD1 has17 successes. Max observed point residual3.76822190084106e-15mm, wallU residual4.440892098500626e-16 and tangent residual6.404745667978754e-15 are local seed observations, not a global certificate. Four real source0 files read/compiled original full Model geometry; separate UV JSON readback was admitted by `validateXYCirclePrismPlaneIntersection`. Eight real partial/touch/coefficient/ID/unknown/getter0/altered-binding refusals retained prior original results. No first build/runtime failure was reported. `periodic:false`, not-certified/topologyCertified:false/solid:false and broader validation **deferred** remain explicit; no GPU pixels or commercial/general intersection claim.
+
+[638 finite-wall axial clipping](https://github.com/barocss/barocss/issues/638) is **planned / assigned** from immutable637. It adds own degree<=2 homogeneous boundary roots, reported brackets/residuals and original-parameter XYZ/dualUV pieces using actual native splitting. Its current scope may refuse unresolved numerical ordering/domain cases; approximate represented endpoints must be labeled, never exact sewn cap topology. No638 build/run pass is claimed. General intersection/trim/Boolean/solid validation and commercial quality remain tracked separately.
+
+
 ## 2026-10-07: own circular-hole plate636 native implementation
 
 Status: **native-implemented; prototype integration and GPU browser proof pending**. [Native handoff](https://github.com/barocss/barocss/issues/636#issuecomment-6032571624): clean `4cc4f08e2f2ffe6623ce0591b15873a1933515ee` from coherent `6e21c6ab711bb7d89899352924b2fa72c0d41638`, five CAD/example paths. Planner checked exact clean head/base/delta, seven selected frozen receipt/DTO hashes and actual final build.exit/demo.exit0. One affected CAD build plus one real --source API/file/mesh flow consumed70 CAD src inputs, without CAD dist or per-demo library build. No external kernel/tessellator was used and no first build/runtime failure was reported.
