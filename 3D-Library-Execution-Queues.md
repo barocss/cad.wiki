@@ -21,7 +21,7 @@ Viewer [#719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084
 
 [#786 selected CAD document display GLB](https://github.com/barocss/barocss/issues/786) is native-implemented at `ff2ab2eb` on integrated #784. It reuses #761 document authority and the existing GLB writer, reports explicit source-to-derived-node identity and loss under #715/CAN-07, and has actual file/HTTP/GLTFLoader/WebGL2 proof. Local Integration is pending.
 
-[#788 selected CAD document Surfaces in Pixi3D](https://github.com/barocss/barocss/issues/788) is the next Loader-owned LDR-20 frozen plan. It reuses integrated #740/#761 authority and pinned #690 Surface-only Pixi source0 adapter. Selected Curves must refuse; actual file/HTTP/Pixi canvas and owned lifecycle proof remain to be implemented after a clean integrated parent. No PixiJS v8 or npm publication claim.
+[#788 selected CAD document Surfaces in Pixi3D](https://github.com/barocss/barocss/issues/788) is native-implemented at `a427c7e3` stacked after #786 native `ff2ab2eb`. It reuses integrated #740/#761 authority and pinned #690 Surface-only Pixi source0 adapter. The actual file/HTTP/Pixi WebGL2/owned lifecycle proof passed; selected Curves refuse. Serial Integration must apply #786 before #788. No PixiJS v8 or npm publication claim.
 
 ## Historical queue snapshot
 
