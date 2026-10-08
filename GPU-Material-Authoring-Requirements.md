@@ -1,5 +1,17 @@
 # GPU authored opaque material requirements
 
+## Current prototype integration — 2026-10-08
+
+[#779 is CLOSED](https://github.com/barocss/barocss/issues/779#issuecomment-6061632622), locally integrated at `fa474b382fbb1cdbc158622eddadbcf145706aff`. Exact native range `90c6c49173fa101dedea20f9ffd22b7a6bb1adde` -> `265e6718050d73405a0629090d842ff9ea0ba928` was adopted once. This is the GPU-owned CSS-shaped opaque material/compiler profile on the existing **MeshRenderer**, with `setMaterial`; no separate Shader Work/package or second renderer was created.
+
+The affected GPU build and compiled DOM-free source -> typed IR -> JSON reimport -> trusted lowering probe passed. One actual rational Surface/WebGL2 flow at caller time0/1/2 returned center RGB `[130,81,76]`, `[178,101,25]`, `[130,81,76]`, matching independently specified linear mix/lighting/gamma22 expectations. Native source, signed zero, packet/UV/IDs and uploaded positions/normals/indices stayed intact. Source/IR/uniform refusals and an injected program allocation failure retained accepted state; `setMaterial(null)` restored exact old shader/pixels. Disposal left zero tracked owned resources. The only console error was collector favicon404; this is functional local proof, not hardware/color/performance certification.
+
+Current usage and exact frozen syntax/API/limits: [GPU compiler pipeline](GPU-Compiler-Pipeline) and the #779 claim/receipt. The old grammar/caps below are original proposals, not a substitute for the implemented contract. The initial profile refuses unsupported selection-highlight/overlay combinations; Curve/compound/Viewer/Canvas materials, texture/UV access, deformation, PBR/shadows/postprocessing and WGSL are not implied. Host clock/uniform ownership and native/display boundaries remain explicit. Full validation/publication are separate.
+
+## Original planning record — preserved history
+
+# GPU authored opaque material requirements
+
 Status: **planned candidate**, [#779](https://github.com/barocss/barocss/issues/779). No authored material parser/runtime is implemented by this page. [#744 assessment](https://github.com/barocss/barocss/issues/744#issuecomment-6057703382) distinguishes existing shader generation/execution from the missing authored language. The owner confirmed Shader execution can remain GPU-owned. No new Execute Shader or package is created.
 
 ## Product scenario and ownership
