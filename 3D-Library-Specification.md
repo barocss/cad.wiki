@@ -1,3 +1,9 @@
+## Current Viewer specification — 2026-10-08
+
+The [Viewer v0 contract](Viewer-v0-Contract) records the actual public API, native/display distinction, Motion and measurement semantics, bounds, failure rollback and evidence ledger. Viewer #665/#670/#683/#689/#695 are locally integrated. #700 is the next owned measurement API change; #688 awaits GPU #679. Older Viewer assignment/pending entries below are historical and superseded. Local integration is not full validation or npm publication.
+
+---
+
 # Active role and prototype checkpoint
 
 Operating transition #674 is complete. Canvas #669, Loader #671, Motion #673 and CAD #672 now have current local compiled/source integration receipts. GPU #670 remains an actual feature dependency for Viewer; Loader [#675](https://github.com/barocss/barocss/issues/675) adds renderer-neutral native URL loading with existing transport and no new dependencies. [Current evidence/stages](3D-Library-Progress) and [single-writer responsibilities](3D-Library-Integration-Proposal). Registry publication, all-consumer support and deeper quality validation remain separate/unclaimed.

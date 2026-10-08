@@ -1,5 +1,12 @@
 # Viewer Module Plan
 
+## Current v0 contract — 2026-10-08
+
+The [Viewer v0 contract and issue map](Viewer-v0-Contract) is authoritative for current API, frames, limits, evidence stages and next work. #665, #670, #683, #689 and #695 are closed with local Integration receipts. #688 awaits GPU #679. #700 is the next typed measurement implementation after [spec #697](https://github.com/barocss/barocss/issues/697). The older planning text below is retained as history; its pending #665 and future Motion/measurement statements are superseded.
+
+---
+
+
 ## Actual Viewer665 integration checkpoint
 
 GPU backend20cf8c2309c4dc0023ea02aac924510ade5768a5 preserves original1..4 packets inonecontext/depth. WholeViewer facade task6deb7875838eef8d36d27e81276b3be08c5e23e2 integrated2e8fd726424b5d5cd5a39ba1859cb6d5d1858769, four affected task/merge build/native-probe exits0 plus shortactualcurrentbrowser52166/52167. Original fullpixel/invalid-retention/disposal/native-source proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/665#issuecomment-6052096324). This supersedes pending665status below; no npm/professionalclaim.

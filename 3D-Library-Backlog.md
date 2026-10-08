@@ -1,3 +1,9 @@
+## Current Viewer backlog — 2026-10-08
+
+[Viewer v0 contract and Issue map](Viewer-v0-Contract): five of six original Viewer feature Issues are closed and locally integrated (#665/#670/#683/#689/#695); #688 is planned and depends on GPU #679. [#697](https://github.com/barocss/barocss/issues/697) owns the spec checkpoint and [#700](https://github.com/barocss/barocss/issues/700) owns the next typed distance API. The older #670/GPU waiting row and fixed queue below are history, not the current Viewer status or execution order.
+
+---
+
 # Active role and prototype checkpoint
 
 Operating transition #674 is complete. Canvas #669, Loader #671, Motion #673 and CAD #672 now have current local compiled/source integration receipts. GPU #670 remains an actual feature dependency for Viewer; Loader [#675](https://github.com/barocss/barocss/issues/675) adds renderer-neutral native URL loading with existing transport and no new dependencies. [Current evidence/stages](3D-Library-Progress) and [single-writer responsibilities](3D-Library-Integration-Proposal). Registry publication, all-consumer support and deeper quality validation remain separate/unclaimed.

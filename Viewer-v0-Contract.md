@@ -1,0 +1,44 @@
+# Viewer v0 contract and issue map
+
+Status checked 2026-10-08 against local Integration commit `2bff871e4efc9ce014cc1f248a86fe8d712f26fb` and [spec issue #697](https://github.com/barocss/barocss/issues/697). “Locally integrated” means the code is in the Integration checkout. It does not mean full validation or npm publication.
+
+## User task and supported input
+
+A caller loads one original source0 BaroCAD Model, displays its admitted Surfaces in one canvas, moves the camera, selects an approximate visible Surface hit, requests exact native parameter-point evaluations for a straight distance, and optionally applies a caller-sampled Motion frame to display poses. The caller can still inspect a copied original native Model and source. The example is a public SDK consumer, not the contract.
+
+Current `loadNative(source,{sourceVersion:0,countU,countV})` accepts source text up to 65,536 characters, a 2..17 sampling grid per axis and at most 64 native Model objects. Current display admission is 1..4 Surfaces, at most 4,096 display vertices and 24,576 indices. `setPackets` accepts the same 1..4 Surface display limit but has no native Model for measurement. Original source0 Surface PreviewPacket XYZ is authored right-handed Y-up in mm. `mmToSceneUnit` is explicit and applied once. Native U/V and Curve t are original domain parameters, not normalized display coordinates. No inferred axis rotation, topology, Curve boundary or certified CAD dimension is supplied.
+
+## Current public Viewer API
+
+| Area | Accepted contract |
+| --- | --- |
+| Scene | `createViewer(canvas,{mmToSceneUnit,background})`, `loadNative`, `setPackets`, `fit`, `setView`, `orbit`, `pan`, `zoom`, `resize`, `readPixels`, `dispose`. Caller owns the canvas. Viewer releases only its GPU resources and listeners. |
+| Selection | `pick(xCss,yCss)` returns a qualified `{modelId,surfaceId}`, triangle index, scene hit and `parameterUV`, with `approximate:true` and ambiguity flag. It is display-triangle association, not a native Surface intersection. `select(ref|null)` selects an admitted Surface. |
+| Motion | `applyMotionFrame(frame,bindings,{basis:'part-xyz-matches-rhyup'})` accepts a caller-sampled frame and exact `(contextId,targetId)` bindings to qualified Surface refs. `resetMotion()` restores identity display poses. The Viewer has no playback clock; CAD source and original packets are unchanged. Transformed fit/picking use accepted poses. |
+| Native distance | `measureNativeSurfacePoints`, `measureNativeCurvePoints`, `measureNativeSurfaceCurvePoints` evaluate original CAD XYZ/mm and return copied point data and finite straight Euclidean distance. Surface/Surface lacks a `metric` field; Curve/Curve uses `straight-chord`; Surface/Curve uses `straight-line`. All report `space:'native-authored'` and `certification:'not-certified'`. They retain three separate last-result state fields for compatibility. |
+| State | `getState()` returns independent copied status, camera, admitted packets, qualified Surface IDs, selected ref, native result, Motion state and `measurement`, `curveMeasurement`, `surfaceCurveMeasurement`. Accepted results are never exposed as mutable internal objects. |
+
+All native distance inputs must be exact plain data with qualified IDs, correct object kind, finite parameters and original inclusive domains in the same accepted Model. They work on native Surfaces/Curves whether or not a Curve is displayed. They are straight point distances: no Curve arc length, Surface geodesic, assembly/display distance or certified measurement.
+
+Before replacing a scene, Viewer validates native input, packets, GPU data and initial camera; successful `loadNative` or `setPackets` clears selection, Motion and all measurement fields. Invalid or stale requests preserve the last accepted source, camera, pose, selection, measurements and pixels where a context exists. Dispose is idempotent; later operations refuse.
+
+## Planned API and dependency
+
+[#700](https://github.com/barocss/barocss/issues/700) adds one tagged `ViewerNativePointInput` Surface-or-Curve union, `measureNativePoints(first,second)`, and copied latest `getState().nativeMeasurement` with `metric:'straight-line'`, `space:'native-authored'`, `certification:'not-certified'`. All three current pair-specific methods and state fields stay compatible and also update the latest field. A generic call updates only the latest field. The caller owns history. Future geometry kinds do not add another pair-specific method or state field. [Exact DTO and refusal contract](https://github.com/barocss/barocss/issues/697#issuecomment-6055297433).
+
+[#688](https://github.com/barocss/barocss/issues/688) adds opt-in mixed Surface/Curve display and qualified approximate Curve picking only after the real [GPU #679](https://github.com/barocss/barocss/issues/679) primitive API is complete. Curve line samples, screen segment hits and Motion poses are derived display data. Original Curve source/parameters remain authoritative. #688 must freeze its own mixed DTO, occlusion and ambiguity rules and one compiled mixed browser flow before implementation.
+
+## Issue and evidence ledger
+
+| Viewer issue | Stage at this checkpoint | Evidence |
+| --- | --- | --- |
+| [#665](https://github.com/barocss/barocss/issues/665) multi-Surface scene | Closed; locally integrated `2e8fd726424b5d5cd5a39ba1859cb6d5d1858769` | [Completion receipt](https://github.com/barocss/barocss/issues/665#issuecomment-6052096324) |
+| [#670](https://github.com/barocss/barocss/issues/670) Motion display poses | Closed; locally integrated `504630a645128338a360634aa94eed2516cee1f2` | [Integration receipt](https://github.com/barocss/barocss/issues/670#issuecomment-6055053446) |
+| [#683](https://github.com/barocss/barocss/issues/683) Surface points | Closed; locally integrated `ebaefe952b437d3091e4f6f7ffc0aa1dd85cc272` | [Integration receipt](https://github.com/barocss/barocss/issues/683#issuecomment-6054588327) |
+| [#689](https://github.com/barocss/barocss/issues/689) Curve points | Closed; locally integrated `f2a379bd51acdbaefadb532e61a14237e2a87896` | [Integration receipt](https://github.com/barocss/barocss/issues/689#issuecomment-6055249042) |
+| [#695](https://github.com/barocss/barocss/issues/695) Surface/Curve points | Closed; locally integrated `2bff871e4efc9ce014cc1f248a86fe8d712f26fb` | [Integration receipt](https://github.com/barocss/barocss/issues/695#issuecomment-6055289820) |
+| [#688](https://github.com/barocss/barocss/issues/688) mixed Curve display/pick | Open; planned; needs GPU #679 | [Issue](https://github.com/barocss/barocss/issues/688) |
+| [#697](https://github.com/barocss/barocss/issues/697) spec reconciliation | This Wiki contract and linked status updates fulfill its documentation scope | [Issue](https://github.com/barocss/barocss/issues/697) |
+| [#700](https://github.com/barocss/barocss/issues/700) typed distance | Open; implementation after this Wiki contract | [Issue](https://github.com/barocss/barocss/issues/700) |
+
+The six original Viewer feature Issues are five closed and one open. #697 and #700 are additional spec/implementation Issues. Duplicate #698 is closed. Cross-module #659 Motion, #661 CAD sampling, #666/#675 Loader are closed; GPU #679 is open at this checkpoint. Native author evidence, local integration, fully validated consumers and npm publication are distinct stages. No full quality or release claim follows from this ledger.

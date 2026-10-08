@@ -1,3 +1,9 @@
+## Current Viewer progress — 2026-10-08
+
+[Viewer v0 contract and exact Issue ledger](Viewer-v0-Contract) supersede older Viewer status rows below. #665/#670/#683/#689/#695 are closed with local Integration receipts; #688 awaits GPU #679. #697 records the Wiki/API checkpoint, followed by #700 typed distance. Native author, local integration, full validation and npm publication remain distinct. No release claim is made.
+
+---
+
 # Current autonomous module progress and useful candidates
 
 Planner reads Issue state/reports, supplies missing candidate tasks and checks full-goal direction. Modules choose/create/reprioritize Issues and report, without a Planner execution-order gate. Modules independently created Viewer689/695, Loader690, Canvas691 and CAD694. Existing active claims continue.
