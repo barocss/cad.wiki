@@ -176,7 +176,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
-| ENG-01 | Native distance/angle/radius measurements | [#683](https://github.com/barocss/barocss/issues/683), [#689](https://github.com/barocss/barocss/issues/689), [#695](https://github.com/barocss/barocss/issues/695), [#700](https://github.com/barocss/barocss/issues/700) | Native point-distance subsets; common typed contract planned |
+| ENG-01 | Native distance/angle/radius measurements | [#683](https://github.com/barocss/barocss/issues/683), [#689](https://github.com/barocss/barocss/issues/689), [#695](https://github.com/barocss/barocss/issues/695), [#700](https://github.com/barocss/barocss/issues/700) | Native point-distance subsets and typed point-pair contract are locally integrated; angle/radius and certified accuracy remain open |
 | ENG-02 | Area, volume, bounds and centre-of-mass properties | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
 | ENG-03 | Material density and mass/inertia with unit semantics | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
 | ENG-04 | Section planes and native section curves | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
