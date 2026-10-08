@@ -1,6 +1,6 @@
 ## Current Viewer specification — 2026-10-08
 
-The [Viewer v0 contract](Viewer-v0-Contract) records the actual public API, native/display distinction, Motion and measurement semantics, bounds, failure rollback and evidence ledger. Viewer #665/#670/#683/#689/#695 are locally integrated. #700 is the next owned measurement API change; #688 awaits GPU #679. Older Viewer assignment/pending entries below are historical and superseded. Local integration is not full validation or npm publication.
+The [Viewer v0 contract](Viewer-v0-Contract) records the actual public API, native/display distinction, Motion and measurement semantics, bounds, failure rollback and evidence ledger. Viewer #665/#670/#683/#689/#695/#700 are locally integrated. #719 is the next independent Motion transition consumer candidate; #688 awaits GPU #679. Older Viewer assignment/pending entries below are historical and superseded. Local integration is not full validation or npm publication.
 
 ---
 # Current Loader contract — 2026-10-08

@@ -1,6 +1,6 @@
 ## Current Viewer backlog — 2026-10-08
 
-[Viewer v0 contract and Issue map](Viewer-v0-Contract): five of six original Viewer feature Issues are closed and locally integrated (#665/#670/#683/#689/#695); #688 is planned and depends on GPU #679. [#697](https://github.com/barocss/barocss/issues/697) owns the spec checkpoint and [#700](https://github.com/barocss/barocss/issues/700) owns the next typed distance API. The older #670/GPU waiting row and fixed queue below are history, not the current Viewer status or execution order.
+[Viewer v0 contract and Issue map](Viewer-v0-Contract): #665/#670/#683/#689/#695/#700 are closed and locally integrated; #688 is planned and depends on GPU #679. [#697](https://github.com/barocss/barocss/issues/697) closed the spec checkpoint, and [#719](https://github.com/barocss/barocss/issues/719) is the next independent Motion transition consumer candidate. The older #670/GPU waiting row and fixed queue below are history, not the current Viewer status or execution order.
 
 ---
 # Current Loader work — 2026-10-08

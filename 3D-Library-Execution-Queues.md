@@ -1,6 +1,6 @@
 ## Current Viewer selection — 2026-10-08
 
-[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695 are locally integrated; #697 records the current spec; #700 is the next typed distance task. #688 remains open until the actual GPU #679 mixed primitive API and its own exact DTO/acceptance flow are ready. Viewer chooses the next ready Issue; this is not a fixed Planner order.
+[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695/#700 are locally integrated; #697 closed the current spec. #719 is the next independent Motion transition consumer candidate. #688 has a frozen DTO and remains open until the actual GPU #679 mixed primitive API is integrated. Viewer chooses the next ready Issue; this is not a fixed Planner order.
 
 ---
 # Current Loader queue — 2026-10-08
