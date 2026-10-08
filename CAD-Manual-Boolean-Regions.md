@@ -58,3 +58,7 @@ Use Node22/existing dependencies and the current example README. The actual reco
 Both GPU and Loader received one combined native/integrated availability bundle after881 had already been adopted. Each real target/preview/mapping/capacity/resource use must be in its own Issue. The GPU874 denied browser action remains a separate policy gate; CPU/native or other target evidence does not substitute for it.
 
 [Commercial B-Rep](CAD-Feature-Backlog) · [Capability map](3D-Capability-Issue-Map) · [Adoption ledger](CAD-Consumer-Adoption-Ledger).
+
+## Planned 3D native part construction
+
+[#888](https://github.com/barocss/barocss/issues/888) constructs actual bottom/top trimmed supports, ruled outer/hole walls and vertical native edges from ALL Boolean components along the original support normal. It is planned, not implemented. Source/control/native-parameter lineage stays original; top/side geometry and IDs are derived. Cap/side orientation, paired logical uses and unsnapped binding residuals must be explicit, with finite source/object limits and one actual source/native/file/compiled flow.887 filled preview is separate from native construction authority. A capped Shell is not automatically a certified solid or general Boolean/sewing/manufacturing proof.

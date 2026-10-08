@@ -785,7 +785,7 @@ Related bounded foundations/current tasks: #505, #508, #512. These do not imply 
 [Epic#534](https://github.com/barocss/barocss/issues/534) · Owner:CAD; GPU tools · Product priority:P2
 
 - [ ] **PART-01** Practical closed-box create/update and native preview — [#546](https://github.com/barocss/barocss/issues/546)
-- [ ] **PART-02** Solid profile extrusion with explicit cap/validity subset
+- [ ] **PART-02** Solid profile extrusion with explicit cap/validity subset — [#888](https://github.com/barocss/barocss/issues/888) plans arbitrary affine Boolean-region capped extrusion Shells, distinct from XY/+Z families; it does not certify a solid.
 - [ ] **PART-03** Revolve feature
 - [ ] **PART-04** Sweep feature
 - [ ] **PART-05** Loft feature — Current partial coverage: Integrated compatible/independent-weight/degree-matched two-section ruled Surface subsets616/630/631; not a general multi-section loft feature or solid. [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631)
