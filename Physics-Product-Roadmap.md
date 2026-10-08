@@ -12,18 +12,18 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 - Viewer owns its direct pose frame after [#749](https://github.com/barocss/barocss/issues/749), locally integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e` with a Surface/Curve browser flow.
 - The old independent Motion package and examples were retired in [#750](https://github.com/barocss/barocss/issues/750), locally integrated at `d57b2c23677d0e8f3a109873f4c070658eb3bf80`. Historical Motion Issues and Git history remain evidence.
-- Physics v0 [#751](https://github.com/barocss/barocss/issues/751) is locally integrated at `30e0aeab7a366105a68274833c90c12d15c07ef2`. It handles caller-driven fixed steps, translating dynamic spheres, static spheres/axis-aligned boxes, gravity, normal contact and restitution. Its host SVG scene and compiled probe passed. It has no named Viewer/own-GPU Physics consumer yet. See the [exact v0 contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679) and [10 m safety addendum](https://github.com/barocss/barocss/issues/751#issuecomment-6057697372).
+- Physics v0 [#751](https://github.com/barocss/barocss/issues/751) is locally integrated at `30e0aeab7a366105a68274833c90c12d15c07ef2`. It handles caller-driven fixed steps, translating dynamic spheres, static spheres/axis-aligned boxes, gravity, normal contact and restitution. Its host SVG scene and compiled probe passed. [#764](https://github.com/barocss/barocss/issues/764#issuecomment-6058605018) adds a named Viewer consumer in a clean native commit; Integration is pending. See the [exact v0 contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679) and [10 m safety addendum](https://github.com/barocss/barocss/issues/751#issuecomment-6057697372).
 - None of these local results is npm publication, full 3D rigid-body coverage, CAD-shape collision certification, measured industrial accuracy or release acceptance.
 
 ## Ordered Issues
 
-**PHYS-01** has a clean native consumer commit and actual browser proof; local Integration is still pending. The later Issues are planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01** has a clean native Viewer consumer and actual browser proof. **PHYS-02** has a clean native package extension and compiled consumer proof. Both still need separate local Integration receipts. The later Issues are planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
 | PHYS-00 | Independent fixed-step sphere/contact v0, SVG host proof | — | [#751](https://github.com/barocss/barocss/issues/751) locally integrated |
 | PHYS-01 | A real native Surface follows a Physics pose in Viewer; contact and proxy are visible without CAD source edits | #749, #751 | [#764 native receipt](https://github.com/barocss/barocss/issues/764#issuecomment-6058605018); Integration pending |
-| PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | [#765](https://github.com/barocss/barocss/issues/765); planned |
+| PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | [#765 native receipt](https://github.com/barocss/barocss/issues/765#issuecomment-6058706829); Integration pending |
 | PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | [#766](https://github.com/barocss/barocss/issues/766); planned |
 | PHYS-04 | A rigid body has unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | [#767](https://github.com/barocss/barocss/issues/767); planned |
 | PHYS-05 | Moving oriented box/capsule primitives collide and exchange linear/angular impulse | PHYS-04 | [#768](https://github.com/barocss/barocss/issues/768); planned |

@@ -8,6 +8,12 @@ Native `42a9c3bab20fab66039e9d8d9d48e82e51dcfa31` on immutable parent `8161b222e
 
 The first engine models translational spheres against supported spheres/static axis-aligned boxes. It uses own integration/contact code, not clip playback or a vendor Physics runtime. Rendering shapes are host proxies; native CAD source/coefficients/topology remain authoritative and unchanged.
 
+## Native extension pending local Integration
+
+[PHYS-02 #765](https://github.com/barocss/barocss/issues/765#issuecomment-6058706829) has a clean native package commit `0d8b93b74d3be310af02c2878a240aed0f5a9e78` and compiled probe. It adds optional one-step `force`, `impulse` and `kinematicTarget` commands to `step(dt, commands)`. A kinematic sphere or axis-aligned box has no mass, follows an absolute target for that step, and can contact a dynamic sphere. Force/impulse commands act only on dynamic bodies. The command limit is 64; input bounds are ±1,000,000 N for force and ±100,000 N·s for impulse. Invalid commands use `INVALID_COMMAND` and retain the accepted world. The exact [frozen contract](https://github.com/barocss/barocss/issues/765#issuecomment-6058662978) defines step order, target velocity and exclusions.
+
+This extension is **native implemented, not locally integrated**. The v0 API and limits below describe the locally integrated checkpoint. Do not treat the extension as a merged or published package until its own Integration receipt exists.
+
 ## API and data ownership
 
 `createPhysicsWorld(config)` returns `getState()`, `step(fixedStepSeconds)` and `dispose()`. Config has `fixedStepSeconds`, `gravityMps2:[x,y,z]` and `bodies`.
