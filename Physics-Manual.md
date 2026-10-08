@@ -1,10 +1,10 @@
 # Own Physics manual — prototype v0
 
-Owner decision and task: [#751](https://github.com/barocss/barocss/issues/751). [Frozen contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679). [Native receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057733827).
+Owner decision and task: [#751](https://github.com/barocss/barocss/issues/751). [Frozen contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679). [Native receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057733827). [Ordered product roadmap](Physics-Product-Roadmap).
 
 ## Current stage and purpose
 
-Native `42a9c3bab20fab66039e9d8d9d48e82e51dcfa31` on immutable parent `8161b222e21bb0fc47f92a60d39ba47ca45d35ff` provides an independent `@barocss/physics` compiled JS/types prototype. The affected build, compiled probe and short headed fall/contact/pause/step/reset flow passed. Local Integration is complete at `30e0aeab7a366105a68274833c90c12d15c07ef2` ([receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057901031)): affected build, compiled consumer probe and actual Chromium proxy-host flow passed. The host displayed the falling/resting sphere, pause/single-step/reset and numeric state; this is not an own-GPU/Viewer Physics consumer. Named Viewer Physics adoption remains unreported. Viewer pose migration #749 is now integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e` with direct Surface/Curve browser proof. Motion retirement #750 remains a separate import audit/removal/Integration task; removal is not yet reported.
+Native `42a9c3bab20fab66039e9d8d9d48e82e51dcfa31` on immutable parent `8161b222e21bb0fc47f92a60d39ba47ca45d35ff` provides an independent `@barocss/physics` compiled JS/types prototype. The affected build, compiled probe and short headed fall/contact/pause/step/reset flow passed. Local Integration is complete at `30e0aeab7a366105a68274833c90c12d15c07ef2` ([receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057901031)): affected build, compiled consumer probe and actual Chromium proxy-host flow passed. The host displayed the falling/resting sphere, pause/single-step/reset and numeric state; this is not an own-GPU/Viewer Physics consumer. Named Viewer Physics adoption remains unreported. Viewer pose migration #749 is now integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e` with direct Surface/Curve browser proof. Motion retirement #750 is locally integrated at `d57b2c23677d0e8f3a109873f4c070658eb3bf80`; the independent package and examples were removed. Historical Motion evidence remains in Git and the Wiki.
 
 The first engine models translational spheres against supported spheres/static axis-aligned boxes. It uses own integration/contact code, not clip playback or a vendor Physics runtime. Rendering shapes are host proxies; native CAD source/coefficients/topology remain authoritative and unchanged.
 
@@ -33,6 +33,7 @@ Use SI metres, kilograms and seconds. The host explicitly maps its XYZ basis and
 | Radius / box half extent | 0.0001..1000 m |
 | Dynamic mass | 0.000001..1000000 kg |
 | Restitution | 0..1 |
+| Integrated movement per body per step | At most 10 m |
 
 These are numerical/work admission limits, not realistic or accurate results at every extreme. `PhysicsError` codes are `INVALID_CONFIG`, `INVALID_STEP`, `WORLD_LIMIT`, `NUMERIC_LIMIT`, `DISPOSED`. Failed steps retain positions, velocities, contacts, time and index. Unsupported shape/field/ID or unsafe values refuse.
 

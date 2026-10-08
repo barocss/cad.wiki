@@ -1,12 +1,14 @@
-## Latest confirmed owner decision — Motion retirement and own Physics
+## Current Physics direction — 2026-10-08
 
-The human approved moving Viewer's required display-pose contract into Viewer [#749](https://github.com/barocss/barocss/issues/749), then retiring the independent Motion package [#750](https://github.com/barocss/barocss/issues/750), and implementing an independent own Physics prototype [#751](https://github.com/barocss/barocss/issues/751). This supersedes the earlier Physics-deferred/Motion-core product direction. Motion remains present until #749's actual integrated verification permits the separately tracked retirement; historical Motion manuals/receipts remain preserved.
+Viewer-owned pose input [#749](https://github.com/barocss/barocss/issues/749), independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and own Physics v0 [#751](https://github.com/barocss/barocss/issues/751) are locally integrated. The Motion package and examples were removed; the [Motion manual](Motion-Manual) remains historical evidence. [Physics Manual](Physics-Manual) records the implemented bounded API. [Physics product roadmap](Physics-Product-Roadmap) gives the ordered next Issues. Planned rows are not implemented APIs.
 
-The existing owner Work currently implements `packages/barocss-physics` and `examples/physics-scene`. First profile: caller-driven fixed-step translational 3D sphere dynamics with gravity and supported sphere/static-box contacts, SI metres/kg/seconds. Host rendering and collision proxies are separate from native CAD geometry; conversions to CAD/Viewer mm are explicit. Rotation, friction, joints, CCD, general CAD collision and numerical/commercial quality are not claimed by this first Issue. Planned, native, integrated, consumer and published stages remain distinct.
-
-Spatial/Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate language/compiler assessment; existing GPU shader execution is retained. No Shader Work was created by that assessment.
+Spatial and Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate assessment.
 
 ---
+
+## Historical specification snapshot
+
+The content below preserves the earlier product and implementation state. For current Physics scope and status, use the links above.
 
 # 3D Library Product Vision
 

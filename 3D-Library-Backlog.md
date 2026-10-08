@@ -2,6 +2,8 @@
 
 Current specification revision1 — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). [Product contracts](3D-Library-Specification) · [Complete requirement map](3D-Capability-Issue-Map). [Previous backlog](3D-Library-Backlog-History-2026-10-08) is preserved as history, including older assignment order and shared-writer statements.
 
+Current Physics work is tracked in the [ordered Physics product roadmap](Physics-Product-Roadmap). Its PHYS rows supersede the historical Motion candidate row below.
+
 ## How work becomes executable
 
 A module selects one task from an actual user/API gap, checks duplicate Issues and ownership, freezes the exact contract and real dependencies in the Issue, implements in its isolated branch, builds the affected code and observes one meaningful actual flow. It records clean native/consumer evidence and hands the immutable delta to Integration. It then selects the next ready owned task. A broad epic or candidate is not a frozen API.

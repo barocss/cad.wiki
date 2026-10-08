@@ -4,7 +4,7 @@ Revision: 2026-10-08. [Documentation task #730](https://github.com/barocss/baroc
 
 ## Product transition to track
 
-Motion is scheduled for retirement after Viewer owns its independent pose input under #749 and the actual integrated migration passes; #750 then removes the independent package/examples. Viewer #749 has integrated independent pose support; the Motion recipe below preserves a historical working API, not a new product recommendation. The own Physics library #751 now has an actual local Integration receipt at `30e0aeab7a366105a68274833c90c12d15c07ef2`: affected build, compiled probe and Chromium proxy-host flow passed. [Physics Manual](Physics-Manual) states its SI/fixed-step/contact contract; own-GPU/Viewer Physics adoption is separate. Use the actual new library receipt before claiming availability. Other library routes remain governed by their own current profiles.
+Viewer #749 owns independent pose input, Motion #750 removed the independent package and examples, and Physics #751 has a local Integration receipt at `30e0aeab7a366105a68274833c90c12d15c07ef2`. [Physics Manual](Physics-Manual) states its SI/fixed-step/contact contract; [Physics product roadmap](Physics-Product-Roadmap) tracks the next consumer. Own-GPU/Viewer Physics adoption remains separate. Other library routes remain governed by their own current profiles.
 
 ## Before starting
 
@@ -19,7 +19,7 @@ The recorded builds use Node 22.22.0 and the workspace's pnpm. Run the following
 | GPU — `@barocss/gpu` | `prepareMesh` for CPU display buffers; `mountMesh`/`mountMeshScene` for a real Surface packet canvas | Browser WebGL2 for rendering; caller supplies canvas, exact packet and explicit scene scale. Renderer owns only its resources. | [Mesh packets](GPU-Manual-Mesh-Packets), [GPU manual](GPU-Manual); local `examples/gpu-scene/`. Native Curve primitives #679 and explicit wide scene #725 have their own support stages. |
 | CAD — `@barocss/cad` | `compileCadModel` for declared source versions; original `curveDomain/evaluateCurve` and `surfaceDomain/evaluateSurface`; owned native operations | CPU geometry/data; original coefficients, source, IDs and parameter domains remain authoritative. Each operation has a narrower admitted profile. | [Native core/source](CAD-Native-Model-Spec), [CAD manual](CAD-Manual); local `examples/cad-nurbs/`. #696 and #723 have actual compiled source/file receipts. |
 | Loader — `@barocss/cad-interop` | `/native` `parseBaroCadSource` or bounded `loadBaroCadSource`; choose `/three`, `/babylon` or `/pixi3d` only for a supported target | Neutral results own copied CPU data. Target adapters own created resources, while caller Scene/Engine/stage stays caller-owned. | [Loader LDR-01..10](Loader-Manual). Package-owned `examples/pixi3d-native.html`, `model-set-native.html`, `model-set-gpu.html` have actual linked receipts. |
-| Motion — `@barocss/motion` | `createMotionClip`, `sampleMotionClip`, caller-driven player; format adapters are explicit separate APIs | CPU owned clips/poses. The caller owns time and display application. Motion does not edit native CAD or own the renderer. | [Motion MOT ledger](Motion-Manual); local `examples/motion-scene/`. [Viewer transition #719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084740) is a named own-GPU consumer. |
+| Physics — `@barocss/physics` | `createPhysicsWorld` for fixed-step translational sphere/contact v0 | CPU state in SI metres/kg/seconds. The caller owns the clock and display application; native CAD source stays unchanged. | [Physics manual](Physics-Manual) and [roadmap](Physics-Product-Roadmap); local `examples/physics-scene/`. Viewer adoption is the next separate Issue. |
 | Canvas2D — `@barocss/canvas2d` | `createCanvas2D` and atomic `updateScene` with the admitted Scene version and registered assets | Browser WebGL2; logical pixels, X-right/Y-down. Host editing/history and caller image/glyph assets are separate contracts. | [Canvas2D product specification](Canvas2D-Product-Specification); local `examples/canvas2d-scene/`. Use its current version/asset rules; glyph display is not a shaping engine. |
 | Viewer — `@barocss/viewer` | `createViewer`, `loadNative`, camera/inspection and `measureNativePoints`; externally supplied Motion frames | Browser own-GPU composition. Native measurements use original geometry, while pose/pick/pixels are display data. Caller owns canvas/source/clip/clock. | [Viewer v0 contract](Viewer-v0-Contract); local `examples/viewer-scene/` and `examples/viewer-motion-transition/`. Mixed Curve display/picking #688 has a separate acceptance gate. |
 
@@ -34,7 +34,7 @@ pnpm --filter @barocss/cad build:library
 # Choose the dependent modules needed by the consumer.
 pnpm --filter @barocss/gpu build:library
 pnpm --filter @barocss/cad-interop build:library
-pnpm --filter @barocss/motion build:library
+pnpm --filter @barocss/physics build:library
 
 # Viewer composes actual own dependencies; build those before Viewer.
 pnpm --filter @barocss/viewer build:library
@@ -47,29 +47,28 @@ This is a menu and dependency sequence, not a requirement to build all six for e
 
 Normal imports use the package's compiled public entry and declarations. An explicitly documented source-development entry is not proof of the same compiled consumer route. Reference apps may use a bundler/HTTP host; use the exact command in their current README or Issue claim. A historical localhost URL is not evidence that its server is still running.
 
-## Small Motion consumer
+## Small Physics consumer
 
-This example follows the implemented clip0 contract. In the configured workspace, save it as `motion-start.mjs` at the product repository root after the Motion build. This uses the actual local compiled entry:
+This example follows the implemented Physics v0 contract. In the configured workspace, save it as `physics-start.mjs` at the product repository root after the Physics build. It uses the local compiled entry:
 
 ```js
-import { createMotionClip, sampleMotionClip } from './packages/barocss-motion/dist/index.js';
+import { createPhysicsWorld } from './packages/barocss-physics/dist/index.js';
 
-const clip = createMotionClip({
-  version: 0,
-  contextId: 'demo',
-  durationSeconds: 2,
-  tracks: [{
-    targetId: 'part-a', property: 'translation', interpolation: 'LINEAR',
-    keys: [
-      { timeSeconds: 0, value: [0, 0, 0] },
-      { timeSeconds: 2, value: [20, 0, 0] }
-    ]
-  }]
+const world = createPhysicsWorld({
+  fixedStepSeconds: 1 / 60,
+  gravityMps2: [0, -9.81, 0],
+  bodies: [
+    { id: 'part.a', kind: 'dynamic', shape: { kind: 'sphere', radiusM: 0.1 },
+      positionM: [0, 2, 0], velocityMps: [0, 0, 0], massKg: 1, restitution: 0 },
+    { id: 'fixture.floor', kind: 'static', shape: { kind: 'box', halfExtentsM: [2, 0.1, 2] },
+      positionM: [0, 0, 0], restitution: 0 },
+  ],
 });
-console.log(sampleMotionClip(clip, 1).poses[0].translation); // [10, 0, 0] mm
+console.log(world.step(1 / 60).bodies[0].positionM); // [0, 1.997275, 0] m
+world.dispose();
 ```
 
-A consumer with Motion as a declared workspace/package dependency can use the normal `@barocss/motion` entry. The local script can run with `node motion-start.mjs`. Target identity is exact `(contextId, targetId)`. Part XYZ/mm is not automatically the CAD source0/display frame; a rendering consumer supplies its declared mapping. A player starts paused and advances only by caller seconds. [Motion limits/errors](Motion-Manual) define refusal and ownership. This guide reuses the recorded public contract; it is not a newly executed runtime receipt.
+A consumer with Physics as a declared workspace/package dependency can use the normal `@barocss/physics` entry. Run the local script with `node physics-start.mjs`. IDs are unique host-qualified strings. A Viewer host must declare its frame mapping and convert metres to millimetres once. [Physics limits and errors](Physics-Manual) define refusal and ownership. This exact snippet is documentation; the linked #751 compiled consumer probe is the executed runtime evidence.
 
 ## Run one recorded native data flow
 
