@@ -54,6 +54,12 @@ Integration alone adopts immutable deltas. Broader unit/readers/packed/archive/p
 
 [Family Product Vision](3D-Library-Product-Vision) · [GPU compiler](GPU-Compiler-Pipeline) · [GPU lifecycle manual](GPU-Manual-Rendering-and-Lifecycle). The author updates exact syntax/API/examples/limits and stages from implementation evidence; this planning page provides no runtime proof.
 
+## Atomic GPU frame integrated — #868
+
+[Actual Integration receipt](https://github.com/barocss/barocss/issues/868#issuecomment-6065810098) at `af28c0e0ce73183a5402879f09d7761a0a603231` records native range `589d08cc0ab5bb6c9a3d2082c7d465be2fc4565e` → `0992339049963da3a5b1bffa8b1218503ff96a1d`, adopted once across seven owned paths. Affected GPU build and one compiled source/CAD/WebGL2 flow passed: two qualified same-ID Surfaces and one native Line, explicit material/camera/pose/256-point layer, copied frame query, candidate-scene namespace bindings, forged/ref/getter/program-failure retention, explicit particle clear, legacy material reset, empty/restore/resize/disposal. All seven tracked GPU resource classes ended at zero.
+
+The complete-frame API requires exactly version, scene, options, particles and materials. Material/particle state is explicit; no inferred carry to another namespace. Full-frame restaging remains the implementation, not buffer-reuse or performance certification. Viewer #869 is now a real consumer dependency with an integrated backend, but its own API/selection-feedback/clock/lifecycle and actual adoption receipt remain separate. The planning record below preceded code and does not override the actual #868 contract.
+
 ## Planned camera-persistent Viewer appearance
 
 Source inspection confirms qualified primitive `update` prepares new primitives without material bindings, while Viewer `present` calls it for camera/pose/visibility. A post-presentation `setMaterial` is a second transaction. #868 freezes one public complete-frame scene/options/particles/materials path with candidate-scene reference validation, staged program failure retention and unchanged legacy reset semantics. #869 carries accepted copied appearance through that path and must preserve selection feedback or explicitly refuse unsupported highlight combinations. Material time remains caller-owned; native source/IDs/UV/measurement remain unchanged. One affected build and actual compiled/WebGL2 flow per owner; no new renderer/parser/Shader package/Work, implicit target support, broad campaign or publication.
