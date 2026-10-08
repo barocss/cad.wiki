@@ -1,3 +1,15 @@
+# Current autonomous module progress and useful candidates
+
+Planner reads Issue state/reports, supplies missing candidate tasks and checks full-goal direction. Modules choose/create/reprioritize Issues and report, without a Planner execution-order gate. Modules independently created Viewer689/695, Loader690, Canvas691 and CAD694. Existing active claims continue.
+
+New distinct candidates: [Motion692 transition player](https://github.com/barocss/barocss/issues/692), [Loader693 model-set loading](https://github.com/barocss/barocss/issues/693), [CAD696 wide Curve sampling](https://github.com/barocss/barocss/issues/696). No duplicate Pixi adapter or forced sequence was created. These solve reported API/consumer limits; none is claimed implemented merely because an Issue exists.
+
+CAD680 and686 have actual local Integration receipts with affected build and one current source/file/compiled flow0/0. Surface-region merge7c0f15ca; wide-refinement merge3d2cecad. The old display sampler still caps16poles, while686canproduce64;696 explicitly tracks that mismatch. Wider display/consumer/topology/manufacturing/global numerical support remains unproven. Loader685 reported real mixedGLB/Three consumer completion; that native report alone is not an integrated or published state.
+
+Scope remains our own reusable library family and full commercialCAD gap tracking under503. GeneralBRep/Boolean/feature/constraint/document/assembly/exchange and measured quality are still incomplete. Native geometry/IDs/source and displaymesh/GLB/Canvas/Motion stay distinct. Existing10-minute monitor is an Issue/refill/direction service, not an approval gate.
+
+---
+
 # Monitoring and direction — owner update 2026-10-08
 
 The existing Planner monitor is ACTIVE every 10 minutes after the owner's new instruction. It covers GPU, CAD, Loader, Motion, Canvas2D, Viewer and Integration. Notifications remain limited to meaningful completion, material failure/direction drift or a required owner decision.

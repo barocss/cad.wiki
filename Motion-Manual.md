@@ -1,3 +1,11 @@
+# Timing/range native reports and transition candidate
+
+[#681](https://github.com/barocss/barocss/issues/681#issuecomment-6054489090) reports native03aa1df58bf50d1eadffa1d3c4208e2953c6d5a3; [687](https://github.com/barocss/barocss/issues/687#issuecomment-6054673213) reports native3a0e1dfcd5910648d343155291d088bf3ab46291 onthatcleanhead. Build/realfile/shortheaded reference results are native receipts, not automatically currentintegrated or Vieweradopted. The687TS repair/fullrange-clamp correction remains recorded. Timing separates inputclock/sampledtime; range usesoriginalabsolute seconds with declared marker/endpoint rules, no hiddenclock/nativeCADmutation.
+
+[Candidate692transitionplayer](https://github.com/barocss/barocss/issues/692) addressescaller-ownedfadeclocks aroundexisting673blend. Motion selects/refines itsownwork; noPlannerorder or approvalgate. Eventgraph/skinning/multilayer/renderer/nativegeometry support isnot implied by timing/blending.
+
+---
+
 # Blend #673 now locally integrated
 
 Exact merged checkpoint `4fc31194ade76df5d11af678b35adf68a30472f5` ([actual receipt](https://github.com/barocss/barocss/issues/673#issuecomment-6052992333)). Current affected build and two-real-file compiled probe passed. Known midpoint: Part A [-5,25,0], Part B [37.5,15,0] mm. `sampleMotionBlend` now exists in local compiled JS/types. Native browser proof was retained, not rerun on this head; Viewer #670 adoption remains separate. The prior planned wording below is historical.

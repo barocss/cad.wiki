@@ -1,3 +1,9 @@
+# Newly supplied candidates
+
+Motion692 (caller-driven transition), Loader693 (qualified model sets) and CAD696 (wide sampling/version) supplement the available pool. Module-created689/690/691/694/695 are reused, not duplicated. Modules determine order and may define better owned Issues. [Current reports and limits](3D-Library-Progress).
+
+---
+
 # Module-owned Issue selection and candidate pool — #660 / #674
 
 Latest direct owner decision: Planner monitors Issue state/reports, adds useful missing tasks and checks overall product direction. It does NOT finalize execution order. Each module selects its own work from real needs/dependencies, may create/split/reprioritize necessary Issues within its owned scope, records the Issue and actual result, and proceeds without routine Planner approval. Current active work is preserved, not restarted.

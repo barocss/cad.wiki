@@ -1,3 +1,13 @@
+# Surface regions and wide Curve refinement — local integration
+
+[#680 receipt](https://github.com/barocss/barocss/issues/680#issuecomment-6054671197): native359fbf27 fromb90b5aa0, task861b5b20, merge7c0f15caa038f6a516bd857e73acd66444c8617d. Integration reports currentbuild/source-file/compiledflow0/0; originalUV/coefficients and combinedC0/D1 versus extracted endpoint states stay distinct. This is a rectangular native parameter region, not arbitrarytrim/hole/Boolean certification.
+
+[#686 receipt](https://github.com/barocss/barocss/issues/686#issuecomment-6054965264): nativea2bfe9eb on359fbf27, taskba70ee92, merge3d2cecad5e649fd84ecb768e124459e1ae45975b. Currentbuild/file/compiledflow0/0 includes real31->64poles/68knots and retainedlegacy16admission. Originalparameter/localpointD1 evidence is not globalshape/manufacturing certification. Native CPUdata is caller-owned; no rendererresource/dispose. GPU/Loader specificadoption remainsopen. Oldsampler16boundary persists; [candidate696](https://github.com/barocss/barocss/issues/696) is not yetimplementedwide display.
+
+CAD autonomously created694Surfaceaxisreversal as anotherreal nativegap and chooses work itself. Planner doesnotfix694/696order. Reports above are actualIssueevidence, not independently rerunPlanner tests.
+
+---
+
 # Reversal #672 now locally integrated
 
 Exact task `6387746ad941d3a8893a9e070e40c2c175ed2320`, merge `9cd6e5c69641362670a6754592ede10129fb6748` ([current receipt](https://github.com/barocss/barocss/issues/672#issuecomment-6053011738)). Current CAD build/source/native-file/declared compiled flow passed; no browser or global certificate. A first mechanical final-tip history conflict was preserved, then the full immutable parent-to-child delta was adopted once. `reverseCurve` / `validateReversedCurveResult` now exist in local compiled JS/types. GPU and Loader received integrated availability once; specific consumer adoption and old <=16-pole sampling limits remain separate. Original point/derivative/coefficient/knot/source provenance remains authoritative.

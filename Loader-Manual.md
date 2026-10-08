@@ -1,3 +1,11 @@
+# Mixed display GLB and the selected Pixi candidate
+
+[#685 native receipt](https://github.com/barocss/barocss/issues/685#issuecomment-6054765538) reports cleanbf95f22f2efa5371f825b37d62636e4a6c960438 oncb5f6dbc: own source0 multi-object GLB Surface triangles/mode4 and opt-inCurveLINE_STRIP/mode3, sourcebindings/unrenderedIDs, <=1MiB. Affectedbuild0 and realfile/HTTP/ThreeGLTFLoader2Mesh+1Line flow0 are reported. A Float32(.1) observation comparison firstfailed and was repaired. This establishes native producer/actualtarget evidence; integration/publication andCADauthoritative exchange remainseparate.
+
+Loader independently created [690Pixi3D2.5/PixiJS7.2.4](https://github.com/barocss/barocss/issues/690); no Pixiv8 compatibility claim. [693neutralmodel-set](https://github.com/barocss/barocss/issues/693) is a separatecandidate, not a forcednext task or assemblysolver. NativeFrame/units/IDs/source/resource ownership stayexplicit; glTFdisplayMesh isnotnativeBRep.
+
+---
+
 # Neutral URL #675 now locally integrated
 
 Exact task `9b7b01519d881515445425971afc2f701ee1c65e`, merge `1486f81258fd418d4a7ac7d194e5c3fc5ee2f098` ([actual receipt](https://github.com/barocss/barocss/issues/675#issuecomment-6053119070)). Current compiled /native build and real-file/local HTTP flow passed: 684 source bytes, 13 bounded requests, original Surface/Curve IDs and signed zero retained. `loadBaroCadSource(url, explicitOptions, transport?)` returns the existing neutral owned data and snapshots parse options before await; it constructs no renderer objects and reuses the #671 limits/errors. No root export or target adapter change. Native browser abort/success proof is preserved, not rerun on this head. Later GPU/Viewer adoption, wider CAD-source families, broad validation and publication remain separate.
