@@ -1,6 +1,6 @@
 # Physics product roadmap
 
-Updated: 2026-10-08. Scope: BaroCSS's own 3D simulation product, starting from the bounded rigid-body candidate and expanding to visible water particles. [Product family goal #660](https://github.com/barocss/barocss/issues/660) remains active. This is the canonical product roadmap; [Physics Manual](Physics-Manual) records implemented APIs and evidence. The completed PHYS rows link to their GitHub Issues. Proposed FLUID and RIGID IDs below are planning IDs **without Issues or implemented APIs yet**. Create each scoped Issue before its implementation.
+Updated: 2026-10-08. Scope: BaroCSS's own 3D simulation product, starting from the bounded rigid-body candidate and expanding to visible water particles. [Product family goal #660](https://github.com/barocss/barocss/issues/660) remains active. This is the canonical product roadmap; [Physics Manual](Physics-Manual) records implemented APIs and evidence. An open Issue describes work; it does not mean the API exists. Later research Issues establish a consumer and acceptance gate before any implementation Issue is split from them.
 
 ## Product outcome
 
@@ -35,6 +35,14 @@ The completed first target is **bounded interactive assembly preview**, not engi
 | PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774 Integration receipt](https://github.com/barocss/barocss/issues/774#issuecomment-6060720887); locally integrated |
 | PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775 pinned candidate decision](https://github.com/barocss/barocss/issues/775#issuecomment-6061577605); local candidate accepted for `0a5a1546` |
 
+## Workspace source workflow
+
+| Order | Product result and boundary | Depends on | Status |
+| --- | --- | --- | --- |
+| DEV-00 | Physics examples read `src` through a bundler without a manual Physics build; normal Node imports and published package exports still read `dist`. Verify root, CAD proxy and replay subpaths plus one independent built-package consumer. | PHYS-12 package contract | Open [#811](https://github.com/barocss/barocss/issues/811); planned |
+
+The current examples import or serve `packages/barocss-physics/dist` directly. Changing `package.json` exports alone will not remove their build step. DEV-00 adds an **opt-in workspace source condition** before the normal `dist` conditions and updates the example bundlers/imports to use it. Keep the public default compiled path and release gate. Do not silently require all package consumers to load TypeScript. [Node conditional exports](https://nodejs.org/download/release/latest-jod/docs/api/packages.html) and [esbuild conditions](https://esbuild.github.io/api/#conditions) document this resolution pattern.
+
 ## Next product result: visible water particles
 
 The first fluid consumer is a developer who starts a small water release, sees particles fall, hit a basin and settle in the **actual WebGL Viewer**, then pauses, advances one fixed step and resets the same scene. The host can read particle positions and numeric diagnostics. This is a visual simulation target. It is **not** validated computational fluid dynamics (CFD), water pressure for engineering loads, or a promise of photorealistic surfaces. The initial basin is a declared static boundary; two-way force exchange with moving rigid bodies comes later.
@@ -43,13 +51,13 @@ The first implementation decision is a measured solver spike. Compare a small CP
 
 | Order | Deliverable and acceptance boundary | Depends on | Status |
 | --- | --- | --- | --- |
-| FLUID-00 | Freeze the water-release fixture, units, fixed step, particle limits, host API and source-to-boundary contract. Compare candidate solvers and record a decision using 256, 1,024 and 4,096 particle workloads. Measure median/p95 step time, memory change, density error, boundary escapes and non-finite state. Choose a render data contract with the GPU owner. | PHYS-12 candidate; one actual Viewer consumer | Planned; create Issue first |
-| FLUID-01 | A bounded CPU particle world accepts a versioned scene, advances one host-requested step, returns copied or explicitly borrowed state, reports diagnostics, resets and disposes. Include neighbor search, gravity, a declared water material and static basin boundaries. Invalid input leaves the accepted world unchanged. | FLUID-00 solver and limits | Planned; create Issue first |
-| FLUID-02 | GPU provides a particle draw path; Viewer composes it with a real 3D scene and exposes play, pause, single-step, reset, particle count and bounds. A browser capture and numeric state refer to the same step. The renderer does not own simulation time. | FLUID-01 state; GPU render contract | Planned; create Issue first |
-| FLUID-03 | Improve the chosen water solver's visible behavior on frozen release, splash and settling fixtures. Add viscosity or surface effects only as separate measured changes. Record density drift, leaks and frame/step costs before and after. | FLUID-02 actual display | Planned; split into scoped Issues if needed |
-| FLUID-04 | Admit one static CAD-derived obstacle through an explicit collision proxy with source revision, ID, units, transform and proxy-loss label. A changed CAD source requires explicit re-admission. The simulation does not edit CAD. | FLUID-02; existing CAD proxy boundary | Planned; create Issue first |
-| FLUID-05 | If a consumer needs it, exchange bounded forces between particles and one moving rigid body. Test momentum direction, stability, rejected candidates and cost against a one-way baseline. | FLUID-04; rigid-contact stability evidence | Conditional; no Issue yet |
-| FLUID-06 | Run frozen numeric, visual, resource and browser gates on a built package and an independent consumer. Pin the accepted commit, profile and limits. Decide any package publication separately. | Admitted FLUID rows | Planned; create Issue when profile is frozen |
+| FLUID-00 | Freeze the water-release fixture, units, fixed step, particle limits, host API and source-to-boundary contract. Compare candidate solvers and record a decision using 256, 1,024 and 4,096 particle workloads. Measure median/p95 step time, memory change, density error, boundary escapes and non-finite state. Choose a render data contract with the GPU owner. | PHYS-12 candidate; one actual Viewer consumer | Open [#812](https://github.com/barocss/barocss/issues/812); planned |
+| FLUID-01 | A bounded CPU particle world accepts a versioned scene, advances one host-requested step, returns copied or explicitly borrowed state, reports diagnostics, resets and disposes. Include neighbor search, gravity, a declared water material and static basin boundaries. Invalid input leaves the accepted world unchanged. | FLUID-00 solver and limits | Open [#813](https://github.com/barocss/barocss/issues/813); planned |
+| FLUID-02 | GPU provides a particle draw path; Viewer composes it with a real 3D scene and exposes play, pause, single-step, reset, particle count and bounds. A browser capture and numeric state refer to the same step. The renderer does not own simulation time. | FLUID-01 state; GPU render contract | Open [#814](https://github.com/barocss/barocss/issues/814); planned |
+| FLUID-03 | Improve the chosen water solver's visible behavior on frozen release, splash and settling fixtures. Add viscosity or surface effects only as separate measured changes. Record density drift, leaks and frame/step costs before and after. | FLUID-02 actual display | Open [#815](https://github.com/barocss/barocss/issues/815); planned |
+| FLUID-04 | Admit one static CAD-derived obstacle through an explicit collision proxy with source revision, ID, units, transform and proxy-loss label. A changed CAD source requires explicit re-admission. The simulation does not edit CAD. | FLUID-02; existing CAD proxy boundary | Open [#816](https://github.com/barocss/barocss/issues/816); planned |
+| FLUID-05 | If a consumer needs it, exchange bounded forces between particles and one moving rigid body. Test momentum direction, stability, rejected candidates and cost against a one-way baseline. | FLUID-04; rigid-contact stability evidence | Open [#817](https://github.com/barocss/barocss/issues/817); conditional gate |
+| FLUID-06 | Run frozen numeric, visual, resource and browser gates on a built package and an independent consumer. Pin the accepted commit, profile and limits. Decide any package publication separately. | Admitted FLUID rows | Open [#818](https://github.com/barocss/barocss/issues/818); planned |
 
 FLUID-00 must set numeric pass thresholds from the measured fixture **before** FLUID-01 implementation. The particle counts above are measurement bands, not supported limits or performance promises. Every later FLUID Issue must state the exact supported count, boundary type, material parameters, time step and failure behavior. A visual check needs a captured browser frame *and* matching numeric diagnostics; either alone is insufficient.
 
@@ -67,25 +75,35 @@ The candidate only supports its declared primitive pairs, small scene limit, lim
 
 | Priority | Proposed result | Acceptance focus | Status |
 | --- | --- | --- | --- |
-| RIGID-01 | Persistent contacts and stable rest | Multi-point contact and warm-start behavior on frozen box stacks; contact IDs and replay remain deterministic within a declared runtime | Planned |
-| RIGID-02 | Larger admitted scenes | Sleeping, islands and collision layers with explicit wake rules; compare candidate pairs, p95 step time and memory with the PHYS-12 baseline | Planned |
-| RIGID-03 | More practical collision proxies | Compound/convex shapes and bounded static triangle mesh where needed; define pair matrix, thin-feature limits, proxy loss and invalid mesh rejection | Conditional on consumer |
-| RIGID-04 | More complete assemblies | Dynamic-to-dynamic joints, motors and reaction limits; test anchors, constraints, break/failure behavior and energy drift | Conditional on consumer |
-| RIGID-05 | Fast-body coverage | Extend CCD only for measured tunneling fixtures and named shape pairs; define initial overlap and fallback behavior | Conditional on consumer |
+| RIGID-00 | Complete needed primitive collision pairs | Reproduce capsule/box and capsule/capsule cases, define pair matrix, contact normal and penetration bounds, and reject unsupported pairs explicitly | Open [#819](https://github.com/barocss/barocss/issues/819); planned |
+| RIGID-01 | Persistent contacts and stable rest | Multi-point contact and warm-start behavior on frozen box stacks; contact IDs and replay remain deterministic within a declared runtime | Open [#820](https://github.com/barocss/barocss/issues/820); planned |
+| RIGID-02 | Larger admitted scenes | Sleeping, islands and collision layers with explicit wake rules; compare candidate pairs, p95 step time and memory with the PHYS-12 baseline | Open [#821](https://github.com/barocss/barocss/issues/821); planned |
+| RIGID-03 | More practical collision proxies | Compound/convex shapes and bounded static triangle mesh where needed; define pair matrix, thin-feature limits, proxy loss and invalid mesh rejection | Open [#822](https://github.com/barocss/barocss/issues/822); conditional gate |
+| RIGID-04 | More complete assemblies | Dynamic-to-dynamic joints, motors and reaction limits; test anchors, constraints, break/failure behavior and energy drift | Open [#823](https://github.com/barocss/barocss/issues/823); conditional gate |
+| RIGID-05 | Fast-body coverage | Extend CCD only for measured tunneling fixtures and named shape pairs; define initial overlap and fallback behavior | Open [#824](https://github.com/barocss/barocss/issues/824); conditional gate |
 
 Do not claim these rows are supported because an API name or test file exists. Each Issue needs an observed 3D consumer, frozen input/output contract, numeric threshold and a built-package plus browser check where visible behavior is part of the result.
 
-## Later simulation families
+## Other physics families: research gates first
 
-| Lane | Why it is separate | Entry gate |
-| --- | --- | --- |
-| Cloth and deformable solids | Their constraints, topology and failure modes differ from rigid contacts and water particles. | Named 3D consumer, material/mesh contract and measured solver choice; use a separate Issue sequence. |
-| Granular material and fracture | Particle contact and topology changes need their own data and performance limits. | Concrete scene and expected physical behavior, not only a visual effect request. |
-| Smoke and gas | Incompressible water particles do not define a gas solver or volumetric renderer. | Browser display contract and target flow fixture. |
-| Vehicle, character and robotics dynamics | Controllers and articulation need stable rigid contacts and joints first. | Named consumer after RIGID stability gates. |
-| Engineering CFD and finite-element analysis | Quantitative load or stress claims require validation against reference data and domain-specific error bounds. | Separate product scope, expert validation and release gate. |
+These are separate **discovery Issues**. Each must identify an actual CAD/Viewer or independent consumer, a frozen fixture, units, numeric and visual checks, an owner, and a supported environment. A discovery Issue closes with a go/no-go decision and a set of narrow implementation Issues if justified. It does not deliver a solver. Work starts after the water v0 path unless a user need changes the order.
 
-GPU or parallel solvers are implementation options for a measured bottleneck, not product milestones by themselves. Exact CAD/NURBS collision needs its own geometric tolerance contract. None of these later lanes is included in the current release candidate or initial water demo.
+| Research ID | Question and first observable fixture | Prerequisite | Status |
+| --- | --- | --- | --- |
+| SOFT-00 | Cloth: can a bounded sheet drape over one static proxy with stable topology, constraints and a real 3D display? | FLUID render path; collision boundary | Open [#825](https://github.com/barocss/barocss/issues/825); discovery |
+| SOFT-01 | Volumetric soft body: what tetrahedral/material model and compression fixture would a consumer need? | SOFT-00 learnings; rigid contacts | Open [#826](https://github.com/barocss/barocss/issues/826); discovery |
+| GRANULAR-00 | Sand or grains: what pile, friction and contact workload gives a useful visual result within browser limits? | FLUID particle data/render path | Open [#827](https://github.com/barocss/barocss/issues/827); discovery |
+| FRACTURE-00 | Breakable solids: how are authored geometry, fragments, IDs and energy limits represented without editing CAD source? | Rigid proxy and replay rules | Open [#828](https://github.com/barocss/barocss/issues/828); discovery |
+| GAS-00 | Smoke or gas: what flow fixture, volume representation and renderer are needed? Water particles do not define a gas solver. | Viewer/GPU volume display assessment | Open [#829](https://github.com/barocss/barocss/issues/829); discovery |
+| CHARACTER-00 | Character motion: what capsule, ground and step fixtures need a controller instead of a new dynamics solver? | RIGID contact/query stability | Open [#830](https://github.com/barocss/barocss/issues/830); discovery |
+| VEHICLE-00 | Vehicle motion: what wheel, suspension, traction and steering fixture is required? | RIGID contacts and joints | Open [#831](https://github.com/barocss/barocss/issues/831); discovery |
+| ROBOT-00 | Articulated robotics: what motor, joint, reaction and control accuracy does a named consumer require? | RIGID-04; replay | Open [#832](https://github.com/barocss/barocss/issues/832); discovery |
+| CFD-00 | Engineering fluid analysis: what quantitative flow/pressure use case and independent reference data justify a validated CFD product? | Separate scientific validation owner | Open [#833](https://github.com/barocss/barocss/issues/833); discovery |
+| FEM-00 | Finite-element solids: what stress/deformation case, material data and independent reference justify engineering claims? | Separate scientific validation owner | Open [#834](https://github.com/barocss/barocss/issues/834); discovery |
+| GEOM-00 | Exact CAD collision: which native surface pair and geometric tolerance would need more than a labelled proxy? | CAD geometry authority; RIGID-03 | Open [#835](https://github.com/barocss/barocss/issues/835); discovery |
+| COMPUTE-00 | GPU or parallel solver: does a frozen workload exceed CPU limits enough to justify a new backend, and can outputs match the reference within a declared tolerance? | FLUID-06 or measured RIGID workload | Open [#836](https://github.com/barocss/barocss/issues/836); discovery |
+
+Other physical domains such as thermal, acoustic, optical and electromagnetic simulation remain unscoped. A consumer request must first define the product need, authoritative data and validation method; then add a discovery row and Issue here. This roadmap does not claim that one engine can provide all scientific simulation. None of the discovery rows is included in the current release candidate or initial water demo.
 
 ## Deferred Canvas2D consumer
 
@@ -111,7 +129,7 @@ The [full candidate decision](https://github.com/barocss/barocss/issues/775#issu
 
 Before code, record one user/API scenario, owner and exact touched paths; input/output version, shape authority, units/frame, qualified IDs, body/step ownership and lifecycle; numeric and work limits; copy/borrow rules; initial overlap and invalid/stale candidate behavior; a real valid and invalid acceptance flow. The author produces a clean native parent→child delta. Execute Integration alone updates shared root/lock/policy, adopts one delta at a time and records merged-head build and consumer evidence. Keep source, test existence, executed test, local integration, external publication and professional validation as different states.
 
-The completed PHYS-00..12 track supports only its declared bounded profile. The proposed FLUID and RIGID rows expand that profile through separate Issues and gates. Later simulation families still need their own observed consumer and contract.
+The completed PHYS-00..12 track supports only its declared bounded profile. FLUID and RIGID rows expand that profile through separate Issues and gates. Later discovery Issues still need an observed consumer and contract before implementation scope is accepted.
 
 ## Reference baselines
 
