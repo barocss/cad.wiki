@@ -4,7 +4,7 @@ Revision: 2026-10-08. [Documentation task #730](https://github.com/barocss/baroc
 
 ## Product transition to track
 
-Viewer #749 owns independent pose input, Motion #750 removed the independent package and examples, and Physics #751 has a local Integration receipt at `30e0aeab7a366105a68274833c90c12d15c07ef2`. [Physics Manual](Physics-Manual) states its SI/fixed-step/contact contract; [Physics product roadmap](Physics-Product-Roadmap) tracks the next consumer. The own-GPU/Viewer Physics consumer [PHYS-01 #764](https://github.com/barocss/barocss/issues/764#issuecomment-6058605018) has native WebGL evidence; local Integration remains pending. Other library routes remain governed by their own current profiles.
+Viewer #749 owns independent pose input, Motion #750 removed the independent package and examples, and Physics #751 has a local Integration receipt at `30e0aeab7a366105a68274833c90c12d15c07ef2`. [Physics Manual](Physics-Manual) states its SI/fixed-step/contact contract; [Physics product roadmap](Physics-Product-Roadmap) tracks the ordered 3D work. The own-GPU/Viewer Physics consumer [PHYS-01 #764](https://github.com/barocss/barocss/issues/764#issuecomment-6058767629) is locally integrated, as are PHYS-02 and PHYS-03. PHYS-04 rotation has a native compiled proof and awaits local Integration. The Canvas2D bridge is deferred until 3D completion. Other library routes remain governed by their own current profiles.
 
 ## Before starting
 
