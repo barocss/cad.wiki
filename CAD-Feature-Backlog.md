@@ -805,7 +805,7 @@ Related bounded foundations/current tasks: #524, #526. These do not imply full c
 - [ ] **BREP-02** Curve-curve and curve-surface intersections — Additional actual subset: [#644](https://github.com/barocss/barocss/issues/644#issuecomment-6040941282) integrates coplanar degree1/2 Curve versus a native finite Line with bounded overlap/original parameter bindings. General Curve-Curve and curved Surface intersections remain open. — Current partial coverage: Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. [#727](https://github.com/barocss/barocss/issues/727), [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793)
 - [ ] **BREP-03** Surface-surface intersection and trim curves
 - [ ] **BREP-04** Trimmed-face/pcurve ownership and orientation
-- [ ] **BREP-05** Solid union/subtraction/intersection
+- [ ] **BREP-05** Solid union/subtraction/intersection — [#881](https://github.com/barocss/barocss/issues/881) plans native coplanar linear-face Boolean regions as a trim/arrangement foundation; it does not implement solid Boolean.
 - [ ] **BREP-06** Topology sewing/join with explicit policy
 - [ ] **BREP-07** Manifold, self-intersection and degeneracy validation
 - [ ] **BREP-08** Persistent edge/face naming and geometric matching
