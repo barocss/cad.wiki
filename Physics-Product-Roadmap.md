@@ -17,7 +17,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 ## Ordered Issues
 
-**PHYS-01..09** have separate local Integration receipts. **PHYS-10..11** have clean native package commits and compiled proofs; PHYS-10 also has an actual Viewer proof. Their local Integration receipts are pending. The remaining 3D release gate is planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01..11** have separate local Integration receipts. PHYS-10 also has an actual merged-head Viewer proof. **PHYS-12** has a clean native preparation gate and an independent packed-package consumer; its merged-head gate is pending. Each Issue freezes its API and numeric thresholds before code using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 | PHYS-07 | Bounded fixed/hinge joints connect static or kinematic A to dynamic B with anchors, hinge limit and copied reaction output | PHYS-06 | [#770 Integration receipt](https://github.com/barocss/barocss/issues/770#issuecomment-6060490163); locally integrated |
 | PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | [#771 Integration receipt](https://github.com/barocss/barocss/issues/771#issuecomment-6060499687); locally integrated |
 | PHYS-09 | A bounded broad-phase limits unnecessary pair checks without changing accepted contact semantics | PHYS-05, PHYS-08 | [#772 Integration receipt](https://github.com/barocss/barocss/issues/772#issuecomment-6060511024); locally integrated |
-| PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | [#773 native receipt](https://github.com/barocss/barocss/issues/773#issuecomment-6060563877); Integration pending |
-| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774 native receipt](https://github.com/barocss/barocss/issues/774#issuecomment-6060670369); Integration pending |
-| PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775](https://github.com/barocss/barocss/issues/775); planned |
+| PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | [#773 Integration receipt](https://github.com/barocss/barocss/issues/773#issuecomment-6060710173); locally integrated |
+| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774 Integration receipt](https://github.com/barocss/barocss/issues/774#issuecomment-6060720887); locally integrated |
+| PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775 native preparation](https://github.com/barocss/barocss/issues/775#issuecomment-6060780056); merged-head gate pending |
 
 ## Deferred Canvas2D consumer
 
@@ -50,6 +50,8 @@ The first 2D bridge admits only the existing sphere/static-box Physics profile. 
 **C. Robustness and bridge (PHYS-08..11).** Measure the fast-body case before choosing a continuous-collision method. Compare broad-phase candidate pairs with a direct enumeration baseline; report wall time and allocation for a fixed workload without promising general speed. CAD proxy admission must state source revision, source-to-proxy loss, transform and identity; a source update requires explicit re-admission. Snapshot replay must bind format/version and the exact fixed-step contract.
 
 **D. Quality gate (PHYS-12).** Run representative falls, impacts, rest, stacks, joints, CCD and save/replay fixtures on the compiled package and one independent host. Record quantitative tolerances, regressions, resource limits and unsupported cases. Decide publication in a separate release action; passing this Issue alone does not publish npm artifacts.
+
+The [PHYS-12 native evidence](https://github.com/barocss/barocss/issues/775#issuecomment-6060780056) records a frozen offline build, eleven compiled probes and an independent offline tarball consumer on macOS 15.6.1 arm64 with Node 22.22.0. The fixed broad-phase workload measured 29,760 direct versus 960 AABB candidate calls with equal accepted contacts. The native report sets `nativePreparationPassed:true` and `releaseCandidate:false`. Integration must run this gate and the actual Viewer flow at one merged head before a candidate decision. Other operating systems, browsers, exact CAD collision and professional load certification remain outside this gate.
 
 ## Shared contract for every Issue
 
