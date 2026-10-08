@@ -17,7 +17,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 ## Ordered Issues
 
-**PHYS-01..09** have separate local Integration receipts. **PHYS-10** has a clean native package commit, compiled probe and actual Viewer proof; its local Integration receipt is pending. The later 3D Issues remain planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01..09** have separate local Integration receipts. **PHYS-10..11** have clean native package commits and compiled proofs; PHYS-10 also has an actual Viewer proof. Their local Integration receipts are pending. The remaining 3D release gate is planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 | PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | [#771 Integration receipt](https://github.com/barocss/barocss/issues/771#issuecomment-6060499687); locally integrated |
 | PHYS-09 | A bounded broad-phase limits unnecessary pair checks without changing accepted contact semantics | PHYS-05, PHYS-08 | [#772 Integration receipt](https://github.com/barocss/barocss/issues/772#issuecomment-6060511024); locally integrated |
 | PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | [#773 native receipt](https://github.com/barocss/barocss/issues/773#issuecomment-6060563877); Integration pending |
-| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774](https://github.com/barocss/barocss/issues/774); planned |
+| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774 native receipt](https://github.com/barocss/barocss/issues/774#issuecomment-6060670369); Integration pending |
 | PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775](https://github.com/barocss/barocss/issues/775); planned |
 
 ## Deferred Canvas2D consumer
