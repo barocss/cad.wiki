@@ -106,3 +106,9 @@ Each target consumer must freeze representation/basis/unit mapping, native part/
 ## Babylon filled planar Boolean target — #893
 
 [Separate Integration receipt](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) records native `13a2e971d570b3cb54bf062e80a4c418e5153053` → `7ad3f5f503f8c330492086b0fee550fb839673fa`, merged `cc3a228892c8d6e7eba44593099bf6579ac623f1`. Affected CAD/interop builds, public NullEngine comparison and actual Babylon WebGL2 hole/disconnected/empty/refusal/disposal passed. This adds a named planar target to #887/#890; it does not consume the #888 Shell or establish all-renderer parity. Loader retains its owned manual and LDR status rows.
+
+## Pinned Pixi3D filled planar Boolean target — #899
+
+[Separate Integration receipt](https://github.com/barocss/barocss/issues/899#issuecomment-6070603211) records native `687bec50e267d15baee82cf4b7c9565d11f8f476` → `a3dbd08a91f66ad68c049314b369b810779dfe69`, merged `ce2064da85561e3820cfea9ab3b771b5a3cd695b`. CAD/interop builds and actual pinned Pixi3D 2.5.0/PixiJS 7.2.4 WebGL2 passed. Native component positions, normals, indices, provenance and separate `cadParametersUV` were compared in the browser. The hole displayed 48,171 pixels beyond the caller's 112, disconnected components 13,572 each, and empty material zero. Five refused candidates retained the frame; staged and double disposal preserved the caller.
+
+Generic Node Pixi import failed during texture initialization in the native attempt; there is no passing Node target-runtime claim. A first native browser camera world-transform failure was repaired before handoff, and no merged-head code repair was needed. This is one pinned planar display adapter, not PixiJS v8, all-target parity, Shell #888/#896 display or npm release acceptance. Source/UV/mm/basis and true boundaries remain distinct from texture coordinates, scene units and display diagonals.

@@ -56,6 +56,16 @@ Use Node22/existing dependencies and the current example README. The actual reco
 [#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) is **prototype-integrated** at `ab886bc0acbb61fe5cf5234caf775c609e1e3075`: a dedicated raw authored XYZ/mm mesh v0 for all admitted nonconvex/disconnected/hole/empty regions. It is not PreviewPacket0 or a native rectangular Surface. [Loader #890](https://github.com/barocss/barocss/issues/890#issuecomment-6069668548) is separately integrated at `d534a81e3077d20d59314a66234a727ae0b02263`, actual filled Three hole/disconnected/empty/refusal/resource proof. [GPU #891](https://github.com/barocss/barocss/issues/891#issuecomment-6069643913) separately integrates CPU buffers at `9c6e12c48da4ce5ba5c7701cd3a107152183688b`; GPU renderer/browser adoption is not established by those arrays. [Loader #893](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) is separately integrated at `cc3a228892c8d6e7eba44593099bf6579ac623f1`: optional `/babylon-boolean-mesh` has actual NullEngine and WebGL2 hole/disconnected/empty/refusal/disposal proof. Each target requires an explicit basis assertion and one mm scale; native dimensionless `_CAD_UV` is not texture UV.
 
 
+### Actual named filled targets
+
+| Optional interop path | Target evidence | Actual limitation |
+|---|---|---|
+| `/three-boolean-mesh` | [#890 merged WebGL2](https://github.com/barocss/barocss/issues/890#issuecomment-6069668548) | Dedicated #887 planar result, explicit basis/mm scale, native custom CAD UV and original boundary metadata. |
+| `/babylon-boolean-mesh` | [#893 merged NullEngine/WebGL2](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) | Caller right-handed Scene; dimensionless `_CAD_UV` is not texture UV. |
+| `/pixi3d-boolean-mesh` | [#899 merged WebGL2](https://github.com/barocss/barocss/issues/899#issuecomment-6070603211), `ce2064da85561e3820cfea9ab3b771b5a3cd695b` | Pinned Pixi3D 2.5.0/PixiJS 7.2.4 only. Native `cadParametersUV` stays binding data, not texture `uvs`. Generic Node target import failed, so Node runtime support is unclaimed. |
+
+All three have separate actual hole/disconnected/empty/refusal/owned-disposal evidence. That does not certify renderer parity or make them consumers of the future multi-face #896 Shell mesh. Native true boundary paths stay separate from cap triangulation bridges and diagonals.
+
 ### Actual filled mesh API and ownership
 
 `tessellateCoplanarFaceBoolean(region, options)` validates the complete native region before mesh allocation. `validateCoplanarFaceBooleanMesh(result)` rebuilds mesh/provenance/diagnostics. Error/Code and seven DTOs are public (11 names). Options explicitly bound meshId, vertices, triangles, candidate pairs, predicates and triangle tests. Maximum64 vertices,80 triangles,2016 candidate pairs,2,000,000 predicates and50,000 triangle tests; callers may lower limits and receive atomic BUDGET refusal.
