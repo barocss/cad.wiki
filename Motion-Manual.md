@@ -1,5 +1,9 @@
 # Motion Manual
 
+## Ready native marker timeline668 (integration pending)
+
+Original30e8df5ce3d1f327613833f71a138b76cd0d1e44 oncodec662c3742ece implements the own additive timelinewrapper. Compiledreal.baromotion probe/build andactualisolated52139 browser passed exactorderedmidpoint/end/repeatseams/two-seamadvance/atomicloop-eventoverflow/getter/zero-marker/zero-duration rules; neutralposes/kernel/nativeCAD unchanged. [Nativecompletion](https://github.com/barocss/barocss/issues/668#issuecomment-6052059833). GPUadoption after662, not yetregistry/professionalproof.
+
 ## Product and status
 
 @barocss/motion is an independent public, dependency-free library under [660](https://github.com/barocss/barocss/issues/660). Its own algorithms validate/copy clips, sample owned TRS poses and advance playback from caller-supplied seconds. It does not mutate CAD source or renderer objects.

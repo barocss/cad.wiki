@@ -1,5 +1,9 @@
 # Loader Manual
 
+## Ready native Curve consumer666 (integration pending)
+
+Original7664e30099577311f8d9fbb7a6792d042f8b4be2 on663eb8fbd3e is native-implemented. ExplicitcurveDisplay opts use actualCAD661sample/validator; defaultSurface-only behavior retained. ThreeLine/BabylonLinesMesh/actual mixedandCurve-onlyfile/URL/bounds/metadata/unit/disposal andheadedWebGL2twoCurves+oneSurface reportedpassed. Roleprefixbcv0c-index collisions refuse,4displayobjects/4096points/4092segments caps, originalCurveparameters/source/IDs/−0 preserved; no fakeSurface/BRepidentity. ActualGPUadoption waits663 then666; CAD661 integratedd5153ae4 wasdeliveredonce. [Nativecompletion](https://github.com/barocss/barocss/issues/666#issuecomment-6051966414). No genericfilegraph/otherformat support implied.
+
 ## Two different product paths
 
 @barocss/cad-interop is a public-configured standalone package. [656](https://github.com/barocss/barocss/issues/656) provides display mesh/GLB conversion; [658](https://github.com/barocss/barocss/issues/658) provides our own nativeBaroCAD text loader. A GLB load does not prove native CAD interchange/editability. Normal ESM/declarations use dist; actual registry publication notperformed.

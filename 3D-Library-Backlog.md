@@ -1,5 +1,11 @@
 # 3D Library Backlog
 
+## Current next contracts after usable module prototypes
+
+CAD667 rational Curve join (native dependency661); Loader666 opt-in Curve consumers (native dependencies661+663); Motion668 deterministic markers (after662); Canvas2D669 Scenev1adaptiveQ/Cstrokes (after664); Viewer670 external Motion bindings/displayTRS (665+659 andGPU-owned per-entry backend). Each is separately frozen/assigned, compatibility limits and actualrun gates initsIssue. Original6publicmoduleprototype integration is separate from these children and professional validation.
+
+[Current cross-Execute progress and exact dependencies](3D-Library-Progress)
+
 ## Source of truth and workflow
 
 [Goal660](https://github.com/barocss/barocss/issues/660) and [living specification](3D-Library-Specification) define the library product family. This page organizes work; every executable scope, bug, consumer adoption and validation debt belongs in linked GitHub Issues. Wiki never substitutes for an Issue. Owner requests continuously updated specs from actual commits/runs.

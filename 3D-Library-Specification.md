@@ -1,5 +1,13 @@
 # 3D Library Specification
 
+## Actual Canvas2D664 integration
+
+Task006e58961f5d752410490e7bcb8e9237bb780ad2 integrated0f59fb8d54de730035b778f57910cfad0979a1be afterViewer665. Four affected task/merge build/compiledJSON probe exits0; current isolated browser drag35/45→65/65,125%zoom, actualSaveBlob bytehash845b51631b7dbefd9c4f89bc8116879af78f950b657c251d843eb84889f0f7f0 and supportedIABOpen/restoredselection/onecanvas/console0. Original DPR2/pixel/hit/clip/invalid/contextloss/dispose proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/664#issuecomment-6052199596). Usable http://127.0.0.1:52170/examples/canvas2d-scene/ . No OSdownload/Pixi/hardware/Figma/npm/professional parity claim. Scenev1Curve strokes remain active669. This supersedes pending664status below.
+
+## Actual Viewer665 integration checkpoint
+
+GPU backend20cf8c2309c4dc0023ea02aac924510ade5768a5 preserves original1..4 packets inonecontext/depth. WholeViewer facade task6deb7875838eef8d36d27e81276b3be08c5e23e2 integrated2e8fd726424b5d5cd5a39ba1859cb6d5d1858769, four affected task/merge build/native-probe exits0 plus shortactualcurrentbrowser52166/52167. Original fullpixel/invalid-retention/disposal/native-source proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/665#issuecomment-6052096324). This supersedes pending665status below; no npm/professionalclaim.
+
 ## Evidence and scope
 
 This is the current evidence-based library specification under [660](https://github.com/barocss/barocss/issues/660). Every capability is tied to actual native/task/merge proof; a roadmap entry is not an implemented contract. Full professional validation is incomplete and the overall Goal stays active.

@@ -1,5 +1,9 @@
 # Viewer Module Plan
 
+## Actual Viewer665 integration checkpoint
+
+GPU backend20cf8c2309c4dc0023ea02aac924510ade5768a5 preserves original1..4 packets inonecontext/depth. WholeViewer facade task6deb7875838eef8d36d27e81276b3be08c5e23e2 integrated2e8fd726424b5d5cd5a39ba1859cb6d5d1858769, four affected task/merge build/native-probe exits0 plus shortactualcurrentbrowser52166/52167. Original fullpixel/invalid-retention/disposal/native-source proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/665#issuecomment-6052096324). This supersedes pending665status below; no npm/professionalclaim.
+
 ## Assigned composition SDK
 
 Owner explicitly assigned [665](https://github.com/barocss/barocss/issues/665) to Execute Viewer. Product @barocss/viewer, independent public compiled SDK, owns onlynewpackage andexamples/viewer-scene. Status: active API/backend proposal andimplementation pending. Reference UI is a consumer; privateexistingcad-preview controller is not a dependency.
