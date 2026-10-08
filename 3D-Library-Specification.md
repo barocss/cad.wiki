@@ -11,6 +11,7 @@ Specification revision: **1 — 2026-10-08**. Author: Execute GPU, directly assi
 5. [Complete capability-to-Issue map](3D-Capability-Issue-Map).
 6. [Executable backlog and selection rules](3D-Library-Backlog).
 7. [Evidence-based Spatial/Interaction/Physics expansion](3D-Library-Expansion-Requirements).
+8. [Compiled library quickstart](3D-Library-Quickstart).
 
 Detailed current module ledgers: [Loader LDR-01..10](Loader-Manual), [Motion MOT-01..11](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](Canvas2D-Product-Specification). Their author-owned contracts are retained.
 

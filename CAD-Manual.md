@@ -1,3 +1,19 @@
+# Current own CAD manual gateway — 2026-10-08
+
+Use [compiled-library quickstart](3D-Library-Quickstart), [current native data/source contract](CAD-Native-Model-Spec), [NURBS authoring contract](CAD-NURBS-Authoring-Contract) and [actual capability/Issue coverage](3D-Capability-Issue-Map) first. Documentation reconciliation: [#730](https://github.com/barocss/barocss/issues/730).
+
+`@barocss/cad` is our own publicly configured ESM/types library. Its compiler/evaluators/geometry/topology/parametric operations are original implementations. External projects are references or explicitly supported consumers; historical OCP/OCCT feasibility notes below are not adoption of a replacement product kernel. Registry publication and commercial validation remain separate.
+
+Current core source grammar0/1/2, native Model0 and individual operation/result/sample profiles are distinct. [#696](https://github.com/barocss/barocss/issues/696#issuecomment-6056049771) has integrated64-pole native sampling with explicit display DTO1; old16-pole sample0 readers remain unchanged. [#723](https://github.com/barocss/barocss/issues/723#issuecomment-6056411307) has integrated native Bezier span extraction without display budgets. Their local build/file/compiled-type receipts do not prove GPU/Loader profile adoption or general topology. #712 is the separately claimed authored-source/document role foundation; it is not implemented merely because its Issue exists.
+
+Native source/coefficients/IDs/domains are authoritative. Display packets/Float32 meshes, Motion poses, generated sample IDs and file entity numbers are separate derived or transport roles. Coordinate/unit/ownership/refusal limits are explicit per API. General B-Rep/curved intersections/trims/Boolean/feature-constraint-document graphs/assemblies/exchange and numerical/performance quality remain under #503. Modules choose their own Issues; Integration alone serially adopts shared product changes.
+
+## Historical manual checkpoints
+
+The complete previous manual follows unchanged. Its dates, private-stage wording, old pending states, priorities and kernel research are historical receipts. They do not override the current own-engine contract, public configuration or module-selected execution order.
+
+---
+
 # CAD feature manual
 
 ## Current owner rule — 2026-10-07: our own CAD and GPU engine; external projects are references only
