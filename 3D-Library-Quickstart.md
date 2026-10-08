@@ -4,7 +4,7 @@ Revision: 2026-10-08. [Documentation task #730](https://github.com/barocss/baroc
 
 ## Product transition to track
 
-Motion is scheduled for retirement after Viewer owns its independent pose input under #749 and the actual integrated migration passes; #750 then removes the independent package/examples. The Motion recipe below is historical working API during that transition, not a new product recommendation. The own Physics library #751 is in implementation with its separate SI/fixed-step/contact contract; no compiled or browser completion is inferred from its Issue. Use the actual new library receipt before claiming availability. Other library routes remain governed by their own current profiles.
+Motion is scheduled for retirement after Viewer owns its independent pose input under #749 and the actual integrated migration passes; #750 then removes the independent package/examples. Viewer #749 has integrated independent pose support; the Motion recipe below preserves a historical working API, not a new product recommendation. The own Physics library #751 now has an actual local Integration receipt at `30e0aeab7a366105a68274833c90c12d15c07ef2`: affected build, compiled probe and Chromium proxy-host flow passed. [Physics Manual](Physics-Manual) states its SI/fixed-step/contact contract; own-GPU/Viewer Physics adoption is separate. Use the actual new library receipt before claiming availability. Other library routes remain governed by their own current profiles.
 
 ## Before starting
 
