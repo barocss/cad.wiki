@@ -1,81 +1,155 @@
-# Timing/range native reports and transition candidate
-
-[#681](https://github.com/barocss/barocss/issues/681#issuecomment-6054489090) reports native03aa1df58bf50d1eadffa1d3c4208e2953c6d5a3; [687](https://github.com/barocss/barocss/issues/687#issuecomment-6054673213) reports native3a0e1dfcd5910648d343155291d088bf3ab46291 onthatcleanhead. Build/realfile/shortheaded reference results are native receipts, not automatically currentintegrated or Vieweradopted. The687TS repair/fullrange-clamp correction remains recorded. Timing separates inputclock/sampledtime; range usesoriginalabsolute seconds with declared marker/endpoint rules, no hiddenclock/nativeCADmutation.
-
-[Candidate692transitionplayer](https://github.com/barocss/barocss/issues/692) addressescaller-ownedfadeclocks aroundexisting673blend. Motion selects/refines itsownwork; noPlannerorder or approvalgate. Eventgraph/skinning/multilayer/renderer/nativegeometry support isnot implied by timing/blending.
-
----
-
-# Blend #673 now locally integrated
-
-Exact merged checkpoint `4fc31194ade76df5d11af678b35adf68a30472f5` ([actual receipt](https://github.com/barocss/barocss/issues/673#issuecomment-6052992333)). Current affected build and two-real-file compiled probe passed. Known midpoint: Part A [-5,25,0], Part B [37.5,15,0] mm. `sampleMotionBlend` now exists in local compiled JS/types. Native browser proof was retained, not rerun on this head; Viewer #670 adoption remains separate. The prior planned wording below is historical.
-
----
-
-# Latest timeline checkpoint and next blend — #668 / #673
-
-Timeline #668 is locally integrated at `fa5b12eb4b1d96d3ae1852213b9907cda1c1b1ac`, task `3ada3b4bccd61f44dcf2adc6f702d214d5e3f03b`, parent `fbbebda81f7632440aa9af1920876d8080ad8241`. Four actual affected build/compiled-file probe exit files are 0. The current short browser showed ordered midpoint markers, the end marker and clamp stop. Original seam/overflow/zero/getter evidence stays preserved; full parent campaigns were not rerun.
-
-[Blend #673](https://github.com/barocss/barocss/issues/673) is assigned, not implemented. `sampleMotionBlend` is a pure two-clip primitive with independent source/destination times, exact context and target/property compatibility, source target order, exact endpoint values and core-consistent interior quaternion interpolation. It owns its result and has no player/clock/events/renderer/CAD side effects. A host explicitly adapts two-time blend results to its display clock. Viewer #670 consumption remains a separate dependency. Registry publication and professional animation quality are unclaimed.
-
----
-
 # Motion Manual
 
-## Accepted Motion662 clip codec checkpoint
+Current specification: 2026-10-08, reconciliation [#701](https://github.com/barocss/barocss/issues/701). Historical reports are preserved in [Motion Planning History](Motion-Planning-History-2026-10-08).
 
-Reconciled candidateea3a1c60 was applied once (originalc374not duplicated), task578d9d5d1105dbf4215062211d94b0ba7d37ecb3 integratedfbbebda81f7632440aa9af1920876d8080ad8241. Four actual task/merge build and real1111byteproducer→separatecompiledcoldreader exits0; shortcurrentfilebrowserOpen known2spose/wrongcontext retention/onecanvas/console0. Original fullSave/download/target/PlayPause proof preserved, notreplayed asabroadcampaign. Frame/units/IDs/−0/qsign retained. Native668 timeline parent nowready;668ownintegration stillpending. This supersedes pending662status below; no npm/professionalclaim.
+## Purpose and support stages
 
-## Ready native marker timeline668 (integration pending)
+`@barocss/motion` is our own renderer-neutral, dependency-free animation library. A host supplies elapsed seconds, reads owned poses, and explicitly applies them to display objects. The library supports deterministic clip sampling, playback, marker timelines, blending, timing and range playback. It does not change authoritative CAD geometry.
 
-Original30e8df5ce3d1f327613833f71a138b76cd0d1e44 oncodec662c3742ece implements the own additive timelinewrapper. Compiledreal.baromotion probe/build andactualisolated52139 browser passed exactorderedmidpoint/end/repeatseams/two-seamadvance/atomicloop-eventoverflow/getter/zero-marker/zero-duration rules; neutralposes/kernel/nativeCAD unchanged. [Nativecompletion](https://github.com/barocss/barocss/issues/668#issuecomment-6052059833). GPUadoption after662, not yetregistry/professionalproof.
+The package is configured for public access with compiled ESM JavaScript and TypeScript declarations. Registry publication is not reported. A native implementation, local Integration adoption, consumer adoption and full validation are separate stages. Module authors select their own Issue order. Integration alone adopts product deltas and changes shared/root/lock files.
 
-## Product and status
+### Requirement and Issue map
 
-@barocss/motion is an independent public, dependency-free library under [660](https://github.com/barocss/barocss/issues/660). Its own algorithms validate/copy clips, sample owned TRS poses and advance playback from caller-supplied seconds. It does not mutate CAD source or renderer objects.
+Eight core feature Issues were audited: seven closed and locally integrated, and one open with a completed native implementation. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
 
-Original659 native checkpoint: db0b803a70ecbd050d78b71723a465d87fa581e3, actual build/API/isolated3D browser at52119, [completion](https://github.com/barocss/barocss/issues/659#issuecomment-6050954357). Prototype integration is verified at91570332987d2f3926e8618d7244d8ea8299ec95, task7b52f87eae2071a2a23b912e6235745154237332. Four affected task/merge build/API exits0 and actual isolated two-object browser midpoint/clamp/repeat/pause observations passed. [Integrated completion](https://github.com/barocss/barocss/issues/659#issuecomment-6051543495). Native662 codec child c3742ece80ed33cb7019f3ca5d37ce5d69cfeb59 is [implemented with file/browser proof](https://github.com/barocss/barocss/issues/662#issuecomment-6051196820); its own GPU integration remains pending;659 parent is now integrated. Public configuration is not npm publication or professional validation.
+| Requirement | Public capability | Issue | Latest recorded stage | Exact local Integration SHA / receipt |
+| --- | --- | --- | --- | --- |
+| MOT-01 | Clip validation, sampling and player | [#659](https://github.com/barocss/barocss/issues/659) | Prototype integrated | `91570332987d2f3926e8618d7244d8ea8299ec95` · [receipt](https://github.com/barocss/barocss/issues/659#issuecomment-6051543495) |
+| MOT-02 | Clip asset codec | [#662](https://github.com/barocss/barocss/issues/662) | Prototype integrated | `fbbebda81f7632440aa9af1920876d8080ad8241` · [receipt](https://github.com/barocss/barocss/issues/662#issuecomment-6052301166) |
+| MOT-03 | Marker timeline | [#668](https://github.com/barocss/barocss/issues/668) | Prototype integrated | `fa5b12eb4b1d96d3ae1852213b9907cda1c1b1ac` · [receipt](https://github.com/barocss/barocss/issues/668#issuecomment-6052392027) |
+| MOT-04 | Pure two-clip blend | [#673](https://github.com/barocss/barocss/issues/673) | Prototype integrated | `4fc31194ade76df5d11af678b35adf68a30472f5` · [receipt](https://github.com/barocss/barocss/issues/673#issuecomment-6052992333) |
+| MOT-05 | Marker sidecar codec | [#677](https://github.com/barocss/barocss/issues/677) | Prototype integrated | `553b64ec0a80a04047b8e21bfb6ba5e196f67bef` · [receipt](https://github.com/barocss/barocss/issues/677#issuecomment-6053857616) |
+| MOT-06 | Cubic timing | [#681](https://github.com/barocss/barocss/issues/681) | Prototype integrated | `7e88a419853778eac68e5958672fdd1f32128f2b` · [receipt](https://github.com/barocss/barocss/issues/681#issuecomment-6054608554) |
+| MOT-07 | Selected-range timeline | [#687](https://github.com/barocss/barocss/issues/687) | Prototype integrated | `2ef54895b44e4c3ae297ec10de01b67a9a7391ee` · [receipt](https://github.com/barocss/barocss/issues/687#issuecomment-6054783339) |
+| MOT-08 | Caller-driven transition player | [#692](https://github.com/barocss/barocss/issues/692) | Native prototype; Integration and Viewer adoption not reported | Native `0b3358819cb09ff469d4a3a5d6f9609096e4e116`, immutable parent `3a0e1dfcd5910648d343155291d088bf3ab46291` · [receipt](https://github.com/barocss/barocss/issues/692#issuecomment-6055509939) |
 
-## v0 usage
+## MOT-01: clip, sampler and player
 
-~~~js
-import {createMotionClip, sampleMotionClip, createMotionPlayer} from '@barocss/motion';
+Public APIs: `createMotionClip`, `sampleMotionClip`, `createMotionPlayer`.
+
+```js
+import { createMotionClip, sampleMotionClip, createMotionPlayer } from '@barocss/motion';
+
 const clip = createMotionClip({
-  version: 0, contextId: 'assembly-1', durationSeconds: 2,
-  tracks: [{targetId: 'part-1', property: 'translation', interpolation: 'LINEAR',
-    keys: [{timeSeconds: 0, value: [0,0,0]}, {timeSeconds: 2, value: [20,0,0]}]}]
+  version: 0,
+  contextId: 'assembly-1',
+  durationSeconds: 2,
+  tracks: [{
+    targetId: 'part-1', property: 'translation', interpolation: 'LINEAR',
+    keys: [
+      { timeSeconds: 0, value: [0, 0, 0] },
+      { timeSeconds: 2, value: [20, 0, 0] }
+    ]
+  }]
 });
-sampleMotionClip(clip, 1).poses[0].translation; // [10,0,0] mm
-const player = createMotionPlayer(clip, {mode: 'repeat'});
+sampleMotionClip(clip, 1).poses[0].translation; // [10, 0, 0] mm
+const player = createMotionPlayer(clip, { mode: 'repeat' });
 player.play();
-player.advance(0.5); // host supplies elapsed seconds
+player.advance(0.5); // The host supplies elapsed seconds.
 player.pause();
-player.seek(2);      // inclusive authored endpoint
+player.seek(2); // Authored endpoint is inclusive.
 player.dispose();
-~~~
+```
 
-The original clip/sampler/player namespace is now available in the integrated public workspace at91570332. The new662 codec remains a native child until its own integration. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
+### Schema, identity and ownership
 
-Targets are exact(contextId,targetId), not labels/evaluated property paths. Translation is part XYZ/mm, scale positive/dimensionless, rotation unitXYZW. No implicit CAD up axis, coordinate conversion, native CAD edit, renderer reference or hidden clock. Results own their arrays and data.
+Clip version 0 contains `contextId`, `durationSeconds` and `tracks`. Each track contains `targetId`, `property`, `interpolation` and strictly increasing keys with `timeSeconds` and `value`.
 
-## Limits and interpolation
+Properties are translation, rotation and scale. Translation is part XYZ in millimetres; scale is positive and unitless; rotation is a unit quaternion in XYZW order. The host maps part XYZ to its CAD/display frame explicitly. A CAD source0 Y-up frame is not an implicit conversion rule in Motion.
 
-64 targets,192 tracks,256 keys/track,4096total keys,3600sec. Translation±10000mm, scale.001..100, quaternion norm error<=1e-9. IDs1..128ASCII starting alphanumeric, then alphanumeric/._:-. Strict increasing finite key seconds within duration, at leastone key/track andone track/clip. Unknown/duplicate/malformed/getter/sparse/foreign/extra data rejects before state replacement.
+Identity is the exact `(contextId, targetId)` pair. Labels and executable property paths are not identities. Clip admission copies data. Sampling and state results own their arrays. Motion does not own renderer objects, native CAD objects, caller timers or another caller's player.
 
-Translation/scale STEP or LINEAR; rotation STEP or shortest-path SLERP. Beforefirst/afterlast hold authored value. Exactkey endpoints copy authored components/sign. InteriorSLERP negates the right quaternion when dot<0, uses normalized lerp above1−1e−8, otherwise sine-weight interpolation and normalization. q and−q encode the same orientation; authored endpoint sign remains.
+### Admission limits
 
-Player starts paused at0. Inclusive seek bothmodes; clamp reachesduration/pauses, playatclampend restarts0; positiveadvance repeat wrapsduration→0; zero durationrepeat stays0. Invalidrequest preservesprevious state, dispose idempotent thenfurthercalls throw. No timescale/blending/skinning/morph/IK/physics/CADregeneration yet.
+| Field | Bound |
+| --- | --- |
+| Targets / tracks | 64 targets; 192 tracks |
+| Keys | 256 per track; 4096 total |
+| Duration | At most 3600 seconds |
+| Translation | Each component within ±10000 mm |
+| Scale | Each component from 0.001 to 100 |
+| Quaternion | Norm error at most `1e-9` |
+| IDs | 1–128 ASCII characters; initial alphanumeric, then alphanumeric or `/._:-` |
 
-## Clip asset codec662
+Times must be finite and within duration. A clip and each track require data. Unknown fields, duplicate tracks, invalid IDs, getters, sparse arrays and foreign/malformed records are refused. A failed state-changing request retains accepted state.
 
-Additive serializeMotionClipFile andparseMotionClipFile use a strict envelope:
-{format:barocss-motion,version:0,lengthUnit:mm,coordinateSystem:part-xyz,clip:v0}
-Both are pure data/string APIs, notnetwork/file-I/O engines. Existingclipadmission remainsauthoritative; encodeafteradoption avoids callergetters/toJSON. Text/output<=1MiB, depth 12/visited values 131072/record fields 16, existingclipbounds. DuplicateJSONmembers includingescapedequivalentnames, unknown unit/frame/version/extra/trailing/nonfinite andunsafe data reject. Native authored numbers/order/IDs/−0/quaternionendpointsign preserved.
+### Sampling and playback
 
-Native662 actual compiledproducer→1111byte.baromotion→separatecoldreader passed at0/2/4s. ActualisolatedChrome52129 SaveBlob download was compared equal, supportedactualFileOpen recoveredIDs/−0/midpointframe; wrong context/unknown target hostrefusals preservedtime2, Play/Pause observed, console0. This proves thatreference consumer, notallhost adapters. Prior52119 preserved. Integration/currenthost remainspending.
+Translation and scale use STEP or LINEAR. Rotation uses STEP or shortest-path SLERP. Values hold before the first key and after the last key. Exact key endpoints preserve authored components and quaternion signs. Interior SLERP flips the right quaternion when the dot product is negative; near `1 - 1e-8` it uses normalized linear interpolation, otherwise sine weights and normalization. Equal orientations represented by `q` and `-q` retain their authored endpoint signs.
 
-## Actual proof and roadmap
+Player methods are `getState`, `play`, `pause`, `seek`, `advance`, `setMode`, `dispose`. It starts paused at zero. Seek admits inclusive endpoints. Clamp stops at duration; play at the clamp endpoint restarts at zero. A positive repeat advance wraps the exact seam to zero. A zero-duration clip stays at zero. Disposal is idempotent; subsequent operations are refused.
 
-659first build failed beforecompilation onNode 18.10belowpnpmminimum; same affectedflow withNode 22.22passed. APIprobe passed, actual 2 objects midpoint/endpoints/pause/seek/clampstop/repeatwrap observed; nofinalconsoleerror. Seecommittedexamples/motion-scene/evidence/observation.md.
+## MOT-02 and MOT-05: persistent clip and marker files
 
-Priorities under662: 659 is integrated; integrate662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professional numerical/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/full guards/whole workspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.
+The codecs are pure string/data APIs. The host owns file I/O, downloads and asset storage.
+
+| Contract | APIs | Envelope / bounds |
+| --- | --- | --- |
+| Clip asset | `serializeMotionClipFile`, `parseMotionClipFile` | `format: 'barocss-motion'`, version 0, `lengthUnit: 'mm'`, `coordinateSystem: 'part-xyz'`, clip v0; at most 1 MiB, depth 12, 131072 visited values, 16 fields per record |
+| Marker sidecar | `serializeMotionMarkerFile(clip, markers)`, `parseMotionMarkerFile(text, clip)` | `format: 'barocss-motion-markers'`, version 0, `timeUnit: 'seconds'`, exact context/duration and markers; at most 262144 UTF-8 bytes, depth 12, 16384 tokens, 256 markers |
+
+Both reject duplicate JSON members, including escaped equivalent names, unknown format/version/unit/frame/fields and unsafe data. Clip files retain IDs, order, signed zero and quaternion endpoint signs. Marker files retain marker order and signed zero. A sidecar must match the validated clip's context, duration and target admission; numeric positive and negative zero durations compare equal. Playback state and renderer resources are not serialized.
+
+The marker codec reports `MotionMarkerFileError`: `INVALID_INPUT`, `FILE_LIMIT`, `INVALID_JSON`, `UNSUPPORTED_FORMAT`, `INCOMPATIBLE_CLIP`, `INVALID_MARKER`. Clip codec errors use `MotionFileError`; its Issue contract remains the reference for the exact code/path schema. A host must refuse an unsupported version rather than assume migration support.
+
+## MOT-03 and MOT-07: markers and selected ranges
+
+`createMotionTimeline(clip, { version: 0, markers, mode })` returns an owned caller-driven timeline. A marker has `contextId`, unique `id`, `timeSeconds`, optional `label` and optional `targetId`. It must belong to the clip's context and target set. At most 256 markers are admitted; a label has 1–256 UTF-8 bytes under the declared control-character policy. Equal-time markers retain input order.
+
+The timeline exposes state and crossing events through its methods; it starts paused and uses caller seconds. Seek emits no events. Positive advance reports crossed markers with iteration and original marker index. At a repeat seam, end events precede the next iteration's start events. A single advance admits at most 16 wraps and 256 events; overflow is refused before clocks or events change. See [#668](https://github.com/barocss/barocss/issues/668) for start-marker and zero-duration admission details.
+
+`createMotionRangeTimeline(clip, { range: [start, end], markers, mode })` uses original absolute clip seconds. A nonzero-duration range requires `start < end`; a zero-duration clip admits only `[0, 0]`. Outside-range markers stay in source data but do not emit. Clamp stops at range end and play restarts at range start. Repeat orders end before start. Full-range behavior matches the original timeline. Neither API changes clip/marker files or adds a timer.
+
+Timeline errors include `INVALID_INPUT`, `DUPLICATE_MARKER`, `UNKNOWN_TARGET`, `LIMIT_EXCEEDED`, `DISPOSED`. Range-specific admission and errors are defined by [#687](https://github.com/barocss/barocss/issues/687).
+
+## MOT-04: blending
+
+`sampleMotionBlend(fromClip, fromTimeSeconds, toClip, toTimeSeconds, weight)` samples two clips at independent times. Both must have the same context and exact target/property set. Destination track order may differ; the result uses source target order.
+
+Weight is finite within `[0, 1]`. Endpoints equal the exact source/destination samples; interior translation and scale interpolate componentwise, and rotation uses the core SLERP. Weight negative zero becomes positive zero; input time negative zero is preserved. Output contains context, both times, weight and copied poses. No playback clock, marker event or CAD mutation occurs. `MotionBlendError` codes are `INVALID_INPUT`, `INCOMPATIBLE_CLIPS`, `UNSAFE_RESULT`.
+
+## MOT-06: cubic timing
+
+`evaluateMotionTiming(progress, { kind: 'cubic-bezier', x1, y1, x2, y2 })` admits finite progress and controls within `[0, 1]`. Own monotone-X bisection uses at most 64 steps and reports the computed residual and iterations. Residual above `1e-9` is refused; this bound is not a global numerical certification.
+
+`sampleMotionClipWithTiming(clip, inputTimeSeconds, timing)` distinguishes the input clock/progress from the sampled clock/progress and returns owned poses. Endpoints remain exact; zero duration stays zero. It does not warp player marker events, change files, provide per-track curves or admit overshoot. Refusal uses `INVALID_INPUT` or `UNSAFE_RESULT` under the timing contract.
+
+## MOT-08: native transition prototype
+
+Available on native commit `0b3358819cb09ff469d4a3a5d6f9609096e4e116`; do not assume it exists on an unrelated Integration or consumer checkout. [Frozen public contract](https://github.com/barocss/barocss/issues/692#issuecomment-6054942239).
+
+```js
+// Requires a checkout with the #692 native API or its later adoption.
+const transition = createMotionTransitionPlayer(clipA, { mode: 'clamp' });
+transition.transitionTo(clipB, {
+  destinationTimeSeconds: 0,
+  fadeDurationSeconds: 2
+});
+transition.play();
+transition.advance(1); // Source/destination clocks and fade progress are explicit.
+transition.dispose();
+```
+
+Both clips use the existing version 0 admission and exact context/target/property compatibility. Destination time is required and in range. Fade duration is 0–3600 seconds. Optional cubic timing eases only unitless fade progress. Zero duration adopts immediately. One fade may be active; another transition or seek during a fade is refused with `TRANSITION_ACTIVE` and retains both clocks and poses.
+
+State separates `phase` (`idle`, `fading`, `adopted`), playing/mode/context, source and destination times, fade elapsed/duration/progress, eased weight and owned poses. While playing, advance moves both clip clocks and fade elapsed by caller delta. Clamp endpoints hold without stopping a pending fade. Repeat wraps nonzero clip durations. Paused or zero-delta calls hold state. On completion, destination becomes source, destination time becomes null and progress/weight are exactly one. Clamp stops if the adopted clip is at its end.
+
+`MotionTransitionError` codes: `INVALID_INPUT`, `INCOMPATIBLE_CLIPS`, `TRANSITION_ACTIVE`, `UNSAFE_RESULT`, `DISPOSED`. Compute and validate before state replacement. Disposal is idempotent. The API does not blend marker events, create an animation graph or own a caller player.
+
+## Actual verification and consumer boundaries
+
+These are reported Issue receipts. This documentation task did not rerun product builds or browser campaigns.
+
+- #659: affected build/API probes and a two-object browser flow passed. Initial Node 18 build failure and Node 22 recovery remain recorded.
+- #662: affected builds and an actual 1111-byte producer/cold compiled file flow passed. Current Open/wrong-context retention was observed. Earlier full download proof was preserved.
+- #668: affected builds/file probes and a short current browser marker/end flow passed. Native seam/overflow/getter evidence was preserved.
+- #673, #677, #681 and #687: current affected build and compiled real-file flows passed at the recorded Integration SHAs. Their browser evidence is native evidence; current Integration browser flows were not rerun. Earlier build/UI assumption failures and corrections remain in their receipts.
+- #692: native build and compiled two-real-file transition probe passed. A short headed browser showed midpoint clocks/weight `[2, 1, 0.5]`, adoption at 2 seconds, and incompatible-context refusal retaining the frame. Integration handoff is recorded in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6055516046); adoption is not yet reported here.
+
+Viewer consumer [#670](https://github.com/barocss/barocss/issues/670#issuecomment-6055053446) is separately integrated at `504630a645128338a360634aa94eed2516cee1f2` with GPU backend `37c37a1c3df3ea813d491522f254d2c15f38316f`. Its affected build and actual headed 0/2/4-second pose flow passed. Invalid quaternion input retained state/pixels. Native measurements remained based on authored geometry while display poses changed. This establishes that bounded Viewer flow, not adoption of every Motion API or assembly/physics measurement.
+
+## Remaining scope and acceptance policy
+
+Current prototypes do not establish skinning, morph animation, IK, multilayer graphs, physical simulation, automatic glTF animation import, native CAD regeneration or certified assembly motion. These are roadmap capabilities under [#660](https://github.com/barocss/barocss/issues/660). A concrete implementation or validation task needs an Issue with owner, API limits, actual dependencies and an observable flow before code. Reuse a matching Issue before creating another.
+
+#692 Integration and future consumer adoption are tracked separately from its native completion. Professional numerical, resource, hardware and performance validation remains deferred. Affected build plus a short actual consumer flow is the prototype checkpoint; broad unit/readers/packed/archive/parity/check/workspace/Review campaigns are not implied. No npm, product push, deployment or release authorization follows from this manual.
