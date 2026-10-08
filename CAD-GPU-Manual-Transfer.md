@@ -1,5 +1,17 @@
 # CAD → GPU transfer: native geometry to an actual mesh
 
+## 2026-10-08 — Own CAD results to GPU and Loader
+
+**Owner-authorized dual delivery.** Planner monitors existing Execute GPU, Execute CAD and Execute Loader through the single existing monitor; current cadence and notification preferences stay unchanged. On a completed own CAD change, send exact clean native SHA/immutable parent/API/limits/actual build and source evidence to both consumers once. After sole GPU integration, send exact integrated SHA/current consumer availability to Loader once. Native completion, GPU integration and Loader target adoption are recorded separately; unchanged active work is not repeatedly woken.
+
+Loader owns the new private `@barocss/cad-interop` package ([656](https://github.com/barocss/barocss/issues/656)); current exports `copyCadPreviewPacket`, `prepareCadPreviewMesh(input,unitsPerMillimeter)`, `encodeCadPreviewGlb`. PreviewPacket v0 declares mm/right-handed-Y-up/CCW, original Surface identity/revision/native UV; conversion creates owned display buffers with explicit unit mapping. GLB/Float32 is approximate display geometry, not authoritative native CAD/B-Rep/manufacturing exchange. Native U/V is application data, not automatically normalized texture UV. Own CAD/GPU engines remain authoritative; requested external rendering consumers do not replace either engine.
+
+Loader reports an actual original CAD Surface packet accepted by existing GPU and new package and GLB parsed by actual Three GLTFLoader. Final exact clean package commit/current receipts and sole-GPU integration are pending. Do not infer actual Babylon/Pixi3D load support or hole-face adaptation from that regular Surface flow. Keep already collected tests/validator observations; no new broad repeat campaign.
+
+Native653 `a42a0c193d2864b6ca2f211500b0426edf550c98` material-hole mesh ([native completion](https://github.com/barocss/barocss/issues/653#issuecomment-6050401867)) was delivered once to both GPU and Loader. SoleGPU serial integration follows active654 safe checkpoint; actual Loader mesh-to-adapter adoption remains pending. Original binary64 SurfaceD1/UV/normals and true native Line paths must remain distinct from display triangles/bridges. Loader may stage a bounded adapter after integrated availability, retaining native limits/refusal evidence. CAD655 ray query is active, future exact completion and integrated availability will use the same two-consumer feed.
+
+GPU alone serially reconciles product/shared/root/lock/static/policy commits. Loader reports minimal root/lock delta for GPU handoff and preserves CAD/GPU internal contracts. All development remains local/private; eventual npm publication requires separate authorization. Release0.12.2/inherited render manifest/kiosk/user states unchanged. Broader validation deferred; not-certified/topologyCertified:false/solid:false.
+
 [Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability

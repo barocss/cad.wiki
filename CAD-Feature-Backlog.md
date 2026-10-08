@@ -1,5 +1,15 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 — Dual consumer coordination and next native query
+
+Owner now explicitly requests monitoring existing Execute Loader and feeding completed own CAD engine changes to BOTH Execute GPU and Execute Loader. Native implementation, GPU integration and Loader adapter adoption have separate statuses and deduplicated SHA/evidence handoffs. GPU remains sole serial product integrator/shared-root owner; Loader owns new interop package and hands explicit minimal root/lock deltas to GPU. This changes coordination, not release authorization or monitor cadence.
+
+- [653 native affine hole-face material mesh](https://github.com/barocss/barocss/issues/653): native-implemented at `a42a0c193d2864b6ca2f211500b0426edf550c98`, exact final affected build/source-file flow passed; GPU integration after654 and Loader actual material-mesh adoption pending independently.
+- [654 coherent Surface parameter iso-Curve](https://github.com/barocss/barocss/issues/654): active GPU claim; native621-based session-only overlay, original U/V, <=64 samples. Claim freezes reserved inspect_iso_N identity and atomic whole candidate failure retention. No completed build/browser proof yet.
+- [655 own affine hole-face ray query](https://github.com/barocss/barocss/issues/655): frozen, dispatched once to existing CAD from immutable653. Genuine650 original Plane/UV/material classifier, qualified true boundaries, original unnormalized direction and explicit conservative coplanar status. Prior571/581 integer polygon-shell families remain distinct. Final native implementation/run pending.
+- [656 CAD preview mesh/GLB interop](https://github.com/barocss/barocss/issues/656): records already active owner-requested Loader work at base `26485dae2b2c611af81e149f143ab8343d0efad9`. Loader reports actual CAD packet→GLB→Three loader; final clean receipt/integration pending. Babylon/Pixi3D compatibility remains planned unless actually run. Eventual npm publication is a future goal, no current publish authorization.
+- Continue coherent material-face/feature constraints and own commercial trims/Boolean/assemblies/drawings/exchange503/535/537. Independent/full/archive/parity/workspace campaigns remain deferred; prototype observations do not certify commercial parity.
+
 ## 2026-10-08 native651 integrated; ready native Surface inspection654 dispatched
 
 Original[651](https://github.com/barocss/barocss/issues/651#issuecomment-6050326216) prototype-integrated task `ea30e3e40b0e30527e9e5d7441d198a48936c91a` / merge `26485dae2b2c611af81e149f143ab8343d0efad9` from visible652. Four original child paths/immutable native parents/inherited work retained; six task-merge affected CAD build/original source-native-file/actual host exits0. Two genuine material intervals/one excluded OPEN hole union/dual native UV/source/owned validator consumed. No parentUI campaign or solid/generalBoolean claim.

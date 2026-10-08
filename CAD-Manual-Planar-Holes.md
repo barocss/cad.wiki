@@ -1,5 +1,17 @@
 # CAD planar faces with polygon holes
 
+## 2026-10-08 — Own affine material-hole mesh: native implementation653
+
+**Status: native-implemented; sole GPU integration/current-host adoption pending.** Native653 `a42a0c193d2864b6ca2f211500b0426edf550c98`, immutable651 `15ffe1ec76209c05c8b805c2f7fabaa67e427206`. [Completion and exact local evidence](https://github.com/barocss/barocss/issues/653#issuecomment-6050401867).
+
+Use `tessellateConvexPlanarFaceWithHoles(face)` on a genuine650 face; `validateConvexPlanarFaceWithHolesMesh(result)` rebuilds its original parent and display evidence. Owned result has `face`, `mesh`, `boundaryPaths`, `triangulation`, `report`; mesh positions/normals come from actual original SurfaceD1 at original UV. Native Line paths separately preserve Curve/use/pcurve/loop/vertex identities and native intervals. Internal bridges/diagonals are display metadata, never CAD edges.
+
+Own maximal planar visibility graph uses original native vertices and material boundary/open-hole/SAT constraints. Coverage checks include original boundary incidence, opposite internal uses, nonoverlap, hole exclusion, winding, Euler, V+2H−2 count and guarded outer-minus-hole UV area. No Steiner vertices, external triangulator, integer XY coercion, Float32 geometry replacement or centroid-only proof. Limits:15 vertices/15 true boundaries/2 holes/17 triangles/18 internal edges/2 bridges; arrays XYZ45/normal45/UV30/index51. Model16 unchanged.
+
+One final affected CAD build and one actual source/native-file flow passed at the exact clean head. Four cases (tilted/skew hole, two separated nonrectangular holes/nonunit domains, authored reversal, same-ID moved hole) produced32 vertices/34 triangles/32 true paths/96 native boundary samples; four original source0 and raw lexical signed-zero owned JSON rebuilds passed. Eight guarded refusals retained prior native data. First example strict equality of separately accumulated physical areas failed; full initial logs/files retained, example-only correction used declared existing physical-area policy, native/cases unchanged, same flow retry passed. Local maximum Line/Surface difference7.691850745534255e−16mm and area residual3.552713678800501e−15mm2 are observations, not global certification.
+
+Example: `node examples/cad-nurbs/own-convex-planar-face-holes-preview-demo.mjs --source OUTPUT`. GPU received native653 once, queued safely after active654. Execute Loader also received exact native653 once; its material-hole adapter adoption is separately pending. Native validity may succeed while an unsafe display orientation refuses. Broader tests/readers/archive/parity/Review/precision campaigns deferred. `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`; general curved/nonconvex/touching/nested trims, feature graphs, sewing/Boolean/detail and exchange remain open.
+
 [CAD manual](CAD-Manual) · [Polygon regions and shells](CAD-Manual-Polygon-Regions) · [Commercial feature backlog](CAD-Feature-Backlog)
 
 ## Availability
