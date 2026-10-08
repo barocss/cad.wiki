@@ -1,3 +1,9 @@
+# Latest module autonomy
+
+The owner now assigns execution order and necessary Issue creation to each module. Planner monitors Issue state/reports, adds missing candidates and checks direction; it does not freeze a mandatory sequence or require routine approval. Integration alone remains the serial shared writer and chooses ready adoption order from actual dependencies. [Candidate pool and responsibilities](3D-Library-Execution-Queues). Earlier Planner-order language below is historical and superseded.
+
+---
+
 # Monitoring and direction — owner update 2026-10-08
 
 The existing Planner monitor is ACTIVE every 10 minutes after the owner's new instruction. It covers GPU, CAD, Loader, Motion, Canvas2D, Viewer and Integration. Notifications remain limited to meaningful completion, material failure/direction drift or a required owner decision.

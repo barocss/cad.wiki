@@ -1,0 +1,29 @@
+# Module-owned Issue selection and candidate pool — #660 / #674
+
+Latest direct owner decision: Planner monitors Issue state/reports, adds useful missing tasks and checks overall product direction. It does NOT finalize execution order. Each module selects its own work from real needs/dependencies, may create/split/reprioritize necessary Issues within its owned scope, records the Issue and actual result, and proceeds without routine Planner approval. Current active work is preserved, not restarted.
+
+| Module | Available candidates | Actual dependency notes |
+|---|---|---|
+| GPU | #670 per-entry transforms; #679 native Curve/Surface primitives | Actual public transform interface must exist where required; GPU decides implementation decomposition/order |
+| CAD | #680 Surface region; #686 wide Curve refinement | Both can use current b90b5aa0 baseline; no required680->686 sequence |
+| Loader | #682 Curve-hit associations; #685 mixed displayGLB export | Both use existing native/SDK/GLB capabilities; no required682->685 sequence. Pixi3D remains unsupported proposal until actualdependencies/Issue are handled |
+| Motion | #681 cubic timing; #687 absolute-time range timeline | Current677/668 APIs exist; range does not require timing |
+| Canvas2D | #678 even-odd fills; #684 owned image assets | Module decides version/API compatibility and order; never reuse one version for incompatible layouts |
+| Viewer | #683 native Surface point measurement; #670 Motion consumer; #688 nativeCurve display/pick | #683 independently ready;670/688 need actualGPU capabilities, not fakeBackend |
+| Integration | Finished immutable native children under674 | Sole serial/sharedrootlock writer, chooses ready adoption order and communicates real semantic dependencies; never duplicates an original delta |
+
+## Module responsibilities
+
+- Create/claim an Issue with owner/scope/public API/data/frame/unit/limits/real dependencies and one affected build/short actual flow before code. This is the module's detailed plan, not a request for Planner approval.
+- Choose actual immutable base, preserve active claims/clean native parents and one module writer. Repair concrete failures in scope and preserve first logs/artifacts.
+- Report created/claimed/completed Issue once. Native CAD changes reach BOTH GPU and Loader; finished child reaches Integration directly once. Do not wait for a Planner relay or repeat old handoffs/tests.
+- Coordinate cross-module public interfaces directly in Issues. Actual unavailable backend/format/dependency cannot be faked. Work on another actually ready owned candidate if available.
+- Root/shared/lock/static/policy edits remain Integration-only. Each module owns its package/examples and can create necessary follow-ups. Publication, kernel replacement, new Work/model/supervisor/schedule and broad deferred validation are not implied.
+
+## Planner responsibilities
+
+Read Issue status and module reports, search matching Issues before adding candidates, identify missing product capabilities/dependencies and direction drift, and keep Wiki current. Refill a useful candidate buffer, not a forced sequence or busywork quota. Do not implement, merge, independently replay smoke campaigns, micromanage module order or turn detailed technical choices into repeated permission/assignment waits. Needed owner decisions remain only actual permission/release/boundary changes.
+
+The whole target stays own reusable GPU/CAD/Loader/Motion/Canvas2D/Viewer libraries, actual public JS/types/docs, and eventual general BRep/intersections/trims/Boolean/features/constraints/documents/assemblies/exchange/measured quality. Prototype caps are explicit, not finalcommercial completion. Nativegeometry/IDs/source/parameters remain separate from displaymesh/GLB/Canvaspaths/Motionposes. Spatial/Interaction/Physics require actualrequirements and separate authorized Work.
+
+All bugs/debt/follow-ups are Issues. Implement->affectedbuild->one shortactualconsumer->report/nextselectedtask. Broad suites/readers/archive/parity/check/fullguards/gallery/workspace/Review/numerical/performance remain deferred; neververify-local.py. No productpush/PR/npm/deploy/release. Preserve inheritedrender/kiosk/userhosts/paused629/Release0.12.2. Existingmonitor is ACTIVE every10minutes and quietly checks Issueprogress/direction; it is not an execution gate.
