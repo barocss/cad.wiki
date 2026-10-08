@@ -1,61 +1,60 @@
-## Current Physics direction — 2026-10-08
+# Own 3D library product vision
 
-Viewer-owned pose input [#749](https://github.com/barocss/barocss/issues/749), independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and own Physics v0 [#751](https://github.com/barocss/barocss/issues/751) are locally integrated. The Motion package and examples were removed; the [Motion manual](Motion-Manual) remains historical evidence. [Physics Manual](Physics-Manual) records the implemented bounded API. [Physics product roadmap](Physics-Product-Roadmap) gives the ordered next Issues. Planned rows are not implemented APIs.
+## Product target
 
-Spatial and Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate assessment.
+Build independently usable public libraries with our own engines: **GPU, CAD, native Loader/interop, Canvas2D, Viewer and Physics**. [Family goal #660](https://github.com/barocss/barocss/issues/660) tracks the whole product. [Commercial CAD #503](https://github.com/barocss/barocss/issues/503) retains general geometry/topology, parametric parts, NURBS/freeform, features/constraints/documents, assemblies, exchange and measured professional quality. A small supported fixture or successful smoke does not finish that target.
 
----
+Editor, gallery and demos are library consumers and verification applications. External projects are design references or explicitly supported renderer adapters; they do not replace our CAD, GPU or Physics engines. Native CAD source, coefficients, original IDs, domains and topology remain separate from display meshes/GLB, sampled lines, display poses and collision proxies.
 
-## Historical specification snapshot
+## Current modules and contracts
 
-The content below preserves the earlier product and implementation state. For current Physics scope and status, use the links above.
-
-# 3D Library Product Vision
-
-## Authoritative goal
-
-Build our own reusable public 3D library family. [Goal660](https://github.com/barocss/barocss/issues/660) is the umbrella; [503](https://github.com/barocss/barocss/issues/503) remains the full commercial CAD pillar. The human activated the new Codex Goal. Editor/gallery/demos are reference consumers and verification applications.
-
-Core standalone packages are own GPU rendering/compiler, authoritative CAD geometry/topology/parametric APIs, native Loader/interop and Motion. They expose compiled JavaScript, declarations, examples and explicit version/frame/unit/identity/data/resource/error contracts. External projects inform design or serve as requested rendering consumers; they do not replace our engines. Native source/topology is authoritative, separate from display triangles/GLB/animated poses.
-
-## Actual current status (2026-10-08)
-
-- GPU/CAD/interop public configuration657 integrated939d50242fefa9d83d2863c214a285c19f743ea0: private:false/public access/actual distJS+d.ts; three builds plus real compiled CAD→GPU/GLB/source-route flow passed at task and merge (eight exits0). Actual npm publication not performed.
-- Native BaroCADLoader 658 integrated89d043fd9f16f230823ec82829541428189ab256: original source0/model preserved, actual Three parse and local HTTP URL load, four task/merge affected build/flow exits0. Surface author convention right-handed Y-up, mm scale once; valid Curves retained/unrendered.
-- Goal660 root headers integrated16dd7c635025f3e3c8c6ccd154fa13987417f5fc: four reversible docs changes, historical policy/evidence preserved. This is not whole-goal completion.
-- Original Motion 659 db0b803a70ecbd050d78b71723a465d87fa581e3: public dependency-free own clip/sampler/player implemented, actual Node API and isolated two-object3D browser proof. Prototype integration is now verified at91570332987d2f3926e8618d7244d8ea8299ec95, with four task/merge affected build/API exits0 and actual isolated3D browser observations.
-- CAD661 adaptive original Curve sampling, Motion 662 clip asset codec and Loader663 native Babylon adapter are assigned executable children. Native versus integrated claims remain separate.
-- Advanced CAD general B-Rep/trim/intersections/Boolean/features/constraints/documents/assemblies/drawings/exchange and measured numerical/performance quality remain open503/535/537. Small prototypes do not close commercial CAD.
-
-See [live library specification](3D-Library-Specification), [Loader manual](Loader-Manual), [Motion manual](Motion-Manual), [CAD feature backlog](CAD-Feature-Backlog).
-
-## Product roadmap
-
-| Candidate | Useful product role | Status |
+| Module | Responsibility | Contract navigation |
 |---|---|---|
-| Motion | Own timed TRS sampling/playback and portable clip assets | 659 prototype-integrated;662 native child ready/integration pending |
-| Spatial | Display bounds/ray/BVH and scene query acceleration | Planned659, require real consumer/workload |
-| Interaction | Reusable orbit/pan/zoom/selection/gizmo sessions | Existing GPU examples provide behavior; planned extraction659 |
-| Physics | Own collision/rigid-body/constraint simulation | Planned research659, numerical/resource contract required |
-| Canvas2D | Retained own GPU2D scene/render/hit/lifecycle | Owner explicitly assigned664, Execute Canvas2D active; no completed API proof |
-| Viewer | Reusable own GPU/native Loader composition SDK | Owner explicitly assigned665, Execute Viewer active; GPU public backend proposal pending |
+| GPU | Own scene/compiler/shader generation, rendering, display camera/material/resource lifecycle | [GPU manual](GPU-Manual), [GPU compiler](GPU-Compiler-Pipeline) |
+| CAD | Authoritative geometry/topology, modelling and parametric/document APIs | [CAD manual](CAD-Manual), [CAD feature backlog](CAD-Feature-Backlog), [current document contract](CAD-Document-Contract) |
+| Loader | Native source/document loading, neutral owned results and declared renderer adapters | [Loader manual](Loader-Manual) |
+| Canvas2D | Own retained 2D rendering, display objects and declared document/interaction flows | [Canvas2D product specification](Canvas2D-Product-Specification) |
+| Viewer | Public composition of our GPU and native Loader, camera/selection/measurement and direct display pose | [Viewer contract](Viewer-v0-Contract) |
+| Physics | Own fixed-step simulation, explicit collision proxies and consumers | [Physics manual](Physics-Manual), [Physics roadmap](Physics-Product-Roadmap) |
 
-The owner subsequently authorized separate Execute Canvas2D and Execute Viewer tasks under664/665. Their functional/public API/ownership contracts are frozen; prototype implementation and actual run remain pending. A design editor/document model is a separate application/library layer. Text/layout, hit testing, data storage and actual resources need explicit implementation scopes.
+Each package must provide compiled JavaScript and declarations, public API examples and explicit versions, coordinate frames, units, qualified identity, data/resource ownership, errors, supported limits and lifecycle. Coordinate conversion is an explicit consumer contract; a native authored XYZ tag does not imply every target's up axis. A document/source logical revision is not a content certificate.
 
-## Delivery and honest acceptance
+Viewer owns direct pose input after [#749](https://github.com/barocss/barocss/issues/749#issuecomment-6057825790). [#750](https://github.com/barocss/barocss/issues/750#issuecomment-6058319316) removed the independent Motion package and examples at `d57b2c23677d0e8f3a109873f4c070658eb3bf80`. [Motion Manual](Motion-Manual) and immutable Git/Issue evidence remain historical. No registry deprecation or complete animation replacement is claimed. Shader generation and GL execution remain GPU responsibilities; [#744](https://github.com/barocss/barocss/issues/744) assessed a possible authored material language and did not create an Execute Shader or implement that language.
 
-All work, bugs, validation debt and next consumer adoptions use GitHub Issues. Planner maintains specifications/manuals and exact scope/status/evidence. GPU alone serially integrates product/root/shared/lock changes; CAD, Loader and Motion have disjoint package ownership. Native CAD completion goes to both GPU and Loader once, followed by integrated availability once.
+## Current evidence and stages — 2026-10-08
 
-Implement first→affected build→one short real source/API/file/demo/browser flow→continue. Preserve original first failures and immutable parents. Broad unit/readers/archive/parity/check/whole-workspace/performance/Review campaigns are deferred to a later phase. No unrun compatibility/global precision/solid/commercial parity claim. Statuses are planned, native-implemented, prototype-integrated, fully-validated and npm-published.
+All six package manifests at observed local integration `d6d91477b10cf4cba2cceddb83485bee3453b57c` contain `private:false` and `publishConfig.access:public`. GPU is `0.0.0`; CAD, interop, Canvas2D, Viewer and Physics are `0.0.0-experimental`. This is source inspection of public configuration, not a fresh build or npm publication claim. [#657](https://github.com/barocss/barocss/issues/657) retains the original three-package compiled import/build evidence.
 
-Local public package configuration is not registry publication. Actual npm/product push/PR/deploy/release requires separate owner authorization. Keep current user scenes/tabs/hosts, inherited render/kiosk and approvedRelease0.12.2; one authorized monitor, same cadence/notification settings.
+- Viewer-owned pose [#749](https://github.com/barocss/barocss/issues/749#issuecomment-6057825790) is locally integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e`, with actual Surface/Curve display-pose and refusal retention proof. Native geometry remains unchanged.
+- Physics v0 [#751](https://github.com/barocss/barocss/issues/751#issuecomment-6057901031) is locally integrated at `30e0aeab7a366105a68274833c90c12d15c07ef2`. Its bounded compiled API and SVG/proxy-host flow passed. That receipt does not establish an own-GPU/Viewer consumer. [#764](https://github.com/barocss/barocss/issues/764) separately records the native real-Surface Viewer consumer; its Integration remains a distinct stage. The module-owned [PHYS-01..13 roadmap](Physics-Product-Roadmap) tracks #764–#776, including the Canvas2D consumer #776.
+- Loader/GPU qualified original-ID projection [#755](https://github.com/barocss/barocss/issues/755#issuecomment-6058240420) is locally integrated at `46c4817a2d0844294afbabadca1d71e4db178742`, with actual two-model Curve/Surface GPU v2 proof. Document-body projection [#761](https://github.com/barocss/barocss/issues/761#issuecomment-6058503593) has native task `ef94adad1c0c8d29bcc4ef0f57c7782f6a7ec008`, an actual 3172-byte two-asset/six-body file and four selected bodies in WebGL2. The [Integration receipt](https://github.com/barocss/barocss/issues/761#issuecomment-6058648445) closes #761 at `d6d91477b10cf4cba2cceddb83485bee3453b57c` after affected build, actual file/HTTP and Chromium WebGL2 Curve2+Surface2, original-ID/buffer/pixel/refusal/disposal checks. Other document renderer targets remain separate.
+- CAD exporter capability/loss/source mapping [#715](https://github.com/barocss/barocss/issues/715#issuecomment-6058507268) is native-complete at `3f032b67cd6beed8003edc07b2ee2c1b1508ba31` on `b69913a30be7bddaffa0104f978486c02a522177`. The author records one affected build and actual selected IGES/source/sidecar flow. Integration and actual downstream adoption remain separate; no general STEP/solid/interchange certification follows.
+- [Viewer #759](https://github.com/barocss/barocss/issues/759) and [Canvas2D #760](https://github.com/barocss/barocss/issues/760) remain open at this documentation observation. Their author-owned receipts/manuals determine native and later integrated stages. Loader is assessing an existing Three document consumer; Canvas2D created [#777](https://github.com/barocss/barocss/issues/777). These reports do not prove those next APIs complete.
 
-## Primary design references
+Use module Issues and manuals for current supported profiles. Historical successful builds/runs remain attached to their exact SHA; they are not silently promoted to later changes or broad compatibility claims.
 
-The roadmap is an inference from our actual current APIs and consumer gaps. These references describe existing patterns; their engines are not adopted.
+## Expansion criteria
 
-- [Three animation system](https://threejs.org/manual/pages/animation-system.html): clip/track data and playback are separate responsibilities.
-- [glTF2 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html): TRS/quaternion/time semantics.
-- [PixiJS introduction](https://pixijs.com/8.x/guides/getting-started/intro): GPU2D scene rendering.
-- [Figma renderer](https://www.figma.com/blog/figma-rendering-powered-by-webgpu/): GPU canvas/application architecture.
-- [model-viewer camera API](https://modelviewer.dev/docs/index.html): viewer composition and camera behavior.
+[Expansion requirements](3D-Library-Expansion-Requirements) and [#720](https://github.com/barocss/barocss/issues/720) define demand-based extraction criteria.
+
+| Candidate | Trigger and ownership boundary |
+|---|---|
+| Spatial | An actual shared caller/workload needs display-space indexing, bounds or accelerated queries. Keep authoritative CAD intersections and Physics collision separate; no unmeasured BVH claim. |
+| Interaction | At least two real compatible consumers need shared input/gesture/session infrastructure with explicit cancellation and commit behavior. Current camera controls or module selection alone do not require another package. |
+| Geo/Map | An actual geographic consumer needs lat/lon, projection, map tiles/terrain or large-coordinate precision. Reuse GPU rendering; keep indoor/CAD viewing and source coordinates explicit. The owner asked about this possibility, but has not authorized a new Map/Spatial Work or frozen an executable contract. |
+
+These are planning criteria, not implemented packages. No separate renderer or duplicate camera subsystem follows from this table. Physics now has explicit owner-approved implementation and its own roadmap; the older Physics-deferred decision is historical.
+
+## Execution and acceptance
+
+All work, bugs, consumer adoption and deferred validation use GitHub Issues. Modules select their own ready work, may create/split/refine needed Issues, freeze exact contracts/dependencies before implementation and report actual results once. Planner maintains direction, useful Issues and Wiki; it does not implement product code, impose a global FIFO or gate routine assignments.
+
+**Integration alone** chooses serial adoption from ready native receipts/dependencies and writes the product integration branch and shared/root/lock/static/policy under [#674](https://github.com/barocss/barocss/issues/674). Preserve immutable parents and reconcile each original child delta once. Meaningful CAD native changes are supplied to both GPU and Loader once; exact integrated availability and each consumer's actual adoption are recorded separately.
+
+Implement -> affected build -> one short actual source/API/file/demo/browser flow -> continue. Fix concrete failures and retain first failure evidence. Broader unit, independent reader, packed/archive/parity, full repository/workspace/gallery, numerical/performance and Review campaigns remain deferred and tracked. A prototype smoke does not establish professional accuracy, interchange compatibility or commercial parity.
+
+Stages are planned, native-implemented, prototype-integrated, actual named consumer-adopted, fully-validated and npm-published. Local public package configuration is separate from registry publication. Actual npm, product push/PR/deploy/release requires separate owner authorization. Preserve user states/hosts, inherited render/kiosk evidence, paused #629 and approved Release0.12.2. Keep the existing Planner monitor at 10 minutes with its current notification settings.
+
+## Preserved history
+
+[Complete previous Product Vision](3D-Library-Product-Vision-History-2026-10-08) preserves earlier Motion-first roles, prototype reports, reference links and historical GPU integration ownership. Current decisions above supersede only the conflicting direction; original evidence remains available.
