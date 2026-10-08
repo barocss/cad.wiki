@@ -10,7 +10,7 @@ The package is configured for public access with compiled ESM JavaScript and Typ
 
 ### Requirement and Issue map
 
-Eight integrated core feature Issues were audited. The module subsequently created adapter Issue #718 and completed its native implementation; local Integration and Viewer adoption remain separate. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
+Eight integrated core feature Issues were audited. The module subsequently completed native adapter Issues #718 and #721. The current map has ten feature Issues: eight recorded local Integration checkpoints and two native checkpoints awaiting their own Integration receipts. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
 
 | Requirement | Public capability | Issue | Latest recorded stage | Exact local Integration SHA / receipt |
 | --- | --- | --- | --- | --- |
@@ -22,6 +22,8 @@ Eight integrated core feature Issues were audited. The module subsequently creat
 | MOT-06 | Cubic timing | [#681](https://github.com/barocss/barocss/issues/681) | Prototype integrated | `7e88a419853778eac68e5958672fdd1f32128f2b` · [receipt](https://github.com/barocss/barocss/issues/681#issuecomment-6054608554) |
 | MOT-07 | Selected-range timeline | [#687](https://github.com/barocss/barocss/issues/687) | Prototype integrated | `2ef54895b44e4c3ae297ec10de01b67a9a7391ee` · [receipt](https://github.com/barocss/barocss/issues/687#issuecomment-6054783339) |
 | MOT-08 | Caller-driven transition player | [#692](https://github.com/barocss/barocss/issues/692) | Prototype integrated; Viewer adoption not reported | `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65` · [Integration receipt](https://github.com/barocss/barocss/issues/692#issuecomment-6055596260) |
+| MOT-09 | Bounded glTF TRS data import | [#718](https://github.com/barocss/barocss/issues/718) | Native implemented; Integration/Viewer adoption unreported | Native `27b0871bef7a69665f4a34876cc7b0b2cade3d69`, parent `0b3358819cb09ff469d4a3a5d6f9609096e4e116` · [receipt](https://github.com/barocss/barocss/issues/718#issuecomment-6055760660) |
+| MOT-10 | Bounded GLB animation container import | [#721](https://github.com/barocss/barocss/issues/721) | Native implemented; Integration/Viewer adoption unreported | Native `7572948f8fabfa4c171c56c1ad1dcba9882ab885`, parent `27b0871bef7a69665f4a34876cc7b0b2cade3d69` · [receipt](https://github.com/barocss/barocss/issues/721#issuecomment-6055929457) |
 
 ## MOT-01: clip, sampler and player
 
@@ -148,9 +150,15 @@ These are reported Issue receipts. This documentation task did not rerun product
 
 Viewer consumer [#670](https://github.com/barocss/barocss/issues/670#issuecomment-6055053446) is separately integrated at `504630a645128338a360634aa94eed2516cee1f2` with GPU backend `37c37a1c3df3ea813d491522f254d2c15f38316f`. Its affected build and actual headed 0/2/4-second pose flow passed. Invalid quaternion input retained state/pixels. Native measurements remained based on authored geometry while display poses changed. This establishes that bounded Viewer flow, not adoption of every Motion API or assembly/physics measurement.
 
-## Current consumer and adapter candidates
+## MOT-09 and MOT-10: native format adapters
 
 - [#718: bounded glTF TRS animation import](https://github.com/barocss/barocss/issues/718#issuecomment-6055760660) is native implemented at `27b0871bef7a69665f4a34876cc7b0b2cade3d69` on immutable #692 parent `0b3358819cb09ff469d4a3a5d6f9609096e4e116`. Its public `importMotionGltfAnimation(gltf, buffers, options)` reads parsed glTF 2.0 plus caller-owned buffers into an owned clip. Explicit node-to-target IDs and frame policy are required; translation converts metres to millimetres once. STEP/LINEAR TRS is the bounded profile; rotation uses the existing sampler's SLERP and a declared adapter normalization policy. CUBICSPLINE, skinning, morph weights, sparse/strided accessors, broad scene loading and implicit hierarchy composition are unsupported by this proposed profile. The affected build passed after a recorded TS18046 repair. The actual AnimatedTriangle compiled file flow and headed 0.5-second rotation/CUBICSPLINE refusal passed with unchanged accepted pose and zero console errors/warnings. This is native proof; current Integration and Viewer adoption are not yet reported. Its Issue owns the full admission/error/verification contract.
+- [#721: bounded GLB animation import](https://github.com/barocss/barocss/issues/721#issuecomment-6055929457) adds `importMotionGlbAnimation(bytes, options)` on native `7572948f8fabfa4c171c56c1ad1dcba9882ab885`, exact #718 parent. A caller supplies `Uint8Array` bytes and the same `MotionGltfOptions`: selected `animationIndex`, exact `contextId`, `nodeTargets` mapping each selected node once to a target, and `frame: 'gltf-y-up-as-part-xyz'`. It admits GLB v2 with one aligned JSON chunk first, one BIN chunk second, one embedded buffer without URI and 0–3 zero BIN padding bytes. Well-formed unknown later chunks are ignored. JSON is limited to 64 KiB, BIN payload to 1 MiB and the whole file to 1114144 bytes. Strict UTF-8 decoding and normal `JSON.parse` are used; duplicate JSON member detection and full glTF schema validation are not claimed. The selected-animation profile and `MotionGltfError` codes come from #718. It returns an owned clip without fetch, file I/O or caller-byte mutation.
+
+  Native affected build passed on the first attempt. The real BoxAnimated compiled flow and headed browser observed different rotation/translation end times, endpoint hold and unchanged bytes. A bad header was refused while the accepted end pose stayed visible; console errors/warnings were zero. This establishes animation-data/container import, not mesh/image/skin/scene loading, a GLB writer, streaming or Viewer adoption. Integration remains unreported.
+
+## Actual Viewer consumer candidate
+
 - [#719: Viewer transition consumer example](https://github.com/barocss/barocss/issues/719) is a candidate for actual own-GPU consumption of integrated #692 through existing Viewer #670 external poses. It owns a visible compatible clip change and refusal flow with explicit clocks/frame mapping, while native CAD measurements remain unchanged. It is not implemented and does not force Viewer execution order. #700 native-point API and #688 Curve picking remain separate Issues.
 
 ## Remaining scope and acceptance policy
