@@ -1,3 +1,9 @@
+# Neutral URL #675 now locally integrated
+
+Exact task `9b7b01519d881515445425971afc2f701ee1c65e`, merge `1486f81258fd418d4a7ac7d194e5c3fc5ee2f098` ([actual receipt](https://github.com/barocss/barocss/issues/675#issuecomment-6053119070)). Current compiled /native build and real-file/local HTTP flow passed: 684 source bytes, 13 bounded requests, original Surface/Curve IDs and signed zero retained. `loadBaroCadSource(url, explicitOptions, transport?)` returns the existing neutral owned data and snapshots parse options before await; it constructs no renderer objects and reuses the #671 limits/errors. No root export or target adapter change. Native browser abort/success proof is preserved, not rerun on this head. Later GPU/Viewer adoption, wider CAD-source families, broad validation and publication remain separate.
+
+---
+
 # Cancellation #671 now locally integrated; neutral URL #675 assigned
 
 Exact merge `52dcf1672caff74cc304958b2bfc5499da7adafc` ([actual receipt](https://github.com/barocss/barocss/issues/671#issuecomment-6052982459)). Current compiled build and actual bounded 688-byte HTTP/Three/Babylon lifecycle flow passed; this was an API/Null-engine check, not a new headed browser run. `loadAbortable` is locally available on both adapters with the documented byte/chunk/UTF-8/caller-resource rules.

@@ -1,3 +1,13 @@
+# Monitoring and direction — owner update 2026-10-08
+
+The existing Planner monitor is ACTIVE every 10 minutes after the owner's new instruction. It covers GPU, CAD, Loader, Motion, Canvas2D, Viewer and Integration. Notifications remain limited to meaningful completion, material failure/direction drift or a required owner decision.
+
+Each run compares current Issues and actual native/compiled consumer receipts with the full own 3D library-family goal and commercial CAD #503: reusable modules, own algorithms, authoritative native geometry, explicit API/unit/frame/ID/ownership, real compiled JS/types/examples/manuals and honest support stages. General topology/intersections/trims/Boolean/details, feature/constraint/document graphs, assemblies/exchange and measured quality remain tracked. Examples are consumers; public configuration is not npm publication. Direction checking is evidence/coordination, not an additional broad validation campaign. [Owner instruction and audit contract](https://github.com/barocss/barocss/issues/660#issuecomment-6053211490).
+
+Neutral URL Loader #675 is locally integrated at `1486f81258fd418d4a7ac7d194e5c3fc5ee2f098` with affected build and compiled 684-byte HTTP flow passed; native browser proof stays separate. Later own GPU/Viewer consumption is not yet proven. GPU #670 remains the actual Viewer dependency. The operating transfer #674 is complete and the library-family goal remains active.
+
+---
+
 # Current active ownership and accepted batch
 
 [Owner-approved #674](https://github.com/barocss/barocss/issues/674#issuecomment-6053022834) is active: Planner sets priorities/contracts; six module authors implement their scopes; Execute Integration alone serially integrates and writes shared/root/lock/static/policy. GPU released `ccf13a0b`, Integration acknowledged before writing, and role/AGENTS commits are `aa6f6a53` / `281aa652`. [Operating manual](3D-Library-Integration-Proposal). The monitor still uses its existing cadence and notification settings.
