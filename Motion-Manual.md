@@ -1,3 +1,11 @@
+# Latest timeline checkpoint and next blend — #668 / #673
+
+Timeline #668 is locally integrated at `fa5b12eb4b1d96d3ae1852213b9907cda1c1b1ac`, task `3ada3b4bccd61f44dcf2adc6f702d214d5e3f03b`, parent `fbbebda81f7632440aa9af1920876d8080ad8241`. Four actual affected build/compiled-file probe exit files are 0. The current short browser showed ordered midpoint markers, the end marker and clamp stop. Original seam/overflow/zero/getter evidence stays preserved; full parent campaigns were not rerun.
+
+[Blend #673](https://github.com/barocss/barocss/issues/673) is assigned, not implemented. `sampleMotionBlend` is a pure two-clip primitive with independent source/destination times, exact context and target/property compatibility, source target order, exact endpoint values and core-consistent interior quaternion interpolation. It owns its result and has no player/clock/events/renderer/CAD side effects. A host explicitly adapts two-time blend results to its display clock. Viewer #670 consumption remains a separate dependency. Registry publication and professional animation quality are unclaimed.
+
+---
+
 # Motion Manual
 
 ## Accepted Motion662 clip codec checkpoint

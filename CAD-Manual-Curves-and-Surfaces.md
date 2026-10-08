@@ -1,3 +1,13 @@
+# Latest own Curve join and planned reversal — #667 / #672
+
+[Join #667](https://github.com/barocss/barocss/issues/667#issuecomment-6052150169) is native-implemented at `0dff0ce40a815ab3a6485d7ea6451f0c79ee99bf`, parent `fcdac3305e3bcf120ecd442d1c875d728db40348`. GPU integration remains pending; native availability reached both GPU and Loader once. Four owned paths/ancestor and stored receipt hashes were checked; actual build/source/compiled consumer flow exits 0/0 are preserved.
+
+Use `joinCurves(left, right, {curveId, rightParameterEnd?})` and `validateJoinedCurveResult`. Two same-degree 1..3 positive open-clamped Curves with 2..16 poles produce <=31 poles. Shared XYZ must be exactly numerically equal; shared coefficient signed-zero bits come from LEFT. The right domain and rational weight set have explicit recorded maps. Parent IDs are qualified by left/right slots. No snapping, fitting, hidden normalization or axis conversion. Native C0 derivative refusal remains; observations do not certify G1/G2, wires, solids or global accuracy. Existing <=16-pole sampling support stays unchanged.
+
+Six native cases, eighteen parent/result source files and mapped local point/D1 observations were run by CAD. Maximum observed point difference was 4.449557262054371e-16 mm, a local observation only. [Reversal #672](https://github.com/barocss/barocss/issues/672) is now assigned on this exact public native parent. Its proposed owned operation reverses coefficient order and records generated knot reflection/D1 orientation; it is not yet an implemented API. General topology, intersections/trims, feature graphs, constraints, assemblies, exchange and measured quality remain under #503/#535/#537/#660.
+
+---
+
 # NURBS curves, surfaces and geometry queries
 
 ## 2026-10-08 original651 material intersections adopted — prototype integrated

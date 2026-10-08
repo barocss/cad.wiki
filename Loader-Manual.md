@@ -1,3 +1,15 @@
+# Latest native transport and target status — #663 / #666 / #671
+
+Babylon #663 is locally integrated at `ebad41a4aab50664777d6f0764c82e10a2903219` ([receipt](https://github.com/barocss/barocss/issues/663#issuecomment-6052515556)). Exact task/merge builds and native-file/URL/NullEngine/disposal checks have four exits 0. SDK 9.29.0 reused existing local package bytes. Original headed WebGL2 proof is retained, not claimed as a new integration browser run.
+
+Curve display #666 remains native-only pending serial adoption. Cancellation #671 is native-implemented at `1ed8acfb07caf8b91883f2325f324c0b84baef88`, parent `7664e30099577311f8d9fbb7a6792d042f8b4be2` ([actual report](https://github.com/barocss/barocss/issues/671#issuecomment-6052522476)). `loadAbortable(url, {signal?, onProgress?})` returns the existing owned result on Three and Babylon. Existing parse/load/loadAsync remain compatible. A pre/during/post-parse winning abort rejects AbortError/ABORT_ERR; late cancellation disposes only the new result. Callback false cancels; a thrown callback error propagates unless already aborted. Concurrent loads are independent; caller Scene/Engine/other objects remain.
+
+Actual bytes are capped at 262144 and chunks at 4096; Content-Length is a validated hint. Fatal UTF-8 and a readable body are required. No timeout or unbounded no-stream fallback. Reported exact compiled build and real 688-byte native HTTP flow passed. The short headed flow aborted both targets at 48 bytes, retained the Babylon caller mesh, then visibly loaded two Curves and one Surface. Seven interop-only paths/ancestry and saved browser console were checked; Planner did not rerun these flows.
+
+Default Surface-only behavior retains unrendered source Curves. Opt-in display still uses the <=16-pole #661 family; #667 joins can contain up to 31 poles and remain native but unsupported for current sampling. Do not widen that limit implicitly or treat display line segments as native B-Rep edges. #671 integration and publication remain pending/separate. Future Pixi3D compatibility needs a precise version/actual target contract under #660; PixiJS v8 support is not proven.
+
+---
+
 # Loader Manual
 
 ## Ready native Curve consumer666 (integration pending)

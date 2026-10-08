@@ -1,3 +1,15 @@
+# Current next contracts — 2026-10-08
+
+- [CAD #672](https://github.com/barocss/barocss/issues/672): native rational Curve reversal, exact coefficient lineage and explicit generated parameter map; assigned.
+- [Motion #673](https://github.com/barocss/barocss/issues/673): owned two-clip pose blend; assigned after integrated #668.
+- [Canvas2D #669](https://github.com/barocss/barocss/issues/669): native v1 Q/C/Z stroke paths; serial adoption pending.
+- [Viewer #670](https://github.com/barocss/barocss/issues/670): external Motion poses; actual GPU transform dependency remains.
+- [Loader #666/#671](https://github.com/barocss/barocss/issues/671): native Curve displays and cancellation; sequential adoption pending after integrated #663.
+
+[Integration-role #674](https://github.com/barocss/barocss/issues/674) is a review-only operating proposal. [Transition plan](3D-Library-Integration-Proposal). Current GPU sole integration rights remain. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
+
+---
+
 # 3D Library Specification
 
 ## Accepted Motion662 clip codec checkpoint
