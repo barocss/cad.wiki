@@ -14,6 +14,10 @@ Canonical document1 currently validates direct geometry/current formats. SourceV
 
 CAD created [#896](https://github.com/barocss/barocss/issues/896) for the missing filled native Shell mesh. Reuse #887 cap material connectivity and actual #888 cap/wall D1, original face/Shell/source identity and true edge paths. No substitute support rectangle, forced welding or fabricated single Surface. The producer and each GPU/Loader/Viewer target need separate actual evidence. Existing planar Three #890 is integrated; [Babylon #893](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) also has separate merged-head WebGL2 proof. Viewer #894 URL model-set transactions and Canvas2D #895 semantic hit stacks now have separate merged-head build/browser/file evidence. Canvas2D selected #897 nine-slice panels and CAD selected #896 Shell mesh; modules choose their own next work, not a fixed root sequence.
 
+## Editable part graph coverage — #551
+
+[Parent #551](https://github.com/barocss/barocss/issues/551) now links actual integrated rectangle/circle/driven graph children #585/#589/#601/#603/#604/#608. The [function manual](CAD-Manual-Feature-Graphs) describes public evaluation, atomic parameter/feature edits, authored-only files and profile-specific limits. Old fixed-queue/private/full-gate text remains historical rather than current instructions. General operation mixing, geometry dependencies, selective regeneration, reorder rules, topology naming and whole-document feature/cache ownership remain open. Native #888 and mesh #896 do not imply editable feature intent; a later matching native graph child must be frozen in an Issue before code and is selected by CAD.
+
 <details>
 <summary>Historical delivery checkpoints and old ownership/order — preserved chronology</summary>
 
