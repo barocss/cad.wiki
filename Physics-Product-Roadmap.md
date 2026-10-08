@@ -39,7 +39,7 @@ The completed first target is **bounded interactive assembly preview**, not engi
 
 | Order | Product result and boundary | Depends on | Status |
 | --- | --- | --- | --- |
-| DEV-00 | Physics examples read `src` through a bundler without a manual Physics build; normal Node imports and published package exports still read `dist`. Verify root, CAD proxy and replay subpaths plus one independent built-package consumer. | PHYS-12 package contract | Open [#811](https://github.com/barocss/barocss/issues/811); planned |
+| DEV-00 | Physics examples read `src` through a bundler without a manual Physics build; normal Node imports and published package exports still read `dist`. Verify root, CAD proxy and replay subpaths plus one independent built-package consumer. | PHYS-12 package contract | [#811 local Integration receipt](https://github.com/barocss/barocss/issues/811#issuecomment-6062065073); completed at `e8d1b8e1` |
 
 The current examples import or serve `packages/barocss-physics/dist` directly. Changing `package.json` exports alone will not remove their build step. DEV-00 adds an **opt-in workspace source condition** before the normal `dist` conditions and updates the example bundlers/imports to use it. Keep the public default compiled path and release gate. Do not silently require all package consumers to load TypeScript. [Node conditional exports](https://nodejs.org/download/release/latest-jod/docs/api/packages.html) and [esbuild conditions](https://esbuild.github.io/api/#conditions) document this resolution pattern.
 
