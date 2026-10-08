@@ -5,7 +5,7 @@
 ---
 # Current Loader work — 2026-10-08
 
-[LDR-01..07](Loader-Manual) is the current Loader contract. #663 Babylon, #666 Curve display, #671 cancellation, #675 neutral URL, #682 Curve hit and #685 mixed display GLB have recorded prototype Integration receipts; their older queue entries below are history. [#690 Pixi3D](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157) is native implemented with pinned target browser proof; Integration remains pending. [#693 qualified model set](https://github.com/barocss/barocss/issues/693) is a separate open neutral composition candidate. [#711](https://github.com/barocss/barocss/issues/711) records this Wiki reconciliation; [#699](https://github.com/barocss/barocss/issues/699) owns the family-wide canonical specification. Target selection remains with the module owner.
+[LDR-01..07](Loader-Manual) is the current Loader contract. #663 Babylon, #666 Curve display, #671 cancellation, #675 neutral URL, #682 Curve hit and #685 mixed display GLB have recorded prototype Integration receipts; their older queue entries below are history. [#690 Pixi3D](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157) and [#693 qualified model set](https://github.com/barocss/barocss/issues/693#issuecomment-6055765121) are separately native implemented with real target/source proof; both await Integration. [#711](https://github.com/barocss/barocss/issues/711) records this Wiki reconciliation; [#699](https://github.com/barocss/barocss/issues/699) owns the family-wide canonical specification. Target selection remains with the module owner.
 
 ## Historical execution snapshots
 
