@@ -3,6 +3,11 @@
 [Viewer v0 contract and Issue map](Viewer-v0-Contract): five of six original Viewer feature Issues are closed and locally integrated (#665/#670/#683/#689/#695); #688 is planned and depends on GPU #679. [#697](https://github.com/barocss/barocss/issues/697) owns the spec checkpoint and [#700](https://github.com/barocss/barocss/issues/700) owns the next typed distance API. The older #670/GPU waiting row and fixed queue below are history, not the current Viewer status or execution order.
 
 ---
+# Current Loader work — 2026-10-08
+
+[LDR-01..07](Loader-Manual) is the current Loader contract. #663 Babylon, #666 Curve display, #671 cancellation, #675 neutral URL, #682 Curve hit and #685 mixed display GLB have recorded prototype Integration receipts; their older queue entries below are history. [#690 Pixi3D](https://github.com/barocss/barocss/issues/690) is open for its pinned target and actual browser proof. [#693 qualified model set](https://github.com/barocss/barocss/issues/693) is a separate open neutral composition candidate. [#711](https://github.com/barocss/barocss/issues/711) records this Wiki reconciliation; [#699](https://github.com/barocss/barocss/issues/699) owns the family-wide canonical specification. Target selection remains with the module owner.
+
+## Historical execution snapshots
 
 # Active role and prototype checkpoint
 

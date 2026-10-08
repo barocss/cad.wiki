@@ -3,6 +3,11 @@
 [Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695 are locally integrated; #697 records the current spec; #700 is the next typed distance task. #688 remains open until the actual GPU #679 mixed primitive API and its own exact DTO/acceptance flow are ready. Viewer chooses the next ready Issue; this is not a fixed Planner order.
 
 ---
+# Current Loader queue — 2026-10-08
+
+The Loader owner has selected [#690 Pixi3D native adapter](https://github.com/barocss/barocss/issues/690) for implementation. [#693 neutral qualified model set](https://github.com/barocss/barocss/issues/693) remains available without a forced order. [#682](https://github.com/barocss/barocss/issues/682) and [#685](https://github.com/barocss/barocss/issues/685) are prototype integrated, not pending candidates. Contract and limits: [Loader Manual LDR-01..07](Loader-Manual). Documentation reconciliation: [#711](https://github.com/barocss/barocss/issues/711). The entries below record an earlier planning snapshot.
+
+## Historical queue snapshot
 
 # Newly supplied candidates
 

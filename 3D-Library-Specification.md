@@ -3,6 +3,11 @@
 The [Viewer v0 contract](Viewer-v0-Contract) records the actual public API, native/display distinction, Motion and measurement semantics, bounds, failure rollback and evidence ledger. Viewer #665/#670/#683/#689/#695 are locally integrated. #700 is the next owned measurement API change; #688 awaits GPU #679. Older Viewer assignment/pending entries below are historical and superseded. Local integration is not full validation or npm publication.
 
 ---
+# Current Loader contract — 2026-10-08
+
+The normative Loader profile is [LDR-01..07 in the Loader Manual](Loader-Manual). Native source0, Three, Babylon, bounded URL/cancellation, opt-in Curve display, qualified Curve hits and mixed display GLB have recorded prototype Integration receipts. [#682](https://github.com/barocss/barocss/issues/682) and [#685](https://github.com/barocss/barocss/issues/685) are integrated at `981c8eccf6be74b6ea7a2312dd19ba22104a80d0` and `968905d423131b97a5b58ac80245d646c9c14116`. [#690 Pixi3D](https://github.com/barocss/barocss/issues/690) and [#693 qualified model set](https://github.com/barocss/barocss/issues/693) remain open. GLB display conversion and native CAD loading are separate APIs; neither implies generic CAD exchange or npm publication. [#711](https://github.com/barocss/barocss/issues/711) tracks this reconciliation under [#699](https://github.com/barocss/barocss/issues/699).
+
+## Historical library checkpoints
 
 # Active role and prototype checkpoint
 
