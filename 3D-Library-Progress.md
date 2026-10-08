@@ -8,7 +8,7 @@ Viewer [#719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084
 
 ## Current Viewer progress — 2026-10-08
 
-[Viewer v0 contract and exact Issue ledger](Viewer-v0-Contract) supersede older Viewer status rows below. #665/#670/#683/#689/#695/#700/#719 are closed with local Integration receipts; #688 is ready against integrated GPU #679. #697 closed the Wiki/API checkpoint. Native author, local integration, full validation and npm publication remain distinct. No release claim is made.
+[Viewer v0 contract and exact Issue ledger](Viewer-v0-Contract) supersede older Viewer status rows below. #665/#670/#683/#689/#695/#700/#719 are closed with local Integration receipts; #688 native author/browser proof passed against integrated GPU #679 and awaits Viewer Integration. #697 closed the Wiki/API checkpoint. Native author, local integration, full validation and npm publication remain distinct. No release claim is made.
 
 ---
 
