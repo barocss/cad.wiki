@@ -27,7 +27,7 @@ These cards specify product scenarios and acceptance, not six simultaneous assig
 |---|---|---|
 | GPU | #679 native mixed primitives; #717 mesh lighting | #679 author implementation/build exists; browser/consumer adoption was pending at this snapshot |
 | CAD | #694 Surface axis reversal; #696 wide sampling; #712–#715 document contracts | Native completion/integration stages require their own receipts; native64 is not sample0/display16 support |
-| Loader | #690 native Pixi target, #693 native model-set and dependent #722 own-GPU display projection awaiting Integration | Existing #682/#685 are closed; native receipts do not establish integrated or Viewer native-measurement support |
+| Loader | #690 Pixi target and #693 neutral model-set locally integrated; dependent #722 own-GPU display projection awaiting Integration | Existing #682/#685 are closed; #722 native proof does not establish integrated or Viewer native-measurement support |
 | Viewer | #688 native Curve display/picking; #697/#700 native-point API contract | Actual #679 primitive backend required; retain existing #683/#689/#695 compatibility |
 | Motion | #718 own bounded glTF TRS data adapter; #721 GLB animation container; #719 Viewer transition consumer; #701 Motion API/status reconciliation | Current clip/timeline/blend/timing/range/transition APIs have their own receipts; actual consumer adoption remains separate |
 | Canvas2D | #702–#710 host/history/selection/text, bundles, winding, import/export/Boolean/scale | Existing #684 images/#691 glyphs are distinct source/asset profiles; use Canvas2D-Product-Specification |
