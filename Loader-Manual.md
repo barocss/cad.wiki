@@ -1,3 +1,11 @@
+# Curve adapter #666 now locally integrated
+
+Exact task `34851b5e364020ffdd29823f29725f50695fe7ba`, merge `46c386c4a4d41da484155dfd41a5b1fe818e1eaf`, base `ebad41a4aab50664777d6f0764c82e10a2903219`. Four current affected build/ThreeLine/BabylonLinesMesh/native-file/URL checks exited 0 ([receipt](https://github.com/barocss/barocss/issues/666#issuecomment-6052620478)). Original headed browser proof remains distinct. CAD #667 join is integrated at `ccf13a0ba7665ec465aa60dc9610619c975e9d3f`; larger joined Curves remain outside the unchanged <=16-pole display sampler. #671 cancellation is still native-only.
+
+[Pixi3D proposal](https://github.com/barocss/barocss/issues/660#issuecomment-6052694209) pins Pixi3D 2.5.0 / PixiJS 7.2.4 for a possible Surface adapter. Its frame is an inference requiring actual calibration; no PixiJS v8 support, installation, adapter implementation or browser compatibility is claimed.
+
+---
+
 # Latest native transport and target status — #663 / #666 / #671
 
 Babylon #663 is locally integrated at `ebad41a4aab50664777d6f0764c82e10a2903219` ([receipt](https://github.com/barocss/barocss/issues/663#issuecomment-6052515556)). Exact task/merge builds and native-file/URL/NullEngine/disposal checks have four exits 0. SDK 9.29.0 reused existing local package bytes. Original headed WebGL2 proof is retained, not claimed as a new integration browser run.

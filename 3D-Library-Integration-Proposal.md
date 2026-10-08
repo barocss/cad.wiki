@@ -2,7 +2,7 @@
 
 Tracking: [#674](https://github.com/barocss/barocss/issues/674).
 
-Status: proposal requested by the owner on 2026-10-08. Approval is required before changing responsibilities or creating Execute Integration. Existing six Works, claims, branches, integration permissions and monitor settings remain in force.
+Status: approved by the owner on 2026-10-08 ("이 운영안으로 전환해줘"). Execute Integration `01a119e4-00d7-7f93-92cd-40abb228e372` has completed read-only preparation. GPU remains the sole integration writer until its explicit recorded RELEASED checkpoint and Planner ACTIVATE handoff. No transfer has occurred yet. Existing module claims and monitor settings remain in force.
 
 ## Proposed responsibilities
 
@@ -10,14 +10,14 @@ Status: proposal requested by the owner on 2026-10-08. Approval is required befo
 |---|---|---|
 | Planner | Overall priorities, module contracts/dependencies, bounded Issue assignment, release scope, manuals | Does not implement or merge product code |
 | Six module Executes | Detailed design, implementation, affected build and short actual run within claimed package/example | May not change another module, shared policy or priority without the assigned contract |
-| Execute Integration (proposed new dedicated Work) | Serial parent-to-child reconciliation, mechanical root/lock/registration changes, affected consumer checks, receipt recording | Does not invent features, change priorities/API semantics or authorize publication |
+| Execute Integration (created; awaiting activation) | Serial parent-to-child reconciliation, mechanical root/lock/registration changes, affected consumer checks, receipt recording | Does not invent features, change priorities/API semantics or authorize publication |
 | Owner | Approves operating transition and later release/publication | Current implementation-first policy remains |
 
 GPU continues to own GPU algorithms and public GPU backend requirements such as #670. After an approved handover, Execute Integration becomes the only writer to the integration branch and shared root/lock/static/policy. Shared feature design remains with the responsible module owner; the integrator applies only explicit agreed deltas. Semantic conflicts return to the author/Planner; mechanical conflicts may be reconciled with recorded changes. No broad deferred campaigns are reintroduced.
 
 ## Safe transition
 
-1. Owner reviews this proposal. No new Work or rights change occurs before approval.
+1. Owner approval is complete. The dedicated Work was created and is ready in read-only preparation; writing remains gated on the actual handover below.
 2. GPU finishes its currently active integration transaction to a recorded checkpoint: exact base/task/merge SHAs, affected build and short actual run, first failures, clean claimed product paths, preserved inherited render manifest/kiosk state, and current host/consumer availability. A fully empty backlog is not required.
 3. Planner records remaining queue, immutable native parents/deltas, dependencies and dispatched counts. Existing authors continue their isolated branches. GPU function development moves to a GPU-owned feature branch and stops integration-branch mutations.
 4. Under an approved transition Issue, create Execute Integration on the saved project and assign the exact checkpoint. Read/acknowledge current inherited state and queue. Record the sole active integrator and a handover token/time in the coordination state and Issue. Old integration writing stops before new writing starts; never two simultaneous branch writers.

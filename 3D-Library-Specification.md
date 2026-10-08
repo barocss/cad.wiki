@@ -6,7 +6,7 @@
 - [Viewer #670](https://github.com/barocss/barocss/issues/670): external Motion poses; actual GPU transform dependency remains.
 - [Loader #666/#671](https://github.com/barocss/barocss/issues/671): native Curve displays and cancellation; sequential adoption pending after integrated #663.
 
-[Integration-role #674](https://github.com/barocss/barocss/issues/674) is a review-only operating proposal. [Transition plan](3D-Library-Integration-Proposal). Current GPU sole integration rights remain. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
+[Integration-role #674](https://github.com/barocss/barocss/issues/674) is approved. The dedicated Work is read-only ready until explicit writer release/activation. [Transition plan](3D-Library-Integration-Proposal). Current GPU sole integration rights remain. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
 
 ---
 
