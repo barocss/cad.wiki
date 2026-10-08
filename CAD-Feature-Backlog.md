@@ -741,7 +741,7 @@ Related bounded foundations/current tasks: #521, #522, #525. These do not imply 
 
 [Epic#531](https://github.com/barocss/barocss/issues/531) · Owner:GPU UI; CAD native geometry · Product priority:P1
 
-- [ ] **SK-01** XY workplane sketch document and native curve identity — [#547](https://github.com/barocss/barocss/issues/547) — Current partial coverage: Native Sketch0 intent/evaluate/update/serde integrated583; actual one-Line UI783 integrated.805 polyline/rectangle consumer is active; general sketch/dimension/constraint scope remains open. [#583](https://github.com/barocss/barocss/issues/583), [#783](https://github.com/barocss/barocss/issues/783), [#805](https://github.com/barocss/barocss/issues/805)
+- [ ] **SK-01** XY workplane sketch document and native curve identity — [#547](https://github.com/barocss/barocss/issues/547) — Current partial coverage: Native Sketch0 intent/evaluate/update/serde integrated583; one-Line UI783 and actual polyline/rectangle UI805 are integrated.805 merged `db74ab1750a77b2bad294b4a3097f42835798807`, final browser repair `1f0f9b7355f77f74044ac2efde1cf651f1a5c03c`: real pointer/numeric/UndoRedo/434-byte Save/cold chooser-Open flow passed. Host admits two profiles; general sketch/dimension/constraint scope remains open. [#583](https://github.com/barocss/barocss/issues/583), [#783](https://github.com/barocss/barocss/issues/783), [#805](https://github.com/barocss/barocss/issues/805)
 - [ ] **SK-02** Line, polyline and rectangle profile tools — [#547](https://github.com/barocss/barocss/issues/547)
 - [ ] **SK-03** Circle and arc profile tools — [#548](https://github.com/barocss/barocss/issues/548)
 - [ ] **SK-04** Bezier/NURBS sketch curve tool
@@ -802,7 +802,7 @@ Related bounded foundations/current tasks: #524, #526. These do not imply full c
 [Epic#535](https://github.com/barocss/barocss/issues/535) · Owner:CAD · Product priority:P3
 
 - [ ] **BREP-01** General native edge/face/loop/shell/body representation
-- [ ] **BREP-02** Curve-curve and curve-surface intersections — Current partial coverage: Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. [#727](https://github.com/barocss/barocss/issues/727), [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793)
+- [ ] **BREP-02** Curve-curve and curve-surface intersections — Additional actual subset: [#644](https://github.com/barocss/barocss/issues/644#issuecomment-6040941282) integrates coplanar degree1/2 Curve versus a native finite Line with bounded overlap/original parameter bindings. General Curve-Curve and curved Surface intersections remain open. — Current partial coverage: Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. [#727](https://github.com/barocss/barocss/issues/727), [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793)
 - [ ] **BREP-03** Surface-surface intersection and trim curves
 - [ ] **BREP-04** Trimmed-face/pcurve ownership and orientation
 - [ ] **BREP-05** Solid union/subtraction/intersection
