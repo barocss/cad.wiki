@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 native651 integrated; ready native Surface inspection654 dispatched
+
+Original[651](https://github.com/barocss/barocss/issues/651#issuecomment-6050326216) prototype-integrated task `ea30e3e40b0e30527e9e5d7441d198a48936c91a` / merge `26485dae2b2c611af81e149f143ab8343d0efad9` from visible652. Four original child paths/immutable native parents/inherited work retained; six task-merge affected CAD build/original source-native-file/actual host exits0. Two genuine material intervals/one excluded OPEN hole union/dual native UV/source/owned validator consumed. No parentUI campaign or solid/generalBoolean claim.
+
+[654](https://github.com/barocss/barocss/issues/654) planned/ready/assigned/dispatched once to existingGPU: own-native621 actual Surface parameter iso-Curve session inspection in the coherent Part scene, current refined/edited original coefficients, original native U/V semantics and actual placement, distinct from true CAD boundaries/coefficient net. One overlay/<=64points, zero native schema/geometry history, actual edit/refinement refresh and original file/drafts retained. One affected build/short real source-browser-native-file checkpoint; no654 implementation/run yet. This ready native scope is independent of active653, whose real affine hole-face material triangulation/area/incidence/uncertainty refusal code is still being checked.
+
+Five useful follow-ups:654 native parameter-curve inspection;653 native material-hole mesh and one safe adoption; coherent material-face display/feature constraints; general own trim/sewing/Boolean535; commercial assemblies/drawings/robust exchange503/537. Visible652 already notified once; current owner tab/user states/hosts/paused629/render/kiosk/Release preserved. Broader validation and OS delivery remain deferred. Earlier651 queued/pending entries are historical and superseded only by actual integrated evidence.
+
 ## 2026-10-08 visible coherent Surface refinement652 complete; queued native651 resumes
 
 [652](https://github.com/barocss/barocss/issues/652#issuecomment-6050260148) prototype-integrated task `2fd64b245cce8c93c25fbfd1c9236b837420fbd2` / merge `81928fe5fa4216dfe96db186d909e6d09206ea30`. Six private paths/parents/inherited work/task-merge builds and actual source-browser-native-file flows0 checked once. Native620 U/V refinement3×3→4×3→4×4, existing619/647 refined-pole trusted drag/history/actual accepted Save Blob/Open/-0/otherparts/native-display refusal passed. [Usable same editor](http://127.0.0.1:52022/workspace.html), final screenshot inspected; full first collector/order failures preserved/corrected without product changes. No broader/OS-delivery certification claim.

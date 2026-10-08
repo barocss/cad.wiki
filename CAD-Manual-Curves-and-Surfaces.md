@@ -1,5 +1,11 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 original651 material intersections adopted — prototype integrated
+
+[651 integrated completion](https://github.com/barocss/barocss/issues/651#issuecomment-6050326216): immutable native `15ffe1ec76209c05c8b805c2f7fabaa67e427206` / native650 parent retained; reconciled task `ea30e3e40b0e30527e9e5d7441d198a48936c91a`, merge `26485dae2b2c611af81e149f143ab8343d0efad9` from accepted652 `81928fe5fa4216dfe96db186d909e6d09206ea30`. Expected parents/four native-example paths/current head/inherited render hash and kiosk checked once. All six task/merge affected CAD build/original651 native-source-file demo/short real `cad.js` source-host commands exited0. Receipts `/Users/user/.barocss-ai/v3/private-651-result.json`, `prototype-651-pre/post`; no unexpected integration failure.
+
+Status **prototype-integrated**, local/private, not fully validated. The existing651 usage/limits below now apply to the integrated source. Actual host consumed two original650 face parents, two genuine material segments/one excluded OPEN hole union, dual native UV/Line/source adoption/owned rebuild validator; no bridging hole interiors/fake parents/>16objectModel. Working65252022/64752018/old user states/hosts/paused629/render+kiosk/Release preserved; no parentUI campaign. Native incidence/material computation is not certified topology/solid/general Boolean. Broader units/readers/packed/archive/fullguards/gallery/workspace/precision-performance/Review deferred. Earlier651 integration-pending entries are historical and superseded by this exact checkpoint; independently active653 remains incomplete.
+
 ## 2026-10-08 own hole-aware dual Plane face material intersection651 — native implemented
 
 [651 completion](https://github.com/barocss/barocss/issues/651#issuecomment-6050155529): exact clean native `15ffe1ec76209c05c8b805c2f7fabaa67e427206` from immutable650 `416cdece944f4f87e909003ec3d6b20c690f085f`; four owned native/example paths, parent ancestry, four receipt hashes and final affected CAD build/source-native-file exits0 checked once. SoleGPU handoff queued ONCE after current visible652 safe boundary. **Native-implemented**, no651 integrated task/merge/current-host claim yet. Full receipts: `/Users/user/.barocss-ai/v3/evidence-651-cad`.

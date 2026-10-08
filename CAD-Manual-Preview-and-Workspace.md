@@ -1,5 +1,9 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-08 parameter Curve inspection654 — planned in coherent scene
+
+[654](https://github.com/barocss/barocss/issues/654), dispatched once to existingGPU at integrated651, plans one native621 parameter iso-Curve on the selected current accepted/refined Surface. FixedU varies originalV, fixedV varies originalU; inspector uses the actual inclusive native parameter domain. Show/Update/Hide is session inspection, zero native geometry history/schema; actual geometry/pole/refinement history rebuilds the Curve display, and different selection/Open clears foreign overlay. The path is a native rational parameter Curve, not a CAD boundary/trim, permanent new body or coefficient-net line. Original Surface intent/source/drafts/IDs/placements/otherparts and current native scene file remain authority. No654 build/browser/display/SaveOpen proof exists yet; exact budgets/failure policy/one actual source-browser-file checkpoint are frozen in the assigned Issue. Working65252022 and all earlier states remain. Native653 hole-face mesh independently active; no unavailable mesh dependency or broader validation campaign.
+
 ## 2026-10-08 coherent Part-scene native Surface refinement652 — prototype integrated
 
 [652 completion](https://github.com/barocss/barocss/issues/652#issuecomment-6050260148): task `2fd64b245cce8c93c25fbfd1c9236b837420fbd2`, local merge `81928fe5fa4216dfe96db186d909e6d09206ea30`, accepted650 base `87da46a464e56ee6d1dbf8d0194ee448973d8fd3`. Expected parents/six private example paths/current head/inherited render+kiosk and actual task/merge affected UI builds0/source-browser-native-file flows0 checked once. [Usable coherent editor](http://127.0.0.1:52022/workspace.html); final saved screenshot inspected once. Status **prototype-integrated**, local/private, not fully validated. Full receipts: `/Users/user/.barocss-ai/v3/evidence-652-gpu/integration-result.json`, `flow-final`, `flow-merged`.
