@@ -25,7 +25,7 @@ Latest direct owner decision: Planner monitors Issue state/reports, adds useful 
 | CAD | #680 Surface region; #686 wide Curve refinement | Both can use current b90b5aa0 baseline; no required680->686 sequence |
 | Loader | #682 Curve-hit associations; #685 mixed displayGLB export | Both use existing native/SDK/GLB capabilities; no required682->685 sequence. Pixi3D remains unsupported proposal until actualdependencies/Issue are handled |
 | Motion | #681 cubic timing; #687 absolute-time range timeline | Current677/668 APIs exist; range does not require timing |
-| Canvas2D | #702 host commands; #705 document bundle; #706 nonzero fill | #664/#669/#678/#684/#691 are locally integrated; #703/#704/#707–#710 have explicit dependencies. [Current Canvas2D specification and Issue map](Canvas2D-Product-Specification) |
+| Canvas2D | #705 document bundle; #706 nonzero fill; #703 host controls after #702 | #702 host commands are native complete and await serial integration; #664/#669/#678/#684/#691 are locally integrated. [Current Canvas2D specification and Issue map](Canvas2D-Product-Specification) |
 | Viewer | #683 native Surface point measurement; #670 Motion consumer; #688 nativeCurve display/pick | #683 independently ready;670/688 need actualGPU capabilities, not fakeBackend |
 | Integration | Finished immutable native children under674 | Sole serial/sharedrootlock writer, chooses ready adoption order and communicates real semantic dependencies; never duplicates an original delta |
 
