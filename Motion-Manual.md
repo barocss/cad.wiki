@@ -1,5 +1,9 @@
 # Motion Manual
 
+## Accepted Motion662 clip codec checkpoint
+
+Reconciled candidateea3a1c60 was applied once (originalc374not duplicated), task578d9d5d1105dbf4215062211d94b0ba7d37ecb3 integratedfbbebda81f7632440aa9af1920876d8080ad8241. Four actual task/merge build and real1111byteproducer→separatecompiledcoldreader exits0; shortcurrentfilebrowserOpen known2spose/wrongcontext retention/onecanvas/console0. Original fullSave/download/target/PlayPause proof preserved, notreplayed asabroadcampaign. Frame/units/IDs/−0/qsign retained. Native668 timeline parent nowready;668ownintegration stillpending. This supersedes pending662status below; no npm/professionalclaim.
+
 ## Ready native marker timeline668 (integration pending)
 
 Original30e8df5ce3d1f327613833f71a138b76cd0d1e44 oncodec662c3742ece implements the own additive timelinewrapper. Compiledreal.baromotion probe/build andactualisolated52139 browser passed exactorderedmidpoint/end/repeatseams/two-seamadvance/atomicloop-eventoverflow/getter/zero-marker/zero-duration rules; neutralposes/kernel/nativeCAD unchanged. [Nativecompletion](https://github.com/barocss/barocss/issues/668#issuecomment-6052059833). GPUadoption after662, not yetregistry/professionalproof.

@@ -1,5 +1,9 @@
 # 3D Library Progress
 
+## Accepted Motion662 clip codec checkpoint
+
+Reconciled candidateea3a1c60 was applied once (originalc374not duplicated), task578d9d5d1105dbf4215062211d94b0ba7d37ecb3 integratedfbbebda81f7632440aa9af1920876d8080ad8241. Four actual task/merge build and real1111byteproducer→separatecompiledcoldreader exits0; shortcurrentfilebrowserOpen known2spose/wrongcontext retention/onecanvas/console0. Original fullSave/download/target/PlayPause proof preserved, notreplayed asabroadcampaign. Frame/units/IDs/−0/qsign retained. Native668 timeline parent nowready;668ownintegration stillpending. This supersedes pending662status below; no npm/professionalclaim.
+
 ## Verified execution snapshot — 2026-10-08
 
 Overall goal: [own library family660](https://github.com/barocss/barocss/issues/660). Public configuration, native implementation, local integration, visible reference app and registry publication are different stages. Goal remains active; commercial CAD quality and broader validation are not complete.

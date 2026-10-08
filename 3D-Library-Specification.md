@@ -1,5 +1,9 @@
 # 3D Library Specification
 
+## Accepted Motion662 clip codec checkpoint
+
+Reconciled candidateea3a1c60 was applied once (originalc374not duplicated), task578d9d5d1105dbf4215062211d94b0ba7d37ecb3 integratedfbbebda81f7632440aa9af1920876d8080ad8241. Four actual task/merge build and real1111byteproducer→separatecompiledcoldreader exits0; shortcurrentfilebrowserOpen known2spose/wrongcontext retention/onecanvas/console0. Original fullSave/download/target/PlayPause proof preserved, notreplayed asabroadcampaign. Frame/units/IDs/−0/qsign retained. Native668 timeline parent nowready;668ownintegration stillpending. This supersedes pending662status below; no npm/professionalclaim.
+
 ## Actual Canvas2D664 integration
 
 Task006e58961f5d752410490e7bcb8e9237bb780ad2 integrated0f59fb8d54de730035b778f57910cfad0979a1be afterViewer665. Four affected task/merge build/compiledJSON probe exits0; current isolated browser drag35/45→65/65,125%zoom, actualSaveBlob bytehash845b51631b7dbefd9c4f89bc8116879af78f950b657c251d843eb84889f0f7f0 and supportedIABOpen/restoredselection/onecanvas/console0. Original DPR2/pixel/hit/clip/invalid/contextloss/dispose proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/664#issuecomment-6052199596). Usable http://127.0.0.1:52170/examples/canvas2d-scene/ . No OSdownload/Pixi/hardware/Figma/npm/professional parity claim. Scenev1Curve strokes remain active669. This supersedes pending664status below.
