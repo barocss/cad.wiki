@@ -10,7 +10,7 @@ The package is configured for public access with compiled ESM JavaScript and Typ
 
 ### Requirement and Issue map
 
-Eight core feature Issues were audited: seven closed and locally integrated, and one open with a completed native implementation. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
+Eight core feature Issues were audited: eight closed with recorded local Integration receipts. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
 
 | Requirement | Public capability | Issue | Latest recorded stage | Exact local Integration SHA / receipt |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Eight core feature Issues were audited: seven closed and locally integrated, and
 | MOT-05 | Marker sidecar codec | [#677](https://github.com/barocss/barocss/issues/677) | Prototype integrated | `553b64ec0a80a04047b8e21bfb6ba5e196f67bef` · [receipt](https://github.com/barocss/barocss/issues/677#issuecomment-6053857616) |
 | MOT-06 | Cubic timing | [#681](https://github.com/barocss/barocss/issues/681) | Prototype integrated | `7e88a419853778eac68e5958672fdd1f32128f2b` · [receipt](https://github.com/barocss/barocss/issues/681#issuecomment-6054608554) |
 | MOT-07 | Selected-range timeline | [#687](https://github.com/barocss/barocss/issues/687) | Prototype integrated | `2ef54895b44e4c3ae297ec10de01b67a9a7391ee` · [receipt](https://github.com/barocss/barocss/issues/687#issuecomment-6054783339) |
-| MOT-08 | Caller-driven transition player | [#692](https://github.com/barocss/barocss/issues/692) | Native prototype; Integration and Viewer adoption not reported | Native `0b3358819cb09ff469d4a3a5d6f9609096e4e116`, immutable parent `3a0e1dfcd5910648d343155291d088bf3ab46291` · [receipt](https://github.com/barocss/barocss/issues/692#issuecomment-6055509939) |
+| MOT-08 | Caller-driven transition player | [#692](https://github.com/barocss/barocss/issues/692) | Prototype integrated; Viewer adoption not reported | `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65` · [Integration receipt](https://github.com/barocss/barocss/issues/692#issuecomment-6055596260) |
 
 ## MOT-01: clip, sampler and player
 
@@ -114,12 +114,12 @@ Weight is finite within `[0, 1]`. Endpoints equal the exact source/destination s
 
 `sampleMotionClipWithTiming(clip, inputTimeSeconds, timing)` distinguishes the input clock/progress from the sampled clock/progress and returns owned poses. Endpoints remain exact; zero duration stays zero. It does not warp player marker events, change files, provide per-track curves or admit overshoot. Refusal uses `INVALID_INPUT` or `UNSAFE_RESULT` under the timing contract.
 
-## MOT-08: native transition prototype
+## MOT-08: transition prototype
 
-Available on native commit `0b3358819cb09ff469d4a3a5d6f9609096e4e116`; do not assume it exists on an unrelated Integration or consumer checkout. [Frozen public contract](https://github.com/barocss/barocss/issues/692#issuecomment-6054942239).
+Native commit `0b3358819cb09ff469d4a3a5d6f9609096e4e116` on immutable parent `3a0e1dfcd5910648d343155291d088bf3ab46291` was adopted at Integration merge `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65`. Do not assume consumer adoption from that receipt. [Frozen public contract](https://github.com/barocss/barocss/issues/692#issuecomment-6054942239).
 
 ```js
-// Requires a checkout with the #692 native API or its later adoption.
+// Requires a checkout with the #692 API.
 const transition = createMotionTransitionPlayer(clipA, { mode: 'clamp' });
 transition.transitionTo(clipB, {
   destinationTimeSeconds: 0,
@@ -144,7 +144,7 @@ These are reported Issue receipts. This documentation task did not rerun product
 - #662: affected builds and an actual 1111-byte producer/cold compiled file flow passed. Current Open/wrong-context retention was observed. Earlier full download proof was preserved.
 - #668: affected builds/file probes and a short current browser marker/end flow passed. Native seam/overflow/getter evidence was preserved.
 - #673, #677, #681 and #687: current affected build and compiled real-file flows passed at the recorded Integration SHAs. Their browser evidence is native evidence; current Integration browser flows were not rerun. Earlier build/UI assumption failures and corrections remain in their receipts.
-- #692: native build and compiled two-real-file transition probe passed. A short headed browser showed midpoint clocks/weight `[2, 1, 0.5]`, adoption at 2 seconds, and incompatible-context refusal retaining the frame. Integration handoff is recorded in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6055516046); adoption is not yet reported here.
+- #692: native build and compiled two-real-file transition probe passed. A short headed browser showed midpoint clocks/weight `[2, 1, 0.5]`, adoption at 2 seconds, and incompatible-context refusal retaining the frame. Integration build and the same compiled real-file flow passed at `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65` ([receipt](https://github.com/barocss/barocss/issues/692#issuecomment-6055596260)); ten expected refusals retained state. That integrated flow did not repeat the native browser run. Viewer adoption is not reported.
 
 Viewer consumer [#670](https://github.com/barocss/barocss/issues/670#issuecomment-6055053446) is separately integrated at `504630a645128338a360634aa94eed2516cee1f2` with GPU backend `37c37a1c3df3ea813d491522f254d2c15f38316f`. Its affected build and actual headed 0/2/4-second pose flow passed. Invalid quaternion input retained state/pixels. Native measurements remained based on authored geometry while display poses changed. This establishes that bounded Viewer flow, not adoption of every Motion API or assembly/physics measurement.
 
@@ -152,4 +152,4 @@ Viewer consumer [#670](https://github.com/barocss/barocss/issues/670#issuecommen
 
 Current prototypes do not establish skinning, morph animation, IK, multilayer graphs, physical simulation, automatic glTF animation import, native CAD regeneration or certified assembly motion. These are roadmap capabilities under [#660](https://github.com/barocss/barocss/issues/660). A concrete implementation or validation task needs an Issue with owner, API limits, actual dependencies and an observable flow before code. Reuse a matching Issue before creating another.
 
-#692 Integration and future consumer adoption are tracked separately from its native completion. Professional numerical, resource, hardware and performance validation remains deferred. Affected build plus a short actual consumer flow is the prototype checkpoint; broad unit/readers/packed/archive/parity/check/workspace/Review campaigns are not implied. No npm, product push, deployment or release authorization follows from this manual.
+#692 is locally integrated; future consumer adoption is tracked separately from that checkpoint. Professional numerical, resource, hardware and performance validation remains deferred. Affected build plus a short actual consumer flow is the prototype checkpoint; broad unit/readers/packed/archive/parity/check/workspace/Review campaigns are not implied. No npm, product push, deployment or release authorization follows from this manual.
