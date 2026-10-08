@@ -1,8 +1,18 @@
+## Latest confirmed owner decision — Motion retirement and own Physics
+
+The human approved moving Viewer's required display-pose contract into Viewer [#749](https://github.com/barocss/barocss/issues/749), then retiring the independent Motion package [#750](https://github.com/barocss/barocss/issues/750), and implementing an independent own Physics prototype [#751](https://github.com/barocss/barocss/issues/751). This supersedes the earlier Physics-deferred/Motion-core product direction. Motion remains present until #749's actual integrated verification permits the separately tracked retirement; historical Motion manuals/receipts remain preserved.
+
+The existing owner Work currently implements `packages/barocss-physics` and `examples/physics-scene`. First profile: caller-driven fixed-step translational 3D sphere dynamics with gravity and supported sphere/static-box contacts, SI metres/kg/seconds. Host rendering and collision proxies are separate from native CAD geometry; conversions to CAD/Viewer mm are explicit. Rotation, friction, joints, CCD, general CAD collision and numerical/commercial quality are not claimed by this first Issue. Planned, native, integrated, consumer and published stages remain distinct.
+
+Spatial/Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate language/compiler assessment; existing GPU shader execution is retained. No Shader Work was created by that assessment.
+
+---
+
 # Spatial, Interaction and Physics requirements
 
 Planning revision: 2026-10-08. Owner: Planner. [Task #720](https://github.com/barocss/barocss/issues/720), [family goal #660](https://github.com/barocss/barocss/issues/660). This page records current consumer evidence and proposed extraction criteria. It does not establish a new package, completed runtime or fixed module order.
 
-## Current decision
+## Earlier planning decision — retained history
 
 Continue the six existing library modules. Spatial, Interaction and Physics remain expansion candidates. The inspected consumer Issues do not yet establish a complete independent contract for these modules. No current inspected prototype requires a Physics engine. That is a bounded planning finding, not a claim that future products will never require simulation.
 
@@ -35,7 +45,7 @@ Canvas logical pixels/X-right/Y-down and Viewer CSS pixels plus authored 3D coor
 
 Before extraction, define start/update/commit/cancel, capture loss, disposal, re-entry, invalid candidate retention and keyboard routing using real consumers. A useful acceptance flow would exercise the same session contract in both Canvas and Viewer while each host admits its own edits. Canvas history #702 and selection #703 remain module-owned; this page does not move or gate them.
 
-## Proposed Physics boundary
+## Earlier Physics candidate boundary — now implemented through #751's separate contract
 
 Physics means collision/contact handling and motion from force/dynamics under explicit assumptions. It is separate from authored CAD constraints and Motion's deterministic clips. Existing display transitions and source composition are not evidence for a simulation dependency.
 

@@ -2,6 +2,10 @@
 
 Revision: 2026-10-08. [Documentation task #730](https://github.com/barocss/barocss/issues/730) · [current contracts](3D-Library-Specification) · [module contracts](3D-Library-Module-Contracts).
 
+## Product transition to track
+
+Motion is scheduled for retirement after Viewer owns its independent pose input under #749 and the actual integrated migration passes; #750 then removes the independent package/examples. The Motion recipe below is historical working API during that transition, not a new product recommendation. The own Physics library #751 is in implementation with its separate SI/fixed-step/contact contract; no compiled or browser completion is inferred from its Issue. Use the actual new library receipt before claiming availability. Other library routes remain governed by their own current profiles.
+
 ## Before starting
 
 These are local public-configured prototypes. Normal consumer entries provide compiled ESM JavaScript and TypeScript declarations. Registry publication is not reported; this guide does not assert that an npm install retrieves these checkpoints. Use the configured local workspace and the exact module receipt/checkout you intend to consume. Source-first development hosts and normal compiled package entries are separate routes.

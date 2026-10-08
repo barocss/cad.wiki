@@ -1,3 +1,9 @@
+## Product retirement decision — 2026-10-08
+
+The owner confirmed Viewer pose ownership [#749](https://github.com/barocss/barocss/issues/749), followed by independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and a separate own Physics package [#751](https://github.com/barocss/barocss/issues/751). Removal is gated by actual #749 Integration/consumer evidence. The API ledger below preserves historical working Motion capabilities and is not a continued product feature roadmap. Physics does not reuse clip playback as a dynamics engine. Existing source/evidence remains until the retirement receipt; no deletion or Physics completion is claimed by this manual update.
+
+---
+
 # Motion Manual
 
 Current specification: 2026-10-08, reconciliation [#701](https://github.com/barocss/barocss/issues/701). Historical reports are preserved in [Motion Planning History](Motion-Planning-History-2026-10-08).

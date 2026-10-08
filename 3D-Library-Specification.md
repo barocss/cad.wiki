@@ -1,3 +1,13 @@
+## Latest confirmed owner decision — Motion retirement and own Physics
+
+The human approved moving Viewer's required display-pose contract into Viewer [#749](https://github.com/barocss/barocss/issues/749), then retiring the independent Motion package [#750](https://github.com/barocss/barocss/issues/750), and implementing an independent own Physics prototype [#751](https://github.com/barocss/barocss/issues/751). This supersedes the earlier Physics-deferred/Motion-core product direction. Motion remains present until #749's actual integrated verification permits the separately tracked retirement; historical Motion manuals/receipts remain preserved.
+
+The existing owner Work currently implements `packages/barocss-physics` and `examples/physics-scene`. First profile: caller-driven fixed-step translational 3D sphere dynamics with gravity and supported sphere/static-box contacts, SI metres/kg/seconds. Host rendering and collision proxies are separate from native CAD geometry; conversions to CAD/Viewer mm are explicit. Rotation, friction, joints, CCD, general CAD collision and numerical/commercial quality are not claimed by this first Issue. Planned, native, integrated, consumer and published stages remain distinct.
+
+Spatial/Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate language/compiler assessment; existing GPU shader execution is retained. No Shader Work was created by that assessment.
+
+---
+
 # Own 3D library product specification
 
 Specification revision: **1 — 2026-10-08**. Author: Execute GPU, directly assigned by the owner under [#699](https://github.com/barocss/barocss/issues/699). Product source snapshot: local integration `19ccd0748e48f461fa6414c28c0c6dbc8b135111`; Wiki base `addb4ec48e5b9ebb27dd2b0caf861238fbc08783`. Module-owned ledgers include independently recorded newer receipts. This revision defines current contracts and required product behavior. It does not publish packages or certify commercial CAD quality.
