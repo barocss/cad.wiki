@@ -2,7 +2,7 @@
 
 ## Current v0 contract — 2026-10-08
 
-The [Viewer v0 contract and issue map](Viewer-v0-Contract) is authoritative for current API, frames, limits, evidence stages and next work. #665, #670, #683, #689, #695 and #700 are closed with local Integration receipts. #719 has a clean native example and real browser proof; Integration is pending. #688 awaits integrated GPU #679. [Spec #697](https://github.com/barocss/barocss/issues/697) is closed. The older planning text below is history; its pending #665 and future Motion/measurement statements are superseded.
+The [Viewer v0 contract and issue map](Viewer-v0-Contract) is authoritative for current API, frames, limits, evidence stages and next work. #665, #670, #683, #689, #695, #700 and #719 are closed with local Integration receipts. GPU #679 is also locally integrated, so #688 is ready for Viewer implementation. [Spec #697](https://github.com/barocss/barocss/issues/697) is closed. The older planning text below is history; its pending #665 and future Motion/measurement statements are superseded.
 
 ---
 

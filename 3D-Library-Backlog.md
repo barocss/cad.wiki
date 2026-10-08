@@ -25,10 +25,10 @@ These cards specify product scenarios and acceptance, not six simultaneous assig
 
 | Module | Actual candidate / spec Issue | Dependency and limitation |
 |---|---|---|
-| GPU | #679 native mixed primitives; #717 mesh lighting | #679 native build and real WebGL receipt exist; local Integration and Viewer adoption remain pending |
+| GPU | #679 native mixed primitives; #717 mesh lighting | #679 has native build, real WebGL and local Integration receipts; Viewer #688 adoption remains pending |
 | CAD | #694 Surface axis reversal; #696 wide sampling; #712–#715 document contracts | Native completion/integration stages require their own receipts; native64 is not sample0/display16 support |
 | Loader | #690 Pixi target, #693 neutral model-set and #722 own-GPU display projection locally integrated; #680/#694 combined Three consumer has native/example proof | Existing #682/#685/#722 are closed; the #680/#694 Loader example still needs Integration and separate GPU consumer adoption; Viewer native-measurement remains separate |
-| Viewer | #688 native Curve display/picking; #719 Motion transition consumer | #697/#700 typed distance is locally integrated with #683/#689/#695 compatibility; #719 author browser flow passed but Integration is pending; #688 still needs integrated GPU #679 |
+| Viewer | #688 native Curve display/picking; #719 Motion transition consumer | #697/#700 typed distance and #719 transition example are locally integrated; #688 is ready against integrated GPU #679 |
 | Motion | #718 own bounded glTF TRS data adapter; #721 GLB animation container; #719 Viewer transition consumer; #701 Motion API/status reconciliation | Current clip/timeline/blend/timing/range/transition APIs have their own receipts; actual consumer adoption remains separate |
 | Canvas2D | #702–#710 host/history/selection/text, bundles, winding, import/export/Boolean/scale | Existing #684 images/#691 glyphs are distinct source/asset profiles; use Canvas2D-Product-Specification |
 

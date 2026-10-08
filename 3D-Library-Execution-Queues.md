@@ -1,6 +1,6 @@
 ## Current Motion evidence — 2026-10-08
 
-[Motion Manual](Motion-Manual) and [#701](https://github.com/barocss/barocss/issues/701) reconcile the public clip/file/marker/blend/timing/range/transition contracts. Core #659/#662/#668/#673/#677/#681/#687/#692 are locally integrated with their own exact receipts; transition #692 merge is `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65`. Native glTF TRS adapter [#718](https://github.com/barocss/barocss/issues/718#issuecomment-6055760660) is implemented at `27b0871bef7a69665f4a34876cc7b0b2cade3d69` on exact #692 native parent, with affected build and real file/headed rotation/refusal proof. Native [#721](https://github.com/barocss/barocss/issues/721#issuecomment-6055929457) adds the bounded GLB animation container at `7572948f8fabfa4c171c56c1ad1dcba9882ab885` on exact #718 parent, with actual build/file/headed proof. Both adapters await their own Integration/Viewer receipts. Viewer [#719](https://github.com/barocss/barocss/issues/719) is an active separate transition consumer; code preparation is not a clean native completion receipt.
+[Motion Manual](Motion-Manual) and [#701](https://github.com/barocss/barocss/issues/701) reconcile the public clip/file/marker/blend/timing/range/transition contracts. Core #659/#662/#668/#673/#677/#681/#687/#692 are locally integrated with their own exact receipts; transition #692 merge is `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65`. Native glTF TRS adapter [#718](https://github.com/barocss/barocss/issues/718#issuecomment-6055760660) is implemented at `27b0871bef7a69665f4a34876cc7b0b2cade3d69` on exact #692 native parent, with affected build and real file/headed rotation/refusal proof. Native [#721](https://github.com/barocss/barocss/issues/721#issuecomment-6055929457) adds the bounded GLB animation container at `7572948f8fabfa4c171c56c1ad1dcba9882ab885` on exact #718 parent, with actual build/file/headed proof. Both adapters await their own Integration/Viewer receipts. Viewer [#719](https://github.com/barocss/barocss/issues/719) is a closed, locally integrated transition consumer with a separate browser receipt.
 
 Motion authors choose the next actual ready Issue. The older Motion candidate/pending paragraphs below are historical snapshots, not current status or a fixed order. Actual consumer support, full validation and npm publication remain separate. [Verbatim Motion history](Motion-Planning-History-2026-10-08).
 
@@ -8,7 +8,7 @@ Motion authors choose the next actual ready Issue. The older Motion candidate/pe
 
 ## Current Viewer selection — 2026-10-08
 
-[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695/#700 are locally integrated; #697 closed the current spec. #719 author example/browser proof passed and awaits Integration. #688 has a frozen DTO and remains open until the actual GPU #679 mixed primitive API is integrated. Viewer chooses the next ready Issue; this is not a fixed Planner order.
+[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695/#700/#719 are locally integrated; #697 closed the current spec. #688 has a frozen DTO and is ready against locally integrated GPU #679. Viewer chooses the next ready Issue; this is not a fixed Planner order.
 
 ---
 # Current Loader queue — 2026-10-08
