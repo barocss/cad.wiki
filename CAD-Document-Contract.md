@@ -63,11 +63,13 @@ A frame conversion must state its input/output basis, handedness, units and exac
 
 Unchanged authored IDs may remain stable through supported edits. Geometry/topology that is removed, split, replaced or ambiguously matched becomes stale unless a declared native operation supplies an explicit binding map. No nearest-point fallback or universal topological naming claim.
 
-## CAN-06: compatibility and migration
+## CAN-06: current-format compatibility and explicit candidates
 
-[#714](https://github.com/barocss/barocss/issues/714) owns the file/schema/profile matrix and candidate migration report. A conversion lists preserved, changed and unsupported fields/IDs/units/source. Never migrate in place or relabel a newer incompatible record as an older profile. Validate/recompile the complete candidate before replacement; retain original bytes and prior accepted state on failure.
+Latest direct CAD owner decision: this is early development. Current document schema/API/examples may evolve together. There is no obligation to implement historical canonical document readers or automatic version migrations. Geometry sourceVersion0 is a different language; it is not an older document version0.
 
-Unknown future versions/profiles and unsupported lossy feature/constraint data refuse. Current `.barocad.json` projects, editor scene1, native source0/1/2 and Motion/Canvas assets keep their own readers. A new product document is not automatically accepted by any of them.
+[#714](https://github.com/barocss/barocss/issues/714#issuecomment-6057491150) is now integrated at `8161b222e21bb0fc47f92a60d39ba47ca45d35ff`. Its public inspection/candidate/owned-validator flow supports current document1 identity and explicitly caller-declared source0 wrapping into a new direct-geometry document. The affected build and actual rational Curve/Surface file/cold-read/recompile/compiled-type flow passed with13 bounded refusals. It reports retained native/source fields and serialization spelling/order changes separately, without replacing the original file in place.
+
+Unknown versions/profiles, unsupported authored feature/cache/placement data and foreign editor formats refuse. The function name `migrateCadDocument` does not establish an automatic historical-version layer or editor-file conversion. Existing current readers keep their stated scopes until an explicit change is agreed. Supported profile evolution is stated in the corresponding Issue; no perpetual schema freeze is inferred from one prototype receipt.
 
 ## CAN-07: export capabilities and loss
 
