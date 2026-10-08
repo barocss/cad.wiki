@@ -8,11 +8,11 @@ Core standalone packages are own GPU rendering/compiler, authoritative CAD geome
 
 ## Actual current status (2026-10-08)
 
-- GPU/CAD/interop public configuration657 integrated939d50242fefa9d83d2863c214a285c19f743ea0: private:false/publicaccess/actual distJS+d.ts; three builds plus real compiled CAD→GPU/GLB/source-route flow passed at task and merge (eight exits0). Actual npm publication not performed.
-- Native BaroCADLoader658 integrated89d043fd9f16f230823ec82829541428189ab256: original source0/model preserved, actual Three parse and local HTTP URL load, four task/merge affected build/flow exits0. Surface author convention RHYup, mm scale once; valid Curves retained/unrendered.
+- GPU/CAD/interop public configuration657 integrated939d50242fefa9d83d2863c214a285c19f743ea0: private:false/public access/actual distJS+d.ts; three builds plus real compiled CAD→GPU/GLB/source-route flow passed at task and merge (eight exits0). Actual npm publication not performed.
+- Native BaroCADLoader 658 integrated89d043fd9f16f230823ec82829541428189ab256: original source0/model preserved, actual Three parse and local HTTP URL load, four task/merge affected build/flow exits0. Surface author convention right-handed Y-up, mm scale once; valid Curves retained/unrendered.
 - Goal660 root headers integrated16dd7c635025f3e3c8c6ccd154fa13987417f5fc: four reversible docs changes, historical policy/evidence preserved. This is not whole-goal completion.
-- Original Motion659 db0b803a70ecbd050d78b71723a465d87fa581e3: public dependency-free own clip/sampler/player implemented, actual NodeAPI and isolated two-object3D browser proof. SoleGPU integration pending at this publication.
-- CAD661 adaptive original Curve sampling, Motion662 clip asset codec and Loader663 native Babylon adapter are assigned executable children. Native versus integrated claims remain separate.
+- Original Motion 659 db0b803a70ecbd050d78b71723a465d87fa581e3: public dependency-free own clip/sampler/player implemented, actual Node API and isolated two-object3D browser proof. SoleGPU integration pending at this publication.
+- CAD661 adaptive original Curve sampling, Motion 662 clip asset codec and Loader663 native Babylon adapter are assigned executable children. Native versus integrated claims remain separate.
 - Advanced CAD general B-Rep/trim/intersections/Boolean/features/constraints/documents/assemblies/drawings/exchange and measured numerical/performance quality remain open503/535/537. Small prototypes do not close commercial CAD.
 
 See [live library specification](3D-Library-Specification), [Loader manual](Loader-Manual), [Motion manual](Motion-Manual), [CAD feature backlog](CAD-Feature-Backlog).
@@ -26,9 +26,9 @@ See [live library specification](3D-Library-Specification), [Loader manual](Load
 | Interaction | Reusable orbit/pan/zoom/selection/gizmo sessions | Existing GPU examples provide behavior; planned extraction659 |
 | Physics | Own collision/rigid-body/constraint simulation | Planned research659, numerical/resource contract required |
 | Canvas2D | Retained own GPU2D scene/render/hit/lifecycle | Owner explicitly assigned664, Execute Canvas2D active; no completed API proof |
-| Viewer | Reusable ownGPU/nativeLoader composition SDK | Owner explicitly assigned665, Execute Viewer active; GPU publicbackend proposal pending |
+| Viewer | Reusable own GPU/native Loader composition SDK | Owner explicitly assigned665, Execute Viewer active; GPU public backend proposal pending |
 
-The owner subsequently authorized separate Execute Canvas2D and Execute Viewer tasks under664/665. Their functional/publicAPI/ownership contracts are frozen; prototype implementation and actual run remain pending. A design editor/document model is a separate application/library layer. Text/layout, hit testing, data storage and actual resources need explicit implementation scopes.
+The owner subsequently authorized separate Execute Canvas2D and Execute Viewer tasks under664/665. Their functional/public API/ownership contracts are frozen; prototype implementation and actual run remain pending. A design editor/document model is a separate application/library layer. Text/layout, hit testing, data storage and actual resources need explicit implementation scopes.
 
 ## Delivery and honest acceptance
 
@@ -47,4 +47,3 @@ The roadmap is an inference from our actual current APIs and consumer gaps. Thes
 - [PixiJS introduction](https://pixijs.com/8.x/guides/getting-started/intro): GPU2D scene rendering.
 - [Figma renderer](https://www.figma.com/blog/figma-rendering-powered-by-webgpu/): GPU canvas/application architecture.
 - [model-viewer camera API](https://modelviewer.dev/docs/index.html): viewer composition and camera behavior.
-

@@ -24,29 +24,28 @@ player.seek(2);      // inclusive authored endpoint
 player.dispose();
 ~~~
 
-The namespace is available on the native branch now and becomes the integrated workspace product only after soleGPU adoption. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
+The namespace is available on the native branch now and becomes the integrated workspace product only after sole GPU adoption. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
 
-Targets are exact(contextId,targetId), not labels/evaluated property paths. Translation is partXYZ/mm, scale positive/dimensionless, rotation unitXYZW. No implicit CAD up axis, coordinate conversion, native CAD edit, renderer reference or hidden clock. Results own their arrays and data.
+Targets are exact(contextId,targetId), not labels/evaluated property paths. Translation is part XYZ/mm, scale positive/dimensionless, rotation unitXYZW. No implicit CAD up axis, coordinate conversion, native CAD edit, renderer reference or hidden clock. Results own their arrays and data.
 
 ## Limits and interpolation
 
-64 targets,192 tracks,256 keys/track,4096totalkeys,3600sec. Translation±10000mm, scale.001..100, quaternion norm error<=1e-9. IDs1..128ASCII starting alphanumeric, then alphanumeric/._:-. Strict increasing finite key seconds within duration, at leastonekey/track andonetrack/clip. Unknown/duplicate/malformed/getter/sparse/foreign/extra data rejects before state replacement.
+64 targets,192 tracks,256 keys/track,4096total keys,3600sec. Translation±10000mm, scale.001..100, quaternion norm error<=1e-9. IDs1..128ASCII starting alphanumeric, then alphanumeric/._:-. Strict increasing finite key seconds within duration, at leastone key/track andone track/clip. Unknown/duplicate/malformed/getter/sparse/foreign/extra data rejects before state replacement.
 
-Translation/scale STEP orLINEAR; rotation STEP orshortestSLERP. Beforefirst/afterlast hold authored value. Exactkey endpoints copy authored components/sign. InteriorSLERP negates the right quaternion when dot<0, uses normalizedlerp above1−1e−8, otherwise sine-weight interpolation and normalization. q and−q encode the same orientation; authoredendpointsign remains.
+Translation/scale STEP or LINEAR; rotation STEP or shortest-path SLERP. Beforefirst/afterlast hold authored value. Exactkey endpoints copy authored components/sign. InteriorSLERP negates the right quaternion when dot<0, uses normalized lerp above1−1e−8, otherwise sine-weight interpolation and normalization. q and−q encode the same orientation; authored endpoint sign remains.
 
-Player starts paused at0. Inclusive seek bothmodes; clamp reachesduration/pauses, playatclampend restarts0; positiveadvance repeat wrapsduration→0; zerodurationrepeat stays0. Invalidrequest preservespreviousstate, dispose idempotent thenfurthercalls throw. No timescale/blending/skinning/morph/IK/physics/CADregeneration yet.
+Player starts paused at0. Inclusive seek bothmodes; clamp reachesduration/pauses, playatclampend restarts0; positiveadvance repeat wrapsduration→0; zero durationrepeat stays0. Invalidrequest preservesprevious state, dispose idempotent thenfurthercalls throw. No timescale/blending/skinning/morph/IK/physics/CADregeneration yet.
 
 ## Clip asset codec662
 
 Additive serializeMotionClipFile andparseMotionClipFile use a strict envelope:
 {format:barocss-motion,version:0,lengthUnit:mm,coordinateSystem:part-xyz,clip:v0}
-Both are pure data/string APIs, notnetwork/file-I/O engines. Existingclipadmission remainsauthoritative; encodeafteradoption avoids callergetters/toJSON. Text/output<=1MiB, depth12/visitedvalues131072/recordfields16, existingclipbounds. DuplicateJSONmembers includingescapedequivalentnames, unknownunit/frame/version/extra/trailing/nonfinite andunsafe data reject. Native authored numbers/order/IDs/−0/quaternionendpointsign preserved.
+Both are pure data/string APIs, notnetwork/file-I/O engines. Existingclipadmission remainsauthoritative; encodeafteradoption avoids callergetters/toJSON. Text/output<=1MiB, depth 12/visited values 131072/record fields 16, existingclipbounds. DuplicateJSONmembers includingescapedequivalentnames, unknown unit/frame/version/extra/trailing/nonfinite andunsafe data reject. Native authored numbers/order/IDs/−0/quaternionendpointsign preserved.
 
-Native662 actual compiledproducer→1111byte.baromotion→separatecoldreader passed at0/2/4s. ActualisolatedChrome52129 SaveBlob download was compared equal, supportedactualFileOpen recoveredIDs/−0/midpointframe; wrongcontext/unknowntarget hostrefusals preservedtime2, Play/Pause observed, console0. This proves thatreferenceconsumer, notallhostadapters. Prior52119 preserved. Integration/currenthost remainspending.
+Native662 actual compiledproducer→1111byte.baromotion→separatecoldreader passed at0/2/4s. ActualisolatedChrome52129 SaveBlob download was compared equal, supportedactualFileOpen recoveredIDs/−0/midpointframe; wrong context/unknown target hostrefusals preservedtime2, Play/Pause observed, console0. This proves thatreference consumer, notallhost adapters. Prior52119 preserved. Integration/currenthost remainspending.
 
 ## Actual proof and roadmap
 
-659firstbuild failed beforecompilation onNode18.10belowpnpmminimum; sameaffectedflow withNode22.22passed. APIprobe passed, actual2objects midpoint/endpoints/pause/seek/clampstop/repeatwrap observed; nofinalconsoleerror. Seecommittedexamples/motion-scene/evidence/observation.md.
+659first build failed beforecompilation onNode 18.10belowpnpmminimum; same affectedflow withNode 22.22passed. APIprobe passed, actual 2 objects midpoint/endpoints/pause/seek/clampstop/repeatwrap observed; nofinalconsoleerror. Seecommittedexamples/motion-scene/evidence/observation.md.
 
-Priorities under662: integrateoriginal659 and662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professionalnumeric/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/fullguards/wholeworkspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.
-
+Priorities under662: integrateoriginal 659 and662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professional numerical/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/full guards/whole workspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.
