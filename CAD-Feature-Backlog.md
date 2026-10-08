@@ -847,9 +847,9 @@ Related bounded foundations/current tasks: #500, #502, #507, #509, #517. These d
 
 [Epic#538](https://github.com/barocss/barocss/issues/538) · Owner:CAD identity/solver; GPU host · Product priority:P4
 
-- [ ] **ASM-01** Part instances and shared versus copied geometry — [#863](https://github.com/barocss/barocss/issues/863): planned distinct native instances with shared original qualified bodies; no display-pose completion.
-- [ ] **ASM-02** Transform and coordinate-frame hierarchy — [#863](https://github.com/barocss/barocss/issues/863): planned rigid parent-child native frame composition and explicit instance-space point query.
-- [ ] **ASM-03** Assembly document save/reopen and external part references — [#863](https://github.com/barocss/barocss/issues/863): planned authored graph Save/Open subset; external parts/pinning remain open.
+- [ ] **ASM-01** Part instances and shared versus copied geometry — [#863](https://github.com/barocss/barocss/issues/863): integrated distinct native instances sharing original qualified bodies; actual renderer adoption remains separate.
+- [ ] **ASM-02** Transform and coordinate-frame hierarchy — [#863](https://github.com/barocss/barocss/issues/863): integrated rigid parent-child native frame composition and explicit instance-space point query with actual file/compiled proof.
+- [ ] **ASM-03** Assembly document save/reopen and external part references — [#863](https://github.com/barocss/barocss/issues/863): integrated authored assembly0 graph Save/Open subset; external parts/pinning remain open.
 - [ ] **ASM-04** Bounded align/coincident/concentric mates
 - [ ] **ASM-05** Mate degrees-of-freedom and contradiction diagnostics
 - [ ] **ASM-06** Multi-part selection/edit and dependency refresh
