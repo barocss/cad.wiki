@@ -36,6 +36,8 @@ PHYS-02 is locally integrated at `019ccae382b010c5321f4a54be1f5139cf3ffc71` ([re
 
 The [merged-base preflight](https://github.com/barocss/barocss/issues/775#issuecomment-6060906237) used a separate scratch clone of local Integration `develop` commit `88314b5a833864f3afccef74de3a9f06f27ad275`. The PHYS-12 native changes applied cleanly; the complete gate and a headed WebGL Viewer revision-refusal/re-admission flow passed. Native evidence follow-up `318c9f3ae0a95fe5d99808605fbf3fd1d9a09cbe` stores the exact JSON and browser capture. This preflight does not replace the Integration owner's final merged-head checks or change the release-candidate flag.
 
+The [bounded checkpoint update](https://github.com/barocss/barocss/issues/775#issuecomment-6060991745) separates the default prototype run from the explicit `--full` run. The default builds CAD and Physics, then checks one compiled native Surface flow; it does not pack packages or set a candidate flag. A committed default run at `7809af352258b6f60e8769c0d09f4e00290bc106` passed and is saved in evidence commit `0b77496bcbe3346688f317c0f74da26e6d7cae6d`. The gate's probe criteria and package consumer live in separate files. Current Integration adoption needs its affected build and short actual Viewer flow. Full candidate acceptance remains a separate scheduled validation phase under #775.
+
 ## API and data ownership
 
 `createPhysicsWorld(config)` returns `getState()`, `step(fixedStepSeconds)` and `dispose()`. Config has `fixedStepSeconds`, `gravityMps2:[x,y,z]` and `bodies`.
