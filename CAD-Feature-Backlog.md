@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 native651 material intersections complete → actual hole-face mesh653
+
+[651](https://github.com/barocss/barocss/issues/651#issuecomment-6050155529) native-implemented clean `15ffe1ec76209c05c8b805c2f7fabaa67e427206` from immutable650. Four owned paths/ancestry/four receipts/final build and actual source/native-file exits0 accepted once: seven material semantic cases,11genuine Lines/one verified isolated point/disjoint,33D1 bindings,14original+11XYZsource0 files and10expected refusals. No unexpected first failure. SoleGPU handoff queued ONCE after current652 actual visible checkpoint; no651 integrated claim or parent replay.
+
+[653](https://github.com/barocss/barocss/issues/653) planned/ready/assigned/dispatched ONCE to existingCAD from651: genuine650 arbitrary affine Plane/convex outer/1–2native Line-hole material triangulation and original owned boundaries, actual SurfaceD1 positions/UV/oriented normals/incidence/coverage with guarded material proofs. Original<=15vertices/15Lines+PlaneModel16, trianglesV+2H−2<=17; no fake parent, external earcut, integer conversion, snapping or triangulation diagonals relabelled CAD edges. Native-valid uncertain display data may refuse honestly. Distinct from575 integerXY one-hole and636 circular plate families. Frozen contract: `/Users/user/.barocss-ai/v3/planner-state/cad-backlog/own-convex-planar-face-holes-preview-next.md`; one final affected build/actual source-file flow. No653 implementation/run yet.
+
+GPU652 coherent Surface refinement remains active; safe native651 handoff is queued, without interrupting the visible task. Five useful follow-ups:652 visible native refinement;651 sole native adoption;653 real material-face mesh and coherent display consumer; general own trim/sewing/Boolean535; commercial feature/constraint graphs/assemblies/drawings/exchange503/537. Own-engine/prototype-first/full evidence/immutable parents/first failures/user scenes/paused629/render/kiosk/Release remain. Broader validation deferred; no false fully-validated/commercial/solid completion.
+
 ## 2026-10-08 native650 integrated; coherent Surface refinement652 dispatched
 
 [650](https://github.com/barocss/barocss/issues/650#issuecomment-6049270121) prototype-integrated task `417074845239980dd3b2ac6efa4314288f709d08` / merge `87da46a464e56ee6d1dbf8d0194ee448973d8fd3`. Original native650/649 parents, four owned paths and inherited work retained. All six task/merge affected CAD build/original native-file example/real source-host commands exited0. Actual hole-interior/material classification remains genuine native UV; no new editor/solid/Boolean claim.

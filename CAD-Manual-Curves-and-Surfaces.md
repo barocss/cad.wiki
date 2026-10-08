@@ -1,5 +1,32 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 own hole-aware dual Plane face material intersection651 — native implemented
+
+[651 completion](https://github.com/barocss/barocss/issues/651#issuecomment-6050155529): exact clean native `15ffe1ec76209c05c8b805c2f7fabaa67e427206` from immutable650 `416cdece944f4f87e909003ec3d6b20c690f085f`; four owned native/example paths, parent ancestry, four receipt hashes and final affected CAD build/source-native-file exits0 checked once. SoleGPU handoff queued ONCE after current visible652 safe boundary. **Native-implemented**, no651 integrated task/merge/current-host claim yet. Full receipts: `/Users/user/.barocss-ai/v3/evidence-651-cad`.
+
+### Use / actual material semantics
+
+```ts
+const result = intersectConvexPlanarFacesWithHoles(faceA, faceB, {
+  evaluationId, resultIdPrefix,
+});
+validateConvexPlanarFaceWithHolesIntersection(result);
+```
+
+Both inputs are original validated650 affine Plane faces with convex outer Line boundary and1–2 strictly separated convex native Line holes. Compute the actual nonparallel common support, both original charts and outer constraints; remove ONLY proven OPEN hole interiors. Strictly overlapping excluded intervals union, exactly touching exclusions retain a verified native material singleton. Inner-corner tangency or support coincident with a true inner edge retains continuous material plus explicit boundary contacts, not a false hole gap. Direction remains the un-oriented U/V normal cross in callerA→B order; face sense supplies oriented use/normal evidence.
+
+Result owns both actual parents/options/support/dualUV, sorted native `segments[]`, real isolated `points[]`, contacts/excluded intervals and all native lineage; `kind:intersections|disjoint`. Each segment has an actual finite XYZ Line and two SAME-domain dimensionless UV Lines with native Surface/Curve D1 bindings. Points/disjoint produce no fake degenerate Line. Contributors retain real face role/loop role/edge/Curve/use/pcurve/native Line parameter, roots/uncertainty and honest material-side offsets. These are material-result contacts, not sewn vertices or generic persistent Boolean topology.
+
+### Actual source examples / files / limits
+
+Run `node examples/cad-nurbs/own-convex-planar-face-holes-intersection-demo.mjs --source <output-directory>`. Seven semantic cases passed: tilted/nonunit one-hole split2segments; both-parent overlapping holes3; tangent1continuous; inner-edge overlap1continuous plus contact; exact material tie2segments+point `[0,0,0]`; same-ID moved hole2 with reusable prior; material-disjoint0. Total11native Lines/one isolated point,33dualUVLine/SurfaceD1 bindings,22endpoints,43contacts and87qualified contributors (observed max18perresult). Fourteen independent parent source0 files and11 genuine XYZ-only segment source0 files reopened, full original bits/order/-0 and full lexical-0 owned-result JSON rebuilt. UV remains owned dimensionless data, not millimetre Curve source. Per-parent Model16 is unchanged; no combined invalid model.
+
+Ten expected near-parallel/uncertain nonzero open-hole gap/getter0/ID/altered inner-role/root/material interval/UV/native Line parameter/material-proof refusals preserved prior result/files. Earlier one helper source flow also0; no unexpected first failure/correction reported. Local max native point residual `1.831026719408895e-15 mm` and material-offset boundary difference `3.126388037344441e-13 mm` are explicit seed observations, not certified precision. Original root bounds and accepted material-side offsets remain separate. Final source flow used84actual CAD source inputs/no CADdist/per-demo build0; historical85runtime closure is not a registration gate.
+
+Frozen capacities: two actual650 parents, each Plane+<=15native Lines/Model16; combinedLines<=30, excluded intervals<=4, material components<=5, explicit contacts<=16, aggregate contributors<=128; bounded snapshot262144values/depth28/arrays2048/record64/sourceString262144. ASCII prefix1..20; actual generated role reservation and rebuilt original-parent authority reject collisions/getters/altered lineage. These are fixed declared bounds, not a capacity campaign.
+
+`geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. No generic Boolean/Hole feature/sewing/curved/nonconvex/coplanar-overlap/editor-ray/tessellation claim. Broader units/readers/packed/archive parity/full repo/package/gallery/workspace/numeric-performance/Review/commercial validation deferred. Earlier active651/final-evidence-pending chronology below is superseded only by the exact native checkpoint.
+
 ## 2026-10-08 original650 adopted locally — prototype integrated
 
 [650 integrated completion](https://github.com/barocss/barocss/issues/650#issuecomment-6049270121): immutable native `416cdece944f4f87e909003ec3d6b20c690f085f`; reconciled task `417074845239980dd3b2ac6efa4314288f709d08`; local merge `87da46a464e56ee6d1dbf8d0194ee448973d8fd3` from integrated649 `db1591a57f1707e45c5e7f4f3951db4946cccd1e`. Expected parents/four owned paths/current head/inherited render hash and kiosk state checked once. All six actual task/merge commands exited0: affected CAD build, original650 source/native-file example and shortest real `cad.js` source-host consumer. Receipts: `/Users/user/.barocss-ai/v3/private-650-result.json`, `prototype-650-pre/post`; original native evidence and parent remain intact. No unexpected integration failure.
