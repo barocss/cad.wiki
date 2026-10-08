@@ -53,7 +53,25 @@ Use Node22/existing dependencies and the current example README. The actual reco
 
 ## Filled preview and consumers
 
-[#887](https://github.com/barocss/barocss/issues/887) is the planned native mesh/true-boundary producer for ALL supported nonconvex/disconnected/hole results. Drawing the entire support plane would show the wrong region. Original boundary paths must remain distinct from triangulation diagonals/bridges. No mesh/renderer support is claimed until that child and a named compatible consumer actually run.
+[#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) is **prototype-integrated** at `ab886bc0acbb61fe5cf5234caf775c609e1e3075`: a dedicated raw authored XYZ/mm mesh v0 for all admitted nonconvex/disconnected/hole/empty regions. It is not PreviewPacket0 or a native rectangular Surface. [Loader #890](https://github.com/barocss/barocss/issues/890) owns the actual filled Three target; no target adoption is inferred from this CPU producer.
+
+
+### Actual filled mesh API and ownership
+
+`tessellateCoplanarFaceBoolean(region, options)` validates the complete native region before mesh allocation. `validateCoplanarFaceBooleanMesh(result)` rebuilds mesh/provenance/diagnostics. Error/Code and seven DTOs are public (11 names). Options explicitly bound meshId, vertices, triangles, candidate pairs, predicates and triangle tests. Maximum64 vertices,80 triangles,2016 candidate pairs,2,000,000 predicates and50,000 triangle tests; callers may lower limits and receive atomic BUDGET refusal.
+
+The result has region/options/mesh/boundaryPaths/triangulation/report. Mesh contains derived identity and binding to original evaluation/support/operands, raw positionsMM, normals, native parametersUV, triangle indices and copied native-vertex provenance. Bounds are null for a true empty result, with empty arrays and no mesh D1 calls. Positions/normals use actual support D1. Original Boolean vertices/world fragments/source/sign bits stay intact; native boundary endpoint differences are observed, never snapped.
+
+Per-component visible native-vertex graphs, general loop winding, hole exclusion, directed boundary incidence, opposite internal uses, triangle separation/counts and guarded area produce material triangles. Boundary paths retain fragment/source/operand/use/edge/Curve/pcurve/native intervals and actual point/D1 observations. Diagonals and hole bridges are INTERNAL DISPLAY edges, not native CAD boundaries. No asset, renderer resource or hidden clock.
+
+Native Node24 build and first saved-region flow passed; merged Node22.22 build and first flow also passed. Eight actual cases had54 total vertices/true boundaries and38 triangles: union6, intersection2, difference4, hole8, two strips4, octagons12, empty0, edited intersection2. Sixteen getter/budget/source/normal/triangle/hole/internal-role/identity/work-counter tamper refusals passed. An eligible old convex-hole producer still returned8 vertices/8 triangles/one bridge; only its unchanged predicate bodies were factored internally, outside the public barrel. No broad producer campaign was rerun.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/coplanar-face-boolean-mesh-demo.mjs --source /tmp/barocss-boolean-mesh --boolean-directory /tmp/barocss-coplanar-boolean
+```
+
+The boolean-directory is genuine saved881 output. The actual receipt records116 source inputs/117 compiled JS and11 public names. This usage guide did not execute another run. Derived affine/world-area diagnostics are local preview observations, not global area/manufacturing/triangulation/solid certificates. Targets must declare raw-basis/mm-scale, derived mesh versus original support identity, true boundary paths and owned failure/disposal separately.
 
 Both GPU and Loader received one combined native/integrated availability bundle after881 had already been adopted. Each real target/preview/mapping/capacity/resource use must be in its own Issue. The GPU874 denied browser action remains a separate policy gate; CPU/native or other target evidence does not substitute for it.
 
