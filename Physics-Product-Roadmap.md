@@ -68,6 +68,8 @@ FLUID-05 is a conditional extension. The current water and Viewer consumers need
 
 The FLUID-06 preflight found an actual browser playback gap. A later same-method in-page trial of the unmodified parent measured bare v1 at 0.369 simulated seconds per wall second and the CAD shelf at 0.383. The isolated #871 candidate measured 0.982–0.989 in six runs and browser solver p95 5.8–6.2 ms while preserving the frozen position hashes. These are local end-to-end and CPU observations on one browser and machine. #818 still needs the #871 merged-head gate, built-package evidence and an explicit acceptance decision. Do not treat a fixed 1/120 s simulation step as proof that the host sustains 120 steps each wall second.
 
+The [FLUID-06 frozen gate](https://github.com/barocss/barocss/issues/818#issuecomment-6066177892) requires an exact merged commit, offline builds, compiled v1/v2/CAD fixtures, copied and stale-input retention, paired browser screenshots and numeric state, a built-package independent Viewer consumer, three warm browser playback runs per bare/shelf scene at ≥0.90 simulated/wall and ≤8.33 ms solver p95, plus three 240-step Node runs with ≤1 MiB retained heap change after GC. Viewer submission time is reported separately from GPU completion. Passing this bounded local gate does not publish a package or certify CFD.
+
 ### Ownership and package boundary
 
 - **Physics** owns particle state, neighbor search, solver, static boundaries, validation, snapshots and numeric diagnostics. Keep these in separate modules; do not append the fluid solver to the rigid `world` file.
