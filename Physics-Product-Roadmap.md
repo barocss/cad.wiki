@@ -22,18 +22,18 @@ Only **PHYS-01** is selected for immediate implementation. Later Issues are crea
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
 | PHYS-00 | Independent fixed-step sphere/contact v0, SVG host proof | — | [#751](https://github.com/barocss/barocss/issues/751) locally integrated |
-| PHYS-01 | A real native Surface follows a Physics pose in Viewer; contact and proxy are visible without CAD source edits | #749, #751 | Issue to link; next |
-| PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | Issue to link; planned |
-| PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | Issue to link; planned |
-| PHYS-04 | A rigid body has unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | Issue to link; planned |
-| PHYS-05 | Moving oriented box/capsule primitives collide and exchange linear/angular impulse | PHYS-04 | Issue to link; planned |
-| PHYS-06 | Tangential friction and resting contacts support a measured small stack without uncontrolled drift | PHYS-05 | Issue to link; planned |
-| PHYS-07 | Fixed and hinge joints connect admitted bodies with bounded anchors, limits and reaction output | PHYS-06 | Issue to link; planned |
-| PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | Issue to link; planned |
-| PHYS-09 | A bounded broad-phase limits unnecessary pair checks without changing accepted contact semantics | PHYS-05, PHYS-08 | Issue to link; planned |
-| PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | Issue to link; planned |
-| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | Issue to link; planned |
-| PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | Issue to link; planned |
+| PHYS-01 | A real native Surface follows a Physics pose in Viewer; contact and proxy are visible without CAD source edits | #749, #751 | [#764](https://github.com/barocss/barocss/issues/764); next |
+| PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | [#765](https://github.com/barocss/barocss/issues/765); planned |
+| PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | [#766](https://github.com/barocss/barocss/issues/766); planned |
+| PHYS-04 | A rigid body has unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | [#767](https://github.com/barocss/barocss/issues/767); planned |
+| PHYS-05 | Moving oriented box/capsule primitives collide and exchange linear/angular impulse | PHYS-04 | [#768](https://github.com/barocss/barocss/issues/768); planned |
+| PHYS-06 | Tangential friction and resting contacts support a measured small stack without uncontrolled drift | PHYS-05 | [#769](https://github.com/barocss/barocss/issues/769); planned |
+| PHYS-07 | Fixed and hinge joints connect admitted bodies with bounded anchors, limits and reaction output | PHYS-06 | [#770](https://github.com/barocss/barocss/issues/770); planned |
+| PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | [#771](https://github.com/barocss/barocss/issues/771); planned |
+| PHYS-09 | A bounded broad-phase limits unnecessary pair checks without changing accepted contact semantics | PHYS-05, PHYS-08 | [#772](https://github.com/barocss/barocss/issues/772); planned |
+| PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | [#773](https://github.com/barocss/barocss/issues/773); planned |
+| PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774](https://github.com/barocss/barocss/issues/774); planned |
+| PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775](https://github.com/barocss/barocss/issues/775); planned |
 
 ## Product checks by phase
 
