@@ -35,6 +35,12 @@ Only **PHYS-01** is selected for immediate implementation. Later Issues are crea
 | PHYS-11 | Versioned scene/snapshot replay reproduces accepted state and refuses unsupported or stale inputs | PHYS-03, PHYS-07 | [#774](https://github.com/barocss/barocss/issues/774); planned |
 | PHYS-12 | Accuracy, stability, scale, compatibility and independent-consumer gates define a release candidate | PHYS-01..11 as supported | [#775](https://github.com/barocss/barocss/issues/775); planned |
 
+## Parallel Canvas2D consumer
+
+[PHYS-13 #776](https://github.com/barocss/barocss/issues/776) is a separate consumer branch after the first Viewer proof. Canvas2D already owns a WebGL2 scene, public display tree and caller-controlled ticker. A host can map a bounded Physics XY plane to Canvas2D logical pixels: choose an origin and pixels-per-metre scale, keep Z fixed, and reverse the Y direction once. The host applies Physics state to display objects; it does not change the authored Canvas2D document or CAD source. A labelled proxy and contact readout must match the physics IDs and numeric state in a real Canvas2D browser flow.
+
+The first 2D bridge admits only the existing sphere/static-box Physics profile. It does not imply arbitrary 2D shape collision or rotation. A dedicated 2D dynamics profile and a separate 2D Viewer require an observed consumer and their own contract. The current Canvas2D renderer is enough for the first bridge.
+
 ## Product checks by phase
 
 **A. Useful consumer (PHYS-01..03).** The first example must load an actual BaroCAD source with Viewer, show one moving part and one fixed fixture, report the Physics contact pair and numeric state, and preserve the accepted Viewer/CAD state on invalid input. The example binds exact qualified IDs and converts mm↔m at one visible boundary. A host-supplied force/impulse and a contact event must be observable through a compiled consumer. These rows do not imply CAD collision geometry or a general event bus.
