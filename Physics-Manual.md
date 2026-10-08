@@ -1,0 +1,51 @@
+# Own Physics manual — prototype v0
+
+Owner decision and task: [#751](https://github.com/barocss/barocss/issues/751). [Frozen contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679). [Native receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057733827).
+
+## Current stage and purpose
+
+Native `42a9c3bab20fab66039e9d8d9d48e82e51dcfa31` on immutable parent `8161b222e21bb0fc47f92a60d39ba47ca45d35ff` provides an independent `@barocss/physics` compiled JS/types prototype. The affected build, compiled probe and short headed fall/contact/pause/step/reset flow passed. Local Integration and named Viewer adoption are not yet reported here. Existing Motion retirement is separate: Viewer migration #749 must be integrated before #750 removal.
+
+The first engine models translational spheres against supported spheres/static axis-aligned boxes. It uses own integration/contact code, not clip playback or a vendor Physics runtime. Rendering shapes are host proxies; native CAD source/coefficients/topology remain authoritative and unchanged.
+
+## API and data ownership
+
+`createPhysicsWorld(config)` returns `getState()`, `step(fixedStepSeconds)` and `dispose()`. Config has `fixedStepSeconds`, `gravityMps2:[x,y,z]` and `bodies`.
+
+- Dynamic body: `{id,kind:'dynamic',shape:{kind:'sphere',radiusM},positionM,velocityMps,massKg,restitution}`.
+- Static body: `{id,kind:'static',shape:{kind:'sphere',radiusM} | {kind:'box',halfExtentsM},positionM,restitution}`. Static mass/velocity fields are not accepted.
+- State: `{stepIndex,timeSeconds,bodies,contacts}`. Bodies stay in input order and static velocity is zero. Contact fields are `{aId,bId,normalAtoB,penetrationM,impulseNs}`; pairs are sorted lexicographically and the normal points A to B. Static/static pairs are omitted.
+
+The engine owns simulation state, step index/time and last-step contacts. Config/state/result copies are independent. The host owns clock, rendering and reset (create a new world). No hidden timer or runtime body insertion/removal exists. Idempotent disposal makes later state/step calls refuse.
+
+## Units, frame and admission
+
+Use SI metres, kilograms and seconds. The host explicitly maps its XYZ basis and converts CAD/Viewer mm to m and back once. The example's downward gravity is a fixture choice, not an implicit universal CAD frame.
+
+| Input | Actual bound |
+| --- | --- |
+| Step | Finite `1/240..1/30` seconds; each call equals the configured number |
+| Bodies | 1..32 total and at least one dynamic body |
+| Steps | At most3600 accepted steps per world |
+| IDs | `[A-Za-z][A-Za-z0-9._:-]{0,63}`, unique host-qualified IDs |
+| Position / velocity | Each component magnitude at most10000 m /1000 m/s |
+| Gravity | Each component magnitude at most1000 m/s² |
+| Radius / box half extent | 0.0001..1000 m |
+| Dynamic mass | 0.000001..1000000 kg |
+| Restitution | 0..1 |
+
+These are numerical/work admission limits, not realistic or accurate results at every extreme. `PhysicsError` codes are `INVALID_CONFIG`, `INVALID_STEP`, `WORLD_LIMIT`, `NUMERIC_LIMIT`, `DISPOSED`. Failed steps retain positions, velocities, contacts, time and index. Unsupported shape/field/ID or unsafe values refuse.
+
+## Step and contact semantics
+
+Each fixed step uses semi-implicit Euler: velocity receives gravity times step, then position receives the updated velocity times step. Eligible pairs are processed in ID order with eight sequential solver passes. Sphere/sphere uses center distance; sphere/box uses closest point on the static AABB. Touching is a contact with zero penetration. Initial overlap is resolved on the first step within numerical limits. Box-inside ties use X/Y/Z then negative/positive face order; coincident sphere centers use positive X.
+
+Normal impulses use inverse masses, with static inverse mass zero. Closing speed above0.5 m/s uses the smaller restitution of the two bodies; slower closing uses zero restitution for rest. Position correction distributes measured penetration by inverse-mass ratio. Contacts retain maximum observed penetration and accumulated normal impulse across passes.
+
+Rotation, torque, friction, joints, deformables, mesh/convex CAD collision, continuous collision detection and exact conservation are unsupported. Fast objects can tunnel. The valid demo fixture avoids that case; no arbitrary-step frame-rate independence, global physical accuracy or cross-platform bitwise guarantee is claimed.
+
+## Actual native evidence
+
+The probe observed first-step free-fall Y1.99931875 m, static-box first contact at step62,120 further stable contacts at rest height0.7 m, and equal-mass sphere collision impulse2 N·s. It checked repeated fixed-step results, copied outputs, overlap, invalid config/step/numerical retention and disposal. The separate headed fixture reached height0.560 m/zero vertical speed, paused, single-stepped1407→1408 and reset to2.200 m/time0/index0. Final reload console errors/warnings were zero.
+
+First server-parenthesis and wrong overlap-fixture-axis failures were retained and repaired. These are bounded native consumer results, not Integration, general rigid-body quality or native CAD collision certification. Exact commands and evidence remain in the linked receipt and `examples/physics-scene/evidence/`. Publication remains separately authorized.
