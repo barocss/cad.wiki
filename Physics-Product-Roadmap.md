@@ -73,11 +73,11 @@ FLUID-00 must set numeric pass thresholds from the measured fixture **before** F
 
 ## Rigid-body expansion after the bounded candidate
 
-The candidate only supports its declared primitive pairs, small scene limit, limited joints and a narrow fast-sphere path. These rows address real gaps without changing what PHYS-12 accepted. Order them by a named consumer; RIGID IDs are proposed planning IDs, not open Issues.
+The candidate only supports its declared primitive pairs, small scene limit, limited joints and a narrow fast-sphere path. These rows address real gaps without changing what PHYS-12 accepted. Each RIGID row has an open Issue. Its status below distinguishes native work from local Integration.
 
 | Priority | Proposed result | Acceptance focus | Status |
 | --- | --- | --- | --- |
-| RIGID-00 | Complete needed primitive collision pairs | Reproduce capsule/box and capsule/capsule cases, define pair matrix, contact normal and penetration bounds, and reject unsupported pairs explicitly | Open [#819](https://github.com/barocss/barocss/issues/819); planned |
+| RIGID-00 | Complete needed primitive collision pairs | Reproduce capsule/box and capsule/capsule cases, define pair matrix, contact normal and penetration bounds, and reject unsupported pairs explicitly | [#819 native receipt](https://github.com/barocss/barocss/issues/819#issuecomment-6062751551); isolated commit `b5f1a5e1`, awaiting serial Integration |
 | RIGID-01 | Persistent contacts and stable rest | Multi-point contact and warm-start behavior on frozen box stacks; contact IDs and replay remain deterministic within a declared runtime | Open [#820](https://github.com/barocss/barocss/issues/820); planned |
 | RIGID-02 | Larger admitted scenes | Sleeping, islands and collision layers with explicit wake rules; compare candidate pairs, p95 step time and memory with the PHYS-12 baseline | Open [#821](https://github.com/barocss/barocss/issues/821); planned |
 | RIGID-03 | More practical collision proxies | Compound/convex shapes and bounded static triangle mesh where needed; define pair matrix, thin-feature limits, proxy loss and invalid mesh rejection | Open [#822](https://github.com/barocss/barocss/issues/822); conditional gate |
