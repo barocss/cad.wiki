@@ -8,6 +8,17 @@ The affected GPU build and compiled DOM-free source -> typed IR -> JSON reimport
 
 Current usage and exact frozen syntax/API/limits: [GPU compiler pipeline](GPU-Compiler-Pipeline) and the #779 claim/receipt. The old grammar/caps below are original proposals, not a substitute for the implemented contract. The initial profile refuses unsupported selection-highlight/overlay combinations; Curve/compound/Viewer/Canvas materials, texture/UV access, deformation, PBR/shadows/postprocessing and WGSL are not implied. Host clock/uniform ownership and native/display boundaries remain explicit. Full validation/publication are separate.
 
+## Current consumer adoption boundary
+
+| Consumer | Actual support and next Issue |
+|---|---|
+| Single MeshRenderer | #779 locally integrated; opaque caller-owned material/clock/uniform Surface flow actually exercised. |
+| Qualified primitive v2 / viewport | [#837](https://github.com/barocss/barocss/issues/837) is a planned GPU-owned Surface binding child. Current source exposes no material setter here. Reuse existing validation/IR/lowering; freeze atomic frame/ref/selection/overlay lifecycle before code. |
+| Viewer / Part editor | A later named consumer requires the actual public #837 interface and exact integrated proof. Native measurements/source/docs remain separate from appearance. No current Viewer material support is claimed. |
+| Curves / Canvas2D / other profiles | Not established by #779. A real consumer/profile/contract is needed; no automatic shared grammar, UV/PBR/deformation or all-renderer claim. |
+
+This candidate does not interrupt active Sketch #805 or impose module order. Its first real mixed scene is two qualified native Surfaces plus one Curve, with material only on one Surface, default compatibility on the others, explicit time/reset/refusal and owned resource proof. Original IDs/source/UV/position/normal/index data remain unchanged. Unsupported selection or overlay combinations must preserve accepted state rather than silently hiding feedback. No new Shader package/Work or broad validation campaign follows from this row.
+
 ## Original planning record — preserved history
 
 # GPU authored opaque material requirements
