@@ -83,7 +83,7 @@ The candidate only supports its declared primitive pairs, small scene limit, lim
 | RIGID-02 | Larger admitted scenes | Sleeping, islands and collision layers with explicit wake rules; compare candidate pairs, p95 step time and memory with the PHYS-12 baseline | [#821 native receipt](https://github.com/barocss/barocss/issues/821#issuecomment-6063990596); isolated `517e5626`, serial Integration pending |
 | RIGID-03 | More practical collision proxies | Compound/convex shapes and bounded static triangle mesh where needed; define pair matrix, thin-feature limits, proxy loss and invalid mesh rejection | Open [#822](https://github.com/barocss/barocss/issues/822); conditional gate |
 | RIGID-04 | More complete assemblies | Dynamic-to-dynamic joints, motors and reaction limits; test anchors, constraints, break/failure behavior and energy drift | Open [#823](https://github.com/barocss/barocss/issues/823); conditional gate |
-| RIGID-05 | Fast-body coverage | Extend CCD only for measured tunneling fixtures and named shape pairs; define initial overlap and fallback behavior | Open [#824](https://github.com/barocss/barocss/issues/824); conditional gate |
+| RIGID-05 | Fast-body coverage | Extend CCD only for measured tunneling fixtures and named shape pairs; define initial overlap and fallback behavior | [#824 native receipt](https://github.com/barocss/barocss/issues/824#issuecomment-6064070394); two-sphere profile at isolated `5d9cdbd6`, serial Integration pending |
 
 Do not claim these rows are supported because an API name or test file exists. Each Issue needs an observed 3D consumer, frozen input/output contract, numeric threshold and a built-package plus browser check where visible behavior is part of the result.
 
