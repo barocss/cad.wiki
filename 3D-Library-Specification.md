@@ -1,0 +1,63 @@
+# 3D Library Specification
+
+## Evidence and scope
+
+This is the current evidence-based library specification under [660](https://github.com/barocss/barocss/issues/660). Every capability is tied to actual native/task/merge proof; a roadmap entry is not an implemented contract. Full professional validation is incomplete and the overall Goal stays active.
+
+| Module | Actual public product contract | Actual stage |
+|---|---|---|
+| @barocss/gpu | Own rendering language/compiler, SDF/indexed display mesh, camera/resource APIs; compiled ESM and declarations | Public-config/prototype-integrated657 |
+| @barocss/cad | Own compileCadModel/evaluation/construction/topology family APIs; source0/1/2 as explicitly supported by compiler, per-operation limits | Public-config/prototype-integrated657; generalCAD open503 |
+| @barocss/cad-interop | PreviewPacket/face-mesh display buffer and GLB conversion; native source0 neutral/Three Loader through optional target entry | Public-config657/nativeThree658 prototype-integrated |
+| @barocss/motion | createMotionClip/sampleMotionClip/createMotionPlayer, own v0 TRS interpolation/caller-time playback | Original659 native-implemented; soleGPU integration pending |
+| Babylon native Loader | Optional ./babylon target, own native source reader feeding real Babylon objects | Active663, final proof pending |
+| Motion clip asset codec | serializeMotionClipFile/parseMotionClipFile v0 envelope and original scalar/ID preservation | Native child662 reported complete; GPU adoption pending |
+| Adaptive Curve samples | Original Curve domain/XYZ/lineage plus bounded chord estimates/observations | Native661 completion reported, final exactprecheck/integration pending |
+| Canvas2D | Own retainedlogicalpx/Ydown scene/draw/hit/lifecycle | Assigned664 to newExecute Canvas2D, prototypepending |
+| Viewer | OwnGPU/Loader model+camera+selection+resource SDK | Assigned665 to newExecute Viewer, backendproposal/prototypepending |
+
+### Public package and publication boundaries
+
+657 actual integrated939d50242fefa9d83d2863c214a285c19f743ea0 sets GPU/CAD/interop private:false, publishConfig.access:public and normal dist/index.js/index.d.ts entries. GPU version0.0.0; CAD/interop0.0.0-experimental. Native Motion659 uses0.0.0-experimental/publicconfig as well. Eight actual task/merge affected builds/compiled-import flows passed under657; source-development entries remain explicit. No npm publication occurred. SDK target support and native CAD completeness are not inferred from package flags.
+
+## Format-specific coordinates and units
+
+| Input/output family | Declared convention | Actual conversion responsibility |
+|---|---|---|
+| source0 Surface PreviewPacket v0 | mm, right-handed-Y-up; actual original authored XYZ retained | Native API applies no axis rotation; host must author/interpret that convention |
+| Native .barocad Loader658 source0 | Y-up-intended @model text; original model/source retained | mm→unitsPerMillimeter once; source1/2/scene graphs unsupported |
+| Native-face-mesh v0 | part-xyz/mm, qualified native context/face metadata | Existing display bridge uses(x,z,-y) once into RHYup; native data unchanged |
+| Motion clip v0 | partXYZ translation/mm, seconds, positive scale, unitXYZW quaternion | Renderer-neutral; caller explicitly maps its target frame and units once |
+| Motion asset v0 envelope (662) | barocss-motion/mm/part-xyz with clipv0 | Codec preserves original values; no frame/axis/clock conversion |
+
+A universal CAD up axis is not inferred. Surface packet source0 and part face-mesh are different contracts. Z-up source authoring needs an explicit host conversion; do not apply the face-mesh rotation to the existing source0Surface packet or silently relabel old metadata. NativeUV is dimensionless original parameter data, not automatically normalized texture UV.
+
+## Native versus display identity/data
+
+CAD native Model/source/control coefficients/knots/weights/domains/native geometry/topology and contextual references remain authoritative. Display triangles, Float32 buffers, GLB and animation poses are owned derived state. Native face/loop/Curve/use/pcurve/vertex identity is distinct from mesh triangle indices, display diagonals, labels and session inspection IDs. Renderer selection may need actual native query confirmation; triangle visibility alone does not certify topology.
+
+Motion targets use exact(contextId,targetId) rather than labels/property-path evaluation. Sampled poses do not mutate CAD source/features/history or renderer objects in the neutral core. Source-preservation and display frame/scale evidence are reported separately.
+
+## Standalone loader and Motion bounds
+
+NativeLoader658 supports sourceVersion0 with1..4 nativeSurface displays, grid2..17 peraxis. Valid nativeCurves are preserved as unrenderedCurveIds. Neutral parse is separate from Three optional ./three adapter; GLB writer is a different display conversion path. Native source1/2 feature/document graphs, holeface DTOs, assemblies and Babylon/Pixi native loads are not completed by658. Three parse/localURL against actual compiledCAD passed before/after integration89d043fd9f16f230823ec82829541428189ab256, four exits0. See [Loader manual](Loader-Manual).
+
+Motion659 v0 bounds64targets/192tracks/256keys pertrack/4096totalkeys/3600s; translation±10000mm, positive scale.001..100, unit norm within1e-9. STEP/LINEAR translation/scale and STEP/shortestSLERP rotation; authored endpoints retained, generated interior normalization explicit. Deterministic player starts paused; inclusive seek, clamp endpoint pauses, repeat positive advance wraps, idempotent disposal. No hidden clock/scene mutation/mixing/physics. See [Motion manual](Motion-Manual).
+
+## Resource/error/compatibility evidence
+
+Every public operation declares admission before allocation, ownership, rollback/refusal and lifecycle. Target adapters must dispose only created resources and preserve caller-owned Scene/Engine/objects. Invalid native/display/file/context/target input preserves the prior accepted state where its operation contract allows. Report actual implementation failures even when corrected; firstNode18 Motion build failure was toolchain-beforecompilation and the same flow passed withNode22.
+
+Support is demonstrated only by actual target runs. Existing Three658 is proven; Babylon663 CPU observations and later browser/task/integration are separate pending stages. GPU direct Motion adapter, other renderers, generic CAD exchange and broad precision/performance are not proven by a reference demo.
+
+### Exact checkpoint links
+
+- [657 public configuration completion](https://github.com/barocss/barocss/issues/657#issuecomment-6050789853): integrated939d5024, eight actual build/import exits0.
+- [658 nativeThree completion](https://github.com/barocss/barocss/issues/658#issuecomment-6051025313): integrated89d043fd, four actual build/native-file/HTTP exits0.
+- [659 nativeMotion completion](https://github.com/barocss/barocss/issues/659#issuecomment-6050954357): originaldb0b803a, standalone API/build/browser, integration pending.
+- [662 clip-file completion](https://github.com/barocss/barocss/issues/662#issuecomment-6051196820): nativechildc3742ece, cold file/real browser producer-consumer, integration pending.
+- [661 adaptive Curve](https://github.com/barocss/barocss/issues/661), [663 nativeBabylon](https://github.com/barocss/barocss/issues/663): active.
+- 660 policy-only merge16dd7c635025f3e3c8c6ccd154fa13987417f5fc preserves history and records the activated library-family Goal; it does not complete the family.
+
+Broader suites/readers/packed/archive/parity/fullguards/check/gallery/workspace/Review/numericalperformance are deferred. Preserve older full evidence under its original SHA; no unrun test or commercial/solid/globalprecision claim. [Product vision](3D-Library-Product-Vision).
+

@@ -1,0 +1,52 @@
+# Motion Manual
+
+## Product and status
+
+@barocss/motion is an independent public, dependency-free library under [660](https://github.com/barocss/barocss/issues/660). Its own algorithms validate/copy clips, sample owned TRS poses and advance playback from caller-supplied seconds. It does not mutate CAD source or renderer objects.
+
+Original659 native checkpoint: db0b803a70ecbd050d78b71723a465d87fa581e3, actual build/API/isolated3D browser at52119, [completion](https://github.com/barocss/barocss/issues/659#issuecomment-6050954357). SoleGPU integration is pending in this page's current evidence. Native662 codec child c3742ece80ed33cb7019f3ca5d37ce5d69cfeb59 is [implemented with file/browser proof](https://github.com/barocss/barocss/issues/662#issuecomment-6051196820); its integration waits659. Public configuration is not npm publication or professional validation.
+
+## v0 usage
+
+~~~js
+import {createMotionClip, sampleMotionClip, createMotionPlayer} from '@barocss/motion';
+const clip = createMotionClip({
+  version: 0, contextId: 'assembly-1', durationSeconds: 2,
+  tracks: [{targetId: 'part-1', property: 'translation', interpolation: 'LINEAR',
+    keys: [{timeSeconds: 0, value: [0,0,0]}, {timeSeconds: 2, value: [20,0,0]}]}]
+});
+sampleMotionClip(clip, 1).poses[0].translation; // [10,0,0] mm
+const player = createMotionPlayer(clip, {mode: 'repeat'});
+player.play();
+player.advance(0.5); // host supplies elapsed seconds
+player.pause();
+player.seek(2);      // inclusive authored endpoint
+player.dispose();
+~~~
+
+The namespace is available on the native branch now and becomes the integrated workspace product only after soleGPU adoption. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
+
+Targets are exact(contextId,targetId), not labels/evaluated property paths. Translation is partXYZ/mm, scale positive/dimensionless, rotation unitXYZW. No implicit CAD up axis, coordinate conversion, native CAD edit, renderer reference or hidden clock. Results own their arrays and data.
+
+## Limits and interpolation
+
+64 targets,192 tracks,256 keys/track,4096totalkeys,3600sec. Translation±10000mm, scale.001..100, quaternion norm error<=1e-9. IDs1..128ASCII starting alphanumeric, then alphanumeric/._:-. Strict increasing finite key seconds within duration, at leastonekey/track andonetrack/clip. Unknown/duplicate/malformed/getter/sparse/foreign/extra data rejects before state replacement.
+
+Translation/scale STEP orLINEAR; rotation STEP orshortestSLERP. Beforefirst/afterlast hold authored value. Exactkey endpoints copy authored components/sign. InteriorSLERP negates the right quaternion when dot<0, uses normalizedlerp above1−1e−8, otherwise sine-weight interpolation and normalization. q and−q encode the same orientation; authoredendpointsign remains.
+
+Player starts paused at0. Inclusive seek bothmodes; clamp reachesduration/pauses, playatclampend restarts0; positiveadvance repeat wrapsduration→0; zerodurationrepeat stays0. Invalidrequest preservespreviousstate, dispose idempotent thenfurthercalls throw. No timescale/blending/skinning/morph/IK/physics/CADregeneration yet.
+
+## Clip asset codec662
+
+Additive serializeMotionClipFile andparseMotionClipFile use a strict envelope:
+{format:barocss-motion,version:0,lengthUnit:mm,coordinateSystem:part-xyz,clip:v0}
+Both are pure data/string APIs, notnetwork/file-I/O engines. Existingclipadmission remainsauthoritative; encodeafteradoption avoids callergetters/toJSON. Text/output<=1MiB, depth12/visitedvalues131072/recordfields16, existingclipbounds. DuplicateJSONmembers includingescapedequivalentnames, unknownunit/frame/version/extra/trailing/nonfinite andunsafe data reject. Native authored numbers/order/IDs/−0/quaternionendpointsign preserved.
+
+Native662 actual compiledproducer→1111byte.baromotion→separatecoldreader passed at0/2/4s. ActualisolatedChrome52129 SaveBlob download was compared equal, supportedactualFileOpen recoveredIDs/−0/midpointframe; wrongcontext/unknowntarget hostrefusals preservedtime2, Play/Pause observed, console0. This proves thatreferenceconsumer, notallhostadapters. Prior52119 preserved. Integration/currenthost remainspending.
+
+## Actual proof and roadmap
+
+659firstbuild failed beforecompilation onNode18.10belowpnpmminimum; sameaffectedflow withNode22.22passed. APIprobe passed, actual2objects midpoint/endpoints/pause/seek/clampstop/repeatwrap observed; nofinalconsoleerror. Seecommittedexamples/motion-scene/evidence/observation.md.
+
+Priorities under662: integrateoriginal659 and662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professionalnumeric/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/fullguards/wholeworkspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.
+
