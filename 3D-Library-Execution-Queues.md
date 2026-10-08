@@ -8,7 +8,7 @@ Viewer [#719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084
 
 ## Current Viewer selection — 2026-10-08
 
-[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695/#700/#719 are locally integrated; #697 closed the current spec. #688 has a frozen DTO, clean native author commit and headed WebGL proof against integrated GPU #679; Viewer Integration is pending. Viewer chooses the next ready Issue; this is not a fixed Planner order.
+[Viewer v0 contract and Issue map](Viewer-v0-Contract) supersede the older Viewer candidate row below. #665/#670/#683/#689/#695/#700/#719/#688 are locally integrated; #697 closed the current spec. #688 needed a merged-head v0-only sample repair after Loader #728. #731 has a clean dependent native author/browser proof and awaits its own Viewer Integration. Viewer chooses the next ready Issue; this is not a fixed Planner order.
 
 ---
 # Current Loader queue — 2026-10-08
