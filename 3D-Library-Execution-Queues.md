@@ -33,7 +33,7 @@ Latest direct owner decision: Planner monitors Issue state/reports, adds useful 
 | CAD | #680 Surface region; #686 wide Curve refinement | Both can use current b90b5aa0 baseline; no required680->686 sequence |
 | Loader | #682 Curve-hit associations; #685 mixed displayGLB export | Both use existing native/SDK/GLB capabilities; no required682->685 sequence. Pixi3D remains unsupported proposal until actualdependencies/Issue are handled |
 | Motion | #681 cubic timing; #687 absolute-time range timeline | Current677/668 APIs exist; range does not require timing |
-| Canvas2D | #739 integrated; [#741](https://github.com/barocss/barocss/issues/741) anchored-image native `236e7e9d` awaits Integration | #702–#710 are locally integrated. #739 is locally integrated through `c3544659`. C2D-15 has real browser/file evidence under the [Canvas2D product contract](Canvas2D-Product-Specification); native work is not yet merged. |
+| Canvas2D | #741 integrated; execute [#747](https://github.com/barocss/barocss/issues/747) public container/sprite display tree | #702–#710 and #739 are locally integrated. C2D-15 #741 is locally integrated through `cd04d448`. C2D-16 #747 was specified in the [Canvas2D product contract](Canvas2D-Product-Specification) before Issue creation. |
 | Viewer | #683 native Surface point measurement; #670 Motion consumer; #688 nativeCurve display/pick | #683 independently ready;670/688 need actualGPU capabilities, not fakeBackend |
 | Integration | Finished immutable native children under674 | Sole serial/sharedrootlock writer, chooses ready adoption order and communicates real semantic dependencies; never duplicates an original delta |
 
