@@ -4,7 +4,7 @@
 
 @barocss/motion is an independent public, dependency-free library under [660](https://github.com/barocss/barocss/issues/660). Its own algorithms validate/copy clips, sample owned TRS poses and advance playback from caller-supplied seconds. It does not mutate CAD source or renderer objects.
 
-Original659 native checkpoint: db0b803a70ecbd050d78b71723a465d87fa581e3, actual build/API/isolated3D browser at52119, [completion](https://github.com/barocss/barocss/issues/659#issuecomment-6050954357). SoleGPU integration is pending in this page's current evidence. Native662 codec child c3742ece80ed33cb7019f3ca5d37ce5d69cfeb59 is [implemented with file/browser proof](https://github.com/barocss/barocss/issues/662#issuecomment-6051196820); its integration waits659. Public configuration is not npm publication or professional validation.
+Original659 native checkpoint: db0b803a70ecbd050d78b71723a465d87fa581e3, actual build/API/isolated3D browser at52119, [completion](https://github.com/barocss/barocss/issues/659#issuecomment-6050954357). Prototype integration is verified at91570332987d2f3926e8618d7244d8ea8299ec95, task7b52f87eae2071a2a23b912e6235745154237332. Four affected task/merge build/API exits0 and actual isolated two-object browser midpoint/clamp/repeat/pause observations passed. [Integrated completion](https://github.com/barocss/barocss/issues/659#issuecomment-6051543495). Native662 codec child c3742ece80ed33cb7019f3ca5d37ce5d69cfeb59 is [implemented with file/browser proof](https://github.com/barocss/barocss/issues/662#issuecomment-6051196820); its own GPU integration remains pending;659 parent is now integrated. Public configuration is not npm publication or professional validation.
 
 ## v0 usage
 
@@ -24,7 +24,7 @@ player.seek(2);      // inclusive authored endpoint
 player.dispose();
 ~~~
 
-The namespace is available on the native branch now and becomes the integrated workspace product only after sole GPU adoption. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
+The original clip/sampler/player namespace is now available in the integrated public workspace at91570332. The new662 codec remains a native child until its own integration. Use actual compiled dist/index.js/declarations; the host explicitly owns mapping to its renderer.
 
 Targets are exact(contextId,targetId), not labels/evaluated property paths. Translation is part XYZ/mm, scale positive/dimensionless, rotation unitXYZW. No implicit CAD up axis, coordinate conversion, native CAD edit, renderer reference or hidden clock. Results own their arrays and data.
 
@@ -48,4 +48,4 @@ Native662 actual compiledproducer→1111byte.baromotion→separatecoldreader pas
 
 659first build failed beforecompilation onNode 18.10belowpnpmminimum; same affectedflow withNode 22.22passed. APIprobe passed, actual 2 objects midpoint/endpoints/pause/seek/clampstop/repeatwrap observed; nofinalconsoleerror. Seecommittedexamples/motion-scene/evidence/observation.md.
 
-Priorities under662: integrateoriginal 659 and662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professional numerical/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/full guards/whole workspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.
+Priorities under662: 659 is integrated; integrate662 once; thenrealconsumer contracts for marker/event crossing, clipcomposition/blend/transition andglTFkeyframe adapters; professional numerical/version/resource/performancecorpus later. Neutral algorithms andGPU/Loader/CAD adapters remainseparate. Broadunits/readers/packed/archive/parity/check/full guards/whole workspace/Review deferred; no commercial/globalprecision/hardware/otherSDKcompatibilityclaim.

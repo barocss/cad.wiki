@@ -11,7 +11,7 @@ Core standalone packages are own GPU rendering/compiler, authoritative CAD geome
 - GPU/CAD/interop public configuration657 integrated939d50242fefa9d83d2863c214a285c19f743ea0: private:false/public access/actual distJS+d.ts; three builds plus real compiled CAD→GPU/GLB/source-route flow passed at task and merge (eight exits0). Actual npm publication not performed.
 - Native BaroCADLoader 658 integrated89d043fd9f16f230823ec82829541428189ab256: original source0/model preserved, actual Three parse and local HTTP URL load, four task/merge affected build/flow exits0. Surface author convention right-handed Y-up, mm scale once; valid Curves retained/unrendered.
 - Goal660 root headers integrated16dd7c635025f3e3c8c6ccd154fa13987417f5fc: four reversible docs changes, historical policy/evidence preserved. This is not whole-goal completion.
-- Original Motion 659 db0b803a70ecbd050d78b71723a465d87fa581e3: public dependency-free own clip/sampler/player implemented, actual Node API and isolated two-object3D browser proof. SoleGPU integration pending at this publication.
+- Original Motion 659 db0b803a70ecbd050d78b71723a465d87fa581e3: public dependency-free own clip/sampler/player implemented, actual Node API and isolated two-object3D browser proof. Prototype integration is now verified at91570332987d2f3926e8618d7244d8ea8299ec95, with four task/merge affected build/API exits0 and actual isolated3D browser observations.
 - CAD661 adaptive original Curve sampling, Motion 662 clip asset codec and Loader663 native Babylon adapter are assigned executable children. Native versus integrated claims remain separate.
 - Advanced CAD general B-Rep/trim/intersections/Boolean/features/constraints/documents/assemblies/drawings/exchange and measured numerical/performance quality remain open503/535/537. Small prototypes do not close commercial CAD.
 
@@ -21,7 +21,7 @@ See [live library specification](3D-Library-Specification), [Loader manual](Load
 
 | Candidate | Useful product role | Status |
 |---|---|---|
-| Motion | Own timed TRS sampling/playback and portable clip assets | Native659 implemented;662 child ready/integration pending |
+| Motion | Own timed TRS sampling/playback and portable clip assets | 659 prototype-integrated;662 native child ready/integration pending |
 | Spatial | Display bounds/ray/BVH and scene query acceleration | Planned659, require real consumer/workload |
 | Interaction | Reusable orbit/pan/zoom/selection/gizmo sessions | Existing GPU examples provide behavior; planned extraction659 |
 | Physics | Own collision/rigid-body/constraint simulation | Planned research659, numerical/resource contract required |

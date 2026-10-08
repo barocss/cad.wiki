@@ -9,10 +9,10 @@ This is the current evidence-based library specification under [660](https://git
 | @barocss/gpu | Own rendering language/compiler, SDF/indexed display mesh, camera/resource APIs; compiled ESM and declarations | Public-config/prototype-integrated657 |
 | @barocss/cad | Own compileCadModel/evaluation/construction/topology family APIs; source0/1/2 as explicitly supported by compiler, per-operation limits | Public-config/prototype-integrated657; generalCAD open503 |
 | @barocss/cad-interop | PreviewPacket/face-mesh display buffer and GLB conversion; native source0 neutral/Three Loader through optional target entry | Public-config657/native Three658 prototype-integrated |
-| @barocss/motion | createMotionClip/sampleMotionClip/createMotionPlayer, own v0 TRS interpolation/caller-time playback | Original659 native-implemented; sole GPU integration pending |
-| Babylon native Loader | Optional ./babylon target, own native source reader feeding real Babylon objects | Active663, final proof pending |
+| @barocss/motion | createMotionClip/sampleMotionClip/createMotionPlayer, own v0 TRS interpolation/caller-time playback | Prototype-integrated65991570332; actual compiled API/build/browser proof |
+| Babylon native Loader | Optional ./babylon target, own native source reader feeding real Babylon objects | Native663 implemented/reported with actual CPU/browser proof; GPU integration pending |
 | Motion clip asset codec | serializeMotionClipFile/parseMotionClipFile v0 envelope and original scalar/ID preservation | Native child662 reported complete; GPU adoption pending |
-| Adaptive Curve samples | Original Curve domain/XYZ/lineage plus bounded chord estimates/observations | Native661 completion reported, final exactprecheck/integration pending |
+| Adaptive Curve samples | Original Curve domain/XYZ/lineage plus bounded chord estimates/observations | Native661 Git/parent/owned-delta/receipt precheck passed; integration pending |
 | Canvas2D | Own retained logical-pixel/Ydown scene/draw/hit/lifecycle | Assigned664 to newExecute Canvas2D, prototype pending |
 | Viewer | OwnGPU/Loader model+camera+selection+resource SDK | Assigned665 to newExecute Viewer, backend proposal/prototype pending |
 

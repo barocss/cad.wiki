@@ -10,8 +10,8 @@ Status vocabulary: planned, frozen-ready, active-claimed, native-implemented, pr
 
 | Order | Issue/module | Owner and dependency | Observable checkpoint |
 |---|---|---|---|
-| 1 | OriginalMotion 659 adoption | GPU sole integrator; native db0b803a onpublic 657 | AffectedMotionbuild + actual currentcompiled API/demo; recordmerge |
-| 2 | Motion 662 clip assetcodec | ExecuteMotion; native c3742ece, integrationafter659 | Producer/coldreader/actual Save/Open3D at0/2/4s,1111bytefile, preservedIDs/−0 |
+| Done | Original Motion659 | GPU integrated91570332, originaldb0b803a preserved | Four actual affected build/API exits0 plus isolated known-pose3D browser proof |
+| 2 | Motion 662 clip assetcodec | ExecuteMotion; native c3742ece, integration after completed659 | Producer/coldreader/actual Save/Open3D at0/2/4s,1111bytefile, preservedIDs/−0 |
 | 3 | CAD661 adaptive Curve samples | ExecuteCAD; native fcdac330 reported onpublic89d043fd, consumerintegrationpending | Originaldomains/points/finitechordestimates/qualityobservations/refusals/source&compiled API |
 | 4 | Loader663 native Babylon | ExecuteLoader; native eb8fbd3e reported, SDK9.29.0;GPUlockintegrationpending | Realnative Model→BabylonMesh/VertexData/localURL/owneddispose; CPU and browserproofseparate |
 | 5 | Canvas2D 664 | NewExecuteCanvas2D; ownpackage/demo, base16dd7c | Logicalpx/Ydown retained frame/rectline/clipping/layers/panzoom/hitdrag/SaveOpen |
