@@ -17,7 +17,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 ## Ordered Issues
 
-**PHYS-01..05** have separate local Integration receipts. **PHYS-06** has a clean native package commit and compiled friction/stack proof; its local Integration receipt is pending. The later 3D Issues remain planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01..05** have separate local Integration receipts. **PHYS-06** and **PHYS-07** have sequential clean native package commits and compiled consumer proofs; their local Integration receipts are pending. The later 3D Issues remain planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 | PHYS-04 | Dynamic spheres have unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | [#767 Integration receipt](https://github.com/barocss/barocss/issues/767#issuecomment-6058980729); locally integrated |
 | PHYS-05 | Moving oriented boxes and capsules collide with admitted primitives and exchange linear/angular normal impulse at one point | PHYS-04 | [#768 Integration receipt](https://github.com/barocss/barocss/issues/768#issuecomment-6059052524); locally integrated |
 | PHYS-06 | Tangential friction changes a measured sliding sphere and two dynamic spheres remain within declared 240-step stack bounds | PHYS-05 | [#769 native receipt](https://github.com/barocss/barocss/issues/769#issuecomment-6059094224); Integration pending |
-| PHYS-07 | Fixed and hinge joints connect admitted bodies with bounded anchors, limits and reaction output | PHYS-06 | [#770](https://github.com/barocss/barocss/issues/770); planned |
+| PHYS-07 | Bounded fixed/hinge joints connect static or kinematic A to dynamic B with anchors, hinge limit and copied reaction output | PHYS-06 | [#770 native receipt](https://github.com/barocss/barocss/issues/770#issuecomment-6059207656); Integration pending |
 | PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | [#771](https://github.com/barocss/barocss/issues/771); planned |
 | PHYS-09 | A bounded broad-phase limits unnecessary pair checks without changing accepted contact semantics | PHYS-05, PHYS-08 | [#772](https://github.com/barocss/barocss/issues/772); planned |
 | PHYS-10 | A CAD-to-Physics adapter creates explicitly labelled supported proxies with qualified IDs and one unit/frame mapping | PHYS-01, PHYS-05 | [#773](https://github.com/barocss/barocss/issues/773); planned |
