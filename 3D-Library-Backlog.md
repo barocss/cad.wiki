@@ -1,68 +1,39 @@
-## Current Viewer backlog — 2026-10-08
+# 3D library backlog and readiness
 
-[Viewer v0 contract and Issue map](Viewer-v0-Contract): #665/#670/#683/#689/#695/#700 are closed and locally integrated; #688 is planned and depends on GPU #679. [#697](https://github.com/barocss/barocss/issues/697) closed the spec checkpoint, and [#719](https://github.com/barocss/barocss/issues/719) is the next independent Motion transition consumer candidate. The older #670/GPU waiting row and fixed queue below are history, not the current Viewer status or execution order.
+Current specification revision1 — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). [Product contracts](3D-Library-Specification) · [Complete requirement map](3D-Capability-Issue-Map). [Previous backlog](3D-Library-Backlog-History-2026-10-08) is preserved as history, including older assignment order and shared-writer statements.
 
----
-# Current Loader work — 2026-10-08
+## How work becomes executable
 
-[LDR-01..07](Loader-Manual) is the current Loader contract. #663 Babylon, #666 Curve display, #671 cancellation, #675 neutral URL, #682 Curve hit and #685 mixed display GLB have recorded prototype Integration receipts; their older queue entries below are history. [#690 Pixi3D](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157) and [#693 qualified model set](https://github.com/barocss/barocss/issues/693#issuecomment-6055765121) are separately native implemented with real target/source proof; both await Integration. [#711](https://github.com/barocss/barocss/issues/711) records this Wiki reconciliation; [#699](https://github.com/barocss/barocss/issues/699) owns the family-wide canonical specification. Target selection remains with the module owner.
+A module selects one task from an actual user/API gap, checks duplicate Issues and ownership, freezes the exact contract and real dependencies in the Issue, implements in its isolated branch, builds the affected code and observes one meaningful actual flow. It records clean native/consumer evidence and hands the immutable delta to Integration. It then selects the next ready owned task. A broad epic or candidate is not a frozen API.
 
-## Historical execution snapshots
+No routine Planner order/permission checkpoint is required. Integration alone selects serial adoption order from actual dependencies and writes shared root/lock/policy. Current claims, paused #629, user scenes/hosts and release work are preserved. Prototype validation, professional validation and publication are separate phases.
 
-# Active role and prototype checkpoint
+## Missing contracts now represented by bounded cards
 
-Operating transition #674 is complete. Canvas #669, Loader #671, Motion #673 and CAD #672 now have current local compiled/source integration receipts. GPU #670 remains an actual feature dependency for Viewer; Loader [#675](https://github.com/barocss/barocss/issues/675) adds renderer-neutral native URL loading with existing transport and no new dependencies. [Current evidence/stages](3D-Library-Progress) and [single-writer responsibilities](3D-Library-Integration-Proposal). Registry publication, all-consumer support and deeper quality validation remain separate/unclaimed.
+| Issue | Requirement | Owner / readiness |
+|---|---|---|
+| #712 | CAN-02/05: authored product document envelope, source/assets/bodies and authored-versus-cache roles | CAD; planned first named profile; exact wire contract before code |
+| #713 | CAN-03/04: qualified refs, revision/stale policy, units/frames/derived mapping | CAD with explicit claimed bridge participation; planned |
+| #714 | CAN-06: document profile/version compatibility and candidate migration reports | CAD codec; depends on actual selected envelope profiles |
+| #715 | CAN-07: exporter capabilities/loss/source-role mapping | CAD/explicit adapter; reuse actual writers, no new STEP claim |
+| #716 | UI-04/07 + SURF-05: multiple original pole selection and one atomic translation | Explicit editor host owner; existing #619/#646/#647; not a resume of #629 |
+| #717 | GPU-06: configurable directional/ambient mesh lighting | GPU; absent option compatibility, geometry authority retained |
 
-# Current next contracts — 2026-10-08
+These cards specify product scenarios and acceptance, not six simultaneous assignments. Their final public wire/API shape and one actual reproducer are frozen in the author claim.
 
-- [CAD #672](https://github.com/barocss/barocss/issues/672): native rational Curve reversal, exact coefficient lineage and explicit generated parameter map; assigned.
-- [Motion #673](https://github.com/barocss/barocss/issues/673): owned two-clip pose blend; assigned after integrated #668.
-- [Canvas2D #669](https://github.com/barocss/barocss/issues/669): native v1 Q/C/Z stroke paths; serial adoption pending.
-- [Viewer #670](https://github.com/barocss/barocss/issues/670): external Motion poses; actual GPU transform dependency remains.
-- [Loader #666/#671](https://github.com/barocss/barocss/issues/671): native Curve displays and cancellation; sequential adoption pending after integrated #663.
+## Reused current candidates and reconciliation
 
-[Integration-role #674](https://github.com/barocss/barocss/issues/674) is approved. The dedicated Work is active after verified release/activation; it is the only integration/shared writer. [Transition plan](3D-Library-Integration-Proposal). GPU owns isolated GPU feature implementation; Integration owns serial/shared adoption. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
+| Module | Actual candidate / spec Issue | Dependency and limitation |
+|---|---|---|
+| GPU | #679 native mixed primitives; #717 mesh lighting | #679 author implementation/build exists; browser/consumer adoption was pending at this snapshot |
+| CAD | #694 Surface axis reversal; #696 wide sampling; #712–#715 document contracts | Native completion/integration stages require their own receipts; native64 is not sample0/display16 support |
+| Loader | #690 native Pixi target and #693 native model-set awaiting Integration | Existing #682/#685 are closed; native #690/#693 receipts do not establish integrated or Viewer support |
+| Viewer | #688 native Curve display/picking; #697/#700 native-point API contract | Actual #679 primitive backend required; retain existing #683/#689/#695 compatibility |
+| Motion | #718 Three clip conversion adapter; #701 canonical Motion API/status | Current clip/timeline/blend/timing/range/transition APIs have their own receipts; actual consumer adoption remains separate |
+| Canvas2D | #702–#710 host/history/selection/text, bundles, winding, import/export/Boolean/scale | Existing #684 images/#691 glyphs are distinct source/asset profiles; use Canvas2D-Product-Specification |
 
----
+The 15 CAD epics #528–#542 remain the commercial product inventory. [The requirement map](3D-Capability-Issue-Map) distinguishes current partial support from rows still needing a bounded contract. Intersections/trims/Boolean/details/assemblies/drawings and representative quality are not complete.
 
-# 3D Library Backlog
+## Completion rule
 
-## Current next contracts after usable module prototypes
-
-CAD667 rational Curve join (native dependency661); Loader666 opt-in Curve consumers (native dependencies661+663); Motion668 deterministic markers (after662); Canvas2D669 Scenev1adaptiveQ/Cstrokes (after664); Viewer670 external Motion bindings/displayTRS (665+659 andGPU-owned per-entry backend). Each is separately frozen/assigned, compatibility limits and actualrun gates initsIssue. Original6publicmoduleprototype integration is separate from these children and professional validation.
-
-[Current cross-Execute progress and exact dependencies](3D-Library-Progress)
-
-## Source of truth and workflow
-
-[Goal660](https://github.com/barocss/barocss/issues/660) and [living specification](3D-Library-Specification) define the library product family. This page organizes work; every executable scope, bug, consumer adoption and validation debt belongs in linked GitHub Issues. Wiki never substitutes for an Issue. Owner requests continuously updated specs from actual commits/runs.
-
-Status vocabulary: planned, frozen-ready, active-claimed, native-implemented, prototype-integrated, fully-validated, npm-published. Exact task/merge proof required; a child prototype does not finish commercial CAD or all library quality.
-
-## Current prioritized execution
-
-| Order | Issue/module | Owner and dependency | Observable checkpoint |
-|---|---|---|---|
-| Done | Original Motion659 | GPU integrated91570332, originaldb0b803a preserved | Four actual affected build/API exits0 plus isolated known-pose3D browser proof |
-| 2 | Motion 662 clip assetcodec | ExecuteMotion; native c3742ece, integration after completed659 | Producer/coldreader/actual Save/Open3D at0/2/4s,1111bytefile, preservedIDs/−0 |
-| 3 | CAD661 adaptive Curve samples | ExecuteCAD; native fcdac330 reported onpublic89d043fd, consumerintegrationpending | Originaldomains/points/finitechordestimates/qualityobservations/refusals/source&compiled API |
-| 4 | Loader663 native Babylon | ExecuteLoader; native eb8fbd3e reported, SDK9.29.0;GPUlockintegrationpending | Realnative Model→BabylonMesh/VertexData/localURL/owneddispose; CPU and browserproofseparate |
-| 5 | Canvas2D 664 | NewExecuteCanvas2D; ownpackage/demo, base16dd7c | Logicalpx/Ydown retained frame/rectline/clipping/layers/panzoom/hitdrag/SaveOpen |
-| 6 | Viewer 665 | NewExecuteViewer; own GPUpubliccomposition proposal ownedbyGPU, existingnative658 | Real2 native Surfaces together/fitcamera/orbitpanzoom/qualifiedselection/lifecycle |
-
-GPU owns allroot/shared/static/policy/lock/catalog deltas andserial integration. Each originalchild reconciled once; no duplicatedWork/merge/parent campaign. CADengine handoffs reach bothGPU+Loader at native completion andexactintegratedavailability. NewCanvas/Viewer ownerrequests are explicitexceptions to old no-new Work text; no newmodel/scheduler/Review/publication.
-
-## Library-specific next directions
-
-- **CAD**: generalgeometry/topology/trim/intersections/Boolean/detail/features/constraints/documentgraphs/NURBS/assemblies/drawings/robustexchange under503/535/537. Adaptive Curve sampling is a reusablefreeformAPI, notanother fixture-only endpoint.
-- **Loader**: finishnative Three/Babylon contracts; actualCurve-display consumption after661, laterexplicitnative frame/document/other-target adapters. Existingunsupported source 1/2/feature/assembly/holefaceDTO remainunsupported.
-- **Motion**: native 659+662 integration first; marker/event crossing, composition/blend/transitions, glTFtrack adapters andprofessional numerical/version/resource/performancephase planned662. Corealgorithms andtargetadapters separate.
-- **Canvas2D**: firstretainedprimitivecanvas; thenconcretevector/text/images/advancedclip/filter/color/input-accessibility contracts. Design-doc/editor-core components/history/collaboration are separateplannedlayers, not Figma-parityclaims.
-- **Viewer**: firstown GPU/native Loader composition; laterMotion, annotations/displaymeasurements/section/explodedviews/formats/scale. NativeCADquery authority separate fromapproximatevisibletrianglepicking.
-- **Spatial/Interaction/Physics**: researchedcandidates659; validateactual consumer need andboundedcontract beforeopening moreWorks.
-
-## Verification and release phase
-
-Current gate implement→affected build→shortrealAPI/source/file/browser→continue. Keepfirst failures, unsupported input/resources/adoptionlimits andoriginalfullproof. Broadunit/numerical/readers/packed/archive/parity/check/full guards/gallery/workspace/performance/Review remainexplicitlydeferred, notpassed. Professionalvalidation requireslaterrepresentativeconsumers andmeasuredrequirements. No verify-local.py.
-
-Publiccompiledpackages/modules andactual npmpublication aredifferent; actual registry/product push/PR/deploy/release stillrequiresseparateauthorization. Preserve user scenes/tabs/hosts, inheritedrender/kiosk andapprovedRelease0.12.2.
+Before implementation: requirement -> exact spec -> bounded Issue -> observable acceptance. After implementation: clean native commit/build/actual result -> serial integration receipt -> named consumer adoption where claimed. Historical native evidence is retained, not rerun or promoted to another stage. Deferred broad quality work stays tracked; no new test campaign, release or publication gate follows from this documentation cleanup.

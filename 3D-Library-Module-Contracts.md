@@ -1,0 +1,117 @@
+# Module contracts — specification revision 1
+
+Parent: [Product specification](3D-Library-Specification), [#699](https://github.com/barocss/barocss/issues/699). Source snapshot `19ccd0748e48f461fa6414c28c0c6dbc8b135111`, 2026-10-08. This page states actual current public boundaries and explicitly planned extensions. Exact Issue receipts remain the evidence for each stage.
+
+## GPU
+
+**Scenario:** render admitted native Surface packets with independent display poses; retain original packets while moving the camera and refusing unsafe candidates.
+
+Current entry points include `compileGpu`, `mountScene`, `mountMesh`, `mountMeshViewport` and `mountMeshScene`. The own scene front end parses source to ranged AST, semantic scene data/IR and generated WebGL2 shaders. Its admitted primitive/source profiles are specified in [GPU language](GPU-Manual-Scene-Language) and [compiler pipeline](GPU-Compiler-Pipeline); raw arbitrary GPU programs are not an implied API.
+
+`MeshSceneEntry = {packet,color,transform?}`. Complete pose is `{translationMm,rotationXYZW,scale}`. Common options carry `mmToSceneUnit`, scene-unit `translate`, RGB `background` and optional camera. Absent transform uses the previous complete mesh lowering path. Pose formula:
+
+```text
+p_scene = commonTranslate + mmToSceneUnit * (translationMm + R * (scale * p_nativeMm))
+n_scene = normalize(R * (n_native / scale))
+```
+
+Current pose profile: finite translation ±10000 mm; scale [0.001,100]; quaternion XYZW components [-1,1], unit norm tolerance 1e-9, normalized only for computation. Packet0 allows at most 4096 vertices / 7938 triangles and preserves native UV/IDs/winding. Mesh scenes admit 1..4 distinct packets. Final Float32 positions are within ±1000 scene units. Frame limit is4096 per axis and4194304 pixels.
+
+Valid: an actual original packet with opaque `color:[0.2,0.6,0.9]`, identity quaternion and `scale:[1,2,1]`. Invalid: zero/negative scale, nonunit quaternion, unknown/accessor fields, collapsed Float32 triangles or an unsafe second entry. Validate the complete candidate before adopting it; old entries/options/bounds/pixels remain on refusal. `entries/options/bounds` are owned copies. Dispose only created GPU resources; context loss requires an explicit new mount.
+
+[#679](https://github.com/barocss/barocss/issues/679) defines planned/current-author `mountPrimitiveScene` with discriminated `surface` and genuine native `curve` sample entries, explicit matching basis, one shared depth buffer and width1-device-pixel unlit lines. Its author build is not a completed browser/consumer checkpoint. [#717](https://github.com/barocss/barocss/issues/717) specifies configurable mesh lighting; current ambient/directional lighting is fixed. No configurable shadows/PBR/WebGPU support is inferred.
+
+Acceptance: actual native packet -> public compiled GPU -> uploaded positions/normals/indices and visible frame; independent pose/bounds/depth observation, invalid-candidate retention and zero owned resources after disposal. [#670](https://github.com/barocss/barocss/issues/670), [#665](https://github.com/barocss/barocss/issues/665), [GPU manual](GPU-Manual).
+
+## CAD
+
+**Scenario:** compile own source, inspect/edit native coefficients or run a declared geometry/topology operation, then export or hand the result to a consumer without replacing source authority with a mesh.
+
+`compileCadModel(source,{sourceVersion:0|1|2})` returns the actual success Model/IR or structured ranged diagnostics. Model0 uses mm and contains Curve/Surface records. Curve degree/knots/controlPoints/weights and Surface U/V grid/degrees/knots/weights retain original parameter domains. [Native profiles](CAD-Native-Model-Spec) distinguish broad core admission from narrower operation profiles.
+
+Example actual source0 input:
+
+```css
+@model curve_part {
+  version:0; length-unit:mm;
+  @curve #profile {
+    type:nurbs; degree:2; knots:[-2,-2,-2,7,7,7];
+    control-points:[[0,0,0],[30,20,5],[60,0,0]];
+    weights:[1,1.5,1];
+  }
+}
+```
+
+Native point/tangent queries use original parameters. Pole/weight edits, knot insertion, splits/regions and reversals are separately versioned/familied APIs; their supported limits and refusal rules must not be pooled into one unlimited kernel claim. Invalid: decreasing knots, nonfinite coefficients, nonpositive weights, stale/foreign qualified references or an operation beyond its actual capacity. Successful edits return copied owned native/source data. Rejection leaves caller inputs/prior accepted results intact. CPU data use caller ownership/GC; native data do not own renderer disposal.
+
+The document/reference/migration/export product gaps are [#712](https://github.com/barocss/barocss/issues/712), [#713](https://github.com/barocss/barocss/issues/713), [#714](https://github.com/barocss/barocss/issues/714), [#715](https://github.com/barocss/barocss/issues/715). Wider Curve refinement/reversal does not alter old16-pole adaptive readers; #696 must define the new sampler/consumer version.
+
+Acceptance: actual own source -> native operation -> saved source/native file -> independently reopened compiled API result; compare original IDs/domains/coefficients and requested changes, native derivative/uncertainty refusals and invalid input. General solidity/G1/G2/manufacturing accuracy requires separately defined evidence. [CAD manual](CAD-Manual).
+
+## Loader / native interop
+
+**Scenario:** load an actual native source0 model into neutral results or an explicitly chosen renderer target, preserving exact source/model identity and qualifying derived display buffers.
+
+`parseBaroCadSource(source,{sourceVersion:0,countU,countV,unitsPerMillimeter,curveDisplay?})` returns owned `{source,model,diagnostics,surfaces,curves,unrenderedCurveIds}`. Neutral URL loading uses the actual bounded/abortable transport. Default Curve IDs remain unrendered; `curveDisplay` explicitly enables native16-pole adaptive samples with original parameters. Existing target entries are optional, not transitive requirements of neutral imports.
+
+Valid: source0 with a real admitted Surface, grid 2..17 per axis and `unitsPerMillimeter:0.001`. Invalid: unsupported source version, duplicate/foreign records, unsafe native sample/target setup, explicit abort or a format/version the adapter does not support. Original mm/authored XYZ is scaled once. Native UV is not normalized texture UV; target buffers and GLB are derived. Dispose only objects/materials/resources allocated by the adapter, not caller Engine/Scene/camera.
+
+| ID | API and input → output | Current stage and issue |
+|---|---|---|
+| LDR-01 | `./native` `parseBaroCadSource(text, options)` and `loadBaroCadSource(url, options, transport?)` → original source, native Model, Surface packets/meshes, Curve previews or unrendered Curve IDs. Source version 0 only. | Prototype integrated [#658](https://github.com/barocss/barocss/issues/658), [#666](https://github.com/barocss/barocss/issues/666), [#675](https://github.com/barocss/barocss/issues/675). |
+| LDR-02 | `./three` `BaroCADLoader.parse/load/loadAsync/loadAbortable` → actual Three Group/Mesh and optional Line objects alongside LDR-01 data. | Prototype integrated [#658](https://github.com/barocss/barocss/issues/658), [#666](https://github.com/barocss/barocss/issues/666), [#671](https://github.com/barocss/barocss/issues/671). |
+| LDR-03 | `./babylon` `BaroCADBabylonLoader.parse/loadAsync/loadAbortable` → actual Babylon meshes and optional Curve lines alongside LDR-01 data. Caller configures a right-handed Scene. | Prototype integrated [#663](https://github.com/barocss/barocss/issues/663), [#666](https://github.com/barocss/barocss/issues/666), [#671](https://github.com/barocss/barocss/issues/671). |
+| LDR-04 | `baroCadSourceToGLB` and display encoders → bounded display GLB with Surface triangles and opt-in Curve line strips. A Three `GLTFLoader` may read this display asset; it does not read native `@model` text or restore editable NURBS. | Prototype integrated [#656](https://github.com/barocss/barocss/issues/656), [#685](https://github.com/barocss/barocss/issues/685); [integration receipt](https://github.com/barocss/barocss/issues/685#issuecomment-6054800267). |
+| LDR-05 | Qualified Curve hit association retains original Curve context separate from display segment IDs. | Prototype integrated [#682](https://github.com/barocss/barocss/issues/682); [integration receipt](https://github.com/barocss/barocss/issues/682#issuecomment-6054768012). |
+| LDR-06 | `./pixi3d` native source0 Surface adapter, pinned to Pixi3D 2.5.0/PixiJS 7.2.4. It returns original Model/IDs, an owned `Container3D` root, `{surfaceId, mesh}` bindings and idempotent disposal. Curves remain unrendered; `curveDisplay` refuses. | Native implemented at `569fd30c` + `07f9bd65`, [#690 browser/build receipt](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157). Integration pending; no PixiJS v8 claim. |
+| LDR-07 | `./model-set` `loadBaroCadModelSet` reads 1–4 separate source0 HTTP(S) assets into qualified `{aliasId, url, result}` entries without renaming native Models or creating renderer objects. Version 0 manifest has explicit URL and parse options per entry, bounded byte progress, cancellation and atomic refusal. | Native implemented at `2ff3135d`, [#693 build/HTTP/browser receipt](https://github.com/barocss/barocss/issues/693#issuecomment-6055765121). Integration pending; no assembly placement/constraint claim. |
+| Entry/API | Input and actual output | Evidence/status |
+|---|---|---|
+| copyCadPreviewPacket / prepareCadPreviewMesh / encodeCadPreviewGlb | SharedPreviewPacket v0→owneddisplay buffers/GLB | 656 adopted via public 657, actualCAD/GPU/Three consumption |
+| prepareOwnNativeFaceMesh / encodeOwnNativeFaceMeshGlb | Nativeface-displayDTO→owneddisplay buffers/GLB withqualifiedmetadata | Nativeface conversion actual656 consumer; generaltrim/solid preservation not implied |
+| ./native parseBaroCadSource | OriginalsourceVersion 0 @modeltext→native Model/preview/meshes/unrenderedCurveIds | Prototype-integrated 65889d043fd |
+| ./three BaroCADLoader.parse/load/loadAsync | Same native text→actualThreeBufferGeometry/Mesh group plusoriginal data | Task/merge build andactual file/HTTPload4exits0 |
+| ./babylon BaroCADBabylonLoader | Same native text→actualBabylonSceneMesh/VertexData plusoriginal data/owneddispose | Native663 completion reported, integration pending |
+| Pixi native adapter | Planned | No native load proof |
+
+Source embedding in GLB is untrusted reference text, not proof that imported geometry/history/constraints match. A wide native Curve cannot be silently accepted by an older display profile. [Loader manual](Loader-Manual), [author's #699 contribution](https://github.com/barocss/barocss/issues/699#issuecomment-6055338485).
+
+Acceptance: real native source/file/URL -> neutral/target objects or encoded/decoded asset; original IDs/domain/unit/frame, visible/read-back target result, abort/invalid retention and owned cleanup. Pin and record the actual SDK target version. No general STEP reader or target replacement kernel is implied.
+
+## Motion
+
+**Scenario:** sample or play exact target TRS from caller-provided time, return owned poses/events and let the host explicitly adapt them to display geometry.
+
+`createMotionClip`, `sampleMotionClip`, `createMotionPlayer`, clip/marker-file codecs, marker timelines, `sampleMotionBlend`, cubic timing and absolute-time range timeline APIs are present at the source snapshot. Existing clip0 bounds:64 targets,192 tracks,256 keys/track,4096 total keys, duration≤3600 seconds, translation±10000 mm, scale[0.001,100], unit XYZW norm tolerance 1e-9. Rotation supports declared STEP/shortest SLERP; authored endpoints retain their values.
+
+Valid: target `part-a` translation keys at0 and2 seconds with values `[0,0,0]` and `[20,0,0]`; declared LINEAR sampling at1 second gives `[10,0,0]`. Invalid: out-of-range time/values, malformed keys, duplicate/foreign targets or incompatible blend context/tracks. Declare whether refusal preserves player state/events. The caller owns its clock; Motion owns copied clip/pose/event data and no CAD or renderer resources. The published [MOT-01..08 matrix](Motion-Manual) is the current Motion evidence ledger.
+
+Clip file0 and marker-file0 are distinct envelopes with context/version checks. Native authored part XYZ/mm must be explicitly mapped to renderer coordinates. Motion is neither a CAD edit nor a scene hierarchy. Transition #692 has an Integration receipt at `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65`; Viewer adoption remains separate. Motion adapter #718 is an open follow-up. [#701](https://github.com/barocss/barocss/issues/701) owns detailed current API/default/event/file reconciliation; use it with [Motion manual](Motion-Manual), without duplicating that decision.
+
+Acceptance: actual compiled clip/file -> known pose/time/event result and a named consumer where claimed; preserve first failures and report source/integration/consumer/publication stages separately.
+
+## Canvas2D
+
+**Scenario:** edit/display an owned logical-pixel scene with explicit node kinds and assets, hit it in the same accepted transform/clip space, and refuse unsupported layouts.
+
+Current source exports Scene versions 0..4 with `unit:'logical-px'`, contextId and owned nodes. X is right, Y is down. Scene0 has group/frame/rect/line; Scene1 adds M/L/Q/C/Z strokes; Scene2 distinguishes even-odd fill/stroke paths; Scene3 adds image nodes with caller-owned RGBA assets; Scene4 adds semantic glyph runs from supplied atlases. These versions must not be relabelled into one incompatible scene schema.
+
+Valid: a version3 image node references a previously admitted owned RGBA asset with explicit sampling/source rectangle; a version4 glyph run uses declared atlas rectangles and text ranges. Invalid: missing assets, unsafe dimensions/rectangles, incompatible scene versions, invalid paths/clip transforms or a disposed/lost renderer. Transform, layer, nested frame clip, view pan/zoom and hit policies must match actual display; alpha/color/asset ownership are declared. Asset/node serialization and disposal are separate from a complete document/editor model.
+
+Supplied glyph quads do not establish shaping, font layout or editable text. SVG import, nonzero fills, exports, asset bundles, Boolean paths, host command/history/selection/text editing and measured scale work have separate #702–#710 cards. [Canvas2D product specification](Canvas2D-Product-Specification) owns their exact formats/limits; preserve its current author's edits.
+
+Acceptance: actual versioned scene/asset -> WebGL buffers/pixels/hit result, invalid scene/asset retention and resource lifecycle. Image/text browser decoding and general SVG support are not inferred from owned RGBA/atlas data.
+
+## Viewer
+
+**Scenario:** load real native models, fit/move the camera, inspect qualified approximate visible geometry, measure original native parameter points and apply externally sampled display poses.
+
+Current APIs include `createViewer/loadNative/setPackets/fit/setView/orbit/pan/zoom/pick/resize/getState/dispose`, `applyMotionFrame/resetMotion` and native Surface/Curve/mixed point measurement specializations in the source snapshot. Current Surface load profile uses source0, grid 2..17 and1..4 Surface objects; mixed display/pick is #688 and depends on actual #679 readiness.
+
+Valid: Surface reference `{modelId,surfaceId}` plus original U/V inside that Surface's domain, or Curve reference `{modelId,curveId}` plus original t for native queries. Screen `pick` returns approximate triangle/native-UV association and ambiguity; it does not solve an exact NURBS ray intersection. Invalid: missing/foreign/stale refs, unsupported source/basis, unsafe display poses or unmatched Motion context/targets. Candidate refusal preserves the relevant native/display/camera/selection/measurement state. Successful load resets state as documented. Dispose only Viewer-created resources; do not own the caller's Motion clock/clip/canvas.
+
+Native point distance is Euclidean separation in original authored XYZ/mm. It is not display/assembly distance, Curve length or a certified drawing dimension. [#697](https://github.com/barocss/barocss/issues/697) and [#700](https://github.com/barocss/barocss/issues/700) specify one typed native-point measurement entry while retaining explicit compatibility with existing methods. Do not silently remove already integrated specializations or claim that the new common API is implemented.
+
+Curve `parameterApprox` from accepted displayed segments is distinct from a native point evaluated at that parameter. Native Curve IDs are not automatically B-Rep edge IDs. Selection occlusion/clipping/tie policy and limits belong in #688 before implementation. [Current Viewer v0 contract](Viewer-v0-Contract).
+
+Acceptance: actual native source -> our own GPU canvas -> camera/selection/native-query/Motion behavior with visible/read-back evidence, invalid candidate retention and owned cleanup. No substituted renderer, exact topology certificate or hidden playback is implied.
