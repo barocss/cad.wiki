@@ -41,3 +41,9 @@ The one-Line consumer remains a child of full [#547](https://github.com/barocss/
 ## Navigation and remaining authority
 
 [Current family specification](3D-Library-Specification) · [Module contracts](3D-Library-Module-Contracts) · [CAD manual](CAD-Manual) · [Loader manual](Loader-Manual) · [Commercial CAD backlog](CAD-Feature-Backlog). Native, locally integrated, actual named consumer, full validation and publication remain separate; no package publication or product push follows from this ledger.
+
+## Three-section loft and actual particle-depth dependencies
+
+CAD847 is locally integrated615a0b302aca445fa3043412d983bd25f6fc77f9, [actual native receipt](https://github.com/barocss/barocss/issues/847#issuecomment-6063133624). It interpolates exactly three compatible original sections at V0/.5/1 with positive homogeneous coefficients; general loft/sweep/BRep/solid remains open. GPU853 is planned; Loader855 base consumer is integrateda825def43b40846d0795c8f8badb492a15529c08 ([actual Three receipt](https://github.com/barocss/barocss/issues/855#issuecomment-6063376294)); owner-narrowed854 is the separate edited-middle rebuild after855. No native854 proof is assumed.
+
+Physics814 has a real shared-WebGL2-context/camera/frame/depth need for native CAD plus256 admitted fluid particles. GPU850 and Viewer851 are planned interfaces, not runtime support. Host owns simulation/clock/metre conversion; GPU uses scene units. Genuine depth occlusion and submitted count are distinct. No extra renderer/canvas/SVG/blit or always-visible workaround, no GPU solver/CFD/native collision certification.
