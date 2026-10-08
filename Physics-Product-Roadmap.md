@@ -17,7 +17,7 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 ## Ordered Issues
 
-**PHYS-01..03** have separate local Integration receipts. **PHYS-04** has a clean native package commit and compiled analytic rotation proof; its local Integration receipt is pending. The later 3D Issues remain planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01..04** have separate local Integration receipts. **PHYS-05** has a clean native package commit and compiled oriented-collider proof; its local Integration receipt is pending. The later 3D Issues remain planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
@@ -25,8 +25,8 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 | PHYS-01 | A real native Surface follows a Physics pose in Viewer; contact and proxy are visible without CAD source edits | #749, #751 | [#764 Integration receipt](https://github.com/barocss/barocss/issues/764#issuecomment-6058767629); locally integrated |
 | PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | [#765 Integration receipt](https://github.com/barocss/barocss/issues/765#issuecomment-6058835499); locally integrated |
 | PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | [#766 Integration receipt](https://github.com/barocss/barocss/issues/766#issuecomment-6058871782); locally integrated |
-| PHYS-04 | Dynamic spheres have unit orientation, angular velocity, inertia and torque with explicit frame/units; oriented box collision is later work | PHYS-02 | [#767 native receipt](https://github.com/barocss/barocss/issues/767#issuecomment-6058903592); Integration pending |
-| PHYS-05 | Moving oriented box/capsule primitives collide and exchange linear/angular impulse | PHYS-04 | [#768](https://github.com/barocss/barocss/issues/768); planned |
+| PHYS-04 | Dynamic spheres have unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | [#767 Integration receipt](https://github.com/barocss/barocss/issues/767#issuecomment-6058980729); locally integrated |
+| PHYS-05 | Moving oriented boxes and capsules collide with admitted primitives and exchange linear/angular normal impulse at one point | PHYS-04 | [#768 native receipt](https://github.com/barocss/barocss/issues/768#issuecomment-6059030554); Integration pending |
 | PHYS-06 | Tangential friction and resting contacts support a measured small stack without uncontrolled drift | PHYS-05 | [#769](https://github.com/barocss/barocss/issues/769); planned |
 | PHYS-07 | Fixed and hinge joints connect admitted bodies with bounded anchors, limits and reaction output | PHYS-06 | [#770](https://github.com/barocss/barocss/issues/770); planned |
 | PHYS-08 | An opt-in fast-body collision path prevents a specified sphere/fixture tunneling case | PHYS-05 | [#771](https://github.com/barocss/barocss/issues/771); planned |
