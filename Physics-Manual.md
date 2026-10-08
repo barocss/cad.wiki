@@ -14,6 +14,8 @@ The first engine models translational spheres against supported spheres/static a
 
 This extension is **native implemented, not locally integrated**. The v0 API and limits below describe the locally integrated checkpoint. Do not treat the extension as a merged or published package until its own Integration receipt exists.
 
+[PHYS-03 #766](https://github.com/barocss/barocss/issues/766#issuecomment-6058783562) is another clean native child, `dabeb917a224084bf42a84dc385c0748a9d4d793`, based on PHYS-02. It adds last-step begin/stay/end `events`, static/kinematic `sensor:true` overlap without response, and bounded `overlapSphere`/`raycast` queries against current sphere/axis-aligned-box bodies. A compiled probe checked sensor pass-through, physical contact transitions, 0.8 m ray hit, copied events and invalid-query retention. See its [frozen contract](https://github.com/barocss/barocss/issues/766#issuecomment-6058738723). It is also **native implemented, not locally integrated**; Integration must adopt PHYS-02 first.
+
 ## API and data ownership
 
 `createPhysicsWorld(config)` returns `getState()`, `step(fixedStepSeconds)` and `dispose()`. Config has `fixedStepSeconds`, `gravityMps2:[x,y,z]` and `bodies`.

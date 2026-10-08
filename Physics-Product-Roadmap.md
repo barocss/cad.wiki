@@ -17,14 +17,14 @@ The first target is **bounded interactive assembly preview**, not engineering ce
 
 ## Ordered Issues
 
-**PHYS-01** has a clean native Viewer consumer and actual browser proof. **PHYS-02** has a clean native package extension and compiled consumer proof. Both still need separate local Integration receipts. The later Issues are planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
+**PHYS-01** has a clean native Viewer consumer and actual browser proof. **PHYS-02** and **PHYS-03** have sequential native package commits and compiled consumer proofs. All three still need separate local Integration receipts. The later Issues are planned. Their API and numeric thresholds must be frozen in each Issue before code, using real consumer fixtures. The owner may refine or split an Issue when evidence requires it; preserve its original requirement and links.
 
 | Order | Product result and boundary | Depends on | Issue / stage |
 | --- | --- | --- | --- |
 | PHYS-00 | Independent fixed-step sphere/contact v0, SVG host proof | — | [#751](https://github.com/barocss/barocss/issues/751) locally integrated |
 | PHYS-01 | A real native Surface follows a Physics pose in Viewer; contact and proxy are visible without CAD source edits | #749, #751 | [#764 native receipt](https://github.com/barocss/barocss/issues/764#issuecomment-6058605018); Integration pending |
 | PHYS-02 | The host can apply a bounded linear force/impulse and control a kinematic target at a declared step | PHYS-01 consumer | [#765 native receipt](https://github.com/barocss/barocss/issues/765#issuecomment-6058706829); Integration pending |
-| PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | [#766](https://github.com/barocss/barocss/issues/766); planned |
+| PHYS-03 | Begin/stay/end contact events, bounded sensors and simple overlap/ray queries let a host react to the simulation | PHYS-02 state rules | [#766 native receipt](https://github.com/barocss/barocss/issues/766#issuecomment-6058783562); Integration pending |
 | PHYS-04 | A rigid body has unit orientation, angular velocity, inertia and torque with explicit frame/units | PHYS-02 | [#767](https://github.com/barocss/barocss/issues/767); planned |
 | PHYS-05 | Moving oriented box/capsule primitives collide and exchange linear/angular impulse | PHYS-04 | [#768](https://github.com/barocss/barocss/issues/768); planned |
 | PHYS-06 | Tangential friction and resting contacts support a measured small stack without uncontrolled drift | PHYS-05 | [#769](https://github.com/barocss/barocss/issues/769); planned |
