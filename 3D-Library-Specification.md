@@ -1,108 +1,82 @@
-## Current Physics direction — 2026-10-08
+# Own 3D library specification
 
-Viewer-owned pose input [#749](https://github.com/barocss/barocss/issues/749), independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and own Physics v0 [#751](https://github.com/barocss/barocss/issues/751) are locally integrated. The [#750 Integration receipt](https://github.com/barocss/barocss/issues/750#issuecomment-6058319316) records the package and example removal at `d57b2c23677d0e8f3a109873f4c070658eb3bf80`. Historical [Motion manual](Motion-Manual), Issues and Git evidence remain. [Physics Manual](Physics-Manual) records the implemented bounded API. [Physics product roadmap](Physics-Product-Roadmap) gives ordered next Issues. Planned rows are not implemented APIs or npm publication.
+Revision **2 — 2026-10-08**, Planner documentation maintenance under [#660](https://github.com/barocss/barocss/issues/660). Fixed source inspection: local integration `0698a58831fe21bbcfb83ea9d6fd3957fc4c87fe`. This page is a current contract index and acceptance model. It does not add APIs, rerun builds or replace author-owned manuals. Newer module receipts can advance their own stages independently.
 
-Spatial and Interaction remain demand-based candidates. Shader [#744](https://github.com/barocss/barocss/issues/744) is a separate assessment.
+## Target and authoritative navigation
 
----
+Provide independently usable **GPU, CAD, native Loader/interop, Canvas2D, Viewer and Physics** libraries with our own implementations. [Product Vision](3D-Library-Product-Vision) states current roles. [Commercial CAD #503](https://github.com/barocss/barocss/issues/503) and [CAD Feature Backlog](CAD-Feature-Backlog) retain general geometry/topology, parametric parts, NURBS/freeform, features/constraints/documents, assemblies, exchange and professional quality. Editors/examples exercise the libraries; external projects are references or named consuming adapters, not replacement engines.
 
-## Historical specification snapshot
+Viewer owns direct display pose after #749; independent Motion package/examples were retired by #750. [Motion Manual](Motion-Manual), original Git/Issues and [complete revision1](3D-Library-Specification-Revision1-History) remain historical. This does not certify a replacement for every old animation API or perform registry deprecation.
 
-The content below preserves the earlier product and implementation state. For current Physics scope and status, use the links above.
+Use [Module Contracts](3D-Library-Module-Contracts), [Capability-to-Issue Map](3D-Capability-Issue-Map), [Backlog](3D-Library-Backlog), [compiled Quickstart](3D-Library-Quickstart) and each author-owned manual below. A historical or planned example is not an accepted current API.
 
-# Own 3D library product specification
+## Package and public entry contract
 
-Specification revision: **1 — 2026-10-08**. Author: Execute GPU, directly assigned by the owner under [#699](https://github.com/barocss/barocss/issues/699). Product source snapshot: local integration `19ccd0748e48f461fa6414c28c0c6dbc8b135111`; Wiki base `addb4ec48e5b9ebb27dd2b0caf861238fbc08783`. Module-owned ledgers include independently recorded newer receipts. This revision defines current contracts and required product behavior. It does not publish packages or certify commercial CAD quality.
+All six manifests at the fixed source SHA declare `private:false` and `publishConfig.access:public`. GPU version is `0.0.0`; the other five are `0.0.0-experimental`. Normal root imports point to compiled `dist/index.js` with `dist/index.d.ts`.
 
-## Read this specification
-
-1. [Module contracts and valid/invalid examples](3D-Library-Module-Contracts).
-2. [CAD native data and source profiles](CAD-Native-Model-Spec).
-3. [Canonical CAD document requirements](CAD-Document-Contract).
-4. [NURBS authoring and boundary contract](CAD-NURBS-Authoring-Contract).
-5. [Complete capability-to-Issue map](3D-Capability-Issue-Map).
-6. [Executable backlog and selection rules](3D-Library-Backlog).
-7. [Evidence-based Spatial/Interaction/Physics expansion](3D-Library-Expansion-Requirements).
-8. [Compiled library quickstart](3D-Library-Quickstart).
-
-Detailed current module ledgers: [Loader LDR-01..12](Loader-Manual), [Motion MOT-01..11](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](Canvas2D-Product-Specification). Their author-owned contracts are retained.
-
-[The previous specification](3D-Library-Specification-History-2026-10-08) preserves all earlier receipts. Historical task order and old pending-status tables are not the current contract.
-
-## Product and module responsibilities
-
-The product is an independently usable family of our own GPU, CAD, Loader, Motion, Canvas2D and Viewer libraries under [#660](https://github.com/barocss/barocss/issues/660). Commercial CAD [#503](https://github.com/barocss/barocss/issues/503) includes general geometry, topology, features, constraints, documents, assemblies, drawings and interchange. Editors and demos consume these libraries.
-
-| Module | Owns | Does not establish by itself |
+| Package | Source-declared public entry points | Contract owner/navigation |
 |---|---|---|
-| GPU | Rendering language/compiler/IR, display buffers, camera and owned rendering resources | Native CAD validity, certified boundaries or physics |
-| CAD | Native source, geometry, topology, feature/parameter/constraint semantics and native queries | Display visibility, screen picking or universal renderer frames |
-| Loader | Native source loading, qualified identity transport and explicit target/display adapters | A replacement CAD kernel or exact topology from GLB |
-| Motion | Own pose sampling, explicit time/playback/event/transition semantics | CAD edits, renderer ownership or a hidden clock |
-| Canvas2D | Own logical-pixel scene, vector/image/glyph display and hit/lifecycle behavior | A text shaping engine, CAD kernel or editor history by implication |
-| Viewer | Camera/selection/inspection composition over actual GPU and native Loader | Exact NURBS picking, certified dimensions or implicit assembly transforms |
+| `@barocss/gpu` | root; explicit `./source` TypeScript entry for repository development | [GPU compiler](GPU-Compiler-Pipeline), [render/lifecycle](GPU-Manual-Rendering-and-Lifecycle) |
+| `@barocss/cad` | root | [CAD manual](CAD-Manual), [native source](CAD-Native-Model-Spec), [document](CAD-Document-Contract), [NURBS authoring](CAD-NURBS-Authoring-Contract) |
+| `@barocss/cad-interop` | root, `./native`, `./document`, `./three-document`, `./three`, `./babylon`, `./pixi3d`, `./model-set` | [Loader manual](Loader-Manual) records target versions, actual runs, frame/units and limits |
+| `@barocss/canvas2d` | root, `./document` | [Canvas2D product specification](Canvas2D-Product-Specification) and its linked implementation Issues |
+| `@barocss/viewer` | root | [Viewer v0 contract](Viewer-v0-Contract) and actual consumer receipts |
+| `@barocss/physics` | root | [Physics manual](Physics-Manual), [Physics roadmap](Physics-Product-Roadmap) |
 
-Integration alone adopts completed product deltas and writes shared root/lock/policy files. Each module selects one real ready task. The owner directly assigned this documentation transaction; it does not resume paused #629, alter another module's current claim, or create a release gate.
+This table verifies manifest/source declarations, not fresh compiled import or registry availability. Compiled JavaScript/types/build/run proof belongs to each exact native/Integration receipt. [#657](https://github.com/barocss/barocss/issues/657) retains the original GPU/CAD/interop public conversion proof. Source-first development may use explicit source aliases/entries within a host; keep normal dist consumer exports and check one affected compiled checkpoint after the completed change. A `/source` entry for one package does not imply every package has it.
 
-## Current contract versus product requirement
+## Versions, frames, units and identity
 
-Every capability records these fields before implementation:
+Package versions, source-language versions, IR versions, native data versions and adapter DTO versions are separate. Refuse unsupported profiles; never relabel new data as an older reader's schema or silently convert its basis.
 
-- Stable requirement ID, user/API scenario, owning module and linked Issue.
-- Exact public input/output and format/profile/version.
-- Native/source/display roles, identity and revision binding.
-- Units, coordinate frame, axis mapping and transform order.
-- Copied or borrowed data, resource ownership and disposal.
-- Accepted input family, allocation/work limits and explicit exclusions.
-- Invalid input, stale-reference and failed-candidate behavior.
-- Compatibility/migration policy and one observable valid/invalid acceptance flow.
+| Contract family | Current boundary and authority |
+|---|---|
+| CAD geometry/source | Native authored XYZ, original coefficients/knots/weights/domains/IDs; native lengths in mm. Source language/profile and compiler/model IR are separately tagged. Each operation declares its actual supported family and numerical/work capacity. |
+| Canonical CAD document1 | Current `direct-geometry` profile declares mm/rad, `authored-xyz-no-axis-conversion`, authored source0 assets and body bindings. Feature/parameter/constraint/placement/cache arrays remain empty in this profile. Logical revisions are not content certificates. SourceVersion0 is geometry language, not historical document0. Current schema/API/examples may evolve together; no automatic legacy-document layer is required. |
+| Surface PreviewPacket0 | Display contract declares mm/right-handed-Y-up/CCW and preserves authored values. A host must meet the stated basis; this is not universal CAD up-axis metadata. Native face-mesh part-XYZ adapters have their own explicit `(x,z,-y)` mapping; do not apply it to ordinary Surface packets. |
+| Curve samples0/1 | Owned sampled display points with original parameters and native Curve identity; version0/1 have separate capacity profiles. Wide native or sample support does not widen a target's old reader. [#696](https://github.com/barocss/barocss/issues/696) and per-consumer Issues define actual adoption. |
+| GPU qualified primitives2 | Original packet/sample geometry ID plus explicit display `modelId` namespace; 1..4 selected entries in this profile. Namespace qualification is display provenance, not a canonical document/assembly/topology certificate. Frame/scale/pose/color/lighting remain explicit target options. |
+| Loader native/document/model set | Retain original source and asset/body/geometry refs. Document and model-set projection keep exact logical revisions/bindings. Derived target namespaces/GLB object labels do not rewrite original IDs. A document's authored XYZ tag alone does not certify a renderer's Y-up basis. |
+| Viewer native/pose | Explicit source0 Y-up/mm input and target display scale; own pose frame/time with qualified bindings and caller basis. Same-source native point distance differs from posed/display distance. Cross-alias native distance is refused by current model-set profile. Public names containing Motion are compatibility names for Viewer-owned pose, not a Motion dependency. |
+| Canvas2D Scene0..6/document1 | Versioned logical-pixel display/scene contract with X-right/Y-down. Source inspection contains Scene0..6 types; reader support and fields remain profile-specific. Image pixels/glyph quads are caller-owned inputs copied under their own bounds; glyph display is not text shaping. A rect/path handle is a display-tree feature, not a CAD object. |
+| Physics current world API | SI m/kg/s, caller-fixed step, body IDs and named collision proxies; each consumer declares its spatial basis and mapping explicitly. Force/impulse/kinematic commands and contact/event/query results have their own bounds. No universal serialized world/document version is invented. Future rotation/oriented collision must have separate exact contracts and receipts. |
 
-Current prototype caps are support profiles, not final commercial capacity targets. A future version or wider profile requires an explicit contract and reader refusal behavior. Requirements marked planned are not accepted runtime fields.
+All identity fields bind to their own data context. Stable string IDs do not prove persistent topological naming across arbitrary edits. Bounds/capacities are declared support profiles, not measured final commercial targets. Complete limits and valid/invalid examples are in module contracts/Issues, not inferred from this summary.
 
-## Native, authored and display data
+## Data and resource ownership
 
-Native source, control coefficients, knots, weights, domains, qualified native IDs and topology are authoritative. Feature and constraint definitions are authored data. Evaluated geometry can be authoritative for a direct-geometry definition or derived from a feature; that role must be explicit.
+Native CAD source, coefficients, domain and supported topology are authoritative. Authored feature/constraint/intent data remain separate from their evaluated or cached outputs. Display Float32 triangles/lines, screen picks, camera/pose, GLB and Physics collision proxies/state are derived. Mesh diagonals are not true native boundaries; a pcurve alone does not certify a trimmed B-Rep.
 
-Display triangles, line samples, Float32 positions, camera state, Motion poses, GLB and renderer resources are derived. Mesh diagonals are not native edges. A UV parameter curve is not automatically a trimmed B-Rep boundary. Cached validity reports cannot replace native validation.
+Each selected API freezes copied/borrowed arrays, snapshots, identity/revision binding, resource ownership, atomic refusal and disposal. A refused scene/material/file/command must preserve the last accepted state where the API promises it. Dispose only owned GPU/renderer/transport resources; keep host canvas, scene and source data as declared. Do not infer a common ownership rule for every third-party adapter without its exact contract.
 
-Mutating one display pose must not mutate source, UV or coefficients. Native operations must retain unrequested authored values within their declared contract. Imported IDs and generated operation IDs are different namespaces. Stable IDs do not imply automatic persistent topology naming across arbitrary edits.
+## Actual profile receipts and remaining gaps
 
-## Version, unit and frame compatibility
+- Viewer direct pose #749 and Motion retirement #750 are locally integrated with exact receipt and native-data retention. Current [Viewer #759](https://github.com/barocss/barocss/issues/759#issuecomment-6058674707) actually displays two source files/four qualified original-ID objects, with picking/fit/native measurement/display pose/refusal proof. GPU [#763](https://github.com/barocss/barocss/issues/763#issuecomment-6058736930) proves one genuine empty/clear/restore native-Line viewport flow. Viewer clear/reload adoption is a separate author-owned Issue.
+- Loader document/body original-ID GPU adoption [#761](https://github.com/barocss/barocss/issues/761#issuecomment-6058648445) and Three document adoption [#778](https://github.com/barocss/barocss/issues/778#issuecomment-6058861884) have separate affected-build/actual file/HTTP/browser receipts. This does not establish all renderer document targets or native roundtrip through GLB.
+- CAD [#715](https://github.com/barocss/barocss/issues/715#issuecomment-6058784960) supplies actual exporter capability/loss/source-reference reports and a selected IGES/source/sidecar flow. Direct document GLB/STEP support and downstream export UI adoption remain separate. General sewing/Boolean/trims/intersections/constraint/assembly quality remains under the commercial backlog.
+- Canvas2D [#760](https://github.com/barocss/barocss/issues/760#issuecomment-6058718945) has actual vector display-tree/path/pointer/document Save/Open proof. [#762](https://github.com/barocss/barocss/issues/762) path commands and [#777](https://github.com/barocss/barocss/issues/777) host-Blob decoding are locally integrated with their own receipts; source exports do not establish every image format or text/editor capability. Rect handle #780 has a native author receipt and requires its own Integration stage.
+- Physics v0 #751 and real native-Surface/Viewer consumer [#764](https://github.com/barocss/barocss/issues/764#issuecomment-6058767629) have separate actual results. Forces/kinematic controls [#765](https://github.com/barocss/barocss/issues/765#issuecomment-6058835499) and sensor/contact/query [#766](https://github.com/barocss/barocss/issues/766#issuecomment-6058871782) are locally integrated with compiled numerical flows. Dynamic sphere rotation #767 is native-reported, not part of the fixed integrated snapshot. Exact CAD collision, oriented box contact, full rigid-body/joints/CCD and measured general numerical quality remain separate roadmap work.
 
-| Family | Current convention | Reader/conversion rule |
-|---|---|---|
-| CAD source0/1/2 and Model0 | Native authored XYZ; lengths mm, knots/weights/parameters dimensionless | Source version, IR version and Model version are separate |
-| Surface PreviewPacket0 | mm, right-handed Y-up, CCW; authored XYZ preserved | No inferred axis conversion; native/source data remain separate |
-| Native face-mesh0 | part XYZ/mm with contextual face/loop metadata | Its display bridge maps `(x,z,-y)` once; do not apply that rule to ordinary source0 packets |
-| Curve samples0 | mm, authored XYZ without axis conversion; original parameter domain | Current adaptive sampler profile has at most 16 original poles; native64-pole support does not widen this reader |
-| Motion clip0 / clip-file0 | part XYZ/mm, seconds, positive scale, XYZW quaternion | Host supplies explicit target basis and unit mapping once |
-| Canvas2D Scene versions 0..4 | logical pixels, X-right/Y-down | Scene version distinguishes strokes/fills/images/glyphs; not a CAD length frame |
-| Viewer source0 profile | Declared authored Y-up/mm; actual GPU scene scale | Screen hits and display poses do not redefine native measurement space |
-| Future canonical CAD document | Explicit native frame, unit, document/profile version and qualified references | [#712–#715](3D-Library-Backlog) define missing document/bridge/compatibility/export contracts |
+Planned GPU material language [#779](https://github.com/barocss/barocss/issues/779) has [explicit requirements](GPU-Material-Authoring-Requirements), not accepted syntax/runtime. Spatial/Interaction follow [#720 criteria](3D-Library-Expansion-Requirements); geographic Map/Geo remains a demand-based option. The primary human message in Physics says finish 3D first; Canvas2D Physics consumer [#776](https://github.com/barocss/barocss/issues/776#issuecomment-6058851869) stays deferred until the 3D Physics scope/release gates. Its frozen XY bridge is not implemented support.
 
-No universal CAD up-axis, unit scale, normalized UV or topology identity is inferred. A version or profile unsupported by a reader must be refused; it cannot be relabelled as an older DTO.
+## Requirements and acceptance stages
 
-## Acceptance and completion stages
+Every feature must name requirement ID/scenario, owner, linked Issue, exact API/format/version, native/authored/display roles, units/frame/transform order, qualified identity/revision, data/resource ownership, limits/refusals and real dependencies before implementation. Freeze one observable acceptance flow and command. Preserve current claims and use matching Issues before duplicates. Modules may create/refine necessary Issues and select their own next work; Planner maintains direction and coverage, not a fixed FIFO.
 
 | Stage | Required evidence |
 |---|---|
-| Planned | Requirement/Issue exists; unresolved schema or policy choices are explicit |
-| Contract ready | Input/output, owner, real dependencies and one acceptance flow are frozen |
-| Native implemented | Clean author commit, affected build and actual bounded native/API/file/browser result |
-| Locally integrated | Immutable delta adopted once; integration receipt states its actual checks |
-| Consumer adopted | Named consumer actually exercised the compatible API/data/frame version |
-| Fully validated | Separately defined representative accuracy, reliability, scale and interoperability requirements pass |
-| Published | Explicitly authorized registry/release action and independent artifact verification |
+| Planned | Issue and explicit unresolved choices; no accepted API claim |
+| Contract ready | Frozen boundary/dependencies and one actual acceptance flow |
+| Native implemented | Clean immutable parent/child, affected build and actual supported flow |
+| Locally integrated | Delta reconciled once and exact merged-head receipt |
+| Consumer adopted | Named target exercised the compatible version/frame/data and lifecycle |
+| Fully validated | Separately scoped representative precision/reliability/scale/interchange requirements actually pass |
+| Published | Separate owner authorization and actual registry/artifact verification |
 
-A CLOSED Issue, public package flag, source export or successful prototype smoke does not substitute for another stage. Validation debt stays in Issues. No broad campaign or publication was run to write this specification.
+A closed Issue, public flag, declared export or successful prototype does not prove another stage. Keep original first failures and complete evidence at their exact SHAs. Implement -> affected build -> one short real flow -> continue. Broad unit/reader/packed/archive/parity/check/full repository/workspace/gallery/numerical/performance/Review campaigns remain deferred; deeper required quality stays in Issues for the later phase.
 
-## Material current support and gaps
+Integration alone chooses ready serial adoption and writes shared/root/lock/static/policy under #674. Planner never implements or merges product code. Meaningful CAD native and later integrated availability go to both GPU and Loader once; actual consumer adoptions remain separate. Preserve user states/hosts, render/kiosk evidence, paused #629 and approved Release0.12.2. Keep the existing 10-minute Planner monitor settings. No automatic npm/product push/PR/deploy/release or new Work follows from this documentation revision.
 
-- GPU #670 transform and Viewer #665/#670 composition have closed implementation/integration Issues. GPU #679 mixed native Curve/Surface primitives have [native WebGL completion](https://github.com/barocss/barocss/issues/679#issuecomment-6056059408), [Viewer dependency proof](https://github.com/barocss/barocss/issues/679#issuecomment-6055753847) and [local Integration](https://github.com/barocss/barocss/issues/679#issuecomment-6056147980). Viewer #688 adoption remains separate.
-- Loader #656/#658/#663/#666/#671/#675/#682/#685 are closed with separate native/target/integration receipts. Pixi #690, model-set #693, own-GPU display projection #722, wide Curve v1 neutral/Three #728, Babylon v1 #733 and v1 display GLB/GLTFLoader #735 have local Integration receipts. The combined #680/#694 Loader Three consumer awaits Integration and GPU consumer adoption. Viewer native-measurement adoption remains separate. Their actual stages are recorded in [LDR-01..12](Loader-Manual).
-- Motion MOT-01..11 has local Integration receipts, including #718 glTF TRS import, #721 bounded GLB container and #724 finite cubic bake. #724 approximates motion between baked keys without a uniform error guarantee; existing import APIs still refuse cubic channels. Viewer #719 has an actual integrated own-GPU transition flow with native source/measurement retained. [Current manual and exact stages](Motion-Manual) distinguish native browser proof, current integrated file/API checks and named consumer adoption.
-- Canvas2D Scene versions 0..4 is represented in current source, including image assets and glyph runs. Scene assets are caller supplied; glyph display is not text shaping or editable text. Current full product/host backlog is separately documented in Canvas2D-Product-Specification.
-- Native Surface/Curve measurement specializations and the common typed native-point API are locally integrated. [#697](https://github.com/barocss/barocss/issues/697) froze their compatibility contract; [#700](https://github.com/barocss/barocss/issues/700) integrated at `73e94266789ffe940946f8827d67455c87104ccb`. The three older methods and state fields remain callable. [#719](https://github.com/barocss/barocss/issues/719) Motion transition Viewer consumer is locally integrated at `ce44dd6bd83dbf3bd18b84f9b16e0a8af5180020` with a real browser flow.
-- [#696](https://github.com/barocss/barocss/issues/696) is the wide-sampling contract gap; wider native refinement/reversal does not prove wider GPU/Loader display support.
+## Preserved specifications
 
-The [capability map](3D-Capability-Issue-Map) records partial support and remaining planned groups. General Boolean/sewing, arbitrary trims, persistent topology naming, full assemblies/drawings and commercial quality are not complete.
+[Complete revision1](3D-Library-Specification-Revision1-History) preserves the prior author/source/Wiki snapshots and all historical contracts/receipts. [Earlier original history](3D-Library-Specification-History-2026-10-08) is unchanged. Current decisions supersede only conflicting active roles/profiles; historical evidence remains available.
