@@ -29,7 +29,7 @@ These cards specify product scenarios and acceptance, not six simultaneous assig
 | CAD | #694 Surface axis reversal; #696 wide sampling; #712–#715 document contracts | Native completion/integration stages require their own receipts; native64 is not sample0/display16 support |
 | Loader | #690 native Pixi target and #693 native model-set awaiting Integration | Existing #682/#685 are closed; native #690/#693 receipts do not establish integrated or Viewer support |
 | Viewer | #688 native Curve display/picking; #697/#700 native-point API contract | Actual #679 primitive backend required; retain existing #683/#689/#695 compatibility |
-| Motion | #718 Three clip conversion adapter; #701 canonical Motion API/status | Current clip/timeline/blend/timing/range/transition APIs have their own receipts; actual consumer adoption remains separate |
+| Motion | #718 own bounded glTF TRS data adapter; #719 Viewer transition consumer; #701 Motion API/status reconciliation | Current clip/timeline/blend/timing/range/transition APIs have their own receipts; actual consumer adoption remains separate |
 | Canvas2D | #702–#710 host/history/selection/text, bundles, winding, import/export/Boolean/scale | Existing #684 images/#691 glyphs are distinct source/asset profiles; use Canvas2D-Product-Specification |
 
 The 15 CAD epics #528–#542 remain the commercial product inventory. [The requirement map](3D-Capability-Issue-Map) distinguishes current partial support from rows still needing a bounded contract. Intersections/trims/Boolean/details/assemblies/drawings and representative quality are not complete.
