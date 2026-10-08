@@ -1,10 +1,12 @@
 # Capability-to-Issue map
 
-Specification revision1 — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). This inventory has **129 stable CAD product requirement IDs** from #528–#542. Targets are copied from their actual tracker bodies; partial child links do not complete a broad target. Issue state and implementation/integration/consumer stages remain distinct.
+Specification revision2 /845 reconciliation — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). This inventory has **129 stable CAD product requirement IDs** from #528–#542. Targets are copied from their actual tracker bodies; partial child links do not complete a broad target. Issue state and implementation/integration/consumer stages remain distinct.
+
+[Audit845](https://github.com/barocss/barocss/issues/845) preserved all129 IDs. Epic-only mapping means missing explicit child links, not proof of no implementation. [Prior map](3D-Capability-Issue-Map-Pre845-History) is retained. Native/integrated/display subsets below do not complete broad targets. Integration alone owns shared product/root/lock; modules choose their own Issues.
 
 The map is complete as a requirement inventory. A row labelled **no bounded implementation child frozen yet** is a planning gap, not an executable task. Its linked existing epic owns preparation of the smallest valid child when selected. Do not start code from the broad row or mark it done from an adjacent prototype. This prevents speculative duplicate feature cards and records the remaining detailed-contract work explicitly.
 
-Six new missing cards under this revision: #712 authored envelope/data roles, #713 qualified references/frames, #714 document migration, #715 export capability/loss mappings, #716 NURBS visual selection sets, #717 explicit mesh lighting. Reuse #697/#700 Viewer, #701 Motion and current Canvas2D cards; no duplicates.
+Current subsets712–717 have their own actual receipts;714 is current-format inspection/identity or explicit source0 wrapping, not historical document migration. Viewer-owned pose and Motion retirement supersede the earlier Motion role. Reuse current module Issues/manuals; no duplicate native APIs or fixed order.
 
 Each selected implementation child must freeze exact DTO/API/version/frame/units/limits/ownership, valid/invalid examples, real dependencies and one observed acceptance flow. Canonical and NURBS details are in [document requirements](CAD-Document-Contract), [NURBS authoring](CAD-NURBS-Authoring-Contract) and [module contracts](3D-Library-Module-Contracts).
 
@@ -14,11 +16,11 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 |---|---|---|---|
 | CAN-01 | Current original geometry/construction/topology contract and exporter boundary | [#544](https://github.com/barocss/barocss/issues/544) | Baseline contract documented |
 | CAN-02 | Versioned product document with bodies, features and stable IDs | [#557](https://github.com/barocss/barocss/issues/557), [#712](https://github.com/barocss/barocss/issues/712) | Bounded feature document and integrated direct-geometry document1; broader product domains remain planned |
-| CAN-03 | Explicit units, coordinate frames and transform semantics | [#506](https://github.com/barocss/barocss/issues/506), [#643](https://github.com/barocss/barocss/issues/643), [#670](https://github.com/barocss/barocss/issues/670), [#713](https://github.com/barocss/barocss/issues/713) | Per-format frames/poses exist; common binding planned |
-| CAN-04 | Owned native geometry/topology references and persistent identity | [#634](https://github.com/barocss/barocss/issues/634), [#713](https://github.com/barocss/barocss/issues/713) | Bounded refs exist; persistent product binding planned |
+| CAN-03 | Explicit units, coordinate frames and transform semantics | [#506](https://github.com/barocss/barocss/issues/506), [#643](https://github.com/barocss/barocss/issues/643), [#670](https://github.com/barocss/barocss/issues/670), [#713](https://github.com/barocss/barocss/issues/713) | Integrated713 source-qualified revisions and explicit identity/known-axis unit mapping; general frame graphs remain open. |
+| CAN-04 | Owned native geometry/topology references and persistent identity | [#634](https://github.com/barocss/barocss/issues/634), [#713](https://github.com/barocss/barocss/issues/713) | Integrated713 native source/asset/body/geometry references and stale revision checks; general persistent topology naming remains open. |
 | CAN-05 | Feature/constraint/parameter records separate from derived caches | [#557](https://github.com/barocss/barocss/issues/557), [#558](https://github.com/barocss/barocss/issues/558), [#559](https://github.com/barocss/barocss/issues/559), [#712](https://github.com/barocss/barocss/issues/712) | Bounded authored graphs and document1 source-versus-derived roles exist; feature/constraint/cache integration remains planned |
-| CAN-06 | Schema validation, migration and backward compatibility | [#522](https://github.com/barocss/barocss/issues/522), [#642](https://github.com/barocss/barocss/issues/642), [#714](https://github.com/barocss/barocss/issues/714) | Per-file profiles exist; product migration planned |
-| CAN-07 | Exporter capability/loss/diagnostic and source-ID mapping contract | [#544](https://github.com/barocss/barocss/issues/544), [#527](https://github.com/barocss/barocss/issues/527), [#685](https://github.com/barocss/barocss/issues/685), [#715](https://github.com/barocss/barocss/issues/715) | Actual writer subsets; common report planned |
+| CAN-06 | Schema validation, migration and backward compatibility | [#522](https://github.com/barocss/barocss/issues/522), [#642](https://github.com/barocss/barocss/issues/642), [#714](https://github.com/barocss/barocss/issues/714) | Current document1 validation/identity and explicit source0 wrapping integrated714. Early canonical schema/API/examples evolve together; historical canonical readers/migration are not required. Later release compatibility is a separate owner decision. |
+| CAN-07 | Exporter capability/loss/diagnostic and source-ID mapping contract | [#544](https://github.com/barocss/barocss/issues/544), [#527](https://github.com/barocss/barocss/issues/527), [#685](https://github.com/barocss/barocss/issues/685), [#715](https://github.com/barocss/barocss/issues/715)  [#786](https://github.com/barocss/barocss/issues/786) | Integrated715 current IGES capability/loss/ref-to-output report; Loader786 separately exports derived document GLB. No general STEP or native roundtrip claim. |
 | CAN-08 | Canonical saved source versus computed geometry versus preview distinction | [#544](https://github.com/barocss/barocss/issues/544), [#642](https://github.com/barocss/barocss/issues/642) | Source/native/display roles documented |
 
 ## workspace, view and selection — [#529](https://github.com/barocss/barocss/issues/529)
@@ -51,7 +53,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
-| SK-01 | XY workplane sketch document and native curve identity | [#531](https://github.com/barocss/barocss/issues/531) | Planned group; no bounded implementation child frozen yet |
+| SK-01 | XY workplane sketch document and native curve identity | [#531](https://github.com/barocss/barocss/issues/531)  [#583](https://github.com/barocss/barocss/issues/583), [#783](https://github.com/barocss/barocss/issues/783), [#805](https://github.com/barocss/barocss/issues/805) | Native Sketch0 intent/evaluate/update/serde integrated583; actual one-Line UI783 integrated.805 polyline/rectangle consumer is active; general sketch/dimension/constraint scope remains open. |
 | SK-02 | Line, polyline and rectangle profile tools | [#547](https://github.com/barocss/barocss/issues/547), [#553](https://github.com/barocss/barocss/issues/553), [#561](https://github.com/barocss/barocss/issues/561) | Bounded native profiles; host tracker remains |
 | SK-03 | Circle and arc profile tools | [#548](https://github.com/barocss/barocss/issues/548), [#554](https://github.com/barocss/barocss/issues/554) | Native arc/circle subsets; full host tracker remains |
 | SK-04 | Bezier/NURBS sketch curve tool | [#625](https://github.com/barocss/barocss/issues/625), [#629](https://github.com/barocss/barocss/issues/629) | Native Curve edit; paused host claim |
@@ -65,7 +67,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
 | CON-01 | Driving linear dimensions | [#549](https://github.com/barocss/barocss/issues/549), [#559](https://github.com/barocss/barocss/issues/559) | Anchored driving-axis subset |
-| CON-02 | Radius/diameter and angular dimensions | [#532](https://github.com/barocss/barocss/issues/532) | Planned group; no bounded implementation child frozen yet |
+| CON-02 | Radius/diameter and angular dimensions | [#532](https://github.com/barocss/barocss/issues/532)  [#606](https://github.com/barocss/barocss/issues/606), [#608](https://github.com/barocss/barocss/issues/608), [#609](https://github.com/barocss/barocss/issues/609) | Integrated radius-driven circle and parameter/profile lifecycle subsets606/608/609; general diameter/angular dimension solver remains open. |
 | CON-03 | Coincident, horizontal, vertical and fixed constraints | [#550](https://github.com/barocss/barocss/issues/550), [#558](https://github.com/barocss/barocss/issues/558) | Bounded XY equality subset |
 | CON-04 | Parallel/perpendicular and equal-length constraints | [#532](https://github.com/barocss/barocss/issues/532) | Planned group; no bounded implementation child frozen yet |
 | CON-05 | Tangent, concentric and symmetry constraints | [#532](https://github.com/barocss/barocss/issues/532) | Planned group; no bounded implementation child frozen yet |
@@ -96,7 +98,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | PART-02 | Solid profile extrusion with explicit cap/validity subset | [#555](https://github.com/barocss/barocss/issues/555), [#563](https://github.com/barocss/barocss/issues/563) | Restricted box/polygon prism profiles |
 | PART-03 | Revolve feature | [#610](https://github.com/barocss/barocss/issues/610), [#612](https://github.com/barocss/barocss/issues/612), [#613](https://github.com/barocss/barocss/issues/613), [#623](https://github.com/barocss/barocss/issues/623) | Bounded revolve family |
 | PART-04 | Sweep feature | [#534](https://github.com/barocss/barocss/issues/534) | Planned group; no bounded implementation child frozen yet |
-| PART-05 | Loft feature | [#534](https://github.com/barocss/barocss/issues/534) | Planned group; no bounded implementation child frozen yet |
+| PART-05 | Loft feature | [#534](https://github.com/barocss/barocss/issues/534)  [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631) | Integrated compatible/independent-weight/degree-matched two-section ruled Surface subsets616/630/631; not a general multi-section loft feature or solid. |
 | PART-06 | Additive/subtractive profile operations | [#642](https://github.com/barocss/barocss/issues/642), [#650](https://github.com/barocss/barocss/issues/650) | Bounded holes/material faces; general operations remain |
 | PART-07 | Linear/circular feature patterns | [#534](https://github.com/barocss/barocss/issues/534) | Planned group; no bounded implementation child frozen yet |
 | PART-08 | Mirror and transformed feature copies | [#534](https://github.com/barocss/barocss/issues/534) | Planned group; no bounded implementation child frozen yet |
@@ -108,7 +110,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
 | BREP-01 | General native edge/face/loop/shell/body representation | [#634](https://github.com/barocss/barocss/issues/634), [#648](https://github.com/barocss/barocss/issues/648), [#650](https://github.com/barocss/barocss/issues/650) | Qualified bounded topology families |
-| BREP-02 | Curve-curve and curve-surface intersections | [#639](https://github.com/barocss/barocss/issues/639), [#640](https://github.com/barocss/barocss/issues/640), [#641](https://github.com/barocss/barocss/issues/641), [#727](https://github.com/barocss/barocss/issues/727) | Existing degree1/2 Curve/affine Plane and coincident rectangular clipping subsets; wide native span consumer planned. General Curve–Curve/curved-Surface intersections remain open. |
+| BREP-02 | Curve-curve and curve-surface intersections | [#639](https://github.com/barocss/barocss/issues/639), [#640](https://github.com/barocss/barocss/issues/640), [#641](https://github.com/barocss/barocss/issues/641), [#727](https://github.com/barocss/barocss/issues/727)  [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793) | Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. |
 | BREP-03 | Surface-surface intersection and trim curves | [#649](https://github.com/barocss/barocss/issues/649), [#651](https://github.com/barocss/barocss/issues/651) | Supported surface/affine material interval families |
 | BREP-04 | Trimmed-face/pcurve ownership and orientation | [#645](https://github.com/barocss/barocss/issues/645), [#648](https://github.com/barocss/barocss/issues/648), [#650](https://github.com/barocss/barocss/issues/650) | Bounded trims/pcurves/orientation |
 | BREP-05 | Solid union/subtraction/intersection | [#535](https://github.com/barocss/barocss/issues/535) | Planned group; no bounded implementation child frozen yet |
@@ -134,13 +136,13 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
-| SURF-01 | Control-point and rational-weight editing | [#619](https://github.com/barocss/barocss/issues/619), [#625](https://github.com/barocss/barocss/issues/625), [#646](https://github.com/barocss/barocss/issues/646), [#647](https://github.com/barocss/barocss/issues/647), [#629](https://github.com/barocss/barocss/issues/629) | Native edit and Surface host; Curve host paused |
+| SURF-01 | Control-point and rational-weight editing | [#619](https://github.com/barocss/barocss/issues/619), [#625](https://github.com/barocss/barocss/issues/625), [#646](https://github.com/barocss/barocss/issues/646), [#647](https://github.com/barocss/barocss/issues/647), [#629](https://github.com/barocss/barocss/issues/629)  [#804](https://github.com/barocss/barocss/issues/804), [#810](https://github.com/barocss/barocss/issues/810) | Integrated804 64-pole absolute coordinate/weight edits and unchanged old profile; actual Loader810 consumer integrated. Unified Curve editor629 remains paused; general freeform authoring not complete. |
 | SURF-02 | Knot insertion/removal and degree operations | [#617](https://github.com/barocss/barocss/issues/617), [#620](https://github.com/barocss/barocss/issues/620), [#627](https://github.com/barocss/barocss/issues/627), [#652](https://github.com/barocss/barocss/issues/652), [#686](https://github.com/barocss/barocss/issues/686), [#696](https://github.com/barocss/barocss/issues/696) | Refinement/degree subsets; wider reader planned |
 | SURF-03 | Curve interpolation/fit with explicit error controls | [#537](https://github.com/barocss/barocss/issues/537) | Planned group; no bounded implementation child frozen yet |
-| SURF-04 | Ruled/lofted/swept/revolved surfaces | [#505](https://github.com/barocss/barocss/issues/505), [#610](https://github.com/barocss/barocss/issues/610), [#612](https://github.com/barocss/barocss/issues/612), [#613](https://github.com/barocss/barocss/issues/613), [#623](https://github.com/barocss/barocss/issues/623) | Open extrusion/revolve subsets |
+| SURF-04 | Ruled/lofted/swept/revolved surfaces | [#505](https://github.com/barocss/barocss/issues/505), [#610](https://github.com/barocss/barocss/issues/610), [#612](https://github.com/barocss/barocss/issues/612), [#613](https://github.com/barocss/barocss/issues/613), [#623](https://github.com/barocss/barocss/issues/623)  [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631) | Existing extrusion/revolve and integrated two-section ruled/degree-matching subsets; general multi-section loft and sweep remain open. |
 | SURF-05 | Surface control net editing and local selection | [#646](https://github.com/barocss/barocss/issues/646), [#647](https://github.com/barocss/barocss/issues/647), [#716](https://github.com/barocss/barocss/issues/716) | Single-pole host; selection set planned |
 | SURF-06 | G0/G1/G2 continuity and derivative inspection | [#507](https://github.com/barocss/barocss/issues/507) | Native D1 guards; G0/G1/G2 product work remains |
-| SURF-07 | Trim/join/extend/fill supported surface boundaries | [#622](https://github.com/barocss/barocss/issues/622), [#667](https://github.com/barocss/barocss/issues/667), [#676](https://github.com/barocss/barocss/issues/676), [#680](https://github.com/barocss/barocss/issues/680) | Native split/join/region subsets; general freeform trim remains |
+| SURF-07 | Trim/join/extend/fill supported surface boundaries | [#622](https://github.com/barocss/barocss/issues/622), [#667](https://github.com/barocss/barocss/issues/667), [#676](https://github.com/barocss/barocss/issues/676), [#680](https://github.com/barocss/barocss/issues/680)  [#672](https://github.com/barocss/barocss/issues/672), [#694](https://github.com/barocss/barocss/issues/694), [#839](https://github.com/barocss/barocss/issues/839) | Integrated Curve reversal672, Surface-axis reversal694 and wide Curve reversal839 plus split/join/region subsets; general trimmed boundaries/extend/fill/sewing remain open. |
 | SURF-08 | Iso-curves, curvature and surface-analysis displays | [#621](https://github.com/barocss/barocss/issues/621), [#654](https://github.com/barocss/barocss/issues/654) | Parameter curves; curvature/analysis remains |
 | SURF-09 | Freeform surface to supported closed body | [#537](https://github.com/barocss/barocss/issues/537) | Planned group; no bounded implementation child frozen yet |
 | SURF-10 | Native accuracy/continuity/singularity and exchange regression | [#537](https://github.com/barocss/barocss/issues/537) | Planned group; no bounded implementation child frozen yet |
@@ -155,21 +157,21 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | ASM-04 | Bounded align/coincident/concentric mates | [#538](https://github.com/barocss/barocss/issues/538) | Planned group; no bounded implementation child frozen yet |
 | ASM-05 | Mate degrees-of-freedom and contradiction diagnostics | [#538](https://github.com/barocss/barocss/issues/538) | Planned group; no bounded implementation child frozen yet |
 | ASM-06 | Multi-part selection/edit and dependency refresh | [#538](https://github.com/barocss/barocss/issues/538) | Planned group; no bounded implementation child frozen yet |
-| ASM-07 | Exploded/section views and visibility controls | [#538](https://github.com/barocss/barocss/issues/538) | Planned group; no bounded implementation child frozen yet |
+| ASM-07 | Exploded/section views and visibility controls | [#538](https://github.com/barocss/barocss/issues/538)  [#800](https://github.com/barocss/barocss/issues/800) | Integrated Viewer800 display visibility/isolation subset only; authored assembly/mates/exploded/section product remains open. |
 | ASM-08 | Assembly scale/performance and identity regression | [#538](https://github.com/barocss/barocss/issues/538) | Planned group; no bounded implementation child frozen yet |
 
 ## interchange and format adapters — [#539](https://github.com/barocss/barocss/issues/539)
 
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
-| XCHG-01 | Select export target independently of native modelling spec | [#544](https://github.com/barocss/barocss/issues/544), [#715](https://github.com/barocss/barocss/issues/715) | Adapter boundary; common report planned |
+| XCHG-01 | Select export target independently of native modelling spec | [#544](https://github.com/barocss/barocss/issues/544), [#715](https://github.com/barocss/barocss/issues/715)  [#786](https://github.com/barocss/barocss/issues/786) | Integrated715 actual current native IGES report and separate Loader786 derived GLB selection; general target/native interchange remains open. |
 | XCHG-02 | Original bounded solid STEP export | [#527](https://github.com/barocss/barocss/issues/527) | Bounded STEP research; product support not claimed |
 | XCHG-03 | Supported STEP geometry/topology import | [#539](https://github.com/barocss/barocss/issues/539) | Planned group; no bounded implementation child frozen yet |
 | XCHG-04 | Retained NURBS curve/surface IGES export | [#500](https://github.com/barocss/barocss/issues/500), [#544](https://github.com/barocss/barocss/issues/544) | Supported original IGES geometry |
 | XCHG-05 | Supported IGES import | [#539](https://github.com/barocss/barocss/issues/539) | Planned group; no bounded implementation child frozen yet |
 | XCHG-06 | Mesh export such as STL with approximation reporting | [#656](https://github.com/barocss/barocss/issues/656), [#685](https://github.com/barocss/barocss/issues/685) | GLB display support; STL remains a separate requirement |
 | XCHG-07 | Planar drawing/profile export such as DXF/SVG | [#539](https://github.com/barocss/barocss/issues/539) | Planned group; no bounded implementation child frozen yet |
-| XCHG-08 | Per-format capability, loss, unit and entity-ID reports | [#685](https://github.com/barocss/barocss/issues/685), [#715](https://github.com/barocss/barocss/issues/715) | Scoped asset mappings; common capability/loss report planned |
+| XCHG-08 | Per-format capability, loss, unit and entity-ID reports | [#685](https://github.com/barocss/barocss/issues/685), [#715](https://github.com/barocss/barocss/issues/715)  [#786](https://github.com/barocss/barocss/issues/786) | Integrated715 IGES capability/loss/unit/native-ref/entity sidecar and Loader786 derived GLB report; no general per-format/native roundtrip certification. |
 | XCHG-09 | Round-trip, corrupt-file and schema/reader regression | [#539](https://github.com/barocss/barocss/issues/539) | Planned group; no bounded implementation child frozen yet |
 
 ## measurement, properties and engineering drawings — [#540](https://github.com/barocss/barocss/issues/540)
@@ -181,7 +183,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | ENG-03 | Material density and mass/inertia with unit semantics | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
 | ENG-04 | Section planes and native section curves | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
 | ENG-05 | Orthographic and isometric drawing views | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
-| ENG-06 | Dimensions, annotations and drawing sheets | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
+| ENG-06 | Dimensions, annotations and drawing sheets | [#540](https://github.com/barocss/barocss/issues/540)  [#807](https://github.com/barocss/barocss/issues/807) | Integrated Viewer807 native parameter-point projection for host-owned labels only; dimensions/drawing sheets and authored annotation product remain open. |
 | ENG-07 | Supported PDF/SVG/drawing export | [#540](https://github.com/barocss/barocss/issues/540) | Planned group; no bounded implementation child frozen yet |
 | ENG-08 | Measurement accuracy and source-geometry identity checks | [#683](https://github.com/barocss/barocss/issues/683), [#700](https://github.com/barocss/barocss/issues/700) | Original-point authority; full accuracy remains |
 
@@ -193,7 +195,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | QA-02 | Native math/solver/topology regression and negative controls | [#541](https://github.com/barocss/barocss/issues/541) | Planned group; no bounded implementation child frozen yet |
 | QA-03 | Real user-task UI/project/export regression corpus | [#541](https://github.com/barocss/barocss/issues/541) | Planned group; no bounded implementation child frozen yet |
 | QA-04 | Accepted-state failure recovery and resource lifetime | [#665](https://github.com/barocss/barocss/issues/665), [#670](https://github.com/barocss/barocss/issues/670), [#679](https://github.com/barocss/barocss/issues/679) | Scoped refusal/resources; mixed browser proof pending |
-| QA-05 | File migration and long-session recovery | [#714](https://github.com/barocss/barocss/issues/714) | Product migration/recovery planned |
+| QA-05 | File migration and long-session recovery | [#714](https://github.com/barocss/barocss/issues/714)  [#530](https://github.com/barocss/barocss/issues/530), [#541](https://github.com/barocss/barocss/issues/541) | Current-only canonical format714 is integrated; no early historical document migration layer. Autosave/recovery/long-session reliability remains separate open530/541 work; later release compatibility requires a declared policy. |
 | QA-06 | Adaptive preview/LOD with honest approximation bounds | [#661](https://github.com/barocss/barocss/issues/661), [#696](https://github.com/barocss/barocss/issues/696) | Bounded adaptive observations; wide consumer planned |
 | QA-07 | Large-part/assembly timing and memory comparisons | [#541](https://github.com/barocss/barocss/issues/541) | Planned group; no bounded implementation child frozen yet |
 | QA-08 | Desktop/mobile/keyboard usability and accessible labels | [#541](https://github.com/barocss/barocss/issues/541) | Planned group; no bounded implementation child frozen yet |
@@ -211,3 +213,30 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | COMP-06 | Feature-node registry and dependency diagnostics | [#557](https://github.com/barocss/barocss/issues/557) | Bounded feature dependency profile |
 | COMP-07 | Structured diagnostic/source-map/compiler tooling | [#543](https://github.com/barocss/barocss/issues/543), [#545](https://github.com/barocss/barocss/issues/545) | Structured ranged diagnostics |
 | COMP-08 | Document/module version and deterministic compile caching policy | [#542](https://github.com/barocss/barocss/issues/542) | Planned group; no bounded implementation child frozen yet |
+
+## Exact partial Integration and consumer evidence —845
+
+Each row proves only its named native or display subset. These are existing executed receipts; no build/browser/reader was rerun for this mapping transaction. General product requirements above remain open.
+
+| Subset Issue | Exact local Integration SHA | Actual receipt |
+|---|---|---|
+| #583 | `c435dc921034eb32ffde083b2dfbe4d3b44362ea` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/583#issuecomment-6022190456) |
+| #606 | `f0245ccadb401389149b4002447d527bba33b030` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/606#issuecomment-6028756326) |
+| #608 | `56bc541ebb7f0eae1dfed01d78832ee57d616e61` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/608#issuecomment-6028945377) |
+| #609 | `5b305b08a9c0a9600daf2b99f3262a119e9ad80f` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/609#issuecomment-6028973666) |
+| #616 | `f4d836ab00d57d15d44bdcc82f60648189ffa2b0` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/616#issuecomment-6030258127) |
+| #630 | `b5e49c580b1bdf48c4bcf84b8d4d2b8f7f4775cb` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/630#issuecomment-6031647300) |
+| #631 | `6e21c6ab711bb7d89899352924b2fa72c0d41638` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/631#issuecomment-6031648238) |
+| #713 | `bb4c3cca91aa570da15a8c4c39fa73e5a4659a27` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/713#issuecomment-6057124606) |
+| #714 | `8161b222e21bb0fc47f92a60d39ba47ca45d35ff` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/714#issuecomment-6057491150) |
+| #715 | `203d61049d764281217be351d459be7c5d566888` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/715#issuecomment-6058784960) |
+| #727 | `576a8c6575867acf2dea72a7688d417f4daf83f7` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/727#issuecomment-6057790286) |
+| #781 | `a36553d43fda59babc993741ece59362bb62e582` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/781#issuecomment-6060466555) |
+| #793 | `d664677990b13d904046d63e269cbb490e5bffa6` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/793#issuecomment-6060893061) |
+| #804 | `579b09ae7f6603d29106505792046a2533632b8a` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/804#issuecomment-6061847291) |
+| #839 | `7cbb66ecdc37dc57504431050f7bc4a26f506821` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/839#issuecomment-6062488463) |
+| #783 | `2f012a1a68ad8190669972904c2648f31a0713c2` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/783#issuecomment-6060679747) |
+| #800 | `8b54a33b6cb5f70f54aee51658bc876c1fd196b8` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/800#issuecomment-6061378465) |
+| #807 | `bcf1f581130338c4ed4c27a2e14e04b1bdadc252` | [build/actual scoped flow](https://github.com/barocss/barocss/issues/807#issuecomment-6062101037) |
+
+#805 remains active at this snapshot; its future completion does not establish general sketch constraints. Viewer800/807 are display-only subsets, not assembly/drawing authorship. Canonical714 is current-only validation/identity/wrapping, not a recovery or historical migration system.

@@ -1,5 +1,9 @@
 # Current own CAD manual gateway — 2026-10-08
 
+## Current requirement coverage —845
+
+Current845 roadmap reconciliation links all129 product IDs to actual limited native/integrated/consumer evidence. Sketch583/783/805, radius606/608/609, ruled616/630/631,64-pole edit804/reversal839 and cubic781/793 are subsets. General loft/sweep/Boolean/assemblies/drawings/import/professional quality remain open. Use current map and module manuals; historical priorities/kernel research below are not current operations. [Map](3D-Capability-Issue-Map) · [Backlog](CAD-Feature-Backlog) · [Actual consumer ledger](CAD-Consumer-Adoption-Ledger).
+
 Use [compiled-library quickstart](3D-Library-Quickstart), [current native data/source contract](CAD-Native-Model-Spec), [NURBS authoring contract](CAD-NURBS-Authoring-Contract) and [actual capability/Issue coverage](3D-Capability-Issue-Map) first. Documentation reconciliation: [#730](https://github.com/barocss/barocss/issues/730).
 
 `@barocss/cad` is our own publicly configured ESM/types library. Its compiler/evaluators/geometry/topology/parametric operations are original implementations. External projects are references or explicitly supported consumers; historical OCP/OCCT feasibility notes below are not adoption of a replacement product kernel. Registry publication and commercial validation remain separate.

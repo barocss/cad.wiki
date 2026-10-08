@@ -1,5 +1,9 @@
 # NURBS authoring and boundary contract
 
+## Current requirement coverage —845
+
+Current845 coverage:64-pole coordinate/weight authoring804 and wide reversal839 are integrated native subsets. Curve672/Surface694 reversal, two-section ruled616/630/631 and cubic Plane781/793 are explicit limited capabilities. Use the requirement map/consumer ledger for exact phase; no general loft/sweep/trim/topology/G1/G2 certificate. Paused629 stays paused. [Map](3D-Capability-Issue-Map) · [Backlog](CAD-Feature-Backlog) · [Actual consumer ledger](CAD-Consumer-Adoption-Ledger).
+
 Requirements revision1, 2026-10-08. Parent [#537](https://github.com/barocss/barocss/issues/537), current [product specification](3D-Library-Specification), current editor prototype [#646](https://github.com/barocss/barocss/issues/646)/[#647](https://github.com/barocss/barocss/issues/647)/[#652](https://github.com/barocss/barocss/issues/652)/[#654](https://github.com/barocss/barocss/issues/654).
 
 ## Native and visible entities

@@ -1,5 +1,9 @@
 # Canonical CAD document contract
 
+## Current requirement coverage —845
+
+Current845 navigation:713 source-qualified refs/revisions and explicit known-axis mapping is integrated;715 actual IGES capability/loss/native-ref sidecar is integrated. Neither establishes a general frame graph, persistent topology naming, full product feature/assembly document or native GLB/STEP roundtrip.714 current-only inspection/wrapping policy remains; no historical canonical migration layer. [Map](3D-Capability-Issue-Map) · [Backlog](CAD-Feature-Backlog) · [Actual consumer ledger](CAD-Consumer-Adoption-Ledger).
+
 Requirements revision1, 2026-10-08; [#528](https://github.com/barocss/barocss/issues/528), [#699](https://github.com/barocss/barocss/issues/699). This page separates the actual first runtime profile from the full product requirements. The previous illustrative payload is preserved in [requirements history](CAD-Document-Contract-Requirements-History-2026-10-08). Model0, old project/scene files and native feature documents retain their own readers.
 
 ## Current supported runtime profile — #712

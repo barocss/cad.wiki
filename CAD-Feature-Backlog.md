@@ -1,3 +1,16 @@
+# Current CAD functional backlog
+
+## Current contract and evidence —845 reconciliation
+
+All129 requirement IDs remain, and broad checkboxes stay open. [Current capability-to-Issue map](3D-Capability-Issue-Map) links actual native/integrated/consumer subsets. [Audit845](https://github.com/barocss/barocss/issues/845) found missing child mappings and stale phase text, not58 proven absent functions. [Complete prior backlog](CAD-Feature-Backlog-Pre845-History) preserves chronology and all original targets.
+
+Modules choose their own ready Issues and freeze real APIs/dependencies/one actual flow; Planner maintains coverage, not a fixed execution order. Integration is the sole product/shared/root/lock writer. Implement -> affected build -> short actual flow -> continue; existing full evidence stays, broader campaigns remain deferred except separately confirmed owner-scoped validation. Public package configuration is not npm publication.
+
+Canonical document1 currently validates direct geometry/current formats. SourceVersion0 is geometry language, not historical document0; current schema/API/examples may evolve together. No early historical canonical reader/migration layer is required. Recovery/autosave and later declared release compatibility remain separate open work. General Boolean/sewing/topological naming, sweep/multi-section loft, detail operations, assembly/mates, engineering measures/drawing sheets, native import and professional quality remain required; partial native or display subsets do not close them.
+
+<details>
+<summary>Historical delivery checkpoints and old ownership/order — preserved chronology</summary>
+
 # CAD functional backlog and delivery order
 
 ## 2026-10-08 — Dual consumer coordination and next native query
@@ -674,6 +687,9 @@ Within each existing lane: one claim, highest-priority eligible feature, exact p
 
 Current linked implementation foundations: #500 nativeNURBS/IGES,#505 extrusion,#507D1,#509boundaries,#513workspace,#516orbit,#521creation,#522localprojects,#523shell. #524restrictedsolid and #525history still carry their own final native/current-host gates. #527 research does not itself complete product STEP export.
 
+
+</details>
+
 ## Full required feature inventory
 
 ### CAN — Canonical native modelling specification
@@ -682,11 +698,11 @@ Current linked implementation foundations: #500 nativeNURBS/IGES,#505 extrusion,
 
 - [x] **CAN-01** Current original geometry/construction/topology contract and exporter boundary — [#544](https://github.com/barocss/barocss/issues/544)
 - [ ] **CAN-02** Versioned product document with bodies, features and stable IDs
-- [ ] **CAN-03** Explicit units, coordinate frames and transform semantics
-- [ ] **CAN-04** Owned native geometry/topology references and persistent identity
+- [ ] **CAN-03** Explicit units, coordinate frames and transform semantics — Current partial coverage: Integrated713 source-qualified revisions and explicit identity/known-axis unit mapping; general frame graphs remain open. [#713](https://github.com/barocss/barocss/issues/713)
+- [ ] **CAN-04** Owned native geometry/topology references and persistent identity — Current partial coverage: Integrated713 native source/asset/body/geometry references and stale revision checks; general persistent topology naming remains open. [#713](https://github.com/barocss/barocss/issues/713)
 - [ ] **CAN-05** Feature/constraint/parameter records separate from derived caches
-- [ ] **CAN-06** Schema validation, migration and backward compatibility
-- [ ] **CAN-07** Exporter capability/loss/diagnostic and source-ID mapping contract
+- [ ] **CAN-06** Schema validation, migration and backward compatibility — Current partial coverage: Current document1 validation/identity and explicit source0 wrapping integrated714. Early canonical schema/API/examples evolve together; historical canonical readers/migration are not required. Later release compatibility is a separate owner decision. [#714](https://github.com/barocss/barocss/issues/714)
+- [ ] **CAN-07** Exporter capability/loss/diagnostic and source-ID mapping contract — Current partial coverage: Integrated715 current IGES capability/loss/ref-to-output report; Loader786 separately exports derived document GLB. No general STEP or native roundtrip claim. [#715](https://github.com/barocss/barocss/issues/715), [#786](https://github.com/barocss/barocss/issues/786)
 - [x] **CAN-08** Canonical saved source versus computed geometry versus preview distinction — [#544](https://github.com/barocss/barocss/issues/544)
 
 Related bounded foundations/current tasks: #500, #505, #523, #524. These do not imply full completion of the group.
@@ -725,7 +741,7 @@ Related bounded foundations/current tasks: #521, #522, #525. These do not imply 
 
 [Epic#531](https://github.com/barocss/barocss/issues/531) · Owner:GPU UI; CAD native geometry · Product priority:P1
 
-- [ ] **SK-01** XY workplane sketch document and native curve identity — [#547](https://github.com/barocss/barocss/issues/547)
+- [ ] **SK-01** XY workplane sketch document and native curve identity — [#547](https://github.com/barocss/barocss/issues/547) — Current partial coverage: Native Sketch0 intent/evaluate/update/serde integrated583; actual one-Line UI783 integrated.805 polyline/rectangle consumer is active; general sketch/dimension/constraint scope remains open. [#583](https://github.com/barocss/barocss/issues/583), [#783](https://github.com/barocss/barocss/issues/783), [#805](https://github.com/barocss/barocss/issues/805)
 - [ ] **SK-02** Line, polyline and rectangle profile tools — [#547](https://github.com/barocss/barocss/issues/547)
 - [ ] **SK-03** Circle and arc profile tools — [#548](https://github.com/barocss/barocss/issues/548)
 - [ ] **SK-04** Bezier/NURBS sketch curve tool
@@ -739,7 +755,7 @@ Related bounded foundations/current tasks: #521, #522, #525. These do not imply 
 [Epic#532](https://github.com/barocss/barocss/issues/532) · Owner:CAD solver; GPU UI · Product priority:P2
 
 - [ ] **CON-01** Driving linear dimensions — [#549](https://github.com/barocss/barocss/issues/549)
-- [ ] **CON-02** Radius/diameter and angular dimensions — [#549](https://github.com/barocss/barocss/issues/549)
+- [ ] **CON-02** Radius/diameter and angular dimensions — [#549](https://github.com/barocss/barocss/issues/549) — Current partial coverage: Integrated radius-driven circle and parameter/profile lifecycle subsets606/608/609; general diameter/angular dimension solver remains open. [#606](https://github.com/barocss/barocss/issues/606), [#608](https://github.com/barocss/barocss/issues/608), [#609](https://github.com/barocss/barocss/issues/609)
 - [ ] **CON-03** Coincident, horizontal, vertical and fixed constraints — [#550](https://github.com/barocss/barocss/issues/550)
 - [ ] **CON-04** Parallel/perpendicular and equal-length constraints
 - [ ] **CON-05** Tangent, concentric and symmetry constraints
@@ -772,7 +788,7 @@ Related bounded foundations/current tasks: #505, #508, #512. These do not imply 
 - [ ] **PART-02** Solid profile extrusion with explicit cap/validity subset
 - [ ] **PART-03** Revolve feature
 - [ ] **PART-04** Sweep feature
-- [ ] **PART-05** Loft feature
+- [ ] **PART-05** Loft feature — Current partial coverage: Integrated compatible/independent-weight/degree-matched two-section ruled Surface subsets616/630/631; not a general multi-section loft feature or solid. [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631)
 - [ ] **PART-06** Additive/subtractive profile operations
 - [ ] **PART-07** Linear/circular feature patterns
 - [ ] **PART-08** Mirror and transformed feature copies
@@ -786,7 +802,7 @@ Related bounded foundations/current tasks: #524, #526. These do not imply full c
 [Epic#535](https://github.com/barocss/barocss/issues/535) · Owner:CAD · Product priority:P3
 
 - [ ] **BREP-01** General native edge/face/loop/shell/body representation
-- [ ] **BREP-02** Curve-curve and curve-surface intersections
+- [ ] **BREP-02** Curve-curve and curve-surface intersections — Current partial coverage: Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. [#727](https://github.com/barocss/barocss/issues/727), [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793)
 - [ ] **BREP-03** Surface-surface intersection and trim curves
 - [ ] **BREP-04** Trimmed-face/pcurve ownership and orientation
 - [ ] **BREP-05** Solid union/subtraction/intersection
@@ -814,13 +830,13 @@ Related bounded foundations/current tasks: #509, #511, #515, #519, #523, #524. T
 
 [Epic#537](https://github.com/barocss/barocss/issues/537) · Owner:CAD; GPU tools · Product priority:P3
 
-- [ ] **SURF-01** Control-point and rational-weight editing
+- [ ] **SURF-01** Control-point and rational-weight editing — Current partial coverage: Integrated804 64-pole absolute coordinate/weight edits and unchanged old profile; actual Loader810 consumer integrated. Unified Curve editor629 remains paused; general freeform authoring not complete. [#804](https://github.com/barocss/barocss/issues/804), [#810](https://github.com/barocss/barocss/issues/810)
 - [ ] **SURF-02** Knot insertion/removal and degree operations
 - [ ] **SURF-03** Curve interpolation/fit with explicit error controls
-- [ ] **SURF-04** Ruled/lofted/swept/revolved surfaces
+- [ ] **SURF-04** Ruled/lofted/swept/revolved surfaces — Current partial coverage: Existing extrusion/revolve and integrated two-section ruled/degree-matching subsets; general multi-section loft and sweep remain open. [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631)
 - [ ] **SURF-05** Surface control net editing and local selection
 - [ ] **SURF-06** G0/G1/G2 continuity and derivative inspection
-- [ ] **SURF-07** Trim/join/extend/fill supported surface boundaries
+- [ ] **SURF-07** Trim/join/extend/fill supported surface boundaries — Current partial coverage: Integrated Curve reversal672, Surface-axis reversal694 and wide Curve reversal839 plus split/join/region subsets; general trimmed boundaries/extend/fill/sewing remain open. [#672](https://github.com/barocss/barocss/issues/672), [#694](https://github.com/barocss/barocss/issues/694), [#839](https://github.com/barocss/barocss/issues/839)
 - [ ] **SURF-08** Iso-curves, curvature and surface-analysis displays
 - [ ] **SURF-09** Freeform surface to supported closed body
 - [ ] **SURF-10** Native accuracy/continuity/singularity and exchange regression
@@ -837,21 +853,21 @@ Related bounded foundations/current tasks: #500, #502, #507, #509, #517. These d
 - [ ] **ASM-04** Bounded align/coincident/concentric mates
 - [ ] **ASM-05** Mate degrees-of-freedom and contradiction diagnostics
 - [ ] **ASM-06** Multi-part selection/edit and dependency refresh
-- [ ] **ASM-07** Exploded/section views and visibility controls
+- [ ] **ASM-07** Exploded/section views and visibility controls — Current partial coverage: Integrated Viewer800 display visibility/isolation subset only; authored assembly/mates/exploded/section product remains open. [#800](https://github.com/barocss/barocss/issues/800)
 - [ ] **ASM-08** Assembly scale/performance and identity regression
 
 ### XCHG — Interchange and format adapters
 
 [Epic#539](https://github.com/barocss/barocss/issues/539) · Owner:CAD exporters/importers; GPU file UI · Product priority:P1 then P4
 
-- [ ] **XCHG-01** Select export target independently of native modelling spec
+- [ ] **XCHG-01** Select export target independently of native modelling spec — Current partial coverage: Integrated715 actual current native IGES report and separate Loader786 derived GLB selection; general target/native interchange remains open. [#715](https://github.com/barocss/barocss/issues/715), [#786](https://github.com/barocss/barocss/issues/786)
 - [ ] **XCHG-02** Original bounded solid STEP export
 - [ ] **XCHG-03** Supported STEP geometry/topology import
 - [ ] **XCHG-04** Retained NURBS curve/surface IGES export
 - [ ] **XCHG-05** Supported IGES import
 - [ ] **XCHG-06** Mesh export such as STL with approximation reporting
 - [ ] **XCHG-07** Planar drawing/profile export such as DXF/SVG
-- [ ] **XCHG-08** Per-format capability, loss, unit and entity-ID reports
+- [ ] **XCHG-08** Per-format capability, loss, unit and entity-ID reports — Current partial coverage: Integrated715 IGES capability/loss/unit/native-ref/entity sidecar and Loader786 derived GLB report; no general per-format/native roundtrip certification. [#715](https://github.com/barocss/barocss/issues/715), [#786](https://github.com/barocss/barocss/issues/786)
 - [ ] **XCHG-09** Round-trip, corrupt-file and schema/reader regression
 
 Related bounded foundations/current tasks: #500, #527. These do not imply full completion of the group.
@@ -865,7 +881,7 @@ Related bounded foundations/current tasks: #500, #527. These do not imply full c
 - [ ] **ENG-03** Material density and mass/inertia with unit semantics
 - [ ] **ENG-04** Section planes and native section curves
 - [ ] **ENG-05** Orthographic and isometric drawing views
-- [ ] **ENG-06** Dimensions, annotations and drawing sheets
+- [ ] **ENG-06** Dimensions, annotations and drawing sheets — Current partial coverage: Integrated Viewer807 native parameter-point projection for host-owned labels only; dimensions/drawing sheets and authored annotation product remain open. [#807](https://github.com/barocss/barocss/issues/807)
 - [ ] **ENG-07** Supported PDF/SVG/drawing export
 - [ ] **ENG-08** Measurement accuracy and source-geometry identity checks
 
@@ -879,7 +895,7 @@ Related bounded foundations/current tasks: #517, #524. These do not imply full c
 - [ ] **QA-02** Native math/solver/topology regression and negative controls
 - [ ] **QA-03** Real user-task UI/project/export regression corpus
 - [ ] **QA-04** Accepted-state failure recovery and resource lifetime
-- [ ] **QA-05** File migration and long-session recovery
+- [ ] **QA-05** File migration and long-session recovery — Current partial coverage: Current-only canonical format714 is integrated; no early historical document migration layer. Autosave/recovery/long-session reliability remains separate open530/541 work; later release compatibility requires a declared policy. [#714](https://github.com/barocss/barocss/issues/714), [#530](https://github.com/barocss/barocss/issues/530), [#541](https://github.com/barocss/barocss/issues/541)
 - [ ] **QA-06** Adaptive preview/LOD with honest approximation bounds
 - [ ] **QA-07** Large-part/assembly timing and memory comparisons
 - [ ] **QA-08** Desktop/mobile/keyboard usability and accessible labels
@@ -901,6 +917,10 @@ Related bounded foundations/current tasks: #500, #504, #513, #521, #522, #525. T
 - [ ] **COMP-08** Document/module version and deterministic compile caching policy
 
 Related bounded foundations/current tasks: #500, #505. These do not imply full completion of the group.
+
+
+<details>
+<summary>Historical planning rules and later checkpoint chronology</summary>
 
 ## Planning and acceptance rules
 
@@ -1014,3 +1034,5 @@ GPU is resumed once from coherent618 to serially integrate existing616->617->619
 [622 native original Surface parameter split](https://github.com/barocss/barocss/issues/622) is duplicate-checked/frozen/dispatched at immutable621, not the whole #537 epic. Reuse620 selected multiplicity refinement or existing-C0 direct net; stage two native increasing-parameter patches/source0 Model with shared row/column bits and original domains/nonselected knots. One affected build/one source API-file-small child-pair packet flow, actual621/509 observations and unchanged D1 guards. Assigned implementation, no passing622 result. No arbitrary trim/intersection/sewed-BRep/solid claim.
 
 Five useful follow-ups:619->620->621 serial integrations; next original meridian/direct Surface tool inside unified editor after coherent queue/latest owner steering;622 Surface parameter split;547/548 interactive XY/circle/quarter authoring; broader measured numerical/exchange/performance validation later. Commercial B-Rep/intersections/trims/Boolean/detail, feature/constraint/document graphs, NURBS/freeform/assemblies/exchange remain tracked. Full evidence/chronology, local/private scope, inherited render-recordings and Release0.12.2 preserved.
+
+</details>

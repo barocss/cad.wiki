@@ -1,6 +1,6 @@
 # 3D library backlog and readiness
 
-Current specification revision1 — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). [Product contracts](3D-Library-Specification) · [Complete requirement map](3D-Capability-Issue-Map). [Previous backlog](3D-Library-Backlog-History-2026-10-08) is preserved as history, including older assignment order and shared-writer statements.
+Current specification revision2 /845 coverage — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). [Product contracts](3D-Library-Specification) · [Complete requirement map](3D-Capability-Issue-Map). [Previous backlog](3D-Library-Backlog-History-2026-10-08) is preserved as history, including older assignment order and shared-writer statements.
 
 Current Physics work is tracked in the [ordered Physics product roadmap](Physics-Product-Roadmap). Its PHYS rows supersede the historical Motion candidate row below.
 
@@ -15,9 +15,9 @@ No routine Planner order/permission checkpoint is required. Integration alone se
 | Issue | Requirement | Owner / readiness |
 |---|---|---|
 | #712 | CAN-02/05: authored product document envelope, source/assets/bodies and authored-versus-cache roles | CAD; #712 direct-geometry document1 integrated; broader authored graph/cache profiles remain planned |
-| #713 | CAN-03/04: qualified refs, revision/stale policy, units/frames/derived mapping | CAD with explicit claimed bridge participation; planned |
-| #714 | CAN-06: document profile/version compatibility and candidate migration reports | CAD codec; depends on actual selected envelope profiles |
-| #715 | CAN-07: exporter capabilities/loss/source-role mapping | CAD/explicit adapter; reuse actual writers, no new STEP claim |
+| #713 | CAN-03/04: qualified refs, revision/stale policy, units/frames/derived mapping | Integrated713 source refs/known-axis mapping; general frame/topology graphs remain open |
+| #714 | CAN-06: current-format inspection/identity and explicit source0 wrapping | Integrated714 current-only codec subset; no early historical canonical reader/migration; recovery separate530/541 |
+| #715 | CAN-07: exporter capabilities/loss/source-role mapping | Integrated715 current IGES capability/loss/ref mapping; Loader786 derived GLB separate; no general STEP claim |
 | #716 | UI-04/07 + SURF-05: multiple original pole selection and one atomic translation | Explicit editor host owner; existing #619/#646/#647; not a resume of #629 |
 | #717 | GPU-06: configurable directional/ambient mesh lighting | GPU; absent option compatibility, geometry authority retained |
 
