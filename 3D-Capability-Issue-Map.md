@@ -108,7 +108,7 @@ Each selected implementation child must freeze exact DTO/API/version/frame/units
 | Requirement | Product target | Current partial child / planned card | Coverage |
 |---|---|---|---|
 | BREP-01 | General native edge/face/loop/shell/body representation | [#634](https://github.com/barocss/barocss/issues/634), [#648](https://github.com/barocss/barocss/issues/648), [#650](https://github.com/barocss/barocss/issues/650) | Qualified bounded topology families |
-| BREP-02 | Curve-curve and curve-surface intersections | [#535](https://github.com/barocss/barocss/issues/535) | Planned group; no bounded implementation child frozen yet |
+| BREP-02 | Curve-curve and curve-surface intersections | [#639](https://github.com/barocss/barocss/issues/639), [#640](https://github.com/barocss/barocss/issues/640), [#641](https://github.com/barocss/barocss/issues/641), [#727](https://github.com/barocss/barocss/issues/727) | Existing degree1/2 Curve/affine Plane and coincident rectangular clipping subsets; wide native span consumer planned. General Curve–Curve/curved-Surface intersections remain open. |
 | BREP-03 | Surface-surface intersection and trim curves | [#649](https://github.com/barocss/barocss/issues/649), [#651](https://github.com/barocss/barocss/issues/651) | Supported surface/affine material interval families |
 | BREP-04 | Trimmed-face/pcurve ownership and orientation | [#645](https://github.com/barocss/barocss/issues/645), [#648](https://github.com/barocss/barocss/issues/648), [#650](https://github.com/barocss/barocss/issues/650) | Bounded trims/pcurves/orientation |
 | BREP-05 | Solid union/subtraction/intersection | [#535](https://github.com/barocss/barocss/issues/535) | Planned group; no bounded implementation child frozen yet |
