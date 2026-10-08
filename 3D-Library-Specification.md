@@ -25,6 +25,16 @@ All six manifests at `34052e10` declare `private:false` and `publishConfig.acces
 
 Default JS/types remain compiled dist entries. Source aliases, GPU's source subpath and Physics's source condition are explicit development mechanisms for capable hosts, not universal source exports. Actual compiled build/import/flow evidence belongs to exact module receipts. Public configuration #657 is distinct from npm publication; source-declared optional renderer exports do not prove every renderer/version/environment.
 
+## New public entry and consumer receipts after the manifest baseline
+
+[Physics #816](https://github.com/barocss/barocss/issues/816#issuecomment-6065954711) integrated `@barocss/physics/fluid-cad` at `df8031605dd0661c0fc0db09d8c700f73f9e5ea4`, with actual source/compiled five-entry check and one labelled static CAD-box fluid consumer. [Loader #872](https://github.com/barocss/barocss/issues/872#issuecomment-6066386798) integrated `@barocss/cad-interop/three-assembly` at `1bff50aafada9b0e51291f89206069fcec880b6b`, with actual public import/file and Chromium Three proof. These advance the pinned manifest snapshot; neither implies exact native collision, all renderer targets or publication.
+
+[Physics #871](https://github.com/barocss/barocss/issues/871#issuecomment-6066330327) integrated a bounded numeric neighbor-grid playback fix at `0653f4b1889e8cb89ff7871081aa478cd610f307`; v1/v2/shelf hashes stayed unchanged. Six actual bare/shelf browser trials met frozen local ratio/solver criteria. This is the declared256-particle host profile, not general performance certification or final #818 release acceptance.
+
+[GPU #874](https://github.com/barocss/barocss/issues/874#issuecomment-6066248585) is not target-complete: its browser tool denied policy verification, so real GL/pixel/resource flow remains unrun despite native/source preparation. WIP/claim/evidence stay preserved; no alternate access route is an acceptance substitute. Independent native/Three evidence does not close that GPU gate.
+
+[Loader #875](https://github.com/barocss/barocss/issues/875#issuecomment-6066538503) has a native neutral assembly URL/progress/cancellation helper at `657871244848aa952da43109a4c4c88812444a4d`; actual public-subpath HTTP/abort/progress/source/file flow passed and serial Integration is pending. It reuses current transport/native parser; explicit2MiB URL support does not imply native16MiB file transport. Loader owns its exact contract/Wiki. [CAD #876](https://github.com/barocss/barocss/issues/876) plans member add/remove beyond current pose/reparent. Each owner freezes its exact contract and chooses order; no implementation claimed from these proposals.
+
 ## Versions, frames, units and identity
 
 Package, source-language, IR, native-data, document and adapter versions are distinct. Preserve original source and refuse unsupported profiles; no silent basis conversion or relabelling new data for an old reader.

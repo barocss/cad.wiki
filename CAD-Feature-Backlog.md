@@ -852,7 +852,7 @@ Related bounded foundations/current tasks: #500, #502, #507, #509, #517. These d
 - [ ] **ASM-03** Assembly document save/reopen and external part references — [#863](https://github.com/barocss/barocss/issues/863): integrated authored assembly0 graph Save/Open subset; external parts/pinning remain open.
 - [ ] **ASM-04** Bounded align/coincident/concentric mates
 - [ ] **ASM-05** Mate degrees-of-freedom and contradiction diagnostics
-- [ ] **ASM-06** Multi-part selection/edit and dependency refresh
+- [ ] **ASM-06** Multi-part selection/edit and dependency refresh — [#876](https://github.com/barocss/barocss/issues/876) plans native instance member add/remove; source/dependency refresh and host selection remain separate.
 - [ ] **ASM-07** Exploded/section views and visibility controls — Current partial coverage: Integrated Viewer800 display visibility/isolation subset only; authored assembly/mates/exploded/section product remains open. [#800](https://github.com/barocss/barocss/issues/800)
 - [ ] **ASM-08** Assembly scale/performance and identity regression
 

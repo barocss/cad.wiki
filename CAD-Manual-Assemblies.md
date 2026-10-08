@@ -1,6 +1,6 @@
 # Native CAD assembly functions
 
-Status: **prototype-integrated**, [#863 merged-head receipt](https://github.com/barocss/barocss/issues/863#issuecomment-6066011878), local `46f3b6a4d559b7633b92d135c571baac52478ac2`. Exact native aggregate `8b54999c6c2fd15b156552d86ae02d20e577bb9f` → `d947fb3c7a903c26e352ac74140272d1e6e0fb4a` contains four commits. Actual affected build and source/canonical/assembly/file/compiled flow passed;20 public names and internal-helper exclusion were checked. [GPU #874](https://github.com/barocss/barocss/issues/874) and [Loader #872](https://github.com/barocss/barocss/issues/872) track actual target consumers; neither is completed by the native receipt. Viewer adoption and full validation/publication remain separate.
+Status: **prototype-integrated**, [#863 merged-head receipt](https://github.com/barocss/barocss/issues/863#issuecomment-6066011878), local `46f3b6a4d559b7633b92d135c571baac52478ac2`. Exact native aggregate `8b54999c6c2fd15b156552d86ae02d20e577bb9f` → `d947fb3c7a903c26e352ac74140272d1e6e0fb4a` contains four commits. Actual affected build and source/canonical/assembly/file/compiled flow passed;20 public names and internal-helper exclusion were checked. [Loader #872](https://github.com/barocss/barocss/issues/872#issuecomment-6066386798) is separately integrated at `1bff50aafada9b0e51291f89206069fcec880b6b` with actual Three package-subpath/file/WebGL2 proof. [GPU #874](https://github.com/barocss/barocss/issues/874#issuecomment-6066248585) remains preserved WIP: required browser verification was denied by the administrative policy check, so GPU adoption is not complete. Viewer adoption and full validation/publication remain separate.
 
 ## Purpose and authored format
 
@@ -90,3 +90,7 @@ node examples/cad-nurbs/cad-assembly-demo.mjs --source /tmp/barocss-assembly-dem
 The recorded merged flow used111 current CAD source inputs, separately checked compiled JS/declarations and saved/cold-reopened23 files: original source/canonical part, four assembly/evaluated revisions and eight point results. Six instances/three bodies/two assets, shared parts, parent edits/reparenting/no-op and24 refusals passed. These are local supported-flow observations; broader validation stays in #538/#541 and actual consumer Issues.
 
 [Document contract](CAD-Document-Contract) · [CAD manual](CAD-Manual) · [Adoption ledger](CAD-Consumer-Adoption-Ledger) · [Capability map](3D-Capability-Issue-Map).
+
+## Planned member authoring
+
+[#876](https://github.com/barocss/barocss/issues/876) is an additive revision-checked instance add/remove candidate. Current pose-only update remains unchanged. The new contract must freeze explicit surviving-child/reparent/subtree removal and ordering/ref/revision semantics before code; it cannot silently delete or alter native parts. No structural edit API is claimed yet.
