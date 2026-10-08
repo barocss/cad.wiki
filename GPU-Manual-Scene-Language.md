@@ -154,3 +154,24 @@ Generated original GLSL helper controls observed approximately.75,-.25,0,.25 dis
 pnpm --filter @barocss/gpu build:library
 node examples/gpu-scene/torus-smoke.mjs
 ```
+
+## Standalone opaque Mesh material source —779 native checkpoint
+
+Native implementation `265e6718050d73405a0629090d842ff9ea0ba928`; sole Integration adoption is separate. This additive material grammar does not alter the scene-source0/1 SDF grammar above. Existing scene-expression/arbitrary-shader refusals still apply there.
+
+```css
+@shader #wave {
+  @uniform timeSeconds: float(0,2,0);
+  @fragment {
+    color: mix(#204080,#E08020,sin(timeSeconds*1.5707963267948966)*0.5+0.5);
+  }
+}
+```
+
+`compileMeshMaterial` is DOM-free source→typed material IR with UTF16 half-open diagnostics. `validateMeshMaterialIR` source-reconstructs imported data; `lowerMeshMaterial` trusted-lowers only this profile. `MeshRenderer.setMaterial({material,uniforms:{timeSeconds:1}})` stages its existing GPU candidate lifecycle; `.material` returns an owned accepted binding; `setMaterial(null)` restores exact old shader/pixels. Native Surface positions/normals/UV/IDs/source/coefficients remain. No rawGLSL/eval/import/script or hidden clock.
+
+Profile `mesh-opaque-fragment-v0`: one opaque color output, float uniforms, decimal/exponent/#RRGGBB literals, unary± and float+,-,*, sin/cos, mix(color,color,float), clamp(float,float,float). Source64KiBUTF8/tokens4096/uniforms16/AST256/depth16; namesASCII32/shaderID64; literal/uniformbounds±1000, intermediates±1e6, sin/cosarguments±1000, mixratio0..1. Defined target semantics clamp admitted mix ratios and final linear RGB0..1 for Float32 color bounds. Material arithmetic zeros normalize to+0; native signed-zero coefficients do not.
+
+Hex literals decode with legacy gamma2.2 once; linear expressions receive existing light once and gamma2.2 encode once, alpha1. No CSSColor4/exact sRGB/PBR certificate. No division/color-uniform/UV/texture/vertex-deformation/graph/WGSL. Only single MeshRenderer is adopted; Scene/Primitive/Viewport/Viewer/Canvas material APIs are separate. Overlay/face/object highlight combinations explicitly refuse. Material/values restage program/buffers/frame; no uniform-only reuse/performance promise. Missing declared values use defaults; unknown/getter/nonfinite/out-of-range/forged IR fail before GL. Failures retain accepted source/material/program/native/pixels; owned resources alone are released.
+
+Actual native source0/nonunit affine Surface flow passed compiled CPU+GPU build, Node no-DOM source/IR/lowering, one browser time0/1/2 independent linear/light/gamma pixels, original actual buffers/UV/source/-0, source/type/range/budget/IR/uniform refusals, explicit injected createProgram-null retention, exact legacy restoration and cleanup0. Injection is not physical exhaustion. First TypeScript error-helper narrowing build failure was preserved and fixed without weakening guards; first CPU/browser runs passed. [Issue779](https://github.com/barocss/barocss/issues/779) tracks native/Integration/consumer/publication separately. Broader quality/readers/packed/parent/performance remain deferred.
