@@ -8,7 +8,7 @@ Provide independently usable **GPU, CAD, native Loader/interop, Canvas2D, Viewer
 
 Viewer owns direct display pose after #749; independent Motion package/examples were retired by #750. [Motion Manual](Motion-Manual), original Git/Issues and [complete revision1](3D-Library-Specification-Revision1-History) remain historical. This does not certify a replacement for every old animation API or perform registry deprecation.
 
-Use [Module Contracts](3D-Library-Module-Contracts), [Capability-to-Issue Map](3D-Capability-Issue-Map), [Backlog](3D-Library-Backlog), [compiled Quickstart](3D-Library-Quickstart) and each author-owned manual below. A historical or planned example is not an accepted current API.
+Use [Module Contracts](3D-Library-Module-Contracts), [CAD native/consumer adoption ledger](CAD-Consumer-Adoption-Ledger), [Capability-to-Issue Map](3D-Capability-Issue-Map), [Backlog](3D-Library-Backlog), [compiled Quickstart](3D-Library-Quickstart) and each author-owned manual below. A historical or planned example is not an accepted current API.
 
 ## Package and public entry contract
 
