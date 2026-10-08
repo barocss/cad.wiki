@@ -1,5 +1,11 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 visible coherent Surface refinement652 complete; queued native651 resumes
+
+[652](https://github.com/barocss/barocss/issues/652#issuecomment-6050260148) prototype-integrated task `2fd64b245cce8c93c25fbfd1c9236b837420fbd2` / merge `81928fe5fa4216dfe96db186d909e6d09206ea30`. Six private paths/parents/inherited work/task-merge builds and actual source-browser-native-file flows0 checked once. Native620 U/V refinement3×3→4×3→4×4, existing619/647 refined-pole trusted drag/history/actual accepted Save Blob/Open/-0/otherparts/native-display refusal passed. [Usable same editor](http://127.0.0.1:52022/workspace.html), final screenshot inspected; full first collector/order failures preserved/corrected without product changes. No broader/OS-delivery certification claim.
+
+Already queued original native651 phase resumed existingGPU ONCE from this accepted652 merge; immutable native651/650 parents/four child paths remain, no new native handoff or full652 UI replay. CAD653 actual affine hole-face material triangulation/native boundary ownership remains active. Five useful follow-ups: native651 one serial adoption;653 real material mesh and coherent display consumer; own feature/constraint graphs; general trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Previous owner647/editor/user states/hosts/paused629/render+kiosk/Release retained, broader validation deferred. Earlier652 evidence-pending chronology below is superseded only by this actual prototype checkpoint.
+
 ## 2026-10-08 native651 material intersections complete → actual hole-face mesh653
 
 [651](https://github.com/barocss/barocss/issues/651#issuecomment-6050155529) native-implemented clean `15ffe1ec76209c05c8b805c2f7fabaa67e427206` from immutable650. Four owned paths/ancestry/four receipts/final build and actual source/native-file exits0 accepted once: seven material semantic cases,11genuine Lines/one verified isolated point/disjoint,33D1 bindings,14original+11XYZsource0 files and10expected refusals. No unexpected first failure. SoleGPU handoff queued ONCE after current652 actual visible checkpoint; no651 integrated claim or parent replay.

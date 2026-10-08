@@ -1,5 +1,13 @@
 # Renderer creation, updates, readback and cleanup
 
+## 2026-10-08 native Surface U/V refinement652 — visible prototype integrated
+
+[652 completion](https://github.com/barocss/barocss/issues/652#issuecomment-6050260148), task `2fd64b245cce8c93c25fbfd1c9236b837420fbd2` / merge `81928fe5fa4216dfe96db186d909e6d09206ea30`, expected six private paths/parents/inherited work and task/merge affected UI builds/source-browser-native-file flows0 accepted once. [Usable editor](http://127.0.0.1:52022/workspace.html): selected Surface→Properties→Refine Surface→U/V/original native parameter/count. Default U0.5/count1 thenV0.5/count1 actual grids3×3→4×3→4×4. Pending edits block refinement; acceptedRefine/grid-changingUndoRedo safely reset coefficient selectionU0/V0. Existing native647 XYZ handles edit the refined grid; indices are revision-specific, not persistent physical-point identity.
+
+Actual620 source adoption/619 new-pole trusted gesture/UV/transformed buffers/pixels/native point-D1/unaffected mapped bits/otherpart-placement retention and exact source history passed. Actual Save Blob SHA256 `d726d3be7a4abcc0221e7027a7eff900a9a549619b0e4a9dfb9c28f4feb8af21` and supported IAB Open restored accepted source/-0/view; native/display refusal retained raw form/drafts/source/history/frame. Four selected actual flow stages show onecanvas/GL0/errors[]. Full first collector/order failures preserved, corrected without product changes; final saved screenshot inspected once. Evidence `/Users/user/.barocss-ai/v3/evidence-652-gpu`.
+
+Prototype-integrated/private only; original native620/scene budgets remain, no API/schema/dependency or global precision/continuity/solid certificate. OS Downloads/physical-held Escape/broad validation deferred. Original64752018/all user states/hosts/paused629/render/kiosk/Release and denied-inspection boundary preserved. Original651 safe serial adoption resumed once at this accepted boundary; no parent652 campaign. Earlier planned652 statuses below are superseded by these actual receipts.
+
 ## 2026-10-08 coherent native Surface U/V refinement652 — planned and assigned
 
 [652](https://github.com/barocss/barocss/issues/652) is dispatched once to existingGPU at accepted650 merge `87da46a464e56ee6d1dbf8d0194ee448973d8fd3`. Planned workflow in the same React/shadcn Part scene: select an accepted Surface, choose original U or V native parameter and insertion count, then Refine. Reuse own CAD620 `insertSurfaceKnot`; native insertion preserves Surface identity/domains/degree and original unaffected bits while calculated coefficients refine the representation. Existing647 pole indices are revision-specific, so a deterministic safe reselection/mapping must be explicit; no persistent physical-pole naming claim.

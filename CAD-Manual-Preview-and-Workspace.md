@@ -1,5 +1,25 @@
 # CAD preview, inspection and local workspace
 
+## 2026-10-08 coherent Part-scene native Surface refinement652 — prototype integrated
+
+[652 completion](https://github.com/barocss/barocss/issues/652#issuecomment-6050260148): task `2fd64b245cce8c93c25fbfd1c9236b837420fbd2`, local merge `81928fe5fa4216dfe96db186d909e6d09206ea30`, accepted650 base `87da46a464e56ee6d1dbf8d0194ee448973d8fd3`. Expected parents/six private example paths/current head/inherited render+kiosk and actual task/merge affected UI builds0/source-browser-native-file flows0 checked once. [Usable coherent editor](http://127.0.0.1:52022/workspace.html); final saved screenshot inspected once. Status **prototype-integrated**, local/private, not fully validated. Full receipts: `/Users/user/.barocss-ai/v3/evidence-652-gpu/integration-result.json`, `flow-final`, `flow-merged`.
+
+### Use
+
+Select the original Surface in the model tree, then use **Refine Surface** in Properties: choose U or V, enter the original dimensionless native parameter and insertion count, and click Refine Surface. The panel shows the actual axis domain/current multiplicity. Native620 `insertSurfaceKnot` refines the representation; no fit/rebase/new Surface identity is introduced. For the default3×3 degree2 Surface, one U insertion at0.5 yields4×3; one V insertion yields4×4. Each accepted operation is one history command. Existing general/pole/placement drafts must first use Apply changes or Discard; refinement refuses/blocks drafts or an active gesture, retaining pending text.
+
+Accepted refinement resets selected coefficients toU0/V0. Undo/Redo also reset when restored grid dimensions differ. Indices belong to this coefficient-grid revision, not persistent physical point IDs. Choose a refined pole with the existing index/marker selection and edit numeric XYZ/weight or use existing native XYZ handles. Weight stays dimensionless and is not axis-dragged; control neighbor lines remain an X-ray coefficient net, not Surface boundaries. Four actual original parameter boundaries and native UV/D1/transformed buffers/bounds remain authoritative.
+
+### Actual observed flow / files / limits
+
+Task and merge source flows exercised actual native620 U→V insertion3×3→4×3→4×4, original ID/degrees/domains/nonselected knots and directly unaffected mapped bits, native same-domain point/D1 observations, other part/placement retention, reset policy and draft blocking. Undo/Redo restored exact accepted sources; an ACTUAL trusted pointer edit of a new refined pole invoked native619 and updated UV/pole buffers/pixels/history. Onecanvas/GLerror0/errors[] were observed for U refinement, V refinement, pole edit and real reopen.
+
+Actual Save Blob and supported IAB Open restored original refined/edited source bits/-0/IDs/placement/view, with pending drafts omitted. Saved bytes SHA256 `d726d3be7a4abcc0221e7027a7eff900a9a549619b0e4a9dfb9c28f4feb8af21` checked from the actual file. No serialized recipe/provenance/mesh substitutes for geometry; literal native source0 remains authority. An endpoint native refusal and native-valid collapsed16pole display refusal retained accepted source/frame/history/raw refinement form/draft. First collector copy/reference and selection-tint measurement-order failures were preserved/corrected without product changes; no historical parent campaign.
+
+Native degree1–3, positive weight/XYZ/source limits remain; insertions1–3, strictly interior original axis parameter, final multiplicity<=axis degree, grid<=16×16 plus existing scene/display budgets. Native-valid data may still refuse display. Local native point observations are not a global shape/continuity/precision certificate; direct open Surface is not a sewn solid. Physical-held Escape/OS Downloads delivery and broader units/readers/packed/archive parity/full repository/package/gallery/workspace/precision-performance/Review validation remain deferred. Denied native app inspection was not retried and Chrome file-URL permission was not enabled. Older working64752018/user52010/52014/hosts/paused629/render+kiosk/Release preserved.
+
+Queued original native651 adoption resumed existingGPU ONCE at this accepted652 boundary; no652 parent UI replay for native integration. CAD653 actual material-hole mesh remains separately active. Earlier planned/pending652 entries below are historical and superseded only by this actual checkpoint.
+
 ## 2026-10-08 actual affine native hole-face material mesh653 — planned/assigned
 
 [653](https://github.com/barocss/barocss/issues/653) is frozen/dispatched once to existingCAD from native651 `15ffe1ec76209c05c8b805c2f7fabaa67e427206`. Planned `tessellateConvexPlanarFaceWithHoles` / `validateConvexPlanarFaceWithHolesMesh` consume ONE original650 affine Plane face with convex native Line outer boundary and1–2strict separated holes. Actual original SurfaceD1 positions/dimensionless UV/oriented normals, native vertex provenance and true original Line/edge-use/pcurve boundary paths remain separate from internal bridge/triangle edges. No Steiner points, <=15native vertices/17triangles/15true boundaries, original Model16 unchanged.
