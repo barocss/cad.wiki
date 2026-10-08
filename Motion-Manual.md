@@ -10,7 +10,7 @@ The package is configured for public access with compiled ESM JavaScript and Typ
 
 ### Requirement and Issue map
 
-Eight core feature Issues were audited: eight closed with recorded local Integration receipts. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
+Eight integrated core feature Issues were audited. The module subsequently created open adapter Issue #718; it is tracked separately until a completion receipt exists. A closed Issue alone is not completion evidence; the receipt column supplies that evidence. #660 is the family goal, #674 is Integration, #670 is a Viewer consumer, and #701 is this documentation task.
 
 | Requirement | Public capability | Issue | Latest recorded stage | Exact local Integration SHA / receipt |
 | --- | --- | --- | --- | --- |
@@ -148,8 +148,13 @@ These are reported Issue receipts. This documentation task did not rerun product
 
 Viewer consumer [#670](https://github.com/barocss/barocss/issues/670#issuecomment-6055053446) is separately integrated at `504630a645128338a360634aa94eed2516cee1f2` with GPU backend `37c37a1c3df3ea813d491522f254d2c15f38316f`. Its affected build and actual headed 0/2/4-second pose flow passed. Invalid quaternion input retained state/pixels. Native measurements remained based on authored geometry while display poses changed. This establishes that bounded Viewer flow, not adoption of every Motion API or assembly/physics measurement.
 
+## Current consumer and adapter candidates
+
+- [#718: bounded glTF TRS animation import](https://github.com/barocss/barocss/issues/718) is module-owned and active. Its proposed `importMotionGltfAnimation(gltf, buffers, options)` reads parsed glTF 2.0 plus caller-owned buffers into an owned clip. Explicit node-to-target IDs and frame policy are required; translation converts metres to millimetres once. STEP/LINEAR TRS is the bounded profile; rotation uses the existing sampler's SLERP and a declared adapter normalization policy. CUBICSPLINE, skinning, morph weights, sparse/strided accessors, broad scene loading and implicit hierarchy composition are unsupported by this proposed profile. A progress report or test draft does not establish a clean native commit, Integration or consumer adoption. Its Issue owns the full admission/error/verification contract.
+- [#719: Viewer transition consumer example](https://github.com/barocss/barocss/issues/719) is a candidate for actual own-GPU consumption of integrated #692 through existing Viewer #670 external poses. It owns a visible compatible clip change and refusal flow with explicit clocks/frame mapping, while native CAD measurements remain unchanged. It is not implemented and does not force Viewer execution order. #700 native-point API and #688 Curve picking remain separate Issues.
+
 ## Remaining scope and acceptance policy
 
-Current prototypes do not establish skinning, morph animation, IK, multilayer graphs, physical simulation, automatic glTF animation import, native CAD regeneration or certified assembly motion. These are roadmap capabilities under [#660](https://github.com/barocss/barocss/issues/660). A concrete implementation or validation task needs an Issue with owner, API limits, actual dependencies and an observable flow before code. Reuse a matching Issue before creating another.
+Current prototypes do not establish skinning, morph animation, IK, multilayer graphs, physical simulation, general glTF animation support, native CAD regeneration or certified assembly motion. These are roadmap capabilities under [#660](https://github.com/barocss/barocss/issues/660). A concrete implementation or validation task needs an Issue with owner, API limits, actual dependencies and an observable flow before code. Reuse a matching Issue before creating another.
 
 #692 is locally integrated; future consumer adoption is tracked separately from that checkpoint. Professional numerical, resource, hardware and performance validation remains deferred. Affected build plus a short actual consumer flow is the prototype checkpoint; broad unit/readers/packed/archive/parity/check/workspace/Review campaigns are not implied. No npm, product push, deployment or release authorization follows from this manual.
