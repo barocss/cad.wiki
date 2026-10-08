@@ -6,6 +6,18 @@ Current845 navigation:713 source-qualified refs/revisions and explicit known-axi
 
 Requirements revision1, 2026-10-08; [#528](https://github.com/barocss/barocss/issues/528), [#699](https://github.com/barocss/barocss/issues/699). This page separates the actual first runtime profile from the full product requirements. The previous illustrative payload is preserved in [requirements history](CAD-Document-Contract-Requirements-History-2026-10-08). Model0, old project/scene files and native feature documents retain their own readers.
 
+## Planned native assembly domain — #863
+
+[#863](https://github.com/barocss/barocss/issues/863) is a CAD-owned candidate for ASM-01/ASM-02 and the authored Save/Open subset of ASM-03. **Not implemented.** Current document1 still requires empty placements and unique original body ownership; source-qualified refs do not imply an assembly hierarchy. Editor #643 and Viewer poses remain display/host placement contracts.
+
+The author freezes the file/API representation before code: a genuine assembly domain referring to the current canonical native document, or an explicitly described evolution of that document and its dependent APIs. There is one original native source authority. Do not silently admit new placement fields or introduce a historical migration layer. Current schema/API/examples may evolve together, with actual consumer dependencies tracked in Issues.
+
+The planned graph has up to32 distinct instances/depth16, exact native document/body/asset revisions and optional parent instance. Shared instances reuse the same original native body; equal geometry IDs in different assets remain qualified. Rigid local native-XYZ translation in mm and XYZ degrees use Rz*Ry*Rx; ancestor matrices compose parentWorld*local. Native coefficients/knots/weights/domains/source IDs stay unchanged. Original-local #713 queries and measurements stay separate from explicitly named instance-space results. Scale/reflection, mates, simulation and baked source edits are outside this first graph.
+
+Source replacement, reparent/edit revisions, cycle/missing/stale/depth/getter/unsafe arithmetic refusal, whole-owned reconstruction and genuine Save/cold-Open must be specified and run in one source/current-document/compiled/file flow. A nested90-degree rotation with a child local-X translation provides an independently known composition witness. Source/instance/ancestor lineage must survive that flow. This does not certify topology, solid assembly, persistent B-Rep naming, external part lifecycle or global accuracy.
+
+CAD keeps active #859 Surface area and chooses its next scope. Integration alone adopts an immutable native range; GPU/Loader/Viewer assembly display needs separate consumer Issues and actual instance/source bindings. No new Work, external runtime, broad campaign or publication follows from this candidate.
+
 ## Current supported runtime profile — #712
 
 [Integration receipt](https://github.com/barocss/barocss/issues/712#issuecomment-6056737881): `4864c16cc17c21919ff2d8d7f17b5386f9047672`, affected build plus actual document file/write/read/recompile/compiled JS/types flow passed. [Exact frozen profile](https://github.com/barocss/barocss/issues/712#issuecomment-6056402236).
