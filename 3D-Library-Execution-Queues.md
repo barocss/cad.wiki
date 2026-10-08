@@ -13,7 +13,7 @@ Motion authors choose the next actual ready Issue. The older Motion candidate/pe
 ---
 # Current Loader queue — 2026-10-08
 
-[#690 Pixi3D native adapter](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157) and [#693 neutral qualified model set](https://github.com/barocss/barocss/issues/693#issuecomment-6055765121) have separate native build/real-flow proof and await serial Integration. [#682](https://github.com/barocss/barocss/issues/682) and [#685](https://github.com/barocss/barocss/issues/685) are prototype integrated, not pending candidates. Contract and limits: [Loader Manual LDR-01..07](Loader-Manual). Documentation reconciliation: [#711](https://github.com/barocss/barocss/issues/711). The entries below record an earlier planning snapshot.
+[#690 Pixi3D native adapter](https://github.com/barocss/barocss/issues/690#issuecomment-6055651157), [#693 neutral qualified model set](https://github.com/barocss/barocss/issues/693#issuecomment-6055765121) and dependent [#722 own-GPU display projection](https://github.com/barocss/barocss/issues/722#issuecomment-6055947861) have separate native real-flow proof and await serial Integration. [#682](https://github.com/barocss/barocss/issues/682) and [#685](https://github.com/barocss/barocss/issues/685) are prototype integrated. Contract and limits: [Loader Manual LDR-01..08](Loader-Manual). Documentation reconciliation: [#711](https://github.com/barocss/barocss/issues/711). The entries below record an earlier planning snapshot.
 
 ## Historical queue snapshot
 

@@ -12,7 +12,7 @@ Specification revision: **1 — 2026-10-08**. Author: Execute GPU, directly assi
 6. [Executable backlog and selection rules](3D-Library-Backlog).
 7. [Evidence-based Spatial/Interaction/Physics expansion](3D-Library-Expansion-Requirements).
 
-Detailed current module ledgers: [Loader LDR-01..07](Loader-Manual), [Motion MOT-01..08](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](Canvas2D-Product-Specification). Their author-owned contracts are retained.
+Detailed current module ledgers: [Loader LDR-01..08](Loader-Manual), [Motion MOT-01..08](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](Canvas2D-Product-Specification). Their author-owned contracts are retained.
 
 [The previous specification](3D-Library-Specification-History-2026-10-08) preserves all earlier receipts. Historical task order and old pending-status tables are not the current contract.
 
@@ -86,7 +86,7 @@ A CLOSED Issue, public package flag, source export or successful prototype smoke
 ## Material current support and gaps
 
 - GPU #670 transform and Viewer #665/#670 composition have closed implementation/integration Issues. Current GPU #679 mixed native Curve/Surface backend has author code and an affected build; its actual browser flow and adoption were still pending at this specification snapshot.
-- Loader #656/#658/#663/#666/#671/#675/#682/#685 are closed with separate native/target/integration receipts. Pixi #690 and model-set #693 have clean native implementations and actual target/transport receipts; each awaits its own Integration/consumer adoption. Their actual stage is recorded in [LDR-01..07](Loader-Manual).
+- Loader #656/#658/#663/#666/#671/#675/#682/#685 are closed with separate native/target/integration receipts. Pixi #690, model-set #693 and dependent own-GPU display projection #722 have clean native implementations and actual target/transport/browser receipts; each awaits Integration/consumer adoption as specified. Their actual stages are recorded in [LDR-01..08](Loader-Manual).
 - Motion clip/codec/timeline/blend/timing/range APIs exist in the source snapshot. Transition #692 is now integrated at `cbc9c61ab7aec8a21491b4f5b71f1bea9c7dfa65`; Viewer adoption is not reported. [MOT-01..08](Motion-Manual) and #701 provide its current ledger. Adapter #718 has separate native build/file/headed proof at `27b0871bef7a69665f4a34876cc7b0b2cade3d69`; current Integration and Viewer adoption are unreported. #719 separately tracks the actual Viewer transition consumer.
 - Canvas2D Scene versions 0..4 is represented in current source, including image assets and glyph runs. Scene assets are caller supplied; glyph display is not text shaping or editable text. Current full product/host backlog is separately documented in Canvas2D-Product-Specification.
 - Native Surface/Curve measurement specializations are present in the current Viewer source. [#697](https://github.com/barocss/barocss/issues/697) and [#700](https://github.com/barocss/barocss/issues/700) reconcile the common typed native-point contract. Preserve already integrated APIs until an explicit compatibility decision is implemented.
