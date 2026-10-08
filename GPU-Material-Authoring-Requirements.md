@@ -13,11 +13,11 @@ Current usage and exact frozen syntax/API/limits: [GPU compiler pipeline](GPU-Co
 | Consumer | Actual support and next Issue |
 |---|---|
 | Single MeshRenderer | #779 locally integrated; opaque caller-owned material/clock/uniform Surface flow actually exercised. |
-| Qualified primitive v2 / viewport | [#837](https://github.com/barocss/barocss/issues/837) is a planned GPU-owned Surface binding child. Current source exposes no material setter here. Reuse existing validation/IR/lowering; freeze atomic frame/ref/selection/overlay lifecycle before code. |
-| Viewer / Part editor | A later named consumer requires the actual public #837 interface and exact integrated proof. Native measurements/source/docs remain separate from appearance. No current Viewer material support is claimed. |
+| Qualified primitive v2 / viewport | [#837](https://github.com/barocss/barocss/issues/837#issuecomment-6063828723) is closed and locally integrated at `6522ef2e9601eb1c38dccdbd45e0e752dd8ee4f8`; merged-head WebGL2 proof includes one qualified Surface binding, exact default reset and refusal retention. Public `setMaterial(ref, binding|null)` and copied `materials` are available. Successful whole-scene `update` resets bindings. |
+| Viewer / Part editor | No Viewer material adoption is implemented. Viewer `present` performs whole-scene updates for camera, selection and visibility; #837 resets bindings on each successful update. A later consumer needs an atomic binding-preserving scene update or equivalent staged contract before it can promise retained appearance and refusal safety. Native measurements/source/docs remain separate from appearance. |
 | Curves / Canvas2D / other profiles | Not established by #779. A real consumer/profile/contract is needed; no automatic shared grammar, UV/PBR/deformation or all-renderer claim. |
 
-This candidate does not interrupt active Sketch #805 or impose module order. Its first real mixed scene is two qualified native Surfaces plus one Curve, with material only on one Surface, default compatibility on the others, explicit time/reset/refusal and owned resource proof. Original IDs/source/UV/position/normal/index data remain unchanged. Unsupported selection or overlay combinations must preserve accepted state rather than silently hiding feedback. No new Shader package/Work or broad validation campaign follows from this row.
+The #837 mixed-scene proof used two qualified native Surfaces and one Curve, with material on one Surface, default compatibility on the others, explicit time/reset/refusal and owned resource checks. Original IDs/source/UV/position/normal/index data remained unchanged. The primitive target has no selection/highlight/edge overlay API. No new Shader package/Work or broad validation campaign follows from this row.
 
 ## Original planning record — preserved history
 
