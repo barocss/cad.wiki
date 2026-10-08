@@ -17,6 +17,8 @@ Viewer [#719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084
 
 [#778 selected CAD document bodies in Three.js](https://github.com/barocss/barocss/issues/778#issuecomment-6058861884) is locally integrated at `c11f15f8`, with actual merged-head file/HTTP/Three WebGL2 proof. It reuses integrated #740/#761 document authority and existing Three source0 objects. Original asset/body/native IDs, explicit basis and owned disposal remain bounded; npm publication is separate.
 
+[#784 selected CAD document bodies in Babylon.js](https://github.com/barocss/barocss/issues/784) is the next Loader-owned LDR-18 plan. It reuses integrated #740/#761 document authority and existing Babylon source0 meshes; no implementation or browser proof is claimed yet.
+
 ## Historical queue snapshot
 
 # Newly supplied candidates
