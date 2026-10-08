@@ -91,6 +91,19 @@ The recorded merged flow used111 current CAD source inputs, separately checked c
 
 [Document contract](CAD-Document-Contract) · [CAD manual](CAD-Manual) · [Adoption ledger](CAD-Consumer-Adoption-Ledger) · [Capability map](3D-Capability-Issue-Map).
 
-## Planned member authoring
+## Integrated revision-checked member authoring — #876
 
-[#876](https://github.com/barocss/barocss/issues/876#issuecomment-6066865596) is native-implemented at `8f533898a35f608d8e449f37520dbb4613b228e7`; serial Integration is pending. Public `transactCadAssemblyMembers` and `validateCadAssemblyMemberTransaction` plus transaction/report/result types support explicit adds/removes/survivor reparenting, unchanged parts and survivor order, caller-ordered additions and exact revision+1. The old pose-only API remains unchanged. Current pose-only update remains unchanged. The new contract must freeze explicit surviving-child/reparent/subtree removal and ordering/ref/revision semantics before code; it cannot silently delete or alter native parts. The native build first failed TS2552 report shorthand at725c3c1f; a syntax-only binding repair preserved that evidence, then build retry and first source/file/compiled flow passed seven accepted transactions and24 refusals. Native32 members do not prove renderer capacity; no integrated/member-edit host adoption is claimed yet.
+[#876 merged receipt](https://github.com/barocss/barocss/issues/876#issuecomment-6067008917) is locally integrated at `dffd82f09bd6a617ea5bc9a6fc010da25f6fe3c1`, after exact aggregate `d947fb3c` → `8f533898`. Public `transactCadAssemblyMembers(previous, transaction)` and `validateCadAssemblyMemberTransaction(previous, owned)` plus transaction/report/result types are available. The result wrapper contains assemblyId, previousRevision, transaction, result:CadAssemblyResult and report; use wrapper.result for later assembly queries/serialization. The old pose-only API/schema/evaluator remain unchanged.
+
+Transaction has exactly expectedRevision/revision/addInstances/removeInstanceIds/reparentInstances. Each operation list has0..32 entries; at least one explicit operation is required, at most96 total. Final count0..32/depth16 still applies. Expected revision equals accepted current, next equals previous+1. Explicit same-parent reparent is a no-op that advances revision. Added full instances use new IDs and refs to unchanged embedded parts; prior IDs cannot be recycled even when removed in that transaction. Survivor order/refs/source/pose/sign bits stay intact and additions append in input order.
+
+Remove explicitly named existing IDs only. Removing a parent with surviving children requires explicit survivor reparenting or complete explicit subtree removal; no automatic cascade/guessed parent. One complete candidate evaluation follows all operations. Removing all listed members yields an empty instance graph with original parts retained. Existing-survivor reparent can target an admitted newly added parent; a removed/new member itself cannot be a reparent patch target. Old revision/removed-instance queries refuse.
+
+Actual merged build and source/file/compiled flow passed seven transactions:6→8→7→6→explicit-no-op6→empty0, enumerated6→3 subtree, and actual6→32 with33rd refusal. Five independently known world points and24 refusals/copy/cold-reopen checks passed. First native build TS2552 report shorthand failed before source execution; syntax-only fix and successful build retry/first source flow are preserved. No native or target guard was weakened.
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/cad-assembly-members-demo.mjs --source /tmp/barocss-assembly-members --assembly-file /tmp/barocss-assembly-demo/revision0.cad-assembly.json
+```
+
+The assembly-file is the genuine preceding863 demo output. These commands reflect the actual recorded flows; this documentation did not rerun them. Original parts/ref authority remains revision/snapshot-based, not a hidden source hash. Renderer edit/refresh, external parts/mates/solid and global quality remain separate; native32 members do not widen target capacity.
