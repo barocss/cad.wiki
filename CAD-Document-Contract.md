@@ -1,6 +1,33 @@
 # Canonical CAD document contract
 
-Requirements revision1, 2026-10-08; [#528](https://github.com/barocss/barocss/issues/528), [#699](https://github.com/barocss/barocss/issues/699). This is the product document design and acceptance contract. It is not an already accepted runtime envelope. Current Model0, example project/scene files and native feature documents remain governed by their existing readers.
+Requirements revision1, 2026-10-08; [#528](https://github.com/barocss/barocss/issues/528), [#699](https://github.com/barocss/barocss/issues/699). This page separates the actual first runtime profile from the full product requirements. The previous illustrative payload is preserved in [requirements history](CAD-Document-Contract-Requirements-History-2026-10-08). Model0, old project/scene files and native feature documents retain their own readers.
+
+## Current supported runtime profile — #712
+
+[Integration receipt](https://github.com/barocss/barocss/issues/712#issuecomment-6056737881): `4864c16cc17c21919ff2d8d7f17b5386f9047672`, affected build plus actual document file/write/read/recompile/compiled JS/types flow passed. [Exact frozen profile](https://github.com/barocss/barocss/issues/712#issuecomment-6056402236).
+
+Public operations are `createCadDocument`, `serializeCadDocument`, `parseCadDocument` and `validateCadDocumentResult`. The authored wire has exactly14 fields:
+
+```text
+schema: 'barocss-cad-document'
+version: 1
+profile: 'direct-geometry'
+documentId, revision
+units: { length: 'mm', angle: 'rad' }
+nativeFrame: 'authored-xyz-no-axis-conversion'
+assets, bodies
+features: [], parameters: [], constraints: [], placements: [], derivedCaches: []
+```
+
+Assets have `{id,revision,role:'authored-native-source',sourceVersion:0,sourceFrame:'authored-xyz-no-axis-conversion',source}`. Bodies have `{id,name,kind:'direct-geometry-object',assetId,geometryId}` and reference an actual native Curve or Surface. Document/asset/body IDs and revision admission follow the frozen Issue. A body is not a certified solid. Same geometry IDs in different assets are legal; duplicate ownership of one asset/geometry pair is refused.
+
+Original source TEXT is authoritative and retained exactly. The owned result `{document,compiledAssets,bodyBindings,report}` recompiles source through the real compiler; native Models and body bindings are derived and are not serialized authored wire fields. Nonempty feature/parameter/constraint/placement/cache arrays and unknown fields/profiles/frames refuse. Empty arrays do not establish those systems' support.
+
+The profile admits1–4 assets/1–16 bodies, source at most262144 UTF-8 bytes per asset/1048576 aggregate, and document input/output at most2097152 bytes. It uses a bounded strict JSON parser with duplicate-member refusal and descriptor admission; getters, foreign/sparse/cyclic/unknown data and unsafe revisions refuse. Owned CPU data uses GC and no renderer resources.
+
+Geometry sourceVersion0, native Model0 and file version1 are distinct. The frame is authored XYZ without conversion, not an implicit global Z-up or renderer Y-up tag. Old editor/project files and Loader source0 readers are unchanged. [Loader #740](https://github.com/barocss/barocss/issues/740) is a planned separate neutral document consumer. Renderer projection/adoption needs its own explicit frame, body identity and resource contract.
+
+Use the public serializer or the actual #712 example to produce input for this profile. The old illustrative Z-up payload is historical design material and does not match this runtime wire.
 
 ## Scenario and data roles
 
@@ -24,24 +51,7 @@ A user creates a part, changes dimensions or native control coefficients, saves 
 
 The first admitted implementation may be a named direct-geometry profile with unused graph/constraint collections empty. That supported subset must be explicit; no feature/body/history support is implied by empty placeholder fields. The implementation Issue freezes the exact JSON field names, profile tag, count/byte/depth limits and public functions before code. The final commercial target is not limited to the first prototype cap.
 
-Illustrative requirements payload, not an existing file-reader input:
-
-```json
-{
-  "schema": "barocss-cad-document",
-  "version": 1,
-  "profile": "direct-geometry",
-  "documentId": "part-a",
-  "revision": 0,
-  "units": {"length": "mm", "angle": "rad"},
-  "nativeFrame": "right-handed-z-up",
-  "assets": [{"id": "asset-a", "sourceVersion": 0, "source": "original source text", "sourceFrame": "right-handed-z-up"}],
-  "bodies": [{"id": "body-a", "assetId": "asset-a", "geometryId": "patch-a"}],
-  "features": [], "parameters": [], "constraints": [], "placements": []
-}
-```
-
-The profile/frame names and wire version above require locking in #712; they do not retag old Y-up PreviewPacket0 or add source statements. Source and native Model versions remain separate. Preserve literal source and authored numeric bits where a codec promises that fidelity. Names and labels never substitute for stable IDs.
+The actual first runtime wire is the supported profile above. The wider feature/constraint/placement roles remain product requirements; [the original illustrative payload](CAD-Document-Contract-Requirements-History-2026-10-08) is retained as historical design only. Native numeric/source preservation is governed by the actual codec contract. Names and labels do not substitute for stable IDs.
 
 Invalid examples: duplicate body IDs; a body referencing a missing asset/object; a feature result claiming a direct source role; unknown executable fields/profile; an unbounded cyclic expression/graph; computed buffers supplied as source validity. Refuse before adopting any document state.
 
@@ -67,6 +77,6 @@ Original native source export, IGES geometry, researched STEP subsets, GLB displ
 
 ## Completion and boundaries
 
-Each of #712–#715 is a planned bounded card, selected independently after its exact DTO/real dependencies are frozen. Their current acceptance is one affected build and one actual original source/file/reference/export flow with invalid/refusal cases. No general document service, new compiler, reader installation, broad archive/parity campaign or publication is part of this specification revision.
+#712 has an integrated first direct-geometry subset; it does not complete the wider product domains. #713–#715 require their own actual receipts, selected independently after exact DTO/real dependencies are frozen. Their current acceptance is one affected build and one actual original source/file/reference/export flow with invalid/refusal cases. No general document service, new compiler, reader installation, broad archive/parity campaign or publication is part of this specification revision.
 
 Current partial foundations: [#544](https://github.com/barocss/barocss/issues/544) native/source/export distinction, [#557](https://github.com/barocss/barocss/issues/557) bounded feature document, [#558](https://github.com/barocss/barocss/issues/558) solver, [#559](https://github.com/barocss/barocss/issues/559) dimensions, [#642](https://github.com/barocss/barocss/issues/642) example scene files, [#634](https://github.com/barocss/barocss/issues/634) bounded native reference design. These are partial capabilities; they do not finish CAN-02..07.

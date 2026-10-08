@@ -12,7 +12,7 @@ No routine Planner order/permission checkpoint is required. Integration alone se
 
 | Issue | Requirement | Owner / readiness |
 |---|---|---|
-| #712 | CAN-02/05: authored product document envelope, source/assets/bodies and authored-versus-cache roles | CAD; planned first named profile; exact wire contract before code |
+| #712 | CAN-02/05: authored product document envelope, source/assets/bodies and authored-versus-cache roles | CAD; #712 direct-geometry document1 integrated; broader authored graph/cache profiles remain planned |
 | #713 | CAN-03/04: qualified refs, revision/stale policy, units/frames/derived mapping | CAD with explicit claimed bridge participation; planned |
 | #714 | CAN-06: document profile/version compatibility and candidate migration reports | CAD codec; depends on actual selected envelope profiles |
 | #715 | CAN-07: exporter capabilities/loss/source-role mapping | CAD/explicit adapter; reuse actual writers, no new STEP claim |
