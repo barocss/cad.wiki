@@ -1,5 +1,16 @@
 # CAD edges with shaded GPU geometry
 
+## Native mixed XY Sketch consumer — #805
+
+[Native receipt](https://github.com/barocss/barocss/issues/805#issuecomment-6063394082): exact base `fa474b382fbb1cdbc158622eddadbcf145706aff` → `e80f18bf473f84661a26a54823360abf9cefb2e7`. Local Integration is pending. The new `examples/cad-preview/xy-sketch.html` page uses the existing native Sketch0 API and public primitive viewport. The old Line-only page remains a compatible subset.
+
+Choose **Polyline**, click three or more points, then **Finish**. Choose **Rectangle** and click opposite corners. Select a polyline point to drag or edit its XY fields. Rectangle origin/width/height use numeric fields; selected corners refer to real native point bindings. Apply or discard pending fields before another operation. Cancel discards only staged drawing. Save writes accepted native Sketch0 intent; Open reads that same profile.
+
+Host limits: two ordered profiles; Line2 or open Polyline3..12 points or axis-aligned Rectangle with four stable corner IDs; XY±300mm; rectangle sizes0.001..600mm with every corner inside the coordinate bound; history20/1MiB; Curve sample0 with chord tolerance0.01mm/64 segments/depth4. Host display maps original XY-mm explicitly using X−90 rotation and mm scale0.025. Native IDs/source/signed zeros remain distinct from generated Curves, Float32 buffers, SVG feedback and history.
+
+One affected build and one actual browser/source/file flow passed: mixed creation, point drag, rectangle numeric edit, exact Undo/Redo, native zero-size/duplicate-ID/over-capacity refusal retention, actual435-byte Save Blob and file chooser cold Open/edit, deletion preserving the other profile, drawing Cancel retention, final genuine empty and seven tracked GL resource classes at0. Initial UI typing/index errors and an operator launch path error are preserved in the Issue receipt. No constraints, closed profiles, vertex insertion/removal, region/wire/face/solid/B-Rep naming or commercial certificate is supplied. Native provider capacities are not automatic host support. This advances #547; it does not close that parent.
+
+
 ## Current owner rule — 2026-10-07: our own CAD and GPU engine; external projects are references only
 
 The owner clarified directly: we are building our own engine. CAD implements our native language/parser/compiler, geometry/topology, constraints, intersections/trims/Boolean operations. GPU displays our own native results. OCP/OCCT/OpenCascade.js/ClassCAD/Impeller/Pascal are **reference material only**, never our product/prototype backend/runtime dependency. All earlier preferred-external-kernel/feasibility/adoption direction below is SUPERSEDED historical planning evidence. Native own-engine628630631 remain valid and integrated; broader commercial capabilities still require our implementation and evidence.
