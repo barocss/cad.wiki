@@ -1,3 +1,9 @@
+# Reversal #672 now locally integrated
+
+Exact task `6387746ad941d3a8893a9e070e40c2c175ed2320`, merge `9cd6e5c69641362670a6754592ede10129fb6748` ([current receipt](https://github.com/barocss/barocss/issues/672#issuecomment-6053011738)). Current CAD build/source/native-file/declared compiled flow passed; no browser or global certificate. A first mechanical final-tip history conflict was preserved, then the full immutable parent-to-child delta was adopted once. `reverseCurve` / `validateReversedCurveResult` now exist in local compiled JS/types. GPU and Loader received integrated availability once; specific consumer adoption and old <=16-pole sampling limits remain separate. Original point/derivative/coefficient/knot/source provenance remains authoritative.
+
+---
+
 # Latest own Curve join and planned reversal — #667 / #672
 
 [Join #667](https://github.com/barocss/barocss/issues/667#issuecomment-6052150169) is native-implemented at `0dff0ce40a815ab3a6485d7ea6451f0c79ee99bf`, parent `fcdac3305e3bcf120ecd442d1c875d728db40348`. GPU integration remains pending; native availability reached both GPU and Loader once. Four owned paths/ancestor and stored receipt hashes were checked; actual build/source/compiled consumer flow exits 0/0 are preserved.

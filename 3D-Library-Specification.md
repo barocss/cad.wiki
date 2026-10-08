@@ -1,3 +1,7 @@
+# Active role and prototype checkpoint
+
+Operating transition #674 is complete. Canvas #669, Loader #671, Motion #673 and CAD #672 now have current local compiled/source integration receipts. GPU #670 remains an actual feature dependency for Viewer; Loader [#675](https://github.com/barocss/barocss/issues/675) adds renderer-neutral native URL loading with existing transport and no new dependencies. [Current evidence/stages](3D-Library-Progress) and [single-writer responsibilities](3D-Library-Integration-Proposal). Registry publication, all-consumer support and deeper quality validation remain separate/unclaimed.
+
 # Current next contracts — 2026-10-08
 
 - [CAD #672](https://github.com/barocss/barocss/issues/672): native rational Curve reversal, exact coefficient lineage and explicit generated parameter map; assigned.
@@ -6,7 +10,7 @@
 - [Viewer #670](https://github.com/barocss/barocss/issues/670): external Motion poses; actual GPU transform dependency remains.
 - [Loader #666/#671](https://github.com/barocss/barocss/issues/671): native Curve displays and cancellation; sequential adoption pending after integrated #663.
 
-[Integration-role #674](https://github.com/barocss/barocss/issues/674) is approved. The dedicated Work is read-only ready until explicit writer release/activation. [Transition plan](3D-Library-Integration-Proposal). Current GPU sole integration rights remain. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
+[Integration-role #674](https://github.com/barocss/barocss/issues/674) is approved. The dedicated Work is active after verified release/activation; it is the only integration/shared writer. [Transition plan](3D-Library-Integration-Proposal). GPU owns isolated GPU feature implementation; Integration owns serial/shared adoption. [Current measured evidence and status](3D-Library-Progress) supersede older queue descriptions below. Planned Physics remains need-driven; no Physics Work has started. All tasks, adoptions and validation debt remain in Issues; Wiki supplements them.
 
 ---
 

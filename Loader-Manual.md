@@ -1,3 +1,11 @@
+# Cancellation #671 now locally integrated; neutral URL #675 assigned
+
+Exact merge `52dcf1672caff74cc304958b2bfc5499da7adafc` ([actual receipt](https://github.com/barocss/barocss/issues/671#issuecomment-6052982459)). Current compiled build and actual bounded 688-byte HTTP/Three/Babylon lifecycle flow passed; this was an API/Null-engine check, not a new headed browser run. `loadAbortable` is locally available on both adapters with the documented byte/chunk/UTF-8/caller-resource rules.
+
+[#675](https://github.com/barocss/barocss/issues/675) is assigned: `loadBaroCadSource` returns the existing neutral native result using the same transport. It will snapshot options before awaiting and construct no renderer objects. No implementation/integration claim yet. Pixi3D remains proposal-only. CAD reversal #672 compiled availability was sent once; a specific reversal render adoption remains open in that Issue.
+
+---
+
 # Curve adapter #666 now locally integrated
 
 Exact task `34851b5e364020ffdd29823f29725f50695fe7ba`, merge `46c386c4a4d41da484155dfd41a5b1fe818e1eaf`, base `ebad41a4aab50664777d6f0764c82e10a2903219`. Four current affected build/ThreeLine/BabylonLinesMesh/native-file/URL checks exited 0 ([receipt](https://github.com/barocss/barocss/issues/666#issuecomment-6052620478)). Original headed browser proof remains distinct. CAD #667 join is integrated at `ccf13a0ba7665ec465aa60dc9610619c975e9d3f`; larger joined Curves remain outside the unchanged <=16-pole display sampler. #671 cancellation is still native-only.
