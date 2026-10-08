@@ -877,7 +877,7 @@ Related bounded foundations/current tasks: #500, #527. These do not imply full c
 [Epic#540](https://github.com/barocss/barocss/issues/540) · Owner:CAD measures; GPU host · Product priority:P4
 
 - [ ] **ENG-01** Native distance/angle/radius measurements
-- [ ] **ENG-02** Area, volume, bounds and centre-of-mass properties — [#852](https://github.com/barocss/barocss/issues/852) integrates conservative native control-hull bounds; [#859](https://github.com/barocss/barocss/issues/859) plans native Surface parametric-area estimation. Trimmed B-Rep area, volume, centre of mass and certified quality remain open.
+- [ ] **ENG-02** Area, volume, bounds and centre-of-mass properties — [#852](https://github.com/barocss/barocss/issues/852) integrates conservative native control-hull bounds; [#859](https://github.com/barocss/barocss/issues/859#issuecomment-6064969573) integrates native Surface parametric-area estimation at `616b4b352b2a3776ad8e7955b05aefc489426e91` with actual source/reference/file/compiled proof. Trimmed B-Rep area, volume, centre of mass and certified quality remain open.
 - [ ] **ENG-03** Material density and mass/inertia with unit semantics
 - [ ] **ENG-04** Section planes and native section curves
 - [ ] **ENG-05** Orthographic and isometric drawing views
