@@ -53,7 +53,7 @@ Use Node22/existing dependencies and the current example README. The actual reco
 
 ## Filled preview and consumers
 
-[#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) is **prototype-integrated** at `ab886bc0acbb61fe5cf5234caf775c609e1e3075`: a dedicated raw authored XYZ/mm mesh v0 for all admitted nonconvex/disconnected/hole/empty regions. It is not PreviewPacket0 or a native rectangular Surface. [Loader #890](https://github.com/barocss/barocss/issues/890) owns the actual filled Three target; no target adoption is inferred from this CPU producer.
+[#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) is **prototype-integrated** at `ab886bc0acbb61fe5cf5234caf775c609e1e3075`: a dedicated raw authored XYZ/mm mesh v0 for all admitted nonconvex/disconnected/hole/empty regions. It is not PreviewPacket0 or a native rectangular Surface. [Loader #890](https://github.com/barocss/barocss/issues/890#issuecomment-6069668548) is separately integrated at `d534a81e3077d20d59314a66234a727ae0b02263`, actual filled Three hole/disconnected/empty/refusal/resource proof. [GPU #891](https://github.com/barocss/barocss/issues/891#issuecomment-6069643913) separately integrates CPU buffers at `9c6e12c48da4ce5ba5c7701cd3a107152183688b`; GPU renderer/browser adoption is not established by those arrays. [Loader #893](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) is separately integrated at `cc3a228892c8d6e7eba44593099bf6579ac623f1`: optional `/babylon-boolean-mesh` has actual NullEngine and WebGL2 hole/disconnected/empty/refusal/disposal proof. Each target requires an explicit basis assertion and one mm scale; native dimensionless `_CAD_UV` is not texture UV.
 
 
 ### Actual filled mesh API and ownership
@@ -77,6 +77,45 @@ Both GPU and Loader received one combined native/integrated availability bundle 
 
 [Commercial B-Rep](CAD-Feature-Backlog) · [Capability map](3D-Capability-Issue-Map) · [Adoption ledger](CAD-Consumer-Adoption-Ledger).
 
-## Planned 3D native part construction
+## Native capped extrusion
 
-[#888](https://github.com/barocss/barocss/issues/888) constructs actual bottom/top trimmed supports, ruled outer/hole walls and vertical native edges from ALL Boolean components along the original support normal. It is planned, not implemented. Source/control/native-parameter lineage stays original; top/side geometry and IDs are derived. Cap/side orientation, paired logical uses and unsnapped binding residuals must be explicit, with finite source/object limits and one actual source/native/file/compiled flow.887 filled preview is separate from native construction authority. A capped Shell is not automatically a certified solid or general Boolean/sewing/manufacturing proof.
+Status: **prototype-integrated**, [#888 merged-head receipt](https://github.com/barocss/barocss/issues/888#issuecomment-6069768007), local `4ffea1a801be8de3e1ef574ff84a629858af1a1a`. The immutable native delta was `c3083d434848d4d7a898b343ad2a212bed87387a` → `183859d37ea5f32fd74e9ac7bedde5e9919f12d1`. Original author Node 24 and separate Integration Node 22 build/file runs are recorded independently.
+
+`extrudeCoplanarFaceBoolean(region, options)` consumes the complete validated native Boolean region. All admitted nonconvex components, holes, disconnected components and true empty material are retained. The positive distance follows the original support normal computed by native Surface D1 in authored XYZ/mm. It is not restricted to XY/+Z. The original region, source, coefficients and parameters remain authority; a planar preview mesh is not construction input.
+
+```js
+import {
+  extrudeCoplanarFaceBoolean,
+  validateCoplanarFaceBooleanExtrusion,
+} from '@barocss/cad';
+
+// region is the complete genuine owned #881 Boolean result.
+const extrusion = extrudeCoplanarFaceBoolean(region, {
+  evaluationId: 'native_extrusion',
+  resultIdPrefix: 'extrusion',
+  distanceMM: 2,
+  maximumVertices: 128,
+  maximumFaces: 80,
+  maximumSourceChunks: 17,
+  maximumBindingSamples: 1152,
+});
+const report = validateCoplanarFaceBooleanExtrusion(extrusion);
+console.log(report.shellCount, report.faceCount, report.solid); // solid is false
+```
+
+This is a usage snippet, not another executed test. The dedicated schema is `barocss-native-coplanar-face-boolean-extrusion`, version 0. The exact result fields are `region`, `options`, `normal`, `translationMM`, `vertices`, `edges`, `faces`, `shells`, `sources` and `report`. Error/diagnostic code and seven DTOs join the two functions for eleven public names. The whole-owned validator reconstructs geometry, chunks, pcurves, incidence, orientation, bindings, provenance and work counters.
+
+Bottom and top cap faces own each component's original outer/hole trim cycles and share the two actual derived support Surfaces. Each fragment has an actual compatible ruled wall Surface, bottom/top Curves and vertical native edges. Bottom cap orientation is reverse; top is forward; wall orientation retains fragment traversal. Hard geometric endpoints remain unsnapped. Logical incidence does not tolerance-weld original Curves. Every global edge has exactly two effective opposite face uses. Wall U is the original fragment parameter; wall V is dimensionless extrusion interpolation in [0,1]. Cap UV and wall pcurves remain sidecars, not world-mm Source0 objects. Source chunks keep the existing 16-object Model limit.
+
+Distance is 0.0001..10000 mm; derived world coefficients/canonical vertices must remain within ±10000 mm. Fixed limits are 64 native vertices, 128 output vertices, 192 edges, 80 faces, eight shells, 384 edge uses, 17 world source chunks and 1152 binding samples. Lower caller limits refuse atomically. Empty material returns empty geometry/topology/source arrays and null normal, translation and bounds. Bounds describe selected canonical bottom/top vertices; they do not certify full native geometry extrema.
+
+The actual merged file flow accepted six results: nonconvex union, a contained hole, two strip components, two octagons, true empty material and a real distance edit from 2 to 3 mm. Totals were 96 vertices, 144 edges, 62 faces, seven shells, 17 world chunks and 864 binding samples. Twenty-one refusals passed, including a valid native parent whose translated top would exceed the coefficient limit. Saved native results and Source0 files were cold-rebuilt; eleven compiled public names were found. First build and flow passed without repair.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/coplanar-face-boolean-extrusion-demo.mjs --source /tmp/barocss-boolean-extrusion --boolean-directory /tmp/barocss-coplanar-boolean
+```
+
+Use genuine saved Boolean input files. Recorded merged evidence is `/Users/user/.barocss-ai/v3/evidence-888-cad/integration/demo-output/summary.json`; this guide did not rerun it. Paired local incidence and measured point/D1 residuals do not certify exact sewing, a Solid, global manifold, volume or manufacturing validity. Persistence uses dedicated owned JSON and Source0; the canonical document asset profile is not widened.
+
+[#896](https://github.com/barocss/barocss/issues/896) is the CAD-owned next filled Shell mesh producer. It must preserve cap material, genuine wall geometry, original face/Shell/source/parameter identity and true global edges. It is **planned**, with its exact public contract frozen by CAD before code. Current planar Three/Babylon consumers do not prove Shell display; GPU, Loader and Viewer target adoptions need their own Issues and actual evidence.
