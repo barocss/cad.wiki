@@ -19,7 +19,7 @@ Viewer [#719](https://github.com/barocss/barocss/issues/719#issuecomment-6056084
 
 [#784 selected CAD document bodies in Babylon.js](https://github.com/barocss/barocss/issues/784#issuecomment-6059080374) is locally integrated at `1a5e39ba` after native `0695bf00`. It reuses #740/#761 document authority and existing Babylon source0 meshes. Merged-head file/HTTP/NullEngine/headed WebGL2 proof passed; npm publication remains separate.
 
-[#786 selected CAD document display GLB](https://github.com/barocss/barocss/issues/786) is the next Loader-owned LDR-19 frozen plan. It reuses #761 document authority and the existing GLB writer, reports explicit source-to-derived-node identity and loss under #715/CAN-07, and requires actual GLTFLoader display proof. No implementation is claimed yet; #784 remains independently pending Integration.
+[#786 selected CAD document display GLB](https://github.com/barocss/barocss/issues/786) is native-implemented at `ff2ab2eb` on integrated #784. It reuses #761 document authority and the existing GLB writer, reports explicit source-to-derived-node identity and loss under #715/CAN-07, and has actual file/HTTP/GLTFLoader/WebGL2 proof. Local Integration is pending.
 
 ## Historical queue snapshot
 
