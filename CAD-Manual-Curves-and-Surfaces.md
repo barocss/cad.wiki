@@ -1,5 +1,11 @@
 # NURBS curves, surfaces and geometry queries
 
+## 2026-10-08 original650 adopted locally — prototype integrated
+
+[650 integrated completion](https://github.com/barocss/barocss/issues/650#issuecomment-6049270121): immutable native `416cdece944f4f87e909003ec3d6b20c690f085f`; reconciled task `417074845239980dd3b2ac6efa4314288f709d08`; local merge `87da46a464e56ee6d1dbf8d0194ee448973d8fd3` from integrated649 `db1591a57f1707e45c5e7f4f3951db4946cccd1e`. Expected parents/four owned paths/current head/inherited render hash and kiosk state checked once. All six actual task/merge commands exited0: affected CAD build, original650 source/native-file example and shortest real `cad.js` source-host consumer. Receipts: `/Users/user/.barocss-ai/v3/private-650-result.json`, `prototype-650-pre/post`; original native evidence and parent remain intact. No unexpected integration failure.
+
+Status is now **prototype-integrated**, local/private; the usage and actual limits in the650 section below apply. Native UV hole interior remains `material:false`, admitted material is true, and the actual owned validator/original source compiler consume genuine native Plane/Line loops within unchanged Model16. No synthetic Curve probe or parent/UI campaign. Existing64752018/other user scenes/drafts/hosts/paused629/render/kiosk/Release preserved. No650 UI Hole tool, generic Boolean, certified topology/solid or commercial precision claim. Broader validation deferred. The earlier650 integration-pending text below is historical and superseded by this exact checkpoint; CAD651 remains active, not completed.
+
 ## 2026-10-08 own convex affine Plane face with inner holes650 — native implemented
 
 [650 completion](https://github.com/barocss/barocss/issues/650#issuecomment-6049217477): clean native `416cdece944f4f87e909003ec3d6b20c690f085f` from immutable649 `4c156aba60dc68682e3b302fc19277eed4c90d90`. Four owned paths, parent ancestry, four selected receipt hashes, final affected CAD build and actual source/native-file exits0 were checked once. GPU received this original child ONCE at integrated649 `db1591a57f1707e45c5e7f4f3951db4946cccd1e`; task/merge/current-host adoption is pending. Status: **native-implemented**, not fully validated.

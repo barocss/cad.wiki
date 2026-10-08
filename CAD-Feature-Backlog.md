@@ -1,5 +1,13 @@
 # CAD functional backlog and delivery order
 
+## 2026-10-08 native650 integrated; coherent Surface refinement652 dispatched
+
+[650](https://github.com/barocss/barocss/issues/650#issuecomment-6049270121) prototype-integrated task `417074845239980dd3b2ac6efa4314288f709d08` / merge `87da46a464e56ee6d1dbf8d0194ee448973d8fd3`. Original native650/649 parents, four owned paths and inherited work retained. All six task/merge affected CAD build/original native-file example/real source-host commands exited0. Actual hole-interior/material classification remains genuine native UV; no new editor/solid/Boolean claim.
+
+[652](https://github.com/barocss/barocss/issues/652) planned/ready/assigned/dispatched ONCE to existingGPU at this accepted boundary: coherent Part-scene selected Surface U/V knot insertion via completed own-native620, followed by existing647 numeric/pointer pole editing, exact native source/history/actual Save/Open. Original native parameter/domain/ID/multiplicity/grid and safe revision-specific pole selection are frozen; pending general/pole drafts must be resolved using existing Apply/Discard before refinement. Actual affected package is `@barocss/cad-editor-example` (`tsc --noEmit && vite build`), confirmed before dispatch. One short actual source-browser/native-file flow; no native API/dependency/schema changes or old620/626/647 campaign. No652 implementation/run yet; old626 and paused629 remain preserved.
+
+CAD651 independently claimed the original dual-hole-face material interval contract; fixed API/role IDs/budgets and true open hole-interior subtraction remain active. No final651 native checkpoint. Five useful follow-ups:652 visible coherent refinement;651 native hole-aware intervals and one safe serial adoption; coherent native feature/constraint graphs; general own trim/sewing/Boolean535; commercial assemblies/drawings/exchange503/537. Broader validation/physical-held Escape/OS Downloads delivery remain deferred; full evidence/first failures/working owner647/user states/render/kiosk/Release unchanged.
+
 ## 2026-10-08 native650 holes complete; original material intersection651 dispatched
 
 [650](https://github.com/barocss/barocss/issues/650#issuecomment-6049217477) **native-implemented** clean `416cdece944f4f87e909003ec3d6b20c690f085f` from immutable649. Actual final affected build/source-native-file exits0, four original cases/96D1 bindings/29UV queries/12 expected refusals and unchanged Model16 are recorded in the function manual. Exact four-path native child/ancestry/four receipt hashes accepted once. SoleGPU integration handoff sent ONCE after completed645/648/649 sequence; no650 task/merge/current-host checkpoint yet.
