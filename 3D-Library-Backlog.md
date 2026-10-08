@@ -25,7 +25,7 @@ These cards specify product scenarios and acceptance, not six simultaneous assig
 
 | Module | Actual candidate / spec Issue | Dependency and limitation |
 |---|---|---|
-| GPU | #679 native mixed primitives; #717 mesh lighting | #679 author implementation/build exists; browser/consumer adoption was pending at this snapshot |
+| GPU | #679 native mixed primitives; #717 mesh lighting | #679 native build and real WebGL receipt exist; local Integration and Viewer adoption remain pending |
 | CAD | #694 Surface axis reversal; #696 wide sampling; #712–#715 document contracts | Native completion/integration stages require their own receipts; native64 is not sample0/display16 support |
 | Loader | #690 Pixi target and #693 neutral model-set locally integrated; dependent #722 own-GPU display projection awaiting Integration | Existing #682/#685 are closed; #722 native proof does not establish integrated or Viewer native-measurement support |
 | Viewer | #688 native Curve display/picking; #719 Motion transition consumer | #697/#700 typed distance is locally integrated with #683/#689/#695 compatibility; #719 author browser flow passed but Integration is pending; #688 still needs integrated GPU #679 |
