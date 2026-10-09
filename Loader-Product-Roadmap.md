@@ -43,9 +43,11 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
 | [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053#issuecomment-6084451609) | Native-complete8c6bec16fef7a8520fee4d74ae757d1ea80966ec | Pending exact merged acceptance | Two original Curve traces/fullRGBA equal while native C1/C2 changes,7refusals/4pairs once |
-| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait actual accepted1057; independent1074 proceeds | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
+| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait actual accepted1057; independent1076 selectednext | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
 | [#1070 original endpoint Babylon consumer](https://github.com/barocss/barocss/issues/1070#issuecomment-6084798988) | Native-complete918d8b0a/16paths | Pending exact merged acceptance | Actual151src/0dist/BabylonHTTP twoCurve500/500pixels/equalRGBA/nativeconditions/7refusals+LH/fourresourcesonce |
-| [#1074 original endpoint Pixi3D consumer](https://github.com/barocss/barocss/issues/1074) | Selected next; detailed16path/input/target contract | Provider1031 and existing PixiCurvev1 accepted aa2d | Same8originals/nativequery beside actualPixiLINE_STRIP; finalparent freeze then source/browser gates |
+| [#1074 original endpoint Pixi3D consumer](https://github.com/barocss/barocss/issues/1074#issuecomment-6085074185) | Native-complete762d71f3/16paths | Pending exact merged acceptance | Real150src/0dist/Pixi500+500pixels/equalRGBA/7native+v0guard/fourownedresourcesonce |
+| [#1076 original Surface curvature Babylon](https://github.com/barocss/barocss/issues/1076) | Prepared next;14paths/sixoriginalpins;privateactualNullEnginefeasibility151src0dist firstpass | Accepted984 and existingBabylonAPI ready; finalparent/camera/contract beforecode | Fullnative8queries+honestspherepreviewrefusal; actualbrowser/annotationspending |
+| [#1078 uniform original section Curve core](https://github.com/barocss/barocss/issues/1078) | Prepared;fiveoriginalpins/newexplicituniformCPUprofile planned | Wait actual1069mergedreceipt; finalAPI/export/result/parent freeze | New single-Curve degree1..5/count2..129 uniformnativeprofile; laterengineadoptionseparate |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
@@ -846,3 +848,97 @@ Static inspection of actual pinned Pixi3D2.5.0 esm/pixi7 Camera constructor/view
 Freeze the actual constructor negative-Z orientation **Euler(0,180,0)**, retain/report its real quaternion and forward direction. Create actual caller Camera and bind Camera.main to it, caller renderer unchanged. Keep position(0,.0005,.01), orthographictrue/halfheight.0008/near.0001/far1/1000x640 and all source/roots/nativegeometry/poses unchanged. Actual root/mesh placements stay identity; camera orientation is caller view configuration. No source refit, axis conversion, runtime edit or public API change. Exact readonly actualcamera state checked through allactions andaftercleanup. Prior identity camera instruction is superseded.
 
 All other16path/input/profile/refusal/ownership/source/browser gates remain frozen. No camera-dependent product code written before this correction; helper confirmed concrete pinned source before coding orientation. Record this planning correction with final results, distinct from actual firstsource/browser exit.
+
+## Loader #1074 native completion — 2026-10-10 KST
+
+[Native receipt](https://github.com/barocss/barocss/issues/1074#issuecomment-6085074185), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6085085832): accepted **aa2d507a860748f422ed1de99047df74cdc7746b → clean762d71f3908db3ce784dfe2e8b250a2ef1ad1fde**,16frozenREADME/newPixiexample/eightoriginaldata paths. Node22/offlinefrozeninstallfirst0/download0/rootlockunchanged/noowndist. First actualsource/native/neutral gate149src/0dist/target0 passes; actualimmutableheadedPixi3D2.5.0/PixiJS7.2.4 HTTP/WebGL2 targetgate150src/0dist firstpasses. EightHTTPoriginalpins/fullcoldnativequery/wholevalidator/modeldegree2/knots/poles/weights/qualification/signbits remain. ActualMesh3DLINE_STRIP/Uint16nineindices/ninepoints8intervals/.001Float32once/nativeparameters/report/worldidentity pass.
+
+Bothcases actualindependent500/500pixels/combined1000/frame818665497; entirepositions/bothindependentRGBA/fullRGBA exactlyequal while originalrightdomain[0,1]→[0,2],D1D2/residuals.5/.75/C1C2falsechange/G1G2truestay. Nativeoriginalquery/readout/traversal/numericfloors/units separatefrom derivedshadernormals anddisplay. Sevenactualnative UI refusals/authenticREGULARITYcause+OWNEDaftersecond preservefullacceptedstate/frame/resources. Separateactualv0targetparseRangeError/version1required/noresultreturned/Stageidentitiespreserved; noinventedallocationcounter/BabylonLHguard.
+
+Detachedcandidate two roots/nativequery+wholevalidator beforeattach/oldreleasebeforerender. Fourroot/mesh/geometry/automaticmaterials eachactualdestroy1/finaldouble, callerApplication/renderer/Stage/Camera/Graphics/GraphicsGeometry0/nativeCPUreadable/316greenmarkerpixelsaftercleanup/GL27checks0/console0. ActualconstructorCameraEuler(0,180,0)/quaternion[0,1,0,6.123234262925839e-17]/forwardapproximately[0,0,-1]/actualcallerRenderer+Camera.main preserved. Cameraidentity planning errorcorrected beforedependentcode [6084899917](https://github.com/barocss/barocss/issues/1074#issuecomment-6084899917)/Wiki5055f79; actualfirstsource/browser productgatespass/nofailureorrepair. Allocatedcandidatefailure injectionnotrun. Actualscreenshotsread/ownhostsclosed/treeclean/rootlockunchanged/distabsent. Privateevidence-1074-loader/summary.json/node-first/browser preservesactualscope. Nativecomplete, exactmergedIntegration/closurepending; no build/emitted/packed/npm/release/otherengineacceptance. Nextready1076selected; #1067wait1057actualadoption/#801held. Newlyprepared1078waitsactual1069adoption and explicituniformcoreAPI freeze.
+
+## Next ready original Surface curvature Babylon — #1076
+
+## Product purpose / next ready Loader scope
+
+Stage4 [Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap): inspect original native Surface curvature through a real Babylon host. Existing #1038 owns Three proof; its unmerged example is not a prerequisite. Current Issue/Wiki duplicate audit found no original Surface curvature Babylon consumer. Active #1074 finishes its own Pixi endpoint gate first; this card is prepared next. #1067 keeps its actual1057adoption wait.
+
+## Authentic inputs and actual feasibility
+
+Six unchanged originals from `/Users/user/.barocss-ai/v3/evidence-local-curvature-cad/demo-output/`, exactbytes/SHA below. SourceFile strings in authored-query records are historical metadata; real host fetches copied complete originals, never those absolutepaths. No input simplification or CAD coefficient repair.
+
+| Byte-identical producer file | Bytes | SHA256 |
+|---|---:|---|
+| rational_cylinder_r2.original.source0.css | 298 | dc7d319c61e9263b5a6918267231c710eb0c531cbee94a323ff396d4dd48ba8f |
+| rational_cylinder_r2.authored-queries.json | 477 | f5c85cd6fd93964b123fecc6c44f96e57a1fd56c88a8c05ccbfdd6cdb98dd842 |
+| rational_cylinder_r2.results.json | 5373 | e51aeb4c3bf126d7e392f611a9cfa4e6d19dad151606e38f324e42aab2793d0d |
+| rational_sphere_r2_away_pole.original.source0.css | 379 | fd480a515641a573fb8e28cb52389cfa8f5c66ad797e18059668509ec9078fe1 |
+| rational_sphere_r2_away_pole.authored-queries.json | 568 | 398d8be3a0ed56fdb5fd7cd5b2e938364fd0f885a5a6b09796eab9a4433faad1 |
+| rational_sphere_r2_away_pole.results.json | 7229 | d101f15542d44bdcb2b5cc5ed35f5eba50ecc39723e36ff5e8ccf1f9999de1af |
+
+Accepted CAD984/4c777c38d0c21e01c326a6f57891e4da24f529ac is an ancestor of acceptedaa2d507a860748f422ed1de99047df74cdc7746b. Existing public evaluateSurfaceCurvature/evaluateSurfaceD2/native/BaroCADBabylonLoader are ready. Private actual Node22/source/NullEngine first0/151ownsrc0dist preflight summary `/Users/user/.barocss-ai/v3/evidence-next-surface-babylon-plan/summary.json`: full8saved native query+D2 results match; originalcylinder298bytes/publicBabylon64vertices98triangles294indices/nativeUV/positions/normals/metadata matchneutral; actualsphere379byte wholegrid8 preview RangeError: Collapsed or nonfinite preview triangle retainscylinder/Scene. Actualcylinder mesh/geometry/automaticStandardMaterial eachonce afterdoublecleanup; caller0. This is CPU planning evidence only: HTTP/pixels/annotations notrun. Curvature has no separate whole-owned validator; do not invent one.
+
+## Scope / ownership
+
+Exactly14 paths planned under packages/barocss-cad-interop: README.md; examples/native-surface-curvature-babylon.html, .mjs, .config.mjs, -fixture.mjs, -checkpoint.mjs, -observer.mjs, -verify.mjs; sixoriginals in examples/native-surface-curvature-babylon-data/. Loader owns only boundedhost/example/focusedverification. Existing package public API/runtime/kernel/export/manifest/root/lock/policy stay with owners. Genuine runtime defects get a separately frozen repair scope. No pending native1038/SDK/endpoint branches composed.
+
+Source0/Surface-onlygrid8/.001 unitsPerMillimeter. Originalcylinder Modelcylinder_r2_input/Surfacecylinder_r2 retains U[-3,7]/V[2,5], savedqueries(-3,2),(-1,2.75),(2,3.5),(7,4.25). Public evaluateSurfaceCurvature on the accepted result's exact original Surface reports point/mm, original U/V/D2/signedzero/unitnormal, mean/principal1/mm, Gaussian1/mm². Fullpublicreturnedvalues match savedproducer/nativeD2/independentradius2analytic expectations. Display normals/triangles/textureUV are separate derived data. Preserve fourvalid sphere nativequeries alongside its genuinewholepreviewrefusal; never perturb source to obtain a mesh.
+
+Caller owns actual Engine/Scene with useRightHandedSystemtrue, FreeCamera/canvas and standingmarker. Proposedfixedview840x560: orthobounds±.0035 horizontal/±.0023333333333333335 vertical, position(.008,.008,.008),target(.001,.001,.0015),Yup/near.0001far1; camera must be concretely frozen beforecode afteractualengine API check, noqueryrefit. Source/loadedmeshposesremain identity. Query annotation point=nativepoint*.001, marker radius.00008, normalendpoint=point+nativeunitnormal*.0008 sceneunits (.8mm declareddisplaylength). Separate pointStandardMaterial and automaticLinesMeshmaterial; magenta point/yellowlinecolor-only style. Actualoverlaymaterial depthFunctionConstants.ALWAYS/disableDepthWritetrue proposed; verify concrete pinned engine APIs and freeze exactpolicy beforecode. Sourcepreview remainsoriginal/nativepose/material. Actualcallerstandinggreenmarker separate radius.00009/position(.001,-.0008,.0005), ownrealmesh/geometry/material. No sourcecoordremapping or certification inferred.
+
+Validate nativeSurfaceidentity/query and entirecandidateannotation pair beforeacceptedquery/readout replacement. Babylon candidate annotation meshes register inScene; disable during synchronousstaging, enablecompletepair thenreleaseprevious pair beforeframe. Keep preview through query replacements. Observer uses genuine mesh/material disposal events and geometryinstance originaldispose wrapper; sharedautomatic previewmaterial countedonce, automaticnormalLinesMeshmaterialseparate. Fourcapturedqueries once require preview1 +point4 +line4 =9 realmesh/geometry/material resources eachonce; record actualexecutedcounts ifextraactionsratherthanhardcodedproof. Doublecleanup retains independent originalCPU/nativequery/source/model/observeddata and callerEngine/Scene/camera/canvas/marker live.
+
+## Refusals and completion
+
+Actual invalid/nonfinite/out-of-domain U/V, invalidoriginalSurface and forgedidentity refusal retain prior source/query/annotations/resources/fullframe. Actualwhole spherepreviewrefusal keepscylinder andselectedquery whilefour native spherequeries remainvalid. Define exactinvalidactions/messages beforecode from publicAPI, no fabricateddiagnostic. No partialreadout or geometry repair.
+
+Beforestart: selectafter1074ownedcompletion; recheckcurrentduplicates/provideracceptedparent/sourcepins, fixcleanisolatedbranch/14paths/viewportcamera/overlay/refusalactions/commands in Issue+Wiki; Node22offlinefrozeninstall/rootlockbaseline/noownCADinteropdist. Proposedcommands `node packages/barocss-cad-interop/examples/native-surface-curvature-babylon-verify.mjs --output EVIDENCE_DIR`; Viteownedconfig/port5202strict at /packages/barocss-cad-interop/examples/native-surface-curvature-babylon.html. Standardpublicsource resolution/noalias/newcondition/prebuild.
+
+One focused actualsource/file/native+NullEngine verification and oneimmutableheaded Babylon9.29.0 HTTP/WebGL2. RequireallsixHTTPpins/full8nativequeries andD2/exactoriginalcylinder64vertices98triangles/nativeUV/normals/indices/.001/metadata/identity, actualpreviewandpoint/normal independentpixels forfourqueries; projectedannotations match nativepoint/normal withdeclaredlength/units/fixedcamera. Awaitactualshader/Scene readiness. Verifyqueryreplacement/refusalfullframe/nativeretention/actual9resourcecalls once/double/caller0/standingmarkerGPU/GLconsole; screenshotinspection andactualfirstfailure+repair retained. NodepreflightnotGPUevidence.
+
+Recordexactparent→cleanchild/ownedpaths/actualfiles/source/browser/scopes/firstfailure inIssue+#674, closeownhosts; Wikiroadmap/manual/3Dspec/backlogdirectupdate and PlannercreatedIssue/materialresults only. SoleIntegration exactmergedSHA+actualverification/closure separate. No globalregularity/G2/FaceSolidorientation/BRep/manufacturing/meshcurvature/otherengine/packed/npm/release claim. #801held.
+
+## Prepared uniform degree4 section source core — #1078
+
+## Prepared feature / actual dependency wait
+
+Stage4 Loader roadmap gap reported by actual native CAD1069: its original world section Curve is degree4; current external Loader adaptive profile admits degree1..3. No Loader uniform source card found in current Issue/Wiki audit. GPU1036/Viewer1056 use their own DTO contract and do not establish external Loader support. Active1074 and ready1076 remain in their own order.
+
+CAD1069 is OPEN/native-only, receipt https://github.com/barocss/barocss/issues/1069#issuecomment-6084860680, exactfc54be6d3eb3515be13b71240a02488fd6445235→82bde19d3873de1b35b61e70d7563473e7ab08b0/fiveCAD-demo paths. Its finalauthor build/source/file/API/compiled public flow7families24refusals/getters0 and twofixture-onlyfailures are provider evidence, not Loader execution. This card waits actual1069 merged SHA/verification. Do not compose native1069 or claim itsnativeStage is accepted.
+
+## Actual frozen planning inputs
+
+Finalproducer `/Users/user/.barocss-ai/v3/evidence-vlinear-plane-section-cad/demo-output/`; never first-failure outputs. Bytehashes freshly read:
+
+| Original input | Bytes | SHA256 |
+|---|---:|---|
+| polynomial.actual-world.source0.css | 253 | e81ab0a741e21c7e67fef91474fbc8af6e00bbdad55601d3637c943b58bfc0aa |
+| polynomial.authored-request.json | 1425 | e03e88358163c3b9dbf10644af97fd61cd3fbbb5f97be17b4dbfdbb44356332c |
+| polynomial.owned-section.json | 29713 | fed476d35708334073dfe85d564af4813dad144b42f212bf974201c9315cd2c0 |
+| polynomial.surface-uv.dimensionless-sidecar.json | 310 | d303318d3f1d8597afc61891e7bfc72c92af4f28e3deb892c47d2dd1ad37d676 |
+| polynomial.plane-uv.dimensionless-sidecar.json | 290 | cb271feaa6557dc8136e7753f1e4e9770662a6486ac6a0ad5f637dd6e98b22fc |
+
+
+World Source0 is Modelprofile/Curvepoly_world, degree4/domain[0,1]/fivepoles/equalweights24000. Wholeowned original Surfaceparent Model3 and Planeparent Model1 remain separate. SurfaceUVsidecar degree3 and PlaneUVsidecar degree4 are dimensionless JSON, not mm geometrySource0. Preserveoriginalrequests/sourcequalification/completeownedcoefficients, rationalproof/rounding/hull/Lipschitz bounds and original U/V maps; do not apply .001 to sidecars or combineparents/world into aninventedSource0. Nativeexactproof is separate from globalbinary64evaluation/regularity/embedding/Solid/render certification.
+
+## First bounded core contract (future API, not currently exported)
+
+Existingaccepted publicCAD `sampleCurve(curve,count)` accepts degree1..5/poles2..64/count2..4096 and includes originalknot-domain endpoints. Returns ordered {parameter,point} samples, without adaptiveerror/tolerance report. Reuse this actual API; no CAD/kernel changes. The new first core profile is **single-Curve source0 uniform v1**, countinteger2..129, onecompleteModel/oneCurve/noSurface, explicitunitsPerMillimeter usingexistingvalidatedscaleconstraints. Originalworldfile alreadyfits Model1. Preserveoriginalcurvebits/source/model/degree/domain, Float64 nativepoints and parameters plus separate Float32 display positions. Exactsourcebyte/ID/weight/knot/coordinate/CADcompiler limits stay.
+
+Proposed exported API for codefreeze: `parseBaroCadUniformCurveSource(source, options)` from new optional `@barocss/cad-interop/native-uniform-curve`; options contain sourceVersion0, unitsPerMillimeter and required `uniformCurveDisplay:{version:1,count}`. New independentuniformresult type/`mode:'uniform-original-parameter'` orderednativeparameters/pointMM/intervals/positions/quality. Never cast this as currentadaptive Curve sample/report or manufacturechord-error certificate. Exactpublicnames/typefields validated/frozen beforeimplementation, absentuntil delivery.
+
+Refuse non-own/accessor/unknown/contradictoryoptions before sourcework, unsupportedcounts/versions/multipleobjects, nonfiniteoverflow/unsafeFloat32 and any adjacentzero display segment (including constantCurve/Float32collapseddistinctnativepoints) in this explicit firstprofile. No silentresample/degree lowering/coordinate repair/skipsegment. Recordexactconstant/underflow refusalcode and fullownedinput retention. Nativeuniformsamplecount129 means128 ordered intervals; originalpositiveknotdomain endpointsstay. Finitepositions andactualorderedsegments are display validation, not curvature/arc-length/adaptiveerror/regularitycertification.
+
+Existingroot/native/adaptive/default behavior and resulttypes remain. Newoptionalentry keeps targetenginesoutof CPU closure. This first core card does not alter GLB/document/model-set/picking or target adapters. LaterThree/Babylon/Pixi optionaltargetconsumer cards depend on actualcoreacceptance and must eachspecify originalbuffers/nativeparams/intervals/.001/ownership/loadtransport/HTTPWebGL2/refusal/lifecycle. Theirnames andproof are separate; no automatictargetuse inferred. DetailedWiki records this core→engine sequence beforecode.
+
+## Ownership and start
+
+Only packages/barocss-cad-interop: newsrc/native-uniform-curve.ts; package.json optionaldev/publish exportmap/typeentry forit; README.md; newfocusedtest/uniform-curve-source.test.mjs; newexamples/native-uniform-curve-source-verify.mjs andfixture; fivecopiedproducerdata paths under examples/native-uniform-curve-source-data/. Existing root/lock/policy,CAD math/adaptivekernel, GPU/ViewerDTO, transport/otheradapter/sharedfilesstay with owners. Finalexactpathlist andAPI/type/options/budgets/code/errorpolicy/actualacceptedparent/branch/commands fixedinIssue+Wiki beforecode. Genuinebroaderrequiredrepairgetsseparatecontract.
+
+Start onlyafteractual1069adoptionreceipt/exactmergeSHA +coldactualpublic sectionbuilder/wholevalidator reproduceentireownedresult/source/UVsidecars, andduplicateaudit/currentacceptedparent/APIcontractfreeze. No code whileproviderwait. Currentacceptedaa2d supports sampleCurve, but doesnotcontain1069andisnota validsectionproducer consumerstart. Node22/offlinefrozeninstall/noowndist before sourcegate/rootlockbaseline.
+
+## Completion
+
+Onefocusedpublic source/file/newnativeuniform gate: fivepins/actualdegree4fullsource/nativebits/domain, count2/17/129 orderedoriginalparameters/endpoints/pointMM match realpublicCADsampleCurve, exactFloat32scaleonce, refusals including actualzero/underflow/unsafe options withgetter0 andunchangedoriginalCPUdata. Coldsectionbuilder/wholevalidator+ownedproof+originalparents/dualUV maps match producer. Node actualownsourcegraph/0dist/noengineimports, firstfailure/repair retained. Afteractualsourcegate, explicitaffectedCAD/interopbuild/newpublishedJS+emittedtype entry checkpoint, exactobservedresolution/type diagnostics; recordsource, compiled andpublishedtype scopes separately. No packed/registry or engineproof.
+
+Commitexactparent→cleanchild/scopedfiles andactualverification inIssue/#674; Wiki roadmap/manual/3Dspec/backlogdirectupdate; PlannercreatedIssue/mainresults only. SoleIntegration mergedSHA+actualverificationbeforeIssueclosure. Coreacceptance releases laterboundedThree/Babylon/Pixi consumerplanning, which independentlyproves realHTTPWebGL2 buffers/UVCPUretention/pixels/ownedcleanup. #801held; #1067still1057actualadoptionwait. No productpush/PR/npm/release.
