@@ -64,7 +64,7 @@ Use Node22/existing dependencies and the current example README. The actual reco
 | `/babylon-boolean-mesh` | [#893 merged NullEngine/WebGL2](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775) | Caller right-handed Scene; dimensionless `_CAD_UV` is not texture UV. |
 | `/pixi3d-boolean-mesh` | [#899 merged WebGL2](https://github.com/barocss/barocss/issues/899#issuecomment-6070603211), `ce2064da85561e3820cfea9ab3b771b5a3cd695b` | Pinned Pixi3D 2.5.0/PixiJS 7.2.4 only. Native `cadParametersUV` stays binding data, not texture `uvs`. Generic Node target import failed, so Node runtime support is unclaimed. |
 
-All three have separate actual hole/disconnected/empty/refusal/owned-disposal evidence. That does not certify renderer parity or make them consumers of the future multi-face #896 Shell mesh. Native true boundary paths stay separate from cap triangulation bridges and diagonals.
+All three have separate actual hole/disconnected/empty/refusal/owned-disposal evidence. That does not certify renderer parity or make them consumers of the dedicated multi-face #896 Shell mesh. Native true boundary paths stay separate from cap triangulation bridges and diagonals.
 
 ### Actual filled mesh API and ownership
 
@@ -128,4 +128,39 @@ node examples/cad-nurbs/coplanar-face-boolean-extrusion-demo.mjs --source /tmp/b
 
 Use genuine saved Boolean input files. Recorded merged evidence is `/Users/user/.barocss-ai/v3/evidence-888-cad/integration/demo-output/summary.json`; this guide did not rerun it. Paired local incidence and measured point/D1 residuals do not certify exact sewing, a Solid, global manifold, volume or manufacturing validity. Persistence uses dedicated owned JSON and Source0; the canonical document asset profile is not widened.
 
-[#896](https://github.com/barocss/barocss/issues/896) is the CAD-owned next filled Shell mesh producer. It must preserve cap material, genuine wall geometry, original face/Shell/source/parameter identity and true global edges. It is **planned**, with its exact public contract frozen by CAD before code. Current planar Three/Babylon consumers do not prove Shell display; GPU, Loader and Viewer target adoptions need their own Issues and actual evidence.
+[#896 merged receipt](https://github.com/barocss/barocss/issues/896#issuecomment-6071540191) is **prototype-integrated** at `a19ff754d9d4852f5eaad6a28fccaa8604873f1e`. Immutable native `183859d37ea5f32fd74e9ac7bedde5e9919f12d1` → `2b56381a428f32caa92490d1539d94b0b2cb43a9` was reconciled once with an identical four-path binary patch. Native Node 24 and merged Node 22 builds and six saved-file flows passed on their first executions. GPU [#904](https://github.com/barocss/barocss/issues/904) owns a separate CPU buffer preparation contract; actual Shell target rendering remains unproven.
+
+
+### Filled Shell mesh usage and actual limits
+
+```js
+import {
+  tessellateCoplanarFaceBooleanExtrusion,
+  validateCoplanarFaceBooleanExtrusionMesh,
+} from '@barocss/cad';
+
+// extrusion is a complete admitted native #888 result, not a mesh cache.
+const preview = tessellateCoplanarFaceBooleanExtrusion(extrusion, {
+  meshId: 'part_view',
+  maximumVertices: 384,
+  maximumTriangles: 288,
+  maximumEdgePaths: 192,
+  maximumNativeSamples: 1024,
+});
+const report = validateCoplanarFaceBooleanExtrusionMesh(preview);
+```
+
+Dedicated `barocss-native-coplanar-face-boolean-extrusion-mesh` v0 owns `{extrusion, options, regionMesh, mesh, faceRanges, edgePaths, shellRanges, report}`. Positions are raw authored XYZ/mm; each face has its own dimensionless native UV. This is a multi-face display DTO, neither a native Surface nor PreviewPacket0. `meshId` has 1–12 admitted ASCII characters; caller budgets can lower the listed maxima and refuse atomically. The public runtime also exports `CoplanarFaceBooleanExtrusionMeshError` and `CoplanarFaceBooleanExtrusionMeshDiagnosticCode`; seven `CoplanarFaceBooleanExtrusionMesh*` types cover Options, Vertex, FaceRange, EdgePath, ShellRange, Report and Result.
+
+Caps reuse actual #887 material triangles and evaluate the real bottom/top native support D1. Genuine ruled walls evaluate their own native D1 and retain hard face normals. Face/Shell ranges keep native sources, IDs, domains and incidence. `edgePaths` contains only original global Curve paths with three native D1 observations and both adjacent face endpoint bindings. Cap bridges, cap diagonals and wall diagonals remain display internals. UV interpolation is display data and does not provide a native inverse or persistent picking reference.
+
+The actual six saved #888 cases are union, containment hole, disconnected strip, octagons, empty and distance 2→3 mm. Totals are 288 face vertices, 168 triangles, 144 true paths, 62 face ranges and 7 Shell ranges; empty has zero of each. Wrapper work is 768 actual D1 calls, with reused #887 work and native parent reconstruction counted separately. Eighteen budget/getter/source/identity/normal/triangle/hole/range/path/provenance/work refusals retained accepted data. These observations do not certify welding, sewing, global manifold, Solid, volume or manufacturing accuracy.
+
+Reproducible affected build and actual file flow:
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/coplanar-face-boolean-extrusion-mesh-demo.mjs --source <output-directory> --extrusion-directory <actual-888-saved-directory>
+```
+
+Merged evidence: `/Users/user/.barocss-ai/v3/evidence-896-cad/integration/demo-output/summary.json`. This manual records author/Integration evidence; Planner did not rerun it. Native and integrated availability went once to both GPU and Loader. Each consumer creates/reuses its own Issue and proves its actual target; broader validation and npm publication remain separate.
