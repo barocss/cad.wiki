@@ -309,3 +309,25 @@ The actual source/file/public native+Three CPU flow and headed Three0.186.1/WebG
 | GPU closed-incidence consumption | Existing1072 forwardFace source display does not invoke global1057builder; no new constructor/whole-proof usage inferred |
 
 Abstract global closure retains solid:false and embeddedManifoldCertified:false, including the coincident two-Face pillow. Display pixels do not establish occupied volume, generalShell/Solid, sewing, trim or inside/outside. GPU/Loader #1083/#1098 notices do not thereby add those curved trim/material renderer capabilities. Loader selects separately reproduced legacy Curve conversion fix #1100 next; GPU owns its independently reproduced counterpart #1102. Broader release/packed checks and publication remain deferred/separately authorized.
+
+
+## Native restricted integer 3D Solid Boolean — #1101
+
+[Native receipt6086967511](https://github.com/barocss/barocss/issues/1101#issuecomment-6086967511): exact clean `818f514a66b01dccc2706cacd995b7c532b76ab7 → 346c07fa624c87dafa8e087d30ce5511c3eec2e4`, four CAD-owned paths. Planner inspected clean Git/exact paths and saved FIRSTcheckpoint build/new source/API/file/cold/compiled flow exit0:8cases/33refusals/getter0, source151/JS152/public8. No new Planner runtime campaign.
+
+Actual regularized union/intersection/difference uses two admitted positive-volume-overlap integer axis boxes. Whole original Source0/schema0 models retain six support Surfaces plus unused Curve5 and signed zero (SEVENobjects). Each output panel retains an actual open FaceBundle and compiledSource0/schema0 withFIVEobjects. Full native source/qualification/geometry/proofs remain authority; mesh/GLB is derived display only.
+
+| Native case | Volume mm3 | Area mm2 | Panels | Shells | Bodies |
+|---|---:|---:|---:|---:|---:|
+| Overlapping union |120|168|42|1|1|
+| Intersection |8|24|6|1|1|
+| Difference |56|96|24|1|1|
+| Internal cavity |208|240|60|2|1|
+| Rectangular through hole |64|128|32|1|1|
+| Severed material |64|128|12|2|2|
+| Identical difference |0|0|0|0|0|
+| Blind pocket |204|240|46|1|1|
+
+Exact cells/neighbor cancellation/conforming opposed edge uses/oriented vertex links, exterior/cavity and material components, original-support lineage and signed Shell-volume sum certify this restricted cubical coefficient-model boundary/embedding/material. Empty has noBodies/Shells/panels/sources andsolid:false. Limits27cells/64vertices/144segments/72panels; largest actually executed60panels/900local observations. Local D0/D1 witnesses are not global binary64 evaluator/manufacturing certification. Rotated/floating/disjoint/contact-only/arbitrarycurved/cylindrical/generalSolidBoolean remains unproved under503/535.
+
+[Planner handoff6087049515](https://github.com/barocss/barocss/issues/1101#issuecomment-6087049515) records exact native API/limits/evidence delivered once to BOTH GPU and Loader, preserving current1103/1100claims. Integration and actual target consumption remain separate and pending. Existing forwardFace/4object/legacy6FaceSolid routes do not automatically consume the full72panel/result/source authority. Consumer gaps require actual linked owned Issues, not implicit support or duplicate waiting cards. CAD selects the next exact WorldXYZ material-query scope; no next native pass is inferred.
