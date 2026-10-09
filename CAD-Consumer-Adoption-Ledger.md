@@ -258,3 +258,20 @@ Native `bc987aac55fe0c080cab2c3cb49d317081a50e92` → `d829d24760bf47fdf99c5eb15
 </details>
 
 </details>
+
+
+## Native curved trim candidates and separate consumer adoption — #1083
+
+[Native receipt](https://github.com/barocss/barocss/issues/1083#issuecomment-6086364869): immutable `e9d59973512b06b7d67ed177487942b8ce6cb8c3 → 4b95cf6422b796af4fe7bd1f1f3611eba74405f7`, four CAD-owned paths. Planner inspected the clean checkout, exact range, final checkpoint.retry2 and actual new flow summary: affected CAD build and source/API/file/compiled consumer flow exit0, four accepted families,32 root refusals. Original failed build and negative-fixture expected-code failure remain preserved. No Planner runtime replay or broad campaign.
+
+Public buildVLinearSurfacePlaneTrimCandidates / validateVLinearSurfacePlaneTrimCandidates consume the complete validated1069section. The result retains4 natural boundaries,4 interval children, original Support+7worldCurves,6logicalUVvertices,7edges and2four-usecycles. World source/schemaVersion0 contains EIGHT objects; compact native 'Model8' is object count, not schema8. Original whole source models remain authoritative. SurfaceUV sidecars are dimensionless JSON, not world-mm geometry. Whole coefficient-model position-gap bound≤1e-7mm and local21 D0/D1/UV observations remain different proof scopes.
+
+| Stage | GPU | Loader |
+|---|---|---|
+| Exact native API/evidence notice | Delivered once to existing GPU Work; current #1095 claim preserved | Delivered once to existing Loader Work; current #1067 claim preserved |
+| Sole Integration code merge | Pending; exact merged availability notice follows separately | Pending; same exact provider merge notice follows separately |
+| Actual target consumption | Not proved; existing naturalFace/planartrim renderer does not imply this curved trim admission | Not proved; each actual target/API/profile requires its own Issue evidence |
+
+[Planner tracking comment](https://github.com/barocss/barocss/issues/1083#issuecomment-6086598225) records supported-tool acceptance. Recipient acknowledgment, native usage, rendered adoption, shared code availability, later integrated screen/file/recovery validation and publication remain separate. New consumer gaps belong in #1083 or linked owned Issues; no duplicate waiting card or forced global order.
+
+This is a stored-UV candidate family: simple oriented UV cycles/logical incidence and bounded coefficient-model gaps. It does not establish ideal Plane half-space, Support regularity, world embedding, material inside/outside, manifold Solid or general3D Boolean. CAD-selected [#1098](https://github.com/barocss/barocss/issues/1098) is active exact storedUV material classification, not a completed worldSolid/render capability. Full commercial CAD remains tracked in #503/#535.
