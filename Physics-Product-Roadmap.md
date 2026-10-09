@@ -112,6 +112,7 @@ Do not claim these rows are supported because an API name or test file exists. E
 | Order | Product result and boundary | Status |
 | --- | --- | --- |
 | PHYS-DEMO-00 | The Physics Viewer `/` page names and links its bounded fixed-pair, anchored-motor, centred-hinge and offset-hinge scenes. Each link distinguishes original CAD Surfaces from derived sphere proxies and states the visible limit. The offset demo documents its camera-projected proxy centres and common pivot; no solver or package API changes. | Closed [#959 merged-head receipt](https://github.com/barocss/barocss/issues/959#issuecomment-6077307151); child `f2285805` merged locally at `e9e40777`. Node 22 numeric and actual Chromium/WebGL2 navigation for all four links passed. No solver or publication claim. |
+| PHYS-DOC-01 | The Physics package README maps the root rigid world and CAD proxy, replay, visual water and water-CAD subpaths. It explains source versus built imports and the integrated offset-hinge limit, and points to the numeric and actual Viewer examples. The package description reflects the bounded 3D range. No API or solver change. | Open [#963](https://github.com/barocss/barocss/issues/963); ready after integrated #939 and #959. Requires built numeric and actual Viewer checks, then local Integration receipt. |
 
 ## Other physics families: research gates first
 
