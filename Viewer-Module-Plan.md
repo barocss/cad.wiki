@@ -8,16 +8,17 @@ The product goal is a usable compiled `@barocss/viewer` consumer with original C
 
 ## Current delivery status
 
-| User task | Implemented and locally accepted scope | Evidence |
+| User task | Current bounded scope and delivery stage | Evidence |
 | --- | --- | --- |
 | Open and inspect native geometry | Native source, explicit wide Curve sampling, qualified model sets, selected document bodies and bounded URL transactions | #738, #759, #790, #840, #894; exact receipts in contract ledger |
 | Navigate and choose visible objects | Camera controls, approximate Surface/Curve picking, visibility, single-object fit, original one/body-set hull fit and canvas-focused F/Escape | #731, #737, #800, #844, #906, #912, #916 |
 | See identity and edit display pose | Four-body list/properties, X/Y/Z mm, Y yaw degrees and uniform scale; original source/bindings stay separate | #935, #942, #955, #957 |
 | Move with a pointer | DOM preview then selected display translation; cancellation/refusal retain accepted scene | [#962 integrated](https://github.com/barocss/barocss/issues/962#issuecomment-6077720113), merge `2fbf939f1a97996b91e7b0bb3e8fe76c2f2d9c27` |
 | Rotate display Y yaw with a pointer | Native and local Integration complete; physical Surface/Curve drags, numeric bounds and staged state retention passed; wider native cancellation/stale/left-marker evidence preserved | [#969 native](https://github.com/barocss/barocss/issues/969#issuecomment-6078897482), [extra actual flow](https://github.com/barocss/barocss/issues/969#issuecomment-6079087191), author `8d3979059b43a34c31460f218ace78c301cde951`; [Integration receipt](https://github.com/barocss/barocss/issues/969#issuecomment-6079311875), merge `2c7c00dce40390e834ec40b85f3490ba9797e550` |
+| Select only eligible Surface/Curve kinds | Native implementation and actual query/host/occlusion flow passed; separate Integration pending | [#977 native receipt](https://github.com/barocss/barocss/issues/977#issuecomment-6079425315), author `4f16272a2b40275ea7d9bf1938a3d54062dfd54a` |
 | Native labels and extra display layers | Original Curve arc-length/Surface-area examples; qualified Surface materials and bounded Physics particle consumer | #898, #902, #869, #880, #885, #851 |
 
-The active issue is **#977, specification frozen before code and implementation active**. #969 is closed with a separate native and merged-head acceptance. #977 uses independent core/API and host/UI work with disjoint file ownership; the Viewer owner combines the result and runs one actual consumer flow. Keep native and local Integration stages separate. Shared render manifest/kiosk changes and other module checkouts remain under their owners.
+The active issue is **#977, native implementation and actual consumer verification complete; separate serial Integration pending**. #969 is closed with a separate native and merged-head acceptance. #977 uses independent core/API and host/UI work with disjoint file ownership; the Viewer owner combines the result and runs one actual consumer flow. Keep native and local Integration stages separate. Shared render manifest/kiosk changes and other module checkouts remain under their owners.
 
 ## Delivery 1: eligible Surface/Curve selection filters — #977
 
@@ -29,6 +30,8 @@ The existing document-body host adds All/Surfaces/Curves selection controls. It 
 
 **Dependencies:** current public Viewer/GPU/CAD/Loader APIs are integrated; no new backend is needed. Duplicate searches found no matching Viewer filter card. Owned paths are the Viewer package and existing document-body example; the Issue lists exact scope and input/refusal/lifecycle rules.
 
+**Native result:** [#977 receipt](https://github.com/barocss/barocss/issues/977#issuecomment-6079425315) records the actual passed scope and first test-setup repair; immutable author `4f16272a` is ready for sole Integration. The local author worktree is clean.
+
 **Acceptance:** one Node22 affected Viewer build and one actual compiled HTTP/WebGL2 flow with four qualified original bodies. Compare old/All picks, each kind and empty kinds. Exercise a real Surface-occluded Curve. Read-only query snapshots and pixels must remain. Sparse/accessor/unknown/duplicate kinds refuse without getter execution. The real dropdown updates canvas/list eligibility and handles. Existing numeric/Move/Y-yaw controls work for allowed bodies. Record one context, GL0, all seven owned resource classes0 after Dispose and no browser warnings/errors. Native and merged-head receipts are separate.
 
 ## Delivery 2: original native assembly instances in Viewer
@@ -38,6 +41,8 @@ The existing document-body host adds All/Surfaces/Curves selection controls. It 
 **Available providers:** CAD #863 native assembly and #876 member transactions; neutral Loader [#875](https://github.com/barocss/barocss/issues/875#issuecomment-6066629466) exports `parseBaroCadAssembly`/`loadBaroCadAssembly`; GPU [#874](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709) is closed and integrated at `5e79457b37817d2a855940ab9b15b1c351e5be4d` with actual four-selected-instance source/world-matrix/upload/pixel/refusal proof. Authentic 4,207-byte revision0/1 files and hashes exist. This is a real provider change, not an assumed Viewer API.
 
 **Current Viewer gap:** `ViewerGeometryRef` and source loading still own Surface/Curve primitives. Viewer has no public assembly load/state/binding API. GPU #874 is an example adapter; package code cannot depend on its private test functions. Before creating the implementation child, choose the minimum legitimate Viewer composition path and freeze it in Issue/Wiki. A host-only example can use public calls only if its source/frame replacement and refusal guarantees are honest; an atomic Viewer facade must stage a complete native-qualified candidate through the existing GPU transaction, rather than claim atomicity for two fallible public calls.
+
+**Source audit:** existing public `loadModelSet`/`loadDocument` commits unposed geometry before a separate fallible `applyGeometryMotionFrame`. Two calls do not preserve the old assembly/source/frame if the pose call refuses. GPU v2 has a one-call native/pose transaction, but bypassing Viewer would not deliver a Viewer consumer. The minimum new seam is a complete original-instance candidate with its initial derived pose, accepted through one Viewer presentation transaction. Reuse document-native projection by exact body reference; do not fabricate a shortened native result.
 
 **Contract questions to resolve from source:** explicit 1..4 selected instance IDs versus all native members; qualified display alias and original complete part reference; proper authored XYZ/mm basis and one unit conversion; original world matrix versus derived unit quaternion; repeated/shared part identity; parent/revision invalidation; local-native measurement versus assembly-space point query; source authority and copied state; visibility/selection/fit; pose reset/overlay policy; replacement/clear/dispose and original API compatibility. Never equate native32 capacity with four displayed instances or drop unselected members silently.
 
