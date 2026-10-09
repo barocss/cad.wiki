@@ -213,3 +213,7 @@ Loader selected936for actual multi-output Babylon consumption. Planned root cand
 ## Planned affine-copy target consumption — #961
 
 [Loader #961](https://github.com/barocss/barocss/issues/961) tracks actual Three consumption of CAD #958's new original Curve/Surface affine copies. The producer is frozen/active, so this target is **planned, not ready from a completed provider**. After native and integrated evidence, Loader freezes exact original/copied IDs, actual source/owned file hashes, target options/accepted-refused cases and one build/file/HTTP flow. Native matrix baking and determinant parity are distinct from assembly placement, Viewer display scale or B-Rep face orientation. No runtime support or #874/#908 bypass is inferred; modules choose their own order.
+
+## Native affine-copy availability — #958
+
+[Native958receipt](https://github.com/barocss/barocss/issues/958#issuecomment-6077341245) is clean `c8261bf2159435305adbb22ac48a4df6a0745601` → `bc987aac55fe0c080cab2c3cb49d317081a50e92`, seven native cases/22refusals/13source0files. Exact native availability/API/units/ID/model/limits/actual build-file evidence went once to both GPU and Loader and sole Integration. Integration SHA and961actual target proof remain pending at this checkpoint. Geometry control-coefficient copies are separate from display poses/assembly placement; determinant parity does not prove face orientation/Solid.

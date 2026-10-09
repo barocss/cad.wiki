@@ -1115,3 +1115,20 @@ node examples/cad-nurbs/translational-sweep-demo.mjs --source <output-directory>
 ```
 
 Six accepted independent Curve/source/file fixtures include bent and rational rails, unequal independent weights/bases/domains, real rail edits, original C0guards,256tensorpoles/961pairs and zero/folded cases. Merged Node22 CAD build and the source/native/file flow passed: six accepted results/22 refusals, 1,022 actual point pairs/341 successful derivative comparisons/681 genuine Surface D1 refusals. Maximum16×16 uses961 observation pairs; actual rail edit and selected original V3.5 isoCurve passed. Native/owned/Source0 evidence is linked in its receipt; no independent reader, packed/archive/parity/full campaign is requested by this manual. Broad PART-04/general transported-frame/path-feature/caps/solid and commercial quality targets remain open.
+
+## Native affine Curve and Surface copies — #958
+
+**Native implemented; local Integration and named consumers remain separate.** [Native receipt](https://github.com/barocss/barocss/issues/958#issuecomment-6077341245) records clean `c8261bf2159435305adbb22ac48a4df6a0745601` → `bc987aac55fe0c080cab2c3cb49d317081a50e92`. Planner verified the exact clean head/four owned paths, current source signature and saved summary without rerunning the producer.
+
+Use `transformNativeGeometryAffine(original, matrix, {geometryId, maximumObservations})` and `validateAffineGeometryTransform(result)`. Original is a native Curve or Surface. Matrix is twelve row-major entries `[a00,a01,a02,tx,a10,a11,a12,ty,a20,a21,a22,tz]`; linear entries are dimensionless, translation is millimetres. The actual native control coefficients become `A*P+t`; original degree, knot/weight bits, parameter domain/order and original source remain unchanged. New ID is distinct; the source Model contains both original and copy. Result owns `original/matrix/options/geometry/source/sourceVersion/model/report`. This is a new native geometry copy, not an assembly query placement or display pose.
+
+Curve degree1–5/poles2–64; Surface axes up to16/total256; bounded positive weights and clamped basis. Linear values are bounded by1000 and translations/generated XYZ by10000mm. Singular or cancellation-uncertain determinants and unrepresentable contributions refuse. Determinant sign reports preserved/reversed parity; original U/V order is retained. Native D0/D1 and local Surface cross products are compared to actual transformed originals; real C0 derivative refusals stay explicit. Neither full rank nor reflection parity certifies regularity, conditioning, B-Rep face orientation or sewn Solid. Observation budget0–961 must cover the complete selected knot/midpoint set; the maximum Curve used127 samples and the maximum Surface961.
+
+First Node24 affected build and one source/native/file flow passed: seven cases/22refusals,132source inputs/133compiled JS, nine public runtime/type names and13cold Source0 files. Actual cases include bit-preserving identity/-0 Curve, reflected/translated rational quarter, rotated/translated cubic, sheared/nonuniformly scaled Plane, reflected Plane,64-pole Curve and16×16 Surface. Overall381derivative comparisons and734genuine C0 refusal pairs were recorded. Local point and derivative residuals are witnesses, not global numerical or manufacturing certification. Owned singular matrix refusal retains `OWNED` with the actual `MATRIX` cause; the static wrapper correction preceded the first successful gate.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/affine-geometry-transform-demo.mjs --source <output-directory>
+```
+
+These are the actual author receipt commands, not a fresh manual run. [Loader #961](https://github.com/barocss/barocss/issues/961) is planned operation-result consumption after integrated availability, with exact original/copy IDs, source bytes, preview admission/refusal and frame/unit/resource ownership. Own GPU render adoption has no receipt and its existing denial is preserved. General PART-08 feature-tree mirroring/patterns/topology/quality remain open.
