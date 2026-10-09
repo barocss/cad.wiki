@@ -44,3 +44,50 @@ Reuse this planned Viewer card to resolve both original single-Curve and actual 
 Start conditions remain separate actual1036 then1055 Integration/public export checks and a complete Viewer before-code freeze. Decide explicit command/state/selected original ref syntax/scene capacity/native inspection/units/generation/copies/lifecycle and whether the first Viewer Issue adopts both exact profiles or splits a useful follow-up after contract design. Use authentic saved sources and public existing compiler/math, not a false new-constructor gate. Actual selected-flow evidence is bounded mixed four-object/selected quintic+weightedCurve/native Surface; it is not all rational/maximumcoverage/picking/whole-editor acceptance. No nominal wrapper or extra duplicate Issue was made. #998 native Shell consumer remains current implementation.
 
 Viewer preparation receipt: https://github.com/barocss/barocss/issues/1056#issuecomment-6083804831
+
+## Current frozen single-Curve contract
+
+# Viewer #1056 — single original Curve uniform preview contract
+
+SPECIFICATION FROZEN BEFORE CODE. Own next branch codex/issue-1056-viewer-uniform-curve has clean alignment base `fb2d6158c02f8f0c356eacad5dcacf9ad31a83b6` (parents Viewer998native81a1414cb12af4d44e9911672cf9aa1d84568503 and accepted GPU provider Integrationecad28578745a1299833b385c77c8dc181efd496). This imports already adopted provider history only; Viewer files match81a byte-for-byte and there is no1056feature delta yet. 998 remains separately native complete/OPEN/Integration pending, not adopted by this author alignment. Shared dirty develop unchanged. GPU1036 CLOSED/merge730e849b/receipt6083874517 supplies DTO0; later1055 CLOSED/ecad285/receipt6083951963 supplies a distinct DTO1, not a requirement or implicit admission in this single-Curve Issue.
+
+## Public operation and copied authority
+
+```ts
+// Reuse public GPU UniformCurvePreview; do not fake BaroCadNativeResult/adaptive data.
+loadUniformCurvePreview(input: UniformCurvePreview,
+  options: { basis: 'authored-xyz-matches-rhyup' }): void;
+// additive ViewerState
+uniformCurve: UniformCurvePreview | null;
+curveSampleVersion: 0 | 1 | 2 | null;
+```
+
+Options exactly one plain own enumerable data field basis, no accessors/extras/symbols. Input delegates public validateUniformCurvePreview, which RETURNS a new owned frozen reconstructed DTO0, not a report. Exact format barocss-gpu-uniform-curve-preview/version0/profile native-uniform-curve-v0/sourceVersion0/source/model/count/parameters/pointsMM. Complete unchanged Source0 Model0/mm contains exactly ONE original Curve; counts2..129, degree1..5/poles2..64/knots≤70/source64KiB UTF8/codeunits and public own-data reconstruction limits unchanged. Original model/coefficients/source/parameters/points preserve Object.is numbers including-0; private F32 display lowering remains separate. No truncation, partial Model, new Curve constructor, adaptive retag/report/tolerance, foreign DTO1 or fake native packet. Caller can prepare the input via existing public prepareUniformCurvePreview({source,count}); no new source/count wrapper is needed.
+
+Retain existing Viewer ID profile: original model.name must match MODEL_ID /^[A-Za-z_][A-Za-z0-9_.-]{0,127}$/ and original Curve.id must match ID /^[A-Za-z_][A-Za-z0-9_-]{0,127}$/. Refuse otherwise BEFORE GPU; never alias native model/Curve IDs to bypass exact-source qualification. This intentionally admits a subset of GPU ID syntax. DTO1/mixed files, aliases/model sets/documents/assembly and multi-object display require a separate exact future contract.
+
+## One candidate and state
+
+Use an additive ViewerCurveEntry discriminator2 and one original curve-ID helper; do not read nonexistent DTO.curve or adaptive report.dto. GPU qualifiedV2 entry sampleVersion2 (DTOversion0 is different), basis explicit, ref exactmodel.name/originalCurve.id and existing palette. One Curve-only scene; existing aggregate primitive capacities and GPU uniform admission/F32 nonzero-segment-collapse checks stay authoritative. Fit the observed points via existing fittedCamera and mmToSceneUnit exactly once, not a certified original control hull or global approximation bound. Constant native Curve observations are allowed by the provider; filled line pixels are not promised for constant geometry.
+
+Validate/reconstruct/ID/points/camera on CPU, present ONE qualified complete candidate with selection/motion/material/particles/cloth cleared, then commit uniformCurve/one Curve/camera. Clear native/modelSet/document/assembly/shell/bindings/hidden/measurements/layers only on GPU success and increment sceneRequest once. Failure restores previous backend frame and retains all old accepted CPU state/pixels/handles/request generation. A successful synchronous Uniform candidate supersedes held native URLs; failed candidate leaves pending winner eligible. Other successful generations, Clear and Dispose reset uniformCurve; existing loadNative/loadDocument/model-set behavior and sampleVersion0/1 remain unchanged. No stored BaroCadNativeResult is fabricated.
+
+Existing fit/fitGeometry, view/orbit/pan/zoom/resize, Curve selection/visibility and applyGeometryMotionFrame work with observed sample points and original native IDs. Motion/pose retain original source and native queries. Surface-only operations/materials and non-null fluid/cloth remain unsupported by their actual existing admission; null layer commands remain no-ops. Document original-hull fits and assembly queries require those actual modes. No automatic Shell/native-material/multiple-preview composition is added.
+
+## Native inspection and screen queries
+
+Internal nativeModel resolves uniformCurve.model for its exact model name. Existing measureNativeCurvePoints/measureNativePoints use public evaluateCurve on ORIGINAL current native Curve/domain, with existing straight-chord/native-authored/not-certified state updates. projectNativePoint evaluates the original point then applies accepted display pose/mm scale/camera; hidden Curve returns null. pickGeometry keeps existing approximate perspective segment query, parameterInterval from uniform parameters, parameterApprox and nativePointMM evaluated from original Curve. No sample interpolation is native authority, no adaptive error/tolerance/pixel-exact picking, revision history or persistent topology claim. Ref tuple is current scene identity, not a certified source-history pin.
+
+## Lifecycle
+
+getState returns independent copies. GPU changes/pick/projection/load/view/resize refuse under sticky context loss. As with998, retire the owned uniform backend DURING actual loss while keeping Viewer CPU source/model/sample/camera; no automatic remount. Existing pure native measurements remain CPU operations with their existing copied measurement-state semantics after loss. Later caller restoration cannot bypass sticky lost presentation; Dispose clears uniform DTO/its Curve inventory/selection/poses and is idempotent, without invalid old-handle deletion warnings. This new mode does not change other primitive modes' source authority. Existing keyboard/pointer camera controls remain caller-owned/explicit; cleanup aborts their own listeners.
+
+## Owned paths and actual acceptance
+
+Own src/index.ts/package README and new examples/viewer-uniform-curve-scene/{app.js,index.html,server.mjs,README.md,fixtures/*.source0.css}. No speculative helper layer is necessary. Core/API and example have disjoint ownership; main owns final evidence. Preserve all other paths/manifests/tsconfigs/providers/shared develop/root/lock/policy. Original three saved1036/1026 Source0 fixtures primary_quintic/endpoint_jet_edit/signed_zero copied BYTE-FOR-BYTE from actual native evidence, record original SHA256 and keep unchanged. Use existing public compiler/math through GPU provider; invoking new quintic constructor is not needed.
+
+Affected Node22 builds and ONE actual original-file→public prepare DTO→public Viewer→permitted HTTP/Chromium WebGL2 consumer. Counts129/33/2, original nonunit[-3,7]/signed-zero endpoints and independently evaluated native interior point, exact observed parameter formula and source/model/copy retention. Actual uploaded Float32 points apply nonunit mmScale once; pixels change for original endpoint edit, source/pixels retained on invalid version/profile/source/derived coordinates/getters0/ID-subset/late allocation. Old adaptive0/1/native Surface generations remain compatible. Actual qualified Curve hit and native point comparison, hidden/no-hit/select highlight, pose/fit/camera/resize controls, clear/reload, previous998Shell/980cloth/997assembly transitions and failures, held URL generation, one presentation-before-CPU-commit. Normal onecontext/GL0/sevenresources0/console0; separate actual loss/restore/refusal/Dispose source and compiled consumption with actual console audit, no lost deletion0 claim. Explicit transitive publishConfig compiled inputs zeroownsrc, ordinary source zeroowndist, no provider replay/alternative browser.
+
+Record first failures and narrow repairs. This Issue is the SINGLECurve DTO0 consumer only; public1055fullModel selected DTO1 is independently adopted and prepared for a distinct future exact consumer. No all-rational/maxcapacity/globaltolerance/fullmixed-file/whole-editor/publication claim. Native author completion remains separate from sole serial Integration and deployment.
+
+Before-code receipt: https://github.com/barocss/barocss/issues/1056#issuecomment-6084240574

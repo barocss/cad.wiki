@@ -54,3 +54,36 @@ Actual shared depth: fixed overlapping pixel, separate near/far selection and fu
 Record first failures and surgical repairs. Native completion leaves998 OPEN until separate sole Integration adoption/build/short actual receipt. Shell editing/picking/material/assembly/graph UI Apply-Save-Open and numerical/product performance remain separate work.
 
 Before-code receipt: https://github.com/barocss/barocss/issues/998#issuecomment-6083713740
+
+## Native implementation and actual acceptance
+
+## Native complete — qualified current Shell graph consumer
+
+Clean parent `9d3eda0953ab6f414805ce03a973e1758f171eed` → author `81a1414cb12af4d44e9911672cf9aa1d84568503`, branch `codex/issue-998-viewer-shell`, worktree `/Users/user/.codex/worktrees/viewer-object-tree-935/barocss`. Seven owned Viewer/helper/new-example paths only,609insertions/28deletions; author/committer easylogic <cyberuls@gmail.com>/GitHub easylogic verified, clean checkout. Parent is unchanged #997 native and includes #980 native; sole Integration must accept980 then997 then998 separately. #987/#1020 remain separate example handoffs.
+
+Before-code exact contract6083713740/Wiki381553fe preceded code. Helper/API/example had disjoint ownership. Public `loadShellGraph` validates the whole current graph, copies it, delegates each explicit0..4 exact leaf to existing public Loader deriveBaroCadBooleanExtrusionFeatureMesh, validates/lower-prepares complete native meshes, fits copied display union bounds and presents one qualified shared-depth candidate before state commit. Copied `getState().shell` preserves whole graph/scene/bounds; no fake primitive state, supplied foreign mesh or first-leaf authority. Initial filled/zero/genuine-empty, legacy/native/assembly/cloth mode replacement and request generation are explicit. First mode has no Shell picking, material language or motion/assembly pose support; null selection/frames are live no-ops. Native CPU source keeps authored graph data, not original authored JSON whitespace.
+
+### Builds and actual Viewer evidence
+
+First Node22 affected CAD/GPU/interop/Physics/Viewer builds all0, original manifests/configs unchanged. Focused source check found restored-context primitive replacement bypass; central present guard/null selection loss checks were fixed before browser, scoped Viewer build0. A later actual lifecycle repair had a scoped final Viewer build0.
+
+Actual permitted HTTP/Chromium WebGL2 compiled consumer at52999 uses ALL transitive publishConfig maps: **0ownsrc/163owndist**. Ordinary source consumer at53000: **197ownsrc/0owndist**. Actual source and final compiled startup/loss run, not map-only availability. Eight original committed/read-only graph files retain exact recorded byte counts/SHA256 before and after acceptance, including original CAD927 three/edited/four/empty and CAD903 hole/strip; original assembly fixtures/native979panel are transition controls, not replacement graph authority.
+
+First complete actual main flow passed10cases/16refusals: selected three native leaves and actual converted Float32 GL uploads at0.07scene/mm, exact original copied graph/refs, edited distances, four leaves, hole/strip/revision files, genuine empty3leaves versus0selection/camera retention, invalid refs/report/budget/basis/getter0/late fifth buffer retention, camera/resize, Shell→primitive/Clear. Fixed native overlap pixel[320,240], independent ray/native triangle distances `[3.0000022340209807,2.930002181893825,2.8600021297666682]` chooses `leaf_high`. Near-alone/full/reversed all RGB `[77,128,242]`; far-alone `[242,89,51]`. Forward/reverse full hashes equal. This is actual shared depth, not three separate canvases or provider replay.
+
+Extra actual flow: physical leaf checkbox2entries/Pan/Fit/Show-all; request/state copies, nested graph/mesh getters0, sparse/symbol input and precise no-pick/visibility/material/motion/measurement/assembly/simulation refusals. Independently projected native hole center is background and cap interior filled; both disconnected component centers filled with gap background. Actual optional true-path lines drawn. Original997four-instance assembly and genuine public980cloth867positions/1536indices both survive consumed late Shell allocation failure, then clear their metadata/layers only on accepted Shell. Consumed Shell→primitive buffer failure retains old Shell. Two server-held actual native HTTP requests: successful synchronous Shell yields AbortError; failed Shell leaves URL winner eligible and success clears Shell mode.
+
+Physical attached pointer Move36,16 plus F/Escape retains native source; controller errors0. Consumed Clear texture failure retains full prior state/pixels/resources. Actual blit observer counted **one presentation with old CPU metadata until it returned**, then new graph revision adopted. Normal doubleDispose: one context, GL0, all seven tracked resource classes0, browser console0. Counters cover overlapping backends; observed peaks buffers21/programs4/VAOs8/FBO2/texture2/renderbuffer2/shader2, not declared worst-case/performance certification.
+
+### First failures and narrow repairs
+
+- CLI physical Run proof click completed, then navigation-wait timeout5s while synchronous native proof ran. Did not click/rerun it; first server result passed.
+- Extra driver used relative Assembly URL incorrectly; test-only absolute URL fix resumed remaining transition/race stages. First result preserved. No product repair.
+- Source restoration driver first tried getExtension after loss(null); saved first error, retained pre-loss extension in driver.
+- In-page loss result originally passed, but actual CLI console audit caught16 native GL invalid old-handle deletes when Dispose ran AFTER GL restoration. Scoped Viewer repair recorded6084015403: preventDefault/retire OWNED Shell backend during actual loss, retain all Viewer CPU source/scene/bounds/camera, keep sticky loss and refuse remount. No GPU files/provider fix claim. Fresh exact source and compiled loss→restoration→sticky refusal→doubleDispose flows now pass, actual CLI browser errors/warnings0. Lost-context deletion counters0 remain unclaimed. Original warning logs/first results retained.
+
+Private actual evidence `/Users/user/.barocss-ai/v3/evidence-998-viewer/native/` includes main/extra first+final results, driver scripts, consumed allocation/race/depth/physical witnesses, source/compiled loss-first/repair reports, real console logs, input audits, original file manifest/final hashes, compiled fingerprints and actual screenshots. Own browser sessions and servers closed. Final diff/identity/clean checks passed.
+
+Native implementation and author actual verification are complete. Keep998 OPEN until separate serial Integration adopts this exact parent→child delta and records affected build/short actual merged-head acceptance. No product push/PR/package publication/deploy/release. Prepared next actual Viewer leaf-inspection card1063 is PLANNED, not implemented; ready uniform provider1036 and later1055 adoption are independently verified before next Viewer contract.
+
+Native receipt: https://github.com/barocss/barocss/issues/998#issuecomment-6084127838

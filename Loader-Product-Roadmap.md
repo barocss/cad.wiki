@@ -42,7 +42,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
-| [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053) | Selected next; before-code freeze pending | Provider1031 accepted aa2d507a | Original degree2 C/G report beside unchanged previews; consumer implementation pending |
+| [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053) | Selected active;16-path before-code freeze complete | Provider1031 accepted aa2d507a | Original degree2 C/G report beside unchanged previews; consumer implementation pending |
 | [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait accepted1057 and selected1053 completion | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
@@ -580,3 +580,55 @@ Stale source/Face binding, altered whole-owned graph/link/child source/counter d
 One focused Node22 saved-file/public source API/real Three CPU flow and one headed Three HTTP/WebGL2 flow. Verify pinned original bytes, public full owned reconstruction, source-qualified native IDs, native sample buffers/UV/Curve parameters/index/normals, .001 scale applied once, fixed pose and each actual member contribution. Native interior edit changes Surface only with boundary/global graph retained. Record actual admitted/rejected display scope, first failure and repair, source graph/own dist counts, GL/console, actual allocation/disposal events and caller preservation. Every actual owned geometry/material releases once across replacement and final double cleanup; caller Scene/camera/renderer/canvas/standing marker remains live. Preserve original CPU native data after display cleanup.
 
 Exact parent→child and actual files/browser evidence go to this Issue and #674; sole Integration later verifies merged scope and closes. No CPU-only or native-provider proof presented as browser acceptance. No general sewing/trimmed topology/embedding/self-intersection/inside-outside/Solid/Boolean/picking/material/certified/globalCAD/other-engine/packed/npm claim. #801 held. No product push/PR/release. Loader directly maintains Wiki; Planner receives creation/material result only, no assignment/approval/Wiki edit request.
+
+## #1053 final before-code contract — 2026-10-10 KST
+
+Selected after1033 native completion/6084165620. Actual clean accepted parent **aa2d507a860748f422ed1de99047df74cdc7746b**, branch codex/issue-1053-endpoint-continuity, `/Users/user/.codex/worktrees/endpoint-continuity-1053/barocss`. CAD1031 CLOSED acceptance6083797215 and original stored source/file/public receipt verified; accepted1015/1026 also present. No pending native1033/988/etc prerequisite or local composition. Current shared Integration7ba424b6 is unrelated GPU/editor and read only. Before code root/lock hashes saved, own CAD/interop dist absent. Existing frozen offline install first0/no downloads.
+
+Exactly16 owned interop paths (all relative to packages/barocss-cad-interop):
+
+- README.md
+- examples/native-curve-endpoint-continuity-three.html
+- examples/native-curve-endpoint-continuity-three.mjs
+- examples/native-curve-endpoint-continuity-three.config.mjs
+- examples/native-curve-endpoint-continuity-three-fixture.mjs
+- examples/native-curve-endpoint-continuity-three-checkpoint.mjs
+- examples/native-curve-endpoint-continuity-three-observer.mjs
+- examples/native-curve-endpoint-continuity-three-verify.mjs
+- examples/native-curve-endpoint-continuity-three-data/left_source.source0.css
+- examples/native-curve-endpoint-continuity-three-data/right_source.source0.css
+- examples/native-curve-endpoint-continuity-three-data/slower_source.source0.css
+- examples/native-curve-endpoint-continuity-three-data/quadratic_c2.authored-request.json
+- examples/native-curve-endpoint-continuity-three-data/quadratic_c2.owned-continuity.json
+- examples/native-curve-endpoint-continuity-three-data/g2_unequal_speed.authored-request.json
+- examples/native-curve-endpoint-continuity-three-data/g2_unequal_speed.owned-continuity.json
+- examples/native-curve-endpoint-continuity-three-data/singular_source.source0.css
+
+No product files written before this freeze. No runtime/API/kernel/adapter/export/manifest/tsconfig/root/lock/policy edits. Helpers have disjoint example paths; primary owns README/review/browser/commit/receipts.
+
+| Original producer file | Bytes | SHA256 |
+|---|---:|---|
+| left_source.source0.css | 188 | dbb897891d1cfea04f33345e558bc35f798d669cdbcd031f584f12ee8fa26230 |
+| right_source.source0.css | 185 | bea492929df5852aa8f82eda85ae9d25e970dd74d34c8b6fcf979c8c0a14359c |
+| slower_source.source0.css | 187 | ae3552a2d069f9436a40c83c49842458adec078d6e6554d44e34b92536d29c4a |
+| quadratic_c2.authored-request.json | 876 | f112df63f24aa8e5603f3c30d6b6717ead7b6e10a08a0bedc5eb0333354b27aa |
+| quadratic_c2.owned-continuity.json | 4295 | c67576d56c9cbc125865a5c86fe54bec564d6df43e41febb83351214a08d73c5 |
+| g2_unequal_speed.authored-request.json | 884 | 00329c6f7dac48dbd4d308e0ca21342583df177ae06bec22edc7d2eda6c603fe |
+| g2_unequal_speed.owned-continuity.json | 4327 | 2c34ffd5cac2ed778ac26bb8e440390cf465be76a5451948b0d3f89facba2788 |
+| singular_source.source0.css | 183 | 6f4e5eae6b663aea8b15382d46c62f9ddc6669b6d0029ca68baf4598ed62d0be |
+
+Private original public API preflight first0: actual source CAD144/interop5/0dist, two saved full owned reports reproduced, two whole-owned validators and six authentic refusals passed. Neutral preview9points/8segments/108positionbytes per Curve. This is planning source/CPU evidence, not Three allocation/browser proof. Authentic stationary singular183bytes already exists; sourcecompiler accepts its three zero poles and original native query actually refuses REGULARITY with REGULARITY cause. Do not create/rewrite a simpler substitute.
+
+Use public CAD inspectCurveEndpointContinuity(first,second,options)/validateCurveEndpointContinuity(owned), exact request.first/second/sourceId/source/curve/endpoint and request.options from saved files. Original native input domains left[-1,0],right[0,1],slower[0,2],degree2 and complete poles/weights/knots/source/model/ID/sign bits preserved. Original endpoint/traversal factor native report shown, no tessellation-derived query. quadratic_c2 C0/C1/C2/G1/G2 true; g2_unequal_speed C0/G1/G2 true,C1/C2 false, D1[1,0,0]/[.5,0,0],D2[0,2,0]/[0,.5,0],actual first/second relative residual.5/.75, curvature vectors[0,2,0]1/mm. All actual tolerances/floors in full report remain visible. These are local original endpoint conditions, not joined/global G2 certification; degree5 native query availability does not widen degree1..3 preview.
+
+Existing source0 parse options countU2/countV2/.001, curveDisplay{version:1,chordToleranceMM:.01,maxSegments:64,maxDepth:16}, no nativeCapacity needed. Host pair consists of two complete original source Groups/Lines. Distinct first/second line colors are explicit host material policy, no source rewrite. No endpoint/tangent marker is needed; units/native vectors/traversal appear in readout. Standing caller marker is independent. Fixed viewport1000x640 OrthographicCamera halfHeight.0008/halfWidth.00125, center(0,.0005,0),position(0,.0005,.01),Yup,near.0001/far1. No refit or placement/source changes. These equal spatial traces should retain complete buffers/frame across parameter-speed case replacement while native readout/domains differ; prove actual equality, never infer continuity from pixels.
+
+Example fixture loads eight exact files. Controller validates saved whole-owned result and actual public query equality before candidate preparation; then prepares both detached public BaroCADLoader results, mounts both, releases prior pair before render and updates native readout. Track genuine result group children immediately after each synchronous parse, no prototype patch/global classes or invented result fields. If second real preparation fails, release first candidate only and retain prior accepted pair. Scene-owned controller with guarded synchronous actions; no new package manager/API. Preserve separately qualified native inputs and CPU data after disposal. Module boundary: fixture exports PINS/loadFixtures/actual refusal input builders; checkpoint exports options/createContinuityHost with admit(caseInput), native/results/records/snapshot()/dispose(); observer tracks actual geometry/material disposal events. Browser and Node use same controller/fixtures, no simulated controller.
+
+Six actual refusal inputs: mutate second native poleX+.125 without sourcechange→BINDING; duplicate sourceId→IDENTITY; endpoint middle→INPUT; max curvaturebudget1→BUDGET; tamper saved analysis.c2→OWNED; authentic singularsource compiled/start→REGULARITY with actualcause. All beforecandidate display allocation. Six actual UI clicks while firstcase live plus repeat one on secondcase must retain native/report/acceptedScene/fullframe/live resources. Target admission preserves nativequality; no fabricated diagnostic or source repair.
+
+One focused source/file/public API/real Three CPU flow plus one headed Three0.186.1 HTTP/WebGL2 flow. Node22/offline deps/no own dist/prebuild/alias/newcondition. Commands: `node packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1053-loader/node`; `pnpm exec vite --config packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-three.config.mjs --host 127.0.0.1 --port 5199 --strictPort`; actual URL /packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-three.html. Record actual source graph counts; direct browser144CAD+6interop expected by class import, not asserted acceptance yet. No own CAD/interop dist before/after.
+
+Verify original eight HTTP/file bytes/hashes, full saved authored/native/owned results, independent two Curve pixel contributions/correct readouts, native source/parameter/interval/Float32buffer/.001 consistency, fixedpose, correct equal spatialtrace and unequal native jets. Two normal case admissions create total4 geometry+4material pairs; all once after replacement/final doublecleanup, no markerannotation resources. Caller geometry/material/renderer disposals0 and original Scene/camera/canvas/standing marker remain. Refusals preserve prior frame/report/livecounts. Native CPU originals stayreadable; actual GL/console/sourceURLs/0dist/screenshots/firstfailure and repair recorded. Commit clean exactparent→child/ownedpaths, Issue/#674 receipt. Sole Integration actual merged acceptance closes later. No emitted types/librarybuild/packed/npm/other-engine/picking/globalCAD/quality certificate claim. #801held; #1067 prepared future consumer waits actual1057 acceptance.
+
+#1053 narrow config implementation detail, fixed before config code: the four frozen .source0.css data URLs are authentic CAD text, not application CSS. The already-owned Vite config serves only those exact four routes from their copied disk files with text/plain and actual Content-Length before CSS transformation. JSON and all JS/TS modules retain ordinary Vite resolution. Same16paths/eight SHA pins/public source contract; no alias, source rewrite, fixture response simulation or runtime change. This implements the already-frozen byte-identical HTTP original-input requirement. Actual browser crypto/hash verification remains required.
