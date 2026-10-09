@@ -54,7 +54,7 @@ First uncommitted observations remain labelled dirty/baseHEAD. An intermediate N
 | [GRANULAR-03: Apply caller-owned grain-pile frames through Viewer](https://github.com/barocss/barocss/issues/1001) | Viewer | PLANNED; adopted #999/#1000; one metre conversion, complete frame retention and actual Viewer flow. |
 | [GRANULAR-04: Deliver and gate the real 3D grain-pile Viewer host](https://github.com/barocss/barocss/issues/1002) | Physics example | PLANNED; adopted #999/#1000/#1001; public live producer, paired 0/120/240/480 screenshots/numerics, controls, solver budget and actual playback ≥0.90 simulated/wall. No current rendered acceptance. |
 
-## Volumetric soft body: native static reference prepared; dynamic discovery pending
+## Volumetric soft body: frozen dynamic NO-GO; Integration pending
 
 Parent [#826](https://github.com/barocss/barocss/issues/826), [first-scene proposal](https://github.com/barocss/barocss/issues/826#issuecomment-6080492315). Consumer: our developer soft-block compression preview.
 
@@ -86,18 +86,53 @@ Four actual compiled existing-capability refusals returned INVALID_CONFIG: unsup
 
 First harness failures remain in evidence: missing required AABB, then missing restitution; source inspection also found omitted velocity. Repairs add explicit research control fields only. First uncommitted passing report stays dirty=true/baseHEAD; clean receipt pins the actual source commit. No product source/config was modified.
 
-### Remaining dynamic decisions and start gates
+### Executed frozen dynamic discovery: NO-GO for this set
 
-#826 remains OPEN with **no dynamic GO**. Before any dynamic code, choose shape matching versus XPBD edge/volume; freeze exact energy, constraint normalization and compliance units, parameter values, masses, integration/substeps/iterations, moving-plane collision, inversion/refusal and recovery norms. Declare an independent time-step refinement comparison. For a later unnormalised volume constraint C=V−Vrest, C is m³ and its gradient is m²: an energy C²/(2α) would require α in m⁵/N; an edge-distance constraint would require α in m/N. Relative-volume normalization changes the units. This is a dimensional requirement, not selected material data or an executed XPBD model.
+[Pre-code dynamic contract](https://github.com/barocss/barocss/issues/826#issuecomment-6081358214), [pre-trial clarification](https://github.com/barocss/barocss/issues/826#issuecomment-6081434249), [native dynamic receipt](https://github.com/barocss/barocss/issues/826#issuecomment-6081761362). Exact aggregate `4519e54da7ae7f3b83ff8bc84d20139388b14518` → `383f5761ad802f8c072a7f0602e4effa48812d8a`; clean measured source `378f6b2151cc50251e77f7e1d6d9c497f01358e3`, branch `codex/physics-soft-dynamic-826`. The final child adds reports/results only. The static parent above remains an explicit prerequisite. Only Physics-owned `examples/physics-soft-spike/**` changed. No Integration adoption is claimed.
 
-Dynamic volume error ≤0.20, edge extension ≤0.25, fixed drift 0, plane penetration ≤0.002 m, CPU p95 ≤8.33 ms and later playback ≥0.90 remain unmeasured. Existing static rest-volume/affine checks must not be labelled dynamic acceptance. No browser, soft-body GPU/Viewer, calibrated material/FEM/stress or publication follows. #1003 starts only after the later dynamic GO is adopted with its public contract; #1004–#1006 need their own actual preceding DTO/interface adoption.
+Frozen motion: four seconds at dt1/120, 480 host steps; zero gravity, lower25 nodes fixed, scheduled upper-plane compression/hold/release/recovery. Shape matching uses one global mass-weighted rigid cluster, rate100s−1, proper polar rotation,4×4. XPBD uses edge C in metres with alpha1e−3m/N and signed-volume C in m³ with alpha1e−10m⁵/N, reset lambdas per inner step and stable edges-before-tets order. Three fixed schedules4×4,8×4,8×8. These are visual parameters, not calibrated elastic/FEM material data. No hidden plane/spring or threshold tuning.
+
+Metrics independently inspect every accepted host step. Volume-error limit0.20; edge-extension limit0.25; CPU p95 limit8.33ms.
+
+| Frozen case | Peak relative per-tet volume error | Peak edge extension | First failed accepted host step | Canonical CPU step p95 ms |
+| --- | --- | --- | --- | --- |
+| shape 4×4 | 0.709133135814 | 0.004837919551 | volumeError@41 | 0.540375 |
+| xpbd 4×4 | 0.497085090201 | 0.271747528433 | volumeError@71, edgeExtension@116 | 1.025917 |
+| xpbd 8×4 | 0.361056485978 | 0.296060559934 | volumeError@97, edgeExtension@109 | 1.929750 |
+| xpbd 8×8 | 0.209118701181 | 0.317583141517 | edgeExtension@103, volumeError@119 | 3.160750 |
+
+All four cases complete480steps, retain finite/bounded state and positive volumes, exact pin position/velocity and admitted plane contact, and recover by4s. Across cases final maxrest-distance1.506253e−6m≤.005m and final maxrelativevolumeerror1.284322e−5≤.02. Passing recovery and CPU does not remove the failed compression norms. XPBD8×8 has lower peak volume error than4×4 but higher edge extension in this observed scene; no cause or material claim follows.
+
+Independent scalar/control result:72actual refusals; FD volume-projection positionerror5.222e−12m; rigid90°+translation shape residual9.434e−13m; proper-polar/singular/reflected/nonfinite controls; plane times; exact p/v/step/time/counts retention for seven numerical faults; unchanged subsequent valid step; and step481 refused after480. Module syntax, scoped diff and read-only review passed. Each case's warmup/final positions AND velocities repeat exactly. Twenty raw snapshots0/120/240/360/480 carry independent norms/counters and40Float64 hashes; decoded JSON reproduces all snapshot hashes for these states.
+
+First observation remains dirty=true/parentHEAD, unchanged. Review found missing per-snapshot hashes; repair adds report fields only and records phaseBreakdownMeasured=false. Intermediate clean-source run overlapped helper/control work and is not canonical for CPU. Canonical `dynamic-clean.json` ran serially after helpers/controls finished, dirty=false. Combined world.step timing includes candidate copies/prediction/model/contact/internal validation/commit/returned copies, excluding independent norms/snapshots/hashes. Copy/solver/validation phase costs are not separated. No public API/render/GPU cost was measured. No new package source/build configuration changed; these plain JS experiments need no compilation. Earlier static package build is a separate checkpoint.
+
+**NO-GO only for these four frozen model/parameter/schedule cases.** No base qualifies for dt1/240 refinement or actual Chromium CPU trial; neither ran. No public soft-body world, actual GPU/Viewer display/playback, calibrated material/FEM/stress or publication claim. #826 stays OPEN until sole Integration adopts exact static prerequisite and dynamic delta with a focused executed receipt.
+
+### Next measured question and conditional start gates
+
+Proposed, not frozen or measured: would changing only XPBD projection order to volumes-before-edges under the same8×8 scene/parameters/gates meet both localvolume and edge limits? Freeze a separate pre-code contract before any new order/parameter experiment. Preserve the four failed cases. Other independent roadmap work can advance now: #828 tests a precut block release using existing rigid worlds. #981 becomes the product priority when Viewer#980 is adopted; #999 can start its public contract after granular#827 adoption.
+
+#1003–#1006 remain PLANNED, with dynamic GO currently unmet. [#1003's revised blocker](https://github.com/barocss/barocss/issues/1003) links the actual negative result. A future validated/adopted GO and exact new profile are required before CPU implementation. Each later GPU/Viewer/host interface has its own adoption gate. No unavailable soft-body API is promised by a planning card.
 
 | Planned delivery | Owner / minimum contract | Start gate and acceptance |
 | --- | --- | --- |
-| [SOFT-02: Provide the bounded soft-block CPU Physics world](https://github.com/barocss/barocss/issues/1003) | Physics | PLANNED; adopted dynamic #826 GO; static reference is not GO. Freeze selected volume/edge model and exact units/public fields; copied tetra/boundary state, lifecycle/refusal and numerical reference |
+| [SOFT-02: Provide the bounded soft-block CPU Physics world](https://github.com/barocss/barocss/issues/1003) | Physics | PLANNED; current dynamic trial NO-GO. A later adopted #826 GO is required; static reference/recovery is not GO. Freeze selected volume/edge model and exact units/public fields; copied tetra/boundary state, lifecycle/refusal and numerical reference |
 | [SOFT-03: Render a derived soft-block boundary layer in the shared-depth GPU scene](https://github.com/barocss/barocss/issues/1004) | GPU | PLANNED; adopted #1003 plus agreed boundary DTO; correct topology/normals/shared depth/resources, no cloth DTO shortcut |
 | [SOFT-04: Apply caller-owned soft-block frames through Viewer](https://github.com/barocss/barocss/issues/1005) | Viewer | PLANNED; adopted #1003/#1004; one metre conversion, original tetra-derived identity and retained complete display |
 | [SOFT-05: Deliver and gate the real 3D soft-block compression Viewer host](https://github.com/barocss/barocss/issues/1006) | Physics example | PLANNED; adopted #1003/#1004/#1005; public compression/recovery producer, paired 0/120/240/480 state/screenshots and browser budget |
+
+## Compiled public-entry compatibility: existing #1022
+
+[#1022](https://github.com/barocss/barocss/issues/1022) is a separate existing Physics-owned bug. It is PLANNED while #1010 owns the transferred manifest/build paths. It does not add a #1010 completion gate. After actual #1010 acceptance or an explicit narrow path transfer, freeze its clean parent and exact build-source repair before code.
+
+First consumer: import PhysicsError from public root and /cloth, create the admitted cloth world, take one fixed step, dispose, and catch its genuine getState DISPOSED failure. Expected boolean gates are rootCtor===clothCtor and error instanceof both references. Keep code/name/message/cause and the refusal itself. Repeat one root rigid guard and check other supported subpaths that actually export this same class. This is class identity in one installed package instance, without numerical/material performance claims or cross-version/bundle/realm guarantees.
+
+Observed retained #1010 artifacts read during this run: source-probe uses231own source/0compiled files and cloth rootErrorIdentity=true; compiled-probe uses0source/160compiled files and rootErrorIdentity=false. Both report stepIndex1, vertexCount289 and disposedRefused=true. compiled-first-failure preserves the strict root-identity assertion failure. These are the Integration owner's executed reports, not a new Physics test run or final #1010 adoption. Static build inspection shows tsc followed by an esbuild root-only bundle over dist/index.js, while dist/cloth.js re-exports dist/types.js. A duplicate compiled constructor is the inspected explanation; the repair still needs real proof.
+
+Ownership proposal: bounded Physics build source and entry-point README/probe, with package.json build script only after its transferred ownership returns. Do not edit current Integration WIP, solver/runtime contracts, exports or lockfiles. Use existing tools to share one emitted error constructor. If the repair affects a supported standalone browser host, identify and validate that actual bounded dependency. Do not drop an error re-export, compare only names/codes, or launch a whole-gallery campaign.
+
+Acceptance: affected Physics JS/declaration build; one explicit compiled public-entry consumer with constructor equality and genuine errors; ordinary source flow unchanged; exact clean native parent/child and first-failure history; sole Integration adoption with short affected build/compiled consumer receipt. No product push/PR/publication. While this dependency waits, #828 remains an independent numerical discovery option.
 
 ## Other existing discovery parents
 
