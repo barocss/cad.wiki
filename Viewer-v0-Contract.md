@@ -358,3 +358,7 @@ Extraactualonecandidateupdate beforemetadata commit/posedinitialcamera target, g
 ## Prepared #1056 native uniform Curve adoption
 
 GPU1036 nativea43703ab/receipt6083442531 now defines source-preserving UniformCurvePreview/nonadaptiveDTO0 carried asScene1/2sampleVersion2. CurrentViewer9d3 has only adaptive0/1, so [#1056](https://github.com/barocss/barocss/issues/1056) was duplicate-searched and pre-created for real CAD1026 degree5 display. [Viewer-Uniform-Curve-Preview](Viewer-Uniform-Curve-Preview) freezes planning gates, not executable Viewer names: actual1036Integration/publicexports, exact Viewer state/ref/mode/units/atomic lifecycle and actual browser consumer before code. Source-only savedfixture route does not require new constructor adoption; mixedwhole-model/renamedrefs/adaptivecertificate are not assumed. Existing997native/998next/prepared1001/1005 and shared work preserved. No product edits/build/replayedGPUflow/publication.
+
+### #998 frozen before code
+
+loadShellGraph/current graph/options and copied getState.shell are frozen in [Viewer-Native-Shell-Scene](Viewer-Native-Shell-Scene) and receipt6083713740. This is a specification, not implemented/verified/integrated availability. Existing997 native remains9d3eda09.
