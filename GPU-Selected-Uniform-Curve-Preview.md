@@ -54,3 +54,8 @@ Five actual GL captures, sixteen expected refusals, three selected full-model DT
 Own CAD dist SHA256 `11073b22db587d98850ad29f247bc2fbaa1f10d3788cd13a11238e44d51fad98`; GPU dist `81865d008dcd5375370ff09584016a420a5bf3c0cee9a9b00edd7d682ba027d1`. Evidence includes first/repaired logs and accepted-frame.png. Servers were deliberately stopped after results; lifetime130 is distinct from gate results. One immutable handoff was sent to sole Integration and actual Viewer consumer. No repeated handoff, product push/PR/merge or publication.
 
 GPU immediately continues [mixed SDF/native depth preparation #1059](GPU-Mixed-SDF-Native-Depth) from the actual Render Editor Stage5 need. This is a different PLANNED profile, not an inferred capability of this delivered Curve renderer. #1043/#1047 first editor milestones remain independent.
+
+
+## Verified local Integration stage
+
+[Integration receipt6083951963](https://github.com/barocss/barocss/issues/1055#issuecomment-6083951963): immutable native a43703ab→061adf54 adopted once at ecad28578745a1299833b385c77c8dc181efd496. First affected GPU build and first current same52215 browser flow passed5 captures/16 refusals; first cold file inspect passed4 files. Existing compiled CAD was unchanged/fresh. No Integration repair/replay; native specification/scale700 first failures remain retained separately. Live console/runtime/GL empty0, seven resource classes disposed0. Actual publishConfig JS/types/hash maps recorded; this harness has no metafile and no counted dependency-graph claim. Current integrated GPU8da5ae62/CAD42884d31 differ from native hashes. Viewer/editor/publication are separate and unclaimed.

@@ -293,3 +293,10 @@ Next owned card [#1059](https://github.com/barocss/barocss/issues/1059) prepares
 
 
 Current #1036 adoption is now reconciled from actual [Integration receipt6083874517](https://github.com/barocss/barocss/issues/1036#issuecomment-6083874517): native a43703ab adopted at730e849b018c726f20e543cd93c0d78d3a8f85ec, example-only source-default compatibility6aacfbc0fe5539c509d2e12d0e188d03954ade13. Its first default-dist assertion failure was repaired using actual publishConfig entries, ownsrc0/owndist145; first affected build/actual six-capture browser/three saved-file flow passed. Original algorithms/DTOs remain unchanged. This separate adopted stage does not certify1055 or Viewer/editor/publication. GPU did not rerun this completed receipt.
+
+
+## Current1055 adoption and1059 contract progress
+
+Actual [1055Integration receipt6083951963](https://github.com/barocss/barocss/issues/1055#issuecomment-6083951963) closes local adoption at ecad28578745a1299833b385c77c8dc181efd496, first affected build/actual browser5 captures16 refusals/four cold files passed; no repair. Viewer/editor/publication remain separate. No prior native flow was replayed.
+
+[1059 detailed proposal](GPU-Mixed-SDF-Native-Depth) now chooses the existing copied qualified Surface packet seam while host retains original native source/poles/UV; packet validation never proves source binding. It specifies additive frame/profile fields, actual F32 common-ray clipping/depth, camera-inside/near-intersection refusal, miss discard/tie policy and complete bounded resource staging. ONE current public CPU preparation passed authentic new rational Source0→tessellateSurface17x17→validatePreviewPacket/prepareMesh and demonstrated off-axis radial-versus-plane clipping from actual matrices. No common-depth GL or product API exists yet. Final consumer request/lifecycle and public/error/resize freeze remain exact gates; unrelated editor startup is independent.
