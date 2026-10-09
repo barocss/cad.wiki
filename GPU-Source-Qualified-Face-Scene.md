@@ -1,6 +1,6 @@
 # Source-qualified native Face scene — #1072
 
-[Issue #1072](https://github.com/barocss/barocss/issues/1072). READY source-only route, frozen before code.
+[Issue #1072](https://github.com/barocss/barocss/issues/1072). Native COMPLETE source-only route; later adoption/publication stages remain separate.
 
 # Six source-qualified native Faces on one GPU depth frame
 
@@ -43,3 +43,12 @@ Affected GPU build once with real current unchanged compiled CAD source/Face pro
 Save/reopen actual complete scene and original sources/native data through real files; cold public compile/Face validation/tessellation/scene reconstruction checks full bits. Reject wrong profile/version, duplicate/foreign source ref, source/model mismatch, reverse Face flag, getter, oversized grids, unsafe F32 and late buffer null while retaining accepted complete scene/pixels/handles. Live console/GL and double disposal0; same authorized52215, coordinate occupancy and never bypass denial. No parent/producer/globalaccuracy/whole-gallery/performance campaign or certified Solid/native inverse/picking/editor claim.
 
 Root records exact clean parent/head, first failures/repairs/current provider maps/hashes/results/support limits, sends immutable delta once to sole Integration and actual consumers, then chooses next actual need. Native completion, Integration, Viewer/Loader/editor adoption and publication remain separate. No new permanent Work/model/cadence/product push/PR/merge/release; paused629 and original hosts/scenes/inherited render/kiosk/history preserved. Planner receives only new Issue number/title.
+
+
+## Native complete — source-owned six Faces
+
+Clean249c0a6c9ec2b665dddd56f80ed0dcad1ff8415f→fc0ed9b85683c3c12ac0e6164cff51dc5048d99d; [receipt6085106477](https://github.com/barocss/barocss/issues/1072#issuecomment-6085106477). Four owned GPU/example files. First build2 rejected nonexistent native.type; source-file-only degreeU/degree guard repaired, build0. Earlier exploratory FaceReport-as-bundle failure also retained. ONE first actual browser/source/API/file flow passed five captures/eleven refusals, oldfour-entry actualrefusal, eighteen actualuploads60048bytes, original1734vertices/3072triangles, authentic F interior edit retaining otherfive/sourceboundary/IDs, commoncamera/resize/copies/latebufferretention, two complete cold scenes/twelve sourcefiles. Getters0, live/runtimeconsoleempty/GL0, seven handle classesdisposed0; observed peaks2programs/2shaders/12VAOs/36buffers/2sets. No runtime/file/flow repair or replay.
+
+Original Source0/Model0/five-object forwardFaceBundle geometry/topology/UV/qualification remain source authority, distinct from derived F32/U16 display. Global1057constructor/validator notinvoked, noBooleanretag/Solid/globalclosure/picking/embedding/devicecapacity/performance/contextrecovery/editor/publicationcertificate. GPUroot53b492638d64400b3ca976a8fe1d2df931b15610a5ef22a9a6b5fcc3790a5847; unchangedCAD42884d31 reused. Scoped clean native receipt/evidence/acceptedPNG retained and immutable handoff sent once to soleIntegration and actual Viewer/RenderEditor consumers. NativeCOMPLETE; later stages not inferred.
+
+Next actual1069 source-only target is its original degree4 worldSource through already available native-uniform-curve-v0. Current CPU admission129samples passes and five paired SurfaceUVdegree3/PlaneUVdegree4 observations reproduce original parentpoints (max local observed residual1.7763568394002505e-15mm). Dual UV remain dimensionless JSON and original parentSource models remain separate; no new1069builder/adoption or adaptiveupgrade presumed. A bounded owned actual display/file example is selected next, with no GPU API delta or duplicate Loader1078 card.

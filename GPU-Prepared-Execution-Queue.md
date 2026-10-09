@@ -58,3 +58,6 @@ For #1018, ask the future caller to choose an admitted leaf type before freezing
 
 
 1072 is the next READY direct source/Face route after native1059. Current accepted source/forward Face/tessellation providers suffice; global1057 builder invocation would need its actual adoption, but is not part of this scope. See [six-Face source contract](GPU-Source-Qualified-Face-Scene): immutable249c0a6c parent, new isolated claim, complete2..6 Face sources and shared depth/explicit budgets. Native/Integration/consumer/publication receipts stay separate.
+
+
+1072 native COMPLETEfc0ed9b8, [receipt6085106477](https://github.com/barocss/barocss/issues/1072#issuecomment-6085106477), first build2/repaired0 and firstactualflow/file0 retained. Next degree4 source-only World/dualUV existing-capability assessment passed; a bounded new GPU example is being frozen. Loader1078's uniform external source API is separate and not inferred available.
