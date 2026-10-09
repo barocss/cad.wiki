@@ -46,6 +46,7 @@ CAD 담당은 이 페이지와 CAD 범위의 문서를 직접 갱신한다. 다�
 | [#984](https://github.com/barocss/barocss/issues/984#issuecomment-6079673002) | native 로컬 Curve 곡률·반지름과 Surface 평균·Gaussian·주곡률 | 로컬 통합 `4c777c38d0c21e01c326a6f57891e4da24f529ac`. 실제 빌드·source/file/compiled 소비에서 10 해석 가족·41 query·18 거부 통과. 분석 화면·전역 품질·G2 인증은 별도 |
 | [#986](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) | Curve의 transverse 교점과 구멍 있는 planar Face 재료의 판정 | 로컬 통합 `fb9f919365787ec0ed0fa4b06eea5d890440686e`. 실제 빌드와 source/file/compiled 소비에서13가족·14이벤트·23거부 통과. Guarded local hull query이며 전역 enclosure·sewn topology·Solid 인증은 별도 |
 | [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080587173) | 균일 밀도의 extrusion construction 질량·도심 관성 텐서 | native 완료 `887f0bd6eb50d691e2aa1cf743c48d7a09ddc2ca`. 6 해석 가족·26 거부. 로컬 통합·소비·Solid/material 인증은 별도 |
+| [#1012](https://github.com/barocss/barocss/issues/1012) | 실제 construction 관성 텐서의 주관성값·주축 | 계약 고정·구현 중. 실제 #993 결과 검증, bounded 회전·잔차·반복 관성값의 비유일성. 최종 실행은 아직 확인 전 |
 
 현재 직접 native Model은 Curve/Surface를 담는다. 완전한 상용 Part/Body/Feature/Assembly/Drawing 문서와 같지 않다. 작업별 허용 degree, pole 수, 좌표, 예산은 해당 함수 계약을 따른다. native 코어의 큰 한계를 좁은 작업이나 렌더러에 자동 적용하지 않는다.
 
@@ -145,6 +146,8 @@ STEP/IGES import/export는 선언한 geometry/topology 프로필을 다룬다. S
 
 질량과 관성은 밀도 및 단위에 의존한다. 구성 체적과 기하 중심을 질량 특성으로 이름만 바꾸지 않는다. 단면과 도면은 실제 source revision, projection, 치수·공차·stale 상태를 가진다.
 
+후속 [#1012](https://github.com/barocss/barocss/issues/1012)은 실제 #993의 도심 관성 텐서를 검증한 뒤 주관성값과 world XYZ 축을 계산한다. 제한된 symmetric Jacobi 회전의 실제 횟수, 고유계·재구성·단위·직교·오른손 방향 잔차를 보고한다. 반복되거나 가까운 관성값은 비유일한 축 공간으로 표시한다. 대표 축을 persistent geometry 이름이나 유일한 주축으로 취급하지 않는다. Empty는 주관성·축 null이고 반복 작업은 0이다.
+
 완료 조건은 선언한 파일을 다시 읽은 결과와 보존/손실 보고가 일치하는 것이다. 조립과 도면의 원본 참조를 확인한다. 실제 대상 사용과 별도 exchange 검증을 구분한다.
 
 ## 단계 8 — 정확도와 제품 규모
@@ -167,4 +170,4 @@ STEP/IGES import/export는 선언한 geometry/topology 프로필을 다룬다. S
 6. 이슈에 native receipt를 남기고 Integration에 정확한 parent→child 변경을 전달한다. Planner에는 생성·완료 이슈를 짧게 알린다.
 7. 이 로드맵과 함수 문서의 실제 상태를 갱신한다. 다음 이슈로 계속 진행한다.
 
-현재 다음 순서는 **로컬 통합된 #971 D2 → 로컬 통합된 #984 곡률 → 로컬 통합된 #986 planar Face 재료 교차 → 준비된 geometry/topology 또는 authored feature 의존성 공백**이다. 곡률 이후의 순서는 실제 결과와 의존성에 따라 선택한다. 현재 #993 균일 밀도 construction 질량·관성의 native 검증을 완료했으며, #986의 실제 대상 소비는 별도로 확인한다. 여기의 후보 목록은 없는 backend나 consumer가 준비되었다는 의미가 아니다.
+현재 다음 순서는 **로컬 통합된 #971 D2 → 로컬 통합된 #984 곡률 → 로컬 통합된 #986 planar Face 재료 교차 → 준비된 geometry/topology 또는 authored feature 의존성 공백**이다. 곡률 이후의 순서는 실제 결과와 의존성에 따라 선택한다. 현재 #993 균일 밀도 construction 질량·관성의 native 검증을 완료했고 #1012 주관성·주축을 구현 중이며, #986의 실제 대상 소비는 별도로 확인한다. 여기의 후보 목록은 없는 backend나 consumer가 준비되었다는 의미가 아니다.
