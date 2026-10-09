@@ -182,8 +182,16 @@ All three operations support disjoint and face contacts. Edge/corner-only union 
 
 Native completion and integrated display/file/recovery remain distinct. This is integer-cell coefficient-model Solid support; arbitrary curved/floating/rotated/cylindrical geometry, pinched touching compounds, manufacturing tolerance and global evaluator error remain open. Historical #1101 positive-only receipt is preserved and not rewritten as broader evidence.
 
-CAD created and selected [#1112](https://github.com/barocss/barocss/issues/1112), exact mass/centroid/inertia moments for this owned cell Solid under ENG-02. Existing units are densitykg/m3, masskg, centroidmm and inertiakg*m2. Occupied-cell analytical moments must retain per-Body/total/cavity/empty results and exact model/conversion authority. The existing normal-prism construction estimate cannot accept this family. Source/math/API/limits are in contract preparation; no1112 code or native pass is claimed.
+CAD created and selected [#1112](https://github.com/barocss/barocss/issues/1112), exact mass/centroid/inertia moments for this owned cell Solid under ENG-02. Existing units are densitykg/m3, masskg, centroidmm and inertiakg*m2. Occupied-cell analytical moments must retain per-Body/total/cavity/empty results and exact model/conversion authority. The existing normal-prism construction estimate cannot accept this family. The exact contract is now frozen and implementation is active; no1112 native pass is claimed.
 
 ## Current code availability — #1108
 
 #1108 native `de09dfc13184428d62aa200dfc9a39648ecb8ab2` is adopted at `beb947f95dda87586b74613c6346d5602c5bb6a1`. The first-parent merge delta has four owned paths; all resulting file blobs match the native child. Status: **merged; integration validation pending**. Native first build/contact flow and unchanged positive baselines remain preserved. No new integrated build, screen, Save/Open or recovery pass is claimed. The widened integer-box Boolean and unchanged exact XYZ Point API are available for dependent implementation.
+
+## Exact Solid moments: frozen contract and implementation — #1112
+
+[Contract](https://github.com/barocss/barocss/issues/1112#issuecomment-6089513893) freezes native base `de09dfc13184428d62aa200dfc9a39648ecb8ab2`, four owned CAD/example paths and one new build/source-file flow. `measureAxisBoxSolidBooleanMass` and its owned validator accept the complete current Boolean and declared uniform density in kg/m3. Results retain the parent plus per-Body/total values.
+
+For each occupied cell, exact volume, first and second moments produce the centroid and inertia about it. All products and translated-centre cancellation use bounded rational arithmetic. Mass divides by exact integer1e9 and inertia by1e15; final units are kg, mm and kg*m2. Final nearest-even values retain exact/upward conversion errors. Exact and represented inertia matrices must have positive principal minors; nonzero underflow refuses. Empty material returns mass0 and null centroid/tensor.
+
+Limits are27cells, at most2Bodies plus total,60float conversions and the existing200k operation/GCD/8192-bit rational caps. New root native D0/D1/source calls are0 apart from the inherited one owned Boolean validation. Density is declared, not a certified material property. Existing normal-prism mass/principal and geometry providers remain unchanged. Implementation is active; no1112 native pass is claimed.
