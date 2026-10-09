@@ -55,3 +55,6 @@ For #1018, ask the future caller to choose an admitted leaf type before freezing
 
 
 1059 direct GPU source/packet route is now READY under the before-code freeze in its page. Current native packet/compiler/camera providers and actual reference consumer suffice. Viewer mixed facade/editor file adoption are later independently owned stages, not invented available APIs. Clean ecad2857 managed claim and four disjoint new GPU/example files are recorded; immediate implementation follows without Planner order approval.
+
+
+1072 is the next READY direct source/Face route after native1059. Current accepted source/forward Face/tessellation providers suffice; global1057 builder invocation would need its actual adoption, but is not part of this scope. See [six-Face source contract](GPU-Source-Qualified-Face-Scene): immutable249c0a6c parent, new isolated claim, complete2..6 Face sources and shared depth/explicit budgets. Native/Integration/consumer/publication receipts stay separate.
