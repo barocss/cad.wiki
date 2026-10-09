@@ -1,6 +1,6 @@
 # Degree4 section source preview — #1082
 
-[Issue #1082](https://github.com/barocss/barocss/issues/1082). READY, frozen before example code.
+[Issue #1082](https://github.com/barocss/barocss/issues/1082). Native COMPLETE, frozen before example code; later stages remain separate.
 
 # Original degree4 section display with dimensionless dual UV
 
@@ -33,3 +33,10 @@ Run Node22 syntax and actual esbuild client preparation using explicit current p
 Save actual original world/parent sources and two sidecars plus full uniform DTO to disk; cold public source compilation, nativeJSON reopening, sidecar numeric/units/IDs/bit comparison and GPU reconstruction must pass. Record live console/GL/runtime and double disposal0. Proof port52215 ownership is coordinated; no denied action/alternate origin/tool bypass. One meaningful actual flow only, no parent/general accuracy/adaptive/performance/gallery/packed campaign.
 
 Root records exact clean parent/head, current maps/hashes, first failures/repairs/support limits and real results; immutable one-file delta to sole Integration and actual Viewer/Render Editor consumers once, then next owned need. Native example completion is not native1069 constructor adoption, Loader1078, Viewer/editor adoption or publication. No new Work/model/cadence/product push/PR/merge/release; paused629/inherited hosts/scenes/render/kiosk/history preserved. Planner receives new Issue number/title only.
+
+
+## Native example complete — original Curve4 and dimensionless UV
+
+Cleanfc0ed9b85683c3c12ac0e6164cff51dc5048d99d→1df07caf2a437087f26f3d695521600f49e518b4; [receipt6085425924](https://github.com/barocss/barocss/issues/1082#issuecomment-6085425924). One new owned example only. First affected client build/syntax, ONE first actual browser/source/API/file flow and first cold inspect all passed; no1082failure/repair. Existing fresh GPU/CAD compiled providers were snapshotted, not rebuilt. Four GL captures/thirteen refusals, actual129World4points/128intervals/1548-byte upload/native linepixels, one mmconversion/camera/resize/wholeframe rollback, original world/parents/UV/IDs/weights24000/source bits saved/reopened; getters0/consoleempty/runtimeempty/GL0/disposal0. Observed peaks2programs/2shaders/2VAOs/2buffers/2attachmentsets. Actual JS/types/hashes recorded; no synthetic/metafile dependency count. Own tab/server closed after live logs; server SIGINT130 is teardown.
+
+Five local SurfaceUV3/PlaneUV4 observations remained dimensionless and reproduced native parent/world D0; max observed local Surface residual1.7763568394002505e-15mm, Plane0. No mm UV conversion or original model merge; no new1069constructor/validator/mathematical certificate, adaptive upgrade, topology/Solid/general section/globalIEEE/performance/devicecapacity/contextrestoration/editor/publication claim. Original opaque coplanar parents are CPU/file authority, not falsely drawn as a visible exactintersection overlay. One immutable native one-file delta sent once to sole Integration and Viewer/RenderEditor consumers; parent1069 actual source-only target link6085439003 is separate from producer/adoption. Native COMPLETE; Integration/consumer/publication receipts pending.
