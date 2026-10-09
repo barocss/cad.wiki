@@ -228,3 +228,9 @@ Paused #629 and dependent historical #517, existing user hosts/scenes/drafts, in
 1021literaldivision and1023scalar-mix are native-complete under their exact receipts above, with currentpublicIRversion0/profile and no runtimeoperator/newDTO. GPU directlyimplemented its own language work under the owner's latest correction; unrelatedmoduledependencies do notblock this lane.
 
 1010 is separatelyaccepted atab81aacade3def44e1736ab0b935a8f6b72278ae in [receipt6081921614](https://github.com/barocss/barocss/issues/1010#issuecomment-6081921614): sixsource-default manifests/39completecompiledJS/typepublishmaps,originaltsconfigs,firstsixaffectedbuilds/sourceCPUandtransitivecompiledCPU/actualsourcebrowserflow. ScopedGPUconversionpaths return to normalGPUownership afterthisimmutablehandoff. Thepre1010availabilityaudits remain datedhistory. No pack/publication follows. Actual1016dependency is now available; GPU freezes andcontinues the narrowtwo-example migration fromthisacceptedbaseline.
+
+## Active compiled checkpoint migration — #1016
+
+Actualaccepted1010ab81aacunblocks1016. GPU claims exactcleanab81aacade3def44e1736ab0b935a8f6b72278ae inisolatedcodex/gpu-compiled-checkpoints with [before-codecontract](GPU-Compiled-Provider-Checkpoints): onehelper+twoexisting989/1009scripts. Realpublished-distmaps/freshCAD-GPUbuilds/metafileownsrc0 andone1009actualsame-targetbrowserflow; sourcehost/sharedmanifest/runtime/nativefixtures unchanged.
+
+Correction:989's acceptedscript importsCADinits generatedbrowserclient, notrawNode. The older rawNode wording indatedpreparationwas an inaccuratepremise. Actualbothscriptsresolve sourcedefaultexports after1010and canmislabel sourcebundlesascompiledproof; thisis the realmigrationgap. Node'sgeneralinternal.js→.tslimitation is notthis989path. The frozen1016contract supersedesoldpendingstatus/rawNodeclaims.
