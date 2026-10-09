@@ -43,7 +43,7 @@ CAD 담당은 이 페이지와 CAD 범위의 문서를 직접 갱신한다. 다�
 | [#964](https://github.com/barocss/barocss/issues/964#issuecomment-6077823462) | 원본 포함 1..5개 구성원의 atomic 직선 geometry pattern | 로컬 통합 `0cb33f5adb4332dc9e16794acbc24eab5e4048e8`. 6 정상 상태·21 거부 |
 | [#967](https://github.com/barocss/barocss/issues/967#issuecomment-6079009674) | authored 축과 angle step의 atomic 원형 geometry pattern | 로컬 통합 `61efe7d74d0890cc6b3eed189a79a3014bca9f18`. 7 정상 상태·25 거부. 원본 포함 1..5개 |
 | [#971](https://github.com/barocss/barocss/issues/971) | 분석적 Curve D2와 Surface duu/duv/dvv | 로컬 통합 `f44e5bb8967207acf8c029b54acaeccf6bee519e`. 실제 빌드와 source/file/compiled 소비에서 23 가족·86 query·41 거부 통과. D1 bit와 원본 파일 보존. 곡률·regularity·G2 인증은 별도 |
-| [#984](https://github.com/barocss/barocss/issues/984#issuecomment-6079599142) | native 로컬 Curve 곡률·반지름과 Surface 평균·Gaussian·주곡률 | native 완료 `a7799039e258a5f7d73c81e65977ccb90e912e32`. 10 해석 가족·41 query·18 거부. 로컬 통합과 분석 화면은 별도 |
+| [#984](https://github.com/barocss/barocss/issues/984#issuecomment-6079673002) | native 로컬 Curve 곡률·반지름과 Surface 평균·Gaussian·주곡률 | 로컬 통합 `4c777c38d0c21e01c326a6f57891e4da24f529ac`. 실제 빌드·source/file/compiled 소비에서 10 해석 가족·41 query·18 거부 통과. 분석 화면·전역 품질·G2 인증은 별도 |
 
 현재 직접 native Model은 Curve/Surface를 담는다. 완전한 상용 Part/Body/Feature/Assembly/Drawing 문서와 같지 않다. 작업별 허용 degree, pole 수, 좌표, 예산은 해당 함수 계약을 따른다. native 코어의 큰 한계를 좁은 작업이나 렌더러에 자동 적용하지 않는다.
 
@@ -161,4 +161,4 @@ STEP/IGES import/export는 선언한 geometry/topology 프로필을 다룬다. S
 6. 이슈에 native receipt를 남기고 Integration에 정확한 parent→child 변경을 전달한다. Planner에는 생성·완료 이슈를 짧게 알린다.
 7. 이 로드맵과 함수 문서의 실제 상태를 갱신한다. 다음 이슈로 계속 진행한다.
 
-현재 다음 순서는 **완료된 #971 D2 → native 완료된 #984 로컬 곡률 → 준비된 geometry/topology 또는 authored feature 의존성 공백**이다. 곡률 이후의 순서는 실제 결과와 의존성에 따라 선택한다. 여기의 후보 목록은 없는 backend나 consumer가 준비되었다는 의미가 아니다.
+현재 다음 순서는 **로컬 통합된 #971 D2 → 로컬 통합된 #984 곡률 → 준비된 geometry/topology 또는 authored feature 의존성 공백**이다. 곡률 이후의 순서는 실제 결과와 의존성에 따라 선택한다. 현재 열린 #986의 구현·소비 증거는 별도로 확인한다. 여기의 후보 목록은 없는 backend나 consumer가 준비되었다는 의미가 아니다.
