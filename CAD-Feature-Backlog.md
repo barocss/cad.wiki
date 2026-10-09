@@ -1107,3 +1107,7 @@ node examples/cad-nurbs/affine-geometry-transform-demo.mjs --source <output-dire
 ```
 
 These are the actual author receipt commands, not a fresh manual run. [Loader #961](https://github.com/barocss/barocss/issues/961) is planned operation-result consumption after integrated availability, with exact original/copy IDs, source bytes, preview admission/refusal and frame/unit/resource ownership. Own GPU render adoption has no receipt and its existing denial is preserved. General PART-08 feature-tree mirroring/patterns/topology/quality remain open.
+
+## Integrated native affine-copy availability — #958
+
+[#958 merged receipt](https://github.com/barocss/barocss/issues/958#issuecomment-6077380021) now accepts `15387424fd5e9280028678e7f71fc76b9fbaa4e8` on local develop. The immutable native `c8261bf2159435305adbb22ac48a4df6a0745601` → `bc987aac55fe0c080cab2c3cb49d317081a50e92` was applied once as its exact four-owned-path patch: parent history was not an ancestor, but starting blobs matched the parent and resulting blobs matched the child. No unrelated history was merged. Node22 affected CAD build and one actual source/native/file/compiled flow passed with seven accepted cases/22refusals and genuine native D0/D1/cross/C0 evidence. Earlier native-only/pending wording is superseded for this provider. [Loader #961](https://github.com/barocss/barocss/issues/961) now has an integrated dependency but still needs its own contract and actual target proof. Own GPU operation-specific rendering, B-Rep/Solid orientation and global quality remain unproven.
