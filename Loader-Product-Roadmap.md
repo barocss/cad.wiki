@@ -33,6 +33,8 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#973 circular patterns / Pixi3D](https://github.com/barocss/barocss/issues/973#issuecomment-6079286944) | Clean child `93e7b43e0978f012094e5dc85caa0e80e7157f8c` | CLOSED, local `d3b8530a20f2fd47ee962b10f850e970980c176e`; [Integration receipt](https://github.com/barocss/barocss/issues/973#issuecomment-6079651949) | Seven native Models,25visible selected members,31owned meshes; actual merged-head WebGL2/refusal/disposal passed. Combined3059pixels/frame473189518 |
 | [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371) | Clean child `6c15756919895b3d5c837f773b7decf72d5d21f2`; native tests and three target flows passed | Pending | Public capacity v1 accepts whole native Models up to16; authentic5-member files load directly in all three engines |
 | [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988) | Planned after #982 integrated receipt | Pending | Current input/entry guide, typed consumer and minimal public-export Three host |
+| [#1007 Babylon public SDK host](https://github.com/barocss/barocss/issues/1007) | Planned; runtime dependency #982 | Pending | Minimal declared-public-export Surface host and caller right-handed Scene/resource contract |
+| [#1008 Pixi3D public SDK host](https://github.com/barocss/barocss/issues/1008) | Planned; runtime dependency #982 | Pending | Pinned public-export Curve-v1/Surface host and caller Stage/resource contract |
 | [#990 expanded asset/document selection](https://github.com/barocss/barocss/issues/990) | Planned; runtime dependency #982 | Pending | Whole five-Curve asset, four selected bodies, qualified binding and all prepared resource ownership |
 | [#991 host replacement/cancellation](https://github.com/barocss/barocss/issues/991) | Planned; runtime dependency #982 | Pending | Actual spacing edit, delayed HTTP abort and out-of-order successful host requests |
 | [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
@@ -99,7 +101,7 @@ Each actual target fetched the pinned complete source files over HTTP, selected 
 
 ## Stage 2 — usable public SDK contracts and host examples
 
-Issue [#988](https://github.com/barocss/barocss/issues/988) is duplicate-checked and planned. Start product host work after #982 has an exact integrated receipt, then freeze the actual integrated parent, source hash/member IDs, public entry imports and typecheck/browser commands in Issue/Wiki. Current entry APIs supply the host functions; this stage improves their current contracts and examples.
+Issue [#988](https://github.com/barocss/barocss/issues/988) owns the shared decision/type guide and minimal Three host. Its planned target siblings are [#1007 Babylon](https://github.com/barocss/barocss/issues/1007) and [#1008 Pixi3D](https://github.com/barocss/barocss/issues/1008). Open/closed SDK/quickstart audit found only #988; existing target operation demos are prior evidence, not these minimal declared-public-export hosts. Start product host work after #982 has an exact integrated receipt, then freeze the actual integrated parent, source hash/member IDs, public entry imports and typecheck/browser commands in Issue/Wiki. Current entry APIs supply the host functions; this stage improves their current contracts and examples.
 
 Outputs:
 
@@ -112,6 +114,27 @@ Outputs:
 - A support table that distinguishes native bounds, selected bodies/assets, preview refusal, source/HTTP transport and target object/resource limits.
 
 Completion means a new consumer can choose an entry, follow its example and identify the original native data and the resources it owns. Static docs must link the actual Issue receipts and runnable files. Engine support is listed only for actual executed versions and flows.
+
+### Prepared SDK target contracts
+
+**#1007 Babylon:** existing declared `@barocss/cad-interop/babylon` `BaroCADBabylonLoader`, actual public native options, caller-created Babylon9.29.0 Engine/Scene/canvas/camera/light with `useRightHandedSystem=true`. One complete #964 `maximum16_by16_surface_five_instances.barocad`, SHA256 `a54583f9011c2bc194e5e559bc75356a75bbc1a30f4cdda670d3e9dc4c28048f`, retains `wide_surface_seed` and `wide_surface_copy_1..4`. Explicit capacityv1 and8x8Surface grids,0.001sceneunits/mm. One actual public-export typed check and headed HTTP/WebGL2 flow proves all five members/source/buffers/native parameters, refusal retention and exactly-once owned mesh/shared-material cleanup with caller survival. New `sdk-babylon-host.html/.mjs/-contract.ts`, optional matching data and one serial README section only. No new global SceneLoader registration, runtime API or dependency.
+
+**#1008 Pixi3D:** existing declared `@barocss/cad-interop/pixi3d` `BaroCADPixi3DLoader`; pinned Pixi3D2.5.0/PixiJS7.2.4 and caller Application/Stage/renderer/canvas/camera/lights. The full Surface source above plus unchanged #964 `five_quarter_x_copies.barocad`, SHA256 `f40feb68dab3f96e30922c82ab4e872d585154fad33f559bb561bdc223a5b8e2`, retain two original Models/ten native display members, no pair copies. Capacityv1/Curve-v1/grid8/0.001scale; nativeU/V stays neutral authority, separate from textureUV. One actual typed check and headed HTTP/WebGL2 flow verifies every member/source/buffer association, refusals and all result-owned mesh/geometry/material/root cleanup while caller resources survive. New `sdk-pixi3d-host.html/.mjs/-contract.ts`, optional matching data and one serial README section only. No Pixi8 upgrade or Node-only import substitute for browser proof.
+
+These target cards prefer the accepted #988 guide but depend at runtime only on integrated #982. They can use disjoint paths in parallel once ready; the primary serializes README and final evidence. Actual built declared entries are required; `src`/relative-dist import substitutions do not satisfy them. These are compiled workspace SDK examples, separate from held #801 tarball/registry evidence.
+
+### Prepared queue and dependency transitions
+
+| Card | Actual start condition | Preferred order / parallel scope | Current state |
+|---|---|---|---|
+| #988 shared SDK / Three | Exact integrated #982 receipt + built declarations | First shared guide/public-entry pattern | Planned, dependency pending |
+| #1007 Babylon SDK | Exact integrated #982; #988 guidance preferred | Parallel new Babylon host paths after parent freeze | Planned, dependency pending |
+| #1008 Pixi3D SDK | Exact integrated #982; #988 guidance preferred | Parallel new Pixi host paths after parent freeze | Planned, dependency pending |
+| #990 document capacity | Exact integrated #982 + current document public API | Independent of target quickstart completion | Planned, dependency pending |
+| #991 host replacement | Exact integrated #982 + real original/edited saved sources | Reuse #988 pattern when available; host semantics stay local | Planned, dependency pending |
+| #992 metadata repair | Existing integrated #964/#966; no #982 dependency | Owned implementation complete | Native complete; Integration pending |
+
+When #982 is locally accepted, update its exact merge/path and actually executed gates first, then freeze the chosen next card's exact current clean parent and commands. A prepared Issue is not an implementation claim. If contracts change, revise the same card and record the change before code. During further waits, inspect newly delivered producer or host evidence and update readiness; create an additional card only for a distinct concrete roadmap requirement. Never create duplicate waiting cards just to fill time.
 
 ## Stage 3 — observed host lifecycle and identity gaps
 
@@ -170,7 +193,7 @@ The release notes must state supported input versions, actual engine versions, u
 
 Maintain one current implementation Issue and durable native handoffs waiting for Integration. When owned work finishes:
 
-When dependencies are unavailable, continue advance planning. Keep a bounded prepared queue with explicit readiness conditions, actual input artifacts, ownership and acceptance; search duplicates before each new Issue. Native completion alone does not mark a dependency integrated. Refresh planned cards when producer contracts or merge receipts change; do not create repeated cards for the same waiting scenario. Select a ready independent repair or consumer flow when evidence supports it. #990/#991 are prepared dependent cards; #992 is the current independent repair. #801's hold remains separate.
+When dependencies are unavailable, continue advance planning. Keep a bounded prepared queue with explicit readiness conditions, actual input artifacts, ownership and acceptance; search duplicates before each new Issue. Native completion alone does not mark a dependency integrated. Refresh planned cards when producer contracts or merge receipts change; do not create repeated cards for the same waiting scenario. Select a ready independent repair or consumer flow when evidence supports it. #988/#1007/#1008 are prepared SDK cards, #990/#991 prepared host/document cards; #992 has completed its independent native repair and awaits Integration. #801's hold remains separate.
 
 1. Record exact native SHA, first failures/repairs, actual target/file/API results and limits in its Issue and #674.
 2. Update this roadmap, Loader manual,3Dspecification and affected consumer ledger directly. When Integration receipts arrive, verify merge SHA/path adoption and actual merged scope before changing completion state.
