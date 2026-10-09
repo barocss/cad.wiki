@@ -188,3 +188,7 @@ LaterMotion/annotations/displaymeasurements/sectionplanes/explodedviews/extrafor
 ## #998 before-code checkpoint
 
 [Exact Shell contract](Viewer-Native-Shell-Scene) is frozen by the Viewer author in [receipt6083713740](https://github.com/barocss/barocss/issues/998#issuecomment-6083713740). Whole validated graph, explicit0..4 qualified leaves, public existing Loader derivation, copied native scene/bounds, atomic same-canvas replacement, camera controls/fit and explicit no-pick first mode. Providers available; no new backend or Planner gate. Native997 remains unchanged/pending Integration. Separate helper/core/example ownership begins after this checkpoint. Future qualified approximate picking is a separate roadmap scope.
+
+###1056 full-source provider preparation
+
+GPU1055 selected native061adf54/receipt6083786781 now keeps exact full1..4-object Model Source0, DTO1/sample3, separately from1036single-Curve DTO0/sample2. Both remain OPEN/not adopted in observeddevelop24d35fb3. [Viewer preparation6083804831](https://github.com/barocss/barocss/issues/1056#issuecomment-6083804831) reuses planned1056; exact Viewer profile/API/ref/mode/lifecycle freeze follows real Integration checks. No mixed-source truncation, alias or publicavailability claim.998 remains current implementation.
