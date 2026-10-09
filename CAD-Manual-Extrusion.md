@@ -1,8 +1,31 @@
 # Curve extrusion, capped rectangle and original circular candidate shell
 
+## Principal construction inertia and axes — #1012
+
+[Native receipt](https://github.com/barocss/barocss/issues/1012#issuecomment-6080944356) confirms first CAD build/source-file flow at `718727f14f7d82d6b3af21b6f9d2ca98a4335986`: eight families/21 expected refusals/getters0/eight actual built public runtime/type names. Integration and actual engineering/physics/display consumers remain separate.
+
+```ts
+const result = cad.analyzeExtrusionConstructionPrincipalInertia(mass, {
+  maximumRotations: 64, scaledResidualTolerance: 1e-10,
+  degeneracyToleranceRelative: 1e-8,
+});
+cad.validateExtrusionConstructionPrincipalInertia(result);
+```
+
+The actual owned993 mass result is fully validated once and retained. Its real centered SI3x3 tensor is scaled and analyzed with bounded symmetric Jacobi rotations. The report keeps actual pivots/angles/raw annihilation residuals/similarity traces and final eigenvalue/eigenvector/reconstruction/unit/orthogonality/right-handed checks. Moments are sorted in kg*m2; worldXYZ axis representatives use the disclosed sign/exact-zero policy. Repeated/near-repeated values produce observed clusters and a nonunique-axis flag. They are not stable or persistent geometry axes.
+
+Actual tilted off-centre/separate-component tensors each used two rotations. Diagonal box/density/rotated-axis controls used zero, including a real zero budget. Fresh native cube has a triple cluster and axisymmetric box a pair cluster. Empty has null principal/axes and zero rotations. Cold Source0/request/owned reconstruction, parent mass/source/center bits, independent rows, prior files and real budget/native/tamper failures passed. SI relative comparison uses the1e-15kg*m2 floor and disclosed scaled guards.
+
+Rotation budget0..64; scaled residual tolerance256EPS..1e-8; observed cluster tolerance256EPS..1e-6. No general Solid/material/global accuracy/physics or rendered principal-axis acceptance.
+
+```sh
+node examples/cad-nurbs/extrusion-principal-inertia-demo.mjs --source /tmp/cad-principal-inertia
+```
+
+
 ## Uniform-density construction mass and centered inertia — #993
 
-[Native receipt](https://github.com/barocss/barocss/issues/993#issuecomment-6080587173) confirms first CAD build and actual source/file flow at `887f0bd6eb50d691e2aa1cf743c48d7a09ddc2ca`: six analytic families, 26 expected refusals, getterCalls0 and eight actual built public runtime/type names. Local Integration and actual consumers remain separate. [Detailed roadmap](CAD-Product-Roadmap) tracks the next work.
+[Native receipt](https://github.com/barocss/barocss/issues/993#issuecomment-6080587173) confirms first CAD build and actual source/file flow at `887f0bd6eb50d691e2aa1cf743c48d7a09ddc2ca`: six analytic families, 26 expected refusals, getterCalls0 and eight actual built public runtime/type names. [Integration receipt](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) confirms the first Node22 build and same six-family flow at `574cd2496b2444533f54378ca04029f04094d74d`. Actual consumers remain separate. [Detailed roadmap](CAD-Product-Roadmap) tracks the next work.
 
 ```ts
 const result = cad.estimateCoplanarFaceBooleanExtrusionMass(extrusion, {

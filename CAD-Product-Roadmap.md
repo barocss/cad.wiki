@@ -1,173 +1,169 @@
-# CAD 제품 로드맵
+# CAD Product Roadmap
 
-이 문서는 CAD 담당이 직접 관리하는 실행 로드맵이다. 목표는 자체 3D 모델의 기반이 되는 상용 CAD 수준의 엔진이다. 현재 제한된 기능의 구현 완료와 제품 전체의 완성을 구분한다.
+CAD owns this execution roadmap. The target is an original engine that can support commercial CAD work and act as a foundation for the 3D library family. A completed limited function is not completion of the whole product.
 
-[전체 129개 요구사항](CAD-Feature-Backlog#full-required-feature-inventory) · [요구사항과 이슈 연결](3D-Capability-Issue-Map) · [현재 native 명세](CAD-Native-Model-Spec) · [함수 사용법](CAD-Manual) · [소비자 검증 원장](CAD-Consumer-Adoption-Ledger) · [전체 목표 #503](https://github.com/barocss/barocss/issues/503)
+[All 129 requirements](CAD-Feature-Backlog#full-required-feature-inventory) · [Requirement and Issue map](3D-Capability-Issue-Map) · [Native specification](CAD-Native-Model-Spec) · [Function manual](CAD-Manual) · [Consumer evidence](CAD-Consumer-Adoption-Ledger) · [Product goal #503](https://github.com/barocss/barocss/issues/503)
 
-## 운영 규칙 — 2026-10-09 사용자 지시
+## Execution ownership — owner decision on 2026-10-09
 
-CAD 담당은 현재 이슈를 구현하고 검증한다. 완료 후 다음 준비된 이슈를 직접 선택한다. 적합한 이슈가 없으면 아래 로드맵과 실제 코드의 공백에 맞춰 새 이슈를 만든다. Planner에는 생성한 이슈와 완료한 이슈만 간단히 알린다. 우선순위 승인이나 배정 대기를 다음 작업의 조건으로 쓰지 않는다.
+CAD implements and verifies its current Issue. After completion, CAD selects the next ready Issue. If no suitable Issue exists, CAD creates one from a real source gap and this roadmap. Planner receives short notices of created and completed Issues. Planner assignment or priority approval is not a gate.
 
-CAD 담당은 이 페이지와 CAD 범위의 문서를 직접 갱신한다. 다른 모듈의 문서와 작업 중인 파일을 보존한다. 공유 제품 코드의 통합은 기존 Integration 담당이 수행한다. 이 운영 규칙은 제품 배포나 릴리스 권한을 변경하지 않는다.
+CAD maintains this page and its module documents. Preserve other module documents and uncommitted work. Sole Integration retains shared product/root/lock ownership and serial adoption. This decision grants no product publication or release authority.
 
-위키는 목표와 현재 증거를 함께 기록한다. 목표 API와 구현된 API를 같은 상태로 표시하지 않는다. 작은 기능 이슈가 닫혀도 넓은 요구사항은 해당 완료 조건을 충족할 때까지 열린 상태로 둔다.
+Keep targets and executed evidence separate. Do not mark a broad requirement complete because one limited child closes. Keep original receipts and useful history. Use English module documentation and simple, precise status statements.
 
-## 완료 상태의 의미
+## Status and required evidence
 
-| 상태 | 필요한 증거 | 이 상태만으로 확정할 수 없는 사항 |
+| Status | Required evidence | What it does not establish |
 |---|---|---|
-| 계획 | 로드맵 ID, 문제, 의존성, 이슈 후보 | 구현 또는 지원 |
-| 계약 고정 | 입력·출력·단위·한계·실패·소유권·검증 범위가 있는 이슈 | 실행 성공 |
-| native 완료 | 고정된 SHA의 코드, 실제 CAD 빌드, 실제 소스·파일 흐름 | 통합 또는 렌더링 |
-| 로컬 통합 완료 | 정확한 변경 적용, 통합 SHA, 통합 후 빌드·흐름 | 소비자 지원 또는 배포 |
-| 소비자 검증 완료 | 실제 저장 파일을 사용하는 대상별 실행·화면 증거 | 다른 렌더러 지원 |
-| 제품 기능 완료 | 선언한 사용자 시나리오, 저장·재구성·편집·실패·대상 사용 완료 | 상용 품질 전체 또는 릴리스 |
+| Planned | Requirement ID, actual gap, dependency and candidate | Implementation or support |
+| Frozen contract | Inputs, outputs, units, limits, failure, ownership and verification scope | A successful run |
+| Native complete | Clean immutable code SHA, affected build and actual source/file flow | Integration or rendering |
+| Locally integrated | Exact adopted delta, integrated SHA and adopted-head build/flow | Consumer support or publication |
+| Consumer verified | Actual saved files used by the named target and recorded execution/display | Another renderer's support |
+| Product feature complete | Declared edit/save/rebuild/failure and user scenario acceptance | Whole-engine commercial quality or release |
 
-소스 파일, CPU 수학 검증, 메쉬 생성, 실제 GPU 화면은 각각 증거가 필요하다. native 함수의 성공을 렌더링 성공으로 기록하지 않는다. 접근이 거부된 대상은 검증되지 않은 상태로 남긴다.
+Native source, CPU math, derived mesh and actual GPU pixels need their own evidence. Do not turn native execution into a render receipt. A denied target stays unverified.
 
-## 현재 구현 기준점
+## Current implemented checkpoints
 
-이 표는 2026-10-09에 실제 이슈 기록을 확인한 기능 범위다. 소비자 상태는 별도 원장을 따른다. 다음 표의 제한은 넓은 제품 요구사항을 대체하지 않는다.
+This table records source-backed Issue receipts checked on 2026-10-09. Consumer status remains in the separate ledger. Each operation keeps its declared profile; a wider native core does not widen a sampler, operation or renderer.
 
-| 이슈 | 실제 기능 | 현재 단계와 주요 제한 |
+| Issue | Actual function | Current stage and limit |
 |---|---|---|
-| [#881](https://github.com/barocss/barocss/issues/881) | 동일한 affine Plane 위의 native Line Face Boolean | 제한된 선형 경계 프로필. 일반 Surface/Solid Boolean은 미완료 |
-| [#888](https://github.com/barocss/barocss/issues/888) | 실제 support normal을 따르는 다중 영역·구멍의 cap/wall extrusion | 로컬 통합. Shell 후보와 인증된 Solid를 구분 |
-| [#896](https://github.com/barocss/barocss/issues/896) | native Shell의 채워진 메쉬와 실제 경계 경로 | 로컬 통합. 메쉬 삼각형을 native Edge로 취급하지 않음 |
-| [#903](https://github.com/barocss/barocss/issues/903), [#915](https://github.com/barocss/barocss/issues/915), [#922](https://github.com/barocss/barocss/issues/922), [#927](https://github.com/barocss/barocss/issues/927) | authored Boolean/extrusion graph, parameter·feature 수명 관리, 공통 결과의 extrusion 분기 | 로컬 통합된 특정 graph 프로필. 일반 피처 종류·재정렬·선택 재생성은 미완료 |
-| [#931](https://github.com/barocss/barocss/issues/931) | 제한된 extrusion의 구성 체적과 기하 중심 | 로컬 통합. 밀도 기반 질량·관성 또는 일반 Solid 특성은 아님 |
-| [#934](https://github.com/barocss/barocss/issues/934) | 독립 rational profile/path의 고정 방향 sweep Surface | 로컬 통합. 이동 프레임·guide·cap·Solid는 미완료 |
-| [#943](https://github.com/barocss/barocss/issues/943), [#946](https://github.com/barocss/barocss/issues/946), [#947](https://github.com/barocss/barocss/issues/947), [#949](https://github.com/barocss/barocss/issues/949) | Curve/Surface 통과점 보간, parameter 선택, 고정 양수 weight 보간 | 로컬 통합. 최소제곱 fitting·미지 weight·전역 오차 증명은 미완료 |
-| [#952](https://github.com/barocss/barocss/issues/952) | 같은 U basis/weight를 가진 2..15개 section의 loft | 로컬 통합. 다른 basis의 정합·guide·Solid는 미완료 |
-| [#958](https://github.com/barocss/barocss/issues/958) | 원래 basis를 유지하는 affine Curve/Surface 복사 | 로컬 통합. topology와 face orientation을 변환하거나 인증하지 않음 |
-| [#964](https://github.com/barocss/barocss/issues/964#issuecomment-6077823462) | 원본 포함 1..5개 구성원의 atomic 직선 geometry pattern | 로컬 통합 `0cb33f5adb4332dc9e16794acbc24eab5e4048e8`. 6 정상 상태·21 거부 |
-| [#967](https://github.com/barocss/barocss/issues/967#issuecomment-6079009674) | authored 축과 angle step의 atomic 원형 geometry pattern | 로컬 통합 `61efe7d74d0890cc6b3eed189a79a3014bca9f18`. 7 정상 상태·25 거부. 원본 포함 1..5개 |
-| [#971](https://github.com/barocss/barocss/issues/971) | 분석적 Curve D2와 Surface duu/duv/dvv | 로컬 통합 `f44e5bb8967207acf8c029b54acaeccf6bee519e`. 실제 빌드와 source/file/compiled 소비에서 23 가족·86 query·41 거부 통과. D1 bit와 원본 파일 보존. 곡률·regularity·G2 인증은 별도 |
-| [#984](https://github.com/barocss/barocss/issues/984#issuecomment-6079673002) | native 로컬 Curve 곡률·반지름과 Surface 평균·Gaussian·주곡률 | 로컬 통합 `4c777c38d0c21e01c326a6f57891e4da24f529ac`. 실제 빌드·source/file/compiled 소비에서 10 해석 가족·41 query·18 거부 통과. 분석 화면·전역 품질·G2 인증은 별도 |
-| [#986](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) | Curve의 transverse 교점과 구멍 있는 planar Face 재료의 판정 | 로컬 통합 `fb9f919365787ec0ed0fa4b06eea5d890440686e`. 실제 빌드와 source/file/compiled 소비에서13가족·14이벤트·23거부 통과. Guarded local hull query이며 전역 enclosure·sewn topology·Solid 인증은 별도 |
-| [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) | 균일 밀도의 extrusion construction 질량·도심 관성 텐서 | 로컬 통합 `574cd2496b2444533f54378ca04029f04094d74d`. 실제 빌드·source/file/compiled 소비에서6해석 가족·26거부 통과. Declared-density construction estimate이며 실제 소비·Solid/material 인증은 별도 |
-| [#1012](https://github.com/barocss/barocss/issues/1012) | 실제 construction 관성 텐서의 주관성값·주축 | 계약 고정·구현 중. 실제 #993 결과 검증, bounded 회전·잔차·반복 관성값의 비유일성. 최종 실행은 아직 확인 전 |
+| [#881](https://github.com/barocss/barocss/issues/881) | Native Line Face Boolean on a common affine Plane | Integrated limited planar arrangement. General Surface/Solid Boolean stays open |
+| [#888](https://github.com/barocss/barocss/issues/888) | Capped normal extrusion of material components and holes | Integrated construction. Candidate Shell is distinct from certified Solid |
+| [#896](https://github.com/barocss/barocss/issues/896) | Filled native Shell mesh and true boundary paths | Integrated. Mesh diagonals are not native Edges |
+| [#903](https://github.com/barocss/barocss/issues/903), [#915](https://github.com/barocss/barocss/issues/915), [#922](https://github.com/barocss/barocss/issues/922), [#927](https://github.com/barocss/barocss/issues/927) | Authored Boolean/extrusion graph, parameter/feature lifecycle and shared-result extrusion branches | Integrated specialized graph. General feature types, reorder and selective rebuild remain open |
+| [#931](https://github.com/barocss/barocss/issues/931) | Construction volume and geometric centroid | Integrated. Not density-based mass/inertia or general Solid properties |
+| [#934](https://github.com/barocss/barocss/issues/934) | Independent rational profile/path fixed-orientation sweep Surface | Integrated. Transport frames, guides, caps and Solid stay open |
+| [#943](https://github.com/barocss/barocss/issues/943), [#946](https://github.com/barocss/barocss/issues/946), [#947](https://github.com/barocss/barocss/issues/947), [#949](https://github.com/barocss/barocss/issues/949) | Curve/Surface through-point interpolation, parameter selection and supplied positive-weight interpolation | Integrated. Least squares, unknown weights and global error proof stay open |
+| [#952](https://github.com/barocss/barocss/issues/952) | Compatible two-to-fifteen-section loft | Integrated. Common U basis and weight bits required; unlike-basis/guide/Solid work remains |
+| [#958](https://github.com/barocss/barocss/issues/958) | Original-basis affine Curve/Surface copy | Integrated. Does not transform or certify topology/Face orientation |
+| [#964](https://github.com/barocss/barocss/issues/964#issuecomment-6077823462) | Atomic native linear geometry pattern, count includes seed | Integrated `0cb33f5adb4332dc9e16794acbc24eab5e4048e8`; six states/21 refusals, count1..5 |
+| [#967](https://github.com/barocss/barocss/issues/967#issuecomment-6079009674) | Atomic authored-axis circular geometry pattern | Integrated `61efe7d74d0890cc6b3eed189a79a3014bca9f18`; seven states/25 refusals, count1..5 |
+| [#971](https://github.com/barocss/barocss/issues/971#issuecomment-6079414207) | Analytic Curve D2 and Surface duu/duv/dvv | Integrated `f44e5bb8967207acf8c029b54acaeccf6bee519e`; 23 families/86 queries/41 refusals |
+| [#984](https://github.com/barocss/barocss/issues/984#issuecomment-6079673002) | Local Curve curvature/radius and Surface mean/Gaussian/principal curvature | Integrated `4c777c38d0c21e01c326a6f57891e4da24f529ac`; ten families/41 queries/18 refusals. Analysis displays/global quality/G2 remain separate |
+| [#986](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) | Transverse Curve crossings against holed planar Face material | Integrated `fb9f919365787ec0ed0fa4b06eea5d890440686e`; 13 families/14 events/23 refusals. Guarded local hull query, not global enclosure/sewing/Solid |
+| [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) | Uniform-density construction mass and centroidal inertia | Integrated `574cd2496b2444533f54378ca04029f04094d74d`; six analytic families/26 refusals. Material/Solid/consumer certification remains separate |
+| [#1012](https://github.com/barocss/barocss/issues/1012#issuecomment-6080944356) | Principal inertia and representative world axes of actual construction tensor | Native complete `718727f14f7d82d6b3af21b6f9d2ca98a4335986`; eight families/21 refusals. Integration and target use need separate receipts |
 
-현재 직접 native Model은 Curve/Surface를 담는다. 완전한 상용 Part/Body/Feature/Assembly/Drawing 문서와 같지 않다. 작업별 허용 degree, pole 수, 좌표, 예산은 해당 함수 계약을 따른다. native 코어의 큰 한계를 좁은 작업이나 렌더러에 자동 적용하지 않는다.
+The direct native Model contains Curve/Surface geometry. It is not the full commercial Part/Body/Feature/Assembly/Drawing document. Keep geometry IDs, source context, topology references, instance poses and derived display indices distinct.
 
-## 전체 요구사항의 책임과 완료 기준
+## Requirement groups and completion conditions
 
-전체 목록의 129개 요구사항 ID는 유지한다. 아래 표는 그룹별 완료 조건을 정한다. UI 작업은 해당 모듈과 연결하되 CAD 담당이 다른 모듈의 코드를 대신 수정하지 않는다.
+Preserve all 129 requirement IDs in the full inventory. The table below sets group outcomes. Link host work to its owner; CAD does not write another module's implementation.
 
-| 그룹·상위 이슈 | 최종 산출물 | 완료 판정의 핵심 |
+| Group and parent | Required result | Completion condition |
 |---|---|---|
-| CAN [#528](https://github.com/barocss/barocss/issues/528) | native 모델·단위·identity·오차·operation 명세 | source, document, topology, preview, exchange의 의미가 구분되고 현재 API와 일치 |
-| COMP [#542](https://github.com/barocss/barocss/issues/542) | own source → ranged AST → typed IR → native operation | 타입·단위·참조·순환·미지원 구문 진단. 의미를 보존한 lowering과 편집 후 재구성 |
-| UI [#529](https://github.com/barocss/barocss/issues/529) | 선택·뷰·workplane·query 도구 | 실제 native 대상 identity와 실제 화면의 연결. 대상별 확인 |
-| DOC [#530](https://github.com/barocss/barocss/issues/530) | 저장·열기·수정 이력·복구 | authored 입력과 파생 cache 구분. 실패 시 이전 상태 유지. stale 참조의 명시적 처리 |
-| SK [#531](https://github.com/barocss/barocss/issues/531) | 선·호·원·profile·workplane | 원래 curve/parameter와 폐곡선 의미 유지. 교차·퇴화·구멍·방향의 유효성 진단 |
-| CON [#532](https://github.com/barocss/barocss/issues/532) | driving 치수와 기하 constraint solver | 자유도, 부족·중복·모순 제약 진단. 수렴·잔차·편집 결과와 실패의 atomic 보존 |
-| PAR [#533](https://github.com/barocss/barocss/issues/533) | 일반 editable feature graph | 타입 의존성·추가·삭제·억제·재정렬·선택 재생성·revision·재구성 |
-| PART [#534](https://github.com/barocss/barocss/issues/534) | extrude/revolve/sweep/loft/hole/pattern/mirror/multi-body | 실제 native 결과와 authored feature intent. cap·trim·Body·재생성·failure 계약 |
-| BREP [#535](https://github.com/barocss/barocss/issues/535) | 교차·trim·sewing·manifold Body·Solid Boolean | 원래 parameter·pcurve·topology·orientation·incidence·오차·접촉 분류 |
-| DETAIL [#536](https://github.com/barocss/barocss/issues/536) | fillet/chamfer/shell/draft/offset | 실제 support surface와 trim 변경. singularity·작은 feature·실패 재구성 |
-| SURF [#537](https://github.com/barocss/barocss/issues/537) | NURBS authoring·fit·미분·곡률·연속성 분석 | 원래 rational basis와 domain. 로컬 수학, 경계 연결, 전역 품질의 별도 증거 |
-| ASM [#538](https://github.com/barocss/barocss/issues/538) | part/instance/frame/mate graph | 공유·복사 geometry 의미, pin/revision, 자유도·모순, 계층 transform과 저장 |
-| XCHG [#539](https://github.com/barocss/barocss/issues/539) | STEP/IGES/STL/DXF/SVG 등의 선언한 import/export | geometry/topology/history의 보존·손실·근사·단위·entity identity 보고 |
-| ENG [#540](https://github.com/barocss/barocss/issues/540) | 치수·면적·체적·질량·관성·단면·도면 | native 기준 측정, 밀도 단위, 원본 revision, 공차와 근사의 명시 |
-| QA [#541](https://github.com/barocss/barocss/issues/541) | 실제 정확도·안정성·성능·규모 기준 | 요구된 fixture와 실측 결과. 실패·메모리·시간·회귀 범위를 수치로 기록 |
+| CAN [#528](https://github.com/barocss/barocss/issues/528) | Native model, units, identity, accuracy and operation specification | Source/document/topology/preview/exchange meanings agree with current APIs |
+| COMP [#542](https://github.com/barocss/barocss/issues/542) | Own source → ranged AST → typed IR → native operation | Type/unit/reference/cycle/unsupported diagnostics and faithful lowering/rebuild |
+| UI [#529](https://github.com/barocss/barocss/issues/529) | Selection, view, workplane and query tools | Actual native identity linked to actual target display |
+| DOC [#530](https://github.com/barocss/barocss/issues/530) | Save/open/edit history/recovery | Authored inputs distinct from derived cache; atomic failure and explicit stale references |
+| SK [#531](https://github.com/barocss/barocss/issues/531) | Lines/arcs/circles/profiles/workplanes | Original curves/parameters, closure, holes, direction and degeneracy diagnostics |
+| CON [#532](https://github.com/barocss/barocss/issues/532) | Driving dimensions and geometric constraint solver | Degrees of freedom, redundant/contradictory constraints, convergence/residual and atomic edits |
+| PAR [#533](https://github.com/barocss/barocss/issues/533) | General editable feature graph | Typed dependencies, lifecycle, suppression, reorder, selective rebuild, revision and reconstruction |
+| PART [#534](https://github.com/barocss/barocss/issues/534) | Extrude/revolve/sweep/loft/hole/pattern/mirror/multi-body | Native results plus authored intent; caps/trims/Body/rebuild/failure contracts |
+| BREP [#535](https://github.com/barocss/barocss/issues/535) | Intersections/trims/sewing/manifold Body/Solid Boolean | Original domains/pcurves/topology/orientation/incidence/tolerance/contact classification |
+| DETAIL [#536](https://github.com/barocss/barocss/issues/536) | Fillet/chamfer/shell/draft/offset | Actual support/trim changes and small-feature/self-intersection/failure handling |
+| SURF [#537](https://github.com/barocss/barocss/issues/537) | NURBS authoring/fitting/derivatives/curvature/continuity | Original rational basis/domain; separate local math, boundary continuity and global quality proof |
+| ASM [#538](https://github.com/barocss/barocss/issues/538) | Part/instance/frame/mate graph | Shared/copied geometry, pinned revisions, freedom/contradiction, transforms and save |
+| XCHG [#539](https://github.com/barocss/barocss/issues/539) | Declared STEP/IGES/STL/DXF/SVG import/export | Retained/lost/approximate geometry/topology/history, units and entity identity |
+| ENG [#540](https://github.com/barocss/barocss/issues/540) | Measures/mass/inertia/sections/drawings | Native measures, explicit density units, original revisions/tolerances/approximation |
+| QA [#541](https://github.com/barocss/barocss/issues/541) | Accuracy/reliability/performance/scale criteria | Defined fixtures and measured error/failure/time/memory/regression scope |
 
-## 단계 1 — native 수학과 분석 기반
+## Stage 1 — Native mathematics and analysis
 
-목표는 실제 Curve/Surface를 직접 질의하고 오류를 구분하는 것이다. 현재 D0/D1, 보간, refine/split/reversal, 제한된 sweep/loft와 geometry 복사가 기반이다.
+The target is direct native queries with honest failure states. D0/D1, interpolation, refine/split/reversal, limited sweep/loft and geometry copy form the current base.
 
-현재 #971의 native 구현과 첫 빌드·소스 파일 검증이 완료되었다. D2는 기존 D1의 point와 1차 미분을 그대로 유지한다. 원래 knot 단위의 2차 미분을 계산한다. 정확한 interior knot의 degree-multiplicity가 2보다 작으면 보수적으로 거부한다. 다른 위치의 낮은 연속성은 해당 query 자체를 막지 않는다.
+Integrated #971 keeps actual D1 point/first-derivative bits and computes original-knot D2. Exact interior knots with degree minus multiplicity below2 refuse conservatively. Lower continuity elsewhere does not alone block a valid local query. Integrated #984 adds real D2-based local curvature with explicit native U/V signs, metric admission and discriminant policy. Actual line/circle/parabola/plane/saddle/cylinder/sphere/domain/reversal controls passed; whole-shape regularity, patch G2 and analysis displays are separate.
 
-[#984 native 로컬 곡률](https://github.com/barocss/barocss/issues/984)의 첫 native 빌드·실제 파일 검증이 완료되었다. Curve의 curvature/radius와 Surface의 Gaussian/mean/principal curvature를 실제 D1/D2에서 계산한다. zero tangent와 퇴화 metric은 실패로 구분한다. native U/V normal과 부호 규칙을 명시한다. 실제 원·포물선·평면·안장면·원기둥·구, parameter 변경과 U 반전의 부호를 확인했다. 전체 regularity·G2·형상 품질과 분석 화면은 아직 별도 작업이다.
+Further work includes closest point/projection, Curve length and trim-area integrals, and G0/G1/G2 boundary checks. Freeze domain/iteration/residual/convergence/error meaning for each. Point samples or preview deviation are not a global geometric error bound.
 
-후속 후보는 closest point/projection, Curve 길이와 trim 영역 적분, G0/G1/G2 경계 검사다. 각각 반복 예산·domain·잔차·수렴 실패·오차의 의미를 정한다. 점 몇 개의 일치나 preview 오차를 전역 geometry 오차로 보고하지 않는다.
+Complete a slice with actual native/source files, cold reconstruction and independent original-unit controls. Define singularity and unrepresentable arithmetic failures.
 
-완료 조건은 현재 소스에서 실제 native 데이터를 저장하고 다시 읽어 같은 결과를 얻는 것이다. 독립 분석식과 원래 parameter 단위가 일치해야 한다. singularity와 표현 불가 수치가 정해진 진단으로 거부되어야 한다.
+## Stage 2 — Authored intent and general regeneration
 
-## 단계 2 — authored intent와 일반 재생성
+Preserve how geometry was created as editable native data. Reuse specialized graphs but define a common authored envelope and typed references.
 
-목표는 geometry를 만든 방법을 편집 가능한 상태로 저장하는 것이다. 기존 특화 graph를 재사용하되 공통 envelope와 typed 참조를 분명히 한다.
+Required work includes mixed feature types, geometry dependencies, suppression, reorder, selective rebuild, revision and atomic transactions. Separate originals from derived geometry/cache. A baked linear/circular geometry pattern does not finish a feature-tree pattern.
 
-필요한 작업은 여러 feature 종류의 조합, geometry 의존성, suppression, reorder, selective rebuild, 편집 revision과 atomic transaction이다. 원본과 파생 geometry/cache를 구분한다. 직선·원형 geometry pattern을 generic feature-tree pattern 완료로 취급하지 않는다.
+Current source0 declares direct geometry, source1 its supported open extrusion, and source2 typed parameter/arithmetic references. New Sketch/Body/Feature/Assembly syntax requires ranged AST, typed IR, actual lowering and save/rebuild together. A grammar name alone is not support.
 
-현재 source0은 직접 geometry, source1은 선언한 open extrusion, source2는 typed parameter/arithmetic 참조를 제공한다. Sketch/Body/Feature/Assembly 구문을 추가할 때 ranged AST, typed IR, 실제 lowering과 저장·재구성을 함께 구현한다. 문법 이름만 추가하고 기능을 지원했다고 기록하지 않는다.
+During early development, evolve current schema/API/examples/docs/consumers together. Do not add a legacy reader or alias by default. Source version, saved schema, native Model version and document revision remain distinct.
 
-개발 중에는 현재 스키마·API·예제·문서·소비자를 함께 갱신한다. 별도 legacy reader나 alias를 기본값으로 만들지 않는다. source version, 저장 파일 schema, native Model version, document revision을 구분한다.
+Complete a slice when parameter/input/operation changes regenerate the declared dependent results and cold save/open reproduces them. Failure/conflict preserves previous accepted data. Invalid deleted/reordered references must not silently attach to another Face.
 
-완료 조건은 parameter·입력 geometry·feature operation 변경이 의존하는 실제 결과만 다시 만들고 저장 후 재구성되는 것이다. 실패와 충돌은 이전 승인 결과를 보존해야 한다. 재정렬·삭제로 무효가 된 참조를 조용히 다른 face에 연결하지 않는다.
+## Stage 3 — Native B-Rep and identity
 
-## 단계 3 — native B-Rep와 정체성
+Add explicit Vertex/Edge/Loop/Face/Shell/Body relations beyond direct geometry. Existing linear Face Boolean and capped extrusion are foundations.
 
-목표는 Curve/Surface 외에 Vertex/Edge/Loop/Face/Shell/Body의 관계를 명시적으로 보유하는 것이다. 기존 선형 Face Boolean과 cap/wall extrusion은 시작점이다.
+Define geometry references, original Edge intervals, UV pcurves, loop orientation, seam use, Body ownership, tolerance and provenance. Logical IDs, current geometry IDs, revision-qualified topology and renderer IDs are different.
 
-필요한 계약은 geometry 참조, edge의 원래 parameter interval, face support의 UV pcurve, loop 방향, seam 사용, body 소속, tolerance와 provenance다. 논리 ID, 현재 geometry ID, revision-qualified topology 참조, 렌더링 ID를 구분한다.
+Sewing needs explicit pairing/gaps/orientation/free boundaries/non-manifold diagnostics. Coordinate overwrite or forced welding is not general sewing. Local paired incidence, closed Shell, manifold Solid and inside/outside classification need their own checks. Revalidate stale topology references.
 
-sewing은 경계를 허용 오차 안에서 연결하는 작업이다. 허용 오차·pairing·gap·orientation·자유 경계·non-manifold 진단을 명시한다. 좌표를 같은 값으로 덮는 처리나 강제 welding을 일반 sewing으로 보고하지 않는다.
+[Candidate #1013](https://github.com/barocss/barocss/issues/1013) proposes exact common-boundary adjacency of owned NURBS patch Faces. It is planned, not implemented; inspect actual providers and freeze a supported source/parameter/identity profile before code.
 
-완료 조건은 실제 face/edge incidence와 geometry 관계를 보존한 저장·재구성이다. paired local incidence, closed Shell, manifold Solid와 내부/외부 분류는 각각 확인한다. 오래된 topology 참조는 유효성을 재검사한다.
+## Stage 4 — Intersections and trims
 
-## 단계 4 — 교차와 trim
+Generate actual intersections in original domains and use them to construct trimmed boundaries. Reuse existing Curve/Plane and specific Plane/Cylinder/linear-region profiles.
 
-목표는 실제 곡선·곡면의 교차를 원래 domain과 연결하고 잘린 경계를 생성하는 것이다. 현재 Curve/Plane과 특정 Plane/Cylinder·선형 영역의 subset을 활용한다.
+Integrated [#986](https://github.com/barocss/barocss/issues/986) composes wide degree1..3 Curve–Plane roots with owned holed planar Face material. Every contribution bracket is restricted on its local Bezier; positive controls are projected into original dimensionless UV and checked against every loop halfspace. Three observations are not a whole-bracket proof. Uncertain local hulls refuse. Face Model16 and Curve/Plane Model2 sources stay separate. The accepted result is guarded local query/provenance, not Face trimming/sewing or an original global binary64 enclosure.
 
-현재 [#986](https://github.com/barocss/barocss/issues/986)은 CAD 담당이 기존 후보를 선택한 뒤 구현했으며 첫 native 빌드·파일 검증을 통과했다. 기존 wide degree1..3 Curve–Plane roots와 실제 holed Face 분류기를 합성한다. 모든 root contribution의 원래 bracket을 local Bezier로 제한하고, positive-weight control hull을 원래 dimensionless UV chart와 모든 loop 반공간에 비교한다. 추정점과 양 끝점 세 개를 전체 구간 증명으로 사용하지 않는다. 판정 여유가 부족하면 atomic 거부한다. 원래 Face Model16과 Curve/Plane Model2는 별도 파일로 보존한다. 이 작업은 교점·provenance query이며 Face trim이나 sewing 완료가 아니다.
+Freeze Curve-Curve, Curve-Surface and Surface-Surface profiles separately. Distinguish isolated points, curves, transverse crossings, tangency, overlap and uncertainty. Bound iterations/subdivision/root isolation and actual work.
 
-Curve-Curve, Curve-Surface, Surface-Surface의 각 프로필을 별도 이슈로 다룬다. 고립 교점·교차선·접선 접촉·겹침·불확실 구간을 구분한다. 반복·subdivision·root 격리·geometry 관찰의 예산을 입력 계약에 넣는다.
+Trim retains the support Surface and original UV boundaries. A display polyline is not a native trim. Classify open boundaries, seams, holes, separate material components and small slivers. Preserve original-domain query/provenance and defined contact/degeneracy failures.
 
-trim 결과는 support Surface와 UV 경계를 보유한다. 화면의 polyline만으로 native trim을 대신하지 않는다. open boundary, seam, 구멍, 다중 성분과 작은 sliver를 판정한다.
+## Stage 5 — Solid and part features
 
-완료 조건은 실제 입력에서 교차·trim 결과와 provenance를 생성하고 원본 domain으로 재질의할 수 있는 것이다. 접촉·퇴화·불확실 데이터는 정의한 결과 또는 거부로 처리한다. 모든 결과를 일반 Boolean 성공으로 바꾸지 않는다.
+General Solid union/difference/intersection depends on Stage3 topology and Stage4 intersection/trim/classification.
 
-## 단계 5 — Solid와 part feature
+A representative scenario is plate → through hole → dimension edit → regenerate → save/open. Preserve the hole's authored intent and real boundary/wall/cap geometry. A displayed cylinder is not a cut. Add blind/multiple holes, additive/subtractive extrusion, revolve, transported-frame sweep, unlike-basis loft, feature-tree patterns/mirrors and multi-body results through real scoped Issues.
 
-목표는 닫힌 물체의 합집합·차집합·교집합과 실제 part feature를 구현하는 것이다. 일반 Solid Boolean은 단계 3의 topology와 단계 4의 교차·trim·분류에 의존한다.
+Complete the declared slice with geometry/topology/volume/inside-outside and edited intent that agree. Reproduce contacts/self-intersection/cap failure/small-feature failure. Require actual Body queries and file reconstruction.
 
-대표 시나리오는 plate → through hole → 치수 변경 → 재생성 → 저장·열기다. 구멍은 authored feature로 유지하고 native 경계·wall·cap과 재생성 의미를 기록한다. 내부 구현이 Boolean이더라도 단순 원기둥 표시를 실제 절삭으로 취급하지 않는다.
+## Stage 6 — Detail operations and freeform quality
 
-blind hole, multiple hole, additive/subtractive extrusion, revolve, 이동 프레임 sweep, 서로 다른 basis의 loft, feature-tree pattern/mirror와 multi-body를 순서대로 다룬다. 기존 특화 profile을 일반 feature 완료로 확장 해석하지 않는다.
+Fillet/chamfer must change real support/trim geometry. Shell/thicken/offset/draft need direction/thickness/curvature/self-intersection contracts. A shader or rounded preview does not implement the CAD operation.
 
-완료 조건은 실제 geometry/topology·체적·안팎 분류와 edited feature intent가 일치하는 것이다. 접촉·자기 교차·cap 불가·작은 feature와 형상 생성 실패를 재현한다. 실제 Body에 대한 downstream query와 파일 재구성이 필요하다.
+Freeform work includes unlike section bases, guides/transport frames, periodic Curves, least-squares fitting, tangent/curvature constraints, boundary fill and continuity analysis. Report shape changes and approximation when a basis changes.
 
-## 단계 6 — 상세 형상과 자유곡면 품질
+[Candidate #1014](https://github.com/barocss/barocss/issues/1014) is under CAD source inspection for unlike-knot section alignment and actual rational ruled-Surface construction, reusing #686/#630. It does not remove #952's weight-bit guard. Freeze exact equal-degree/domain/basis/weight/capacity/work/source rules before implementation.
 
-fillet/chamfer는 경계의 실제 support·trim을 변경해야 한다. shell/thicken/offset/draft는 방향·두께·곡률·자기 교차 조건을 가져야 한다. 재질·shader·rounded preview로 해당 CAD 작업을 대신하지 않는다.
+Local residual, global approximation error, G1/G2 patch continuity and whole-Solid validity remain distinct completion claims.
 
-자유곡면 작업에는 다른 basis의 section 정합, guide와 이동 프레임, periodic curve, 최소제곱 fitting, tangent/curvature 조건, boundary fill과 연속성 분석이 필요하다. 기존 basis를 변경한 경우 원래 데이터와 결과 오차를 보고한다.
+## Stage 7 — Assemblies, interchange and engineering
 
-완료 조건은 선언한 오차·연속성·입력 family에서 실제 형상을 만든 것이다. local sample residual, 전역 근사 오차, G1/G2 patch 연결, 전체 Solid validity는 서로 다른 판정이다.
+Assemblies distinguish part definitions and instance poses. External references use declared revisions/pins. Mate solvers report freedom/convergence/contradiction and atomic failure. Preserve frame hierarchy and file units. [Candidate #1015](https://github.com/barocss/barocss/issues/1015) proposes revision-checked embedded part replacement with complete instance repairs; no implementation is inferred.
 
-## 단계 7 — 조립·교환·엔지니어링
+STEP/IGES retain declared geometry/topology profiles. STL/GLB mesh output reports approximation and lost geometry/history. Check units/entity identity/unsupported items and actual round trip.
 
-Assembly는 part 정의와 instance pose를 구분한다. 외부 part 참조는 revision/pin을 가진다. mate solver는 자유도·수렴·모순과 failure transaction을 보고한다. 계층 frame과 coordinate 단위는 파일에서도 유지되어야 한다.
+Integrated #993 extends actual #931 construction volume/centroid with uniform declared kg/m3 density, kg mass and kg*m2 inertia. It retains canonical trim, real D1/D0, signed holes and full parallel-axis aggregation. Empty mass0 has no centroid/tensor. This is a construction estimate, not certified material/Solid. Native #1012 analyzes that real tensor with bounded Jacobi/trace/residual/unit/right-handed checks. Repeated values give nonunique eigenspaces; representative axes are not persistent names. Integration/physics/display receipts remain separate.
 
-STEP/IGES import/export는 선언한 geometry/topology 프로필을 다룬다. STL/GLB 같은 메쉬 결과는 근사와 geometry/history 손실을 보고한다. 단위와 native/entity identity를 재구성한다. 미지원 항목은 진단한다.
+Sections/drawings retain source revision, projection, dimensions/tolerances and stale state. Complete a profile with actual source/file reconstruction, declared retained/lost information and separately verified targets.
 
-현재 [#993](https://github.com/barocss/barocss/issues/993)은 새로 만든 ENG-03 child이며 첫 native 빌드·파일 검증을 통과했다. 실제 상자·밀도 변경·회전·편심 구멍·분리 성분·empty의 6 해석 가족과 26 거부를 확인했다. 기존 #931의 실제 체적·기하 중심 결과를 한 번 호출해 보존한다. 명시적 균일 밀도는 kg/m³, 질량은 kg, 중심은 mm, 도심 관성은 kg·m²다. 원래 canonical trim의 directed outer/hole 경계에서 중심 기준 물리 mm 모멘트를 계산한다. 실제 support D1과 canonical Surface D0를 사용한다. 별도 성분의 tensor는 full parallel-axis 항으로 합산한다. Empty는 질량 0, 중심과 도심 관성 null이다. 이 결과는 declared construction estimate이며 Solid나 실제 재료 인증이 아니다.
+## Stage 8 — Accuracy and product scale
 
-질량과 관성은 밀도 및 단위에 의존한다. 구성 체적과 기하 중심을 질량 특성으로 이름만 바꾸지 않는다. 단면과 도면은 실제 source revision, projection, 치수·공차·stale 상태를 가진다.
+Quality work runs in each stage. Code lines and closed Issue counts do not measure commercial-engine quality.
 
-후속 [#1012](https://github.com/barocss/barocss/issues/1012)은 실제 #993의 도심 관성 텐서를 검증한 뒤 주관성값과 world XYZ 축을 계산한다. 제한된 symmetric Jacobi 회전의 실제 횟수, 고유계·재구성·단위·직교·오른손 방향 잔차를 보고한다. 반복되거나 가까운 관성값은 비유일한 축 공간으로 표시한다. 대표 축을 persistent geometry 이름이나 유일한 주축으로 취급하지 않는다. Empty는 주관성·축 null이고 반복 작업은 0이다.
+Numeric fixtures include model size/units, weight ratios, short spans, large offsets, tangency, near-coincident boundaries and singularity. Topology fixtures include orientation/incidence/seams/manifold/self-intersection and reference invalidation.
 
-완료 조건은 선언한 파일을 다시 읽은 결과와 보존/손실 보고가 일치하는 것이다. 조립과 도면의 원본 참조를 확인한다. 실제 대상 사용과 별도 exchange 검증을 구분한다.
+Freeze actual model/graph size before measuring time/memory/work. Current64-pole/16x16/small-pattern passes are not evidence for large assemblies, many Faces or long editing sessions. Expand limits only in a real separately scoped need, with allocation/source/sampler/reader/renderer/cache semantics checked together. Keep declared validation and release scopes separate.
 
-## 단계 8 — 정확도와 제품 규모
+## Package development and checkpoint proof
 
-품질 작업은 각 단계에서 수행한다. 완료된 코드 줄 수나 닫힌 이슈 수를 상용 엔진 품질의 지표로 사용하지 않는다.
+[Owner correction #1010](https://github.com/barocss/barocss/issues/1010#issuecomment-6080993818) transfers only CAD package.json to sole Integration at immutable718727f1. The requested development main/types/complete exports target src; complete publishConfig maps target dist JS/declarations, access public. No new source-selection condition or required per-package aliases. Build config, README, sources and examples remain CAD-owned.
 
-수치 정확도는 단위, model 크기, weight 비율, 짧은 span, 큰 offset, 접선 접촉, 거의 겹치는 경계와 singularity를 포함한다. topology 품질은 orientation, incidence, seam, manifold, 자기 교차와 참조 무효화를 포함한다.
+Actual TypeScript execution still needs the existing capable bundler/runner; ordinary Node does not gain .js-to-.ts resolution. Source execution does not validate emitted declarations. Keep one explicit compiled JS/types checkpoint through the publishConfig map and preserve existing native receipts. This is manifest configuration, not package publication.
 
-성능은 실제 model과 feature graph의 크기를 고정하고 시간·메모리·작업 예산을 측정한다. 현재 64-pole/16x16 Surface/작은 pattern 한계의 성공은 큰 assembly·대량 face·장시간 편집의 성능 증거가 아니다.
+## Next Issue selection and creation
 
-제품 규모 확대는 현재 한계에서의 실제 요구를 확인한 별도 이슈로 수행한다. 제한을 제거하기 전에 allocation·source·sampler·reader·renderer·feature cache의 의미를 함께 확인한다. 검증 규모와 릴리스 기준의 변경은 선언한 범위를 따른다.
+1. Record current native completion at an immutable SHA with actual commands. Check Integration and consumers separately.
+2. Read requirement IDs and open Issues. Do not duplicate completed or concurrently owned work.
+3. Choose a real dependency gap. Use existing public APIs when composition suffices.
+4. If no ready Issue exists, create a minimal contract: API, units, limits, failure, ownership, source/file meaning, dependencies and observable completion.
+5. Implement in owned package/example paths. The current final gate is one affected build and one actual new source/file flow. Preserve first failure and retry only after a concrete repair.
+6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
+7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-## 다음 이슈 선택과 생성
-
-1. 현재 native 결과를 실제 고정 SHA와 실행 결과로 기록한다. Integration과 소비자 상태는 별도로 확인한다.
-2. 로드맵 ID와 열린 이슈를 확인한다. 이미 완료되었거나 다른 담당이 구현 중인 기능을 중복 생성하지 않는다.
-3. 다음 주요 목표를 막는 실제 공백을 찾는다. 현재 함수의 조합으로 해결되면 그 조합을 사용한다.
-4. 준비된 이슈가 없으면 최소 기능 계약을 가진 이슈를 만든다. API, 단위, 한계, failure, 소유권, source/파일 의미, 의존성, 완료 시나리오를 적는다.
-5. 해당 native package와 example에서 구현한다. 현재 최종 gate는 하나의 affected CAD build와 하나의 실제 새 소스·파일 흐름이다. 첫 실패를 보존하고 구체적인 수정 후 필요한 재실행만 한다.
-6. 이슈에 native receipt를 남기고 Integration에 정확한 parent→child 변경을 전달한다. Planner에는 생성·완료 이슈를 짧게 알린다.
-7. 이 로드맵과 함수 문서의 실제 상태를 갱신한다. 다음 이슈로 계속 진행한다.
-
-현재 다음 순서는 **로컬 통합된 #971 D2 → 로컬 통합된 #984 곡률 → 로컬 통합된 #986 planar Face 재료 교차 → 준비된 geometry/topology 또는 authored feature 의존성 공백**이다. 곡률 이후의 순서는 실제 결과와 의존성에 따라 선택한다. 현재 #993 균일 밀도 construction 질량·관성의 native 검증을 완료했고 #1012 주관성·주축을 구현 중이며, #986의 실제 대상 소비는 별도로 확인한다. 여기의 후보 목록은 없는 backend나 consumer가 준비되었다는 의미가 아니다.
+Current sequence: completed D2/curvature/planar material query/mass → native-complete #1012 principal analysis → inspect/freeze #1014 unlike-knot construction. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
