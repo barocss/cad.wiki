@@ -145,7 +145,7 @@ Syntax/diff/semantic manifest comparison and read-only review passed. First fixe
 
 ## Other existing discovery parents
 
-These eight Issues already exist. Their first-scene addenda below prepare actual bounded work instead of duplicating generic family cards. Detailed child contracts are split when a concrete output boundary is ready. Only #828 and #829 below now have actual bounded Node numerical evidence; the remaining first-scene plans are unmeasured.
+These eight Issues already exist. Their first-scene addenda below prepare actual bounded work instead of duplicating generic family cards. Detailed child contracts are split when a concrete output boundary is ready. Only #828–#830 below now have actual bounded Node numerical evidence; the remaining first-scene plans are unmeasured.
 
 ### FRACTURE-00 — Developer pre-fragmented block release preview
 
@@ -209,6 +209,12 @@ Existing [#830 planning addendum](https://github.com/barocss/barocss/issues/830#
 **Comparison / gate:** First inspect and execute existing contact/query plus host-controlled movement. Compare rest, flat walk, accepted step and rejected slope; record grounded state, gap, displacement and maximum penetration (proposed ≤0.005 m). Check invalid input retention and actual labelled proxy/native-floor display. Add a controller only if existing composition fails.
 
 **Boundary:** No ragdoll, retargeting, arbitrary capsule sweep, stair guarantee or dynamic pushing.
+
+**Actual #830 raw experiment:** [freeze](https://github.com/barocss/barocss/issues/830#issuecomment-6083722973), [native result](https://github.com/barocss/barocss/issues/830#issuecomment-6083990501). Exactbc38df4c→e2965acb, clean source48cd4f65, newPhysics examples only. Original Physics build and actual ordinary source22src/0dist pass, no package/controller/API edit. r.15/half.35capsule is1m tall, dt1/120/240, mass1/public approximateinertia. Rest/flat pass (flatprogress2m,tilt0), stepcrosses1.98058m buttilts89.95deg(first5deg139), slope15advances1.92931m despite10deglimit(first.02advance3;tiltfirst15). Allfinite/unitq/overlaplowerbound gates pass; raw character composition NO-GO is intended controller gap, not priorphysicsfailure.
+
+Independent capsule–OBB/plane/quaternion/knowncorner+rotation references; conservative overlap lowerbound clearly separated from exactMTD/preprojectioncontactdepth.13copy/refusal/query/kinematic/disposal controls; selfrayhitsactor0 withno normal/exclusion, overlapsIDs only. CapsuleCCD/inertiaoverride reject. Kinematicstaticonly rejects; with farsentinel one targetcrossesstaticfloor≥.15m lowerbound, so it cannot silently become a controller.20rawfullstate/query/F64SHA samples verify;2exact240runs/case. SerialNodep95≤.133ms, not controller/Viewer cost. Firstreferencefailures and proof fixes retained; no primaryinput/gate retune. Nativeadoption pending, #830OPEN.
+
+**Prepared dependencies:** [query CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062) → [controller CHARACTER-02 #1064](https://github.com/barocss/barocss/issues/1064) → [realViewerhost CHARACTER-03 #1065](https://github.com/barocss/barocss/issues/1065). All PLANNED after independently selected query/controller GO and actual public interface adoption. Exact copiedstaticOBB/sweepTOI+normal limits, uprightground/step/headroom/slope rules and realderivedcapsule+authoredfloor/clock/pose/pixels/resources/playback criteria are proposed, unmeasured. Current Viewer packet/pose reuse is source-only; no new GPU/Viewer package card justified. No capsule rendered/shape-sweep/controller API, no arbitraryterrain/dynamicpush/stair promise.
 
 ### VEHICLE-00 — Developer quarter-car suspension preview
 
