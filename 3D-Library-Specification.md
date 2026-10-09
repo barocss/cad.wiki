@@ -1,5 +1,23 @@
 # Own 3D library specification
 
+## Current native geometry checkpoint — 2026-10-09
+
+This checkpoint supersedes older pending notes for #931/#934/#943/#946/#947/#949/#952. CAD #931 is integrated at `6288af61eed5d2d634ececeeaf3b4523a7755e57` ([actual receipt](https://github.com/barocss/barocss/issues/931#issuecomment-6074144289)): bounded construction volume/geometric centroid, not mass/inertia/general Solid.
+
+| Function | Native parent → child | Integrated SHA | Actual merged flow |
+|---|---|---|---|
+| [#934 receipt](https://github.com/barocss/barocss/issues/934#issuecomment-6074362594) — Fixed-orientation rational translation sweep | `8e58999ee303dd1c1c197197166c9eea9a592396` → `45aa11956c33c10f1352ceb24524fc3b2bbdef93` | `481052f8de0b6d114b17deeb16dd9304a087f795` | affected CAD build; 6 accepted / 22 refused |
+| [#943 receipt](https://github.com/barocss/barocss/issues/943#issuecomment-6074602588) — Original-parameter through-point Curve | `45aa11956c33c10f1352ceb24524fc3b2bbdef93` → `cc9ef58e376fe5b293d165eada4a3078ab4c0b22` | `60c1f235a58df64889045f84b66b123ff387c5cc` | affected CAD build; 6 accepted / 20 refused |
+| [#946 receipt](https://github.com/barocss/barocss/issues/946#issuecomment-6074749044) — Original-parameter point-grid Surface | `cc9ef58e376fe5b293d165eada4a3078ab4c0b22` → `16ed3142ab299e75376cbcf697f0d5b9f37dda62` | `54b7d9ef96b17feb2de3d378d02ce0bf7a93d730` | affected CAD build; 6 accepted / 24 refused |
+| [#947 receipt](https://github.com/barocss/barocss/issues/947#issuecomment-6074945469) — Uniform/chord-length/centripetal authoring | `16ed3142ab299e75376cbcf697f0d5b9f37dda62` → `f1167b1d214e99913b80a6b8d7ec757b363c644b` | `f25f0a5dd101194b70f0a25745fa99ea9d024ac9` | affected CAD build; 7 accepted / 26 refused |
+| [#949 receipt](https://github.com/barocss/barocss/issues/949#issuecomment-6075235210) — Supplied positive-weight rational Curve | `f1167b1d214e99913b80a6b8d7ec757b363c644b` → `b6be94b2f036a1303babae9c4166dbb08643c833` | `d703c995e2781bcc7c72b3a63b65d97aa94b95cc` | affected CAD build; 7 accepted / 22 refused |
+| [#952 receipt](https://github.com/barocss/barocss/issues/952#issuecomment-6075515176) — Compatible two-to-fifteen-section Loft | `b6be94b2f036a1303babae9c4166dbb08643c833` → `c8261bf2159435305adbb22ac48a4df6a0745601` | `122cf34ae5c8c54f910608fe20bc6eb3f6416967` | affected CAD build; 6 accepted / 28 refused |
+
+[Function manual](CAD-Manual-Curves-and-Surfaces#current-native-interpolation-and-loft-functions--2026-10-09) records usage, original parameters/mm, copied ownership and budgets/limits. [Consumer ledger](CAD-Consumer-Adoption-Ledger#current-interpolation-sweep-and-loft-adoption--2026-10-09) separates native availability from Loader/GPU adoption. Loader #937/#945/#950/#951/#953/#954 have separate current target receipts; they do not prove own GPU constructor-result support. New [#956](https://github.com/barocss/barocss/issues/956) supplies the missing #934Sweep/Three consumer candidate; Loader chooses its own order and freezes acceptance from authentic native files before code.
+
+PART-04/PART-05/SURF-03/SURF-04 remain partial product coverage. General B-Rep/intersections/trims/Boolean/detail operations, topology references, feature/constraint/document graphs, assemblies, exchange and measured accuracy/performance remain open under #503 and all129requirements. Own engines/public local packages remain the direction. No broader validation, product publication or schedule change follows.
+
+
 Revision **3 — 2026-10-09**, Planner maintenance under [#660](https://github.com/barocss/barocss/issues/660). Manifest declarations were inspected at exact local integration `34052e10a904e6446634582ebc32597b6eaf6cd8`. Actual runtime claims below link exact merged-head receipts; this documentation update did not run new builds or tests. [Complete revision2](3D-Library-Specification-Revision2-History) preserves the previous fixed snapshot and every receipt note.
 
 ## Product target and roles

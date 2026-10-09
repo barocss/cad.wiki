@@ -1,5 +1,21 @@
 # CAD native and consumer adoption ledger
 
+## Current interpolation, sweep and loft adoption — 2026-10-09
+
+All six providers below have native and merged CAD receipts and exact local ancestry. Availability is not actual own GPU support; #908 actual GL and #874 denial remain unchanged.
+
+| Native operation | Integrated provider | Actual Loader stage | Own GPU stage |
+|---|---|---|---|
+| #934 fixed-orientation sweep | [#934 receipt](https://github.com/barocss/barocss/issues/934#issuecomment-6074362594); `481052f8de0b6d114b17deeb16dd9304a087f795` | [#956](https://github.com/barocss/barocss/issues/956) planned; six genuine three-object native files; preview admission must be observed | No operation-specific receipt |
+| #943 through-point Curve | [#943 receipt](https://github.com/barocss/barocss/issues/943#issuecomment-6074602588); `60c1f235a58df64889045f84b66b123ff387c5cc` | Actual native #934 composition; generic renderer support is not dedicated #943 consumption | No operation-specific receipt |
+| #946 point-grid Surface | [#946 receipt](https://github.com/barocss/barocss/issues/946#issuecomment-6074749044); `54b7d9ef96b17feb2de3d378d02ce0bf7a93d730` | [#951 receipt](https://github.com/barocss/barocss/issues/951#issuecomment-6075728092); `3c72d11d9e48773865d3612aa85598bbd7a2adb5`; five Three meshes/sixth coincident preview refused | No operation-specific receipt |
+| #947 parameter choice | [#947 receipt](https://github.com/barocss/barocss/issues/947#issuecomment-6074945469); `f25f0a5dd101194b70f0a25745fa99ea9d024ac9` | [#950 receipt](https://github.com/barocss/barocss/issues/950#issuecomment-6075695185); `ff50125fc0882e41af9c7ac16191df3478a002d4`; four original files/Three Lines | No operation-specific receipt |
+| #949 fixed-weight Curve | [#949 receipt](https://github.com/barocss/barocss/issues/949#issuecomment-6075235210); `d703c995e2781bcc7c72b3a63b65d97aa94b95cc` | [#953 receipt](https://github.com/barocss/barocss/issues/953#issuecomment-6076869479); `e940ca3992bd97601ff282cc1628c383f7a2872e`; six Babylon Lines/one valid collapsed preview refused | No operation-specific receipt |
+| #952 compatible loft | [#952 receipt](https://github.com/barocss/barocss/issues/952#issuecomment-6075515176); `122cf34ae5c8c54f910608fe20bc6eb3f6416967` | [#954 receipt](https://github.com/barocss/barocss/issues/954#issuecomment-6076909981); `08209c8539ce907cc775ad08dbe46c747d80b003`; five Babylon meshes/one coincident preview refused | No operation-specific receipt |
+
+Qualified native properties [#937](https://github.com/barocss/barocss/issues/937#issuecomment-6075541929) are separately integrated at `2b9bbd56fa8aae6491b92a6d1e8c278d6f5d5062`: nineteen outputs/nine refusals and direct CAD #931 equality, no browser annotation or mass claim. Pixi fan-out [#945](https://github.com/barocss/barocss/issues/945#issuecomment-6075565403) is separately integrated at `0fc373aef6eecee4e96811331c629b54f6275185` with17leaves/3empties and actual Pixi3D2.5/PixiJS7.2.4 WebGL2 proof. Native construction, target sampling and caller resources remain separate. Broad quality/packed npm/publication remain deferred.
+
+
 Planner coordination under [#660](https://github.com/barocss/barocss/issues/660), observed **2026-10-08**. This ledger separates native implementation, local Integration, generic version support and actual operation-result consumption. Module Issues/manuals own newer exact results. Planner ran no build/browser/reader to prepare this page.
 
 ## Actual adoption and outstanding children

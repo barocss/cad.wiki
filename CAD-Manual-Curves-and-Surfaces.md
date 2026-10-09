@@ -1,5 +1,60 @@
 # Surface regions and wide Curve refinement — local integration
 
+## Current native interpolation and loft functions — 2026-10-09
+
+**Prototype-integrated, not fully validated or published.** These exact receipts supersede older pending notes. Planner inspected current source signatures, receipt commands, saved summaries and local commit ancestry; no product flow was rerun for this documentation.
+
+| Function | Native parent → child | Integrated SHA | Actual merged flow |
+|---|---|---|---|
+| [#934 receipt](https://github.com/barocss/barocss/issues/934#issuecomment-6074362594) — Fixed-orientation rational translation sweep | `8e58999ee303dd1c1c197197166c9eea9a592396` → `45aa11956c33c10f1352ceb24524fc3b2bbdef93` | `481052f8de0b6d114b17deeb16dd9304a087f795` | affected CAD build; 6 accepted / 22 refused |
+| [#943 receipt](https://github.com/barocss/barocss/issues/943#issuecomment-6074602588) — Original-parameter through-point Curve | `45aa11956c33c10f1352ceb24524fc3b2bbdef93` → `cc9ef58e376fe5b293d165eada4a3078ab4c0b22` | `60c1f235a58df64889045f84b66b123ff387c5cc` | affected CAD build; 6 accepted / 20 refused |
+| [#946 receipt](https://github.com/barocss/barocss/issues/946#issuecomment-6074749044) — Original-parameter point-grid Surface | `cc9ef58e376fe5b293d165eada4a3078ab4c0b22` → `16ed3142ab299e75376cbcf697f0d5b9f37dda62` | `54b7d9ef96b17feb2de3d378d02ce0bf7a93d730` | affected CAD build; 6 accepted / 24 refused |
+| [#947 receipt](https://github.com/barocss/barocss/issues/947#issuecomment-6074945469) — Uniform/chord-length/centripetal authoring | `16ed3142ab299e75376cbcf697f0d5b9f37dda62` → `f1167b1d214e99913b80a6b8d7ec757b363c644b` | `f25f0a5dd101194b70f0a25745fa99ea9d024ac9` | affected CAD build; 7 accepted / 26 refused |
+| [#949 receipt](https://github.com/barocss/barocss/issues/949#issuecomment-6075235210) — Supplied positive-weight rational Curve | `f1167b1d214e99913b80a6b8d7ec757b363c644b` → `b6be94b2f036a1303babae9c4166dbb08643c833` | `d703c995e2781bcc7c72b3a63b65d97aa94b95cc` | affected CAD build; 7 accepted / 22 refused |
+| [#952 receipt](https://github.com/barocss/barocss/issues/952#issuecomment-6075515176) — Compatible two-to-fifteen-section Loft | `b6be94b2f036a1303babae9c4166dbb08643c833` → `c8261bf2159435305adbb22ac48a4df6a0745601` | `122cf34ae5c8c54f910608fe20bc6eb3f6416967` | affected CAD build; 6 accepted / 28 refused |
+
+All inputs use authored XYZ/mm and original native parameters. Inputs/results are copied, complete owned validators reconstruct the result, and Source0 geometry remains authoritative. Display sampling, Float32 buffers, frame/unit conversion and renderer resources are separate. Helper construction Curves are not B-Rep boundary edges.
+
+### Through-point Curve — #943
+
+Use `buildInterpolatingCurve(points, options)` and `validateInterpolatingCurve(result)`. Points are `{parameter, pointMM:[x,y,z]}`; options are `{curveId, degree, maximumBasisEvaluations, maximumEliminationSteps}`. Admit 2–16 points, degree1–3, explicit strictly increasing original parameters and bounded XYZ. Own native basis/scaled pivot solve produces clamped averaging knots and all-one weights. Result owns points/options/Curve/source/Model/report. Maximum256basis/120elimination stages. Local supplied-point residuals do not certify global error or regularity.
+
+### Point-grid Surface — #946
+
+Use `buildInterpolatingSurface(parametersU, parametersV, points, options)` and `validateInterpolatingSurface(result)`. Options: `{surfaceId, degreeU, degreeV, maximumBasisEvaluations, maximumEliminationSteps, maximumSurfaceEvaluations}`. Each explicit axis has2–16parameters, degrees1–3, and a matching rectangular XYZ grid. The actual #943 constructor is reused along U/V, with all-one weights. Maximum16×16 uses8192basis/3840elimination/256native Surface evaluations. Original grid, child proofs, source and Surface report remain owned. No automatic parameter choice, rational/least-squares/periodic fitting or global regularity certificate.
+
+### Curve parameter choice — #947
+
+Use `buildParameterizedInterpolatingCurve(points, options)` and `validateParameterizedInterpolatingCurve(result)`. XYZ point options: `{curveId, degree, method, domain, maximumMetricEvaluations, maximumBasisEvaluations, maximumEliminationSteps}`. Methods: `uniform`, `chord-length`, `centripetal`; explicit requested original domain. Result owns points/options/report and nested actual #943 `interpolation`. Maximum15adjacent metrics/256basis/120elimination. Lost cumulative contributions/collapsed mapped parameters/child conditioning failures refuse. These are point chords, not Curve arc length; three same-point methods actually gave different native probes.
+
+### Fixed positive rational weights — #949
+
+Use `buildWeightedInterpolatingCurve(points, weights, options)` and `validateWeightedInterpolatingCurve(result)`. Parameter/point records and options match #943. Supplied2–16positive weights1e-6–1e6 are required; missing weights refuse instead of polynomial fallback. Shared own solver retains fixed weight bits and native source/Curve/report. Authentic #943 and #947 complete result/source rebuilt exactly under the shared implementation in the new flow; old producer campaigns were not rerun. Unknown-weight fitting, optimization and global regularity remain open.
+
+### Compatible section loft — #952
+
+Use `buildMultiSectionLoftSurface(sections, parametersV, options)` and `validateMultiSectionLoftSurface(result)`. Options: `{surfaceId, degreeV, maximumBasisEvaluations, maximumEliminationSteps, maximumObservations}`. Admit2–15original Curves with EXACT common U degree/polecount/knotbits/positive-weightbits, Udegree1–3/poles2–16, distinct source/final IDs and explicit Vparameters/degree1–3. Actual #943 interpolation runs per original U pole row. Rational Uweights repeat across polynomial V; original Nsections+Surface fit unchanged Model16.
+
+Maximum3600basis/1680rowstages/465original-section/Surface point observations; genuine C0 derivative refusals remain explicit. Actual middle-section pole edit and original selected-V isoCurve passed. No automatic section matching, independent section weight bases, guides, transported frames, caps, sewn Shell/Solid or global shape certificate.
+
+### Runnable examples and actual adoption
+
+These are commands recorded in the merged receipts, not fresh manual runs:
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/curve-interpolation-demo.mjs --source <output-directory>
+node examples/cad-nurbs/surface-interpolation-demo.mjs --source <output-directory>
+node examples/cad-nurbs/curve-parameterization-demo.mjs --source <output-directory>
+node examples/cad-nurbs/weighted-curve-interpolation-demo.mjs --source <output-directory> --polynomial-directory <saved-943-output-directory>
+node examples/cad-nurbs/multi-section-loft-demo.mjs --source <output-directory>
+```
+
+Run the affected example; this is not a whole-family campaign. Loader #950 actually consumes #947 in Three; #951 consumes five noncollapsed #946 Surfaces and refuses its sixth native-valid coincident preview; #953/#954 have their own Babylon weighted-Curve/Loft receipts. Own GPU adoption of these particular constructor results has no receipt. New [#956](https://github.com/barocss/barocss/issues/956) tracks missing actual #934Sweep/Three consumption, with preview admission frozen from real probes before code.
+
+General fitting/quality/trims/sewing/feature/Solid targets stay open under #503/#537/#541. Broad validation, packed npm and publication remain deferred.
+
+
 [#680 receipt](https://github.com/barocss/barocss/issues/680#issuecomment-6054671197): native359fbf27 fromb90b5aa0, task861b5b20, merge7c0f15caa038f6a516bd857e73acd66444c8617d. Integration reports currentbuild/source-file/compiledflow0/0; originalUV/coefficients and combinedC0/D1 versus extracted endpoint states stay distinct. This is a rectangular native parameter region, not arbitrarytrim/hole/Boolean certification.
 
 [#686 receipt](https://github.com/barocss/barocss/issues/686#issuecomment-6054965264): nativea2bfe9eb on359fbf27, taskba70ee92, merge3d2cecad5e649fd84ecb768e124459e1ae45975b. Currentbuild/file/compiledflow0/0 includes real31->64poles/68knots and retainedlegacy16admission. Originalparameter/localpointD1 evidence is not globalshape/manufacturing certification. Native CPUdata is caller-owned; no rendererresource/dispose. GPU/Loader specificadoption remainsopen. Oldsampler16boundary persists; [candidate696](https://github.com/barocss/barocss/issues/696) is not yetimplementedwide display.
@@ -1044,7 +1099,7 @@ Private receipts: `/Users/user/.barocss-ai/v3/evidence-621-cad`. Real Curve sour
 
 ## Frozen native fixed-orientation sweep — #934
 
-**Frozen/implementation active; no completed native runtime claim.** [CAD934](https://github.com/barocss/barocss/issues/934) is a bounded PART-04/SURF-04 child, clean native parent `8e58999ee303dd1c1c197197166c9eea9a592396`. Proposed nine runtime/type names cover `buildTranslationalSweepSurface`, `validateTranslationalSweepSurface`, Error/DiagnosticCode and Options/Provenance/Observation/Report/Result. CAD owns its new leaf/index/README and one source/file example; no external kernel or parser changes.
+**Prototype-integrated:** [merged receipt](https://github.com/barocss/barocss/issues/934#issuecomment-6074362594), local SHA `481052f8de0b6d114b17deeb16dd9304a087f795`, clean child `45aa11956c33c10f1352ceb24524fc3b2bbdef93`. The frozen contract below is implemented in this bounded scope. [CAD934](https://github.com/barocss/barocss/issues/934) is a bounded PART-04/SURF-04 child, clean native parent `8e58999ee303dd1c1c197197166c9eea9a592396`. Nine runtime/type names cover `buildTranslationalSweepSurface`, `validateTranslationalSweepSurface`, Error/DiagnosticCode and Options/Provenance/Observation/Report/Result. CAD owns its new leaf/index/README and one source/file example; no external kernel or parser changes.
 
 The frozen construction keeps the profile direction fixed in authored XYZ/mm and translates it along the actual native rail:
 
@@ -1052,11 +1107,11 @@ The frozen construction keeps the profile direction fixed in authored XYZ/mm and
 
 U and V retain independent original Curve degrees1–3,2–16 poles, knots/weights and nonunit native parameter domains. Anchor is actual rail evaluation at its domain minimum, not assumed parameter0 or guessed pole. Tensor poles are profile pole plus rail pole minus actual anchor; derived weights are original weight products without fitting, resampling or normalization. Product weights must stay within1e-6–1e6 and generated coordinates within±10,000mm; unsafe/lost shifts refuse atomically. It is a native rational tensor-product Surface, not a Frenet/moving-frame sweep, cap, B-Rep Shell or certified Solid. Degenerate/folded geometry is not certified regular.
 
-The owned result retains both original Curves, actual Surface/source/three-object Model, original contributors and point/weight provenance. Source0grammar/Model16caps stay unchanged. Actual planned point/D1 relation checks use original knot boundaries and represented midpoints, at most31×31 pairs/961caller-budget observations; C0native derivative refusals and missing midpoint gaps remain explicit rather than invented. Local sample residuals will not prove global error/G1/G2/manifold/frame quality.
+The owned result retains both original Curves, actual Surface/source/three-object Model, original contributors and point/weight provenance. Source0grammar/Model16caps stay unchanged. Actual point/D1 relation checks use original knot boundaries and represented midpoints, at most31×31 pairs/961caller-budget observations; C0native derivative refusals and missing midpoint gaps remain explicit rather than invented. Local sample residuals will not prove global error/G1/G2/manifold/frame quality.
 
 ```
 pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/translational-sweep-demo.mjs --source <output-directory>
 ```
 
-Planned six independent Curve/source/file fixtures include bent and rational rails, unequal independent weights/bases/domains, real rail edits, original C0guards,256tensorpoles/961pairs and zero/folded cases. Native/cold/built API evidence is pending; no independent reader, packed/archive/parity/full campaign is requested by this manual. Broad PART-04/general transported-frame/path-feature/caps/solid and commercial quality targets remain open.
+Six accepted independent Curve/source/file fixtures include bent and rational rails, unequal independent weights/bases/domains, real rail edits, original C0guards,256tensorpoles/961pairs and zero/folded cases. Merged Node22 CAD build and the source/native/file flow passed: six accepted results/22 refusals, 1,022 actual point pairs/341 successful derivative comparisons/681 genuine Surface D1 refusals. Maximum16×16 uses961 observation pairs; actual rail edit and selected original V3.5 isoCurve passed. Native/owned/Source0 evidence is linked in its receipt; no independent reader, packed/archive/parity/full campaign is requested by this manual. Broad PART-04/general transported-frame/path-feature/caps/solid and commercial quality targets remain open.
