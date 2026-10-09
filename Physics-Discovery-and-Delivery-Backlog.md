@@ -1,13 +1,13 @@
 # Physics discovery and delivery backlog
 
-Updated 2026-10-09. Canonical order and accepted receipts: [Physics Product Roadmap](Physics-Product-Roadmap). This page records advance specification work requested by the owner. Every numerical threshold below is a proposed product/test target unless an executed receipt is linked. No new solver/API or real display is claimed by this page.
+Updated 2026-10-10. Canonical order and accepted receipts: [Physics Product Roadmap](Physics-Product-Roadmap). This page records advance specification work requested by the owner. Every numerical threshold below is a proposed product/test target unless an executed receipt is linked. No new solver/API or real display is claimed by this page.
 
 ## Work states and ownership
 
 - **Ready discovery preparation:** an existing parent can define references, fixtures and the current-capability test while a display dependency awaits. Freeze exact experiment parameters and norms before code.
 - **Planned delivery:** a future Issue exists, with a consumer and start gate. It is not an implementation claim. A GO selects one measured profile; a no-go cancels or revises conditional cards.
 - **Native complete:** isolated code and executed evidence exist at an exact commit.
-- **Integrated/accepted:** sole Integration records adoption plus affected build/consumer. Numeric acceptance does not certify display or material accuracy.
+- **Integrated:** sole Integration records the exact actual merge. Retained native proof makes that code available under latest #674; current screen/Save/Open/recovery remains **merged; integration validation pending** until executed. Native build/flow and API/model GO still apply. Numeric acceptance does not certify display or material accuracy.
 - **Publication:** separate owner authority; no package/product push, PR or release follows from these plans.
 
 Physics owns SI simulation state and fixed steps; CAD owns original geometry/revisions; GPU owns validated derived drawing; Viewer owns copied frame mapping/composition; the host owns wall time/playback. Keep typed admission, topology, constraints/solver, metrics, lifecycle and host display mapping in separate modules. Planning can continue across an unavailable display; author claims and actual implementation dependencies remain intact.
@@ -517,3 +517,46 @@ This is **bounded native geometric-reference GO** for the selected fixed inputs 
 #830 stays OPEN for exact adoption and remaining controller/display discovery. #1062 stays PLANNED until actual reference adoption and public profile/API/modules/errors/source+compiled lease; #1064 and #1065 remain later. Physics #1022 typed compiled error identity remains a separate public-consumer gate. No actual Viewer/CAD collision authority or publication GO.
 
 Local Integration `bf8114e4be163050e9d44f9eed1ae729fcb09478` lacks baseline1817, Viewer980/049a and Physics1022 as ancestors. Shared render manifest/recordings WIP is preserved. Sole Integration adopts bc38→e296 raw, e296→1817 sweep and1817→0244reuse once, or one aggregate if unadopted; never both. Latest#674 makes exact merged code with retained native proof available while current Integration UI/Save/Open/recovery remains **merged; integration validation pending**. Native GO is not integrated/fully validated/published status. No product push, PR, pack, deployment, publication or release.
+
+
+## CHARACTER-00 distinct world translations — native profile GO
+
+[Freeze6087277600](https://github.com/barocss/barocss/issues/830#issuecomment-6087277600) → [native6087433805](https://github.com/barocss/barocss/issues/830#issuecomment-6087433805). Exact `024442d839eac343076aa336c5525b89d2934bbb` → `800f77f1fe0b00c5b957753caf9212ec00e10e54`; clean source `a8c24355bed171f7784f941ac329fbfb6aba10f8`, branch codex/physics-capsule-distinct-830. Only new examples/physics-capsule-distinct-reference. Earlier reference/reuse/character files, including the original 3.506584 ms failing trial, are immutable. This new result supersedes the prior **unmeasured** status only for the nine named distinct-translation profiles.
+
+### Consumer, inputs and outputs
+
+First intended consumer remains the upright capsule's pre-movement geometric query. No body moves in this experiment. Radius 0.15 m, centreline half-length 0.35 m, world Y; original source/revision/cap64/termination tolerances remain. Step boxes have centre[0.5+i/1000,0.05,0], half[0.25,0.05,0.75], XYZW[0,0,0,1]. Query[-0.5,0.6,0]+[1.5,0,0]. Analytic grazing fraction(0.75+i/1000)/1.5, dimensionless normal[0,1,0], metre point[0.25+i/1000,0.1,0]. Deliberately crowded translations force distinct world geometry; no separate asset-instance or disjoint-terrain claim.
+
+Nine cases: counts1/8/16/32; reverse32; exclude box00 and return box01; Y0.600001 clear; 32 walls with analytic first fraction0.4; and a last initial-overlap box. Independent Hamilton/piecewise reference checks every eligible box and selects global minimum then lex ID within1e-9. Seven hits, one clear, one full overlap refusal pass. Maximum independent fraction3.764e-9/normal3.764e-8; analytic fraction3.272e-8/normal3.272e-7; witness gaps <=8.05e-15 m. Original geometry1e-6 and unit1e-10 gates pass.
+
+### Work, identity and cost proof
+
+Actual hook controls outside timing show sourceCount=groupCount and calls1/8/16/32. Reverse/clear/wall call32; exclusion31; last-overlap32 then complete refusal. Original baseline output bytes, ID/order, error code/name/message/String, copied source/state/diagnostics, disposal and retained refused state pass. The hook is absent during measurements. Original reference controls and all19 reuse refusals pass.
+
+Clean Node22 from /tmp, helper numerical work stopped. One untimed full warmup per eight accepted cases, then three serial100-query trials; all individual samples saved. Full query admission/group loop/scalar/output copies timed. Constructor/oracle/hash/IO outside timing. Every case/trial <=2 ms.
+
+| Case/environment | Three trial p95 values, ms | Median | Min–max |
+|---|---|---:|---|
+|32 graze / Node|1.063584 / 1.130709 / 1.043792|1.063584|1.043792–1.130709|
+|32 graze / Chrome155|1.500000 / 0.700000003 / 0.800000012|0.800000012|0.700000003–1.500000|
+|32 reverse / Chrome155|1.599999994 / 0.799999997 / 0.799999997|0.799999997|0.799999997–1.599999994|
+
+Node maximum1.130709 ms; Chrome maximum1.599999994 ms. Observed positive Chrome clock increment0.099999994 ms. These are quantized CPU query observations, not arbitrary geometry latency, GPU time or FPS. Separate post-query constructor32graze0.116041 ms, maximum all9constructors0.280667 ms, one observation each.32groups retain2560 serialized key bytes, not a heap estimate or constructor budget.
+
+### Actual browser, raw data and first repair
+
+Actual Chrome155 numerical table has nine passing rows, known exclusion box01 and full last-overlap refusal. Browser original input/output bytes and complete ID/error observation equal Node; full repeats exact; console errors/warnings0. Own server/browser close with exit0, user tabs untouched. No rendered Physics world, actual Viewer or playback.
+
+Input17,864bytes SHA256 `914aa11c70bb7e9c6e17d15ae7b31da5a4625070015ea8cc6402f60873ba7274`; output760bytes SHA256 `9e339978c6a513ad1d05c0480ab8137fb57c78bcdf9bd953f74b04761e88f1b2`. Total18,624 explicit little-endian bytes. Decoder imports only original reference/codec, independently checks exact9names/counts/frozen geometry/query, every result/refusal and analytic field, full consumption/SHA/repeat. Saved-path replay passes. Actual browser bytes match these independently checked bytes.
+
+First dirty and first clean/browser runs passed numeric and cost checks. Static review found that controls proved only error code, despite the intended exact error gate. Evidence/first and evidence/pre-error-proof preserve them. A separate proof change adds error name/message/String parity; final clean sourcea8c24355 Node/browser reruns pass. No scene, scalar algorithm, original module, output, tolerance, cap or budget changes; all saved raw data matches. Final static review verifies the repair. One native Issue transcription error in constructor cost was corrected explicitly against the unchanged report; no run changed.
+
+Final evidence/node, evidence/browser and evidence/receipt.json retain replay/report/raw/screenshot. Plain ESM query flow was executed; no changed product package build or public API availability is claimed.
+
+### Next public delivery and exact availability
+
+[#1062 prepared contract boundaries](https://github.com/barocss/barocss/issues/1062#issuecomment-6087444569) remain PLANNED. Select actual public version/profile/API/modules/errors before code: copied own scene/query records, original XYZW bits and IDs, opaque revision/known exclusion, no-hit or stableID/fraction/dimensionless normal/metre point, touch0, complete initial-overlap/cap/numeric refusal, global-minimum tie, stale/disposed/source/output copies. Private hook/group-key diagnostics are not public ABI. Separate admission, geometry, sweep, state and typed errors. Require affected Physics build plus actual ordinary source/compiled public consumer, original export/type maps and #1022 error identity adoption.
+
+Capacity up to32 sources is a proposed public envelope; measured named-profile cost does not prove every arbitrary rotated32 input takes2 ms. Current distinct translations resolve one concrete unknown without automatically selecting a public unique-geometry limit. Controller1064 and actual host1065 require actual adopted public fields/model GO. Exact adopted Viewer980 makes actual cloth981 the product-host priority.
+
+Observed Integrationd547b44a lacks reuse0244/distinct800f/Viewer980/Physics1022. #830 remains OPEN. Adopt additive1817→0244→800f once, or an aggregate only if those deltas are absent, never both. Latest674 makes actual merged code with retained native proof available immediately; screen/Save/Open/recovery is separately **merged; integration validation pending**. No new Issue or Planner message, product push, PR, pack, deploy, publication or release.
