@@ -267,4 +267,27 @@ This is material classification in the original dimensionless UV chart against t
 
 Each first-parent merge delta has exactly four owned paths, and every adopted blob matches its native child. This is Git/source evidence; no new integrated build, screen, Save/Open or recovery pass is claimed. Native dependency code is available. Earlier first failures and native receipts remain preserved.
 
-CAD created, froze and started [#1101](https://github.com/barocss/barocss/issues/1101): regularized integer axis-box3D Boolean with native manifold boundary. It requires two actual Source0-bound integer AxisBoxSolid operands with positive overlap on all three axes. Exact open-cell occupancy, internal-face cancellation, two opposed edge uses, oriented vertex links, native FaceBundle/Source0Model5 panels, material and void components, cavity Shells and signed-volume agreement form the result. Limits are27cells/64gridvertices/144segments and72admitted boundary panels. The first profile includes containment, an empty difference, a cavity, a rectangular through hole and separated difference material. Six-Face Box and abstract Shell validators stay unchanged. This is in implementation; no1101 native pass is claimed. Rotated/floating/curved/disjoint operands and cylindrical holes remain later work.
+CAD created, froze and started [#1101](https://github.com/barocss/barocss/issues/1101): regularized integer axis-box3D Boolean with native manifold boundary. It requires two actual Source0-bound integer AxisBoxSolid operands with positive overlap on all three axes. Exact open-cell occupancy, internal-face cancellation, two opposed edge uses, oriented vertex links, native FaceBundle/Source0Model5 panels, material and void components, cavity Shells and signed-volume agreement form the result. Limits are27cells/64gridvertices/144segments and72admitted boundary panels. The first profile includes containment, an empty difference, a cavity, a rectangular through hole and separated difference material. Six-Face Box and abstract Shell validators stay unchanged. This is now native complete within its restricted profile; see the #1101 receipt below. Rotated/floating/curved/disjoint operands and cylindrical holes remain later work.
+
+## Restricted 3D Solid Boolean: native complete — #1101
+
+[Native receipt](https://github.com/barocss/barocss/issues/1101#issuecomment-6086967511) records clean `346c07fa624c87dafa8e087d30ce5511c3eec2e4`, exact four-path native range from `818f514a66b01dccc2706cacd995b7c532b76ab7`. The FIRST affected build and FIRST actual source/API/file/cold/owned/compiled-export flow passed eight cases,33refusals and zero getter executions. Source151/runtimeJS152/eight new public names. Original full Source0 models and unchanged AxisBoxSolid reports remain retained.
+
+| Actual result | Volume mm3 | Area mm2 | Panels | Shells | Bodies | Euler |
+|---|---:|---:|---:|---:|---:|---:|
+| Union |120|168|42|1|1|2|
+| Intersection |8|24|6|1|1|2|
+| Difference |56|96|24|1|1|2|
+| Cavity |208|240|60|2|1|4|
+| Rectangular through hole |64|128|32|1|1|0|
+| Severed material |64|128|12|2|2|4|
+| Empty difference |0|0|0|0|0|0|
+| Blind pocket |204|240|46|1|1|2|
+
+This is an actual restricted3D operation with native boundaries, not a planar Boolean, mesh-only result or bounding-box approximation. The union volume is120, whereas its AABB volume is216. The cavity keeps signed Shell volumes216 and-8. The through hole's Euler0 and two-Shell cavity's Euler4 are valid; no sphere-only gate is used.
+
+The profile is TWO Source0-bound integer axis-aligned boxes with positive overlap on all three axes. Exact occupied open cells and neighbor cancellation create outward boundary panels. Complete two-opposed-use and oriented vertex-link checks precede native output construction. Every panel retains an actual open FaceBundle and compiled Source0Model5. Material/void/Shell associations, exact safe-integer volume/area, signed Shell volumes, source-qualified lineage and native D0/D1 records are verified. Saved original and panel sources plus owned results rebuild identically in source and actual compiled consumers.
+
+Nonempty results certify the restricted cubical coefficient-model Solid boundary, embedding and regularized material. Empty results have no boundary source or Body and solid:false. This does not certify arbitrary curved/floating/rotated/disjoint operands, cylindrical holes, manufacturing tolerance, global float evaluator error, rendering or authored feature lifecycle. Existing six-Face Box and abstract closed-Shell validators are unchanged. Native completion and later merge/integrated display/save/recovery checks remain separate.
+
+Next functional gap: exact World XYZ material point queries on this owned cell-Solid family, including internal grid planes, cavity/through-hole voids, separated Bodies, boundary source references and empty results. CAD is checking and freezing that child; no next native pass is claimed. General Surface–Surface and arbitrary curved Solid Boolean remain open.
