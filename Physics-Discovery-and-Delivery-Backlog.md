@@ -193,6 +193,13 @@ Exactly64Jacobi MAC projection matches discrete references but k1divergence redu
 **Precreated delivery chain:** [CPU GAS-01 #1039](https://github.com/barocss/barocss/issues/1039) → [GPU GAS-02 #1040](https://github.com/barocss/barocss/issues/1040) → [Viewer GAS-03 #1041](https://github.com/barocss/barocss/issues/1041) → [actualhost GAS-04 #1042](https://github.com/barocss/barocss/issues/1042). All PLANNED after selected parent numerical GO/adoption and required actual public interfaces; currentk1failure does not qualify. Each card names consumer, ownerpaths,units,input/output/refusal/copies,numeric/realpixels/resources/cost, exact pre-code freeze and native→Integration gates. Producer owns solver/clock, GPU owns optical/depth implementation, Viewer owns preservation/facade, Physics example owns controls/full playback. Proposed emitter nearY.1 and p95/playback targets remain unmeasured. No code/available API or newownerassignment inferred.
 
 
+
+**CG successor now executed:** [freeze](https://github.com/barocss/barocss/issues/829#issuecomment-6083364134), [bounded pressure GO](https://github.com/barocss/barocss/issues/829#issuecomment-6083537358). Exact2d92e071→d3c8885c, clean source6b144bce,12new example/report paths only. Prior transport/Jacobi code/result unchanged. The sameperiodic32³negative Laplacian uses CG64cap with compatiblemean-zero/gauge, recursive1e-12 and actualtrue1e-10residual. k1/k4/mixed3D/mixed+constant pass≥90%reduction and independent pressure/velocity/matrix/gauge bounds in2/1/15/15iterations; constantcomponent retained, purezero/constant0iterations originalbits. k1/k4 actualinput hashes match predecessor.
+
+Canonical one-warm/3serialfullsolve trials each≤8.374ms (16.67ms target), not coupled gas/browser/GPU cost.48full losslessF64arrays independently decoded/SHA verified; repeats/copies/11controls pass. Actual roughLCG31 input refuses64cap with WORLD_LIMIT/originalretention. This is a smooth-periodic pressure reference GO, not arbitrary fields or wall/outflow/emitter/coupled gas. Nativeadoption pending; no oldfailure erased or threshold retuned.
+
+#1039reference blocker advances to nativeGO/adoptionpending, with bounded coupled-model/producer definition stillrequired. #1040–#1042 await actualCPU/GPU/Viewer interfaces. Parent #829 remainsOPEN; next parentreference can freeze density/velocity coupling before code, while all realvolume/depth/pixel/resource/playback targets remainunrun.
+
 ### CHARACTER-00 — Developer capsule walk/step preview
 
 Existing [#830 planning addendum](https://github.com/barocss/barocss/issues/830#issuecomment-6080493520).
