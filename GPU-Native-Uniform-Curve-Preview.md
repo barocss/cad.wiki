@@ -1,6 +1,6 @@
 # Native uniform Curve preview — #1036
 
-[#1036](https://github.com/barocss/barocss/issues/1036). PLANNED specification; no available runtime profile.
+[#1036](https://github.com/barocss/barocss/issues/1036). Native complete at a43703ab793b80f04af1590c5cfb9884015bcba1; Integration/consumer adoption and publication are separate. Historical proposed preparation is retained below; the frozen contract and receipt supersede it.
 
 ## PLANNED native Curve display preparation
 
@@ -47,3 +47,12 @@ READY owned implementation claim: `/Users/user/.barocss-ai/v3/wt/gpu-uniform-cur
 ### One acceptance flow and stage limits
 
 Use source-only route with authentic saved native1026 Source0 coefficients/nonunitdomain, existing accepted CAD Source0/math/sampleCurve and matching freshly built isolated CAD/GPU dist roots. Do not invoke the new quintic constructor or invent its Integration adoption. Named reference consumer is owned `uniform-curve-preview-flow.mjs`; Viewer adoption is separate. One flow covers real source/file/complete reconstructed DTO and qualified Curve+Surface WebGL2 shared depth, original coefficients/IDs/signedzero/domain/parameters, copied uploads, pixels/camera/resize, legacy rejection, forged points/profile/source/getters/foreign refs/unsafeF32, late allocation refusal retaining frame, disposal resources0. Live browser console and actual GL errors must be recorded; no whole-gallery or accuracy campaign. Source-only code is READY independently of unrelated Viewer/Physics/Shell work. Native implementation, Integration adoption, dependent Viewer/editor adoption and publication remain separate stages.
+
+
+## Native result and next source-file selection
+
+[Exact native receipt6083442531](https://github.com/barocss/barocss/issues/1036#issuecomment-6083442531): clean60fc24e7 → a43703ab793b80f04af1590c5cfb9884015bcba1; four claimed paths. First own CAD dependency/GPU affected builds0, first ONE source/API/file/browser flow PASS (six actual mixed-depth/upload/pixel/edit/camera/resize captures, thirteen expected refusals, getter calls0); three saved original Source0/DTO disk reconstructions passed first inspection0. Live console[], errors/warnings[]/GL0, all owned resources0 after disposal. Constant native segments admitted; real distinct F64-to-F32 collapse and late third-buffer allocation refusal retain complete frame/pixels/handles. No first gate failure/repair/replay. Own temporary server intentionally SIGINT-stopped after receipt (lifetime exit130), user tabs preserved. Native constructor1026 was not called or assumed adopted.
+
+Own compiled CAD hash11073b22db587d98850ad29f247bc2fbaa1f10d3788cd13a11238e44d51fad98 and GPU0bf18d77b4f22d05e850efd4d32639d2d7fcd42973b39e36260aee18fec1c208; pre1010 manifest baseline preserved. Sole Integration and actual Viewer consumer received immutable handoff once. Six-pole unit-weight quintic fixtures are the observed native scope; no global approximation/max-capacity/context-loss/picking/editor/publication claim.
+
+GPU immediately claims [#1055 exact selected preview](GPU-Selected-Uniform-Curve-Preview), supported by actual committed mixed.barocad compilation and a genuine authored mixed degree5 composition. Current single-Curve profile refuses the full file with PROFILE. Keep DTO0/source restriction unchanged; new DTO1/sampleVersion3 retains full original Model/source while selecting one exact Curve id. No new picking manager/native kernel or rewrite of original file.
