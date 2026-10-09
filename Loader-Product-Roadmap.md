@@ -33,6 +33,9 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#973 circular patterns / Pixi3D](https://github.com/barocss/barocss/issues/973#issuecomment-6079286944) | Clean child `93e7b43e0978f012094e5dc85caa0e80e7157f8c` | CLOSED, local `d3b8530a20f2fd47ee962b10f850e970980c176e`; [Integration receipt](https://github.com/barocss/barocss/issues/973#issuecomment-6079651949) | Seven native Models,25visible selected members,31owned meshes; actual merged-head WebGL2/refusal/disposal passed. Combined3059pixels/frame473189518 |
 | [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371) | Clean child `6c15756919895b3d5c837f773b7decf72d5d21f2`; native tests and three target flows passed | Pending | Public capacity v1 accepts whole native Models up to16; authentic5-member files load directly in all three engines |
 | [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988) | Planned after #982 integrated receipt | Pending | Current input/entry guide, typed consumer and minimal public-export Three host |
+| [#990 expanded asset/document selection](https://github.com/barocss/barocss/issues/990) | Planned; runtime dependency #982 | Pending | Whole five-Curve asset, four selected bodies, qualified binding and all prepared resource ownership |
+| [#991 host replacement/cancellation](https://github.com/barocss/barocss/issues/991) | Planned; runtime dependency #982 | Pending | Actual spacing edit, delayed HTTP abort and out-of-order successful host requests |
+| [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
@@ -114,7 +117,27 @@ Completion means a new consumer can choose an entry, follow its example and iden
 
 Existing source/document/model-set readers already provide bounded transport, cancellation and atomic refusal. Existing target results already have idempotent disposal. This stage starts from a concrete host failure or missing reusable behavior, not from a speculative manager API.
 
-Candidate scenarios to audit after Stage1/2:
+### Prepared #990 — expanded native asset with selected document bodies
+
+[Frozen planned Issue](https://github.com/barocss/barocss/issues/990) uses existing public document/CAD/Three APIs. Runtime readiness requires the exact integrated #982 receipt. #988 is the preferred SDK guide, not a runtime dependency; disjoint example work can proceed after #982 if #988 is still pending. Before implementation pin the actual integrated parent and generated document/owned hashes/body IDs.
+
+One unchanged #964 `five_quarter_x_copies.barocad` source (SHA256 `f40feb68dab3f96e30922c82ab4e872d585154fad33f559bb561bdc223a5b8e2`) contains `quarter_seed` and `quarter_copy_1..4`. Public CAD document construction retains all five objects as one asset and five body references. The complete-source profile prepares the full asset while four explicit selected bodies alone attach to the Three root. Reverse request order must retain authored body order. Native source/name/geometry IDs, document/body/asset revisions, asset-qualified refs and0.001sceneunits/mm stay explicit.
+
+Actual acceptance: saved public-owned document/HTTP reopen; legacy refusal and capacity admission; four exact neutral/target bindings and independently visible selected objects; fifth object detached; invalid selection/profile/binding retains accepted source/frame; all five prepared geometries/materials dispose once, including the detached fifth member; caller Scene/renderer/canvas survive. Current detached resources stay owned until result disposal; immediate disposal and request-start option snapshot are not promises. One focused Node flow and one headed Three0.186.1 WebGL2 flow; no all-target campaign.
+
+### Prepared #991 — whole-source host replacement and cancellation
+
+[Frozen planned Issue](https://github.com/barocss/barocss/issues/991) uses existing `@barocss/cad-interop/three` `BaroCADLoader.loadAbortable` and owned results. Runtime readiness is #982 integration. Prefer #988's accepted public-export example, but it supplies no runtime dependency. Two authentic #964 Curve files preserve the same five IDs: original spacing2mm SHA above and edited spacing3mm `spacing_edit_same_roles.barocad`, SHA256 `e7937871215c3ee5724fef1e8f9b5707d62151389fe22a167d418d0bcb1c2f0d`.
+
+Actual acceptance: show original; delay real edited HTTP chunks and abort after observed progress while original stays accepted; load edited source successfully and verify real native/target spacing change; host mounts the current generation before disposing the old result; deterministically complete concurrent requests out of order and dispose the stale success; refused load retains accepted frame; double cleanup preserves caller resources. Generation choice and Scene mounting are host rules, not Loader transactions. Record actual events, per-member pixels, exact buffers and resource counts. Do not infer interruption of synchronous native evaluation or an unobserved post-allocation abort. Existing #671/#675/#803/#875 remain prior transport receipts.
+
+### Native-complete #992 — repair an observed example metadata defect
+
+[Frozen repair Issue](https://github.com/barocss/barocss/issues/992) is independent of #982/#988. Exact starting integrated parent `2503bbcb50d4fde992be45a9cf85d4838185bcda`; isolated `codex/issue-linear-pattern-kind`. Only `linear-geometry-pattern-babylon-data/manifest.json` and existing `linear-geometry-pattern-babylon-verify.mjs` change. The edited spacing source above has five actual Curves; the manifest incorrectly says Surface. Correct that row and require every row kind to match whole-owned original/report and cold native Model objects before preview allocation. Run the authentic six-file verifier first against the incorrect metadata to capture the failure, then at clean corrected child. Source/owned hashes and target runtime/HTML remain unchanged; no new browser frame is claimed for this unconsumed descriptive field. Separate Integration acceptance remains required.
+
+[Actual native receipt](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987): exact parent above → clean `5a26eda82c582b71ec3dd42fac77193a02b9ab48`, two paths. Updated verifier first rejected the original manifest with nativeCurve/manifestSurface mismatch. Corrected clean-child syntax and authentic six-file verifier passed exit0/empty stderr:24native/selected members,18pair sources,37owned Babylon9.29.0 NullEngine meshes, preserved default/refusal/native buffers and double-disposal/caller survival. Node22 offline dependencies and unchanged CAD/interop build artifacts were prepared separately; no new headed browser or direct-capacity proof is claimed. Handed to #674; local Integration acceptance pending. #988/#990/#991 remain the prepared next consumer queue after #982 integration.
+
+Remaining scenarios to audit:
 
 - Replace a displayed complete source after a real native edit while keeping the old accepted source/frame until the new result is ready.
 - Distinguish repeated geometry IDs across source assets, document bodies and assembly instances through public qualified bindings.
@@ -146,6 +169,8 @@ The release notes must state supported input versions, actual engine versions, u
 ## Issue selection and upkeep
 
 Maintain one current implementation Issue and durable native handoffs waiting for Integration. When owned work finishes:
+
+When dependencies are unavailable, continue advance planning. Keep a bounded prepared queue with explicit readiness conditions, actual input artifacts, ownership and acceptance; search duplicates before each new Issue. Native completion alone does not mark a dependency integrated. Refresh planned cards when producer contracts or merge receipts change; do not create repeated cards for the same waiting scenario. Select a ready independent repair or consumer flow when evidence supports it. #990/#991 are prepared dependent cards; #992 is the current independent repair. #801's hold remains separate.
 
 1. Record exact native SHA, first failures/repairs, actual target/file/API results and limits in its Issue and #674.
 2. Update this roadmap, Loader manual,3Dspecification and affected consumer ledger directly. When Integration receipts arrive, verify merge SHA/path adoption and actual merged scope before changing completion state.
