@@ -61,6 +61,66 @@ Use Node 22 and existing repository dependencies. The linked exact receipts reco
 
 General feature-to-feature geometry edges, arbitrary native support, mixed operations, selective regeneration, reorder rules, persistent topology naming and whole-document integration are open under #551/#533. The specialized graphs above must not be relabelled as that full engine.
 
-[Native Boolean extrusion #888](CAD-Manual-Boolean-Regions#native-capped-extrusion) is now integrated geometry/topology along an arbitrary affine support normal; [#896](https://github.com/barocss/barocss/issues/896) separately prepares filled Shell preview. Neither is editable construction intent. [#903](https://github.com/barocss/barocss/issues/903) now tracks the planned native Boolean/extrusion intent graph. It owns original Plane/Line Face inputs, operation/length parameters and typed dependencies, composes actual #648/#881/#888, rejects failed candidates atomically and saves/cold-rebuilds intent. It does not serialize derived mesh/pcurve/report caches as editing authority. Exact schema/API/work limits and native parent are frozen by CAD before code; CAD chooses order and preserves #896. No root FIFO or implicit canonical-document widening follows.
+[Native Boolean extrusion #888](CAD-Manual-Boolean-Regions#native-capped-extrusion) is now integrated geometry/topology along an arbitrary affine support normal; [#896](https://github.com/barocss/barocss/issues/896) separately prepares filled Shell preview. Neither is editable construction intent. [#903](https://github.com/barocss/barocss/issues/903) now tracks the planned native Boolean/extrusion intent graph. It owns original Plane/Line Face inputs, operation/length parameters and typed dependencies, composes actual #648/#881/#888, rejects failed candidates atomically and saves/cold-rebuilds intent. It does not serialize derived mesh/pcurve/report caches as editing authority. CAD froze the exact schema/API/work limits and immutable native parent in [claim6071624214](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214). The dedicated Boolean/extrusion profile is now **frozen, implementation active**, not yet a clean completed native or integrated API. CAD chooses its order and preserves #896. No root FIFO or implicit canonical-document widening follows.
 
 [Capability map](3D-Capability-Issue-Map) · [CAD backlog](CAD-Feature-Backlog) · [Native Boolean functions](CAD-Manual-Boolean-Regions).
+
+
+## Frozen native Boolean/extrusion graph — #903
+
+**Stage: frozen contract, implementation active.** [Author claim](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214) fixes clean native parent `2b56381a428f32caa92490d1539d94b0b2cb43a9`. The table below specifies future public names; it is not a current completed-import or build claim. CAD owns implementation. No original producer campaign or broader verification was rerun for this manual.
+
+| Responsibility | Frozen public runtime |
+|---|---|
+| Build real native dependencies | `evaluateBooleanExtrusionFeatureGraph(document, options)` |
+| Stage revision-checked edits | `updateBooleanExtrusionFeatureGraph(previousResult, edits)` |
+| Save admitted authored intent | `serializeBooleanExtrusionFeatureGraph(document, options)` |
+| Read authored intent with exact numeric/JSON rules | `parseBooleanExtrusionFeatureGraph(text, options)` |
+| Rebuild and check complete owned result | `validateBooleanExtrusionFeatureGraph(result)` |
+| Errors and bounded context | `BooleanExtrusionFeatureGraphError`, `BooleanExtrusionFeatureGraphDiagnosticCode` |
+
+Twelve frozen public types are `BooleanExtrusionLengthDefinition`, `BooleanExtrusionLengthParameter`, `BooleanExtrusionFaceFeature`, `BooleanExtrusionBooleanFeature`, `BooleanExtrusionExtrusionFeature`, `BooleanExtrusionFeatureGraphV0`, `BooleanExtrusionFeatureGraphOptions`, `BooleanExtrusionFeatureGraphEdits`, `BooleanExtrusionFeatureGraphResolvedParameter`, `BooleanExtrusionFeatureGraphEvaluatedFeature`, `BooleanExtrusionFeatureGraphReport` and `BooleanExtrusionFeatureGraphResult`. The actual completed runtime/type evidence for these nineteen names remains pending.
+
+### Authored data and dependencies
+
+The dedicated format is `barocss-native-boolean-extrusion-feature-graph` v0. Document fields are `{format, version, id, revision, lengthUnit, sourceFrame, parameters, features}`. Units are mm; `sourceFrame` is `authored-xyz-no-axis-conversion`. Revision0–1,000,000,000 excludes negative zero. Logical IDs are admitted ASCII1–48, globally distinct from native entity IDs.
+
+Exactly four authored feature nodes, in arbitrary authored order, retain two original affine Plane/native-Line Face inputs, one coplanar Boolean and one support-normal extrusion. Actual #648 Face, #881 Boolean and #888 extrusion builders remain the native authority. #896 preview is not an input to geometry or editing.
+
+```mermaid
+flowchart LR
+  A[Original Plane and Line Face A] --> B[Native coplanar Boolean]
+  C[Original Plane and Line Face B] --> B
+  B --> D[Native normal extrusion]
+  P[Typed mm length dependencies] --> D
+  D --> E[Owned native result and qualified report]
+```
+
+All four nodes must be consumed. References are typed and complete: distinct Face operands → Boolean → extrusion. Missing, self, cyclic or foreign-kind references refuse before staging geometry. Deterministic evaluation chooses the first authored ready feature. Authored array order is preserved separately from dependency order.
+
+Zero to eight length parameters use literal mm or a reference-plus-mm-offset definition. All literal/offset/resolved values, including unused definitions, are finite within ±10,000mm. Offset arithmetic that loses a nonzero offset refuses. Distance uses the same definitions, with native final range0.0001–10,000mm. Options `{maximumParameterResolutions, maximumFeatureEvaluations}` can lower fixed8/4 budgets; all declared parameters resolve, and a successful full evaluation makes four native feature builder calls. Native internal rebuild/compiler work is separately bounded and excluded from these new graph-call counts. Selective regeneration or performance improvement is not promised.
+
+### Atomic edits and qualified identity
+
+Edit fields are `{expectedRevision, revision, parameterEdits, faceEdits, booleanEdits, distanceEdits}`. They change existing definitions, original Face plane/loop coefficients, one admitted Boolean operation or extrusion distance definition in one copied candidate. Arrays are bounded8/2/1/1, each target appears once per kind and at least one edit is required. Expected revision must match the previous complete owned result; next revision is exactly previous+1.
+
+Logical graph/parameter/feature/output-slot IDs, kinds, order, dependency references and native construction options remain stable. Face edits preserve original Plane, loop and ordered Curve IDs/count. Native IDs may legitimately repeat across operand contexts and are qualified by graph/revision/feature/output slot; they are not rewritten into global geometry aliases. Advancing revision makes prior revision-qualified output references stale even if a generated ordinal string repeats. No persistent arbitrary topology naming or external history registry is inferred.
+
+The owned result has `{document, options, parameters, features, report}`. Feature rows contain actual complete native evaluations. A failure retains accepted intent/results/files. The author plans no node add/remove/suppression/reorder, mixed general operation graph or implicit lifecycle repairs in this card; these remain open parent #551 work.
+
+### Files, copying and refusal limits
+
+Save only admitted authored intent after actual native evaluation. Derived sources, geometry, pcurves, reports, meshes and caches do not become editing authority. Reuse the original exact numeric serializer and internal own-JSON reader, preserving signed zero and duplicate-decoded-key refusal; do not create a second parser or canonical document migration.
+
+Authored-copy bounds are16,384 values/depth12/array64/record16/string128; owned-result bounds1,048,576 values/depth40/array8192/record64/source strings262,144. File limit1MiB. Descriptor-safe copies reject getters, hidden/symbol/sparse/foreign/cyclic/nonfinite data. Diagnostic codes cover INPUT, IDENTITY, PARAMETER, DEPENDENCY, REVISION, BUDGET, NATIVE, REPRESENTABILITY, JSON and OWNED with bounded path and parameter/feature context. Whole-owned validation reconstructs real native evaluations and compares exact numeric data with Object.is.
+
+This format is separate from the canonical direct-geometry document and specialized XY graphs. Existing GPU/Loader/Viewer support is not widened by a frozen authored contract; actual downstream adoption requires its own Issue and receipt.
+
+### Planned executable acceptance
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/boolean-extrusion-feature-graph-demo.mjs --source <output-directory> --boolean-directory <actual-881-saved-directory>
+```
+
+The author will read four actual saved #881 original operand contexts for union/hole/disconnected/empty, preserving bytes/hashes. Deliberately out-of-order authored nodes must rebuild in valid dependency order. Planned edits include referenced height2→3mm, union→intersection material24→4 in native UV, and original incident-Line corner edit giving intersection4→4.75 in UV; these are planned assertions, not executed results. UV area is dimensionless, distinct from world mm². Save/cold parse/rebuild, nineteen compiled names and bounded native/source/getter/reference/revision/JSON/output refusals must have actual evidence before native completion. Separate Integration follows exact clean delta once. No Solid/sewing/manufacturing/global-error or renderer certificate is claimed.

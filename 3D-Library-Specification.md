@@ -150,7 +150,7 @@ Viewer [#880](https://github.com/barocss/barocss/issues/880#issuecomment-6066908
 
 ## Module-selected next capabilities
 
-- [CAD #903](https://github.com/barocss/barocss/issues/903): authored native Boolean/extrusion intent and atomic recomputation; active, exact new native contract pending author freeze.
+- [CAD #903](https://github.com/barocss/barocss/issues/903): authored native Boolean/extrusion intent and atomic recomputation; active, [exact contract frozen](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214), dedicated v0/four features/eight length parameters/nineteen public names. Native implementation/compiled evidence remains pending; [manual](CAD-Manual-Feature-Graphs#frozen-native-booleanextrusion-graph--903).
 - [Loader #905](https://github.com/barocss/barocss/issues/905#issuecomment-6072003148): optional real Three Shell face/true-edge target; native Node/WebGL2 proof complete, merged-head proof pending.
 - [Viewer #906](https://github.com/barocss/barocss/issues/906): one current selected CAD document body's original control-hull camera fit, preserving current revision and display pose; frozen, implementation active. Conservative hull is not a tight native extremum or certificate.
 - [Canvas2D #907](https://github.com/barocss/barocss/issues/907): bounded explicit display-object pointer capture, sixteen IDs, host-owned DOM capture and coordinate mapping, unchanged Scene v13/file ownership; frozen, implementation active.
