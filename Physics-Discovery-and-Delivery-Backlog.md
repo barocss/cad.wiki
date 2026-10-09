@@ -560,3 +560,25 @@ Final evidence/node, evidence/browser and evidence/receipt.json retain replay/re
 Capacity up to32 sources is a proposed public envelope; measured named-profile cost does not prove every arbitrary rotated32 input takes2 ms. Current distinct translations resolve one concrete unknown without automatically selecting a public unique-geometry limit. Controller1064 and actual host1065 require actual adopted public fields/model GO. Exact adopted Viewer980 makes actual cloth981 the product-host priority.
 
 Observed Integrationd547b44a lacks reuse0244/distinct800f/Viewer980/Physics1022. #830 remains OPEN. Adopt additive1817→0244→800f once, or an aggregate only if those deltas are absent, never both. Latest674 makes actual merged code with retained native proof available immediately; screen/Save/Open/recovery is separately **merged; integration validation pending**. No new Issue or Planner message, product push, PR, pack, deploy, publication or release.
+
+
+## CHARACTER-01 contract prepared before code
+
+See [Physics Upright Capsule Query](Physics-Upright-Capsule-Query) for the complete selected contract under existing [#1062](https://github.com/barocss/barocss/issues/1062). This resolves the earlier unfrozen API/fields/module/error planning work; implementation remains PLANNED behind exact reference800f and error1022/37ab adoption. No package source, manifest, old reference or shared Integration file changed during this planning step.
+
+| Boundary | Selected first delivery |
+|---|---|
+| Consumer | Upright capsule pre-movement geometric query; no body movement |
+| Root API | createUprightCapsuleQuery; sweep/getSnapshot/dispose; no new export subpath |
+| Units/profile | Fixed0.15 m radius/0.35 m half-length; world Y; version1/upright-capsule-box-v1; copied0..32static boxes |
+| Input authority | Original own fields/Float64/XYZW/IDs/revision, known exclusion, dense ordinary tuples; no normalization or inferred CAD identity |
+| Output | Null or sourceID, own fraction, dimensionless box-to-capsule normal, metre box/segment witnesses, selected scalar iteration count |
+| Refusal | Canonical PhysicsError, explicit invalid/stale/initial-overlap/cap/numeric/disposed mapping; whole-query failure, no successful prefix |
+| State | Immutable copied scene, fresh returned arrays, independent objects, no hit cache/replacement method; dispose idempotent |
+| Modules | Separate types/profile/admission/geometry/sweep/snapshot plus small facade; package root/error/README and new Physics example only |
+| Native validation |31fixed source/compiled public cases:20hit/8clear/3refusal; exact mapped numeric/identity/error sidecars and raw decoder; real copy/refusal/dispose flow |
+| Cost/browser |28accepted public profiles, one warmup plus3serial100queries/case, p95<=2ms; overhead currently unmeasured; actual numeric table/source+compiled audits/console0/cleanup |
+
+The detailed page distinguishes ordinary getters from reflective proxy traps, opaque revision from global freshness, touch0 from movement policy, selected scalar iteration count from total work, and genuine public guard evidence from internal small-cap/fault controls. Those are explicit contracts, not claims that the proposed wrapper has run.
+
+After exact adoption, implement and run the native source/compiled flow in the isolated Physics lane. If a public gate fails, preserve the first data and fix the demonstrated cause; do not retune profile or copy the independent oracle into the candidate. Controller1064 and actual Viewer1065 depend on adopted public fields and their own model/display GO. Latest674 deferred Integration UI/file/recovery alone is not a code gate. Actual merged Viewer980prioritizes981clothhost. Existing Issues cover this work; no duplicate card or routine Planner message.
