@@ -1,0 +1,41 @@
+# GPU prepared execution queue
+
+This page turns the roadmap into prepared work while runtime dependencies are pending. The order is chosen from actual readiness and ownership, not a fixed FIFO. A planning row is not an available API. Reuse linked cards; create a new card only for a missing bounded deliverable.
+
+## Current queue and exact start gates
+
+| Card | Preparation already available | Missing start gate | Next owned deliverable | One implementing acceptance |
+| --- | --- | --- | --- | --- |
+| [1016 compiled checkpoints](https://github.com/barocss/barocss/issues/1016) | Two named989/1009example migrations scoped; complete publish-map resolver requirement | Actual1010immutable manifest/emitted-build/source+compiled receipt; currentready-for-buildscope is not acceptance | Exact public/transitive compiled entry resolver and two named flow integrations | One freshly compiled989or1009actual flow; bundle inputs use own dist only |
+| [1018 Shell material](https://github.com/barocss/barocss/issues/1018) | Existing-capability matrix and concrete complete-frame/resource draft | Actual caller uniform/material requirement, exact public names/version/error/rollback and maximum-program/lowered-text contract | Settle four-leaf qualified binding, legacy reset and candidate resource policy | Authentic two-leaf source/material edit, unchangednative/shareddepth, lateprogramfailure retention/dispose0 |
+| [1019 Shell display selection](https://github.com/barocss/barocss/issues/1019) | Source audit finds existing copied mesh/options and public matrices/buffers sufficient for host approximate leaf selection | Named host query, clipping/tolerance/ambiguity/resultDTO and actual998mode decision | Caller composition contract; no GPU API delta currently justified | Two-leaf hole/near-far/overlappingIDs/camera/stalegeneration actual host query |
+| [1000 grain display](https://github.com/barocss/barocss/issues/1000) | Discovery827nativealigned-columnGO and proposedphysicalradius profile; existing-capability boundary below | Discovery adopted; publicCPU999implemented/adopted; exact GPU/Viewer DTO/profile | Freeze 256centres/radius/opaqueownership and sphere/real-depth representation | Genuine producerinitial/middle/final frames + nativeSurface; realradius/shareddepth/copiedinputs/stalerefusals/lifecycle |
+| [1004 soft boundary](https://github.com/barocss/barocss/issues/1004) |826staticoriginaltet/boundaryreference; proposeddisplaycounts | Dynamic826GO, publicCPU1003implemented/adopted and exact GPU/Viewer DTO/topology | Freeze canonical boundary, original/F32geometry, normals and atomic derivedframe | Genuine producercompression/recovery frames + nativeSurface; outwardboundary/shareddepth/refusedcandidate retention |
+
+## Granular preparation — existing capability and open choices
+
+Actual ParticleLayerV0 admits1..256scene-unit XYZpoints and current renderer uses gl_PointSize6 with POINTS. It has no physical radius field or sphere-depth surface. It can mark centres, but cannot establish the real0.015m spherical-grain output required by1000. Native CAD/Surface IDs are not grain identity. This source-backed mismatch justifies keeping the existing1000card; no duplicate is needed.
+
+827native numerical GO is only its aligned256centre profile, stableorder/radius0.015m/mass0.005kg/noangularstate; public999remains planned after parent adoption. Friction symmetry/settling and discovery solver CPU timing do not prove renderer quality, angular dynamics or public-world availability. Preserve producer positions and velocities separately; GPU consumes only declared display values. Viewer/host converts SI metres to scene units once, including radius; GPU must not scale again through native CAD options.
+
+Before code settle: sphere mesh instances versus an impostor with correct reconstructed surface depth; exact world radius and clipping/inside-camera rules; per-grain stable identity/order and layer/context/revision/step tags; equal-step identical data versus changed bitwise data; reset/newidentity/full-frame rules; originalNumber and privateF32range/collapse checks; opaque lighting/color; maximum generatedvertices/indices/uniforms/instancebuffers/programs and accepted-plus-staged bytes/handles. Centre-only point depth does not satisfy spherical shared depth. No spin field unless the actual producer admits it. Public API names and final representation remain undecided.
+
+The actual flow must compare independent projected silhouettes and near/far/native overlap, retain originalcentres/radius/nativeF64/source/UV/IDs and reject malformed/getter/stale/lateallocation inputs atomically. Observe real uploads/counts, not invented native packets. Measure only explicit submission if required by the implementing contract; no wholeperformance/solverrepeat campaign.
+
+## Soft-boundary preparation — existing capability and open choices
+
+Actual ClothLayerV0 is simulation-cloth with exactly17×17positions and its canonical289vertex/512triangle/1536index sheet. It rejects a125vertex/192triangle volumetricboundary. Retagging a block as cloth or a nativeSurface violates authority and topology; keep the existing1004card. The826staticreference has125vertices,384positive tets,192outwardboundarytriangles and576displayindices. It is not solved dynamic compression/recovery or a public1003world.
+
+Before code settle: originaltet/nativeproducerauthority versus copiedderivedboundary; exact canonical indexorder/version and producervalidation; stablevertexidentity; boundarynormals/winding; originalNumber/F32triangle collapse/inversion and finite ranges; identity/step/reset/fullframe coexistence with native/material/particle/cloth layers; output error categories, allocation staging, camera/resize/contextloss/disposal. No tetrahedral solver orFEM/stress API belongs to GPU.
+
+Important unresolved normal rule: if display copies all125producervertices,25interiorvertices are unreferenced by the192boundarytriangles. Decide unused normal handling explicitly; an all-vertex nonzero-normal requirement would falsely reject valid interior vertices. Preserve original125positions while computing normals only for referenced boundary vertices, or freeze an explicit derived boundary compaction map that retains producer identity. Do not silently remove/renumber interior IDs. With all125positions and normals plus576U16indices the proposed geometry arrays total4152bytes (1500+1500+1152); this arithmetic is preparation, not measured runtime/memory support. Exact normals/topology must follow the accepted producer.
+
+The future flow uses actual initial/compressed/recovered producer frames, not a static cube or an affine coordinate transform labelled simulation. Independent outward-face checks and display/native shared depth accompany originalsource/copies/refusals/lifecycle; numerical recovery/material quality remain Physics-owned.
+
+## Maintaining this queue
+
+On each meaningful change, update actual receipt links/stages and resolve one bounded open decision. If dependencies remain unavailable, advance specification/composition work and precreate a missing real card. Reuse these five cards when their scopes already cover the work. READY requires actual provider availability, full exact contract and owned clean paths. Immediately implement the next ready owned card; do not wait for Planner assignment. Inform Planner only of newIssue numbers/titles.
+
+Changed documents use scoped diff/link/identity checks. Runtime cards retain affectedbuild plus one actual flow; preserve first failures and immutable handoffs. No broad producer/review/gallery/packed/performance campaigns, product release or transferred1010path edits follow from preparation.
+
+[GPU roadmap](GPU-Product-Roadmap) · [Prepared Shell contracts](GPU-Shell-Prepared-Contracts) · [Physics roadmap](Physics-Product-Roadmap).

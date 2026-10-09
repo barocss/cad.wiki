@@ -198,6 +198,10 @@ Prepared is not READY:941's current RGB/lighting can satisfy static appearance, 
 | Integration | Sole integration checkout and shared root/lock/static/policy writer; serial exact-delta adoption and its own affected build/short flow receipt. |
 | Planner | Receives newly created GPU Issue notices and maintains family coordination; not GPU execution-order approval. |
 
+## Prepared execution queue
+
+[The prepared queue](GPU-Prepared-Execution-Queue) maps1016/1018/1019/1000/1004to current deliverables, exact missing dependencies and one future flow. It also records why6pxpoints cannot represent physical-radius grains and why fixed17×17cloth cannot admit a volumetricboundary; unused interior soft vertices need an explicit normal/identity rule. GPU continues these existing cards while providers are pending. No duplicate card or invented readiness is required.
+
 ## 12. Delivery artifacts and next-Issue rule
 
 1. **Select:** inspect actual local source, canonical spec/capability map and current Issue receipts. Reuse a ready owned Issue. If none covers the next evidenced roadmap gap, search for duplicates and create one bounded owned Issue. Record the scenario, existing-capability result, dependencies and minimum gap. Notify Planner which new Issue was created; do not wait for Planner FIFO approval.
