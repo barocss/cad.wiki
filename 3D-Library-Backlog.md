@@ -1,5 +1,7 @@
 # 3D library backlog and readiness
 
+The 2026-10-09 owner instruction assigns Integration execution roadmap, next-Issue selection, missing-Issue creation and verified completion updates to Execute Integration. See the [current Integration roadmap](3D-Library-Integration-Roadmap). Planner receives only created Issue numbers and titles for this workflow. Module claims and detailed product requirements remain the sources of scoped work.
+
 Current specification revision2 /845 coverage — 2026-10-08, [#699](https://github.com/barocss/barocss/issues/699). [Product contracts](3D-Library-Specification) · [Complete requirement map](3D-Capability-Issue-Map). [Previous backlog](3D-Library-Backlog-History-2026-10-08) is preserved as history, including older assignment order and shared-writer statements.
 
 Current Physics work is tracked in the [ordered Physics product roadmap](Physics-Product-Roadmap). Its PHYS rows supersede the historical Motion candidate row below.
