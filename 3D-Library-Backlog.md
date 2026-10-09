@@ -41,3 +41,7 @@ The 15 CAD epics #528–#542 remain the commercial product inventory. [The requi
 ## Completion rule
 
 Before implementation: requirement -> exact spec -> bounded Issue -> observable acceptance. After implementation: clean native commit/build/actual result -> serial integration receipt -> named consumer adoption where claimed. Historical native evidence is retained, not rerun or promoted to another stage. Deferred broad quality work stays tracked; no new test campaign, release or publication gate follows from this documentation cleanup.
+
+### Loader status — 2026-10-10 KST
+
+#1033 native-complete7120b06e, [actual source+headed Three receipt](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6084166116), merged acceptance pending. Existing #1053 selected next after accepted1031/aa2d; final parent/paths/options/input freeze before code. #801 held. New native CAD1057 is a separately tracked future source-qualified closed-incidence consumer opportunity; no shell/Solid/mesh acceptance is inferred. See [detailed Loader roadmap](Loader-Product-Roadmap).
