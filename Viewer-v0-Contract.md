@@ -362,3 +362,7 @@ GPU1036 nativea43703ab/receipt6083442531 now defines source-preserving UniformCu
 ### #998 frozen before code
 
 loadShellGraph/current graph/options and copied getState.shell are frozen in [Viewer-Native-Shell-Scene](Viewer-Native-Shell-Scene) and receipt6083713740. This is a specification, not implemented/verified/integrated availability. Existing997 native remains9d3eda09.
+
+## Current998 native /1056next ledger
+
+998 author81a1414cb12af4d44e9911672cf9aa1d84568503 from9979d3 is native/actually verified, OPEN for separate Integration: [receipt6084127838](https://github.com/barocss/barocss/issues/998#issuecomment-6084127838). Source/compiled actual loss retirement repair and real console audits are explicit in [Shell ledger](Viewer-Native-Shell-Scene). No1056feature code: exact SINGLECurve DTO0 contract6084240574 is frozen in [uniform page](Viewer-Uniform-Curve-Preview), clean alignmentbasefb2d6158 includes native998+acceptedGPUecad285, not product Integration. GPU1036/1055 are adopted independently; no implicit DTO1/mixed admission. Prepared1063 Shell leaf inspection and existing1061 native display replacement are linked in detailed roadmap, no invented provider/blocking approval/publication.
