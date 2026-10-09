@@ -137,6 +137,10 @@ GPU1072 now has native source-owned2..6Face rendererfc0ed9b/receipt6085106477; i
 
 1075 still awaits actual1059adoption.1001grain/1005soft/1041gas remain prepared with absent actual public producer/backend entry conditions. Readiness changes will select implementation; pending states do not close issues or claim provider adoption. Module owners retain product paths and serial Integration order.
 
+## Ready independent source consumer —1087
+
+GPU1082 native1df07caf/receipt6085425924 supplies authentic portable original Curve4 section and two dimensionless UV sidecars. Existing1056 native uniform API already has degree1..5/count2..129 support; immutable currentViewerf19bb2c7 and adopted GPU1036 suffice for this independent source consumer. Create [1087](https://github.com/barocss/barocss/issues/1087), freeze its [exact example specification](Viewer-Degree4-Section-Inspection) before code, then extend only the existing uniform host with original source choice and five local native/parent UV observations. No new API/renderer/constructor or adaptive retag. GPU1082/new1069 construction and full section certificates remain separate; original world-only display does not render the parent surfaces or UV data. Pending product Integration does not prevent this owned example delta from being authored against its immutable native parent. Latestshareddevelopd7665217 includes other-owner editor advances but no pending Viewer or1059/1072 adoption.
+
 ## Further requirements with explicit readiness gates
 
 - **Keyboard cancellation and accessible controls (UI-08):** prepared #1020 owns active DOM gesture Escape cancellation. Broader shortcuts/accessibility need separate actual gaps; preserve text drafts and accepted poses rather than introduce a global key interceptor.
