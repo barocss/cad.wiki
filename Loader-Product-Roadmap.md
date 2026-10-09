@@ -35,7 +35,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988#issuecomment-6080803899) | Native-complete `157672166746011b187844a5136dd11b2ad3fc59` | Pending | Typed public exports and actual Three five-Curve HTTP/refusal/disposal host passed |
 | [#1007 Babylon public SDK host](https://github.com/barocss/barocss/issues/1007#issuecomment-6081061800) | Native-complete `cf7c6bc68412e759aa2a902221628c410b324065` | Pending | Actual typed public Surface host/five member isolation/refusal/sharedmaterial cleanup passed |
 | [#1008 Pixi3D public SDK host](https://github.com/barocss/barocss/issues/1008#issuecomment-6081634546) | Native-complete `a1088c7c3aaf62283c09e7f4782a6f6dfaf4a70d` | Pending | Actual public typed/tenmember Pixi HTTP/refusal/32ownedresources/caller proof passed after host camera repair |
-| [#1017 source/compiled SDK compatibility](https://github.com/barocss/barocss/issues/1017) | Accepted #1010 dependency ready; planned after current #990 | Pending | Ordinary source host instructions plus explicit transitive published-map JS/types checkpoint |
+| [#1017 source/compiled SDK compatibility](https://github.com/barocss/barocss/issues/1017) | Accepted #1010 dependency ready; selected after current #991 | Pending | Ordinary source host instructions plus explicit transitive published-map JS/types checkpoint |
 | [#990 expanded asset/document selection](https://github.com/barocss/barocss/issues/990#issuecomment-6082504140) | Native-complete 2aebe90578e9608cedd12656ca09ea52a99c9541 | Pending | Source imports preserve five native objects; four selected bodies visible; detached fifth pair released once |
 | [#991 host replacement/cancellation](https://github.com/barocss/barocss/issues/991) | Selected; exact source host freeze recorded | Pending | Actual spacing edit, delayed HTTP abort and out-of-order successful host requests |
 | [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
@@ -274,3 +274,44 @@ Shared example-only flow module imports declared public native/three entries and
 Two helpers have disjoint ownership: server/shared flow/Node checkpoint/bootstrap versus HTML/browser JS. Primary owns README, Wiki, exact commit and final browser/gates. Source CPU verifier uses ordinary esbuild write:false with no alias/condition/plugin and records real CAD/interop src inputs and zero own dist; subprocess executes emitted ESM with workspace cwd. Verify starts its own saved server on an available explicit port and stops it afterward. Node22/offline frozen-lock install is dependency preparation only. No package prebuild is needed.
 
 Commands: `node packages/barocss-cad-interop/examples/host-replacement-verify.mjs`; `node --check` six new mjs; `node packages/barocss-cad-interop/examples/host-replacement-server.mjs --port 5195`; headed browser opens /packages/barocss-cad-interop/examples/host-replacement-three.html. Six UI actions: load A, abort gated B, replace with B, complete overlapping requests out of order, refuse invalid/HTTP503, double cleanup. Fixed camera must show all five members individually in each accepted source and actual A/B frame changes. Record actual source-only resource URLs, server sequence, abort bytes/name/code, generation/adoption order, owned/caller counts and GL/console. First failures remain evidence; no all-target, compiled-types, tarball, hidden post-allocation abort or global CAD claim. #801 held. Sole Integration later verifies exact delta before closure.
+
+### Prepared #1033 — displayed part geometry replacement
+
+[New bounded Issue #1033](https://github.com/barocss/barocss/issues/1033). Stage 3/4 of the [Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), owned by Execute Loader under #658/#660. Advance preparation while upstream adoption is pending. Current owned #991 host replacement stays active; ready #1017 SDK entry reconciliation precedes this card. No code or target proof exists yet.
+
+Duplicate check: existing #872/#875 provide complete Three assembly display/HTTP transport, #879/#883 are other renderer consumers. CAD #1015 implements authored part geometry replacement. Viewer #997 provides selected-instance admission and placement inspection, a separate facade. No existing Loader leaf proves replacement of a complete displayed native part with changed coefficients and complete qualified repairs. This card reuses the existing APIs and creates no manager, parser or new renderer adapter API.
+
+## Actual inputs and dependency
+
+Require #1015 CLOSED with an exact accepted local merge and actual native build/file/API receipt; native availability alone is insufficient. Native author is `1362632877a736642ee6782f82f23b464dba0098 -> b4561ba5d9547da03a456b30a3c28566f48dc578`, [receipt](https://github.com/barocss/barocss/issues/1015#issuecomment-6082389518). Source-default #1010 and existing assembly APIs are already integrated. Before implementation recheck those APIs and freeze actual accepted parent, exact final paths/commands and source graph.
+
+Actual producer files already saved under `/Users/user/.barocss-ai/v3/evidence-assembly-part-replacement-cad/demo-output/`:
+
+| Artifact | UTF-8 bytes | SHA256 |
+|---|---:|---|
+| original.cad-assembly.json | 4520 | f8c9aa0085e9c4b2bf7fbbde9447153121081f8a8e16c7cd44f04fbe49e4274e |
+| geometry_edit.complete.cad-assembly.json | 4520 | aecaf162e182fc40904802f0549fc86c6a253a716ee3a6c79fca3d5ff25ff362 |
+| geometry_edit.authored-request.json | 22799 | df5bb42b8c76c8c6d5d226958355a3adabdb1a3f9c77e47dd2c4545ef295371c |
+| geometry_edit.owned-replacement.json | 47983 | 75afd3e85ff669e6c90cb6ff20f3575249d2fb6d1f1ee210af1968ddb3fa5d63 |
+
+Reproduce these through the accepted producer demo/public APIs before committing exact example copies; never simplify or rewrite authoritative native state to make display succeed. The actual five instances are shared_a/shared_b/unchanged_surface/unchanged_other_asset/unrelated_instance. Four target-document references must advance, including references to an unchanged asset; foreign part with the same local Curve ID stays independent. Original local x1 becomes2 and child world x11 becomes12; preserve unchanged part source/poses/hierarchy/matrices. #713 coefficient-preserving rebind still refuses STALE. Fresh qualified references make the explicit transaction valid.
+
+## Proposed owned scope
+
+Only interop README and new `examples/assembly-part-replacement-three-*` verifier/checkpoint/browser/config/data files. Final exact list must freeze before code. Use public CAD `replaceCadAssemblyPart`/`validateCadAssemblyPartReplacement`, public interop assembly parser and existing `createBaroCadAssemblyThreeDisplay` from declared ./three-assembly. No CAD/GPU/Viewer/shared root/lock/policy or package runtime/API change. An observed runtime defect requires a separately frozen repair scope before any edit.
+
+The native transaction and host display replacement are separate steps. Validate the full candidate assembly/repaired references and prepare a detached display before replacing the caller accepted display. On success mount candidate, release prior resources before render, retain original assembly/source/Model for caller inspection. On native/ref/display failure retain old display and source. Apply world matrix and 0.001 sceneunits/mm exactly once; native sample coordinates/IDs/domain remain unposed. Existing adapter displays all five authentic instances; no selected-instance facade or 32-instance GPU claim.
+
+## Start and completion conditions
+
+Start only after upstream accepted receipt, duplicate/ownership recheck, exact parent and artifact/path/API/capacity/command freeze in Issue/Wiki. Use ordinary source-default imports through standard existing TS tooling with no aliases/required prebuild. Separately record any explicit compiled check; no source execution masquerading as dist/type proof.
+
+Complete one focused Node public source/file/reconstruction flow and one actual headed Three0.186.1 HTTP/WebGL2 flow:
+
+1. Public complete owned-operation validation and cold-reopened old/new assembly agree with all pinned files. All five qualified bindings remain injective despite repeated local Curve IDs.
+2. Full original display and changed display are independently visible; two edited Curves change true local/placed buffers and pixels, unrelated Surface/Curve buffers and world matrices remain identical. Verify native point receipts through current CAD query, not display coordinates.
+3. Record full resource ownership including unselected objects prepared by per-instance document projection. Track actual per-instance disposal listeners with a bounded scoped observer only if needed; no global Three prototype patch or invented result fields. Old resources released once, new resources retained until final double cleanup, caller Scene/camera/renderer/marker/canvas retained.
+4. Missing repair, stale assembly/document/reference, foreign same-ID repair, invalid candidate native source and forged owned result refuse without modifying accepted native state/frame/resources. Preserve original source and actual old-reference refusal.
+5. Record first failures/repairs, exact clean parent->child, actual source graph, original IDs/revisions/units, changed and unchanged pixels, GL/console/resource scope in Issue/#674. Sole Integration adopts exact delta and records focused merged acceptance before closure.
+
+No automatic source watcher, reference retarget, mates/Solid/certified topology, other-engine parity, 32-instance display, package tarball/registry or publication claim. #801 remains held. Planner receives only the new Issue/material results; no assignment or approval gate.
