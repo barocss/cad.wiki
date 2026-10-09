@@ -1,0 +1,293 @@
+# CAD Editor Product Roadmap
+
+Draft for owner review and Wiki publication — 2026-10-09.
+
+## Product and authorization
+
+Build a reusable `@barocss/cad-editor` module and a real shadcn application at `apps/cad-editor`. The owner authorized this new package and a new Execute CAD Editor lane. Root publishes the reviewed Wiki first, then creates bounded Issues and starts the Work. This draft does not create a Work or claim implementation.
+
+The full target is a commercial CAD authoring application using our own CAD, GPU and Viewer engines: parametric parts, native sketches and constraints, NURBS/freeform construction, topology, assemblies, exchange, drawings and measured reliability. The first prototype is a bounded native Surface editing workflow. Its completion does not complete the full target.
+
+Package paths are `packages/barocss-cad-editor/**`. Application paths are `apps/cad-editor/**`. These two paths belong to the new CAD Editor lane. There is no `examples/cad-editor` startup. Existing `examples/cad-preview`, its live hosts/artifacts and paused #629 remain preserved under their existing owners. A new package is not an implicit transfer of old GPU editor ownership.
+
+The separate rendering editor application is `apps/render-editor`. Its lane owns render authoring. Both applications use reusable editor modules and shared native engines. A CAD editor changes authored geometry/feature/assembly data. A rendering editor changes render intent, materials, lights, cameras and declared scene composition. Their input adapters may consume the same native documents.
+
+## Boundaries and module entries
+
+| Layer | Responsibility | Authority |
+|---|---|---|
+| `@barocss/cad` | Geometry, source compiler, native editing, solvers, topology, feature/assembly evaluation, native file validation/serialization | Native authored input and actual native results |
+| `@barocss/cad-editor` root | Pure session/controller, accepted document, pending raw fields, selection, revision checks, bounded history, candidate preparation and file serialization | Current authoring transaction and original native documents |
+| `@barocss/cad-editor/react` | Reusable React mount component, inspector primitives and Viewer bridge; explicit props, callbacks and lifecycle | Session state and module-owned display resources |
+| `apps/cad-editor` | Application shell, full menus, routes/workspace composition, file picker/download, sample fixtures, host policy and evidence flow | User workflow and host resources |
+| Viewer/GPU | Display admission, camera/selection/projection, rendering and resource ownership | Derived display state, not authored geometry |
+| Optional Physics | Explicit simulation preview, declared proxies/units and lifecycle | Simulation state, separate from native CAD edit state |
+
+The package root imports no React, browser globals, DOM, Viewer, GPU or CSS. It can be imported by a Node consumer. The React entry uses existing React/shadcn patterns and Viewer public APIs. It does not contain a geometry kernel, copied source parser, copied tessellator, local constraint solver or rendering kernel.
+
+The React component does not own the full application menu, file picker, download implementation, route definitions or sample projects. The app supplies those. Package callbacks expose requests such as Apply, errors and accepted-state changes without embedding host transport.
+
+### Source development and compiled artifacts
+
+`@barocss/cad-editor` is public-configured local `0.0.0-experimental`: `private:false`, `publishConfig.access:public`. This is package configuration, not npm publication.
+
+The complete development export map is:
+
+| Entry | Development target | `publishConfig` target |
+|---|---|---|
+| `main`, `types`, `.` | `./src/index.ts` | `main:./dist/index.js`, `types:./dist/index.d.ts`; root import/types use those compiled files |
+| `./react` | import/types `./src/react/index.tsx` | import `./dist/react/index.js`, types `./dist/react/index.d.ts` |
+| `./styles.css` | `./src/styles.css` | `./dist/cad-editor.css` |
+
+Declare every entry in both maps. Do not leave React or CSS pointing at source in `publishConfig`. Compiled files are explicit build artifacts. Default workspace imports remain source-first. The app imports `@barocss/cad-editor/react` and `@barocss/cad-editor/styles.css` through public entries. A compiled checkpoint resolves the complete published map explicitly and consumes actual JS/types/CSS. It does not require packaging, archive installation or npm publication.
+
+Use the installed React19, Radix/shadcn, Vite, Tailwind and TypeScript runtime/version family already present in `examples/cad-preview/package.json`. Keep React/ReactDOM as declared peer dependencies for the reusable React entry. Declare actual CAD/Viewer module dependencies; GPU remains the Viewer backend unless a later scoped bridge needs a direct public GPU import. Integration alone changes common root/workspace/lock data. New runtime installation is not a first milestone requirement.
+
+CSS is scoped to the editor component. App-level layout and route styling belong to the app. Keep original shadcn source headers and license notices when adapting primitives. Reuse existing components and interaction patterns; do not create another UI library or take an existing file from its owner.
+
+## Native, accepted, pending, history and file authority
+
+1. Native source text, canonical document/asset/body IDs and revisions are authored authority. A compiled Model, mesh, pixels, query result and runtime cache are derived.
+2. Accepted session state changes only after the complete native candidate and its declared display admission succeed. Raw pending fields remain distinct until Apply or Discard.
+3. A session selection is qualified by document revision, asset revision and body identity. Pole indices refer to a particular accepted Surface grid. Open, accepted geometry replacement or grid change invalidates old selection/query bindings.
+4. History records accepted authored content. Camera, hover, approximate picking, query overlays and simulation frames do not create native modeling history. Undo/Redo restores authored content with fresh native revisions; it does not revive stale references by decrementing revisions.
+5. Save serializes the accepted native file through the appropriate CAD serializer. Pending fields, display meshes, camera, runtime resources and derived reports are excluded. Host UI states what was downloaded; browser download initiation is not a proof of filesystem persistence.
+6. Open uses actual CAD strict parsers and validators. It preserves all admitted native objects, assets, body records and source text. A supported selected object does not authorize dropping unselected objects.
+7. Current canonical `CadDocumentV1` is `profile:direct-geometry`; `features`, `parameters`, `constraints`, `placements` and `derivedCaches` are empty. Feature/Sketch/Assembly authoring uses its actual separate native file contract. A future common project envelope must be an explicit native contract, not extra fields silently inserted into document1.
+8. Native assembly poses, editor display poses and Physics states are different records. A display scale or move does not edit native dimensions, a part definition or assembly references.
+
+## Coordinate and display contract
+
+Native files keep `length:mm`, canonical `angle:rad`, `nativeFrame:authored-xyz-no-axis-conversion` and all original coordinates/parameters. Assembly files retain their actual `mm`/`deg` contract separately.
+
+For the first milestone, the app explicitly adopts the existing Viewer assertion `basis:authored-xyz-matches-rhyup`: authored XYZ maps to the same right-handed target XYZ. It displays native axis labels and makes no imported Z-up certification. No hidden axis swap, source edit or object-pose rotation follows from Open.
+
+Use `Viewer.mmToSceneUnit:0.01`. Document projection options use `unitsPerMillimeter:1`, so native packet coordinates remain raw mm. Viewer applies the one display scale. Check actual packet/display buffers and query coordinates rather than inferring a conversion from option names.
+
+The old private CAD preview compositor maps Z-up XYZ to `[x,z,-y]`. Current `Viewer.loadDocument` has no public document axis-map option. Do not copy that private transform and call it Viewer native-document support. A later explicit workplane/Z-up display contract belongs to the Viewer/GPU API owner and requires actual native/display/query/selection receipts. It does not block the first identity-basis workflow.
+
+Screen hits and sampled triangles are approximate display observations. Native pole editing uses exact authored U/V indices. A pole is not a point on the Surface. G0/G1/G2, closed Shell, Solid and manufacturing quality each need their own native evidence.
+
+## Evidence and completion types
+
+| Status | Required evidence | Claims still separate |
+|---|---|---|
+| Candidate | Roadmap ID, actual gap, owner, existing dependencies and a bounded user flow | API or implementation availability |
+| Contract frozen | Exact paths/API/DTO/version/units/limits/failure/file/ownership and commands | Successful execution |
+| Module complete | Clean immutable package/app delta, affected build and actual interactive/file flow | Local Integration or unrelated target support |
+| Locally integrated | Exact once-only adoption and merged-head build/short actual flow | Publication, broad quality or release |
+| User workflow complete | Actual native edit, accepted display, genuine file Save/Open and re-edit, with failure retention | Whole commercial CAD completion |
+
+Source inspection, author receipt, Integration receipt, real browser behavior and package publication are distinct. Preserve initial failures and exact supported limits. Broad suites, independent readers, packed/archive/parity/full-repository and release campaigns remain deferred unless separately authorized.
+
+## Stage 1 — Foundation and canonical Surface editing
+
+Dependencies are available: #619 Surface editing, #712 canonical document1, #713 references and current Viewer document admission. Reuse existing draft/accepted/history and shadcn patterns from the old workspace through owned adaptations.
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-F01 — New module/app and native Surface edit | READY providers; full first milestone contract below | Open two-object canonical file, edit Surface pole, Save/Open and edit again while the Curve remains unchanged |
+| CE-F02 — Keyboard authoring and draft transitions | CE-F01 session/component; existing native index edit | Select U/V in the inspector, stage fields, change selection through Apply/Discard/Cancel, then Escape a pending action |
+| CE-F03 — Explicit selected-body inventory | Existing document1 and Viewer selected1..4-body admission; full source preservation | Load up to the native document limit, select a bounded display subset, edit one admitted Surface and retain every unselected asset/body |
+| CE-F04 — Modeling history and file dirty identity | CE-F01 accepted snapshots and native revision policy | Edit, Undo, Redo, download, edit again and reopen; camera changes leave modeling history/dirty identity unchanged |
+
+Stage completion is an independently usable reusable module and real app with native multi-object file preservation. It is not a general Part document or assembly editor.
+
+## Stage 2 — Real parametric feature graphs
+
+Use real authored graph nodes and dependency references. Existing scene labels such as Rectangle/Extrude are not a general feature graph. Use #903/#915/#922/#927 native APIs and their native serializers. Viewer Shell adoption #998 is planned; current public GPU Shell renderer is separately available.
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-P01 — Boolean/extrusion graph parameter editor | Native #903/#915/#927; actual selected Shell display contract | Open authored graph, change one length parameter, rebuild selected outputs, Save/Open and change it again |
+| CE-P02 — Feature lifecycle and explicit repair | #922 native create/upsert/remove transactions | Remove a referenced feature with explicit same-transaction repairs; refuse missing repairs without changing accepted graph |
+| CE-P03 — Shared-result fanout tree | #927 plural extrusion results; qualified selected-output display | Edit a shared Boolean region and observe all selected dependent extrusion leaves with their own IDs/distances |
+| CE-P04 — Mixed feature/reorder/suppression workflow | FUTURE native #533/#551 contract where current graph lacks the operation | Reorder or suppress an admitted native feature, Save/Open and obtain the declared dependent results; unsupported native operation stays unavailable |
+
+The app may consume current GPU `mountBooleanShellScene` through a reusable display bridge after its explicit contract is frozen. It must not fabricate Surface packets from Shell triangles. A future public Viewer Shell mode has its own #998 acceptance. Module authors choose which real ready display path to adopt.
+
+## Stage 3 — Sketches and constraints
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-S01 — Native line/polyline/rectangle sketch editing | #583/#805 authored Sketch APIs, current public Curve display | Add and edit authored points, retain profile/point bindings, Save/Open and edit the same point |
+| CE-S02 — Native circle/arc profiles | #587/#609 native arc intent, actual Curve preview | Change radius/center with native IDs and original parameters retained, Save/Open and restore an invalid draft |
+| CE-S03 — Driving dimensions and linear constraints | #558/#559 actual solver; freeze its explicit mapping to authored Sketch intent | Apply an admitted constraint/dimension, show real degrees of freedom/residuals, and refuse a contradictory edit atomically |
+| CE-S04 — Drag constrained geometry/workplanes | FUTURE #532/#531 native drag/rollback and workplane contracts | Drag an admitted native constrained point on a declared plane; failed solve restores accepted sketch and file |
+
+Do not turn a standalone solver result into authored Sketch constraints without a real mapping contract. General angle/tangent constraints and arbitrary workplanes remain native engine work where missing.
+
+## Stage 4 — NURBS/freeform controls and analysis
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-N01 — Curve poles/weights and Surface grid controls | #804/#619 edit APIs; explicit current display admission | Edit original coefficient indices/weights and reopen the exact source; representation edits do not claim topology edits |
+| CE-N02 — Refine/split/reverse with provenance | #686/#620/#622/#672/#694/#839 supported subsets | Run one admitted operation, inspect original/result domains and source lineage, Save/Open the operation output and re-edit |
+| CE-N03 — Native derivative/curvature inspection | #971/#984 native D2/curvature; #1009 real GPU precedent | Query actual native parameter, show original-unit derivatives/curvature and honest singularity/continuity refusal |
+| CE-N04 — Constructed freeform sections/endpoint constraints | #1014 actual rational ruled alignment; #1026 only after its native availability; #952 limits stay | Edit section/endpoint constraints, build the real native Curve/Surface, retain authored recipe where provided and save/rebuild its exact result |
+
+General rational fitting, periodicity, transported sweep frames, guides, boundary fill and global G1/G2 quality remain #537/native roadmap work. UI controls appear only for declared actual native operations.
+
+## Stage 5 — Native topology and assemblies
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-T01 — Qualified Face/boundary adjacency inspection | #1013 native receipt and later exact Integration availability | Select actual source-qualified Face boundaries, build admitted exact adjacency, inspect opposite uses/free boundaries and reopen proof without welding |
+| CE-A01 — Assembly instance hierarchy and pose edits | #863/#876 native assembly APIs; Viewer #997 actual admission or another frozen public bridge | Edit one native instance pose/reparent, retain shared part geometry, Save/Open and inspect local versus assembly-space points |
+| CE-A02 — Shared part source replacement | #1015 native author complete, exact Integration availability required; #997 target adoption separate | Edit one shared part, provide every fresh reference repair, update all affected instances, Save/Open and re-edit while unrelated parts/poses remain |
+| CE-A03 — Native mates/Body editing | FUTURE #538 mates and #535/#536 Body/trim/sewing contracts | Apply one admitted mate or topology edit with native freedom/failure/reference diagnostics; render and reopen the real native result |
+
+#1015 author parent `1362632877a736642ee6782f82f23b464dba0098` → child `b4561ba5d9547da03a456b30a3c28566f48dc578` has an actual four-family/29-refusal native receipt. Public names are `replaceCadAssemblyPart` and `validateCadAssemblyPartReplacement`. This is same-identity embedded source replacement with explicit repairs. It is not hidden topology matching, a mate solver or renderer adoption.
+
+Viewer #997/#998 are planned public consumer contracts, not current `loadAssembly`/`loadShellScene` exports. They do not block Stage1. No CAD-editor implementation should create those APIs locally and claim the Viewer supports them.
+
+## Stage 6 — Exchange, engineering and drawings
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-X01 — Export capability and loss review | #715 `getCadDocumentExportCapabilities`, `inspectCadDocumentExport`, `exportCadDocument` | Select original bodies, review supported/lost data, download actual declared export and retain original native document |
+| CE-X02 — Native import and source/entity association | FUTURE #539 native import subset | Open a declared external file, inspect actual units/entity mapping/loss, save native result and re-edit an admitted object |
+| CE-E01 — Native engineering properties | #857/#859/#931/#993/#1012 availability by supported profile | Change real geometry, query native length/area/construction mass/inertia and preserve units/source revisions; no proxy-as-Solid claim |
+| CE-E02 — Revision-bound drawings/sections | FUTURE #540 drawing/section DTO and native projection contracts | Create one admitted sheet/section, change source revision and show explicit current/stale references before update/export |
+
+Independent exchange readers and engineering certification are separate authorized quality gates. Display GLB/STL results must state their approximation and history/topology loss.
+
+## Stage 7 — Recovery, accessibility and measured scale
+
+| Candidate | Dependency and bounded scope | One observable user flow |
+|---|---|---|
+| CE-R01 — Accepted-state recovery/autosave | #530/#541 explicit recovery record/persistence contract | Recover a real accepted native revision after a host restart; incomplete pending fields are distinguished from saved authority |
+| CE-R02 — Resource/context lifetime | Actual Viewer/GPU recovery contracts and current module state | Remount the editor, replace documents, dispose twice and recover context through declared APIs while original native files remain |
+| CE-R03 — Accessible/compact authoring | Current stage controls and shadcn keyboard/focus pattern | Complete the same native edit/file workflow through keyboard and compact panels with named status/error feedback |
+| CE-R04 — Measured larger documents/assemblies | #541 model-size/measurement contract; native/display caps explicit | Open a fixed larger admitted model, record latency/memory/budget failures and retain accepted state; request a scoped native capacity change only from the actual limit |
+
+This stage produces measured evidence. A larger fixture, closed Issue count or code volume is not commercial acceptance.
+
+## First milestone CE-F01 — Frozen vertical scope
+
+### Owned files and UI/host split
+
+The first implementation Issue freezes this exact owned set, allowing new files only under these package/app subtrees when named in the contract:
+
+```text
+packages/barocss-cad-editor/package.json
+packages/barocss-cad-editor/README.md
+packages/barocss-cad-editor/LICENSE
+packages/barocss-cad-editor/tsconfig.json
+packages/barocss-cad-editor/vite.config.ts
+packages/barocss-cad-editor/src/index.ts
+packages/barocss-cad-editor/src/session.ts
+packages/barocss-cad-editor/src/types.ts
+packages/barocss-cad-editor/src/react/index.tsx
+packages/barocss-cad-editor/src/react/cad-editor.tsx
+packages/barocss-cad-editor/src/react/viewer-bridge.ts
+packages/barocss-cad-editor/src/react/surface-inspector.tsx
+packages/barocss-cad-editor/src/react/ui/**
+packages/barocss-cad-editor/src/lib/utils.ts
+packages/barocss-cad-editor/src/styles.css
+apps/cad-editor/package.json
+apps/cad-editor/README.md
+apps/cad-editor/tsconfig.json
+apps/cad-editor/vite.config.ts
+apps/cad-editor/index.html
+apps/cad-editor/src/main.tsx
+apps/cad-editor/src/app.tsx
+apps/cad-editor/src/file-actions.ts
+apps/cad-editor/src/components/**
+apps/cad-editor/src/styles.css
+apps/cad-editor/fixtures/canonical-surface-and-curve.cad-document.json
+apps/cad-editor/flows/canonical-surface-flow.mjs
+```
+
+The package supplies an embedded viewport/inspector component. The app supplies document menu, file actions, document/body tree shell, routes and the real fixture. It owns an independent Vite host and no existing gallery/workspace URL. First package name `@barocss/cad-editor`; app name `@barocss/cad-editor-app`.
+
+Primary owns `package.json`, barrel/types, package build config, CSS integration, app wiring and final combined result. At most two helpers may work: one owns pure `session.ts`/session types proposal, one owns React component/Viewer bridge/inspector. Primary owns the app host/file flow. Helpers are not alone, preserve other changes, coordinate shared types through the primary and run no independent runtime campaigns. All use `gpt-6.1-sol/high`. Integration is the sole writer of shared root/workspace/lock and serial adoption paths.
+
+### Proposed editor APIs — not existing exports
+
+The first Issue adopts these proposed names and DTOs or records an explicit pre-code contract adjustment. Do not present them as existing engine APIs.
+
+- Root `createCadEditorSession(initialDocument: CadDocumentV1)` returns an owned session.
+- Root types: `CadEditorSession`, `CadEditorSnapshot`, `CadEditorSurfaceSelection`, `CadEditorCandidate`, `CadEditorError` and bounded `CadEditorDiagnosticCode`.
+- Session methods: `getSnapshot()`, `subscribe(listener)`, `selectSurfacePole(selection)`, `stageSurfacePoleField(field,rawText)`, `discardPending()`, `prepareApply()`, `prepareOpen(text)`, `prepareUndo()`, `prepareRedo()`, `acceptCandidate(token)`, `cancelCandidate(token)`, `serializeAccepted()`, `markDownloaded(token)` and `dispose()`.
+- Selection: `{bodyId,uIndex,vIndex}`. The session derives and retains document/asset revisions, asset/geometry IDs and accepted grid association. Callers cannot substitute a geometry ID alone.
+- Candidate: a copied current `CadDocumentResult`, operation kind and session-issued opaque token. The session retains the authoritative candidate privately. Tokens are never serialized. Candidate preparation changes no accepted state/history.
+- React `CadEditor` props: `{session,displayOptions,onError?,onAccepted?,className?}`. Host owns the session. Component mount owns exactly one canvas, one Viewer and its controls/listeners. Unmount disposes those once and leaves the caller session usable. Session disposal is a host action.
+- Component callbacks contain copied current snapshots/errors and no renderer handle. Root import has no React/DOM/CSS side effect.
+
+Proposed editor diagnostic codes are `INPUT`, `UNSUPPORTED`, `BUDGET`, `STALE`, `NATIVE`, `DISPLAY`, `FILE`, `REVISION` and `LIFECYCLE`. Messages are bounded to1024 characters. Retain causes only from actual reached native/parser/Viewer calls, with document/body/field context. A stale candidate or unsupported editor profile is not a native kernel failure. Disposal is idempotent; later mutating calls refuse `LIFECYCLE`.
+
+Staging accepts field `xMM|yMM|zMM|weight`, raw string<=128 characters, on one current selected pole for CE-F01. Empty/nondecimal/nonfinite values fail on Apply. Parse trimmed decimal/exponent notation only; preserve negative zero. Native XYZ values have abs<=10000mm; weights1e-6..1e6. Canonical metadata/identity edits and multi-pole drag are outside CE-F01.
+
+### Native file and multi-object limits
+
+CE-F01 admits exactly one canonical document1 with two assets and two body records: one asset's original Source0 Model contains one editable Surface; the other contains one unaffected Curve. Both bodies stay in the file and display inventory. The Curve is read-only in this milestone.
+
+Surface profile: actual #619 degreeU/V1..3, grid axes2..16, total<=256, original/generated XYZabs<=10000mm, native positive weights1e-6..1e6, original native clamped domains. Surface ID must satisfy actual #619 ASCII<=48 admission. First Curve display profile is degree1..3, poles2..16 and at most8 native spans, within current sample0 admission; the fixture uses a genuine two-pole Line. Source0 allows no construction nodes in either asset. Other valid native profiles are explicitly unsupported by this first editor milestone and refuse whole Open, rather than being dropped.
+
+File UTF-8 bytes and code units<=524288. Each original source bytes/code units<=262144; the complete file limit also applies. Check File size before reading and computed UTF-8/text limits before actual `parseCadDocument`; use the native strict parser, not a permissive app JSON replacement. The full result must pass `createCadDocument`/`validateCadDocumentResult`. Original document/body/asset order, names, IDs, source frame, units and untouched Curve source/revision remain exact.
+
+Save format is the native `barocss-cad-document` version1 direct-geometry file, serialized by actual `serializeCadDocument`, with suggested extension `.cad-document.json`. No editor envelope or camera/cache fields are inserted. The fixture must be an actual admitted canonical file with a nonplanar weighted3x3 Surface and a separate visible native Line. Source asset IDs and body IDs are distinct and stable.
+
+Freeze the fixture as document `cad_editor_fixture`, initial document/asset revisions0, asset IDs `surface_asset`/`curve_asset`, body IDs `surface_body`/`curve_body`, geometry IDs `surface_fixture`/`reference_line`. Surface degrees2/2 and both knots `[0,0,0,1,1,1]`; control rows `[[[0,-0,0],[0,20,3],[0,40,0]],[[30,0,5],[30,20,18],[30,40,5]],[[60,0,0],[60,20,3],[60,40,0]]]`; weights `[[1,1,1],[1,1.5,1],[1,1,1]]`. The Curve is degree1 with knots `[0,0,1,1]`, poles `[[-15,-10,-5],[-15,50,-5]]`, weights `[1,1]`. Each asset is one actual Source0 Model with one geometry object. Original signed zero remains in Surface source. The app file fixture, actual CAD parser and the browser flow use the same genuine file bytes.
+
+First edit selects U1/V1: Z18→24mm and weight1.5→2. Independent tensor-Bernstein evaluation at u=v0.5 gives `[30,20,70/9]` before and `[30,20,56/5]` after. After genuine download/Open, edit Z24→28 with weight2; the expected point is `[30,20,64/5]`. Compare actual native vectors with local tolerance1e-8mm and retain the actual coefficients/source bits separately. The unaffected Curve at t0.5 is `[-15,20,-5]` throughout. No sampled-screen point substitutes for these original native queries.
+
+### Exact existing calls and transaction sequence
+
+Existing CAD calls are `parseCadDocument`, `createCadDocument`, `validateCadDocumentResult`, `serializeCadDocument`, `editSurfaceControlNet`, `createCadGeometryReference`, `resolveCadGeometryReference` and `queryCadDocumentPoint`. Existing Viewer calls are `createViewer`, `loadDocument`, `attachPointerControls`, `attachKeyboardControls`, `selectGeometry`, `getState`, `readPixels` and `dispose`. Verify their actual signatures at the immutable implementation parent. No public `loadAssembly`/`loadShellScene` is assumed.
+
+1. Resolve the selected Surface through accepted body/asset binding and original compiled asset. Hold pending raw fields separately.
+2. Apply parses the selected pole fields, calls actual `editSurfaceControlNet` once and retains its complete source/model/provenance. Do not text-replace a coefficient inside arbitrary source. The result is the actual one-Surface source for the edited asset.
+3. Use actual changed-field provenance. A true bitwise no-op clears pending without native revision/history changes. An effective edit advances document revision exactly+1 and edited asset revision exactly+1. Preserve all other document fields, body records and the entire Curve asset/revision/source. Unsigned native revision cap2147483647; overflow refuses atomically. Recreate the full native document with `createCadDocument`.
+4. Prepare a candidate with its base session generation. The React bridge calls `Viewer.loadDocument` on the complete candidate. Native and display admission failures keep accepted document, pending draft, saved-file identity, history, selection binding and prior frame.
+5. Only successful presentation permits `acceptCandidate(token)`. Reject stale/superseded tokens. The bridge restores the currently accepted presentation if its own stale-token commit is rejected after display; any restoration failure is an explicit failed display state, never a false accepted edit. Host event handling must not commit a second candidate during the same admission.
+6. On success, commit the whole accepted native document, record one authored history state, clear applied pending fields and invalidate stale query/pole bindings. Re-select the admitted pole using the new accepted revision.
+7. Save captures accepted content only. Pending fields remain pending. `markDownloaded` checks the captured accepted token and cannot mark a subsequently changed document clean. Status is “Download started”, not filesystem-save certification.
+8. Open reads a genuine file, invokes actual parser/admission, presents the full candidate and replaces accepted state only on complete success. Preserve incoming native file revisions; increase the separate session generation, clear pending after acceptance and start a fresh history baseline.
+
+CE-F01 history holds at most20 authored accepted states and8MiB serialized UTF-8 content. After an accepted edit, discard the redo branch and trim oldest snapshots to these bounds. Pending text and view changes are excluded. Undo/Redo prepares a full document candidate from prior source content while advancing current document/changed-asset revisions; it preserves metadata/unaffected assets. An unavailable history direction, revision overflow or display refusal leaves the accepted state intact. Reopening a file is not historical reference rebinding.
+
+Viewer options are explicit: `mmToSceneUnit:0.01`, finite background. Document options are `{basis:'authored-xyz-matches-rhyup',native:{sourceVersion:0,countU:17,countV:17,unitsPerMillimeter:1,curveDisplay:{chordToleranceMM:0.1,maxSegments:64,maxDepth:8}},bodyIds:[surfaceBodyId,curveBodyId]}`. These are actual existing option names. Geometry sampling is display approximation; native document/query data remains original. Viewer owns camera/navigation. Camera changes do not change source, revisions, history or downloaded native bytes.
+
+### First actual acceptance flow and commands
+
+Freeze a clean immutable parent before code. Use Node22. Package/app builds operate only on affected new code; unchanged CAD/GPU/Viewer builds are not automatic gates. The new package build must emit the compiled root, React JS/declarations and scoped CSS public targets. The real app host imports source entries by default.
+
+```sh
+pnpm --filter @barocss/cad-editor build:library
+pnpm --filter @barocss/cad-editor-app build
+node apps/cad-editor/flows/canonical-surface-flow.mjs --source --headed --port 52010 --evidence /Users/user/.barocss-ai/v3/evidence-cad-editor-foundation
+```
+
+These are required future implementation commands, not executed checks in this draft. The browser flow starts the app's existing Vite runtime on its declared port, drives actual installed Chromium through the installed automation runtime, saves genuine downloaded bytes, and stops its server/browser afterward. Reuse installed tools; no browser/dependency download or new toolchain is required.
+
+The ONE bounded browser/file flow must:
+
+- Open the actual two-asset/two-body canonical fixture through the app file input. Show both original Surface and Curve on one canvas/context. Record native source/binding IDs and actual nonbackground pixels.
+- Select an original Surface pole, change Z and weight, click Apply and record actual CAD operation provenance, new native queries, changed display/pixels and native revision advances. A readable inspector displays native units/IDs and pending versus accepted fields.
+- Compare the full untouched Curve asset's source bytes/revision and compiled geometry coefficients, Curve body binding, and native Curve point before/after. It must remain displayed and unchanged through every Surface edit, Undo/Redo, file round trip and re-edit. Do not test only the edited asset.
+- Download the actual accepted native file. Reopen those exact bytes through the file input, cold-parse/reconstruct with actual CAD APIs and re-edit the same pole. The Curve remains exact. Compare accepted source/model coefficients and native query values; pending fields and camera are absent from downloaded JSON.
+- Exercise one real weight0 refusal and one malformed/unsupported source-file refusal. Keep accepted file bytes/document/history/frame and pending input. Exercise one actual Viewer admission refusal through the real declared options/data boundary; no fabricated thrown-error-only proof. Restore legitimate display options and continue the same flow.
+- Exercise one Undo/Redo and a camera change. Verify source/revision semantics and view exclusion. Check separate session generation and stale candidate refusal.
+- Import the built pure root with browser/React globals absent, use a saved file/session operation, verify actual public declarations and compiled CSS target, then mount the actual built React entry in the host's explicit compiled check. This remains the same focused checkpoint, not a packed consumer campaign.
+- Unmount/remount the component, retain host session, dispose controls/Viewer once and check current actual resource/error evidence. Do not broaden into a long resource stress suite.
+
+Primary alone runs the combined gate. Preserve first stdout/stderr/exit, source/runtime closure, downloaded files, browser observations and failure cause. Retry only this same flow after a concrete repair. Hand Integration a clean immutable parent→child delta and exact owned path list; Integration adopts once and performs its own affected build/short actual merged flow. Broader validation and publication remain separate.
+
+## Current source and Issue evidence used for this draft
+
+- Existing UI pattern: `examples/cad-preview/src/components/editor-app.tsx`, `components/ui/**`, `editor-controller.ts:57` candidate display-before-state commit, `native-adapters.ts:21` real Surface edit, `scene-document.ts` host-private scene meaning. Existing assets are preserved; the new app/module owns adapted files.
+- Engine: `packages/barocss-cad/src/surface-control-net.ts:74` actual #619 editing and one-Surface source result; `cad-document.ts:27` direct-geometry document1 with explicitly empty unsupported feature domains; `cad-document-reference.ts` current qualified resolution/query.
+- Display: `packages/barocss-viewer/src/index.ts:822` current document admission; `packages/barocss-cad-interop/src/document.ts:18` exact identity-basis/selected-body contract; `native.ts:32` explicit native preview scale/options.
+- Native feature graphs: #903/#915/#922/#927. Current `@barocss/cad` exports the graph evaluators, strict serializers and parameter/feature transactions. Shell mesh is #896; GPU scene is #941. Viewer #998 is separately planned.
+- Native topology/freeform: #1013 exact opposite whole-boundary correspondence and #1014 real rational knot alignment have author receipts. Their actual Integration and renderer receipts are separate.
+- Assembly: #1015 [native completion](https://github.com/barocss/barocss/issues/1015#issuecomment-6082389518); #997 remains a planned public Viewer assembly contract. #1026 is a future endpoint-D2 constructor child; degree5 native math/source/D2 support is available but this does not implement that constructor.
+
+## Startup and ongoing lane protocol
+
+The reviewed Wiki is the product roadmap and must be published before executable Issue creation and Work startup. Create only the next useful bounded Issue(s), with actual dependencies and exclusive owned paths. Candidate IDs above are roadmap labels, not dispatched claims or a FIFO queue.
+
+Execute CAD Editor chooses ready scoped work, freezes any still-proposed editor API in its Issue, implements the new package/app and records module/native/display/file evidence. CAD engine work stays with Execute CAD. Viewer/GPU/Physics contracts stay with their owners. A missing upstream capability is recorded precisely and is not silently implemented inside the editor.
+
+The primary may use at most two disjoint helpers with the same `gpt-6.1-sol/high` settings. Primary owns shared in-scope files, combined verification and handoff. Integration alone owns common root/lock/workspace and serial product integration. Preserve other authors' edits, native branches, old editor artifacts, paused #629 and deferred quality evidence. No npm publication or release follows from editor implementation.
