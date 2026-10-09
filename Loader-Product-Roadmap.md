@@ -43,6 +43,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
 | [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053) | Selected next; before-code freeze pending | Provider1031 accepted aa2d507a | Original degree2 C/G report beside unchanged previews; consumer implementation pending |
+| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait accepted1057 and selected1053 completion | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
@@ -523,3 +524,59 @@ Each accepted assembly makes five genuine parse calls and prepares eight geometr
 Private evidence: `/Users/user/.barocss-ai/v3/evidence-1033-loader/` (baseline/contract, preflight, node-first, node-repaired, browser raw+JSON+screenshots+console, native-summary.json). Actual commands are in the frozen contract. This is source execution and actual Three evidence; no emitted declarations, compiled-library, packed/npm, other-engine, 32-instance or global CAD certification claim.
 
 **Native work complete; Issue remains OPEN until sole Integration adopts the exact twelve-path delta and records affected merged acceptance.** Preserve other pending README sections. No product push/PR/release. #801 remains held. Existing provider-ready #1053 is selected next and will receive its own exact before-code freeze; no duplicate Issue or Planner approval request.
+
+## Prepared #1067 — qualified closed patch incidence consumer
+
+[Issue #1067](https://github.com/barocss/barocss/issues/1067)
+
+## Advance plan: qualified closed patch incidence beside original Three Face previews
+
+Stage4 consumer of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Prepared; provider dependency blocked.** Existing #1053 original endpoint continuity remains selected first. This card supplies an actual renderer consumer for new CAD #1057; it does not add a general Shell/Solid importer.
+
+### Duplicate check and actual dependency
+
+Current Loader Issue search found no consumer of `ClosedExactPatchShellResult`. Existing #905/#913/#920/#910/#926/#929/#930/#936/#945 use Boolean extrusion mesh/graph contracts. `prepareOwnNativeFaceMesh` requires a pre-tessellated part-xyz DTO and rotates x,z,-y; it is not this original authored-XYZ source/Face proof input. Reuse existing source0/native/Three public entries first. If a real admission defect is found, freeze that repair separately before modifying runtime.
+
+CAD [#1057 native receipt](https://github.com/barocss/barocss/issues/1057#issuecomment-6084073719) is **OPEN/native-only**, exact39fe2200effd90612fc53a379eebb0366ece5acd→fc54be6d3eb3515be13b71240a02488fd6445235, four owned paths. Native first CADbuild/source-file/compiled-public flow0,3families20refusals/getters0 is producer evidence only. Start after actual accepted producer merge SHA and affected acceptance receipt, selected1053 owned completion, private unchanged-source feasibility, and final clean consumer parent/input/options/exact paths/commands freeze in this Issue and Wiki. Do not compose native-only provider or infer acceptance from elapsed time.
+
+### Actual saved input set
+
+Original producer directory `/Users/user/.barocss-ai/v3/evidence-closed-exact-patch-shell-cad/demo-output/`. Copy complete files byte-for-byte; authored requests retain all Face metadata/qualification/pairs, owned results retain all native children/reversal/D0/D1/report/counters.
+
+| Producer file | Bytes | SHA256 |
+|---|---:|---|
+| cube.A.actual-face.source0.css | 773 | 9f75c6ddad305dc72dc4fc2eb76bb829e93751fb22d6e05e7866736608bdbf54 |
+| cube.B.actual-face.source0.css | 794 | 2bb4abf4f6c378a318c04a683d395c34617f1a127b3b3a6adde0dbcbb8bc9fd3 |
+| cube.C.actual-face.source0.css | 773 | 25c6b01d796eda77215ccf604d3a786dbc51104ee6258f41e58d61d2cf0d38e9 |
+| cube.D.actual-face.source0.css | 794 | b816382c441d516eafcd59cf7bb2f5b7c187d04e088d75a415541e9be68ba0b8 |
+| cube.E.actual-face.source0.css | 773 | ad81f4179fe973184f42b2af16984de7fdc88b719ef67cf76ba0889aaf4b7b76 |
+| cube.F.actual-face.source0.css | 794 | ea6b3d1bdaeaa4a4a94eb557ca2b700e2acb8f68e3427e1f09225650579c2f29 |
+| edited.F.actual-face.source0.css | 794 | 7cb9ebdb1be95b85d77bbeeb441fbe0f2a517834dbc1db6e9675794b071be7e0 |
+| warped.authored-request.json | 16612 | 8a442e2fec3c69b02e4bf4b29738e43ed5923607c6db55ef4cd6efc45aa698a4 |
+| warped.owned-shell.json | 284008 | ede2d6c1d5a17fa903fef1412047ee7a3a84561b7e783e62679313eec4bb18c2 |
+| interior_edit.authored-request.json | 16612 | 14a9dc3d457e756e40d422eb97d8b7bbbd7f8a1dd6cc5bbd1503f1a6d5bda515 |
+| interior_edit.owned-shell.json | 284008 | c4f61d9db5d485b9de6040a922272888bc96f1a03253a186b4f9dbfe878625cc |
+| pillow.P.actual-face.source0.css | 776 | a28cb243e19a052a14d189f38d91d8754cf8dac732e2ff9d55b798920e50d719 |
+| pillow.Q.actual-face.source0.css | 779 | f05823a3c7b1fdeeef88495a5f3241cfad04f76ee7481f2651a0cbf9202001a1 |
+| abstract_pillow.authored-request.json | 5621 | 8edeac17262d2a781c2f9ce9cabfd3d1c635de0282e2495066d52dfe84fb9532 |
+| abstract_pillow.owned-shell.json | 96483 | 979da0c30aeecca8f05b650712d43d48932ca0a1010bcc4bc1be575d0cb2c0b0 |
+
+Six warped quadratic Surface Faces remain six separate complete Source0 Model5 assets (one Surface plus four boundary Curves per asset); never combine into an illegal 30-object source. Keep repeated native IDs such as face_local/c0..c3 intact and bind sourceId+faceId+geometryId. Full public `buildClosedExactPatchShell(assets,pairs,options)` and `validateClosedExactPatchShell(owned)` reconstruction must equal cold saved files. Native graph has12edges/8vertex classes/8links, with every unchanged child still closed:false; actual global closure is separate. Show source-qualified report/links/boundary use identities beside the preview.
+
+### Owned scope and explicit display policy
+
+Only interop README plus new examples/closed-patch-incidence-three HTML/browser/controller/fixture/source-verifier/config/data paths; exact final files fixed before code. No new universal runtime adapter/profile/export/kernel/schema/manifest/root/lock/policy scope. Standard public CAD/source0/native/Three entries with existing explicit nativeCapacity{version:1,maximumObjects:16}, admitted Curve v1 and mm scale .001. Freeze real grids/tolerance/segments/depth/budgets and actual lifecycle counts after private preflight. CAD2..6 assets/exact2N pairs/max12child/max36observations stay; native proof limits never imply unlimited target capacity.
+
+Read complete native collection and validate full owned result before preparing detached displays or replacing accepted groups/readout. Each original Model5 stays qualified and unchanged. Caller chooses Scene/camera/material overlay. Original/new fixed authored coordinates and camera are retained; no pole movement, source simplification, axis rewrite or coordinate welding to improve visibility. Actual per-Face/per-boundary isolated visibility checks may hide other owned objects temporarily without moving geometry; these checks do not claim every occluded face is simultaneously visible. Show native graph as read-only data, not a display-mesh topology certificate.
+
+Select warped original and original interior-edit collection. Surface F center native[5,5,10.5]→[5,5,11] must change while actual boundary coefficients and entire qualified global graph remain exact. Curved boundary midpoint[5,10,1] differs from chord[5,10,2]; samples come from native Curves, not endpoint chords. Abstract two coincident-Face pillow is a declared quality-boundary case: closed incidence remains solid:false/embeddedManifoldCertified:false. Isolate each admitted original display for visibility; overlapping surfaces never establish occupied volume.
+
+### Refusals and retention
+
+Stale source/Face binding, altered whole-owned graph/link/child source/counter data, incomplete pair coverage, insufficient complete-work budget and invalid target options must preserve prior complete native input/report/source, accepted Scene/frame and live resources. Keep actual native diagnostic cause. Do not replace report with fabricated closed/solid fields or rewrite child closed:false. Freeze exact refusal inputs and expected causes before code.
+
+### Completion criteria
+
+One focused Node22 saved-file/public source API/real Three CPU flow and one headed Three HTTP/WebGL2 flow. Verify pinned original bytes, public full owned reconstruction, source-qualified native IDs, native sample buffers/UV/Curve parameters/index/normals, .001 scale applied once, fixed pose and each actual member contribution. Native interior edit changes Surface only with boundary/global graph retained. Record actual admitted/rejected display scope, first failure and repair, source graph/own dist counts, GL/console, actual allocation/disposal events and caller preservation. Every actual owned geometry/material releases once across replacement and final double cleanup; caller Scene/camera/renderer/canvas/standing marker remains live. Preserve original CPU native data after display cleanup.
+
+Exact parent→child and actual files/browser evidence go to this Issue and #674; sole Integration later verifies merged scope and closes. No CPU-only or native-provider proof presented as browser acceptance. No general sewing/trimmed topology/embedding/self-intersection/inside-outside/Solid/Boolean/picking/material/certified/globalCAD/other-engine/packed/npm claim. #801 held. No product push/PR/release. Loader directly maintains Wiki; Planner receives creation/material result only, no assignment/approval/Wiki edit request.
