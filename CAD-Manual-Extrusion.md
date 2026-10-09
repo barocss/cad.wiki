@@ -1,5 +1,30 @@
 # Curve extrusion, capped rectangle and original circular candidate shell
 
+## Uniform-density construction mass and centered inertia — #993
+
+[Native receipt](https://github.com/barocss/barocss/issues/993#issuecomment-6080587173) confirms first CAD build and actual source/file flow at `887f0bd6eb50d691e2aa1cf743c48d7a09ddc2ca`: six analytic families, 26 expected refusals, getterCalls0 and eight actual built public runtime/type names. Local Integration and actual consumers remain separate. [Detailed roadmap](CAD-Product-Roadmap) tracks the next work.
+
+```ts
+const result = cad.estimateCoplanarFaceBooleanExtrusionMass(extrusion, {
+  densityKgPerM3: 7850, maximumBoundarySegments: 64,
+  maximumSurfaceEvaluations: 8, maximumSurfacePointEvaluations: 64,
+});
+cad.validateCoplanarFaceBooleanExtrusionMass(result);
+```
+
+Density is explicit kg/m³. Mass uses kg, centers retain raw XYZmm and centered inertia uses kg·m². The report records conversions1e9mm³/m³ and1e-6m²/mm². Actual public931 is called once, and its complete properties/bitwise centers remain retained. Real supportD1 converts centered originalUV to physicalmm. Actual SurfaceD0 observes each selected canonical trim vertex once after fullbudget admission. Signed outer/hole loops provide centered physicalmm⁴ area moments; actual translation supplies thickness moments. Full symmetric world tensors aggregate with the parallel-axis term.
+
+The calculation targets declared canonical trim, keeping unsnapped native fragments and inherited binding residuals distinct. It does not move geometry or certify a Solid/material. Empty has mass0, center and centroidal tensor null, no new canonicalpoint work. Density must be positivefinite<=1e6; inherited64boundary/8supportD1 and new64canonicalSurfaceD0 budgets apply. Input/cause/cancellation/representation/budget and owned tampering refuse atomically. Every tensor row and data occurrence is independently owned.
+
+Actual10×20×30mm box at density1000 gives mass0.006kg,center[5,10,15]mm and centered tensor diag[6.5e-7,5e-7,2.5e-7]kg·m². Density2000 doubles mass/tensor; proper90Y rotation and translation preserve SI mass and swap the expected axes. Authentic tilted off-centre hole and separatecomponents verify signed subtraction/offdiagonals/fullparallelaxis against independent covariance formulas. Source/requests/fullowned JSON coldrebuild and previous file bytes passed. SI comparisons use the declared units-aware scale/floors, not max(1,smallSIvalue).
+
+Principal inertia/axes, nonuniformdensity, general Solid integrals, realmaterial certainty, applicationphysics and manufacturing/globalquality remain open. The results are uniform declared-density canonicalprism construction estimates.
+
+```sh
+node examples/cad-nurbs/coplanar-face-boolean-extrusion-mass-demo.mjs --source /tmp/cad-extrusion-mass
+```
+
+
 [Manual index](CAD-Manual) · [CAD ↔ GPU transfer](CAD-GPU-Manual-Transfer)
 
 ## Availability
