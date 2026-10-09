@@ -64,3 +64,21 @@ It writes six per-face IGES files and separate shell/solid reports. Those files 
 [#509 boundaries](https://github.com/barocss/barocss/issues/509) · [#511 faces](https://github.com/barocss/barocss/issues/511) · [#515 coplanar](https://github.com/barocss/barocss/issues/515) · [#519 orthogonal](https://github.com/barocss/barocss/issues/519) · [#523 shell](https://github.com/barocss/barocss/issues/523) · [#524 solid](https://github.com/barocss/barocss/issues/524).
 
 Existing examples: `boundary-demo.mjs`, `face-demo.mjs`, `adjacency-demo.mjs`, `orthogonal-demo.mjs`, `box-shell-demo.mjs`, `box-solid-demo.mjs` in `examples/cad-nurbs`.
+
+## Exact shared curved Face boundary incidence — #1013
+
+[Native receipt](https://github.com/barocss/barocss/issues/1013#issuecomment-6082066557), repaired head `4ebe202b7d93b6cff186ea05594a3cd12b3205fc`. Integration and renderer adoption remain separate.
+
+`buildExactBoundaryFaceAdjacency(assets,pairs,options)` returns assets/options/sharedEdges/vertexClasses/freeBoundaries/report. Each asset is `{sourceId,source,face}` with an actual Source0 Model5 and validated FaceBundle. Each pair selects `{sourceId,boundary}` in first/second. Options are evaluationId/resultIdPrefix/maximumCurveReversals/maximumObservationPairs. `validateExactBoundaryFaceAdjacency(result)` reconstructs the whole owned operation. Typed error codes are INPUT/BUDGET/IDENTITY/BASIS/ORIENTATION/BINDING/NATIVE/OWNED.
+
+Two through four C1 NURBS patch Faces are admitted: degree1..3,grid<=16x16,XYZ absolute<=10000mm,positive native weights and existing Face corner rules. Zero through eight explicit pairs are allowed. All reversal and three-observation-pair budgets per pair are checked before child work. A boundary can occur in only one pair; a third use refuses. Disconnected input with no pairs has zero new reversal/observation work.
+
+Full second-boundary reversal, degree, domain, knots, poles and weights must match the first by Object.is. Native D0/D1 observations are diagnostics, not proof of whole-edge equality. Same-direction traversal, partial domains, different middle poles, scaled weights and unproved equal shapes refuse. Exact parent reflection arithmetic can produce unequal bits for some knot representations; these inputs refuse.
+
+All original Face/loop/edge/Curve/pcurve and parameter references remain source-qualified. Original uses/pcurves have no independent IDs and receive none. Explicit exact endpoint associations produce additive vertex classes; unrelated equal coordinates are not welded. Output remains geometricValidity not-certified,closed false,solid false. General sewing,manifold and G1/G2 need separate work.
+
+Actual saved-source flow covered a rational curved split, a disconnected pair and a four-patch grid. It passed three families/21 refusals, cold reconstruction, owned rebuild, built JS/declarations and previous-file retention. Initial whitespace-negative fixture error and its fixture-only bit-mismatch repair remain in the receipt.
+
+```sh
+node examples/cad-nurbs/exact-boundary-face-adjacency-demo.mjs --source EVIDENCE_DIR
+```
