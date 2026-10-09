@@ -222,3 +222,9 @@ Paused #629 and dependent historical #517, existing user hosts/scenes/drafts, in
 ## Preserved Planner diagnosis
 
 [Earlier Planner checkpoint](GPU-Roadmap-Planner-Checkpoint-2026-10-09) preserves the runtime-access/backlog diagnosis and independent compiler974/975 rationale. Current author-owned stages above are authoritative. Seven Execute model settings are gpt-6.1-sol/high; no schedule or product release follows.
+
+## Latest independent delivery and available source conversion
+
+1021literaldivision and1023scalar-mix are native-complete under their exact receipts above, with currentpublicIRversion0/profile and no runtimeoperator/newDTO. GPU directlyimplemented its own language work under the owner's latest correction; unrelatedmoduledependencies do notblock this lane.
+
+1010 is separatelyaccepted atab81aacade3def44e1736ab0b935a8f6b72278ae in [receipt6081921614](https://github.com/barocss/barocss/issues/1010#issuecomment-6081921614): sixsource-default manifests/39completecompiledJS/typepublishmaps,originaltsconfigs,firstsixaffectedbuilds/sourceCPUandtransitivecompiledCPU/actualsourcebrowserflow. ScopedGPUconversionpaths return to normalGPUownership afterthisimmutablehandoff. Thepre1010availabilityaudits remain datedhistory. No pack/publication follows. Actual1016dependency is now available; GPU freezes andcontinues the narrowtwo-example migration fromthisacceptedbaseline.

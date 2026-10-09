@@ -24,3 +24,9 @@ Four-to-sixpositivefixtures: literalfade, boundeduniformendpoints/clampedoutput,
 
 ## Delivery
 Exactcleanparent/head/firstbuild+flowfailures/repairs/supportlimits inIssue; immutablehandoffonce to soleIntegration/actualmaterialconsumer. Nativecompletion vs Integration1021/1022adoption, source1010acceptance/Viewerpixels/publication separate. Continue next boundedindependentGPUgrammar/specneed after actualexisting-capability check; do not return to unrelateddependencywaiting if own ready work remains.
+
+## Native completion
+
+Exactclean8521079308ead90e7e51dab16222dd597449a8d7 → 6229d911f651f1dbe5d009834e92cd0882647abc, twoownedpaths. [Receipt6082054107](https://github.com/barocss/barocss/issues/1023#issuecomment-6082054107): firstaffectedbuild0(555.9KiB),firstactualcompiledpublicCPU/source/fileflow0,seven cases/18refusals/getters0. ExactoldexpandedIR/layout/lowering and independentlinearcolors/cold/copies/duplicatework/depth/refusalguards passed. CompiledSHAa88ac2be4d045cb5145235af8172b00594e4d095dd1c1477c714d6642383b3fd. No productrepair/newIRtype/runtime/nativegeometry. Handedonce toIntegration/Viewer; Integration/source1010/Viewerpixels/publication remain separate.
+
+Actual1010dependency is now accepted atab81aacade3def44e1736ab0b935a8f6b72278ae inreceipt6081921614. GPU thereforecontinuesready1016ownedexamplecompatibility next. Independentgrammar/spec implementation remains active and does notstop merelybecause unrelatedPhysics/Viewer/Shellcards wait.
