@@ -405,3 +405,41 @@ Commands (Node22 PATH required; no CAD/interop dist before or after): offline fr
 ## #1038 exact original CSS HTTP bytes amendment before config implementation
 
 The two original producer files end in .source0.css. Standard Vite CSS transforms can return module content to a Loader fetch, violating original source. The owned example config will serve only those two exact committed original file URLs from disk using configureServer middleware, text/plain UTF-8 and actual Content-Length. This is a real HTTP disk response, not generated/mock data or a source alias; no filename/content/hash change. Other modules remain ordinary Vite public source resolution. Browser records actual loaded UTF-8 bytes/SHA and full source equality. No API/root/lock/build change. Existing thirteen owned paths/parent/commands unchanged.
+
+### Prepared #1053 — original endpoint continuity consumer
+
+[Issue #1053](https://github.com/barocss/barocss/issues/1053)
+
+## Advance plan: native endpoint continuity beside unchanged Three Curve previews
+
+Loader Stage4 source-qualified native inspection child of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Current active #1038 Surface curvature stays first. #1033 assembly replacement waits accepted1015. This card is **prepared, dependency blocked**, not an active implementation or new CAD API. Duplicate audit: native CAD1031 provider, GPU1009 Curve curvature-center, Loader682 approximate Curve display association, Loader1038 Surface local curvature and editor757 Surface point inspection are distinct; no Loader two-original-endpoint C/G inspection consumer found by current all-Issue search.
+
+## Actual provider and start gate
+
+CAD [#1031 native receipt](https://github.com/barocss/barocss/issues/1031#issuecomment-6083250978) is immutable3107af54421670189f4dcb32979ea9587885fcc0→39fe2200effd90612fc53a379eebb0366ece5acd. Public inspectCurveEndpointContinuity/validateCurveEndpointContinuity and source-qualified original D2/curvature/traversal/residual report exist natively, but Issue remains OPEN and actual accepted Integration receipt is absent. Start only after exact producer adoption SHA and public source contract are accepted, active1038 owned completion, final actual starting parent/source hashes/options/files/commands fixed in Issue and Wiki. Never compose native-only1031 or infer availability from elapsed time. Its degree1..5 query profile does not widen Loader adaptive display's degree1..3 limit; this consumer uses original **degree2 only**. #801 remains held.
+
+## Actual saved inputs
+
+Authentic files already exist under /Users/user/.barocss-ai/v3/evidence-curve-endpoint-continuity-cad/demo-output/:
+
+| Original producer file | Bytes | SHA256 |
+|---|---:|---|
+| left_source.source0.css | 188 | dbb897891d1cfea04f33345e558bc35f798d669cdbcd031f584f12ee8fa26230 |
+| right_source.source0.css | 185 | bea492929df5852aa8f82eda85ae9d25e970dd74d34c8b6fcf979c8c0a14359c |
+| slower_source.source0.css | 187 | ae3552a2d069f9436a40c83c49842458adec078d6e6554d44e34b92536d29c4a |
+| quadratic_c2.authored-request.json | 876 | f112df63f24aa8e5603f3c30d6b6717ead7b6e10a08a0bedc5eb0333354b27aa |
+| quadratic_c2.owned-continuity.json | 4295 | c67576d56c9cbc125865a5c86fe54bec564d6df43e41febb83351214a08d73c5 |
+| g2_unequal_speed.authored-request.json | 884 | 00329c6f7dac48dbd4d308e0ca21342583df177ae06bec22edc7d2eda6c603fe |
+| g2_unequal_speed.owned-continuity.json | 4327 | 2c34ffd5cac2ed778ac26bb8e440390cf465be76a5451948b0d3f89facba2788 |
+
+Original left_source_model/left_curve uses U[-1,0], right_source_model/right_curve U[0,1], slower_source_model/slower_curve U[0,2]. Keep whole source bytes/poles/weights/domains/signedzero and separate qualified source IDs. Saved quadratic_c2 pair reports C0/C1/C2/G1/G2 true; g2_unequal_speed reports C0/G1/G2 true but C1/C2 false, actual original derivatives [1,0,0] versus [.5,0,0], second derivatives [0,2,0] versus [0,.5,0], residual .5/.75. No renderer evidence yet.
+
+## Bounded owned scope and flow
+
+Only interop README plus new examples/native-curve-endpoint-continuity-three HTML/browser/controller/source-verifier/Viteconfig/data files; freeze exact final paths before code. Existing CAD/Loader kernel/runtime/export/manifest/root/lock/policy untouched. Standard public source imports, no prebuild/alias/new condition. Existing native source0/curveDisplay.version1 with explicit chord tolerance/segment/depth and .001 mm scale, bounded TWO complete HTTP sources per admitted pair. Freeze real tolerance/profile after actual preflight; do not assert mesh sample counts now.
+
+Expose a two-case host selection. Admit complete original inputs/display results plus public native inspect/owned validator BEFORE replacing previous two preview Groups/native readout. Source IDs, original endpoint start/end and traversal signs shown with C/G booleans, derivative/curvature units and actual residual floors. Native query operates on original Curves, not tessellation, normalized textureUV or display hit. Caller can annotate original endpoint/tangent as declared derived display only. Keep fixed authored coordinates/camera and exact native IDs; no pole welding, remapping, join or source rewriting. Match full saved owned results including actual native D2/curvature and qualified models using signed-bit equality where required. Explicitly show unequal speed G2 true/C1 false despite identical visual traces; no whole-Curve/global G2 or formal joined continuity certification.
+
+Refuse source/Curve bit mismatch, duplicate source qualification, invalid endpoint, budget<2, tampered owned analysis and actual singular endpoint with native REGULARITY cause; prior displayed pair/native report/caller Scene/frame retained. If extra authentic singular input is needed, freeze its actual producer file/hash before code. Failure candidates cannot overwrite accepted report. Do not relabel degree5 quintic previews as supported.
+
+One focused source Node22 saved-file/public API/real Three CPU flow and one headed Three0.186.1 HTTP/WebGL2 flow with actual original paths/hash/domain/sample buffers/.001, both independently visible Curve contributions, correct case readouts, native source identity and atomic retention. Track every actual owned line/annotation geometry/material once across replacement/final double cleanup; caller Scene/camera/renderer/canvas/standing marker survive. Record source graph/0own dist, actual GL/console, first failure/fix and exact parent→child in this Issue/#674. Sole Integration later runs affected merged acceptance before closing. No CPU-only claim presented as browser proof, no packed/npm/other-engine/global-quality acceptance. Planner gets this Issue creation/material result only; no selection/approval/Wiki edit request.
