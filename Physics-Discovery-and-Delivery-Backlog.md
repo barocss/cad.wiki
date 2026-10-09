@@ -360,25 +360,53 @@ Model references: [XPBD](https://matthias-research.github.io/pages/publications/
 
 ## SOFT-01 projection-order successor — executed, bounded NO-GO
 
-[Pre-code fixed contract](https://github.com/barocss/barocss/issues/826#issuecomment-6085909540); [native receipt](https://github.com/barocss/barocss/issues/826#issuecomment-6086063454). Exact additive native `383f5761ad802f8c072a7f0602e4effa48812d8a` → `1c37c16082d12f984039a2f3fc5f4769b817ff34`, clean measured source `416f7088c73f6fdf2037e422762e7d1f8411960e`, codex/physics-soft-order-826. Only NEW51Physics-owned paths under examples/physics-soft-order-reference. Earlier static/dynamic files and four NO-GO cases stay unchanged. No public/package/root/lock/CAD/GPU/Viewer/shared edit.
+[Pre-code contract](https://github.com/barocss/barocss/issues/826#issuecomment-6085909540); [native receipt](https://github.com/barocss/barocss/issues/826#issuecomment-6086063454). Exact additive native delta: `383f5761ad802f8c072a7f0602e4effa48812d8a` → `1c37c16082d12f984039a2f3fc5f4769b817ff34`. Clean measured source: `416f7088c73f6fdf2037e422762e7d1f8411960e`, branch `codex/physics-soft-order-826`. Only 51 new Physics-owned paths under `examples/physics-soft-order-reference` changed. The original soft-spike files, reports and four failed cases remain unchanged. No package, root, lockfile, CAD, GPU, Viewer or Integration edit.
 
-The developer 3D soft-block compression reference preserves125nodes/384tets/604edges, lower25pins,0.2kg, zero gravity, SI units, dt1/120,480steps, scheduled upperplane. Both orders use8substeps×8iterations, edge compliance1e−3m/N and volume1e−10m5/N, exp(−4innerDt) damping, same inner-step lambda reset and plane clamp. Only constraint-family order changes; neither parameters nor product gates were retuned.
+### Consumer, fixed inputs and authority
 
-| Order | Peak relative volume error, limit0.20 | Peak edge extension, limit0.25 | First failed accepted step | Decision |
+The first consumer is the developer 3D soft-block compression reference. It is an authored visual experiment, not measured external demand or a calibrated material model.
+
+- Geometry: 125 nodes, 384 positive tetrahedra, 604 edges; lower 25 nodes fixed. Total mass 0.2 kg, zero gravity, SI units, right-handed XYZ, Y up.
+- Clock: dt 1/120 s, 480 host steps over four seconds. The upper plane moves from 0.4 to 0.32 m, holds, releases and returns to 0.4 m. Both cases use the original end-of-prediction inner-step sampling.
+- Solver: 8 substeps × 8 iterations; edge compliance 1e−3 m/N, volume compliance 1e−10 m⁵/N and damping exp(−4 × innerDt). Lambdas reset each inner step.
+- Only the constraint-family order changes. Edge order, tet order, pins, plane clamp, admission, state bounds, parameters and numerical gates do not change.
+- Returned states are copied. Invalid dt/order and injected nonfinite, component-bound or inverted-tet candidates refuse and retain accepted positions, velocities, clock and counts. These research errors are not public PhysicsError promises.
+
+### Executed numerical result
+
+| Order | Peak relative volume error, limit 0.20 | Peak edge extension, limit 0.25 | First failed accepted step | Decision |
 |---|---:|---:|---|---|
-| edges→volumes, same-session baseline |0.209118701181|0.317583141517|edge103, volume119|NO-GO, exact immutable prior result|
-| volumes→edges |0.133324692328|0.302261052247|edge106|Volume passes; edge FAIL; NO-GO|
+| Edges then volumes | 0.209118701181 | 0.317583141517 | Edge 103; volume 119 | NO-GO; exact original result |
+| Volumes then edges | 0.133324692328 | 0.302261052247 | Edge 106 | Volume passes; edge fails; NO-GO |
 
-Both complete480steps with positive volumes, finite/bounded copied states, exactpinp/v and zero upper-plane penetration. Final rest-displacement≤1.428e−11m and residualrelativevolume≤4.002e−12 pass recovery; this does not override compression failure. Each has18,554,880edge and11,796,480tet visits.
+Both complete all 480 steps. Positive volumes, finite/component bounds, exact fixed-node position and velocity, and zero upper-plane penetration pass. Maximum final rest displacement is at most 1.428e−11 m; final relative volume error is at most 4.002e−12. Each run processes 18,554,880 edges and 11,796,480 tets. Passing recovery does not override failed compression.
 
-Node22.22.0, clean416f invoked from/tmp with repository provenance from module location. Helpers stopped numerical work before one fullwarmup/order and THREE serialfulltrials/order. Baseline step p95ms3.222000/3.086542/3.063583 (median3.086542,min–max3.063583–3.222000); successor3.046584/3.032333/2.984833 (median3.032333,min–max2.984833–3.046584). Each≤8.33ms. Combined candidate/accepted/returned copies, projection/contact/internal bounds included; diagnosticprestepcopy/norms/hash/output/construction excluded. No phase/GPU/browser/FPS comparison. Original prior-session CPU values are not this comparison baseline.
+### Actual CPU cost
 
-Independent original72controls and new59refusals passed at clean source. One-family8-iteration p/lambdas exact-original equality; independent FD+edge joint projection error≤6.176e−12m, syntheticorderdifference2.631335e−5m. Both orders retain fullp/v/clock/counts for seven injected numeric faults, then nextstep exactly matchesfreshworld. All481baseline states and five selected p/vSHA/counts exactly match immutable original. Warmup and all three selected/final hashes match/order.
+Node 22.22.0, clean source 416f7088, invoked from `/tmp`. Repository provenance comes from module location. Helpers stopped numerical work before one complete untimed warmup per order and three serial 480-step trials per order.
 
-29explicit LEbinaryfiles/81,538bytes carry restmesh/masses/tets/edges/pins, ten0/120/240/360/480F64p/v snapshots and both finalacceptedp/v pairs. Portablemanifest+decoder verify allbyteSHA, expectedcompleteorder/dt/final/snapshotsets, originalscalar−0/byteorder controls and independent selected/final geometric norms. Firstdirtycampaign and clean all29rawSHA agree. Successor finalpositionSHA3454102781b00f7e2a81a9614e60a8205c1e157173ceb940c9ed2541722b6229, velocitySHA26f55dc27fddafb29de68732ee7df80cec5ffb7cc85dac1b475ad1586e925405.
+| Order | Three step p95 values, ms | Median of p95, ms | Min–max, ms |
+|---|---|---:|---|
+| Edges then volumes | 3.222000 / 3.086542 / 3.063583 | 3.086542 | 3.063583–3.222000 |
+| Volumes then edges | 3.046584 / 3.032333 / 2.984833 | 3.032333 | 2.984833–3.046584 |
 
-First full numerical campaign had no harness/numeric failure; read-only review repaired proof-storage gaps before it. Afterfirst, only unrunconditionalrefinement-failure persistence and finalmanifest-set checks changed. First copied-evidence decoder failed ENOENT because the report was saved asclean-campaign.json while decoder requiresreport.json. This exactfailure remains saved; renaming unchangedreport repaired it and copied-evidence decode passed. No solver, scene or gate changed. Source/receipt/firstfailures/raw live in the owned example. No affected product build is implied: these plainESMresearch modules do not change a package.
+Every trial meets 8.33 ms. Timing includes candidate, accepted and returned copies, projection, contact and internal candidate validation. Construction, the pre-step diagnostic copy, independent metrics, snapshots, hashes and output writes are excluded. No separate phase, GPU time, browser FPS or public host cost was measured. The prior session is not this timing comparison's baseline.
 
-**Neitherorder satisfiesallbasegates.** Conditionaldt1/240refinement and actualChromiumnumericrepeat did NOT run. No publicsoftworld/material/FEM/stress, actualViewer display/playback, Integration acceptance or publication GO. #826 staysOPEN; CPU#1003→GPU#1004→Viewer#1005→actualhost#1006 stayPLANNED. Orderonlyreduction resolves the prior question; it does not admitparameter/iterationsearch or calibratedmaterial. Another soft trial needs a new frozen question. Independent#830uprightstaticboxsweep/#829coupledmodel discovery remain next candidates; actualmerged980makes981clothhost the productpriority.
+### Independent controls and raw evidence
 
-SoleIntegration may adopt574cd→4519 static,4519→383f dynamic,383f→1c37order ONCE, or oneaggregateifunadopted; neverboth. LocalIntegrationbbfd8b6d6823f824a23a69d9285ec8e7197ae4e4 has none of383f/1c37/Viewer980049a asancestors; sharedrender/recordingWIP stayspreserved. Underlatest#674, actualmerge+nativeproof meanscodeavailable, with explicit `merged; integration validation pending` for unruncurrentUI/Save/Open/recovery. This pendingvalidation does not replace the stillmissingsoftmodelGO. No productpush/PR/pack/deploy/publish/release.
+- The unchanged original 72 controls and 59 new refusals pass at clean source. Single-family results and lambdas match the original for eight iterations under both orders.
+- Separate expanded-determinant finite differences and edge algebra give a joint projection error ≤6.176e−12 m. A synthetic order difference of 2.631335e−5 m proves that dispatch changes the order.
+- Seven injected numeric faults per order retain complete accepted state. The next accepted step matches a fresh world exactly. All 481 baseline states, the five selected position/velocity hashes and projection counts match the immutable original.
+- Warmup and all three trials repeat selected and final position/velocity hashes exactly. All 29 first-dirty and clean raw hashes also agree.
+- The portable manifest contains 29 explicit little-endian files, 81,538 bytes: rest geometry/masses/tets/edges/pins, ten selected F64 position/velocity pairs at steps 0/120/240/360/480, and both final accepted states. The decoder imports no projector, world or fixture. It verifies all byte hashes, exact order/dt/final/snapshot sets, and independently rescans selected and final geometric metrics. Codec scalar controls preserve signed zero and explicit U16 byte order.
+- Successor final position SHA: `3454102781b00f7e2a81a9614e60a8205c1e157173ceb940c9ed2541722b6229`. Velocity SHA: `26f55dc27fddafb29de68732ee7df80cec5ffb7cc85dac1b475ad1586e925405`.
+
+The first full campaign had no numerical or harness failure. Read-only review repaired proof-storage gaps before that run. After it, only unexecuted refinement-failure persistence and final-set checks changed. The first decoder call on copied evidence failed ENOENT because the copied report name was `clean-campaign.json` and the decoder requires `report.json`. That failure remains saved. Renaming the unchanged report repaired portability, and the saved-evidence decoder passed. No solver, scene or gate changed. These plain ESM research modules require no affected product build.
+
+### Delivery gates and next work
+
+Neither order satisfies all base gates. Conditional dt 1/240 refinement and Chromium numerical repeat did not run. No public soft world, calibrated material, FEM/stress, actual Viewer display/playback, integration or publication GO follows. #826 stays OPEN; #1003–#1006 stay PLANNED.
+
+The order question is answered: local volume error falls, but local stretch still fails. Another soft trial needs a new frozen question. Existing #830 upright static-box sweep and #829 coupled model discovery remain independent candidates. Actual Viewer #980 adoption makes cloth host #981 the product priority.
+
+Sole Integration may adopt static 574cd→4519, dynamic 4519→383f and order 383f→1c37 once, or one aggregate if all remain unadopted; never both. Local Integration `bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4` lacks 383f, 1c37 and Viewer 980/049a as ancestors. Shared render manifest and recordings WIP remain untouched. Under latest #674, an actual merge with native proof makes code available; unrun current UI, Save/Open and recovery checks remain **merged; integration validation pending**. That pending validation does not supply the missing soft-model GO. No product push, PR, pack, deployment, publication or release occurred.
