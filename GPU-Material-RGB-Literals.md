@@ -1,0 +1,21 @@
+# Literal RGB byte channels — #1027
+
+[Issue1027](https://github.com/barocss/barocss/issues/1027). Before-codeexactnativecontract; completionunclaimed.
+
+## Owner-directed independent GPU grammar and observed gap
+Author palette channels17/34/51are convenientintegerdata; `rgb(17,34,51)` currentlyrefusesunsupportedfunction whileequivalent#112233passesrealcurrent1023compiledGPU. Existingcolorliteral IR/shader handlesruntime. Minimumcapability is literalbytechannel source syntax, no newkernel. Duplicate search found no ownedRGBliteral card.
+
+## Exact native claim and scope
+GPU isolatedcodex/gpu-material-rgb at /Users/user/.barocss-ai/v3/wt/gpu-material-rgb, cleanparent6229d911f651f1dbe5d009834e92cd0882647abc. ONLY packages/barocss-gpu/src/mesh-material.ts + newexamples/gpu-scene/material-rgb-flow.mjs. Wiki specificationseparate. No index/newpublicexport/runtime/manifest/config/README/native/Viewer/sharedroot/lock changes. Preserve1021/1023/1016immutablehandoffs andseparateIntegrationstage.
+
+## Frozen source/color/API/IR contract
+Addlowercase`rgb(R,G,B)` expression syntax: EXACTthreecommaseparated numericliteralchannels, usingexistingoptionalsign/decimal/exponenttokengrammar. Each parsedNumber must be INTEGER0..255 (signedzero normalizes0), currentliteralfinite±1000limit first. Variables/locals/functionexpressions/parenthesizedchannels/percentages/space-separatedchannels/alpha are unsupported; wrongsyntaxSYM/errorswithoriginalspans. Outofrange/noninteger isRANGE on actualsignedchannelspan. No CSSColor4 orstandardrgbcompliance claim.
+
+Convert admittedbytes to canonicalUPPERCASE#RRGGBB and EXACTexisting `{kind:color,type:color,hex,linear}` IR withexistingbyte/255→pow2.2 conversiononce. PubliccompileMeshMaterial/validateMeshMaterialIR/lowerMeshMaterial/signatures/result/IRversion0/profilemesh-opaque-fragment-v0 unchanged; originalsource preserved. No rgbcallIR/newGLSL/coloruniform orgamma/lightingbranch. Existing#RGB/#RRGGBB results remainexact. Newsource requiresnewparser; oldparserrejectsfunction ratherthanreinterpretation.
+
+Charge onecanonicalcolor IRterm exactlyashexliteral; thethreechannels are checkedsource literals (likeuniformliteralarguments), token/sourcework remains4096/64KiB. Sameuniform16/local16/work256/depth16/intermediate±1e6/own-data8192depth24 limits. Newfunctionname`rgb` does NOTretroactively reserve legalexistinglocal/uniformname rgb: valueexpressionsstillresolvecurrentvariable; onlyrgb(...)usesbuiltin. Source shader/local IDs remaincase-sensitive/exact. Source/IR/callercolorvalues aredimensionlessencodedbytes, notnativeF64/control/UV/IDs/pose ormeasurementunits.
+
+## ONE acceptance and delivery
+Node22affectedGPUbuild; onecompiledpublicCPU/source/IR/lowering/fileflow usingexplicitpublishedmaporcurrentdistentry, no sourcefallback. Fivepositivepalette/boundary/exponent/sign/local-and-mixfixtures comparecanonicalIR/layout/loweringtoequivalenthexsource EXACTLYapartfromoriginalsource; independentbytegamma values, source/IRfiles/coldreconstruction/copies/acceptedretention. Oldlegalrgbvariablename/#RGBand1021/1023grammarcompatcontrols. Refusefractional/negative/256/overflow/missing/extra/space/percent/alpha/variable/local/parenthesized/expressionchannel/forgedrgbIR/alteredhex/getter0/source-work guards withactualspans. No binding/browser/producer/wholeunit/packed/gallery/performancecampaign.
+
+Recordexactcleanparent/head/build+ONEflow/firstfailures/limits; handimmutableonceIntegration/actualmaterialconsumer andcontinuereadyownedgrammar/specwork. Nativecompletion vs Integration/current1010sourceacceptance/Viewerpixels/publication remainseparate.

@@ -234,3 +234,9 @@ Paused #629 and dependent historical #517, existing user hosts/scenes/drafts, in
 Actualaccepted1010ab81aacunblocks1016. GPU claims exactcleanab81aacade3def44e1736ab0b935a8f6b72278ae inisolatedcodex/gpu-compiled-checkpoints with [before-codecontract](GPU-Compiled-Provider-Checkpoints): onehelper+twoexisting989/1009scripts. Realpublished-distmaps/freshCAD-GPUbuilds/metafileownsrc0 andone1009actualsame-targetbrowserflow; sourcehost/sharedmanifest/runtime/nativefixtures unchanged.
 
 Correction:989's acceptedscript importsCADinits generatedbrowserclient, notrawNode. The older rawNode wording indatedpreparationwas an inaccuratepremise. Actualbothscriptsresolve sourcedefaultexports after1010and canmislabel sourcebundlesascompiledproof; thisis the realmigrationgap. Node'sgeneralinternal.js→.tslimitation is notthis989path. The frozen1016contract supersedesoldpendingstatus/rawNodeclaims.
+
+## Current native checkpoints and next grammar
+
+1016compiledreference migration is native-complete atec814976cd447c4f65040bd19cdd4696047790ad, [actualreceipt6082294995](https://github.com/barocss/barocss/issues/1016#issuecomment-6082294995): freshproviders/twoclientmetafiles0ownsrc/140owndist,oneactual1009UI/GPUflowpassed9captures/3refusals/logsandGL0/dispose0. LocalIntegrationadoption is separate.
+
+GPU immediatelycreated/claimed [#1027 literalRGBbytes](https://github.com/barocss/barocss/issues/1027) fromclean6229d911f651f1dbe5d009834e92cd0882647abc under the [exactspecification](GPU-Material-RGB-Literals). Actualrgb(17,34,51)refusal versusworking#112233control establishesa minimal sourceauthoringgap. Three literalinteger0..255channels canonicalize toexistinghex/linearcolorIR; originalsource, existinggamma2.2/version/profile/API, legalrgbvariable names and currentbudgets retained. Onlycompiler+newCPUflow; no runtime/dependentmodulegate.
