@@ -1280,4 +1280,7 @@ node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DI
 
 ## Curved section trim candidates
 
-[#1083 native receipt](https://github.com/barocss/barocss/issues/1083#issuecomment-6086364869) records two original-Support trim candidates with an unchanged shared world/SurfaceUV section, opposite uses, four actual boundary and interval children and exact whole edge position model-gap bounds. See [Topology and Solids](CAD-Manual-Topology-and-Solids) for the retained-source/UV contract and current limits. [#1098](https://github.com/barocss/barocss/issues/1098) will add exact storedUV material queries; it is in implementation, not yet verified.
+[#1083 native receipt](https://github.com/barocss/barocss/issues/1083#issuecomment-6086364869) records two original-Support trim candidates with an unchanged shared world/SurfaceUV section, opposite uses, four actual boundary and interval children and exact whole edge position model-gap bounds. See [Topology and Solids](CAD-Manual-Topology-and-Solids) for the retained-source/UV contract and current limits. [#1098](https://github.com/barocss/barocss/issues/1098) adds exact storedUV material queries; the [native receipt](https://github.com/barocss/barocss/issues/1098#issuecomment-6086602954) and local merge14f650de record completion. Integration screen/file/recovery checks remain pending.
+
+
+[#1101](https://github.com/barocss/barocss/issues/1101) now implements the next restricted3D Boolean profile. See [Topology and Solids](CAD-Manual-Topology-and-Solids) for its native boundary/material/volume contract and current limits. No new1101 native pass is claimed.
