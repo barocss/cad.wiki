@@ -15,7 +15,7 @@
 | `@barocss/viewer` | `src` root and transitive package-name imports | Compiled root JS/declaration | Locally accepted; actualsourcebrowser Surface/Clear/Restore/dispose |
 | `@barocss/physics` | `src` root, cad-proxy, replay, fluid, cloth and fluid-cad | Complete compiled entry map | Locally accepted;811optionalcompatibility retained, actualclothsource/compiledstep |
 
-Execute Integration implemented only agreed exact transferred paths and the commonconsumer; module runtime/API and otherREADME/feature claims remain their owners'. All39publickeys have actual source files and matching generatedJS/declarations. Allsixaffectedbuilds passed with originaltsconfigs; no speculativeconfigurationrepair. Historicalnativefeature proof stays at its originalSHA and manifest scope.
+Execute Integration implemented only agreed exact transferred paths and the commonconsumer; module runtime/API and otherREADME/feature claims remain their owners'. All 39 public keys have actual source files and matching generated JS/declarations. All six affected builds passed with their original tsconfigs; no configuration repair was required. Historicalnativefeature proof stays at its originalSHA and manifest scope.
 
 ## Manifest pattern
 
@@ -39,7 +39,7 @@ The following root-only illustration is not a replacement for a package's comple
 }
 ```
 
-pnpm replaces `exports` as a whole when creating the exportable manifest. Include every published entry explicitly. Historicalbrew9.15.4and actualNode22Corepack10.11.0implementations include main/types/exports in the whitelist. Integration isolated the realactive10.11overridefunction and applied it to allsixmanifests: completecompiledmaps replacedexactly. This did not execute pack or publication. See [official pnpm publishConfig documentation](https://pnpm.io/package_json#publishconfig). The existing legacy release workflow and its approvedscope remain unchanged.
+pnpm replaces `exports` as a whole when creating the exportable manifest. Include every published entry explicitly. Historicalbrew9.15.4and actualNode22Corepack10.11.0implementations include main/types/exports in the whitelist. Integration isolated the realactive10.11overridefunction and applied it to allsixmanifests: completecompiledmaps replacedexactly. No pack or publication was run. See [official pnpm publishConfig documentation](https://pnpm.io/package_json#publishconfig). The existing legacy release workflow and its approvedscope remain unchanged.
 
 ## Development execution and evidence
 
@@ -66,7 +66,7 @@ The earlier574cd249dist-default inspection is historical. Allsixpaths were agree
 
 ## Runnable current source and compiled checks
 
-UseNode22andexistingdependencies fromIntegrationroot:
+Use Node 22 and the existing dependencies from the Integration root:
 
 ```sh
 node examples/workspace-source/setup.mjs
@@ -75,8 +75,14 @@ node examples/workspace-source/compiled-probe.mjs --output /tmp/barocss-compiled
 node examples/workspace-source/serve.mjs --output /tmp/barocss-source-host
 ```
 
-The boundedconsumer declaresnormalworkspace dependencies and explicitlycreatesignoredlocalnode_moduleslinks; rootworkspace/lock isunchanged. Standardesbuildresolution usesno sourceplugin/alias/customcondition. SourceCPUandbrowser inputproofs show231ownsrc/0dist; actualnativeSurface/Canvas/GPUmaterial/oneclothstep/Viewer APIs executed. Test-onlycompiledresolution readsactualpublishConfigmapsTRANSITIVELY, giving0src/160dist and18resolvedpublicentries. Full39map/JS/dtsfilesvalidated, notall39APIs executed. Firstcompiledcross-rooterroridentityassumptionandfirstbrowserunqualified-materialcallwere fixedinhelpers only andpreserved; no package/runtime repair.
+The bounded consumer declares workspace dependencies and creates ordinary local `node_modules` links. The root workspace and lock file are unchanged. Source resolution uses standard esbuild transformation, with no source plugin, alias or custom condition.
 
-Onecontextfingerprintssourceinputs plus6manifests/6tsconfigs. Actualunchangedrequest rebuiltfalse/transform0ms, scan24.873333ms. SourceLabel edit appearedonreloadandrestoredexactly; edittransform43.790917ms/elapsed70.192ms, restore56.859125ms/elapsed87.923916ms. Cold66.707416mstransform recordsinitialconsumerwhichthencorrectlyrefuseditsmisusedAPI; itisnotacleanfinalcold-performancecertificate. These localsamplesdo notclaimspeedup/GPUtiming. Editsfinishbetweenrequests/manualreload; hosttooling/setup changes require restart. Actualserver/contextclosedandViewerdisposedrefusal verified.
+The executed source CPU and browser graphs contain 231 own `src` inputs and zero `dist` inputs. The flow uses the native Surface, Canvas bounds, GPU material compiler, one cloth API step and Viewer. The test-only compiled resolver reads each transitive package's actual `publishConfig` map. That flow contains zero `src` inputs, 160 `dist` inputs and 18 public entry resolutions. All 39 export maps and matching JS/declaration files were checked; all 39 APIs were not executed.
+
+The first compiled helper incorrectly required cross-root error-class identity. The first browser consumer incorrectly called the qualified material setter on a legacy native scene. Both helper errors were corrected and their records preserved. No package runtime or build configuration was repaired.
+
+One context tracks source inputs, six manifests and six tsconfig files. The unchanged request reused its bundle with zero transform time; its file scan took 24.873333 ms. The edited label appeared after reload and the original label was restored. The edit transform took 43.790917 ms and total request time was 70.192 ms. Restore took 56.859125 ms to transform and 87.923916 ms overall. These local observations do not prove a general speedup or GPU execution time.
+
+The initial cold transform took 66.707416 ms, but that consumer then hit the API misuse. That is preserved first-run evidence, not a clean final performance certificate. Edits must finish between requests. Reload is manual; setup or host-tooling edits require a restart. The actual server and context closed, and the disposed Viewer rejected further clear calls.
 
 Existing NodeNext declarations/rootDir configurations are retained first. A read-only inspection of TypeScript external-library source emission found no actual build failure and no basis for a preemptive config refactor. If a real affected build fails, apply only the agreed scoped repair. New explicit compiled checkpoints must read publishConfig and resolve transitive own dependency entries to compiled artifacts; a direct dist root followed by source-default dependencies is mixed evidence. Ordinary dev consumers need neither that compiled-check resolver nor a custom source condition. No broader packed/archive/parity campaign was run.
