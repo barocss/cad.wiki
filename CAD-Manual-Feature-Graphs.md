@@ -212,3 +212,21 @@ node examples/cad-nurbs/boolean-extrusion-parameter-lifecycle-demo.mjs --source 
 ```
 
 Merged evidence `/Users/user/.barocss-ai/v3/evidence-915-cad/integration/demo-output/summary.json`. The snippet documents authentic demo names and the checked API; Planner did not rerun it. Whole graph0 input/Boolean/extrusion/native sources remain authority. Combined exact native/integrated availability went once to GPU and once to Loader. Actual consumer/editor adoption of these lifecycle-produced files remains separately unproven. Feature/node lifecycle, suppression, general rebinding, persistent topology/history, canonical feature/cache ownership, renderer and Solid/manufacturing support stay open under #551/#503.
+
+
+## Integrated feature replacement and dependency repair — #922
+
+**Prototype-integrated** at `6aa310a97e22d80a8092f5968114988bedd2c604`, [merged receipt6073675541](https://github.com/barocss/barocss/issues/922#issuecomment-6073675541). Immutable native `dc162723d313a708f649b9899b56482c34fc8a14` → `d9d0171d758d51db9a7322526a4fc96b8eaaafaa` was reconciled once in three commits; four final file objects match the native child, no repair. Public names are `transactBooleanExtrusionFeatureGraphFeatures`, `BooleanExtrusionFeatureOperation` and `BooleanExtrusionFeatureTransaction`.
+
+The exact transaction `{expectedRevision, revision, featureOperations}` stages explicit `upsert` of a complete admitted existing/new feature or `remove` of a starting feature ID. Downstream input/Boolean/extrusion references must be repaired explicitly in the same candidate. Starting logical/native identities and slots remain reserved. New logical feature/output-slot identities are fresh; original native A/B Curve names remain qualified by their feature context, never rewritten into a false global namespace.
+
+A working table can contain eight features, but the final current graph stays **exactly two Face inputs, one Boolean and one extrusion**, with its typed dependencies consumed and original parser/resolver/parameter lifecycle/native builders/serde unchanged. A complete eight-operation replacement worked at working8/final4; malformed final3/5 and working9 refused. Full previous-owned validation and final evaluator calls are separate work; no per-intermediate geometry commit or implicit cascade. This replaces the supported native chain, not an arbitrary multi-operation feature DAG, suppression, reordering, tombstone/history or persistent topology system.
+
+Actual saved915/source/file flow passed first affected native and separate merged Node22 builds/runs. Six authored/owned snapshots and31refusals retain earlier data;38 Source0 files cold-compiled. Source graph123 inputs, native built runtime124JS and three new names are separate observations. Real native UV material24→4→4.75 and extrusion3→4mm changed; identity-only replacements retained native output. UV area is dimensionless, not world mm². Original geometry/source IDs and failed candidate files remain intact.
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/boolean-extrusion-feature-lifecycle-demo.mjs --source <output-directory> --graph-directory <actual-915-saved-directory>
+```
+
+Merged evidence `/Users/user/.barocss-ai/v3/evidence-922-cad/integration/demo-output/summary.json`. Exact native/integrated availability went once to GPU and once to Loader. [Loader924](https://github.com/barocss/barocss/issues/924) exercises915parameter files only, not this new node output. Loader independently proposed a dedicated actual922graph→native extrusion→896preview→905Three bridge and must freeze/execute that consumer before claiming support. Full general part graph, canonical feature/cache, renderer/editor and manufacturing targets remain open under551/503. Planner did not run a new product campaign for this manual.

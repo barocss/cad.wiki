@@ -175,3 +175,10 @@ Planner delivered combined clean native/integrated availability once to GPU and 
 ## Native URL graph reader handoff — #919
 
 [Native receipt6072528445](https://github.com/barocss/barocss/issues/919#issuecomment-6072528445), clean `7f55a24898a938a3539cd4eda78c6d68459bdbc0` → `c63d09d08cc8686472f355e3b9a795b6fd19b060`, adds `loadBaroCadBooleanExtrusionFeatureGraph` to the existing native graph subpath. Actual local HTTP seven hashed903files/direct-reader comparison,21immutable progress events and14abort/callback/HTTP/length/body/UTF8/JSON/transport/native-budget refusals passed after first affected builds. No parser/renderer/global request state was added. True body/Content-Length limit1MiB and chunk guard4096 are separate from native canonical document transport limits. Sync native evaluation is not interrupted; a post-parse microtask abort check has no forced executed witness. Original text and owned native data stayed intact. Planner relayed this ready exact delta once to Integration after its actual terminal handle was observed. Separate merged proof is pending; actual915lifecycle-file consumption is not inferred from older903cases.
+
+
+## Feature lifecycle provider availability — #922
+
+Native `dc162723d313a708f649b9899b56482c34fc8a14` → `d9d0171d758d51db9a7322526a4fc96b8eaaafaa` is independently integrated at `6aa310a97e22d80a8092f5968114988bedd2c604` ([receipt6073675541](https://github.com/barocss/barocss/issues/922#issuecomment-6073675541)). Six actual node replacements/reference repairs/31refusals, current graph0/final4 native kinds and qualified original source names are proven. [Actual limits](CAD-Manual-Feature-Graphs#integrated-feature-replacement-and-dependency-repair--922).
+
+Combined exact native/integrated availability went once to both GPU and Loader. Loader924's authentic parameter lifecycle files prove915consumption, not these922node changes. A graph-to-Three bridge remains an explicitly separate module-created next consumer. Whole Shell GPU908 is still built source only, with its actual GL gate unrun under874denial. No old fixture, alternate target or copied geometry substitutes for a new operation-result proof.
