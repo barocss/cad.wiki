@@ -4,6 +4,16 @@
 
 # Original degree4 section display with dimensionless dual UV
 
+## New native trim candidate receipt — CAD1083
+
+[CAD1083 native receipt6086364869](https://github.com/barocss/barocss/issues/1083#issuecomment-6086364869), immutable `e9d59973512b06b7d67ed177487942b8ce6cb8c3` → `4b95cf6422b796af4fe7bd1f1f3611eba74405f7`, now supplies buildVLinearSurfacePlaneTrimCandidates and its owned validator. The producer reports its affected build and one new source/API/file flow passed after preserved TS2322 and negative-fixture expected-cause repairs. This is received native evidence, not a GPU replay or target adoption. Serial Integration adoption and subsequent merged-code availability are separate receipts.
+
+The result's World model is **schema0 with eight objects**, one original Support and seven world Curves. Model8 shorthand in the producer receipt is an object count. The complete1069 section, original source models, four natural boundaries/four interval children and shared cut remain authority; SurfaceUV sidecars are dimensionless JSON. Six logical UV vertices, seven edges and two oriented four-use cycles describe candidates relative to the stored UV graph. Whole coefficient-model position-gap proof and local21 D0/D1 observations have different authority; neither certifies world embedding, manifold Solid or ideal Plane half-space material classification.
+
+Existing GPU1082 remains an original world-Curve line display receipt with separate dimensionless sidecars. It does not prove rendering these two trimmed material regions. GPU1072's source-qualified forward-Face route freezes exactly one Surface/four Curves per source and its own profile/budgets; the new eight-object trim result and curved cut are not automatically admitted by that contract. Do not send dimensionless UV to world-mm tessellation, truncate original source to fit a display budget or render the untrimmed Support as an accepted trimmed Face.
+
+[CAD1098](https://github.com/barocss/barocss/issues/1098) is an active, before-code-frozen classifier for original dimensionless queries relative to the stored cut. It is not yet a completed public classification or GPU clipping provider. Its proposed exact uncertain-at-cap outcome must remain uncertain if later consumed; no guessed binary fill or ideal Plane substitution. A future GPU region-display card requires a named consumer, actual admitted classification/tessellation contract, full source/model binding, explicit copied display topology and budgets, and one actual visible region/boundary/retention flow. No such target request or READY runtime is established by this native notice. Retain this provider boundary in the existing1082/1083 context; no duplicate display Issue, old flow replay or new kernel.
+
 ## Actual target and existing capability
 
 CAD1069 final native receipt6084860680 supplies authentic `polynomial.actual-world.source0.css`, an original one-Curve Model0/mm named profile/poly_world, degree4, domain[0,1], fivepoles/equal original weights24000. Original request retains separate ruled Surface parent Model0 with THREE objects and Plane parent Model0 with ONE object; these count shorthands are not schema versions. SurfaceUV degree3 and PlaneUV degree4 sidecars are dimensionless JSON with original native Curve data, not mm Source0.

@@ -410,3 +410,54 @@ Neither order satisfies all base gates. Conditional dt 1/240 refinement and Chro
 The order question is answered: local volume error falls, but local stretch still fails. Another soft trial needs a new frozen question. Existing #830 upright static-box sweep and #829 coupled model discovery remain independent candidates. Actual Viewer #980 adoption makes cloth host #981 the product priority.
 
 Sole Integration may adopt static 574cd→4519, dynamic 4519→383f and order 383f→1c37 once, or one aggregate if all remain unadopted; never both. Local Integration `bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4` lacks 383f, 1c37 and Viewer 980/049a as ancestors. Shared render manifest and recordings WIP remain untouched. Under latest #674, an actual merge with native proof makes code available; unrun current UI, Save/Open and recovery checks remain **merged; integration validation pending**. That pending validation does not supply the missing soft-model GO. No product push, PR, pack, deployment, publication or release occurred.
+
+
+## CHARACTER-00 sweep reference — numerical pass, cost NO-GO
+
+[Pre-code contract](https://github.com/barocss/barocss/issues/830#issuecomment-6086223382), [tangent stop clarification](https://github.com/barocss/barocss/issues/830#issuecomment-6086237265), [oracle ambiguity policy](https://github.com/barocss/barocss/issues/830#issuecomment-6086300166), [native receipt](https://github.com/barocss/barocss/issues/830#issuecomment-6086588593). Exact delta: `e2965acb5af01383e0f9441f6f7c41f0449358d7` → `1817567e02432916295f3d517849a5947f3108d0`. Clean measured source: `540c9a06cdbf2e7a779b45a2d6a334ac72831212`, branch codex/physics-character-sweep-830. Only 31 new Physics-owned research paths; the original character files/results stay unchanged. No package, root, lockfile, CAD, GPU, Viewer or Integration edit.
+
+### First consumer and geometric contract
+
+The first consumer is an authored developer capsule-movement reference. The private query does not move a body. It supplies possible pre-movement hit information; no controller, step-up, grounding or 10° slope-rejection policy follows.
+
+- Capsule: world-Y upright, radius 0.15 m, half centreline length 0.35 m, no rotation during translation.
+- Copied scene: opaque revision and 0..32 static OBBs with stable unique IDs, SI centres/extents and near-unit XYZW orientation. Source quaternions remain byte-preserved; evaluation uses the same pure rotation as the independent Hamilton transform.
+- Query: copied centre/displacement in metres, displacement norm ≤2 m, exact revision and explicit known exclusion ID or null. Strict own data fields; invalid/stale/cap/accessor requests refuse with accepted geometry retained.
+- Result: clear or body ID, fraction 0..1, unit world normal and box/centreline witnesses. Fraction and normal are dimensionless; point/segment values are metres. These research field names are not a public ABI.
+- Initial overlap refuses the whole query. Initial touching returns hit0 even for zero or separating motion; a future controller chooses its movement policy. No penetration depth or depenetration is invented.
+- Candidate: 100-pass segment minimization plus separating-plane advancement, terminal gap 1e−14 m, cap 64 per box. Earliest fraction anchors the tie interval; lexicographic ID resolves hits within 1e−9 of that global minimum.
+- Independent reference: Hamilton products, exact piecewise quadratic segment minimum,120-pass convex fraction minimum and80-pass earliest root. Minimum gaps between 1e−14 and 1e−13 m refuse as unresolved. A first hit never skips another nonexcluded box's initial overlap.
+
+### Actual numerical and retention result
+
+All 22 frozen  cases pass:13hits,7clear travels and2complete overlap refusals. Cases include wall/floor, flat parallel movement, initial touch/away, step top/three-axis corners, true grazing versus +1 µm clear, Z15° floor/Y30° wall, ID ties in both orders, physically earliest hit, exclusion and 32 grazing fixtures.
+
+Maximum candidate versus independent fraction discrepancy is 3.764e−9; normal discrepancy 3.764e−8. Against the analytic tangent, fraction error 3.270458e−8 and normal error 3.270458e−7 satisfy the 1e−6 gates. Unique corner points match exactly. Witness gap≤8.022e−15 m, independently measured gap≤8.050e−15 m, normal-unit error≤1.111e−16. Maximum 23 advancement  iterations, below 64.
+
+Independent scalar/reference controls pass. Eighteen actual refusals plus copied input/state/output, unchanged query, getters 0, original near-unit and signed-zero quaternion state, cap1 diagnostic, complete all-box overlap retention and three near-tie permutations pass. Error codes belong to the private helper, not public PhysicsError. Two full campaigns repeat all numeric bytes, IDs, errors and sidecar fields exactly.
+
+### Actual canonical cost — failed first trial remains authoritative
+
+Node 22.22.0, clean 540c9a06, invoked from /tmp. Repository provenance comes from module location. Helpers stopped all numerical work. One full campaign warmup precedes three serial trials of 100 queries per 20 accepted cases. Full snapshot.query validation, geometry and returned copies are timed; scene construction, independent reference, hashes and output writes are excluded.
+
+| 32 identical grazing boxes | N | Whole-query p95, ms | Limit 2 ms |
+|---|---:|---:|---|
+| Trial1 |100|3.506584|FAIL|
+| Trial2 |100|1.102958|pass|
+| Trial3 |100|1.070167|pass|
+
+Median 1.102958 ms, min–max 1.070167–3.506584 ms. Every other case/trial meets 2 ms. ALLthree must pass; this is **bounded NO-GO**. Later warm values cannot replace the failing trial. JIT, allocation and repeated geometry are unmeasured hypotheses, not established causes or separated cost phases. No GPU/FPS claim. The conditional actual Chromium flow did NOT start; its prepared driver is unexecuted source.
+
+### Raw evidence and first failures
+
+Two explicit little-endian F64 files total 7048 bytes. They preserve original geometry/query inputs and numeric output bits; IDs/revision/exclusion/errors have explicit JSON metadata. The decoder imports no candidate, snapshot or fixture and independently recomputes all 22 chosen outputs, global earliest/ties, memberships, witnesses, fractions/normals and SHA. Saved-evidence decode passes. First-dirty and clean raw hashes agree. These captured primary buffers contain zero negative-zero values; the separate original signed-zero snapshot control passes.
+
+The first dirty campaign passed 22 cases but used 100 warmup campaigns, so that cost is not the frozen canonical result. Read-only review found a three-hit pairwise tie chain: reordered inputs could choose different IDs and a hit 1.6e−9 beyond the true earliest. Exact counterexample inputs/results remain saved. The repair anchors ties to global minimum, with a three-order regression control. Other repairs align near-unit evaluation with Hamilton rotation while preserving original q, require analytic-hit presence, compare complete ID/error/metadata repeats and restore the single warmup. No scene, cap, tolerance or acceptance target was retuned. Original primary F64 bytes stayed the same. Pre-code clarifications and a file-generation path failure are recorded. Final read-only review found no further material defect and confirms NO-GO.
+
+### Delivery and next experiment
+
+#830 stays OPEN. Public query #1062, controller #1064 and actual Viewer #1065 stay PLANNED. The original raw step tilt/slope-policy failure remains unchanged. Numeric-only success does not meet selected-query GO because one Node cost trial failed and the conditional Chromium gate is unrun. No public API, actual Viewer display or publication is admitted.
+
+Next private question: can EXACT identical copied geometry reuse work while preserving every original ID, exclusion, original bits, all-box initial overlap and global-minimum ties under the same single-warmup/2 ms gates? It is unfrozen and unimplemented. Do not discard duplicate fixtures or claim a measured cause/fix. A new contract within existing #830 is required; #1062 already covers later public delivery.
+
+Local Integration `7c8a1446139b02df52c56628da488056d8b3839f` lacks raw e296, new 1817 and Viewer 980/049a as ancestors. Shared render/recording WIP remains untouched. Sole Integration can adopt bc38→e296 and e296→1817 once, or an unadopted aggregate once; never both. Latest #674 permits downstream code after an exact actual merge retaining native proof and the necessary model/API GO. Current Integration UI/Save/Open/recovery remains separately tracked as **merged; integration validation pending** after such a merge. That pending validation does not supply missing query GO. No product push, PR, pack, deployment, publication or release.
