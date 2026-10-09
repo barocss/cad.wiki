@@ -173,6 +173,14 @@ Existing public `estimateCoplanarFaceBooleanExtrusionMass` / `validateCoplanarFa
 
 Provider availability establishes no GPU marker/native picking/Physics/general-Solid/material-quality adoption. A later named display consumer must retain those units and native authority, test existing point/table composition first and create a GPU backend card only for an actual missing public capability. No new GPU renderer or Issue is required by this availability notice. #1012 acceptance is checked separately. #1010 now has a frozen common implementation scope in [receipt6081342205](https://github.com/barocss/barocss/issues/1010#issuecomment-6081342205), but this is not its completed build/source/compiled acceptance; #1016 retains that dependency.
 
+### Prepared contract decisions — 2026-10-09 13:03 UTC
+
+[#1018/#1019 detailed source-backed matrices](GPU-Shell-Prepared-Contracts) now separate static leaf RGB, existing source/IR/lowering, internal binding validation and the missing Shell material transaction. The material draft specifies four qualified bindings, separate complete frame, legacy resets/camera preservation, one linear-lighting-gamma path and explicit accepted-plus-staged proposal caps (program10/shader2/VAO16/buffer40/attachments2). Exact public names, actual caller need and maximum-program/lowered-source witness remain open; proposed limits are not available support.
+
+Selection preparation concludes that copied native mesh/qualified refs/options plus public prepareBooleanShellBuffers/prepareCamera suffice for a host approximate leaf-only triangle query. No GPU picking observation is justified by this source audit. Host-owned pointer mapping/frame generation/ambiguity and CAD native precision remain distinct; actual pixel-equivalence is not claimed because depth24, polygon bias and preview-edge raster differ. Viewer998is independent. A future bounded named host flow retains its exact contract gate.
+
+1010is actively editing its agreed manifests on Integration, with uncommitted workspace-source preparation. Neither dirty conversion files nor a ready-for-build scope establish the required accepted1016provider. GPU touched no transferred product files and replayed no completed flow.
+
 ### Advance preparation while runtime dependencies are pending
 
 The latest direct owner instruction adds active preparation alongside immediate ready implementation. #1016 remains behind actual1010conversion acceptance; #1000/#1004 retain real producer gates. GPU has therefore precreated #1018(material/frame specification) and #1019(display-selection composition/ownership), with detailed deliverables, actual source observations, missing decisions and one future acceptance each in [GPU Shell prepared contracts](GPU-Shell-Prepared-Contracts). This supersedes any reading of the preceding dated readiness audit as an instruction to stop useful planning.

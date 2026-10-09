@@ -37,6 +37,35 @@ Authentic #927 graph with two selected #896 leaves and repeated local native IDs
 ## Completion of preparation / implementation start gate
 Publish the decision table and exact proposal/open decisions in GPU Wiki and this Issue. Implementation starts only after a concrete consumer need, complete public contract, actual providers and owned clean paths are settled. No required API name/version is invented in this preparation card. If the gap remains justified, convert this same bounded card with its frozen implementation scope or link one necessary child; keep history. No publication or broad gallery/performance/packed/Review campaign.
 
+## Source-backed material preparation — #1018
+
+Checked immutable accepted GPU source in clean native tree71d895fa735bd64f4ea004b70de602dce044d6c9, whose Shell/compiler blobs are inherited from the accepted941/974/975providers. Integration is actively editing six manifests for1010; those uncommitted files are not provider acceptance and were not changed by GPU. No runtime experiment was repeated. Two initial guessed filenames (mesh-material-binding.ts/native-mesh-draw.ts) were absent; actual implementations are mesh-material.ts and mesh-shaders.ts. This was source discovery, not a build/product failure.
+
+| Requirement | Actual current capability | Proposed responsibility |
+| --- | --- | --- |
+| Different static leaf colors | BooleanShellSceneEntry has RGB and explicit edge color; lit-color shader already supported | Caller/GPU existing scene, no new code needed |
+| Source parsing, reconstructed imported IR and trusted lowering | Public compileMeshMaterial/validateMeshMaterialIR/lowerMeshMaterial, IRversion0/profilemesh-opaque-fragment-v0 | Reuse existing GPU compiler |
+| Uniform binding validation | MeshMaterialBinding type is public; validateMeshMaterialBinding function is internal in mesh-material.ts | Reuse internally; do not invent a public validator export |
+| Shader and uniform application | Internal materialMeshShaders/applyMeshMaterial already used by MeshRenderer/PrimitiveSceneRenderer | Reuse GPU lowering/lighting; no new kernel |
+| Qualified Shell material application | Shell scene only admits ref/native/color/edges; shared fixed program has no binding state | Exact additional GPU transaction only if caller needs authored materials |
+| Viewer/Loader Shell appearance | First Viewer998appearance is RGB/lighting; routing/file persistence has separate ownership | Owner's later consumer contract, not a prerequisite for998 |
+
+### Concrete draft decisions, not an available API
+
+**Proposed separate complete frame:** exact own plain fields `{version:0,scene,options,materials}` where scene stays existingBooleanShellSceneInputV0 and options stay existingBooleanShellSceneOptions. Materials is a dense0..4array of exact `{ref,binding}`. Ref is the existing four-field BooleanShellLeafRef, unique and present in the candidate scene; missing/wrong revision or duplicate qualification refuses the whole frame. Empty native leaves remain admitted and may retain a binding with no geometry draw. Empty scene requires empty materials. A missing binding uses its existing scene RGB. Ref equality is case-sensitive and does not depend on native IDs or source shaderId. The caller still owns actual CAD graph association. No particle/cloth/primitive frame cohabitation is proposed here.
+
+**Proposed compatibility:** additive complete-frame mount/update/getter names remain undecided until the actual caller contract. Full complete-frame replacement commits scene/options/materials together. Existing `update(scene,options)` preserves its legacy no-material behavior and clears accepted bindings after successful replacement; rejected update retains everything. `setOptions`, resize and render retain complete copied appearance. Disposal is idempotent. CPU getters remain available after context loss as currently documented, while new GL work/readPixels refuse and remount is required. No mutation of sceneV0's exact entry schema, native F64/control/UV/IDs or caller source.
+
+**Color and authority:** reuse materialMeshShaders, which replaces the existing color gamma-decode term with already-linear trusted material expression, then applies existing lighting and one gamma2.2 output encode. Source RGB literals are decoded by the current compiler. Fixed RGB without a binding remains byte-compatible with existing shaders. Original hard normals and rawXYZ/mm positive scale/translation remain. True-edge preview uses its existing flat RGB; material expressions do not color edges or interpret native UV.
+
+**Proposed work/handle admission:** keep the existing four-leaf/native geometry limits and77568geometry-array bytes per frame; staged plus accepted geometry is at most155136derived-array bytes. Per binding keep current64KiB source,16floatuniforms,16locals,256charged work/depth16 and internal own-data8192visits/depth24. Four material sources total≤262144UTF8bytes per frame; copied accepted plus candidate≤524288source bytes, excluding object overhead. Up to64uniform slots per frame. Each lowered fragment plus declarations must additionally be≤65536UTF8bytes before GL allocation (a proposed new admission check, not measured support).
+
+At most four triangle programs (one per occupied leaf including shared default) plus one shared edge program; accepted plus candidate live programs≤10. Compile sequentially and detach/delete temporary shaders after each link; live temporary shaders≤2. Keep VAO≤16,buffer≤40,FBO/texture/depth≤2 each across accepted/candidate. This is an explicit proposal to widen only program admission from current4to10, with a future maximum-material/late-failure actual witness; it is neither a physical memory/performance measurement nor automatically granted support. No global or persistent program cache is needed.
+
+**Atomic failures:** retain current whole candidate framebuffer/geometry staging; validate source/IR/ranges/qualification before allocating. MeshMaterialError retains actual INPUT/IR/UNIFORM/BUDGET/RANGE categories; scene schema/ref/native failures retain RangeError; allocation/GL/lifecycle failures retain GPUError and current UpdateResult shape. Getter traps are rejected without invocation. A fourth-leaf or final-edge program failure must release only candidates and restore accepted frame/pixels/metadata/resources, including after a failed resize. No two-phase host apply pretending to be one GPU transaction.
+
+**Open gates:** actual named caller/source-uniform scenario; accepted complete public method names and version; maximum-program/lowered-text admission witness; precise resize failure behavior; clean source-default/compiled-checkpoint provider receipts. These decisions are detailed preparation, not a claim that1018implementation is ready. When settled, use the authentic two-leaf source acceptance already defined in the card.
+
 ## Shell selection card — #1019
 
 # Prepared GPU roadmap card — qualified Shell display selection decision
@@ -62,6 +91,30 @@ Authentic927two-leaf/current896mesh controls with a real hole and overlapping pr
 
 ## Completion of preparation / implementation start gate
 Publish the existing-capability/ownership matrix and decision in Wiki/Issue. Exact named consumer query semantics and998relationship must be settled before any GPU implementation. Choose and record one outcome: caller composition/no GPU delta; precise missing observation with frozen additive DTO/API; or blocked native precision dependency. Keep unresolved decisions explicit. This card is not a promise of certified picking or an implementation assignment to Viewer/CAD.
+
+## Source-backed selection decision — #1019
+
+A reused scoped read-only helper inspected acceptedc1bd3a48cf9ca89f5640952608b2b88bdb88e418 via git show, with no product writes or producer/renderer execution. Root owns this final specification. **Decision: current public data is sufficient for a host-owned approximate qualified-leaf triangle selector; no new GPU observation API is justified by that scope.** This is a source/composition decision, not actual pick correctness or a Viewer feature claim.
+
+| Observation needed | Accepted public capability | Exact source |
+| --- | --- | --- |
+| Mesh and complete leaf qualification | copied renderer.scene includes native mesh positionsMM/indices and graph/revision/feature/output tuple | boolean-shell-scene-renderer.ts scene getter; boolean-shell-scene-input.ts types |
+| Actual derived display coordinates | public prepareBooleanShellBuffers reproduces admitted F32positions/U16indices from rawXYZ×scale+translate | index.ts; boolean-shell-buffers.ts; native-mesh-buffers.ts |
+| Accepted camera/conversion | copied renderer.options includes required camera, mmToSceneUnit and translate | Shell renderer options getter |
+| Actual projection | public validateMeshCamera/prepareCamera yields column-major F32view/projection | index.ts; camera.ts |
+| Bounds and empty | copied aggregate bounds; empty checks every entry's triangle count | Shell renderer getters |
+| CSS/backing dimensions | host owns supplied canvas.width/height and CSS rect; GPU has no width/height getter | Shell resize and host canvas |
+| Pixel/native precision | readPixels exposes RGBA only; no depth-readback/unprojection/pick API | index exports and renderer readPixels |
+
+### Proposed host semantics and remaining limits
+
+Use actual indices rather than AABBs, so genuine holes and empty outputs remain misses. Host handles CSS→backing pointer conversion, clipping and two-sided triangle queries with actual public camera matrices and derived positions; no native coefficient mutation, implicit unit/axis transform or new renderer. At most4leaves/1152triangles. Return complete current qualified leaf lineage; derived triangle index is temporary display bookkeeping, never persistent native identity. Host increments an accepted-frame generation after scene/camera/resize replacement and refuses older results even if native graph revision is unchanged. No GPU-owned token or automatic graph association is assumed.
+
+Rendering has DEPTH_COMPONENT24, opaque fillsLESS/depth-write/culling-off; all fills precede true-edge preview linesLEQUAL/no-write. Fills with edges enable polygonoffset(1,1). Therefore close/intersecting/equal-depth candidates need an explicit host ambiguity policy; input-order fill ties, depth quantization, polygon bias, clipping and edge rasterization cannot be presented as exact CPU/pixel equivalence. This initial proposed selector returns leaf-only filled-triangle candidates; genuine edge identity and exact native ray/UV/topology require separate CAD/consumer contracts. Bounds-only or RGBA color matching are not acceptable substitutes.
+
+Copied scene/options/bounds/empty are readable after context loss until disposal, but the host must observe its owned canvas loss event and disable visible picking until a valid presentation exists. Current GPU has no public lost-state getter; that omission does not require a new API because the host owns the canvas event. Use renderer.resize for backing dimensions, not arbitrary canvas mutation. Existing Viewer projectNativePoint/pick methods apply only to its Surface/Curve inventory; they are not generic Shell queries.
+
+**Ownership/result:** host/Viewer owns pointer mapping, clipping/ray math, ambiguity, frame generation, qualified graph association and selection feedback. GPU supplies accepted copied data/matrices/admitted buffers; CAD supplies certified native queries/tolerance/topology. Do not make Viewer998wait for a new backend. A bounded actual host flow can use the previously defined authentic two-leaf/hole/near-far/camera/stale controls once its named consumer, exact ambiguity/tolerance/result DTO and owned example paths are frozen. Edge selection and native certification remain unresolved separate requirements. No public pick function, runtime acceptance or broad campaign was added here.
 
 ## Ordered preparation checklist
 
