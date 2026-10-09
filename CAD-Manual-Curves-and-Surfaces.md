@@ -1,5 +1,28 @@
 # Surface regions and wide Curve refinement — local integration
 
+## Native local curvature — #984
+
+[Native receipt](https://github.com/barocss/barocss/issues/984#issuecomment-6079599142) records the first CAD build and actual Source0/JSON/built API flow at `a7799039e258a5f7d73c81e65977ccb90e912e32`: 10 analytic families, 41 accepted queries, 18 expected refusals. Integration and actual analysis displays are separate.
+
+```ts
+const curve = cad.evaluateCurveCurvature(originalCurve, parameter);
+// derivatives, speedMM, unitTangent, curvaturePerMM, curvatureVectorPerMM, radiusMM
+const surface = cad.evaluateSurfaceCurvature(originalSurface, u, v);
+// derivatives, unitNormal, normalizedMetric, normalizedSecondFormPerMM,
+// meanCurvaturePerMM, gaussianCurvaturePerMM2, principalCurvaturesPerMM, umbilicDiscriminant
+```
+
+Each query uses the unchanged actual D2 once and retains its fields bitwise. Curve curvature is nonnegative in1/mm, its vector points towards the local curvature centre, and radius usesmm. Exactzero curvature gives null radius; zero tangents refuse. Surface normal follows native du cross dv. II uses that normal dot second partials. Outward sphere radius2 has mean/principals-0.5 and Gaussian0.25; U reversal flips normal/mean/principal signs and preserves Gaussian.
+
+The normalized metric, normalized second form and scaled principal discriminant retain actual numbers. A negative discriminant clamps tozero only within its recorded roundoff bound, with the raw value and flag retained. Finite/nonzero arithmetic guards and regularity checks refuse uncertain or unrepresentable required data. `NativeCurvatureError` codes are DERIVATIVE/REGULARITY/ARITHMETIC; actual D2 admission/native/continuity causes remain attached.
+
+The flow checked genuine straight/rational circle/parabola/plane/saddle/rational cylinder/rational sphere geometry, domain changes and U reversal, cold source/query/results files, independent output ownership, getterCalls0, six built public runtime/type names and actual finite-D2 curvature/radius/Gaussian arithmetic failure. Local analytical tolerance1e-7*max(1,expected magnitude) is not a global certificate. No torsion/principal directions, patchG2, topology/Solid orientation or manufacturing/display acceptance.
+
+```sh
+node examples/cad-nurbs/local-curvature-demo.mjs --source /tmp/cad-local-curvature
+```
+
+
 ## Native analytic second derivatives — #971
 
 [Native receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) records the first successful CAD build and actual source/file flow at `1d23a72e279d06aa3ba789ed301e80f19cc1251d`: 23 fixture families, 86 accepted queries and 41 expected refusals. [Local Integration receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079414207) confirms the first Node22 build and same86-query flow at `f44e5bb8967207acf8c029b54acaeccf6bee519e`. Target consumption remains separate. [CAD-owned product roadmap](CAD-Product-Roadmap) tracks the next work.
