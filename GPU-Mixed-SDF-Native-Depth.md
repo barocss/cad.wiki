@@ -4,7 +4,7 @@
 
 ## Status and product need
 
-PLANNED provider specification. No mixed renderer API, frame or runtime support is implemented by this page. [Render Editor Stage 5](Render-Editor-Product-Roadmap#10-stage-5--true-mixed-sdf-and-native-cad-depth) names the concrete future task: original SDF scene source and an original CAD asset must occlude each other in one view. Current editor startup [#1047](https://github.com/barocss/barocss/issues/1047) uses existing source1 rendering and does not depend on this provider. CAD Editor [#1043](https://github.com/barocss/barocss/issues/1043) also remains independently deliverable.
+READY direct GPU implementation under the final before-code freeze below. Earlier proposals are preserved as dated preparation. Native completion, Integration, Viewer/editor adoption and publication are not yet claimed. [Render Editor Stage 5](Render-Editor-Product-Roadmap#10-stage-5--true-mixed-sdf-and-native-cad-depth) names the concrete future task: original SDF scene source and an original CAD asset must occlude each other in one view. Current editor startup [#1047](https://github.com/barocss/barocss/issues/1047) uses existing source1 rendering and does not depend on this provider. CAD Editor [#1043](https://github.com/barocss/barocss/issues/1043) also remains independently deliverable.
 
 GPU owns a bounded common-depth provider contract and future isolated backend changes. Viewer owns any public mixed-mode facade. Render Editor owns authored documents, draft/apply/save/open and file references. Integration alone adopts provider changes and writes shared paths. This preparation transfers no paths and creates no editor or library Work.
 
