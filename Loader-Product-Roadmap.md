@@ -31,11 +31,12 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#961 affine copies / Three](https://github.com/barocss/barocss/issues/961#issuecomment-6077764755) | Child `8f55481b9f56c45de7346b79fd8e4ae22cf32fed` | CLOSED; merge `a24dc08056533d995b9c33b0167c557ae7e14198` | Seven authentic native source files; fourteen independently visible original/copy objects |
 | [#966 linear patterns / Babylon](https://github.com/barocss/barocss/issues/966#issuecomment-6079117267) | Child `3855b4105d7f4a78b291306f1c05ed3fc67df41a` | CLOSED; merge `d1a6cd97dbe51c5f30d85a367547ccb1b8281ced` | Six whole native Models,24selected members and37owned meshes because pair projections retain extra seeds. Actual visibility36–754pixels, frame3107021861 |
 | [#973 circular patterns / Pixi3D](https://github.com/barocss/barocss/issues/973#issuecomment-6079286944) | Clean child `93e7b43e0978f012094e5dc85caa0e80e7157f8c` | CLOSED, local `d3b8530a20f2fd47ee962b10f850e970980c176e`; [Integration receipt](https://github.com/barocss/barocss/issues/973#issuecomment-6079651949) | Seven native Models,25visible selected members,31owned meshes; actual merged-head WebGL2/refusal/disposal passed. Combined3059pixels/frame473189518 |
-| [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982) | Frozen before implementation | Pending | Required reusable API: direct whole-source loading beyond the legacy four-object display limit |
+| [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371) | Clean child `6c15756919895b3d5c837f773b7decf72d5d21f2`; native tests and three target flows passed | Pending | Public capacity v1 accepts whole native Models up to16; authentic5-member files load directly in all three engines |
+| [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988) | Planned after #982 integrated receipt | Pending | Current input/entry guide, typed consumer and minimal public-export Three host |
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
-The current concrete gap is direct whole-file consumption. Native CAD source0 already permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. Valid five-member pattern files therefore need pair projections in #966/#973. #982 will replace that workaround for callers who opt in to the new bounded profile.
+The current concrete gap is direct whole-file consumption. Native CAD source0 already permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. Valid five-member pattern files therefore need pair projections in #966/#973. The verified native #982 child supplies the bounded opt-in profile and direct complete-file target proof; local Integration acceptance is pending.
 
 ## Stage 1 — complete native sources in existing engine adapters
 
@@ -76,9 +77,26 @@ Completion requires:
 3. Actual headed HTTP/WebGL2 flows in Three0.186.1, Babylon9.29.0 and Pixi3D2.5.0/PixiJS7.2.4. Each target must show every selected member, compare its actual buffers, retain accepted source/frame on refusal and dispose only owned resources once.
 4. Clean native parent→child receipt, then separate Integration affected build/short merged-head receipts. API implementation, target proof and local integration are recorded separately.
 
+### Stage1 actual native result
+
+[Exact native receipt](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371): clean `a1c89e604287d1204a8f6c1c7ad66f6507cbc759` → `6c15756919895b3d5c837f773b7decf72d5d21f2`, 16 interop-owned paths. Node22 CAD/interop builds, lint,12/12 focused contract checks and four original saved-file/public-owned/native-neutral checks passed. Actual native/neutral CPU tests cover16objects and17declaration refusal, unchanged default behavior, nested option snapshot, sample/Float32/prefix guards and separate wrapper/GLB limits.
+
+| Actual headed target | Direct whole files / selected members | Visible pixel range | Combined pixels / frame hash | Tracked owned disposal |
+|---|---|---|---|---|
+| Three0.186.1 WebGL2 | 4 /20 | 24–1058 | 6162 /1246420879 | 20 geometries,20 materials once;4 Groups removed |
+| Babylon9.29.0 WebGL2 | 4 /20 | 24–1058 | 6162 /1518714801 | 20 meshes,12 unique materials once |
+| Pixi3D2.5.0/PixiJS7.2.4 WebGL2 | 4 /20 | 11–256 | 1762 /1127089073 | 20 meshes,20 geometries,20 materials once;4 roots destroyed |
+
+Each actual target fetched the pinned complete source files over HTTP, selected all members by source-key/native-ID, and used zero pair projections. Each12invalid candidates retained accepted source/scene-or-stage/frame. Double disposal retained caller engine/renderer/canvas and unrelated resources; GL errors and browser warnings/errors were zero. Headed target proof uses the authentic5-member files; a16object headed GPU flow is not claimed. Two preliminary tests used invalid authored collapse fixtures outside existing compiler/sampler coordinate bounds; legal input reached and proved the intended Float32 refusal. The final clean-head and browser gates had no failure/retry.
+
+- [x] Frozen public profile and actual file hashes.
+- [x] Native implementation, actual exported declaration, preserved default/limits and focused checks.
+- [x] Direct complete-file Three/Babylon/Pixi3D target proof and resource lifecycle.
+- [ ] Local Integration adoption and its actual merged-head acceptance.
+
 ## Stage 2 — usable public SDK contracts and host examples
 
-Start after Stage1's native contract is fixed and actual support is known. Create a focused documentation/host-consumer Issue after checking existing cards. Do not invent a new facade when current entry APIs satisfy the host.
+Issue [#988](https://github.com/barocss/barocss/issues/988) is duplicate-checked and planned. Start product host work after #982 has an exact integrated receipt, then freeze the actual integrated parent, source hash/member IDs, public entry imports and typecheck/browser commands in Issue/Wiki. Current entry APIs supply the host functions; this stage improves their current contracts and examples.
 
 Outputs:
 
