@@ -45,8 +45,9 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 | Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; own #908 renderer separately integrated with actual GL |
 | Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908/#874 integrated; #941 active; #974/#975 CPU integrated |
 | Typed compile-time material locals | [Exact locals contract](GPU-Material-Locals) | #975 CPU integrated; rendered adoption separate |
-| Editable material source reference consumer | [Frozen authoring consumer](GPU-Material-Authoring-Consumer) | #989 native reference consumer complete; local Integration/product adoption separate |
-| Native analytical Curve query display | [Frozen Curve diagnostics reference](GPU-Native-Curve-Diagnostics) | #1009 active frozen contract; implementation/actual acceptance pending |
+| Editable material source reference consumer | [Frozen authoring consumer](GPU-Material-Authoring-Consumer) | #989 locally integrated at `efb5f7d0bbc41aae2a45def401af29e9f8072d6f`; product/commercial editor adoption separate |
+| Native analytical Curve query display | [Frozen Curve diagnostics reference](GPU-Native-Curve-Diagnostics) | #1009 native analytical reference complete; Integration/Viewer adoption separate |
+| Source-development and explicit compiled checkpoints | [GPU roadmap dependency phase](GPU-Product-Roadmap#10-source-development-conversion-and-bounded-checkpoint-migration) | #1010 narrow conversion portions temporarily Integration-owned; #1016 planned behind actual manifest/build receipt |
 | Derived simulation cloth display | [Frozen cloth-layer contract](GPU-Cloth-Layer) | #979 locally integrated at2503bbcb; Viewer/host adoption separate |
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
@@ -57,6 +58,12 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 ## Version and verification checkpoint
 
 Current verified application checkpoint: #553 `c7b958f8`, retaining #556 camera behavior and exact full/native/browser/file/history/reader gates. Latest independently verified CAD native package: #558 `f4ef7066`, including #553/#554/#555/#557. Those native children await GPU serial current-host integration. #558 equality/anchor constraints are native verified; #559 driving axis dimensions are active, not completed. Source version, native Model version, IR schema, packet version, document version and file format are distinct.
+
+## Current source-development ownership checkpoint — 2026-10-09
+
+The [#1010 narrow transfer](https://github.com/barocss/barocss/issues/1010#issuecomment-6080987143), inspected at `574cd2496b2444533f54378ca04029f04094d74d`, permits sole Integration to change GPU package source-default/compiled publishConfig entry maps, a minimal tsconfig repair only after an actual failure, and only README entry-point instructions. GPU preserves all other source/example/API ownership and avoids overlapping those conversion portions until the immutable result. This is an ownership receipt, not a source-default build/adoption claim.
+
+[#1016](https://github.com/barocss/barocss/issues/1016) remains PLANNED until the actual #1010 manifest/emitted-build receipt. The future bounded helper/#989/#1009 migration must label explicit compiled publishConfig providers and their real hashes, refuse missing compiled files and avoid source/stale-dist substitution. Ordinary source imports/watch behavior remain #1010-owned; historical compiled receipts stay immutable. Simulation #1000/#1004 likewise require discovery GO, adopted CPU producer and exact agreed DTO before GPU code. See the roadmap dependency phase for gates and immediate automatic continuation.
 
 ## Manual update rule
 

@@ -1,6 +1,6 @@
 # Current CAD functional backlog
 
-[CAD 담당이 직접 관리하는 상세 제품 로드맵](CAD-Product-Roadmap) — 단계별 산출물, 완료 조건, 의존성, 다음 이슈 선택 기준.
+[CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
 ## Current native geometry checkpoint — 2026-10-09
 
