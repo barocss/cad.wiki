@@ -48,6 +48,7 @@ This table records source-backed Issue receipts checked on 2026-10-09. Consumer 
 | [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) | Uniform-density construction mass and centroidal inertia | Integrated `574cd2496b2444533f54378ca04029f04094d74d`; six analytic families/26 refusals. Material/Solid/consumer certification remains separate |
 | [#1012](https://github.com/barocss/barocss/issues/1012#issuecomment-6081372343) | Principal inertia and representative world axes of actual construction tensor | Integrated `c1bd3a48cf9ca89f5640952608b2b88bdb88e418`; eight families/21 refusals. Consumers/stable axes/material/Solid remain separate |
 | [#1014](https://github.com/barocss/barocss/issues/1014#issuecomment-6081454619) | Unlike section knot alignment followed by actual rational ruled Surface | Native repaired head `dc8687fab2c3106be5721b5a98a75f491736e4b4`; six families/22 API refusals/actual952 guard. First fixture-ID failure preserved; one-line repair and same-flow retry passed |
+| [#1013](https://github.com/barocss/barocss/issues/1013) | Source-qualified exact opposite shared curved boundaries of NURBS patch Faces | CAD-frozen active. Actual Source0/511/509/672 full-bit correspondence, original references and additive endpoint classes. No native result yet |
 
 The direct native Model contains Curve/Surface geometry. It is not the full commercial Part/Body/Feature/Assembly/Drawing document. Keep geometry IDs, source context, topology references, instance poses and derived display indices distinct.
 
@@ -103,7 +104,7 @@ Define geometry references, original Edge intervals, UV pcurves, loop orientatio
 
 Sewing needs explicit pairing/gaps/orientation/free boundaries/non-manifold diagnostics. Coordinate overwrite or forced welding is not general sewing. Local paired incidence, closed Shell, manifold Solid and inside/outside classification need their own checks. Revalidate stale topology references.
 
-[Candidate #1013](https://github.com/barocss/barocss/issues/1013) proposes exact common-boundary adjacency of owned NURBS patch Faces. It is planned, not implemented; inspect actual providers and freeze a supported source/parameter/identity profile before code.
+[CAD-selected #1013](https://github.com/barocss/barocss/issues/1013) is frozen and active after actual511/509/622/672 inspection. Two through four owned C1 NURBS patch Faces retain separate Source0 Model5 and source-qualified local references. Explicit opposite full-boundary pairs use complete actual Curve reversal/degree/domain/knot/pole/weight bit correspondence. Same-direction uses, partial domains, reused/third uses and unproved equal shapes refuse. Only explicit exact endpoint associations form additive classes; original vertices/curves/pcurves are never welded or renamed. Parent uses/pcurves have no standalone IDs, so context/Face/edge/boundary identifies them. Actual diagnostic observations do not prove entire-edge equality. The output is open-patch local incidence, not general sewing/manifold/Solid/G1/G2.
 
 ## Stage 4 — Intersections and trims
 
@@ -167,4 +168,4 @@ Actual TypeScript execution still needs the existing capable bundler/runner; ord
 6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
 7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → source inspection of #1013 curved Face adjacency. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
+Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → active #1013 curved Face adjacency. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
