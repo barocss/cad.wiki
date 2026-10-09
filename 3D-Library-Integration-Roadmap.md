@@ -146,6 +146,8 @@ This table is distinct from Verified local completion above. No current integrat
 | [#1081](https://github.com/barocss/barocss/issues/1081) | `ae77cdb517c6e9d3e94d2ebf2dcc361233931708` | 11owned paths; explicit 1..4 qualified shared-extrusion outputs and separate display generation; native coincidence/solo bounds remain explicit | [receipt](https://github.com/barocss/barocss/issues/1081#issuecomment-6085804220) | Pending integrated package/app/screen/file/refusal/recovery |
 | [#1066](https://github.com/barocss/barocss/issues/1066) | `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e` | 6owned paths; source errors separate from Preview notice, retained Retry/Details versus unavailable Restore UI | [receipt](https://github.com/barocss/barocss/issues/1066#issuecomment-6085804804) | Pending integrated package/app/screen/file/refusal/recovery |
 
+| [#1088](https://github.com/barocss/barocss/issues/1088) | `bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4` |10owned CAD Editor paths; extrusion upsert/remove and resultingrevision viewrepair, nextsource-fullfacade parent available | [receipt](https://github.com/barocss/barocss/issues/1088#issuecomment-6085919321) | Pending integrated graph/UI/fullfile/refusal/recovery |
+
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
 - [ ]1045: actual current package/app/full native inventory/qualified selection/Fit/Download→freshOpen→re-edit/refusal/recovery.
@@ -163,3 +165,7 @@ Source1071code is present for editor facade work; world/UV section1069does not c
 - [ ]1066: actual sourceerrors/Previewnotice/Retry/Details/Restore/file/draft/focus/recovery UI.
 
 These are open674followups, not unexecuted passes or code dependency blockers. No new current integrated build/browser/file/recovery checks ran in these merge-first steps. No genericSolid/topology/Viewertransaction/suppression/capacity/publication certificate.
+
+- [ ]1088: current extrusionAdd/Edit/Remove/resultingrevision viewrepair/modal/focus/history/refusal and genuinegraphSave/Open/re-edit/recovery follow-up in674. Native source003/compiled001 andearlierinvalidhost/pre-finalfocus/layoutreceipts remainseparate.
+
+1088exact2642→eb993f5e codewasmergedoncebbfd8b6d, withimmediate assignedCAD Editor+Planner toolacceptednotices. Core1071isalsoactuallypresent fornextsource-fullSurfacefacade; neither entry assertsa newcurrentUIpass. Currentlastcodeheadbbfd8b6d. Earlier12verifiedscopesremainseparatefrom11merge-firstpendingcodeIssues.
