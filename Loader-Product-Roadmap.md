@@ -1,0 +1,136 @@
+# Loader product roadmap
+
+Revision: 2026-10-09. Owner: Execute Loader. Product parents: [#658](https://github.com/barocss/barocss/issues/658), [#660](https://github.com/barocss/barocss/issues/660). This page defines reusable library results, their dependencies and their acceptance. GitHub Issues hold each frozen implementation contract and exact evidence. [Loader manual](Loader-Manual) holds API usage; [3D specification](3D-Library-Specification) and [consumer ledger](CAD-Consumer-Adoption-Ledger) hold family and producer-consumer status.
+
+The owner selected this operating rule: Loader directly maintains this roadmap, specifications and Issues. After completing its owned work, Loader selects a prepared next Issue. If no prepared Issue fits, Loader checks duplicates, plans the next useful roadmap gap and creates the Issue. Planner receives the created Issue and material results. Planner response is not an assignment or approval dependency. Integration remains the sole writer to local develop/shared root/lock/policy; publication remains a separate stage.
+
+## Intended product
+
+An application can load our saved CAD source through a public npm package, retain its original native data and create an owned display in the renderer it uses. The host chooses its engine, Scene/Stage, camera, units and display pose. Native CAD coefficients, topology or operation provenance are not replaced by renderer objects.
+
+The current package is `@barocss/cad-interop`. The existing optional entry structure is sufficient for current target separation:
+
+| Entry or input | Result | Host responsibility |
+|---|---|---|
+| Package root | Bounded display packet/GLB helpers | Supply valid display input; root does not import CAD or target engines |
+| `./native`, source0 `@model` text | Original source and compiled native Model plus derived Surface/Curve previews | Choose explicit parse version, sample options and mm scale |
+| `./three` | Native result plus owned Group, Mesh and opt-in Curve Line objects | Own Three Scene, camera, renderer and unrelated resources |
+| `./babylon` | Native result plus owned Mesh/LinesMesh objects | Supply live right-handed Babylon Scene; own engine/canvas |
+| `./pixi3d` | Native result plus owned Container3D/Mesh3D bindings | Own pinned Pixi Application, Stage, renderer, camera and lights |
+| Document entries | Original assets/Models and selected body displays with qualified bindings | Select body IDs and retain document/source authority |
+| Model-set and assembly entries | Source-qualified assets/parts/instances and derived placement | Keep asset, geometry and instance identity distinct |
+| Feature graph/Boolean entries | Validated native graph outputs, bounded mesh/property/edge projections | Select explicit graph output; retain source graph and native proofs |
+| Display GLB | Derived triangle/line asset for ordinary glTF loaders | Treat GLB as display data; retain CAD separately for editing |
+
+Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input contracts. Our native adapters directly read our supported CAD text; a GLB export may also be opened through an engine's standard glTF loader. Adding FBX, STEP or another CAD interchange reader requires its own producer/parser contract and actual files; it is not inherited from GLTFLoader success.
+
+## Current evidence and remaining gaps
+
+| Work | Native stage | Local integration stage | Practical result |
+|---|---|---|---|
+| [#961 affine copies / Three](https://github.com/barocss/barocss/issues/961#issuecomment-6077764755) | Child `8f55481b9f56c45de7346b79fd8e4ae22cf32fed` | CLOSED; merge `a24dc08056533d995b9c33b0167c557ae7e14198` | Seven authentic native source files; fourteen independently visible original/copy objects |
+| [#966 linear patterns / Babylon](https://github.com/barocss/barocss/issues/966#issuecomment-6079117267) | Child `3855b4105d7f4a78b291306f1c05ed3fc67df41a` | CLOSED; merge `d1a6cd97dbe51c5f30d85a367547ccb1b8281ced` | Six whole native Models,24selected members and37owned meshes because pair projections retain extra seeds. Actual visibility36–754pixels, frame3107021861 |
+| [#973 circular patterns / Pixi3D](https://github.com/barocss/barocss/issues/973#issuecomment-6079286944) | Clean child `93e7b43e0978f012094e5dc85caa0e80e7157f8c` | Merged-head acceptance pending | Seven native Models,25selected members,31owned meshes; actual WebGL2 visibility/refusal/disposal passed |
+| [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982) | Frozen before implementation | Pending | Required reusable API: direct whole-source loading beyond the legacy four-object display limit |
+| [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
+| Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
+
+The current concrete gap is direct whole-file consumption. Native CAD source0 already permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. Valid five-member pattern files therefore need pair projections in #966/#973. #982 will replace that workaround for callers who opt in to the new bounded profile.
+
+## Stage 1 — complete native sources in existing engine adapters
+
+Issue: [#982](https://github.com/barocss/barocss/issues/982), [exact artifacts and execution freeze](https://github.com/barocss/barocss/issues/982#issuecomment-6079384798). Exact starting parent: `a1c89e604287d1204a8f6c1c7ad66f6507cbc759`. Dependencies #964/#967 and #966 are locally integrated. Code belongs only to interop native/options/tests/docs and focused examples.
+
+Public addition:
+
+```ts
+interface BaroCadNativeCapacityV1 {
+  version: 1;
+  maximumObjects: 16;
+}
+
+// Existing BaroCadParseOptions gets one optional field.
+nativeCapacity?: BaroCadNativeCapacityV1;
+```
+
+The fixed sixteen-object profile matches the existing CAD compiler declaration bound. It is one explicit supported profile, with strict own-data validation and a defensive snapshot. Omission keeps the current four-object behavior. The profile counts all original Model objects, including unrendered Curves, before preview allocation. Curve-only input still needs Curve display. Source text, model order/IDs/basis/weights/parameters and compiler errors retain their original meaning.
+
+| Resource or behavior | Frozen boundary |
+|---|---|
+| Source UTF-8 | 262144bytes and existing compiler AST/token limits |
+| Native declarations | 1..16 for explicit capacity v1 |
+| Curve display samples across one Model | 4096points/4092segments; unchanged |
+| Surface sample grid | 2..17 per axis |
+| Expanded Surface envelope | <=4624vertices,8192triangles,24576indices, prechecked |
+| Float32 conversion and generated prefix conflicts | Existing refusal rules; no silent repair |
+| Source-to-GLB | Existing separate four-native-object bound |
+| Document/body/model-set/assembly/GPU projections | Their own existing selection/instance/asset bounds; this profile does not redefine them |
+| Option timing | Independent snapshot at validation; neutral URL reader already snapshots before fetch. Renderer constructor-option timing remains current |
+
+Four real complete five-member files are pinned: #964 rational linear Curve and maximum Surface patterns; #967 maximum Curve and Surface circular patterns. Every target must load these complete sources directly, with exactly five selected objects per file and no duplicated pair seeds. The four files give twenty selected native members per target.
+
+Completion requires:
+
+1. Focused strict-profile, legacy/default,16Surface/Curve/mixed,17compiler-refusal, sample-budget/prefix/Float32 and neutral URL snapshot checks.
+2. Whole public native owned validation and exact file hashes, native member order/IDs/matrices/basis and neutral output checks.
+3. Actual headed HTTP/WebGL2 flows in Three0.186.1, Babylon9.29.0 and Pixi3D2.5.0/PixiJS7.2.4. Each target must show every selected member, compare its actual buffers, retain accepted source/frame on refusal and dispose only owned resources once.
+4. Clean native parent→child receipt, then separate Integration affected build/short merged-head receipts. API implementation, target proof and local integration are recorded separately.
+
+## Stage 2 — usable public SDK contracts and host examples
+
+Start after Stage1's native contract is fixed and actual support is known. Create a focused documentation/host-consumer Issue after checking existing cards. Do not invent a new facade when current entry APIs satisfy the host.
+
+Outputs:
+
+- A current input decision table for source0, document, model-set, assembly, feature graph and display GLB.
+- Exact import/option/result/error/dispose examples for each integrated public entry. Examples import compiled declared entries; `src` development imports remain explicitly identified.
+- Three host example: caller Scene/renderer/camera, direct native full-model load, exact source-qualified native binding, cleanup.
+- Babylon host example: caller right-handed Scene, engine ownership, original native IDs and direct capacity profile.
+- Pixi3D host example: pinned peer versions, caller Stage/Application ownership, Surface and Curve-v1 bindings, neutral native UV semantics.
+- A units/frame table: source0 authored XYZ with explicit Y-up host intent and one mm scale; separate `part-xyz` face-mesh conversion stays separate.
+- A support table that distinguishes native bounds, selected bodies/assets, preview refusal, source/HTTP transport and target object/resource limits.
+
+Completion means a new consumer can choose an entry, follow its example and identify the original native data and the resources it owns. Static docs must link the actual Issue receipts and runnable files. Engine support is listed only for actual executed versions and flows.
+
+## Stage 3 — observed host lifecycle and identity gaps
+
+Existing source/document/model-set readers already provide bounded transport, cancellation and atomic refusal. Existing target results already have idempotent disposal. This stage starts from a concrete host failure or missing reusable behavior, not from a speculative manager API.
+
+Candidate scenarios to audit after Stage1/2:
+
+- Replace a displayed complete source after a real native edit while keeping the old accepted source/frame until the new result is ready.
+- Distinguish repeated geometry IDs across source assets, document bodies and assembly instances through public qualified bindings.
+- Cancel or fail an HTTP load, release all staged target objects, and retain the caller's accepted display.
+- Load a document whose underlying asset uses expanded native capacity while keeping selected-body limits and disposing unselected prepared objects.
+
+For each selected scenario, first use existing APIs. Create one bounded implementation Issue only if the existing behavior fails or the public contract is missing. Freeze event order, source authority, qualified identity, option timing and resource ownership before code. Acceptance is one real saved-file/HTTP/target flow with the exact failure and successful result recorded.
+
+## Stage 4 — additional CAD inputs and renderers
+
+New CAD formats depend on a real CAD producer/parser and its saved native artifacts. STEP/IGES/B-Rep/advanced feature documents are governed by their CAD Issues. Loader may add a reader or adapter only after the exact version, units/frame, ID/provenance, ownership and invalid-input contract exists. Do not infer editable CAD recovery from display GLB.
+
+New engine targets or major-version upgrades require an explicit consumer demand and a separate Issue. Reuse the neutral native/display contracts, retain engine-specific ownership and verify an actual target. PixiJS8 is currently outside the pinned Pixi3D profile. A separate npm adapter package is justified only by a concrete dependency/version/isolation need; current optional exports already separate the installed peers.
+
+## Stage 5 — independent package consumption (deferred)
+
+Existing Issue [#801](https://github.com/barocss/barocss/issues/801) remains the single independent tarball-consumer card. Do not duplicate it or reactivate its deferred work through another Issue. It can proceed when that hold is lifted.
+
+Its required result is an actual independent ESM project that installs the CAD and interop tarballs without workspace symlinks, resolves built JS/types/public exports and executes a short neutral/selected-engine flow. Neutral-only consumption must not require all renderer peers. Exact packed metadata/dependency rewrite, checksums, first install/import failures and actual runtime scope belong in #801. A pack dry-run or repository demo alone does not close it.
+
+## Stage 6 — versioned release and compatibility
+
+Separate release authority controls product push/PR/npm/deployment/release. Before a release candidate, consolidate accepted native/integrated SHAs, public API and peer compatibility, actual independent-consumer evidence and unresolved limits. Record the candidate and the real registry installation separately. Keep the existing approved Release0.12.2 work intact.
+
+The release notes must state supported input versions, actual engine versions, units/frame, native/derived authority, capacity limits, resource lifecycle, migration behavior and known refusals. Global CAD quality, Solid/manufacturing certification and broad performance parity require their own evidence and cannot be inferred from Loader rendering.
+
+## Issue selection and upkeep
+
+Maintain one current implementation Issue and durable native handoffs waiting for Integration. When owned work finishes:
+
+1. Record exact native SHA, first failures/repairs, actual target/file/API results and limits in its Issue and #674.
+2. Update this roadmap, Loader manual,3Dspecification and affected consumer ledger directly. When Integration receipts arrive, verify merge SHA/path adoption and actual merged scope before changing completion state.
+3. Search open/closed Issues for the next scenario. Reuse an existing ready card; otherwise create one roadmap-aligned bounded Issue and freeze its Wiki contract before code.
+4. Inform Planner of the created Issue and material result only. Preserve #801's hold and separate release authority.
+5. Use transient agents for disjoint scoped implementation/verification. Name each path owner; the primary verifies the combined clean result and hands the immutable delta to Integration.
+
+Every evidence row should identify native source/owned files and hashes, actual member IDs/count, unit/frame mapping, options/budgets, target versions, buffer checks, visible pixels, refusal retention, disposal/caller survival, clean native parent→child and later integrated SHA. Unexecuted targets or gates remain explicitly unproven.
