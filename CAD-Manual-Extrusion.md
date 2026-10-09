@@ -213,3 +213,10 @@ node examples/cad-nurbs/boolean-extrusion-properties-demo.mjs --source <output-d
 ```
 
 Six authentic tilted/holed/disconnected/empty/distance-edited native files, a shifted-hole first-moment fixture and cold native source/result reconstruction will supply actual evidence. Existing896mesh can be an independent signed-tetrahedral observation, never measure authority. No analytic value or numerical/global-quality result has been executed by Planner or claimed complete here. [ENG-02/#540](https://github.com/barocss/barocss/issues/540) still owns general trimmed/Solid measures, centre of mass/material data and certified quality.
+
+
+### Actual construction-property checkpoint — #931
+
+[#931 merged receipt6074144289](https://github.com/barocss/barocss/issues/931#issuecomment-6074144289) now proves the bounded API at `6288af61eed5d2d634ececeeaf3b4523a7755e57`: exact native `3b8f7d4fadf62a884db9810f7065e7c02bc6ebcb` → `8e58999ee303dd1c1c197197166c9eea9a592396`, four CAD paths/commits adopted once. Separate Node22 build/current saved-source flow passed seven measurements/seventeen refusals and eight compiled names. Tilted union distance2: area33.9411254969543mm²/volume67.8822509939086mm³; distance3: volume101.8233764908629mm³. Off-centre-hole geometric centroidXYZ/mm was[-2.8008567811865475,-4.0625,-1.3866432188134525]. Empty area/volume0,centroidnull. Original native files and cap mesh witnesses were retained. Evidence `/Users/user/.barocss-ai/v3/evidence-931-cad/integration/`.
+
+This accepts construction measures only. It does not certify general Solid, density/mass/inertia, global floating accuracy/manufacturing or a renderer/editor metric label. Native and integrated availability were each delivered once to GPU and Loader; downstream actual consumption needs its own Issue/evidence. The frozen planned paragraph above retains contract chronology; actual stage is now prototype-integrated. Planner ran no new product flow for this page.
