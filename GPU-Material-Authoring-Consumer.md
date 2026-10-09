@@ -1,6 +1,6 @@
-# GPU material authoring consumer — #989 frozen contract
+# GPU material authoring consumer — #989
 
-Status: selected reference consumer; not implemented or accepted yet. GPU claims exact clean integrated parent **7e4e7c7da32b2c3cfb99f2d7e4b5cc32f11cddd9**, isolated codex/gpu-material-authoring at /Users/user/.barocss-ai/v3/wt/gpu-material-authoring. Dependencies #974/#975 CLOSED, Integration receipts6079333498/6079363842; existing #837 qualified Surface material API. Own ONLY examples/gpu-scene/material-authoring-flow.mjs plus fixtures/material-authoring.native.source0.css, material-authoring.locals.css and material-authoring.inline.css. No package/shared/root/lock/static/user-host changes. Root owns the three fixtures; worker owns the script. Sole Integration adopts the immutable delta.
+Status: **native reference-consumer COMPLETE**, exact delta `7e4e7c7da32b2c3cfb99f2d7e4b5cc32f11cddd9` → `9f59b6892e82cb6601bc890ea8c92c96dcd95fce`, [receipt6080381120](https://github.com/barocss/barocss/issues/989#issuecomment-6080381120). No Integration receipt was present at this check; named Viewer/product/commercial editor adoption and publication remain separate. The following contract was frozen before code in [claim6080181081](https://github.com/barocss/barocss/issues/989#issuecomment-6080181081), Wiki commit `962f6cd4674e56dc5a5b967d98f4209344129e91` (published `6f3d876eaa6a94a6d97a36709ba0474a7c02c6cc`). GPU selected exact clean integrated parent **7e4e7c7da32b2c3cfb99f2d7e4b5cc32f11cddd9**, isolated codex/gpu-material-authoring at /Users/user/.barocss-ai/v3/wt/gpu-material-authoring. Dependencies #974/#975 CLOSED, Integration receipts6079333498/6079363842; existing #837 qualified Surface material API. Own ONLY examples/gpu-scene/material-authoring-flow.mjs plus fixtures/material-authoring.native.source0.css, material-authoring.locals.css and material-authoring.inline.css. No package/shared/root/lock/static/user-host changes. Root owns the three fixtures; worker owns the script. Sole Integration adopts the immutable delta.
 
 ## Native and material source
 
@@ -23,3 +23,21 @@ Four controls: malformed #1234 source with exact diagnostic span, forged reopene
 Node22 syntax/generated browser build for the owned example, then `node examples/gpu-scene/material-authoring-flow.mjs --output /Users/user/.barocss-ai/v3/evidence-989-gpu/run-1`, using manifest-resolved existing compiled GPU/CAD entries with hashes. SAME permitted http://127.0.0.1:52215/; temporary server/tab only. One Run flow records actual source/IR/GLSL/file hashes, cold validation, real rendered colors/native uploads/source-edit/refusal/reset/cleanup. No extra library build for unchanged package sources and no new internal binding export.
 
 Preserve first failures and narrow repairs. Native reference-consumer completion, local Integration, Viewer/product adoption and publication remain distinct. No broad unit/reader/archive/packed/parity/gallery/workspace/performance/Review campaign, dependency downloads, native solver replay or new Work/model/schedule/release authority. GPU updates its Wiki roadmap and informs Planner only of the new Issue. Immediately continue the next ready owned card after handoff.
+
+## Actual native acceptance — 2026-10-09
+
+Four claimed example/source fixture files only. Node22 example syntax check exited0; generated cached browser/public-provider module build passed first attempt. The first actual same-target UI/GL flow passed with seven captures, four retained refusals, `actualGL:true`, no functional failures, runtime errors/warnings empty, GL0 and live browser logs empty before tab closure. All tracked handles ended at0. No product build or runtime repair was needed.
+
+| Real center RGB | Independent gamma2.2 control |
+|---|---|
+| Amount0 | [17,34,255] |
+| Amount0.5 | [186,25,186] |
+| Amount1 | [255,0,0] |
+| Edited green/blue source, amount0.5 | [0,186,186] |
+| Native default/reset | [179,128,77], exact original framebuffer/hash restored |
+
+New shorthand-plus-locals source and old inline source retained their exact original text but matched typed expression, uniform layout and trusted lowering after cold IR validation. Original rational Surface source/model/poles/domains/weights/UV/IDs and actual converted position/normal/index buffers stayed unchanged. Accepted host source/binding/amount was committed only after successful GPU update; pending source remained separate. Malformed `#1234` refused SYNTAX at original UTF16 span127..132; forged reopened IR, amount2 and injected `createProgram` null retained all prior source/ref/binding/frame/pixels/resources. Injection is a controlled refusal, not physical resource exhaustion.
+
+Run used the same Apply/amount/Reset routes as the page, then deliberately disposed and disabled editing; reload/restart the temporary reference for further edits. The accepted-frame image was captured before reset/disposal. A filename discovery initially guessed absent material-compiler.ts before locating mesh-material.ts. A root patch also created an empty temporary file outside the claimed tree; its zero length was checked and that exact new file immediately removed. No out-of-scope content remained. These operational findings are recorded separately from functional acceptance.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-989-gpu/run-1` records original/source/provider hashes, normalized IR/lowering, actual results, empty warning/error log and authentic live-frame capture. Own server stopped deliberately after saved PASS (CtrlC130); temporary tab closed. The exact delta was handed to sole Integration and actual Viewer consumer once. This establishes a bounded new-source → actual GPU reference consumer, not commercial CAD editing, document/native-control editing, another product consumer, performance certification or publication.
