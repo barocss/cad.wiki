@@ -1,19 +1,21 @@
 # 3D library development and published entry points
 
-## Owner decision — 2026-10-09
+## Current local implementation — 2026-10-09
+
+**#1010 is CLOSED and locally implemented at `ab81aacade3def44e1736ab0b935a8f6b72278ae`.** [Executed receipt](https://github.com/barocss/barocss/issues/1010#issuecomment-6081921614) pins the exact metadata/common-consumer delta, first helper/consumer failures and limits. Source dev uses ordinary names and no source alias/condition. Registry publication is separate.
 
 [Issue #1010](https://github.com/barocss/barocss/issues/1010) applies the existing BaroCSS package convention to all six current own 3D modules. Ordinary workspace imports use source entry points; pnpm exportable manifests override the complete entry map for compiled publication. No additional source-selection condition is required for development. The earlier opt-in `barocss-source` proposal in #1010 is superseded.
 
 | Package | Required workspace entry points | Required published entry points | Current conversion status |
 |---|---|---|---|
-| `@barocss/cad` | `src` main/types/root export | `publishConfig` compiled `dist` JS/types | Planned #1010 |
-| `@barocss/gpu` | `src` main/types and public exports | Complete compiled public entry map | Planned #1010; existing `/source` is historical compatibility |
-| `@barocss/cad-interop` | `src` root and all public adapter/native/document/model-set subpaths | Corresponding `dist` JS/declarations for every public subpath | Planned #1010 |
-| `@barocss/canvas2d` | `src` root and `/document` | Corresponding compiled root/document exports | Planned #1010 |
-| `@barocss/viewer` | `src` root and transitive package-name imports | Compiled root JS/declaration | Planned #1010 |
-| `@barocss/physics` | `src` root, cad-proxy, replay, fluid, cloth and fluid-cad | Complete compiled entry map | Planned #1010; completed #811 source condition is retained historical support |
+| `@barocss/cad` | `src` main/types/root export | `publishConfig` compiled `dist` JS/types | Locally accepted1010 |
+| `@barocss/gpu` | `src` main/types and public exports | Complete compiled public entry map | Locally accepted; `/source` name retained, explicitpublishedcompatibility executed |
+| `@barocss/cad-interop` | `src` root and all public adapter/native/document/model-set subpaths | Corresponding `dist` JS/declarations for every public subpath | Locally accepted; actuallyconsumedsubpaths/transitivecompiled entries tested |
+| `@barocss/canvas2d` | `src` root and `/document` | Corresponding compiled root/document exports | Locally accepted1010 |
+| `@barocss/viewer` | `src` root and transitive package-name imports | Compiled root JS/declaration | Locally accepted; actualsourcebrowser Surface/Clear/Restore/dispose |
+| `@barocss/physics` | `src` root, cad-proxy, replay, fluid, cloth and fluid-cad | Complete compiled entry map | Locally accepted;811optionalcompatibility retained, actualclothsource/compiledstep |
 
-Execute Integration coordinates this convention and serial adoption. Module authors own their manifest/config/README deltas after agreeing exact paths; active claims and native parents remain intact. Each module chooses ready work. This page specifies a contract; it is not a completed conversion receipt.
+Execute Integration implemented only agreed exact transferred paths and the commonconsumer; module runtime/API and otherREADME/feature claims remain their owners'. All39publickeys have actual source files and matching generatedJS/declarations. Allsixaffectedbuilds passed with originaltsconfigs; no speculativeconfigurationrepair. Historicalnativefeature proof stays at its originalSHA and manifest scope.
 
 ## Manifest pattern
 
@@ -37,7 +39,7 @@ The following root-only illustration is not a replacement for a package's comple
 }
 ```
 
-pnpm replaces `exports` as a whole when creating the exportable manifest. Include every published entry explicitly. The installed pnpm9.15.4 implementation was inspected and includes main/types/exports in its override whitelist. See [official pnpm publishConfig documentation](https://pnpm.io/package_json#publishconfig). The existing legacy release statically uses pnpm pack before npm publishes the produced tarballs; that observation does not expand its approved four-package release scope.
+pnpm replaces `exports` as a whole when creating the exportable manifest. Include every published entry explicitly. Historicalbrew9.15.4and actualNode22Corepack10.11.0implementations include main/types/exports in the whitelist. Integration isolated the realactive10.11overridefunction and applied it to allsixmanifests: completecompiledmaps replacedexactly. This did not execute pack or publication. See [official pnpm publishConfig documentation](https://pnpm.io/package_json#publishconfig). The existing legacy release workflow and its approvedscope remain unchanged.
 
 ## Development execution and evidence
 
@@ -60,6 +62,21 @@ Record exact native and integrated SHAs, first failures, actual input paths, com
 
 All six exact conversion scopes are recorded in [#1010's current ownership table](https://github.com/barocss/barocss/issues/1010#issuecomment-6081039846). The last Viewer transfer is [receipt6081108118](https://github.com/barocss/barocss/issues/1010#issuecomment-6081108118): package.json and only an actually required minimal tsconfig repair. Viewer README/source/examples remain author-owned. CAD and Canvas transfer only their manifests; the other exact scopes and frozen native/README overlaps are in the linked table. Sole Integration has one current all-six readiness handoff. No extra human or Planner approval is a gate.
 
-This is ownership readiness, not conversion completion. At inspected local `574cd2496b2444533f54378ca04029f04094d74d`, all six ordinary manifests still selected dist. Integration records actual selected parent/files/build/source flow/compiled proof before changing the status table above. GPU's two specific compiled-reference adaptations are separately tracked in [#1016](https://github.com/barocss/barocss/issues/1016), after actual #1010 availability.
+The earlier574cd249dist-default inspection is historical. Allsixpaths were agreedbeforec1bd3a48→ab81aacaconversion. GPU's narrow989/1009compiled-referenceadaptations remain its separatelyowned [#1016](https://github.com/barocss/barocss/issues/1016), nowunblocked byactual1010availability.
+
+## Runnable current source and compiled checks
+
+UseNode22andexistingdependencies fromIntegrationroot:
+
+```sh
+node examples/workspace-source/setup.mjs
+node examples/workspace-source/source-probe.mjs --output /tmp/barocss-source
+node examples/workspace-source/compiled-probe.mjs --output /tmp/barocss-compiled
+node examples/workspace-source/serve.mjs --output /tmp/barocss-source-host
+```
+
+The boundedconsumer declaresnormalworkspace dependencies and explicitlycreatesignoredlocalnode_moduleslinks; rootworkspace/lock isunchanged. Standardesbuildresolution usesno sourceplugin/alias/customcondition. SourceCPUandbrowser inputproofs show231ownsrc/0dist; actualnativeSurface/Canvas/GPUmaterial/oneclothstep/Viewer APIs executed. Test-onlycompiledresolution readsactualpublishConfigmapsTRANSITIVELY, giving0src/160dist and18resolvedpublicentries. Full39map/JS/dtsfilesvalidated, notall39APIs executed. Firstcompiledcross-rooterroridentityassumptionandfirstbrowserunqualified-materialcallwere fixedinhelpers only andpreserved; no package/runtime repair.
+
+Onecontextfingerprintssourceinputs plus6manifests/6tsconfigs. Actualunchangedrequest rebuiltfalse/transform0ms, scan24.873333ms. SourceLabel edit appearedonreloadandrestoredexactly; edittransform43.790917ms/elapsed70.192ms, restore56.859125ms/elapsed87.923916ms. Cold66.707416mstransform recordsinitialconsumerwhichthencorrectlyrefuseditsmisusedAPI; itisnotacleanfinalcold-performancecertificate. These localsamplesdo notclaimspeedup/GPUtiming. Editsfinishbetweenrequests/manualreload; hosttooling/setup changes require restart. Actualserver/contextclosedandViewerdisposedrefusal verified.
 
 Existing NodeNext declarations/rootDir configurations are retained first. A read-only inspection of TypeScript external-library source emission found no actual build failure and no basis for a preemptive config refactor. If a real affected build fails, apply only the agreed scoped repair. New explicit compiled checkpoints must read publishConfig and resolve transitive own dependency entries to compiled artifacts; a direct dist root followed by source-default dependencies is mixed evidence. Ordinary dev consumers need neither that compiled-check resolver nor a custom source condition. No broader packed/archive/parity campaign was run.
