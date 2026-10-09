@@ -20,3 +20,9 @@ Node22 affected GPU build: pnpm --filter @barocss/gpu build:library. One new act
 
 ## Delivery and immediate next step
 Record cleanparent/head, affectedbuild/ONEactualflow, first failures/repairs and exactlimits; hand immutable delta once to soleIntegration and actual compiler consumers. Nativecompletion is not1010conversionacceptance, Vieweradoption or publication. Immediately choose next ready GPUgrammar/spec card from actual source needs; prepare missingboundedcard afterduplicatecheck. Preserve paused629/olduserhosts/inheritedfiles/Release0.12.2.
+
+## Pre-acceptance clarification and actual build
+
+Negative divisor canonicalization is a signed float reciprocal plus multiply. Positive/+divisors require exact old multiplicationIR/lowering equality apart from originalsource. An old authored negative-factor control has an additional unary IRnode, so negative cases compare actual canonicalfactor, cold reconstruction and independent numeric equivalence without falsely claiming structural equality. Existing OLDsourceoutputs remain exact. This distinction was found by the scoped flow worker before acceptance.
+
+First affectedbuild exit2: fresh isolated package lacked its ignored package-local node_modules CAD workspace link. Added only the same ignored local link used by existing GPU worktrees; no manifest/tsconfig/root/shared file changed. Affectedbuild rerun exit0,554.9KiB emittedGPUbundle. Source-default CAD dependency selection in current Integration links is not claimed as pure compiled-transitive1010acceptance. The acceptance target is this newly emitted explicitGPUcompiler entry; no1010conversion or browserclaim follows. First two baseline fixture mistakes remain preserved as above.
