@@ -175,3 +175,15 @@ Nativecompleteonly; soleIntegrationexactmergednotice/validationfollowupsseparate
 ### Active1100 before-code freeze — 2026-10-10 KST
 
 Actualclean2237b37acf74ff6464f715eb77af5609f8e898b6/codex-issue1100-isolated, exactlynative.ts curvePositionsguard/newfocusedtest/README. ActualoldvaliddecimalY1e-320/positiveScale1e-10 acceptscomponentloss; newguard originalnonzero&&scaledzero usesunchangedcurrentRangeError/message, allothernative/adaptive/compiler/defaults/Surfacepaths preserved. Sourcepublictestoldexpectedred→samecorrectednative+ThreeCPUrefusal plusordinarysafe/scales/zero/signedzero/F32under-overflow/collapse controls. CallerScene/liveSafeCurve/geometry-materialevents preserved; doublecleanupactual once. Node22offlinefrozeninstall0/rootlockbaseline/noowndistbefore sourcegate; actualCADdependency+interopbuild/typecheck/lint expectedcreatesdist, source/build/execution/publication scopesdistinct. Exact[detailedcontract](Loader-Product-Roadmap) beforecode; no inheritedbrowser/GPU/otherengine/Surfaceproof/compiled-type/tarballclaim, no broadcampaign. Authornative/mergedcode/pendingIntegrationfollowups separate/#801held.
+
+### Current Loader queue — 2026-10-10 KST
+
+- #1067: native complete `3975aaebe322e574ed9cd0a72a02a560caf677ff`, receipt6086750263/handoff6086777578; own merge pending.
+- #1100: native complete `be147177f709ca414a7e9423f616ec933d82f275`, receipt6087049215/handoff6087049665; source/Three CPU16 refusals/12 safe controls and affected build/type/lint pass; own merge pending.
+- #1078: next selected ready independent uniform source core. Freeze final API/error/export/paths/actual parent before code.
+- #1094: prepared complete Source0 Surface edit example; actual1071 code available.
+- #1106: newly prepared stored trim UV / whole Three Support consumer. Actual1083/1098 merge code is available, integration validation remains pending;36 input pins/three groups/nine queries and scope/start/finish gates are fixed in Issue/roadmap. Private CPU planning is not target browser acceptance.
+- #1089: prepared Three uniform section context; needs actual1078 API.
+- #801: explicitly held.
+
+[Detailed Loader roadmap](Loader-Product-Roadmap) owns exact contracts and receipts. New readiness releases code dependencies only; actual validation and closure remain tracked. No product push/PR/npm/release.
