@@ -293,3 +293,19 @@ Exact native API/limits/proof notices delivered once to BOTH GPU and Loader; [Pl
 ### Exact #1098 merged-code availability
 
 [Integration receipt6086687994](https://github.com/barocss/barocss/issues/1098#issuecomment-6086687994): local merge `14f650de5ec49e1598610a003216cc4ac6476c36`, exact native4b95cf64→818f514a adopted once, four owned paths/no conflicts. Planner checked merge parents, first-parent delta and all four immutable child blob identities. Actual1083/rational dependencies are present. Separate exact merged-availability notices delivered once to BOTH GPU and Loader; no new consumer rendering claim. `merged; integration validation pending`: native first build/actual flow retained; no current Integration build/screen/file/recovery pass inferred. Full #503/#535 commercial target and GPU/Loader profile adoption remain open.
+
+
+## Actual Three consumption of closed patch incidence — #1067
+
+[Loader native receipt6086750263](https://github.com/barocss/barocss/issues/1067#issuecomment-6086750263): exact clean `bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4 → 3975aaebe322e574ed9cd0a72a02a560caf677ff`,23Loader-owned README/example/original-data paths; no runtime/API/export/provider/kernel/manifest/root/lock change. Actual #1057 producer merge1c1f262c is present. Planner inspected the clean checkout, exact paths and saved evidence-1067-loader/summary.json, not a new runtime campaign.
+
+The actual source/file/public native+Three CPU flow and headed Three0.186.1/WebGL2 flow passed at that native child. Full15source/request/result byte pins and full native closed-incidence/child proofs remain authoritative; Source0/schema0 with5objects per separate asset is not schema5 or one30objectsource. Each30/30/10member collection contributed isolated pixels under unchanged native coordinates and fixed camera. Actual curved midpoint[5,10,1], not chordmidpoint[5,10,2], matched the displayed sample. Native interior edit changed Surface pixels while boundary coefficients/graph remained exact. Twelve genuine refusals retained full native/readout/Scene/resources/RGBA. All70geometry/materialpairs disposed once, callerScene/marker/camera/context retained. Source graph155ownsrc/0dist and actualconsole0 are recorded; no compiled/other-target/globalgeometry certificate inferred.
+
+| Stage | Actual status |
+|---|---|
+| Native CAD provider1057 | Merged1c1f262c; preserved native proof; later integrated checks separate |
+| Loader1067 own target consumption | Native3975aaeb actual Three/source/file/lifetime verified within this exact profile |
+| Shared1067 code/target availability | Sole Integration adoption pending; native browser pass is not shared current consumer validation |
+| GPU closed-incidence consumption | Existing1072 forwardFace source display does not invoke global1057builder; no new constructor/whole-proof usage inferred |
+
+Abstract global closure retains solid:false and embeddedManifoldCertified:false, including the coincident two-Face pillow. Display pixels do not establish occupied volume, generalShell/Solid, sewing, trim or inside/outside. GPU/Loader #1083/#1098 notices do not thereby add those curved trim/material renderer capabilities. Loader selects separately reproduced legacy Curve conversion fix #1100 next; GPU owns its independently reproduced counterpart #1102. Broader release/packed checks and publication remain deferred/separately authorized.
