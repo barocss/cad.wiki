@@ -45,7 +45,7 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 | Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; own #908 renderer separately integrated with actual GL |
 | Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908/#874 integrated; #941 active; #974/#975 CPU integrated |
 | Typed compile-time material locals | [Exact locals contract](GPU-Material-Locals) | #975 CPU integrated; rendered adoption separate |
-| Derived simulation cloth display | [Frozen cloth-layer contract](GPU-Cloth-Layer) | #979 active frozen contract; implementation/actual runtime acceptance pending |
+| Derived simulation cloth display | [Frozen cloth-layer contract](GPU-Cloth-Layer) | #979 native functional complete; local Integration and consumer adoption separate |
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
 | Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |
