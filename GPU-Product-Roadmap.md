@@ -368,3 +368,8 @@ All three stages are **merged; integration validation pending**. Their actual na
 ## Merge-first code availability — 2026-10-10
 
 Exact1059→1072→1082native chain is now in develop atf043159f/711aa374/f5ebc2a0. Four/four/one owned paths; exact bases and child blobs matched. Assigned GPU+Planner notices sent immediately;1059also reached RenderEditor. Native actual target/files and first1072build/typeguard failure remain native evidence. Current integrated build/provider/target/cold-file checks are pending in674/[Integrationqueue](3D-Library-Integration-Roadmap#merged-code--integrated-validation-pending). OneSphere/oneSurface commondepth,2..6source-qualifiedforwardFaces and degree4worlduniformreference are distinct bounded capabilities; no generic mixed editor, Solid, adaptive accuracy or publication is claimed.
+
+
+## Whole-source native Surface authoring preparation
+
+CAD1071 is actual merged code at5c1d0c9e with integrated checks pending. The [current Face contract](GPU-Source-Qualified-Face-Scene#available-whole-source-surface-editor-provider--1071) now specifies complete candidate source/model authority, unchanged sibling retention, boundary/topology revalidation and the smaller GPU display limits before host commitment. New1057/1069 builders are also merged; current1072/1082 source-only proofs remain distinct. [Queue audit](GPU-Prepared-Execution-Queue#new-provider-receipts-and-next-owned-gap-audit--2026-10-10) records no new backend gap from these notices; separately owned1092 mixed source authoring is ready without another GPU API. Future same-consumer edit/accepted-save/reopen flow is PLANNED, not a completed editor result.
