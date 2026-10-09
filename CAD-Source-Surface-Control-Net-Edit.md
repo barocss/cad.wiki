@@ -2,6 +2,10 @@
 
 Status: PREPARED functional CAD provider contract, 2026-10-10. No new public API or execution is claimed. This serves the commercial native authoring roadmap and [CAD Editor #1045](https://github.com/barocss/barocss/issues/1045); current inventory/display work continues independently.
 
+## Issue #1071
+
+[CAD provider #1071](https://github.com/barocss/barocss/issues/1071) was created after this page was published at1aa047a. Exact proposal/owned paths/actual dependencies/one source-file flow are tracked there. CAD and CAD Editor received the candidate once; their current claims and self-selected order remain. Native implementation, Integration and editor adoption are pending.
+
 ## Proven need and reusable providers
 
 At inspected Integration84ee44ea9e045aff4199a4ff2ec047fbf8e48bc4, actual `editSurfaceControlNet` emits a one-Surface source/Model named from the Surface ID. It cannot replace a selected Surface inside a complete original mixed Model without losing siblings or renaming the Model. #1045 correctly makes such assets read-only for coefficient editing.
@@ -30,7 +34,7 @@ Names are proposals until the author records its exact implementation freeze:
 ## Source and native preservation
 
 1. Descriptor-safe request copy and full-source admission happen before child edit or accepted output.
-2. Derive each changed coordinate/weight literal from the existing child provenance. Map its exact original AST scalar range to the matching original native coefficient. Refuse ambiguous/non-scalar/range/binding conditions.
+2. Derive each changed coordinate/weight literal from the existing child provenance. Map its exact original AST scalar range to the matching original native coefficient. Refuse missing/implicit/expression/ambiguous/non-scalar/range/binding conditions; the first profile changes existing directly authored numeric literals only.
 3. Use CAD-owned decimal formatting and nonoverlapping descending UTF-16 edits. Replace only genuinely changed scalar literals; bitwise no-ops return exact original text.
 4. Preserve every other source span, comments, whitespace, sibling declaration and Model metadata exactly. Do not regenerate the whole document or match arbitrary substrings.
 5. Recompile the complete candidate. Selected native geometry must equal the actual child result by Object.is; every unselected object and untouched selected field must retain complete native bits/order/identity.
