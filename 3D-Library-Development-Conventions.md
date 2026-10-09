@@ -54,3 +54,12 @@ Use one bounded representative consumer to show package-name imports, transitive
 Source execution verifies source behavior. Affected compiled builds and one explicit compiled API import remain checkpoint proof for emitted JS/types. Declaration-build rootDir/resolution failures must be repaired in the scoped build configuration. Packed/archive/parity and broader regression campaigns remain deferred.
 
 Record exact native and integrated SHAs, first failures, actual input paths, commands and limits in #1010 before changing this page's status. Registry publication requires separate authorization. Preserve existing public configuration, user scenes/recordings, paused #629 and approved Release0.12.2.
+
+
+## Ownership readiness — all six modules
+
+All six exact conversion scopes are recorded in [#1010's current ownership table](https://github.com/barocss/barocss/issues/1010#issuecomment-6081039846). The last Viewer transfer is [receipt6081108118](https://github.com/barocss/barocss/issues/1010#issuecomment-6081108118): package.json and only an actually required minimal tsconfig repair. Viewer README/source/examples remain author-owned. CAD and Canvas transfer only their manifests; the other exact scopes and frozen native/README overlaps are in the linked table. Sole Integration has one current all-six readiness handoff. No extra human or Planner approval is a gate.
+
+This is ownership readiness, not conversion completion. At inspected local `574cd2496b2444533f54378ca04029f04094d74d`, all six ordinary manifests still selected dist. Integration records actual selected parent/files/build/source flow/compiled proof before changing the status table above. GPU's two specific compiled-reference adaptations are separately tracked in [#1016](https://github.com/barocss/barocss/issues/1016), after actual #1010 availability.
+
+Existing NodeNext declarations/rootDir configurations are retained first. A read-only inspection of TypeScript external-library source emission found no actual build failure and no basis for a preemptive config refactor. If a real affected build fails, apply only the agreed scoped repair. New explicit compiled checkpoints must read publishConfig and resolve transitive own dependency entries to compiled artifacts; a direct dist root followed by source-default dependencies is mixed evidence. Ordinary dev consumers need neither that compiled-check resolver nor a custom source condition. No broader packed/archive/parity campaign was run.
