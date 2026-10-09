@@ -47,6 +47,7 @@ This table records source-backed Issue receipts checked on 2026-10-09. Consumer 
 | [#986](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) | Transverse Curve crossings against holed planar Face material | Integrated `fb9f919365787ec0ed0fa4b06eea5d890440686e`; 13 families/14 events/23 refusals. Guarded local hull query, not global enclosure/sewing/Solid |
 | [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) | Uniform-density construction mass and centroidal inertia | Integrated `574cd2496b2444533f54378ca04029f04094d74d`; six analytic families/26 refusals. Material/Solid/consumer certification remains separate |
 | [#1012](https://github.com/barocss/barocss/issues/1012#issuecomment-6080944356) | Principal inertia and representative world axes of actual construction tensor | Native complete `718727f14f7d82d6b3af21b6f9d2ca98a4335986`; eight families/21 refusals. Integration and target use need separate receipts |
+| [#1014](https://github.com/barocss/barocss/issues/1014) | Unlike section knot alignment followed by actual rational ruled Surface | CAD-frozen active. Two equal-degree/exact-domain positive-weight sections, complete finalU<=16 preflight and actual686/630. No native receipt yet |
 
 The direct native Model contains Curve/Surface geometry. It is not the full commercial Part/Body/Feature/Assembly/Drawing document. Keep geometry IDs, source context, topology references, instance poses and derived display indices distinct.
 
@@ -128,7 +129,7 @@ Fillet/chamfer must change real support/trim geometry. Shell/thicken/offset/draf
 
 Freeform work includes unlike section bases, guides/transport frames, periodic Curves, least-squares fitting, tangent/curvature constraints, boundary fill and continuity analysis. Report shape changes and approximation when a basis changes.
 
-[Candidate #1014](https://github.com/barocss/barocss/issues/1014) is under CAD source inspection for unlike-knot section alignment and actual rational ruled-Surface construction, reusing #686/#630. It does not remove #952's weight-bit guard. Freeze exact equal-degree/domain/basis/weight/capacity/work/source rules before implementation.
+[CAD-selected #1014](https://github.com/barocss/barocss/issues/1014) is frozen and active after inspection of real #686/#630. Two same-degree sections retain exact original domains. A bit-aware numeric knot union uses maximum multiplicities and checks all IDs, complete budgets and final common U poles<=16 before any refinement. Changed sections call actual #686 once; untouched sections retain original IDs and null refinement with zero work. Actual #630 builds the independent-weight ruled Surface. Signed-zero ambiguity refuses; actual original/aligned D1 states stay distinct if insertion introduces a formal C0 guard. #952's weight-bit requirement remains unchanged. Original/refinement/ruled Source0 models stay separate; no global shape/continuity/Solid certificate.
 
 Local residual, global approximation error, G1/G2 patch continuity and whole-Solid validity remain distinct completion claims.
 
@@ -166,4 +167,4 @@ Actual TypeScript execution still needs the existing capable bundler/runner; ord
 6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
 7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-Current sequence: completed D2/curvature/planar material query/mass → native-complete #1012 principal analysis → inspect/freeze #1014 unlike-knot construction. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
+Current sequence: completed D2/curvature/planar material query/mass → native-complete #1012 principal analysis → active #1014 unlike-knot construction. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
