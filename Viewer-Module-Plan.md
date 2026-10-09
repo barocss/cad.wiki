@@ -34,7 +34,17 @@ The existing document-body host adds All/Surfaces/Curves selection controls. It 
 
 **Acceptance:** one Node22 affected Viewer build and one actual compiled HTTP/WebGL2 flow with four qualified original bodies. Compare old/All picks, each kind and empty kinds. Exercise a real Surface-occluded Curve. Read-only query snapshots and pixels must remain. Sparse/accessor/unknown/duplicate kinds refuse without getter execution. The real dropdown updates canvas/list eligibility and handles. Existing numeric/Move/Y-yaw controls work for allowed bodies. Record one context, GL0, all seven owned resource classes0 after Dispose and no browser warnings/errors. Native and merged-head receipts are separate.
 
-## Delivery 2: original native assembly instances in Viewer
+## Delivery 2: caller-selected original-body fit set — existing #987
+
+**User result:** choose two through four current visible bodies in the document list and frame their original native hulls together, without changing the single primary selection. The public library operation is already integrated [#912](https://github.com/barocss/barocss/issues/912#issuecomment-6072183088); the missing result is a usable host workflow. [Existing #987](https://github.com/barocss/barocss/issues/987) is selected by the Viewer owner as the next ready scope after #977, ahead of larger assembly API work. It introduces no new bounds/GPU API and does not claim UI-04 multi-highlight selection.
+
+The [author-frozen contract](https://github.com/barocss/barocss/issues/987#issuecomment-6079692112) owns only the body-list example and README. Row membership stores copied qualified ref/body binding/document revision/host epoch and starts empty. Fit membership is independent of pick filters and primary selection. A visible Surface may remain in the fit set under Curves pick mode. Membership changes resolve the host pose draft/gesture with a readable notice, while accepted source/poses/camera/visibility/selection remain. Hiding removes the member; showing does not re-add it. Successful Reload/replacement clears members by epoch, failed load retains them. Clear/context loss/dispose clears and disables controls; stale detached row actions refuse.
+
+`Fit set` enables only for 2..4 unique current visible members. It refuses unresolved numeric draft text and revalidates every original token before calling exactly `fitNativeDocumentBodies({refs,documentRevision})` in inventory order. Success changes camera/pixels only; invalid count/duplicate/foreign/hidden/stale/Viewer refusal retains the accepted boundary. Whole-scene and per-body Fits keep their separate meanings.
+
+**Acceptance:** Node22 affected Viewer build and actual HTTP/WebGL2 on the authentic four-body document. Actual checkboxes form a Curve+Surface set; primary selection and all source/pose data stay. Independently project all16 original hull-box corners under current display poses into the new camera. Verify the set still includes a Surface under Curve pick mode, draft refusal, 0/1 disabled capacity, hidden removal, Clear/Reload, stale callbacks/revision refusal, one context/GL0/resources0/browser warnings-errors0. Current stage: **exact specification ready before code; queued after #977 Integration**.
+
+## Delivery 3: original native assembly instances in Viewer
 
 **User result:** open an actual authored assembly, explicitly choose a bounded set of instances, see their hierarchy/world placement in one viewport, select the correct instance and inspect its original part reference. This advances ASM-01/02 and UI-05; it does not complete mates, native editing or full assembly capacity.
 
@@ -48,7 +58,7 @@ The existing document-body host adds All/Surfaces/Curves selection controls. It 
 
 **Acceptance:** reuse the two authentic upstream files without repeating producer campaigns. Actual compiled Viewer/HTTP/WebGL2 shows four selected instances from six, one context, correct hierarchy edit, qualified hits and original parts/ref retention. Independent native world-matrix witnesses must agree with displayed positions. Wrong/duplicate/>4 selection, forged/stale source and one actual render refusal retain the promised accepted stage. Normal Dispose releases resources. Only then record the bounded consumer as delivered.
 
-## Delivery 3: filled native Shell viewing and shared depth
+## Delivery 4: filled native Shell viewing and shared depth
 
 **User result:** see real filled Shell leaves, holes, separate components and their true boundary paths with original identity in one depth scene. This is a distinct data family from untrimmed Surface packets.
 
@@ -60,7 +70,7 @@ Existing [GPU #941 native receipt](https://github.com/barocss/barocss/issues/941
 
 **Acceptance:** actual authored file → current native leaves → Viewer → own WebGL2 shared depth. Show overlap depth, genuine holes/two components/empty output and independent leaf edit. Validate original ID/source retention, one atomic malformed/allocation refusal and all owned resources0. CPU buffers or an external renderer image do not substitute for this Viewer proof.
 
-## Delivery 4: caller-owned visual cloth frames — existing #980
+## Delivery 5: caller-owned visual cloth frames — existing #980
 
 **User result:** a caller applies the measured pinned-sheet Physics frame beside an original CAD Surface in the same Viewer/depth scene, while the host owns time and controls. The existing [Viewer #980](https://github.com/barocss/barocss/issues/980) is an interface proposal; reuse it. [Physics #978](https://github.com/barocss/barocss/issues/978) is the CPU-world producer, [GPU #979](https://github.com/barocss/barocss/issues/979) is the derived mesh backend, and [Physics #981](https://github.com/barocss/barocss/issues/981) is the separate actual demonstration. Do not mistake #978 for a delivered Viewer consumer.
 
@@ -68,7 +78,7 @@ Existing [GPU #941 native receipt](https://github.com/barocss/barocss/issues/941
 
 **Interface preparation:** [Viewer requirements in #979](https://github.com/barocss/barocss/issues/979#issuecomment-6079579164) distinguish copied metre authority from derived scene-unit/F32 display data. The Viewer converts `positionsM * 1000 * mmToSceneUnit` once and retains the metre frame independently. Simulation context/revision/step and immutable fixed topology stay separate from native CAD IDs. The same-step frame must be bit-identical; older/changed-same-step data refuses; a different opaque context/revision needs explicit clear/replacement. Null clears the cloth layer/cursor while keeping native state. Successful native replacement/clear/dispose drops cloth; failed candidates retain the accepted boundary.
 
-**Backend gate:** freeze a complete atomic frame route/query and v0 compatibility so camera/pose/visibility/appearance operations cannot silently lose cloth. The current exact GPU frame0 has only scene/options/particles/materials. Confirm the new derived DTO, scene-array representation, fixed winding, finite degenerate-normal behavior, two-sided opaque draw and supported coexistence. Conservative refusal of unsupported fluid/material/Curve combinations is preferable to an unstated support claim. Initial native selection remains a separately declared approximate query; cloth never becomes native CAD geometry.
+**Backend gate:** [GPU #979's before-code contract](https://github.com/barocss/barocss/issues/979#issuecomment-6079665999) now freezes `ClothLayerV0` with plain binary64 scene-position arrays, exact canonical1536 indices and separate layer/context/revision/step tags. Viewer converts metre input once. Additive complete `PrimitiveSceneFrameV1`/`updateFrameV1`/`frameV1` carries native scene/options/materials/particles/cloth atomically; `setClothLayer`/copied `clothLayer` are separate layer operations. Exact v0 full replacement clears cloth, while retaining setters/resize and frameV1 carry it. Equal-identity same-step data is bit-identical; identity reset is explicit. GPU refuses nonfinite/zero-area original or F32 triangles and cancelling vertex normals instead of silently repairing them. Appearance is fixed opaque/two-sided; native picking remains unaware of cloth occlusion. These names are a frozen native implementation contract, not delivered exports until author/actual/Integration receipts exist. #980 must use the preserving frame route for its camera/pose/visibility behavior and disclose this selection limitation.
 
 **Acceptance after delivered dependencies:** compiled Viewer and actual WebGL2 step0/60/240 metre conversion, original CAD/shared depth, both sheet faces, copied arrays, invalid/stale/idempotent controls, atomic retention and normal resources0. The host solver/playback and measured sampled triangle/sphere loss belong to #981's separate gate; submission CPU timing is not GPU completion or calibrated fabric quality. Freeze exact Viewer names/paths before code, after #978/#979 public/native/Integration receipts exist. Current stage: **planned existing Issue; consumer interface requirements recorded; implementation blocked on public producers**.
 
