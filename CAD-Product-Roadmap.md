@@ -48,7 +48,7 @@ This table records source-backed Issue receipts checked on 2026-10-09. Consumer 
 | [#993](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) | Uniform-density construction mass and centroidal inertia | Integrated `574cd2496b2444533f54378ca04029f04094d74d`; six analytic families/26 refusals. Material/Solid/consumer certification remains separate |
 | [#1012](https://github.com/barocss/barocss/issues/1012#issuecomment-6081372343) | Principal inertia and representative world axes of actual construction tensor | Integrated `c1bd3a48cf9ca89f5640952608b2b88bdb88e418`; eight families/21 refusals. Consumers/stable axes/material/Solid remain separate |
 | [#1014](https://github.com/barocss/barocss/issues/1014#issuecomment-6081454619) | Unlike section knot alignment followed by actual rational ruled Surface | Native repaired head `dc8687fab2c3106be5721b5a98a75f491736e4b4`; six families/22 API refusals/actual952 guard. First fixture-ID failure preserved; one-line repair and same-flow retry passed |
-| [#1013](https://github.com/barocss/barocss/issues/1013) | Source-qualified exact opposite shared curved boundaries of NURBS patch Faces | CAD-frozen active. Actual Source0/511/509/672 full-bit correspondence, original references and additive endpoint classes. No native result yet |
+| [#1013](https://github.com/barocss/barocss/issues/1013#issuecomment-6082066557) | Source-qualified exact opposite shared curved boundaries of NURBS patch Faces | Native repaired `4ebe202b7d93b6cff186ea05594a3cd12b3205fc`; three families/21 refusals. First whitespace-negative fixture failure preserved; bit-mismatch fixture repair and same flow passed. Integration/consumers separate |
 
 The direct native Model contains Curve/Surface geometry. It is not the full commercial Part/Body/Feature/Assembly/Drawing document. Keep geometry IDs, source context, topology references, instance poses and derived display indices distinct.
 
@@ -104,7 +104,7 @@ Define geometry references, original Edge intervals, UV pcurves, loop orientatio
 
 Sewing needs explicit pairing/gaps/orientation/free boundaries/non-manifold diagnostics. Coordinate overwrite or forced welding is not general sewing. Local paired incidence, closed Shell, manifold Solid and inside/outside classification need their own checks. Revalidate stale topology references.
 
-[CAD-selected #1013](https://github.com/barocss/barocss/issues/1013) is frozen and active after actual511/509/622/672 inspection. Two through four owned C1 NURBS patch Faces retain separate Source0 Model5 and source-qualified local references. Explicit opposite full-boundary pairs use complete actual Curve reversal/degree/domain/knot/pole/weight bit correspondence. Same-direction uses, partial domains, reused/third uses and unproved equal shapes refuse. Only explicit exact endpoint associations form additive classes; original vertices/curves/pcurves are never welded or renamed. Parent uses/pcurves have no standalone IDs, so context/Face/edge/boundary identifies them. Actual diagnostic observations do not prove entire-edge equality. The output is open-patch local incidence, not general sewing/manifold/Solid/G1/G2.
+[CAD-selected #1013](https://github.com/barocss/barocss/issues/1013#issuecomment-6082066557) is native complete at repaired4ebe202b after actual511/509/622/672 execution. Three saved-source families and21 refusals passed. Initial build passed; the first flow correctly accepted a whitespace-only source change that the negative fixture incorrectly expected to fail. A fixture-only signed-zero coefficient mismatch repair passed the same build/flow; core and first failure evidence are preserved. Two through four owned C1 NURBS patch Faces retain separate Source0 Model5 and source-qualified local references. Explicit opposite full-boundary pairs use complete actual Curve reversal/degree/domain/knot/pole/weight bit correspondence. Same-direction uses, partial domains, reused/third uses and unproved equal shapes refuse. Only explicit exact endpoint associations form additive classes; original vertices/curves/pcurves are never welded or renamed. Parent uses/pcurves have no standalone IDs, so context/Face/edge/boundary identifies them. Actual diagnostic observations do not prove entire-edge equality. The output is open-patch local incidence, not general sewing/manifold/Solid/G1/G2.
 
 ## Stage 4 — Intersections and trims
 
@@ -136,7 +136,7 @@ Local residual, global approximation error, G1/G2 patch continuity and whole-Sol
 
 ## Stage 7 — Assemblies, interchange and engineering
 
-Assemblies distinguish part definitions and instance poses. External references use declared revisions/pins. Mate solvers report freedom/convergence/contradiction and atomic failure. Preserve frame hierarchy and file units. [Candidate #1015](https://github.com/barocss/barocss/issues/1015) proposes revision-checked embedded part replacement with complete instance repairs; no implementation is inferred.
+Assemblies distinguish part definitions and instance poses. External references use declared revisions/pins. Mate solvers report freedom/convergence/contradiction and atomic failure. Preserve frame hierarchy and file units. [CAD-selected #1015](https://github.com/barocss/barocss/issues/1015) is the next scoped task: revision-checked embedded part replacement with complete instance repairs. Provider/schema inspection is active; the contract must be frozen before implementation. Native completion is not yet claimed.
 
 STEP/IGES retain declared geometry/topology profiles. STL/GLB mesh output reports approximation and lost geometry/history. Check units/entity identity/unsupported items and actual round trip.
 
@@ -154,7 +154,7 @@ Freeze actual model/graph size before measuring time/memory/work. Current64-pole
 
 ## Package development and checkpoint proof
 
-[Owner correction #1010](https://github.com/barocss/barocss/issues/1010#issuecomment-6080993818) transfers only CAD package.json to sole Integration at immutable718727f1. The requested development main/types/complete exports target src; complete publishConfig maps target dist JS/declarations, access public. No new source-selection condition or required per-package aliases. Build config, README, sources and examples remain CAD-owned.
+[Accepted common #1010](https://github.com/barocss/barocss/issues/1010#issuecomment-6081921614) is locally integrated at `ab81aacade3def44e1736ab0b935a8f6b72278ae`. CAD transferred only package.json at immutable718727f1. Development main/types/complete exports target src; complete publishConfig maps target dist JS/declarations, access public. Actual ordinary source and explicit transitive compiled flows were recorded by Integration. No new source-selection condition or required aliases. Build config/README/sources/examples remain CAD-owned. Existing frozen native parents and their original receipts remain unchanged; later native checkout adoption must be explicit.
 
 Actual TypeScript execution still needs the existing capable bundler/runner; ordinary Node does not gain .js-to-.ts resolution. Source execution does not validate emitted declarations. Keep one explicit compiled JS/types checkpoint through the publishConfig map and preserve existing native receipts. This is manifest configuration, not package publication.
 
@@ -168,4 +168,4 @@ Actual TypeScript execution still needs the existing capable bundler/runner; ord
 6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
 7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → active #1013 curved Face adjacency. #1013 adjacency and #1015 part replacement remain candidate pool entries, not a FIFO or an inferred ready backend/consumer.
+Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → native-complete #1013 curved Face adjacency → selected #1015 embedded part replacement. Integration and target-consumer receipts remain separate; sequence records actual CAD work and is not a forced Integration FIFO.
