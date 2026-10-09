@@ -163,6 +163,8 @@ This table is distinct from Verified local completion above. No current integrat
 | [#1105](https://github.com/barocss/barocss/issues/1105) | `9ab76c4fd846ef75760b2615936f9ca4b4cf1f38` | 4 CAD paths; exact represented XYZ membership of restricted integer-cell Boolean material | [receipt](https://github.com/barocss/barocss/issues/1105#issuecomment-6087404008) | Pending current CAD build/source/file flow; renderer picking separate |
 | [#991](https://github.com/barocss/barocss/issues/991) | `d547b44a8848f2537320896a140a7c5eb8108938` | 7 interop example/docs paths; complete-source Three abort/replace host; current1100 guard preserved | [receipt](https://github.com/barocss/barocss/issues/991#issuecomment-6087404485) | Pending current source CPU/HTTP and actual CUA host/cleanup |
 | [#1104](https://github.com/barocss/barocss/issues/1104) | `255fb8cc903e91abf09506f5c02ee5dd32ba4a52` | 10 CAD Editor paths; referenced planar Face/Boolean replacement and explicit existing-leaf repairs | [receipt](https://github.com/barocss/barocss/issues/1104#issuecomment-6087490646) | Pending current builds/UI/files/refusal/Help/focus/recovery; integer Solid Boolean UI separate |
+| [#1108](https://github.com/barocss/barocss/issues/1108) | `beb947f95dda87586b74613c6346d5602c5bb6a1` | 4 CAD paths; disjoint/full-partial face contact support, existing eight positive request/result digests retained | [receipt](https://github.com/barocss/barocss/issues/1108#issuecomment-6088515473) | Pending current CAD build/NEW contacts source/file flow; old demo not rerun |
+| [#988](https://github.com/barocss/barocss/issues/988) | `877cc48df6c4fba43819247578a66f8b44b6a9a6` | 5 interop SDK/docs paths; current source-default README reconciliation,1100guard/991host retained | [receipt](https://github.com/barocss/barocss/issues/988#issuecomment-6088552794) | Pending current public source types/syntax/CUA host; native compiled proof historical |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -188,7 +190,7 @@ These are open674followups, not unexecuted passes or code dependency blockers. N
 
 ### Current serial integration checkpoint — 2026-10-10
 
-Current local develop: `255fb8cc903e91abf09506f5c02ee5dd32ba4a52`. The earlier 12 verified scopes remain separate from 29 merge-first code Issues with pending integrated checks.
+Current local develop: `877cc48df6c4fba43819247578a66f8b44b6a9a6`. The earlier 12 verified scopes remain separate from 31 merge-first code Issues with pending integrated checks.
 
 - [ ] #1093: current whole-source Surface edits, complete inventory and genuine native Save/Open/re-edit, refusal/history/draft/focus/recovery. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126).
 - [ ] #1092: current library build and pure mixed source/API/qualification/cold-file checks. Native `actualGL:false` and `appMixedMode:false` remain explicit. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499). Actual mixed app acceptance belongs to #1099.
@@ -224,7 +226,15 @@ All assigned authors and Planner received exact merge/range/scope/dependency not
 
 #1104 exactae8e9505→a66965e6/two native commits/ten paths is now merged at255fb8cc. Actual922provider and current1097code are present. Referenced Face/Boolean operations use existing planar region/extrusion workflow, not the new1101 integer Solid Boolean UI. Native source002/compiled001 and declaration consumer passed; prepared checkpoint and separate executed compiled flow remain distinct. Pure surviving-leaf selection is not browser certification. [Open integrated follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6087491080). Native CLOSED is author completion only.
 
-Next existing candidate: open #988 SDK/public-export host quickstart. Its exact immutable range, current dependencies and source-default/public-resolution compatibility need the next bounded readiness check. These are existing cards; no new or duplicate Issue was created.
+### Disjoint/contact extension and current public-entry quickstart
+
+#1108 exactf83a80fb→de09dfc1/three commits/four paths merged once atbeb947f9. Disjoint and full/partial face-contact operations now use the same integer-cell proof. Edge/corner-only union still refuses CONTACT; intersection is empty/difference A. Negative overlap wins over other-axis coincidence. Native NEW flow passed27Boolean cases(19new+8embedded positive digests),6pointgroups15queries/19refusals/getter0. The old Boolean demo was maintained statically, not rerun. Original1101 positive-only receipt remains historical; no new general curved/rotated/manufacturing/render certificate follows. [Current follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6088515659).
+
+#988 exact7a05da10→15767216/two commits/five paths merged once at877cc48d. Four new SDK files match native child. Existing1100guard/991host README content is retained. Minimal README reconciliation explicitly states current workspace bare public imports/Vite/NodeNext use src/*.ts; library builds do not switch them to compiled maps. Native988 public dist/type/actual Three proof belongs to its fixed historical commit. Current publishConfig JS/type consumer proof is separately scoped in1017, not an additional code gate. No runtime/export/package/lock/importer changed. [Current follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6088552904).
+
+Assigned CAD/Loader and Planner received exact notices after both merges. Tools accepted IDs; no new read acknowledgment or Root build/actual UI/file/recovery pass is inferred. Inherited render/kiosk files remain untouched. No new worktree deletion, product publication or monitor change occurred.
+
+Next existing candidate: open #1007, public-export Babylon SDK host quickstart. Exact native range, provider compatibility and current source-default mapping need the next bounded audit. Separate #1008 Pixi host remains an existing candidate. No new or duplicate Issue was created.
 
 ### Additional completed-copy cleanup — 2026-10-10
 
