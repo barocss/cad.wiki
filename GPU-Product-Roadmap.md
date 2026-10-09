@@ -98,6 +98,8 @@ Copied original entries/ref/native/appearance, options and aggregate bounds rema
 
 **Candidate need:** consume qualified display identity for Viewer/editor selection of a Shell leaf or true edge without losing native lineage. First inspect accepted #941 provenance and existing Viewer selection APIs. A Viewer facade/UI gap stays Viewer-owned; a missing backend observation is GPU-owned only when a real consumer cannot compose the public API.
 
+**Prepared card:** [#1019](https://github.com/barocss/barocss/issues/1019), with the [detailed preparation scope](GPU-Shell-Prepared-Contracts), now records the composition and ownership decision before implementation. Viewer #998 remains independent.
+
 **Dependencies and artifacts:** accepted #941 contract plus the named consumer query/selection contract, exact frame/identity mapping, error/ambiguity rules, result ownership and budgets. Create a bounded Issue only after identifying the missing public observation; no new picking API is promised here.
 
 **One future acceptance scenario:** a named consumer opens an authentic two-leaf model whose native IDs overlap, selects an observed leaf/edge, reports correct qualified native lineage, then replaces the scene and rejects stale selection. Preserve native/source data and dispose. For certified geometry selection, CAD must first define the native query/tolerance contract; display pixels cannot certify it.
@@ -107,6 +109,8 @@ Copied original entries/ref/native/appearance, options and aggregate bounds rema
 ## 7. Phase D — material authoring consumed by native Shell scenes
 
 **Candidate need:** explicitly bind an accepted bounded material to a qualified native Shell leaf while retaining source/geometry identity and atomic scene update behavior. #837 Surface material consumption is a precedent, not proof that #941 already supports it.
+
+**Prepared card:** [#1018](https://github.com/barocss/barocss/issues/1018), with the [detailed material contract preparation](GPU-Shell-Prepared-Contracts), now records the actual fixed-color baseline and future caller binding decision. No material API is claimed by this planning card.
 
 **Dependencies and artifacts:** accepted #941 scene, actual adopted #779/#974/#975 compiler profile, a concrete caller binding need, exact public versus internal exports, dimensionless material/uniform values, light/normal/camera semantics, source-version admission and aggregate shader/resource budgets. Inspect existing public composition first. GPU owns a missing backend binding; Viewer/Loader own their facade/file routing.
 
@@ -168,6 +172,12 @@ CAD [#993 Integration receipt6080994524](https://github.com/barocss/barocss/issu
 Existing public `estimateCoplanarFaceBooleanExtrusionMass` / `validateCoplanarFaceBooleanExtrusionMass` supply a declared uniform-density canonical prism construction estimate. Density is kg/m³ and finite positive≤1e6; mass is kg, authored centroid is mm and centroidal tensor is kg·m². Box10×20×30mm at1000kg/m³ gives0.006kg, centroid[5,10,15]mm and diagonal[6.5e−7,5e−7,2.5e−7]kg·m². Empty mass0 has null centroid/tensor. Native source/centroid bits and full parallel-axis component contributions remain authoritative.
 
 Provider availability establishes no GPU marker/native picking/Physics/general-Solid/material-quality adoption. A later named display consumer must retain those units and native authority, test existing point/table composition first and create a GPU backend card only for an actual missing public capability. No new GPU renderer or Issue is required by this availability notice. #1012 acceptance is checked separately. #1010 now has a frozen common implementation scope in [receipt6081342205](https://github.com/barocss/barocss/issues/1010#issuecomment-6081342205), but this is not its completed build/source/compiled acceptance; #1016 retains that dependency.
+
+### Advance preparation while runtime dependencies are pending
+
+The latest direct owner instruction adds active preparation alongside immediate ready implementation. #1016 remains behind actual1010conversion acceptance; #1000/#1004 retain real producer gates. GPU has therefore precreated #1018(material/frame specification) and #1019(display-selection composition/ownership), with detailed deliverables, actual source observations, missing decisions and one future acceptance each in [GPU Shell prepared contracts](GPU-Shell-Prepared-Contracts). This supersedes any reading of the preceding dated readiness audit as an instruction to stop useful planning.
+
+Prepared is not READY:941's current RGB/lighting can satisfy static appearance, existing camera/native provenance can potentially satisfy caller selection, and998owns its first facade adoption. Resolve those existing-capability choices before claiming a new GPU backend need. Keep source/default and emitted checkpoints separate after1010/1016. GPU updates these cards as actual consumer requirements and provider receipts arrive, without repeating unchanged edits or manufacturing support. Planner receives only the new Issue notices. The active heartbeat prompt now preserves this preparation rule with the existing ten-minute cadence/model/target.
 
 ## 11. Responsibility and adoption map
 
