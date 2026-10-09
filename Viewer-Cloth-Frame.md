@@ -1,4 +1,4 @@
-# Viewer #980 CLOTH-03 — exact bridge contract draft
+# Viewer #980 CLOTH-03 — caller-owned cloth frame contract
 
 Status: SPECIFICATION FROZEN BY THE VIEWER OWNER BEFORE CODE. The eight decisions below are accepted for this bounded bridge. #987 remains the active implementation; this existing #980 is the next prepared consumer after its separate native/Integration sequence. Both upstream dependencies are accepted. No new Viewer implementation or producer replay is claimed by this specification.
 
