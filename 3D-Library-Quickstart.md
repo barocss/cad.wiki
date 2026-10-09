@@ -8,7 +8,7 @@ Viewer #749 owns independent pose input, Motion #750 removed the independent pac
 
 ## Current executable routes after the original snapshot
 
-Use Node22 and the selected example's current README. Build its actual dependencies only; a historical localhost URL is not a running server. The following routes have exact native/merged execution receipts, not a fresh all-example test campaign by this page.
+Use Node 22 and the selected example's current README. Build its actual dependencies only; a historical localhost URL is not a running server. The following routes have exact native/merged execution receipts, not a fresh all-example test campaign by this page.
 
 | Need | Public APIs and exact actual route | Scope |
 |---|---|---|
@@ -19,11 +19,11 @@ Use Node22 and the selected example's current README. Build its actual dependenc
 | Viewer opaque materials | Public GPU compiler and Viewer setSurfaceMaterial/getState surfaceMaterials; `node examples/viewer-multi-material/server.mjs`; [880 receipt](https://github.com/barocss/barocss/issues/880#issuecomment-6066908656) |[885](https://github.com/barocss/barocss/issues/885#issuecomment-6069100551) additionally admits qualified Curves with material-bound Surfaces in the existing 1..4-entry profile; Curve select/hide feedback stays separate from Surface shaders. Distinct copied bindings persist through atomic updates; selection/visibility constraints remain explicit. |
 | Native Curve arc-length label | `node examples/viewer-curve-length/server.mjs`; [898 actual receipt](https://github.com/barocss/barocss/issues/898#issuecomment-6070618914) | Public CAD estimator in mm, caller DOM label from Viewer projection; camera/pose does not change native measurement. Heuristic estimate, not chord or certified global error bound. |
 | Atomic model-set URL loading | Viewer `loadModelSetUrls`; `node examples/viewer-model-set-urls/server.mjs`; [894 actual receipt](https://github.com/barocss/barocss/issues/894#issuecomment-6069842976) | Loader owns transport/limits; Viewer owns latest-request commit. Actual HTTP race/cancel/404 retention passed; one deliberate 404 network error is recorded. |
-| Native Boolean extrusion | Public CAD `extrudeCoplanarFaceBoolean` and validator; [888 usage and actual limits](CAD-Manual-Boolean-Regions#native-capped-extrusion) | Tilted support normal, nonconvex/holed/disconnected/empty Shells; native file flow integrated. Filled Shell mesh #896 is integrated; actual target display remains separate. |
+| Native Boolean extrusion | Public CAD `extrudeCoplanarFaceBoolean` and validator; [888 usage and actual limits](CAD-Manual-Boolean-Regions#native-capped-extrusion) | Tilted support normal, nonconvex/holed/disconnected/empty Shells; native file flow integrated. Filled Shell mesh #896 and actual Three #905/Babylon #913 target proofs are separately integrated; own GPU #908 GL is still unrun. |
 | Filled native Boolean preview | Interop `/three-boolean-mesh` and `/babylon-boolean-mesh` after CAD #887 validation; [893 Babylon receipt](https://github.com/barocss/barocss/issues/893#issuecomment-6069822775); [890 actual receipt](https://github.com/barocss/barocss/issues/890#issuecomment-6069668548); GPU `prepareCoplanarBooleanBuffers` [891 CPU receipt](https://github.com/barocss/barocss/issues/891#issuecomment-6069643913) | Filled Three and Babylon material/hole/disconnected/empty have separate actual target proofs. GPU #891 only prepares CPU arrays; it does not prove a renderer or bypass #874 policy. |
 | Live water particle prototype | `node examples/physics-scene/fluid-viewer/server.mjs`; Physics `/fluid`, Viewer setFluidFrame; [814](https://github.com/barocss/barocss/issues/814#issuecomment-6065237532), [877](https://github.com/barocss/barocss/issues/877#issuecomment-6066785752) | Host Play/Pause/Step/Reset,256 metre-state particles, visible display floor, Viewer converts once. CPU PBF/visual tuning is not CFD or exact CAD collision. |
 | Labelled CAD box obstacle | Physics `/fluid-cad`; actual `fluid-cad-viewer` example and [816 receipt](https://github.com/barocss/barocss/issues/816#issuecomment-6065954711) | One static axis-aligned CAD-derived box/source-revision check; not arbitrary native Surface collision. |
-| Nine-slice sprite panel | Canvas2D `sprite.setSlice(slice|null)`; [897 actual receipt](https://github.com/barocss/barocss/issues/897#issuecomment-6070636100) | Scene v12, explicit integer source crop, positive centers, one semantic ID and actual file restoration. Repeating texture #900 remains planned. |
+| Nine-slice sprite panel | Canvas2D `sprite.setSlice(slice|null)`; [897 actual receipt](https://github.com/barocss/barocss/issues/897#issuecomment-6070636100) | Scene v12, explicit integer source crop, positive centers, one semantic ID and actual file restoration. Repeating texture #900 is separately integrated with actual repeat/hit/file evidence. |
 | Canvas display-tree editing | Public transform setters, visibility/alpha/local-world/bounds and PathBuilder.roundRect; [865](https://github.com/barocss/barocss/issues/865#issuecomment-6065287056), [867](https://github.com/barocss/barocss/issues/867#issuecomment-6065703458), [873](https://github.com/barocss/barocss/issues/873#issuecomment-6066854418), [878](https://github.com/barocss/barocss/issues/878#issuecomment-6067186223) | Logical pixels, current Scene v12/document 1, conservative authored bounds distinct from paint/hit; rounded corner cubics are approximations, not native CAD circles. |
 
 For source-native CAD examples, first run `pnpm --filter @barocss/cad build:library`, then the selected `node examples/cad-nurbs/...` command. Their source-first graph and separate compiled checkpoint are declared in each receipt. The consumer can use normal package ESM/declarations after declaring its local dependency; this does not imply npm registry publication. Samples in this guide are documentation; actual commands/output are in the linked receipts.
@@ -128,3 +128,56 @@ The full product remains [#660](https://github.com/barocss/barocss/issues/660), 
 | Native Surface-area host label | `node examples/viewer-surface-area/server.mjs`; [#902 merged receipt](https://github.com/barocss/barocss/issues/902#issuecomment-6071521473) | Authentic revisions 6→12 mm²; pose changes label position only. Heuristic estimate, not certified trimmed/Solid area. |
 
 | Repeating Canvas sprite | Scene v13 `image.tile: {width,height,offsetX,offsetY}` and `sprite.setTile(tile|null)`; [#900 merged receipt](https://github.com/barocss/barocss/issues/900#issuecomment-6071560803) | Explicit integer crop, positive cell 1–4096 logical px, offsets ±1,000,000, tile/slice exclusive, one semantic ID. Actual repeat/partial/seam/pointer/file/restored edit passed; fractional-transform seam and broad device/performance parity unmeasured. |
+
+
+## Current parametric part file route
+
+[Native graph #903](https://github.com/barocss/barocss/issues/903#issuecomment-6072171540) and [independent Loader reader #914](https://github.com/barocss/barocss/issues/914#issuecomment-6072312887) have separate merged compiled API/file receipts. This route keeps authored Plane/Line/parameter/Boolean/extrusion intent separate from evaluated native geometry and display data. It is the dedicated current graph v0, not the canonical direct-geometry document or an evaluated-mesh JSON file.
+
+Build only the needed native packages, then read an authentic saved authored graph:
+
+```
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/cad-interop build:library
+node packages/barocss-cad-interop/examples/boolean-extrusion-feature-graph-verify.mjs
+```
+
+Use the example's current README for its actual fixture directory. In this workspace, the checked source fixtures are under `/Users/user/.barocss-ai/v3/evidence-903-cad/integration/demo-output/`. No registry install/publication is implied.
+
+```js
+import { readFile } from 'node:fs/promises';
+import { readBaroCadBooleanExtrusionFeatureGraph } from
+  '@barocss/cad-interop/boolean-extrusion-feature-graph';
+import {
+  updateBooleanExtrusionFeatureGraph,
+  serializeBooleanExtrusionFeatureGraph,
+} from '@barocss/cad';
+
+// path is an actual cross_union.authored-graph.json fixture.
+const text = await readFile(path, 'utf8');
+const options = { maximumParameterResolutions: 8, maximumFeatureEvaluations: 4 };
+const before = readBaroCadBooleanExtrusionFeatureGraph(text, options);
+const after = updateBooleanExtrusionFeatureGraph(before.native, {
+  expectedRevision: before.native.document.revision,
+  revision: before.native.document.revision + 1,
+  parameterEdits: [{ parameterId: 'base_height',
+    definition: { kind: 'literal', valueMM: 3 } }],
+  faceEdits: [], booleanEdits: [], distanceEdits: [],
+});
+const saved = serializeBooleanExtrusionFeatureGraph(after.document, options);
+const reopened = readBaroCadBooleanExtrusionFeatureGraph(saved, options);
+```
+
+The existing `base_height` parameter is from the authentic demo. `authoredText` retains exact caller text; `native` is a separately owned complete graph evaluation. Each successful reader calls the public native parser once; it makes four native builder calls. Whole-owned validation/edit/serialization/cold reading can explicitly rebuild again and must be counted separately. Native #903 has seven accepted real states/thirty refusals; reader #914 has seven authentic files/nine refusals. This snippet illustrates those actual public APIs; Planner did not rerun it for the page. [Exact usage/limits](CAD-Manual-Feature-Graphs#integrated-native-graph-usage--903).
+
+### Choose the downstream scope
+
+| Need | Verified route | Boundary |
+|---|---|---|
+| View original filled Shell faces and true Curve paths | Optional interop `/three-boolean-extrusion-mesh` or `/babylon-boolean-extrusion-mesh`; actual saved #896 verifiers/browser examples | Separate #905/#913 merged target evidence; hard face normals/native UV/source bindings retained. Curve lines are sample polylines. |
+| Share a derived display file | Optional `/boolean-extrusion-glb`; #910 actual saved GLB→HTTP→GLTFLoader→WebGL2 | Fixed0.001metres/mm/custom CAD UV/provenance; not editable native intent. Native F32-underflow/collapse and1MiB refusal witnesses unrun. |
+| Frame original accepted document bodies | Viewer `fitNativeDocumentBody` / `fitNativeDocumentBodies`; `examples/viewer-native-bounds/` | #906/#912 actual source-hull/pose/revision/refusal proof, one document and explicit1 or2–4 bodies; conservative bounds, not tight extrema/assembly. |
+| Add canvas-local interaction | Viewer `attachKeyboardControls`; Canvas tree pointer capture | #916 actual focused F/Escape and #907 capture/hover/file proof; host/global DOM shortcut/capture ownership remains explicit. |
+| Pivot or mirror a 2D object | Canvas Scene v14 pivot / v15 signed scale; compiled public consumers in `packages/barocss-canvas2d/consumer/` | #911/#917 actual pixels/hits/clip/pointer/Save→fresh Open→edit; logical pixels, independent from native CAD. |
+
+Graph-dependent actual renderer/editor adoption is separate from the native reader. GPU #904 CPU buffers and #908 built source do not establish own Shell GL support. Current #915 parameter lifecycle, #919 native graph URL loading and #920 pinned Pixi Shell display are individually tracked future/active scope; no fixed module order or already supported feature is inferred. All general commercial geometry/topology/feature/assembly/exchange/quality requirements remain open.
