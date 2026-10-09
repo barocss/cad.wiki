@@ -1,5 +1,7 @@
 # Current CAD functional backlog
 
+[CAD 담당이 직접 관리하는 상세 제품 로드맵](CAD-Product-Roadmap) — 단계별 산출물, 완료 조건, 의존성, 다음 이슈 선택 기준.
+
 ## Current native geometry checkpoint — 2026-10-09
 
 This checkpoint supersedes older pending notes for #931/#934/#943/#946/#947/#949/#952. CAD #931 is integrated at `6288af61eed5d2d634ececeeaf3b4523a7755e57` ([actual receipt](https://github.com/barocss/barocss/issues/931#issuecomment-6074144289)): bounded construction volume/geometric centroid, not mass/inertia/general Solid.

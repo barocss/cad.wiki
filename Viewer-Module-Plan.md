@@ -1,11 +1,83 @@
 # Viewer Module Plan
 
-## Current v0 contract — 2026-10-08
+## Current delivery roadmap — 2026-10-09
 
-The [Viewer v0 contract and issue map](Viewer-v0-Contract) is authoritative for current API, frames, limits, evidence stages and next work. #665, #670, #683, #689, #695, #700, #719 and #688 are closed with local Integration receipts. #688 needed a merged-head v0-only sample repair after Loader #728. #731 has a clean dependent native author/browser receipt and awaits its own Integration. [Spec #697](https://github.com/barocss/barocss/issues/697) is closed. The older planning text below is history; its pending #665 and future Motion/measurement statements are superseded.
+Execute Viewer manages this roadmap, prepares GitHub Issues, freezes specifications before code, implements in an independent worktree and updates the [Viewer contract and evidence ledger](Viewer-v0-Contract). Planner receives an informational notice when a new Viewer issue is created. It is not an assignment or approval gate. Sole Integration alone writes local `develop` and records each separate merged-head acceptance. Completed native implementation, local integration, actual consumer verification and publication are distinct stages.
+
+The product goal is a usable compiled `@barocss/viewer` consumer with original CAD identity, a visible viewport and clear accepted versus staged state. The current supported geometry is 1..4 qualified Surfaces/Curves on one canvas and WebGL2 context. Source0/native CAD data remains authoritative; display poses, sampled picks and labels are derived. The roadmap advances actual user tasks from CAD [#529](https://github.com/barocss/barocss/issues/529), assembly [#538](https://github.com/barocss/barocss/issues/538) and the [own 3D library goal #660](https://github.com/barocss/barocss/issues/660). A bounded Viewer child does not close those full product epics.
+
+## Current delivery status
+
+| User task | Implemented and locally accepted scope | Evidence |
+| --- | --- | --- |
+| Open and inspect native geometry | Native source, explicit wide Curve sampling, qualified model sets, selected document bodies and bounded URL transactions | #738, #759, #790, #840, #894; exact receipts in contract ledger |
+| Navigate and choose visible objects | Camera controls, approximate Surface/Curve picking, visibility, single-object fit, original one/body-set hull fit and canvas-focused F/Escape | #731, #737, #800, #844, #906, #912, #916 |
+| See identity and edit display pose | Four-body list/properties, X/Y/Z mm, Y yaw degrees and uniform scale; original source/bindings stay separate | #935, #942, #955, #957 |
+| Move with a pointer | DOM preview then selected display translation; cancellation/refusal retain accepted scene | [#962 integrated](https://github.com/barocss/barocss/issues/962#issuecomment-6077720113), merge `2fbf939f1a97996b91e7b0bb3e8fe76c2f2d9c27` |
+| Rotate display Y yaw with a pointer | Native and local Integration complete; physical Surface/Curve drags, numeric bounds and staged state retention passed; wider native cancellation/stale/left-marker evidence preserved | [#969 native](https://github.com/barocss/barocss/issues/969#issuecomment-6078897482), [extra actual flow](https://github.com/barocss/barocss/issues/969#issuecomment-6079087191), author `8d3979059b43a34c31460f218ace78c301cde951`; [Integration receipt](https://github.com/barocss/barocss/issues/969#issuecomment-6079311875), merge `2c7c00dce40390e834ec40b85f3490ba9797e550` |
+| Native labels and extra display layers | Original Curve arc-length/Surface-area examples; qualified Surface materials and bounded Physics particle consumer | #898, #902, #869, #880, #885, #851 |
+
+The active issue is **#977, specification frozen before code and implementation active**. #969 is closed with a separate native and merged-head acceptance. #977 uses independent core/API and host/UI work with disjoint file ownership; the Viewer owner combines the result and runs one actual consumer flow. Keep native and local Integration stages separate. Shared render manifest/kiosk changes and other module checkouts remain under their owners.
+
+## Delivery 1: eligible Surface/Curve selection filters — #977
+
+**User result:** a user can select only Surfaces or only Curves without hiding the other geometry. This is the bounded UI-04 selection-filter gap; the full multi-selection requirement remains later.
+
+[Issue #977](https://github.com/barocss/barocss/issues/977) freezes `ViewerGeometryPickOptions` with optional `curveTolerancePx` and `kinds`. Omission preserves both kinds; an explicit dense array admits 0..2 unique `surface`/`curve` values. Candidate eligibility changes before depth ordering. Excluded visible opaque Surfaces still occlude Curve hits. The query does not change selection, camera, geometry, source or pixels. Ordinary Surface-only `pick()` stays compatible.
+
+The existing document-body host adds All/Surfaces/Curves selection controls. It keeps the complete list and visibility/fit controls. Ineligible Select buttons disable. A filter change resolves the host draft, and an ineligible current selection clears its handles. Filter preference remains a DOM choice across Reload/Clear; it is not saved native source or a persistent Viewer state field.
+
+**Dependencies:** current public Viewer/GPU/CAD/Loader APIs are integrated; no new backend is needed. Duplicate searches found no matching Viewer filter card. Owned paths are the Viewer package and existing document-body example; the Issue lists exact scope and input/refusal/lifecycle rules.
+
+**Acceptance:** one Node22 affected Viewer build and one actual compiled HTTP/WebGL2 flow with four qualified original bodies. Compare old/All picks, each kind and empty kinds. Exercise a real Surface-occluded Curve. Read-only query snapshots and pixels must remain. Sparse/accessor/unknown/duplicate kinds refuse without getter execution. The real dropdown updates canvas/list eligibility and handles. Existing numeric/Move/Y-yaw controls work for allowed bodies. Record one context, GL0, all seven owned resource classes0 after Dispose and no browser warnings/errors. Native and merged-head receipts are separate.
+
+## Delivery 2: original native assembly instances in Viewer
+
+**User result:** open an actual authored assembly, explicitly choose a bounded set of instances, see their hierarchy/world placement in one viewport, select the correct instance and inspect its original part reference. This advances ASM-01/02 and UI-05; it does not complete mates, native editing or full assembly capacity.
+
+**Available providers:** CAD #863 native assembly and #876 member transactions; neutral Loader [#875](https://github.com/barocss/barocss/issues/875#issuecomment-6066629466) exports `parseBaroCadAssembly`/`loadBaroCadAssembly`; GPU [#874](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709) is closed and integrated at `5e79457b37817d2a855940ab9b15b1c351e5be4d` with actual four-selected-instance source/world-matrix/upload/pixel/refusal proof. Authentic 4,207-byte revision0/1 files and hashes exist. This is a real provider change, not an assumed Viewer API.
+
+**Current Viewer gap:** `ViewerGeometryRef` and source loading still own Surface/Curve primitives. Viewer has no public assembly load/state/binding API. GPU #874 is an example adapter; package code cannot depend on its private test functions. Before creating the implementation child, choose the minimum legitimate Viewer composition path and freeze it in Issue/Wiki. A host-only example can use public calls only if its source/frame replacement and refusal guarantees are honest; an atomic Viewer facade must stage a complete native-qualified candidate through the existing GPU transaction, rather than claim atomicity for two fallible public calls.
+
+**Contract questions to resolve from source:** explicit 1..4 selected instance IDs versus all native members; qualified display alias and original complete part reference; proper authored XYZ/mm basis and one unit conversion; original world matrix versus derived unit quaternion; repeated/shared part identity; parent/revision invalidation; local-native measurement versus assembly-space point query; source authority and copied state; visibility/selection/fit; pose reset/overlay policy; replacement/clear/dispose and original API compatibility. Never equate native32 capacity with four displayed instances or drop unselected members silently.
+
+**Acceptance:** reuse the two authentic upstream files without repeating producer campaigns. Actual compiled Viewer/HTTP/WebGL2 shows four selected instances from six, one context, correct hierarchy edit, qualified hits and original parts/ref retention. Independent native world-matrix witnesses must agree with displayed positions. Wrong/duplicate/>4 selection, forged/stale source and one actual render refusal retain the promised accepted stage. Normal Dispose releases resources. Only then record the bounded consumer as delivered.
+
+## Delivery 3: filled native Shell viewing and shared depth
+
+**User result:** see real filled Shell leaves, holes, separate components and their true boundary paths with original identity in one depth scene. This is a distinct data family from untrimmed Surface packets.
+
+GPU [#908](https://github.com/barocss/barocss/issues/908#issuecomment-6079171142) is closed and integrated at `38ff3bcc1bfa16aa979e80f050cf8a36ed152892`. Its public `mountBooleanShell`/`BooleanShellRenderer` accepts one complete #896 native mesh, explicit camera and its own context. Five actual cases cover hole/component/empty/distance-edit results, true sampled edges, refusal/context loss/resources. The current Viewer does not consume that backend.
+
+Existing [GPU #941](https://github.com/barocss/barocss/issues/941) owns qualified multi-leaf shared-depth rendering from real CAD #927 outputs. Its exact API/aggregate counts are not implemented exports yet. Reuse this issue; do not create a duplicate renderer or synthesize a Surface packet. A single-Shell consumer and a multi-leaf consumer need explicit separate support statements.
+
+**Before Viewer implementation:** inspect #941 native author, actual browser result, local merge and exact public DTO. Freeze source/F64/UV/face/Shell/edge ownership, qualification, raw XYZ/mm conversion, camera/edges, aggregate budgets, empty scene, atomic update/options/resize, context loss and disposal. Admission must retain complete native meshes and refuse unsafe candidates; it must not truncate or weld topology.
+
+**Acceptance:** actual authored file → current native leaves → Viewer → own WebGL2 shared depth. Show overlap depth, genuine holes/two components/empty output and independent leaf edit. Validate original ID/source retention, one atomic malformed/allocation refusal and all owned resources0. CPU buffers or an external renderer image do not substitute for this Viewer proof.
+
+## Further requirements with explicit readiness gates
+
+- **Keyboard cancellation and accessible controls (UI-08):** F/Escape exists for a focused canvas; an active DOM gesture needs a separately specified focus/Escape/cleanup path. Prepare a bounded child after the current pointer controls integrate. Verify actual keys on canvas, handles and text input; avoid clearing unrelated text drafts or changing accepted poses during cancellation.
+- **Multi-selection (UI-04):** first agree a public GPU/Viewer highlight-set and qualified selection DTO, limits, ambiguity and visibility behavior. One selected-ref field or host-only array does not prove multiple displayed selections. Combine original fit-set #912 only after selection authority exists.
+- **Topology selection (UI-03):** requires actual original face/edge/vertex providers and compatible display lineage; sampled Surface triangles and Curve IDs cannot be renamed native topology. Track the native/backend gates before an executable child.
+- **Workplane/grid/snapping (UI-06):** requires a stated authored frame and actual native constraint/snap authority. Prepare only after the user task and backend contract are available; a decorative overlay does not close this requirement.
+- **Larger scenes, performance and release:** current four-object and narrow prototype limits remain. Capacity/performance, broad deferred validation and registry publication need their own authorized requirements; no cadence or release change follows from this roadmap.
+
+## Per-issue delivery procedure
+
+1. Inspect current Wiki, existing Issues and fixed local public source. State the actual user gap, eliminate duplicates and check native/Integration/consumer dependencies.
+2. Write the exact API/data/units/identity, supported count/profile, accepted versus staged state, refusal, lifecycle and actual acceptance in Issue and Wiki **before code**. Planned dependencies may have roadmap entries; executable Issues need a useful bounded result.
+3. Implement one Viewer issue in an independent worktree with easylogic author/committer and GitHub login. Preserve all other module/shared work. Run the affected Node22 build and one short actual source/HTTP/WebGL2 flow; record first failures and repairs.
+4. Record immutable author parent/head and concrete consumer evidence. Sole Integration adopts the exact delta once and runs separate merged-head evidence. Keep Issue open until its required integrated acceptance exists.
+5. Update this roadmap and contract ledger from the actual result. Immediately select the next ready existing issue; if none exists, create the next useful issue from this roadmap after its dependencies and contract are ready. Inform Planner only of the created issue/link. If no requirement is ready, inspect changed dependencies without creating a nominal convenience API.
+
+## Checkpoint and publication boundaries
+
+Every delivered item must name its exact author/merge/receipt and supported user operation. A build proves compilation; an actual UI flow proves that flow; a local merge proves adoption. Neither implies npm publication, deployment or broad CAD quality. The full requirement backlog and old evidence remain preserved.
 
 ---
 
+## Historical planning notes
 
 ## Actual Viewer665 integration checkpoint
 
