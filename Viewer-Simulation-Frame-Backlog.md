@@ -6,7 +6,7 @@ Viewer owns its Issue specifications, roadmap and bridge implementation. This pa
 
 | Viewer user result | Existing card | Current dependency stage | Code-start gate |
 | --- | --- | --- | --- |
-| See copied pinned-sheet frames beside original CAD | [#980](https://github.com/barocss/barocss/issues/980) | Physics#978 and GPU#979 locally adopted; exact Viewer contract frozen | Use [Viewer-Cloth-Frame](Viewer-Cloth-Frame), preserving completeV1; select after current additive host delivery |
+| See copied pinned-sheet frames beside original CAD | [#980](https://github.com/barocss/barocss/issues/980) | Physics#978 and GPU#979 locally adopted; exact Viewer contract frozen | Native049a1c39 verified under receipt6082347466; separate Integration next; preserve completeV1 |
 | See a grain pile with physical sphere radius and shared depth | [#1001](https://github.com/barocss/barocss/issues/1001) | #827 native discovery only; #999/#1000 planned public providers | Actual public Physics/GPU exports plus separate native/Integration receipts; freeze exact Viewer DTO/combination contract |
 | See volumetric soft-block compression/recovery as a boundary layer | [#1005](https://github.com/barocss/barocss/issues/1005) | #826 static reference only; dynamic GO and #1003/#1004 missing | Measured dynamic model adopted, public producer/backend receipts, exact identity/normal/lifecycle contract |
 

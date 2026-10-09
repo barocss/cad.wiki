@@ -122,17 +122,26 @@ Proposed, not frozen or measured: would changing only XPBD projection order to v
 | [SOFT-04: Apply caller-owned soft-block frames through Viewer](https://github.com/barocss/barocss/issues/1005) | Viewer | PLANNED; adopted #1003/#1004; one metre conversion, original tetra-derived identity and retained complete display |
 | [SOFT-05: Deliver and gate the real 3D soft-block compression Viewer host](https://github.com/barocss/barocss/issues/1006) | Physics example | PLANNED; adopted #1003/#1004/#1005; public compression/recovery producer, paired 0/120/240/480 state/screenshots and browser budget |
 
-## Compiled public-entry compatibility: existing #1022
+## New public-entry consistency: #1022 native complete, adoption pending
 
-[#1022](https://github.com/barocss/barocss/issues/1022) is a separate existing Physics-owned bug. It is PLANNED while #1010 owns the transferred manifest/build paths. It does not add a #1010 completion gate. After actual #1010 acceptance or an explicit narrow path transfer, freeze its clean parent and exact build-source repair before code.
+[#1010](https://github.com/barocss/barocss/issues/1010) is CLOSED/accepted at `ab81aacade3def44e1736ab0b935a8f6b72278ae`, [receipt](https://github.com/barocss/barocss/issues/1010#issuecomment-6081921614). Its temporary manifest/build-path lease ended. [#1022 frozen implementation](https://github.com/barocss/barocss/issues/1022#issuecomment-6082089711) is a NEW consistency contract, not a previously promised identity failure or a new #1010 gate. Original source=true/compiled=false and strict assertion history remain unchanged.
 
-First consumer: import PhysicsError from public root and /cloth, create the admitted cloth world, take one fixed step, dispose, and catch its genuine getState DISPOSED failure. Expected boolean gates are rootCtor===clothCtor and error instanceof both references. Keep code/name/message/cause and the refusal itself. Repeat one root rigid guard and check other supported subpaths that actually export this same class. This is class identity in one installed package instance, without numerical/material performance claims or cross-version/bundle/realm guarantees.
+Exact [native result](https://github.com/barocss/barocss/issues/1022#issuecomment-6082349684): `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `37ab94e0cc60b57bcdae2ad016b9507ad5dd4336`. Baseline harness31b0e35f; clean measured fixed source38072294. Only package build:library adds `--external:./types.js`, scoped README and new Physics-owned examples/physics-error-entry. No kernel/type-class/API source, src/publish export-map, root/lock or other module changes. Root ESM bundle now imports sibling dist/types.js shared with existing cloth/fluid/fluid-cad.
 
-Observed retained #1010 artifacts read during this run: source-probe uses231own source/0compiled files and cloth rootErrorIdentity=true; compiled-probe uses0source/160compiled files and rootErrorIdentity=false. Both report stepIndex1, vertexCount289 and disposedRefused=true. compiled-first-failure preserves the strict root-identity assertion failure. These are the Integration owner's executed reports, not a new Physics test run or final #1010 adoption. Static build inspection shows tsc followed by an esbuild root-only bundle over dist/index.js, while dist/cloth.js re-exports dist/types.js. A duplicate compiled constructor is the inspected explanation; the repair still needs real proof.
+| Actual proof at clean source | Result |
+| --- | --- |
+| Ordinary public source imports | 186ownsrc/0owndist; no alias/plugin/custom condition |
+| Explicit public compiled imports | 0ownsrc/162owndist; five complete transitive published-map resolutions |
+| Four existing exported class constructors | root===cloth===fluid===fluidCad, both modes |
+| Six genuine errors | cloth DISPOSED, root INVALID_STEP, four malformed factory INVALID_CONFIG; instanceof every reference |
+| Lifecycle/state | one actual cloth step1/289vertices and dispose; rigid invalid dt0 retains complete accepted state |
+| Baseline behavior preserved | all codes/names/exact messages/absent-cause state equal before/after; baseline inequality retained |
+| Affected build and export artifacts | clean Physics build exit0;12published JS/declaration files exist; all other manifest fields unchanged |
+| Existing browser dependency | one joint-demo browser bundle consumes actual Physics dist root and sibling types.js |
 
-Ownership proposal: bounded Physics build source and entry-point README/probe, with package.json build script only after its transferred ownership returns. Do not edit current Integration WIP, solver/runtime contracts, exports or lockfiles. Use existing tools to share one emitted error constructor. If the repair affects a supported standalone browser host, identify and validate that actual bounded dependency. Do not drop an error re-export, compare only names/codes, or launch a whole-gallery campaign.
+Syntax/diff/semantic manifest comparison and read-only review passed. First fixed working build and original baseline are separate from clean-source receipts. Four known raw-dist Physics browser app entries are bundled before HTTP; no raw-root-only server route was found. Direct compiled-root serving needs sibling types.js. This is bundle resolution proof, not new Viewer pixels, numerical accuracy or GPU time. Compiled CAD is a transitive input, with no CAD operation/fluid simulation executed.
 
-Acceptance: affected Physics JS/declaration build; one explicit compiled public-entry consumer with constructor equality and genuine errors; ordinary source flow unchanged; exact clean native parent/child and first-failure history; sole Integration adoption with short affected build/compiled consumer receipt. No product push/PR/publication. While this dependency waits, #828 remains an independent numerical discovery option.
+#1022 remains OPEN for sole Integration exact adoption, affected build and short public source/compiled consumer receipt. No identity guarantee across versions/realms/independent consumer bundles, packed/archive/registry release, gallery or numerical performance campaign. #828 stays the next independent reference task.
 
 ## Other existing discovery parents
 
@@ -147,6 +156,15 @@ Existing [#828 planning addendum](https://github.com/barocss/barocss/issues/828#
 **Comparison / gate:** First test a host replacing one whole-block proxy with eight existing rigid bodies. Require total mass 1 kg, stable IDs and event step, unchanged CAD bytes, reported momentum/energy before and after release, deterministic repeat and invalid/stale release retention. Pair numerical lineage with real snapshots at 0/60/61/480. An injected separation impulse must report its energy.
 
 **Boundary:** Precut visual release does not model measured material strength. No automatic fracture geometry, arbitrary cuts or new bond network. Reaction caps remain refusal limits, not failure strength.
+
+**New source-only capability preparation:** [#828 prepared consumer](https://github.com/barocss/barocss/issues/828#issuecomment-6082413159), fixed ab81aac source. Default Physics32body profile admits8dynamic boxes+floor; persistent-box-v1 and boxCCD profiles do not. Replacement seeds explicit p/v/quaternion/angular velocity but startslocal0; host maps local0→absolute60, local1→61 and emits one explicit release event. Freeze fields, source/order, contact coefficients/floor bounds and refusal/retention before the first experiment. No new fracture kernel is inferred.
+
+Native Viewer accepts at most4objects, so55selected original faces exceed that path. Existing public CAD whole-box tessellation and Viewer.setPackets accept a plausible derived composition: intact24vertices/12triangles, merged8fragment192vertices/96triangles, floor4vertices/2triangles, total220vertices/110triangles/330indices, or only2activepackets. These counts are algebra/source facts, not rendered proof. Keep original source/face/UV/index lineage host-owned; packet IDs/hits are derived, not original CAD Surface authority. setPackets refits camera and clears native/visibility/motion/material state; restore explicit fixedcamera after each replacement. CPU+packet+camera calls are not an atomic transaction. Actual numerical reference, transformed-packet/F32 validation, pixels/resources and timing remain unrun.
+
+**Precreated real host:** [#1028 — FRACTURE-01: Gate a precut cube release in the actual 3D Viewer host](https://github.com/barocss/barocss/issues/1028). PLANNED after #828 freezes/executes its bounded numerical+lineage GO and Integration adopts it. Physics owns only new examples/physics-fracture-viewer; reuse existing public source-default CAD/Physics/Viewer. No separate CPU/GPU/Viewer package extension card is justified before the existing composition is actually tried. If discovery fails, revise/cancel this host card with its receipt.
+
+The card proposes step0/60-before/60-after/61/480 rawstate+realViewer pairing, source/fragment identity, absolute/local clock, release/reset/stale/failed-display handling, repeat/resource/GL/console gates and later warm main-thread p95≤8.33ms/playback≥.90. All performance/conservation targets are unmeasured. Proposed zero-spin separation velocities[±.2,±.2,±.2]m/s for eight.125kg fragments yield0.06J added energy and netlinear/angularimpulse0 by algebra; no executed conservation or calibrated break energy is claimed. Freeze the exact next #828 numerical contract before code.
+
 
 ### GAS-00 — Developer bounded smoke-plume preview
 
