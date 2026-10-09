@@ -25,3 +25,8 @@ Authentic saved union, cavity, rectangular through-hole, severed2Bodies and empt
 One focused source/API/file/Three CPU plus actual permitted Three HTTP/WebGL2 flow: real source/result/association refusal retention, complete replacement, empty, controlled candidate failure if used, double cleanup and caller ownership. Freeze actual input pins, reachable codes, pixels/camera/resource observations and exact current command (proposed new examples/axis-box-boolean-three-verify.mjs plus owned Vite host). If examples-only, affected JS/module/type preparation and actual public flow are the build scope; a new library build or emitted/packed proof is not invented.
 
 Preserve first failures and distinguish native consumer, exact serial merge/code availability and later integrated checks. No general curved/floating/rotated/cylindrical Solid, precise screen picking, manufacturing/global floating evaluator or all-target support claim. No old producer demo/reader/broad suite/packed/publication campaign. This candidate does not impose ordering over1094/1089/1106.
+
+
+## Tracked execution candidate
+
+[Issue #1114](https://github.com/barocss/barocss/issues/1114) was created after this Wiki contract was published at0694c64199a35de5d296c527d0b5ba9d3cf23d38. Exact scope/dependencies/observable flow are in the Issue. One handoff to the existing responsible Execute is recorded; implementation and target completion are not inferred from creation.
