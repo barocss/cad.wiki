@@ -2,7 +2,7 @@
 
 ## Principal construction inertia and axes — #1012
 
-[Native receipt](https://github.com/barocss/barocss/issues/1012#issuecomment-6080944356) confirms first CAD build/source-file flow at `718727f14f7d82d6b3af21b6f9d2ca98a4335986`: eight families/21 expected refusals/getters0/eight actual built public runtime/type names. Integration and actual engineering/physics/display consumers remain separate.
+[Native receipt](https://github.com/barocss/barocss/issues/1012#issuecomment-6080944356) confirms first CAD build/source-file flow at `718727f14f7d82d6b3af21b6f9d2ca98a4335986`: eight families/21 expected refusals/getters0/eight actual built public runtime/type names. [Integration receipt](https://github.com/barocss/barocss/issues/1012#issuecomment-6081372343) confirms the first Node22 build/same eight-family flow at `c1bd3a48cf9ca89f5640952608b2b88bdb88e418`. Actual engineering/physics/display consumers remain separate.
 
 ```ts
 const result = cad.analyzeExtrusionConstructionPrincipalInertia(mass, {

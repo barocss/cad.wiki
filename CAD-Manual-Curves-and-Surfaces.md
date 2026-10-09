@@ -1,5 +1,31 @@
 # Surface regions and wide Curve refinement — local integration
 
+## Unlike section knot alignment and actual ruled Surface — #1014
+
+[Native receipt](https://github.com/barocss/barocss/issues/1014#issuecomment-6081454619) records actual source/file proof at repaired head `dc8687fab2c3106be5721b5a98a75f491736e4b4`. First build passed; first flow refused accepted fixture ID guard_a colliding with refinement context guard_a. Only that original ID changed to guard_seed_a. The initial logs/files remain, and repair-only build/same flow passed: six families/22 API refusals/getters0/eight built names plus unchanged actual952 BASIS guard. Integration and targets remain separate.
+
+```ts
+const result = cad.buildAlignedRationalRuledSurface(first, second, {
+  surfaceId: 'aligned_surface', firstAlignedId: 'first_refined',
+  secondAlignedId: 'second_refined', resultIdPrefix: 'align',
+  maximumInsertedKnots: 14, maximumRefinementOperations: 14,
+});
+cad.validateAlignedRationalRuledSurface(result);
+```
+
+Two ordered equal-degree original Curves retain the same exact domain/clamp bits. The bit-aware numeric union uses maximum interior multiplicities. All final16-U-pole capacity, complete two-section insertion/request budgets and source/context/stage IDs are checked before any child. Mixed numeric-equal signed-zero bits refuse; no remapping/normalization/resampling. Changed sections call actual686 once and keep full original/refined source/provenance/observations; unchanged sections retain original ID with refinementnull/zero work, so their requested alignedID must equal that original ID.
+
+Actual630 constructs the Surface once from common-basis aligned Curves with independent positive weights and denominator-weighted V interpolation. Original Model2, per-refinement Model1 and ruled Model3 sources stay separate. Supported degree1..3/original sections<=16poles/XYZabs<=10000, finalU<=16/knots<=20 and degree-specific total insertion caps14/13/12. Actual provider errors and complete owned/source/tamper checks are retained.
+
+The flow checked unlike degree2 nonunit[-3,7], one/both unchanged, real B edit, introduced formal C0 and maximum16 success/union17 preflight refusal. Original B D1 may succeed where aligned B/Surface D1 formally refuses; both actual states remain. Weighted endpoint oracles differ from Cartesian averaging. Actual952 still rejects unlike weight bits after alignment. Geometry construction is not every observation success or global shape/continuity/guide/weight-repair/Solid certification.
+
+```sh
+node examples/cad-nurbs/section-knot-alignment-demo.mjs --source /tmp/cad-section-alignment
+```
+
+Compiled checkpoint selection uses publishConfig.exports root if present, otherwise current exports, and leaves the1010manifest ownership untouched.
+
+
 ## Native local curvature — #984
 
 [Native receipt](https://github.com/barocss/barocss/issues/984#issuecomment-6079599142) records the first CAD build and actual Source0/JSON/built API flow at `a7799039e258a5f7d73c81e65977ccb90e912e32`: 10 analytic families, 41 accepted queries, 18 expected refusals. Integration and actual analysis displays are separate.
