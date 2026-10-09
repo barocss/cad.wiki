@@ -198,6 +198,10 @@ Prepared is not READY:941's current RGB/lighting can satisfy static appearance, 
 | Integration | Sole integration checkout and shared root/lock/static/policy writer; serial exact-delta adoption and its own affected build/short flow receipt. |
 | Planner | Receives newly created GPU Issue notices and maintains family coordination; not GPU execution-order approval. |
 
+## Active independent grammar implementation
+
+The owner explicitly directs continued GPU-owned language implementation. [#1021 literal division](https://github.com/barocss/barocss/issues/1021) is claimed on cleanc1bd3a48in isolatedcodex/gpu-material-literal-division, under the [exact before-code contract](GPU-Material-Literal-Division). Real /refusal and working reciprocal-multiplication control establish the authoring gap. Add only signed-literal denominator syntax, preserve currentIRversion0/profile and lower to currentmultiplication; zero/unsafeinverse/variabledivisors refuse. GPU edits onecompilerfile and oneactualCPUflow, with no1010transferredpath overlap or missingproducerdependency. Nativebuild/flow and Integration remain pending.
+
 ## Prepared execution queue
 
 [The prepared queue](GPU-Prepared-Execution-Queue) maps1016/1018/1019/1000/1004to current deliverables, exact missing dependencies and one future flow. It also records why6pxpoints cannot represent physical-radius grains and why fixed17×17cloth cannot admit a volumetricboundary; unused interior soft vertices need an explicit normal/identity rule. GPU continues these existing cards while providers are pending. No duplicate card or invented readiness is required.
