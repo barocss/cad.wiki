@@ -355,3 +355,12 @@ GPU uses an ACTUAL exact merged SHA and compatible code/native receipts as depen
 Integration alone writes/adopts shared product state. It sends each actual merge notice immediately to affected Executes and Planner under the new specific owner authorization. GPU does not repeat native handoffs or issue merge notices for another lane, and Planner remains no order gate. GPU's normal newly-created-Issue notice rule continues. Receipt delivery-tool acceptance, recipient acknowledgment and human read are separate.
 
 At this policy checkpoint, the first actual new-policy merge receipt is CAD Editor1045 at d7665217c4a7ec5f9f85f7e96d239ba8594e4981, [receipt6085592416](https://github.com/barocss/barocss/issues/674#issuecomment-6085592416), with integrated follow-ups pending. It is not a GPU1059/1072/1082 merge. Those exact GPU native children remain their recorded stages until their own actual merge notices/SHAs arrive; neither policy intent nor unrelated merge makes them adopted. Existing completed proofs are not rerun.
+
+
+## Actual merged GPU code availability — integration checks pending
+
+- #1059: `f043159f971644a0890bded899d092fed8568309` — [receipt6085656162](https://github.com/barocss/barocss/issues/1059#issuecomment-6085656162); one Sphere/one native Surface common depth; original CAD source remains host authority.
+- #1072: `711aa374354d0fd98521a19490f67efb9949e5a9` — [receipt6085656614](https://github.com/barocss/barocss/issues/1072#issuecomment-6085656614); 2..6 source-qualified forward Faces; Model0 with five original geometry objects, no global Shell/Solid certificate.
+- #1082: `f5ebc2a0db1951d448f5621ade4f52851a400200` — [receipt6085657264](https://github.com/barocss/barocss/issues/1082#issuecomment-6085657264); original degree4 world-source example; dual UV sidecars remain dimensionless CPU/file data.
+
+All three stages are **merged; integration validation pending**. Their actual native parent chain is now present, so unrun integrated UI/file checks alone do not block code dependencies. No new integrated flow, consumer/editor acceptance or publication was claimed. GPU does not repeat the immutable handoffs or Integration's merge notices. Existing1018 caller/material,1019 Viewer-owned query,1000 public999 and1004 dynamic1003 gates remain their actual semantic/provider conditions rather than pending-UI gates.
