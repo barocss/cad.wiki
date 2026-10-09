@@ -43,15 +43,16 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
 | [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053#issuecomment-6084451609) | Native-complete8c6bec16fef7a8520fee4d74ae757d1ea80966ec | Pending exact merged acceptance | Two original Curve traces/fullRGBA equal while native C1/C2 changes,7refusals/4pairs once |
-| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Native-complete3975aaeb/actual155src0dist+headedThree70independentobjects; ownexactmergepending | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
+| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067#issuecomment-6086750263) | Native complete `3975aaeb`;23 paths | Own merge pending | 155 source/0 dist; real headed Three70 objects/70 resource pairs,12 refusals |
 | [#1070 original endpoint Babylon consumer](https://github.com/barocss/barocss/issues/1070#issuecomment-6084798988) | Native-complete918d8b0a/16paths | Pending exact merged acceptance | Actual151src/0dist/BabylonHTTP twoCurve500/500pixels/equalRGBA/nativeconditions/7refusals+LH/fourresourcesonce |
 | [#1074 original endpoint Pixi3D consumer](https://github.com/barocss/barocss/issues/1074#issuecomment-6085074185) | Native-complete762d71f3/16paths | Pending exact merged acceptance | Real150src/0dist/Pixi500+500pixels/equalRGBA/7native+v0guard/fourownedresourcesonce |
 | [#1076 original Surface curvature Babylon](https://github.com/barocss/barocss/issues/1076#issuecomment-6085455975) | Native-completea6dde4d3/14paths | Pending exact merged acceptance | Actualsource151src0dist/headedBabylon4projectednativequeries/8refusals/9resourcesonce; firstverifierprecisionerrorcorrected |
 | [#1084 original Surface curvature Pixi3D](https://github.com/barocss/barocss/issues/1084#issuecomment-6086168644) | Native-complete0f6f6c53/14paths | Pending exact merge notice/integrationfollowups | Real154src0dist/Pixi4projectedqueries/8refusals/5roots9resourcesonce |
 | [#1094 complete Source0 Surface literal edits](https://github.com/barocss/barocss/issues/1094) | Prepared;25actualpins/5wholeproducerfamilies/33paths | 1071codeavailable5c1d0c9e; private155src0dist/18ThreeCPUpairs firstpass | Usecompletecandidate.source/model, retainUnicode/siblings/degree5unrendered/childproof; actualtargetpending |
-| [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078) | Prepared independent core; ready afterselected1084 | Accepted compiler/sampleCurve alreadyready; finalAPI/export/result/parentfreeze | Source-onlysingleCurve degree1..5/count2..129, no1069builderreplay; compiledJS/type gate; targetseparate |
+| [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078) | Ready independent core; selected after1100 | Accepted compiler/sampleCurve alreadyready; finalAPI/export/result/parentfreeze | Source-onlysingleCurve degree1..5/count2..129, no1069builderreplay; compiledJS/type gate; targetseparate |
 | [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089) | Prepared;fiveoriginalpins/newThreeuniformadapter+CPUcontext | Wait actual1078core +actual1069builder/wholevalidatoradoption | DrawoneoriginalworldCurve; preserve/coldreopen/fullvalidateoriginalparentSources/twodimensionlessUV charts |
-| [#1100 Curve binary64 conversion loss](https://github.com/barocss/barocss/issues/1100) | Active;2237b37a/threepath before-codefreeze | CurrentlegacycurvePositions missingoriginal-nonzero→scaled-zero guard; threepathfreeze beforecode | Rejectunsafecomponentloss; safecontrols/affectedbuild+actualflow required |
+| [#1100 Curve conversion loss](https://github.com/barocss/barocss/issues/1100#issuecomment-6087049215) | Native complete `be147177`; three paths | Own merge pending | Public source/Three CPU:16 refusals,12 safe controls; CAD/interop builds,type/lint pass |
+| [#1106 stored trim UV / Three Support](https://github.com/barocss/barocss/issues/1106) | Prepared;36 actual pins/three groups | CAD1083+1098 code available; own target not implemented | Whole untrimmed Support display beside native UV graph/nine queries; uncertain remains success |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
@@ -1332,3 +1333,120 @@ Safecontrols: standarddegree1Curve Y=.25 atunits.001 and1e-10/F32buffersexact/en
 Affectedruntimevalidation Node22PATH: firstfocusedsourcefixturetest oldred→corrected; existing `pnpm --filter @barocss/cad build:library` dependency then `pnpm --filter @barocss/cad-interop build:library`, package `type-check`, `lint`; samefocusedsourceafterbuild onlyifresolvingconcretecompatibilityrisk, no optionalbroadrepeat. Distbefore/afterexplicit: ownCAD/interopdistabsentbefore sourcegate, actualbuildcreatesdist. BuildsuccessnotpublishedJS/type/tarballproof. Allactualexits/logs/firstfailure/repairpreserved. No broadercurve-loaderhistoricaltests/workspace/CADcampaign/verify-local.py. LocalnewTestruntime sourceproofnotGPUbrowser; no headedflowrequiredforthepreallocationnumericslice, recordbrowserNOTRUNratherthanborrow1067proof.
 
 Primaryownsfinalreview/commit/Issue/Wiki/handoff; oneboundedhelpermayimplementall3paths/test/build underthesamefreeze(nootherworkerediting). Sourcefirstgate+oneactualnative/ThreeCPUflow enough; recordexactparent→child/3paths/safeandrefusedinput/evidence inIssue/#674. SoleIntegrationmergednotice/immediateavailability andlaterexplicitvalidationfollowups/publicationdistinct. Productpush/PR/npm/releaseprohibited; #801held. Nextreadyindependent1078nativeuniformcore/errorpolicy separateandnoautomaticlegacyrepairinferred.
+
+## Current delivery and next work — 2026-10-10 KST
+
+## Native completion — Curve conversion refusal
+
+Clean immutable range: **2237b37acf74ff6464f715eb77af5609f8e898b6 → be147177f709ca414a7e9423f616ec933d82f275**. Branch `codex/issue-1100-curve-conversion`; worktree `/Users/user/.codex/worktrees/curve-conversion-1100/barocss`. Author and committer: easylogic <cyberuls@gmail.com>. Before-code Issue contract: [6086865943](https://github.com/barocss/barocss/issues/1100#issuecomment-6086865943); Wiki freeze `0b2f864b7237c0184ec85e89e67951d953b77fe8`.
+
+Exactly three owned paths:
+
+- `packages/barocss-cad-interop/src/native.ts`
+- `packages/barocss-cad-interop/test/curve-position-binary64-underflow.test.mjs`
+- `packages/barocss-cad-interop/README.md`
+
+The existing conversion now rejects an original nonzero coordinate whose multiplication by a positive renderer scale becomes binary64 zero. Existing overflow, Float32 underflow and collapsed-segment guards remain. Actual error remains `RangeError: BaroCAD Curve position is unsafe in renderer Float32 units`. This intentionally refuses a previously accepted unsafe conversion. Native source, Model, coefficients, sample points and options remain authoritative. No source clamp, new unit bounds, adaptive/kernel/API/export/manifest/Surface/transport change.
+
+### Actual execution
+
+Node v22.22.0; standard public source imports through esbuild, without aliases, new conditions or a library prebuild. CAD150 + interop7 = **157 own source modules / 0 own dist modules**; both dist directories were absent during this gate.
+
+The original 803-byte decimal source has SHA-256 `dd1e0a5aa462b3ed78d1f86cc3649f0358f6f263e0a88479bbe35d55b3e414c3`. Native Y=1e-320, scale=1e-10, and noncollapsed X exposed actual old acceptance in both neutral and real Three CPU parsing at the fixed parent. The first new regression test against that old guard exited **1 as expected** (`Missing expected exception`). After the six-line guard change, the same focused test exited **0**. No unexpected product/build failure or further repair occurred. The earlier private discovery's exponent-literal SYNTAX refusal is retained separately; the actual valid fixture uses ordinary decimal spelling.
+
+Corrected flow: **16 real refusals** across legacy/v1 and neutral/Three for binary64 multiplication underflow, existing Float32 underflow, Float32 overflow and adjacent Float32 segment collapse. **12 safe controls** preserve Y=.25, zero and signed zero at scales .001 and 1e-10, native bits, weights, knots, endpoint parameters, source/options and exact derived buffers. Refused Three parses return no result; standing safe Line/Scene child references and actual disposal events remain unchanged. Every successful owned geometry/material is released once after double cleanup; caller resources remain at zero. No fabricated allocator counter.
+
+Affected checks each exited **0**, with empty stderr: CAD `build:library`, interop `build:library`, interop `type-check`, interop `lint`. These builds created ignored dist only after the source gate. Test syntax and `git diff --check` passed. Root and lockfile SHA-256 remain unchanged (`5360ab6c00d43890cb29c84cd63d0cbaa4251c9cef271c2640202a3e358a819f`, `ced75a78004a7734c51358917c1cae74e714ca72dd2afb59e2646a144d74adbb`). Working tree is clean.
+
+Private evidence: `/Users/user/.barocss-ai/v3/evidence-1100-loader/summary.json`, `before/`, `node-red/`, `node-corrected/`, and each build/check log. Command: `node packages/barocss-cad-interop/test/curve-position-binary64-underflow.test.mjs --output EVIDENCE_DIR`.
+
+### Stage and limits
+
+**Native complete; own Integration merge pending.** Browser/GPU, Surface, other engines, emitted public JS/type resolution, packed consumer and publication were not executed by this card. Build success does not replace those proofs. Integration records its exact merge and any later validation separately; no Issue closure is inferred. #801 remains held. No product push, PR, npm, deployment or release. Next selected independent Loader work: existing #1078 uniform Curve source core, with its own before-code contract and actual merged parent.
+
+## Prepared #1106 — stored trim UV classification
+
+## Planned original trim UV classification consumer
+
+Stage 4 of [Loader product roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap). The host loads a complete original Source0 world Model, shows its whole untrimmed Support Surface through public Three loading, and inspects the original stored UV graph and exact native classification alongside it. Classification remains dimensionless native data. The display does not claim a trimmed mesh, binary face fill, ideal Plane side, world projection or Solid.
+
+Duplicate audit found CAD1083/1098 producer cards and existing Loader1078 uniform core,1089 section context,1094 complete-source editing; none owns this input/target contract. Those existing cards retain their scopes and order. Current Loader order: finish1100, then1078; this card is prepared independent work for later selection.
+
+### Actual available dependencies and planning evidence
+
+CAD1083 merged at **96f3aca52e841034c19c3cc1f09e4af396a953a9**, receipt [6086634306](https://github.com/barocss/barocss/issues/1083#issuecomment-6086634306). CAD1098 merged at **14f650de5ec49e1598610a003216cc4ac6476c36**, receipt [6086687994](https://github.com/barocss/barocss/issues/1098#issuecomment-6086687994). Both are actual code availability with retained author proof; their later integration validation remains pending. Neither proves a Loader browser consumer.
+
+Public `classifyVLinearSurfacePlaneTrimUV(trim, queries, options)` and `validateVLinearSurfacePlaneTrimUVClassification(result)` reconstruct required parent proof internally. The planned consumer need not directly replay the producer demo or add another trim/section constructor contract. Existing public `BaroCADLoader` and neutral Source0 capacity already preserve the full world Model.
+
+Private feasibility `/Users/user/.barocss-ai/v3/evidence-next-trim-classification-loader-plan/summary.json`: first Node22 flow exit0, empty stderr, CAD150+interop7 own source/0 own dist. Full returned results match all three saved owned files and whole validation passes. Source provenance is **private feasibility, not a clean committed product gate**: concurrent1100 Curve-only underflow WIP was present; this Surface-only flow omitted curveDisplay and did not call that changed branch. No browser or producer demo replay. Three actual CPU geometry/material pairs each dispose once after double cleanup; caller retained. Recheck at a clean fixed parent before code.
+
+### Actual inputs and authority
+
+Three groups: `dyadic_exact` (4 queries; below1/above2/on1; subdivisions5), `primary_cap_sixteen` (1 query; uncertain1; subdivisions16), `edited_source_rebuild` (4 queries; below1/above1/on2; subdivisions0). Preserve nine query IDs and values exactly. The primary query u=.5, v=.30000000000000004 produces **uncertain for both Faces**, a valid successful classification at the explicit cap. Do not coerce uncertainty to inside/outside or an error.
+
+Each group has authored request, full owned classification, complete world Source0, seven dimensionless UV sidecars and two original complete parent Source0 inputs. Full trim is already nested in request/owned; three redundant full-actual-trim files need not be copied. Preserve every original byte/hash and source-qualified binding. Source directory `/Users/user/.barocss-ai/v3/evidence-vlinear-trim-uv-cad/demo-output/`.
+
+Every world Model.version is **0**, with eight objects (one original Support Surface and seven original Curves). It is not schema8. Graph retains six vertices, seven edges, two loops, two Faces and opposed shared-cut use. Original Support parent contains three objects and original Plane parent one. Sidecars and queries are dimensionless UV JSON; never reinterpret as mm, Source0 world coordinates or target geometry. Primary and edited degree4 cut stays in native CPU data, unrendered.
+
+Use current actual display options: `{ sourceVersion:0, countU:8, countV:8, unitsPerMillimeter:.001, nativeCapacity:{version:1, maximumObjects:16} }`, with curveDisplay omitted. Per case: one Surface Mesh,64 vertices/98 triangles, seven unrendered Curve IDs. Retain and cold-compile full source, Model and parents, owned trim and classification; preserve full qualified bindings and original graph/sidecars without a reduced substitute. Readout includes source/surface/Face identity, query ID, u/v, cutRelation, each Face classification, method and actual subdivisions; use unchanged producer reports. Native quality retains `worldProjectionPerformed:false`, `idealPlaneSideCertified:false`, `solid:false` and other original non-certification flags. Approximate untrimmed Surface display is separate from stored graph classification authority.
+
+### Ownership and proposed paths
+
+Only `packages/barocss-cad-interop/README.md` and `packages/barocss-cad-interop/examples/native-trim-uv-classification-three*`: HTML, browser module, Vite config, fixtures, checkpoint, observer, verifier and36 data files (44 proposed paths total). No runtime API/export/package/root/lock/policy/CAD/GPU/Viewer/Babylon/Pixi changes. Final exact names and list are frozen before code. Serve original Source0 bytes through ordinary public imports and HTTP without alias, new resolver condition or library prebuild.
+
+### Start conditions
+
+Select this card after current owned work and duplicate/API recheck. Create an isolated branch from an actual merged parent containing1083+1098 and required existing Loader capacity. Freeze exact parent, paths, all36 pins, public API/error codes, original bindings, real camera, Scene ownership, negative fixtures, commands and accepted-state transitions in Issue and Wiki **before code**. A pending post-merge UI check alone is not an API availability gate; concrete ABI/profile/build incompatibility is. This card does not depend on1078/1089 because it does not render degree4 Curves.
+
+### Completion criteria / one actual flow
+
+1. Cold HTTP fetch verifies36 file byte/hash pins; genuine Source0 compiles full originals/parents. Public classifier and whole validator match all three saved full results, nine queries, exact graph and sidecars.
+2. Public Three Surface-only loading preserves native eight-object Model/options/source and all seven unrendered Curve IDs. Observe source graph and own dist absence rather than infer from configs.
+3. Actual headed Three WebGL2 host visibly renders the whole untrimmed Support Surface in each case. Freeze real camera and inspect screenshots/actual pixels. Native UV readout includes the primary uncertain success; no UV world lines or fill substitute. Quantify native data and GPU display separately.
+4. Freeze and execute real bad-options/queries/tampered-owned-or-binding/cold-source refusals with actual producer/Loader codes; accepted source, native data, readout, Scene references, frame and resources remain. Do not invent codes or injected allocator evidence. Exact negative list is a before-code gate.
+5. Detached candidate validation precedes attach/readout replacement. Owned Surface geometry/material per successful candidate releases exactly once after double disposal; caller Scene/renderer/camera/canvas/marker remains live. Observe actual events, final caller pixels, console and GL errors. Extra refusal/replacement candidates must be counted honestly beyond the three positive fixtures.
+6. Scoped source/example gate and one immutable actual HTTP/browser flow; no library build claim for example-only changes. Record exact parent→clean child/path delta, first failures and repairs, actual source/browser counts and unrun limits in Issue and sole #674 handoff. Close only when required integration verification is actually complete; native completion and merged code availability remain distinct.
+
+No curved trim triangulation, arbitrary trimmed Surface rendering, world Solid/material-side proof, general Boolean, GLB/packed/npm/release acceptance. #801 remains held. Planner receives the created card and material results only.
+
+### Exact36 input pins
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `dyadic_exact.authored-classification-request.json` | 90701 | `f19676a4341bb9905f0dc6b621cd905327e2051eb22b4fbcca86d9bfa91c73e2` |
+| `dyadic_exact.owned-classification.json` | 100143 | `c2eef0e1232a6a897fd5565b4a6eea8c26f70db327aa5d47aa5b2eb9c6214a95` |
+| `dyadic.actual-trim-model8.source0.css` | 1078 | `c9ff1774362b447d764afc922aec3043229f064ff48f707124d13a90af4c2e70` |
+| `dyadic.bottom.dimensionless-uv.json` | 192 | `b51156e07b6f385043e7bd45b00bd8c6aff6b595d3283d4e1e8e86c09952314a` |
+| `dyadic.rightLow.dimensionless-uv.json` | 201 | `0936282441de2371600761c7c6853da5c9ec6ce9d79dc81184fde885a7bea869` |
+| `dyadic.rightHigh.dimensionless-uv.json` | 201 | `a0ebea85265209648106a85003a09f8afa25bf229fea839ad31ca5e77730e8f4` |
+| `dyadic.top.dimensionless-uv.json` | 192 | `974dd8d2dd691aca08334151a9e9b3d536fed7b8eb5b69890f59ef675af604b8` |
+| `dyadic.leftLow.dimensionless-uv.json` | 201 | `57fc01fd9936752f66d6c0705b4984934851d3980b78fa56374e87079b7d1a43` |
+| `dyadic.leftHigh.dimensionless-uv.json` | 201 | `754fb8ada8b6c338b13f6fb63e27217d2120d832d07b6516e4d5348b5cdc13d8` |
+| `dyadic.sharedCut.dimensionless-uv.json` | 236 | `ebe950c09687667fcf3c986057753cfa3499db237c2e01752b5bd41f84d0bffd` |
+| `dyadic.original-support-whole.source0.css` | 437 | `240468164d12e9793247a87f1c0539ee2f395223069ae8d03f4d70bf89ac7ba3` |
+| `dyadic.original-plane-whole.source0.css` | 227 | `ec2fb0e6e8e28a733ac7d820c49824aa640e2333a427576f691ab89c0d46ed3d` |
+| `primary_cap_sixteen.authored-classification-request.json` | 105935 | `2f8ebfdaf6c8a33bee6a0b5d31489df1eb51ea2d1c59e7135b21f5c4261c8392` |
+| `primary_cap_sixteen.owned-classification.json` | 121641 | `52d14096d99e1e25039d4de7e5028967dcd17605e0b863829ba3f84709371d6e` |
+| `primary.actual-trim-model8.source0.css` | 1281 | `620c92af37f7566c0e12748e750276fdd372f0f19409fe7be6553c567608a7de` |
+| `primary.bottom.dimensionless-uv.json` | 193 | `fea14e242e674eeea76dfb252b50dbbbac7325ac6814a47c69139c69a1b242b9` |
+| `primary.rightLow.dimensionless-uv.json` | 199 | `5a4dbde13e7258ec74c857676f53eb43c226ba33db5d3e5c6b3a1ca04794305e` |
+| `primary.rightHigh.dimensionless-uv.json` | 199 | `6d71ab4b48ec35d19c762ff8472513c9caffc60cb0e1253302c622296e11427a` |
+| `primary.top.dimensionless-uv.json` | 193 | `651280c49959a6846078493dffb5a6159520f2d70dfdd60a1721781b125df13c` |
+| `primary.leftLow.dimensionless-uv.json` | 199 | `816edf34437041eb7505a7aad7b35c30355bf041c97741edad15cd98451252ff` |
+| `primary.leftHigh.dimensionless-uv.json` | 199 | `cd0304fa577ff08097307b391e34d70d74e15825f51dab230a8c1326c7ed5634` |
+| `primary.sharedCut.dimensionless-uv.json` | 317 | `e6d331bce8a1f3c3f8b54ebe646dbd611d660c3a08ef309fb571d056cd19f9b2` |
+| `primary.original-support-whole.source0.css` | 511 | `ab61f8ba3074f69807868b428c53486ec1ca451bf593ab4c7a81121344ffa31c` |
+| `primary.original-plane-whole.source0.css` | 231 | `e70f44cf151ec1d319ad897b3d60a7b427d23b8de3164877847f627b45285292` |
+| `edited_source_rebuild.authored-classification-request.json` | 103813 | `be1fe3d4447f7dbff7baf84e48ff4b2bd251a8d4d8d48c6d709a96b438c94332` |
+| `edited_source_rebuild.owned-classification.json` | 111889 | `219b2909293459d67a066883911b2a62d5ca80674530581f72532d47fed86109` |
+| `edited.actual-trim-model8.source0.css` | 1245 | `994b3e632ec2490bcfe171e0900be10ac0ef812364db715477de297329230602` |
+| `edited.bottom.dimensionless-uv.json` | 192 | `beb8f618ce1f2f8196e609893ac07ea31cbc1065c646ea217c3c6c2140d4be3e` |
+| `edited.rightLow.dimensionless-uv.json` | 198 | `ea3635f3066145c88ce1f5602bb02748af712ff61c0637563a2540fcdf779574` |
+| `edited.rightHigh.dimensionless-uv.json` | 198 | `5f6721ee58051709234ebd207d337e526462807f46f977fc9d5c18946e35e907` |
+| `edited.top.dimensionless-uv.json` | 192 | `8fc5c0d23f0e798a37b84f3f4b74ac2d117113f0b8c510c8126db3bf01eab896` |
+| `edited.leftLow.dimensionless-uv.json` | 198 | `4c170bf6d53a45c1b4bdfe05ccddadfc4fb939a359310bf89e91e4a422e55340` |
+| `edited.leftHigh.dimensionless-uv.json` | 198 | `6f0fe6147235e19f268f569628ddb1e84392e6dc8110c81ade28982ae2b6e838` |
+| `edited.sharedCut.dimensionless-uv.json` | 316 | `dc33e3e11277cd14f0a23959b7fd64d2e3a6c82dfd1d8d01e4d475535390ceb0` |
+| `edited.original-support-whole.source0.css` | 511 | `38c9ceee0ffbba81c991ec029424d5471dcfed4481e575e8ad92fac86eb0e656` |
+| `edited.original-plane-whole.source0.css` | 231 | `e70f44cf151ec1d319ad897b3d60a7b427d23b8de3164877847f627b45285292` |
+
