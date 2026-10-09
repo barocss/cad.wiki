@@ -1040,3 +1040,23 @@ node examples/cad-nurbs/surface-isocurve-demo.mjs --source
 Private receipts: `/Users/user/.barocss-ai/v3/evidence-621-cad`. Real Curve source0/compiled Models/construction and one original Curve->extrusion->ordinary packet are retained. The packet consumer checks actual downstream UV positions; no raster/UI or new tessellation guarantee is claimed.62 historical artifact modules are evidence only, not a per-edit dist gate.
 
 [622 native Surface parameter split](https://github.com/barocss/barocss/issues/622) is frozen/dispatched from immutable621. Planned `splitSurfaceAtParameter(surface,{axis,parameter,lowerSurfaceId,upperSurfaceId})` reuses620 to reach selected degree multiplicity (or directly copies already-C0 data), then stages two patches with directly shared control row/column and actual two-Surface source0 adoption. Original increasing subdomains/outer endpoint bits/nonselected knots remain authority; generated patches are not sewed B-Rep or arbitrary trims. **Assigned implementation**, no passing622 result. One affected build/one source API-file-small child-pair packet flow; UI and broad validation deferred. General trims/intersections/join/degree/fit/curvature/continuity, loft/sweep/caps/B-Rep/Boolean/detail/graphs/assemblies/exchange/measured quality remain tracked.
+
+
+## Frozen native fixed-orientation sweep — #934
+
+**Frozen/implementation active; no completed native runtime claim.** [CAD934](https://github.com/barocss/barocss/issues/934) is a bounded PART-04/SURF-04 child, clean native parent `8e58999ee303dd1c1c197197166c9eea9a592396`. Proposed nine runtime/type names cover `buildTranslationalSweepSurface`, `validateTranslationalSweepSurface`, Error/DiagnosticCode and Options/Provenance/Observation/Report/Result. CAD owns its new leaf/index/README and one source/file example; no external kernel or parser changes.
+
+The frozen construction keeps the profile direction fixed in authored XYZ/mm and translates it along the actual native rail:
+
+`S(u,v) = P(u) + R(v) - R(v_min)`
+
+U and V retain independent original Curve degrees1–3,2–16 poles, knots/weights and nonunit native parameter domains. Anchor is actual rail evaluation at its domain minimum, not assumed parameter0 or guessed pole. Tensor poles are profile pole plus rail pole minus actual anchor; derived weights are original weight products without fitting, resampling or normalization. Product weights must stay within1e-6–1e6 and generated coordinates within±10,000mm; unsafe/lost shifts refuse atomically. It is a native rational tensor-product Surface, not a Frenet/moving-frame sweep, cap, B-Rep Shell or certified Solid. Degenerate/folded geometry is not certified regular.
+
+The owned result retains both original Curves, actual Surface/source/three-object Model, original contributors and point/weight provenance. Source0grammar/Model16caps stay unchanged. Actual planned point/D1 relation checks use original knot boundaries and represented midpoints, at most31×31 pairs/961caller-budget observations; C0native derivative refusals and missing midpoint gaps remain explicit rather than invented. Local sample residuals will not prove global error/G1/G2/manifold/frame quality.
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/translational-sweep-demo.mjs --source <output-directory>
+```
+
+Planned six independent Curve/source/file fixtures include bent and rational rails, unequal independent weights/bases/domains, real rail edits, original C0guards,256tensorpoles/961pairs and zero/folded cases. Native/cold/built API evidence is pending; no independent reader, packed/archive/parity/full campaign is requested by this manual. Broad PART-04/general transported-frame/path-feature/caps/solid and commercial quality targets remain open.

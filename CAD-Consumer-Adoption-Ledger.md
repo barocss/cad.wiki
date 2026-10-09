@@ -182,3 +182,14 @@ Planner delivered combined clean native/integrated availability once to GPU and 
 Native `dc162723d313a708f649b9899b56482c34fc8a14` → `d9d0171d758d51db9a7322526a4fc96b8eaaafaa` is independently integrated at `6aa310a97e22d80a8092f5968114988bedd2c604` ([receipt6073675541](https://github.com/barocss/barocss/issues/922#issuecomment-6073675541)). Six actual node replacements/reference repairs/31refusals, current graph0/final4 native kinds and qualified original source names are proven. [Actual limits](CAD-Manual-Feature-Graphs#integrated-feature-replacement-and-dependency-repair--922).
 
 Combined exact native/integrated availability went once to both GPU and Loader. Loader924's authentic parameter lifecycle files prove915consumption, not these922node changes. A graph-to-Three bridge remains an explicitly separate module-created next consumer. Whole Shell GPU908 is still built source only, with its actual GL gate unrun under874denial. No old fixture, alternate target or copied geometry substitutes for a new operation-result proof.
+
+
+## Actual current-array fan-out consumption — #928
+
+[#928 merged receipt6074215271](https://github.com/barocss/barocss/issues/928#issuecomment-6074215271) is CLOSED at `d574af83e507d9f54ddd4976ef9c38c91ebb526b`, exact clean `72f6e62a0990d134c94bde32d8329a17a923870c` → `399c6b9e90718232c404c145984a878894ce6932`, ten Loader-owned example/README/authored-copy paths. Current plural report assertions and old authored rebuilds are separately accepted; historical singular owned caches are not current authority.
+
+Actual six native #927 files give independent leaf counts1/3/3/3/4/3, direct/HTTP/current paired equality and direct public CAD meshes; six invalid selectors retained accepted state. First integrated HTTP run stopped with undici `read ECONNRESET`; the same command passed once on retry without source or fixture changes. Cause remains unexplained and no generic HTTP robustness is claimed.
+
+Merged Three/WebGL2 showed original sibling material pixels6,761/9,824/12,869, edited9,824/12,869/15,926 and three genuine empty leaves0/0/0. Exact leaf/slot/evaluation bindings and24true paths, true-edge overlay, four invalid selections on filled and four on empty,476owned disposal events/caller retention andconsole0 passed. Native interactive empty-leaf assertion repair remains in the earlier receipt. Private evidence `/Users/user/.barocss-ai/v3/evidence-928-loader/integration/`. This accepts separate selected construction outputs, not union/assembly/Solid, packed npm, ownGPU908or release.
+
+Loader selected936for actual multi-output Babylon consumption. Planned root candidate937connects current931native construction metrics to qualified graph-output selection; no consumer measure/label proof yet and no priority override. Existing physical units/reference/ownership and each actual target remain separate.

@@ -1065,3 +1065,10 @@ Native #896 and separate Integration proof are complete. GPU selected #904 CPU S
 ## Geometry measure continuation — #931
 
 The actual927fan-out native provider is CLOSED at72f6e62a0990d134c94bde32d8329a17a923870c; consumer928current-array/qualifiedleaf/Three proof is independently active. CAD selected [#931](https://github.com/barocss/barocss/issues/931) as the next actual geometry gap underENG-02/#540, with no root FIFO. [Frozen native extrusion measure](CAD-Manual-Extrusion#planned-native-construction-measures--931) uses genuine888 trim moments/supportD1 and normal sweep for construction volume and geometric centroid. It is not yet a completed function or density/mass/inertia/Solid/manufacturing acceptance. Full general CAD/parametric/assembly/exchange and numerical/performance requirements remain open; all129 IDs/checkmark boundaries are preserved.
+
+
+## Native sweep and downstream construction properties
+
+CAD selected [934](https://github.com/barocss/barocss/issues/934) as a frozen native PART-04/SURF-04 geometry gap after actual931, rather than another graph-capacity change. [Fixed-orientation sweep contract](CAD-Manual-Curves-and-Surfaces#frozen-native-fixed-orientation-sweep--934) retains actual independent rational Curve bases/domains and constructs native Surface/source/owned provenance; actual build/file proof pending. Transported frames/caps/Shell/Solid and full sweep feature/quality remain open.
+
+Loader928has CLOSED actual current-array/qualifiedleaf/Three proof after one unchanged HTTP retry; first ECONNRESET cause remains unestablished. Loader selected936for Babylon fan-out. Root duplicate-checked planned [937](https://github.com/barocss/barocss/issues/937) is a native qualified construction-property consumer of ready931and926, preserving mm/mm²/mm³/source/ownership and explicit no mass/density/inertia/certification scope. Each module owns selection/order/final API freeze; no rootFIFO or new Work/publication.
