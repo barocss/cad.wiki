@@ -145,6 +145,7 @@ One complete original native Source0 OR canonical multi-asset document is admitt
 | [#1020](https://github.com/barocss/barocss/issues/1020) Escape gesture cancellation | Native complete/actual verified; Integration pending | Additive author0cf59efa from #987; Integration adopts #987 first | Physical cancellation without pose/draft/selection mutation and listener cleanup |
 | [#1061](https://github.com/barocss/barocss/issues/1061) native/document initial display replacement | Frozen6084692340/6084736175; implementation active | Existing providers; author code/build/actual required | Original two assets/current bindings, initial poses/hidden/camera, one candidate/late retention/lifecycle |
 | [#1063](https://github.com/barocss/barocss/issues/1063) current Shell leaf inspection | Planned; no code/final API | Actual998Integration/current-native query contract | Physical source row, independent nearest/hole/components, read-only state/pixels |
+| [#1075](https://github.com/barocss/barocss/issues/1075) original Sphere+native Surface depth | NEW PLANNED; no final API/code | Actual GPU1059 Integration/public exports, exact two-source Viewer authority/mode freeze | Original Source1 Sphere+rebuilt Source0 Surface, shared depth/atomic modes/lifecycle |
 
 Planned Issues are maintained during dependency waits. Readiness follows actual APIs, native and Integration receipts; this table is not a fixed external assignment queue. Select the next useful ready scope autonomously and keep old evidence/stages accurate.
 
@@ -233,3 +234,8 @@ Next existing1061 now has an author-frozen [exact native/document replacement co
 ### Existing caller host gates
 
 Physics-owned1042gas/1065character/1068vehicle/1073robot are planned actual host gates, not new Viewer SDK implementation cards. They require their numerical/public caller adoption and a real screen result. Existing packet/pose/view reuse is a proposal until actual host acceptance. Viewer1041 is the genuine missing volume bridge/backend family; earlier numerical CG GO does not imply public producer/optics/common depth. Reuse existingcards and [simulation backlog](Viewer-Simulation-Frame-Backlog).
+
+
+### Prepared bounded mixed-source Viewer mode —1075
+
+New [1075](https://github.com/barocss/barocss/issues/1075) closes a real roadmap card gap after all-state duplicate searches:1061 explicitly admits native/documents and excludes SDF, while GPU1059 now has native249c0a6c/actual6084434984 but separate Integration is pending. [Detailed Viewer plan](Viewer-Mixed-SDF-Native-Depth) requires two original authorities, native Surface rebuilt from originalSource0 rather than supplied foreignpacket, distinct Sphere scene units versus CADmm conversion, explicit no-pick if SDF occlusion lacks authority, atomic previousmode/URL/Clear/camera/lifecycle, and actual same-target shareddepth consumer. No fullEditor1048/appearance1049/otherSDF/layer/volume scope. Planner received only the created title/number/link. Current1061 implementation continues.
