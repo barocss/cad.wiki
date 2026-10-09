@@ -50,7 +50,7 @@ node examples/cad-nurbs/weighted-curve-interpolation-demo.mjs --source <output-d
 node examples/cad-nurbs/multi-section-loft-demo.mjs --source <output-directory>
 ```
 
-Run the affected example; this is not a whole-family campaign. Loader #950 actually consumes #947 in Three; #951 consumes five noncollapsed #946 Surfaces and refuses its sixth native-valid coincident preview; #953/#954 have their own Babylon weighted-Curve/Loft receipts. Own GPU adoption of these particular constructor results has no receipt. New [#956](https://github.com/barocss/barocss/issues/956) now has native actual #934Sweep/Three proof (receipt6077086553), five meshes and native-valid zero-translation preview refusal; separate merged acceptance remains pending.
+Run the affected example; this is not a whole-family campaign. Loader #950 actually consumes #947 in Three; #951 consumes five noncollapsed #946 Surfaces and refuses its sixth native-valid coincident preview; #953/#954 have their own Babylon weighted-Curve/Loft receipts. Own GPU adoption of these particular constructor results has no receipt. New [#956](https://github.com/barocss/barocss/issues/956) now has actual integrated #934Sweep/Three proof (receipt6077178900) at `8b423ae9ab4f85370fbc8812786df37adfad9d44`, five meshes and native-valid zero-translation preview refusal.
 
 General fitting/quality/trims/sewing/feature/Solid targets stay open under #503/#537/#541. Broad validation, packed npm and publication remain deferred.
 
