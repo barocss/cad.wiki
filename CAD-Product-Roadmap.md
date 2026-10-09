@@ -127,9 +127,9 @@ Trim retains the support Surface and original UV boundaries. A display polyline 
 
 General Solid union/difference/intersection depends on Stage3 topology and Stage4 intersection/trim/classification.
 
-### Boolean status and remaining sequence — owner question on 2026-10-09
+### Boolean status and remaining sequence — updated 2026-10-10
 
-Implemented881 is a bounded planar operation on TWO strict convex3..8-Line outer loops with NO input holes, on an identical affine support chart. Union/intersection/difference can produce nonconvex, disconnected or holed output regions. It is not arbitrary holed-face input or 3D Solid Boolean. Existing888 extrusion and restricted box Solid validation do not fill that gap.
+Implemented881 is a bounded planar operation on TWO strict convex3..8-Line outer loops with NO input holes, on an identical affine support chart. Union/intersection/difference can produce nonconvex, disconnected or holed output regions. It is not arbitrary holed-face input or 3D Solid Boolean. Existing888 extrusion and restricted box Solid validation alone do not fill that gap. Native-complete [#1101](https://github.com/barocss/barocss/issues/1101#issuecomment-6086967511) now adds actual restricted3D union/intersection/difference for two overlapping integer axis boxes, including cavities and rectangular through holes. Its local merge is059891face; integrated validation remains pending. General curved/cylindrical/floating/rotated/disjoint Solid Boolean stays open.
 
 1. Native-complete [#1057](https://github.com/barocss/barocss/issues/1057#issuecomment-6084073719) provides source-qualified closed patch-Shell incidence: opposite complete Edge uses, no free boundaries, connected Face graph and valid vertex-link cycles. Keep geometric embedding/self-intersection/inside-outside/Solid separate. Reuse actual1013 pair proofs without changing its accepted source or owned-report contracts.
 2. Add declared Surface-Surface intersections and original UV trims. Separate transverse/tangent/overlap/uncertain cases; preserve support, pcurves, domains and lineage. General curved and holed operand support remains explicit work.
@@ -290,4 +290,10 @@ The profile is TWO Source0-bound integer axis-aligned boxes with positive overla
 
 Nonempty results certify the restricted cubical coefficient-model Solid boundary, embedding and regularized material. Empty results have no boundary source or Body and solid:false. This does not certify arbitrary curved/floating/rotated/disjoint operands, cylindrical holes, manufacturing tolerance, global float evaluator error, rendering or authored feature lifecycle. Existing six-Face Box and abstract closed-Shell validators are unchanged. Native completion and later merge/integrated display/save/recovery checks remain separate.
 
-Next functional gap: exact World XYZ material point queries on this owned cell-Solid family, including internal grid planes, cavity/through-hole voids, separated Bodies, boundary source references and empty results. CAD is checking and freezing that child; no next native pass is claimed. General Surface–Surface and arbitrary curved Solid Boolean remain open.
+Next functional gap: exact World XYZ material point queries on this owned cell-Solid family, including internal grid planes, cavity/through-hole voids, separated Bodies, boundary source references and empty results. The selected child is now [#1105](https://github.com/barocss/barocss/issues/1105), frozen and in implementation; no next native pass is claimed. General Surface–Surface and arbitrary curved Solid Boolean remain open.
+
+## Available restricted Solid and active point queries — 2026-10-10
+
+#1101 native346c07fa624c87dafa8e087d30ce5511c3eec2e4 is adopted at `059891face3efa449cebe06bf4d674c6f3467315`. First-parent delta has four owned paths and every resulting blob matches the native child. Status: **merged; integration validation pending**. The native first build/flow and eight actual Solid cases remain recorded separately; no new integrated build, screen, file or recovery run is claimed.
+
+CAD created and started [#1105](https://github.com/barocss/barocss/issues/1105), exact World XYZ material queries on the owned axis-box Boolean Solid. Finite represented points use exact integer grid incidence and actual native panel membership. Limits are8queries/64incident-cell checks/576panel tests, with one actual parent owned validation and no new native Curve/Surface evaluation or source compilation. Internal occupied grid interfaces remain inside; cavities/exterior voids, separate Bodies, boundary references and empty outputs are explicit. The contract is frozen and implementation is active; no1105 native pass is claimed.

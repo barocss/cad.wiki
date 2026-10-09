@@ -75,3 +75,61 @@ These are source-backed design facts, not an executed Viewer mixed flow. GPU1059
 Separate GPU1102 three-path Curve guard native6507b1c is now merged at c38bd8d7710d6e0f33cbab7c3b0d58db2a92d1cf. Actual first-parent range and all three blobs match the immutable native child. It narrows unsafe Curve binary64/F32 coordinate-zero conversion; native34cases are CPU/source/emitted-public/coldfile with intentional NULLcontext, NOT GL/renderer success/pixel/retention/recovery. It is not a selectedSurface/Sphere1075 dependency.1090 native proof remains bound to its original provider hashes and is not a1102 Viewer reproduction. Future real Curve consumer proofs must use actual Viewer1e-6..1 scale and actual source admission; native adaptive load first uses LoaderunitsPerMillimeter1, unlike uniformDTO0/DTO1 compilation routes. No campaign, policy-denied1095 retry, new Issue or profile expansion follows from this audit.
 
 Shared currentdevelopc38bd8d is inside a soleIntegration-owned Canvas2D merge with unmerged README/tsconfig/index entries. Preserve its index/worktree conflicts, staged files, inherited render manifest and kiosk recordings. This read-only check did not touch that checkout or nativeViewer989e branch. Exact1075 before-code scope remains in Viewer-owned helper/index/README/new bounded example; no GPU/CAD/Loader/editor ownership transfer or implementation claim.
+
+
+## Exact author contract frozen before code
+
+Receipt: https://github.com/barocss/barocss/issues/1075#issuecomment-6087099908
+
+# Viewer1075 — original Sphere + native Surface contract
+
+FROZEN BEFORE CODE. Clean NON-Integration alignment019478c2b08647f4ac09b4eb47b21c39ac327893 has parents unchanged1090native989e0cf28f160603e99021f8f0072bf5d114d885 and alreadyMERGED1059native249c0a6c. Only four provider paths were imported; no1075feature or sharedWIP changed. Native1090 branch remains989e. Independent branchcodex/issue-1075-viewer-mixed-depth. Actual1059mergef043159f/nativeproof6084434984 permits code use under674/6085589830; integratedvalidation remains pending, not another code gate.
+
+## Public input/state
+
+```ts
+export interface ViewerMixedDepthInputV0 {
+ version:0;
+ sphereSource:string; // original Source1, exactly one Sphere, scene units
+ nativeSource:string; // complete original Source0 Model0/mm
+ native:NativeLoadOptions; // ONLY sourceVersion0,countU,countV
+ surface:ViewerRef; // original model.name/Surface.id, no alias
+ surfaceColor:[number,number,number];
+ nativeTranslateScene:[number,number,number];
+ camera:MeshCamera;
+ basis:'authored-xyz-matches-rhyup';
+}
+export interface ViewerMixedDepthState {
+ native:BaroCadNativeResult; // complete rebuilt original authority
+ frame:MixedDepthFrameV0; // copied complete accepted GPU frame, exact Sphere source
+}
+loadMixedDepthScene(input:ViewerMixedDepthInputV0):void;
+// getState adds mixedDepth:ViewerMixedDepthState|null;
+// ViewerState.status adds 'unavailable' separately from 'context-lost'.
+```
+
+Exact own plain enumerable records/dense arrays, no extras/accessors/symbols before authored reads. Both complete strings nonempty≤65536UTF8bytes/codeunits. Existing NativeLoadOptions exactsourceVersion0/countU,V2..17, no Curve display/nativeCapacity. Original model/selectedSurface IDs follow existingViewerASCII1..64. Parse native through publicparseBaroCadSource with unitsPerMillimeter1, preserve whole source/Model/UV/domains/poles/weights/IDs/-0; match originalsurface.modelId/model.name and selectedoriginalsurfaceId. Only one selected Surface packet is submitted; other native objects remain CPU authority, not displayed. No fake Sphere Surface/ref/sourceunion/documentpin/cacheauthority.
+
+PublicprepareMixedDepthFrame validates complete actualSource1 oneSphere and selectednativepacket/ref/color/camera/mm/translation, returnsownedframe. Frame defaults fixedformat/version0/profile sdf-sphere-native-surface-v0/sourceVersion1. ExistingViewer mmToSceneUnit applies ONCE to native mm, then nativeTranslateScene (scene units) is added. Sphere centre/radius and Source1 camera/lighting/background execution remain original scene units; no CAD scale/translate applies to them. Input camera is authoritative: Source1-authored camera remains in original text but mixed presentation uses this explicit complete camera, as GPU1059 defines. Viewer background/lighting settings remain configuration for other modes; Source1-derived mixed background/shading governs this mode. Surface color is explicit RGB0..1. Translation followspublic±1000scene limits; selectedpacket≤289vertices/512triangles. Canvas1..1024axis/≤1Mp; camera outsideSphere by.001, fullSphere strictlyinside near/far by.001 and eye-distance+radius<99.999. Delegate finalproducer validation; no hidden bounds/Sphere/resource getter or internal resolver.
+
+## Native and displayed boundaries
+
+getState returns independent deepcopies of bothoriginals/native result/acceptedframe. Store one selectedoriginalSurface in displayedsurfaces/packets; curves empty, allother modes/native publicoldfields clear onacceptance, mixedDepth carries complete authority. ExistingnativeModel resolution may inspect ANY originalgeometry in mixedDepth.native.model using existing nativeSurface/Curve/mixedpoint methods and currentmodel/domain/ref bounds; source-native MM only, not Sphere geometry or deriveddisplay. Those CPU methods skip only the mixed primitive-operation refusal while retaining oldShell/assembly restrictions. They can run afterGPUunavailability/loss undernormalcopiedmeasurement semantics. No Sphere metadata convenienceAPI; caller may use publiccompileGpu on exactframe.source for Source1 inspection.
+
+Initiallyrefuse fit/fitGeometry/native-documentfit/primitivepick/pickGeometry/projectNativePoint/selection(includingnull)/visibility/motion/reset/material/particle/cloth calls(includingnull). SDFocclusion and combinedfit authority are not implemented. setView/orbit/pan/zoom rebuild complete mixedframe with candidatecamera, commit camera/frame only after publicupdateFrame.ok. Resize usespublicstructured result and itsdimension restoration, not ignoredvoid. readPixels delegates only available presentation. No source edits/implicit perbodypose/layers added.
+
+## Atomic admission and restoration
+
+Prepare/copy/rebuild BOTHcompleteoriginals, selectedpacket/ownedframe/camera BEFOREpresentation. Mixed→mixed uses existingrenderer.updateFrame(candidate); newmixed mount uses samecallerCanvas and onecandidate, retiresprior onlyafter success. Commit Viewer mixedDepth/selectednativepacket/camera and reset oldsource/modes/bindings/selection/poses/measurements/materials/simulations onlyafterok; sceneRequest++ once aftersuccess. Failure retains previous CPU/source/frame/layers and pendingURL eligibility wherepresentation recovered; successfulsync supersedesheldURL onlyafteracceptance. Other successful native/document/assembly/Shell/uniform/packet/Clear generations clear mixedDepth AFTERtheir own GPUacceptance. Failure preserves it.
+
+Existing genericprior.render cannot be called onMixed (NOpublicrender). Privateowneddispatch restores mixed throughpublicupdateFrame(prior.getFrame()), checks result; otherbackends use their existingpublicrender. Checkstructured update/resize errors. If recovery succeeds, throworiginal candidateerror whileoldCPU/frame/resources/pixels retain. If cross-mode recovery alsofails, retain oldCPUidentity, set sticky presentationUnavailable flag and status'unavailable', throwaggregate original+recovery cause. GPUErrorCONTEXT frommixedupdate/resize also marks unavailable unless actualcontextLost event is alreadytrue. Never claim pixelretention whenrecoveryfailed or conflate unavailable with WebGLcontextloss. AllGPUmutations/admissions/read operations then refuse; CPUgetState/nativequeries andDispose stayusable. Require freshViewer after thisstickyunavailable, no autoretry/recreation/clear recovery promise. Existingnonmixed behavior doesnot change unless its mixedtransition actually failsrecovery.
+
+Clear fromavailablemixed createsexistingemptyPrimitiveViewport with lastacceptedcamera and normalViewerbackground/lighting, thenretiresMixed/resetmetadata onlyafteracceptance. NoemptySphere sentinel/privateframebuffer. ActualcontextlosspreventDefault, retireOWNEDMixed DURINGloss, retainCPUsources/packet/camera, statuscontext-lost takespriority, stickyGPUrefusal aftercallerrestore. Disposeclearsmixed authority/selectedpacket/inventory/poses/measurements/resources and isidempotent. Lostexplicitdelete0notclaimed.
+
+## Paths and actual acceptance
+
+ONLY newpackages/barocss-viewer/src/mixed-depth.ts, additiveindex.ts/README and newexamples/viewer-mixed-depth-scene/{app.js,index.html,server.mjs,README.md}. Helper/coreagent ownsnewhelper+index;exampleagent ownsnew4files;rootREADME/finalaffectedbuild+actual. No manifest/config/root/lock/GPU/CAD/Loader/Shader/editor/sharedWIP. Newhelper usespublicProvider/Loader APIs; no duplicatekernels. Authenticpublic1059source1/nativeSurface controls copiedBYTEexact orservedread-only fromcommittedmixed-depth-flow fixtures, recordhashes. Addonefullnative4objectsource asretainedunshownCurve/Surface control, nevertruncate source. No1095browser-policy workaround/coordinateguardproducer replay. GPU1102Curve and1103Surface nativeguards are not newdeliverygates; useactualmergedcode/profile and record exactconsumedsource snapshots.
+
+FirstaffectedNode22Viewer+neededGPU build/newclient syntax. ActualoriginalHTTPtwoSources→public native/GPUpack→Viewer onpermittedChromiumWebGL2, source/originalModel/UV/signedbits/copies, exact native scale+scene translate/F32upload/sharedF32camera, bothnear-depthdirections/SDFmiss/originalsourceedit pixels. Fullnewmetadata beforecommit witnessonepresentation; explicitcamera/retainedCPUqueries/nativeScope/unshown/pick-fitrefusals; fakepacket/ref/source/profile/accessors/getters0/limits/camera failures. Actualoldprimitive/document/assembly/Shell/DTO0/DTO1/genuinecloth latefailure retention whereprofileavailable, native/mixed/Clear switches/URLsuccessAbortErrorvsfailedwinner. Injectcandidate failure andseparate failedoldMixed recovery toprove truthful'unavailable' witholdCPUretained, GPUblocked/Dispose, notclaimedpixels. Actualpublicview/orbit/pan/zoom/resize failure retains dimensions/camera/CPUframe. NormalsinglecontextGL0sevenresources0actualconsole0. Separate source0owndist andcompleteALLtransitivepublishConfigcompiled0ownsrc actualstartup/loss→restore→CPUretain/stickyGPUrefusal/Disposeconsole0. Preservefirstfailures/limits; do notcountNULLcontext CPUproof asGLsuccess.
+
+This is boundedViewer1Sphere/1originalSurface mode, not fullSDF/nativeCAD/editorSaveOpen/Physics/materiallanguage/precision/deviceperformance/release. Nativeauthor actual verification, exactmerge/codeavailable, laterintegratedchecks andpublication stayseparate. Existing1080source-qualifiedFaces remainsnextpreparedcard;1063needsactual998code. Planner noapproval/statusmessage.
