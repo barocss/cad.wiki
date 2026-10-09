@@ -502,6 +502,16 @@ Sole Integration reports once-only adoption of bbfd8b6d→6aaefb79 at local deve
 
 Integration recorded the [exact merge receipt](https://github.com/barocss/barocss/issues/1093#issuecomment-6086289744) and [open validation follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126). CAD #1097 remains the active parameter lifecycle slice. Its normal/failure UI observation, Help/manual binding and draft/focus return follow the existing commercial UX contract within its focused native flow; no additional merge gate is added.
 
+## Latest Integration parameter code availability — #1097
+
+Exact6aaefb79→ae8e9505 was adopted once at `bf8114e4be163050e9d44f9eed1ae729fcb09478`,10owned package/app paths, no provider/shared registration delta. [Merge receipt](https://github.com/barocss/barocss/issues/1097#issuecomment-6087035792); [current integrated follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6087036097). Actual #915 provider and private parameter candidate are available. Native003/001 remains author evidence; current build/UI/native file/refusal/Help/focus/recovery checks are pending. Native CLOSED is separate from Root acceptance. The newer #1104 referenced Face/Boolean repair handoff is the next existing code candidate; it is not generic integer Solid Boolean adoption.
+
+## Latest Integration referenced repair availability — #1104
+
+Exactae8e9505→a66965e6/two native commits was adopted once at `255fb8cc903e91abf09506f5c02ee5dd32ba4a52`,10owned package/app paths, no provider/shared registration changes. [Merge receipt](https://github.com/barocss/barocss/issues/1104#issuecomment-6087490646); [open current validation](https://github.com/barocss/barocss/issues/674#issuecomment-6087491080). Actual922provider supports private structure candidate Face/Boolean upsert/remove with explicit existing-leaf region repair; distance/options/new extrusion/parameter mixing remains separate. This is planar region/extrusion workflow, not integer Solid Boolean UI.
+
+Native002/001 files/RGBA/Help/focus/refusal proof remains author evidence. Prepared compiled checkpoint, separately executed compiled flow/declaration consumer and pure surviving-selection proof remain distinct. First ArrowDown harness failure and real macOS i-typeahead/Tab/probe/popup cleanup are preserved. Current Root builds/UI/file/recovery and new-GPU compatibility are pending; native CLOSED is not their completion.
+
 ## Native delivery checkpoint — CE-P02 parameter lifecycle / #1097 (2026-10-10)
 
 Native authoring is complete at clean child `ae8e9505fbe9cbbb58806b46ed615894343e5708`, parent `6aaefb79a3f0c6f740d6d3dc0037324ff36d2657`, branch `codex/cad-editor-parameter-lifecycle`, ten owned editor/app paths. Fixed CAD/interop/GPU/Viewer trees remain exactly the combined consumer-parent receipt. No provider/shared/root/lock/dependency delta. Native #1093 merged at0aa5ee03 with Integration screen/save/recovery pending is separate. #1097 Integration adoption and post-merge acceptance are also separate, pending.
