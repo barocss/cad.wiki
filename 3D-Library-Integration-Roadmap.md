@@ -39,6 +39,7 @@ These receipts describe executed affected builds and actual consumers at the exa
 | [#974](https://github.com/barocss/barocss/issues/974) | Opaque #RGB compiler; five cases/15refusals | `2b1ebab4bed2f8c56f146e1a7a3c652d4a2b0c21` | [receipt](https://github.com/barocss/barocss/issues/974#issuecomment-6079333498) |
 | [#975](https://github.com/barocss/barocss/issues/975) | Typed compile-time locals; four cases/20refusals; shorthand preservation passed | `a1c89e604287d1204a8f6c1c7ad66f6507cbc759` | [receipt](https://github.com/barocss/barocss/issues/975#issuecomment-6079363842) |
 | [#971](https://github.com/barocss/barocss/issues/971) | Analytic D2;23families/86queries/41refusals, exact D1 and cold files retained | `f44e5bb8967207acf8c029b54acaeccf6bee519e` | Issue contains the executed Integration receipt |
+| [#825](https://github.com/barocss/barocss/issues/825) | Cloth discovery GO; selected XPBD8×2 numeric/repeat/browser CPU gates and measured triangle display loss | `c87a64b5c576c27ec2693052fb457a83b65e337c` | [receipt](https://github.com/barocss/barocss/issues/825#issuecomment-6079444225) |
 
 ## Next selection
 
@@ -47,9 +48,9 @@ These receipts describe executed affected builds and actual consumers at the exa
 | NOW | [#970](https://github.com/barocss/barocss/issues/970): two-stop radial path fills | Native receipt exists. Inspect clean exact parent/child and ownership before serial adoption. |
 | NEXT | [#976](https://github.com/barocss/barocss/issues/976): renderer background color/alpha | Native receipt exists on independent #965 parent. Preserve #970 changes during adoption. |
 | READY | [#973](https://github.com/barocss/barocss/issues/973): Pixi circular patterns | Clean native `61efe7d→93e7b43`; #967 integrated. Preserve adjacent #966 README addition. Its actual browser consumer remains to be run at adopted head. |
-| DEPENDENCY UNBLOCK | [#825](https://github.com/barocss/barocss/issues/825): bounded cloth discovery | Native numerical discovery ready; local adoption is the current prerequisite for #978. Inspect exact delta and declared gates, then adopt. |
+| AUTHOR READY | [#978](https://github.com/barocss/barocss/issues/978): bounded cloth CPU world | #825 discovery adopted and CLOSED. [Dependency availability recorded](https://github.com/barocss/barocss/issues/978#issuecomment-6079445575); the public world and lifecycle still require implementation. |
 | AUTHOR ACTIVE | [#941](https://github.com/barocss/barocss/issues/941), [#977](https://github.com/barocss/barocss/issues/977) | #941 has accepted #908/#927; #977 has accepted #969 and does not depend on #941. Neither has a completed native handoff in this audit. |
-| ROADMAP DEPENDENT | [#978](https://github.com/barocss/barocss/issues/978) → [#979](https://github.com/barocss/barocss/issues/979) → [#980](https://github.com/barocss/barocss/issues/980) → [#981](https://github.com/barocss/barocss/issues/981) | #978 needs #825 adopted. #979 API agreement can proceed in parallel with #978; actual GPU/Viewer acceptance needs delivered inputs. #980 waits #978+#979. #981 waits all three integrated consumers. |
+| ROADMAP DEPENDENT | [#978](https://github.com/barocss/barocss/issues/978) → [#979](https://github.com/barocss/barocss/issues/979) → [#980](https://github.com/barocss/barocss/issues/980) → [#981](https://github.com/barocss/barocss/issues/981) | #978 discovery prerequisite is available. #979 API agreement can proceed in parallel with #978; actual GPU/Viewer acceptance needs delivered inputs. #980 waits #978+#979. #981 waits all three integrated consumers. |
 
 The next selection is based on current dependency facts, not a permanent FIFO. A blocked candidate does not stop independent work. Suitable existing cards are available at this checkpoint, so Integration did not create a duplicate Issue or send a creation notification to Planner.
 

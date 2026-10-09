@@ -15,7 +15,7 @@ The 2026-10-09 audit under [#972](https://github.com/barocss/barocss/issues/972)
 | Next step | Current stage | Work to advance it |
 | --- | --- | --- |
 | PHYS-DEMO-01 #968 | Closed; [merged-head receipt](https://github.com/barocss/barocss/issues/968#issuecomment-6079076966) at `cd03a361` | Same-server water and standalone route acceptance is complete |
-| SOFT-00 #825 | Cloth numerical discovery; native experiment prepared | Review/adopt the measured experiment, then implement CLOTH-01 #978 and agree GPU #979 / Viewer #980 contracts before actual Viewer gate #981 |
+| SOFT-00 #825 | Cloth numerical discovery; locally adopted and CLOSED | [Integration receipt](https://github.com/barocss/barocss/issues/825#issuecomment-6079444225). Implement CLOTH-01 #978 and agree GPU #979 / Viewer #980 contracts before actual Viewer gate #981 |
 | GRANULAR-00 #827 | Granular discovery | Define the next visual pile fixture and contact workload after the cloth gate; the water solver/render path alone does not validate grains |
 | SOFT-01, FRACTURE, GAS, CHARACTER, VEHICLE, ROBOT, CFD, FEM, GEOM | Open discovery backlog #826, #828–#835 | Specify each first scene, authoritative inputs, reference and acceptance gate before implementation; record progress in its existing Issue |
 | PHYS-13 #776 | Deferred Canvas2D consumer | Keep the owner's 3D priority; later admit its independent planar bridge |
@@ -136,7 +136,7 @@ These are separate **discovery Issues**. Each must identify an actual CAD/Viewer
 
 | Research ID | Question and first observable fixture | Prerequisite | Status |
 | --- | --- | --- | --- |
-| SOFT-00 | Cloth: can a bounded sheet drape over one static proxy with stable topology, constraints and a real 3D display? | FLUID render path; collision boundary | Open [#825 measured decision/candidate](https://github.com/barocss/barocss/issues/825#issuecomment-6079339853); `cd03a361` → `a8a2e6a6` awaits Integration. Go for XPBD 8×2 in the frozen 289-vertex numerical profile; actual Viewer mesh acceptance and public API are separate #978–#981 deliveries. |
+| SOFT-00 | Cloth: can a bounded sheet drape over one static proxy with stable topology, constraints and a real 3D display? | FLUID render path; collision boundary | CLOSED [#825 Integration discovery receipt](https://github.com/barocss/barocss/issues/825#issuecomment-6079444225) at `c87a64b5c576c27ec2693052fb457a83b65e337c`. Selected XPBD8×2 numeric/repeat/browser CPU gates passed; Node p95 1.314916ms and browser p95 1ms. Go for the frozen 289-vertex visual prototype. Triangle-sampled display loss remains 0.001384084m; continuous triangle collision and calibrated material are unproven. Actual Viewer mesh acceptance and public API remain separate #978–#981 deliveries. |
 | SOFT-01 | Volumetric soft body: what tetrahedral/material model and compression fixture would a consumer need? | SOFT-00 learnings; rigid contacts | Open [#826](https://github.com/barocss/barocss/issues/826); discovery |
 | GRANULAR-00 | Sand or grains: what pile, friction and contact workload gives a useful visual result within browser limits? | FLUID particle data/render path | Open [#827 discovery checkpoint](https://github.com/barocss/barocss/issues/827#issuecomment-6072489694); no named sand consumer or granular contact model; candidate fixture is not frozen |
 | FRACTURE-00 | Breakable solids: how are authored geometry, fragments, IDs and energy limits represented without editing CAD source? | Rigid proxy and replay rules | Open [#828](https://github.com/barocss/barocss/issues/828); discovery |
