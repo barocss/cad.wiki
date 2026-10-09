@@ -46,9 +46,9 @@ Affected GPU build and one short source/API/file/actual browser flow:
 Native proof, exact serial merge and later integrated screen/file checks are separate under [merge-first workflow](Integration-Merge-First-Workflow). The module chooses its next ready order; this candidate does not reopen completed work.
 
 
-# Frozen READY implementation — GPU1096
+# Frozen READY implementation — GPU1095
 
-[Issue1096](https://github.com/barocss/barocss/issues/1096). The exact before-code contract below supersedes proposed coordinate/result/error/allocation choices above.
+[Issue1095](https://github.com/barocss/barocss/issues/1095). The exact before-code contract below supersedes proposed coordinate/result/error/allocation choices above.
 
 ## Concrete need and existing-capability check
 
@@ -79,3 +79,6 @@ Steady owned caps2programs/1VAO/1texture/1framebuffer/0buffers/0renderbuffers/0s
 Affected GPU build then ONE actual authorized52215 browser/source/API/file flow using ordinary source and real compiled JS/declarations. Authentic Source1 two same-color overlapping spheres and rotated torus; physical clicks identify front/exposed back/torus body/hole/background, independent interior projections verify IDs. Actual readPixels default bytes unchanged by queries; source/camera/getter/result mutation safety, strict tie/source reorder/replacement/near-far/camera/resize/currentcache behavior. Wrongversion/boundary/nonfinite/getter/externalcanvas and genuine failed source update/late identity texture failure retain accepted scene/camera/default pixels/handles. Save real original source+query receipt, cold compile/mount/query in same flow; preserve names/IDs. Live console/GL0 and all own resources0 after double dispose. No broad units/parent/reader/packed/performance/gallery/review/producer campaign. Exact first failures/repair/support limits/parent/head are retained.
 
 Native completion/build/actual proof -> exact immutable handoff once to sole Integration and actual Render Editor consumer -> immediately inspect next ready owned gap. Native/merged integrated-validation-pending/consumer/editor/publication stages separate. No product push/PR/release/deploy/model/cadence/new permanent Work. Preserve paused629/oldhosts/inheritedrender-kiosk/Release0.12.2.
+
+
+Concurrent creation correction: Planner1095 was created while GPU1096 duplicate search/create was in flight. Before product code, GPU copied the exact claim/freeze into canonical1095 and closed1096 as duplicate. No separate capability/delta. Earlier Wiki commit2d69734 retains the initial number as history; current implementation is1095.
