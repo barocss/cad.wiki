@@ -183,6 +183,8 @@ The compiled `examples/viewer-object-tree` host reads the existing 3,172-byte do
 
 One Node22 Viewer build and actual compiled HTTP/Chromium WebGL2 flow must prove four qualified rows, Surface and Curve selection/pixels, canvas-to-tree synchronization, selected-row hiding and hit loss, one-object fit, all-hidden retention, show-all fit, reload/clear and stale/foreign/hidden refusal retention. Record one context, GL0, Viewer-owned resource0 and browser console warnings/errors0. This is an independent Viewer example using existing public APIs, not a second CAD editor, native edit, general assembly/feature tree, multi-selection, certified picking or publication. Current stage: **planned; no implementation or browser result yet**.
 
+The [browser-layout clarification](https://github.com/barocss/barocss/issues/935#issuecomment-6074271338) uses the existing complete qualified display-pose frame to separate the four accepted bodies on screen for independent hits. Original document/source XYZ/mm and bindings stay unchanged. The initial real browser view showed four rows but overlapping source positions before this layout correction.
+
 ## Issue and evidence ledger
 
 | Viewer issue | Stage at this checkpoint | Evidence |
