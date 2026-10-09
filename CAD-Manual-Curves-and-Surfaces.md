@@ -2,7 +2,7 @@
 
 ## Native analytic second derivatives — #971
 
-[Native receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) records the first successful CAD build and actual source/file flow at `1d23a72e279d06aa3ba789ed301e80f19cc1251d`: 23 fixture families, 86 accepted queries and 41 expected refusals. Local Integration and target consumption need separate receipts. [CAD-owned product roadmap](CAD-Product-Roadmap) tracks the next work.
+[Native receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) records the first successful CAD build and actual source/file flow at `1d23a72e279d06aa3ba789ed301e80f19cc1251d`: 23 fixture families, 86 accepted queries and 41 expected refusals. [Local Integration receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079414207) confirms the first Node22 build and same86-query flow at `f44e5bb8967207acf8c029b54acaeccf6bee519e`. Target consumption remains separate. [CAD-owned product roadmap](CAD-Product-Roadmap) tracks the next work.
 
 ```ts
 const curveQuery = cad.evaluateCurveD2(curve, parameter);
