@@ -212,3 +212,7 @@ When dependencies are unavailable, continue advance planning. Keep a bounded pre
 5. Use transient agents for disjoint scoped implementation/verification. Name each path owner; the primary verifies the combined clean result and hands the immutable delta to Integration.
 
 Every evidence row should identify native source/owned files and hashes, actual member IDs/count, unit/frame mapping, options/budgets, target versions, buffer checks, visible pixels, refusal retention, disposal/caller survival, clean native parent→child and later integrated SHA. Unexecuted targets or gates remain explicitly unproven.
+
+### #988 observed SDK host-tooling amendment
+
+[Before-code amendment](https://github.com/barocss/barocss/issues/988#issuecomment-6080728421): initial clean child2cbb5955 actually loaded all five native Curves through declared public entries, but literal workspace-root Vite discovery scanned unrelated examples and warned about missing GPU/Canvas/browser/bundle entries. Add only `sdk-quickstart-vite.config.mjs` to the frozen paths to restrict dependency discovery to this SDK HTML; existing Vite/Node tools, no package-entry alias or src/dist substitution. README uses that saved config. Final child repeats the same short actual flow after this tooling repair; preserve first warning separately. Total scope README plus four new SDK paths. Current declaration links resolve included dist/*.d.ts; assembly's independent4part/32instance bound is documented without claiming that envelope was executed.
