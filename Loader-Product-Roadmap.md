@@ -1565,3 +1565,105 @@ CAD1105 actual merge **9ab76c4fd846ef75760b2615936f9ca4b4cf1f38** adopts native 
 Public classifyAxisBoxSolidBooleanPoints and whole validator retain full1101parent and classify any finite represented authoredXYZ/mm against restricted integer occupied-cell material. Query cap8,64incident checks/576paneltests; cancelled internal union plane is inside, empty outside, cavity void distinct from through-hole exterior. Full qualified panel/Face/Surface/Body/Shell/void references and signed-zero native data remain. Native material membership is not a Float32 screen pick, target projection, display-space unit conversion or general curved Solid certificate. No Loader consumer was implemented or run here.
 
 Future Loader Boolean adoption must fix genuine complete parent/query/input pins, actual panel/source capacity and native-versus-aggregate Solid authority in a bounded Issue before code; do not route up to72panels through old six-Face or truncate. Existing1094/1106 remain ready independent work; current1078 author proof and pending1089 actual core dependency are unchanged.
+
+## Final before-code contract — #1094
+
+Selected existing Loader Stage4 complete Source0 editing card. Actual clean merged parent **d547b44a8848f2537320896a140a7c5eb8108938**, attached `/Users/user/.codex/worktrees/whole-source-edit-1094/barocss`, isolated `codex/issue-1094-whole-source-edit`. CAD1071 public `editSourceSurfaceControlNet` / `validateSourceSurfaceControlNetEdit` is available through actual merge **5c1d0c9ec84b0a692745c04ab25699092f7a8751** and native receipt6085094726. Native implementation and available code do not claim pending integrated screen/file/recovery validation passed. No1078,1089,1106 or producer author branch composition is required.
+
+Latest owner merge-first policy, current AGENTS and handoff/role/prototype gates checked. Git/GitHub identity easylogic <cyberuls@gmail.com>. Node22 offline frozen install exit0; clean tree; CAD/interop dist absent. Shared root/lock/policy and inherited render/kiosk are preserved.
+
+### Exact owned paths
+
+Exactly33 files, all within `packages/barocss-cad-interop/`: README.md; examples/source-surface-control-net-three.html; examples/source-surface-control-net-three.mjs; examples/source-surface-control-net-three.config.mjs; examples/source-surface-control-net-three-fixture.mjs; examples/source-surface-control-net-three-checkpoint.mjs; examples/source-surface-control-net-three-observer.mjs; examples/source-surface-control-net-three-verify.mjs; and the25 exact original producer files below under examples/source-surface-control-net-three-data/. No manifest, new runtime/export, CAD, other target, root/lock/policy changes.
+
+### Complete original authority and actual flow
+
+Five authentic families mixed_weighted, signed_zero_only, no_op_original_spelling, maximum_64_scalar_patches, cold_candidate_reedit. Copy final original/candidate Source0 text, authored request, whole owned edit and independent native observations without byte alteration. The complete mixed native Model.version0 has4 objects: Curve degree1, selected weighted Surface degree2/2, unselected plane Surface degree1/1 and degree5 Curve. The maximum64 family has1 Surface with16 pole edits and64 scalar patches; it is not a16-object Model. Full selected domain mixed U[-3,7]/V[-2,6], midpoint(2,2); maximum midpoint(.5,.5). Public actual native d0/d1 at all original observation sites are compared to preserved producer observations, including independent polynomial/rational observations with an explicit binary64 tolerance, not a new geometric certificate.
+
+`result.source/model` is the complete asset. `result.edit.source/model` remains a separate single-Surface child proof. Invoke actual builder and whole validator; independently cold compile original and candidate whole text. Keep untouched spans, Unicode, comments, original literals and object order/IDs/unselected bits. Validate report, patches, complete owned proof, selected child and actual derivative sites before preparing a detached Three candidate. Host never replaces whole asset with the valid child-only text; this has its own explicit host identity refusal.
+
+Public `parseBaroCadSource` and `BaroCADLoader` options are `{sourceVersion:0,countU:8,countV:8,unitsPerMillimeter:0.001,nativeCapacity:{version:1,maximumObjects:16}}`; curveDisplay is omitted. Both native Curves remain unrendered/native-authoritative, including degree5. Every Surface gets an actual8x8 mesh:64 vertices/98 triangles with position, normal, _CAD_UV and index buffers compared to actual neutral parsing. Both selected and sibling plane are independently visible; siblings are preserved bitwise and their display buffers unchanged across editing. Scale once, original authoredXYZ/Y-up; no pose, axis remapping or per-action fitting.
+
+Five real original→edit flows plus one mixed-candidate cold reopen:11 accepted target results with20 actual owned geometry/material pairs in total. Each new candidate is detached until all native/whole/preview checks pass; attach it, replace accepted readout/source/model, detach and dispose previous accepted resources before rendering. Mixed center [4.523809523809524,5.714285714285714,2.7142857142857144]→[4.851063829787234,5.25531914893617,4.957446808510638]. Maximum center[1.5,1.5,3]→[1.75,2,3.75]. Cold re-edit starts from the full mixed candidate and raises native centerZ to5.723404255319149. Signed-zero1patch and no-op0patch retain actual geometry and RGBA; changed native source/report is still observed. Cold reopen uses entire saved candidate text with unchanged Model/source binding, no child reconstruction.
+
+Final cleanup is invoked twice. Each20 real geometry/material pair emits actual dispose exactly once; old roots detached; caller Scene/renderer/camera/canvas/green marker geometry/material remain live with zero disposal, marker remains rendered and retained native Model/buffers remain readable. Renderer.dispose/canvas removal/scene clear are never used by the example's cleanup action.
+
+### Fixed camera and real pixels
+
+1000x700, pixelRatio1, orthographic horizontal±0.0225/vertical±0.01575, near0.0001/far1, eye(0.032,0.037,0.045), target(0.004,0.014,0.002), Y-up. Private current-parent CPU projection confirmed all18 original/candidate Surface mesh hulls are inside the viewport: main weighted x425.5..611.8/y411.2..663.7; unselected plane x449.7..487.1/y152.7..203.2; maximum patch x408.9..469.3/y557.6..636.6. This is planning, not browser proof. Preserve actual MeshNormalMaterial; no pixel proxies or face annotations replacing geometry. Observe combined real WebGL2 framebuffer hash and independently render each actual Surface alone temporarily for its own nonbackground pixel count/RGBA signature, restore visibility and combined frame. Actual mixed/max64/re-edit must change combined/selected pixels, signed-zero/no-op must retain them; sibling pixels remain equal. Caller marker remains visible after cleanup; gl errors and console failures recorded.
+
+### Source/file/HTTP scope
+
+The scoped verifier transforms bare public source exports with ordinary esbuild resolution, no source aliases, custom conditions, own dist or prebuild. It records own source input paths,0 own dist/foreign engines and25 exact disk byte/SHA256 pins. It invokes the same native/host controller in real Three CPU instances and checks native proof, full/cold source, refusals, lifecycle and caller preservation. Source-only affected example bundle/config checks and one actual short HTTP/headed Three WebGL2 flow are the prototype gates; library builds/public emitted JS/declarations/packed/npm are separate unrun scopes, not inferred.
+
+Vite config MPA/strictPort5205. Serve the10 authentic `.source0.css` files at their actual paths from disk with text/plain UTF-8, exact Content-Length and unchanged bytes. Other15 JSON files ordinary HTTP with exact hashes. Browser fetches all25 actual URLs, checks status/pins and invokes actual APIs. No data wrappers, generated stand-ins or mocked network.
+
+Commands, Node22 PATH:
+
+```sh
+node packages/barocss-cad-interop/examples/source-surface-control-net-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1094-loader/node-first
+pnpm exec vite --config packages/barocss-cad-interop/examples/source-surface-control-net-three.config.mjs --host 127.0.0.1 --port 5205 --strictPort
+```
+
+Actual headed host `/packages/barocss-cad-interop/examples/source-surface-control-net-three.html`: snapshot/click genuine original/edit/reopen/refusal/cleanup controls, read-only observations and screenshots. Record source graph/HTTP/full binding/camera/resources/native/frame/refusal evidence and first failures/repairs. Primary owns freeze/README/review/commit/evidence/Wiki; two transient disjoint helpers own fixture/controller/checkpoint/config/verifier/data versus HTML/browser/observer. No shared edits, GH/Wiki/commits by helpers.
+
+Exactly parent→clean child33-path immutable handoff in this Issue and sole#674 receipt; Integration merges serially and records exact merge plus unrun integrated follow-ups separately. Native completion does not close Issue or certify geometric validity/topology/Solid/manufacturing/editor display. Planner receives major results only. Existing1106 is independent ready future work;1089 waits actual1078 entry,1017 scoped cardinality follow-up waits actual dependencies,801 held. Product push/PR/npm/deploy/release prohibited.
+
+### Exact atomic refusal contract
+
+Private current-parent actual preflight first exit0/empty stderr observed25pins, fivewhole results,45 nativeD0/D1 sites,159ownsrc/0dist and real Three resource preservation. It is planning only, not product host/browser acceptance. Product controller invokes each actual operation and checks exception name/code/cause, accepted source/model/buffers/readout/Scene identity, zero old disposal and no successful target allocation. Getter calls remain0. No global constructor mocks or synthetic geometry counts.
+
+| Actual input / refusal | Actual name | Actual code | Scope |
+|---|---|---|---|
+| invalid-mixed-batch — edits.poleEdits=[valid(0,0,zMM1),invalid(99,0,zMM2)] | SourceSurfaceControlNetError | NATIVE | public-CAD |
+| native-index — edits.poleEdits[0].uIndex=99 | SourceSurfaceControlNetError | NATIVE | public-CAD |
+| native-zero-weight — edits.poleEdits[0].weight=0 | SourceSurfaceControlNetError | NATIVE | public-CAD |
+| valid-source-unsupported-selected-degree4 — source=actual-native-degree4-original.source0.css/surfaceId=degree4_selected | SourceSurfaceControlNetError | NATIVE | public-CAD |
+| actual-producer-candidate-growth-budget — authored-source-growth-refusal.json:edits.poleEdits[0].xMM=Number.MIN_VALUE | SourceSurfaceControlNetError | BUDGET | public-CAD |
+| original-UTF8-byte-budget — source prefix comment with88000Korean codepoints | SourceSurfaceControlNetError | BUDGET | public-CAD |
+| owned-source — source+=space | SourceSurfaceControlNetError | OWNED | public-CAD |
+| owned-model — model.objects[selectedObjectIndex].controlPoints[1][1][2]+=1 | SourceSurfaceControlNetError | OWNED | public-CAD |
+| owned-patch — patches[0].replacementText+=0 | SourceSurfaceControlNetError | OWNED | public-CAD |
+| owned-report — report.patchCount+=1 | SourceSurfaceControlNetError | OWNED | public-CAD |
+| input-source-accessor — request.source getter | SourceSurfaceControlNetError | INPUT | public-CAD |
+| input-native-edit-accessor — request.edits.poleEdits[0].zMM getter | SourceSurfaceControlNetError | INPUT | public-CAD |
+| stale-accepted-request-source — request.source=actualfullcandidate versusacceptedfulloriginal | LoaderSurfaceEditHostIdentityError | STALE_REQUEST_SOURCE | private-host-only |
+| valid-child-only-candidate-source — source=whole.edit.source instead ofwhole.source | LoaderSurfaceEditHostIdentityError | INCOMPLETE_CANDIDATE_SOURCE | private-host-only |
+| target-invalid-grid — native.countU=18 | RangeError | none | public-Three-options |
+| target-actual-Float32-preview-refusal — native.unitsPerMillimeter=0.00000000000000000000000000000000000000000000000001 | RangeError | none | public-Three-preview |
+
+The four NATIVE wrappers preserve actual plain Error causes without invented native codes (index, weight or degree profile). The target RangeErrors have no code: invalid countU18 says integer2..17; scale1e-50 genuinely refuses a triangle collapsed after Float32 conversion before Three geometry creation. Two host-only errors use LoaderSurfaceEditHostIdentityError with STALE_REQUEST_SOURCE and INCOMPLETE_CANDIDATE_SOURCE; they are scoped example guards, not CAD/kernel/public SDK diagnostic codes. The complete valid child-only source is independently cold-compiled as1 Surface and whole child validator remains valid, then explicitly refused as a complete host asset.
+
+Negative inputs are deliberate mutations of frozen source/request/owned proofs. Inline copy the exact471-byte actual-native-degree4-original.source0.css text (SHA2567f233e169cf307b6674b50e4bf235e2efb09ce764d32f6a333894a7b357b0ce2) from the same producer directory into the fixture; cold compiler must accept its degree4 Surface before native editing refuses. Growth request reproduces exact authored-source-growth-refusal.json semantics: frozen mixed original + `/*` +261008 `x` +`*/`, selected weighted_patch, one(0,0,xMM=Number.MIN_VALUE) edit. Exact grown original262110 UTF16/262120UTF8, SHA2568968f384bef493988789274031adeb51e3866c2a166dea7fa539acb2e9ac3bae; request file262258bytes/SHA2565e47a5d88974e39e6459b69e57ea18a725a75f1b89271061686cc8eeb999dde0. This within-bound original compiles; decimal replacement grows candidate beyond262144 and atomically refuses BUDGET. UTF8 refusal prefix is a comment with88000 Korean codepoints. These negative recipes are in-memory, provenance-pinned and do not add or replace the25 authentic positive disk files or33 owned paths.
+
+Caller actual SphereGeometry radius0.00018/8x6 and MeshBasicMaterial green0x00ff00 at(0.016,0.003,0.002). Private current camera projects marker insideNDC[0.44693231,-0.80737004,-0.89067781]. Observe its genuine rendered pixels after final cleanup; caller geometry/material/renderer disposal and canvas removal counters0.
+
+### Unchanged original producer pins
+
+| File | UTF-8 bytes | SHA256 |
+|---|---:|---|
+| mixed_weighted.complete-original.source0.css | 1108 | e7397377b5cfa86bf073ea92d280b0a36998923f99814954e04123507f860efe |
+| mixed_weighted.complete-candidate.source0.css | 1109 | e4b5057b8227e4e374ae9372b9baeb2a853b86627e9794130751090531e6a658 |
+| mixed_weighted.authored-request.json | 1350 | 61ca11e5afd4cb6ffe6520f3049bc9ba4f4a6d0cd9c16e485e00afddc829119d |
+| mixed_weighted.owned-edit.json | 9787 | 1049036672cbf5fda02a3eef3307cdc9478c2edb59a3a12e488f5122e74b585e |
+| mixed_weighted.independent-native-observations.json | 4788 | 48f8db7f23939ea78fa89b7a1d45cb480dedd7f2fe29693cf032268bfe7aee5d |
+| signed_zero_only.complete-original.source0.css | 1108 | e7397377b5cfa86bf073ea92d280b0a36998923f99814954e04123507f860efe |
+| signed_zero_only.complete-candidate.source0.css | 1105 | 6cb47248da280005ce21da498d900add84d468ab4bcd7d975c0796950925f5fe |
+| signed_zero_only.authored-request.json | 1242 | b11e904ef1dedf61a023ad8f8839add34f0cad1e6430f8ac9099b1cfb51b484e |
+| signed_zero_only.owned-edit.json | 8538 | 5b77c2d485faa433b6d2844f2721164d32b0ed7936093721f73cc2ff499144fe |
+| signed_zero_only.independent-native-observations.json | 4597 | cec73a596ffb7e8ef3102613e7909465216cf7d5c6a081d41a16347e94938903 |
+| no_op_original_spelling.complete-original.source0.css | 1108 | e7397377b5cfa86bf073ea92d280b0a36998923f99814954e04123507f860efe |
+| no_op_original_spelling.complete-candidate.source0.css | 1108 | e7397377b5cfa86bf073ea92d280b0a36998923f99814954e04123507f860efe |
+| no_op_original_spelling.authored-request.json | 1252 | a8b3ac91e6e6d70d3a5dedd30787d7b2a56d1de7ea5971d4d62daecd06e845dd |
+| no_op_original_spelling.owned-edit.json | 8434 | a00d224d018cd61e92a7f962f768b678e3557b766e8ed6cc2564ff4a0098af5e |
+| no_op_original_spelling.independent-native-observations.json | 4597 | cec73a596ffb7e8ef3102613e7909465216cf7d5c6a081d41a16347e94938903 |
+| maximum_64_scalar_patches.complete-original.source0.css | 368 | a218f017213e097ede09e93f95ec3ce5ab14a31064726b69c107f05befd9f0d0 |
+| maximum_64_scalar_patches.complete-candidate.source0.css | 528 | ddf55998aca33a934c461d223ed957fcced2fc1f0087a4125b376a078395a08a |
+| maximum_64_scalar_patches.authored-request.json | 1557 | 9450694b53df2309f88cc58e7375beb3d89d8fe529948f124e0413f15f589957 |
+| maximum_64_scalar_patches.owned-edit.json | 18750 | 7d2c76018abe951eedfeec628dcc230ff4f14fcd11cc1bcedc1a755868b9bd39 |
+| maximum_64_scalar_patches.independent-native-observations.json | 2747 | 8d081e45f026aa98e10dd7e30a9d774637ad17fe81183973afbdcb31fca16c32 |
+| cold_candidate_reedit.complete-original.source0.css | 1109 | e4b5057b8227e4e374ae9372b9baeb2a853b86627e9794130751090531e6a658 |
+| cold_candidate_reedit.complete-candidate.source0.css | 1110 | fea2afc09f770b88242344da90df46e4bbf0097f60e23c39669d3b6ca518ac90 |
+| cold_candidate_reedit.authored-request.json | 1243 | 191c000c41cbf9188ca255ff5e745e2418ab4e7ce22c69d36ed84936dbb7bd43 |
+| cold_candidate_reedit.owned-edit.json | 8636 | e32de4b6203e9a1103cc225e765036549500b92404aaa708f1fab0ad0dc86dc5 |
+| cold_candidate_reedit.independent-native-observations.json | 4961 | bf2e9c018585917a4f92e084d677d33e68bae2cf2aeea9d881a38335fc52a2c9 |
