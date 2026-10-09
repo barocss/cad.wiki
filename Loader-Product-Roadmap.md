@@ -32,7 +32,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#966 linear patterns / Babylon](https://github.com/barocss/barocss/issues/966#issuecomment-6079117267) | Child `3855b4105d7f4a78b291306f1c05ed3fc67df41a` | CLOSED; merge `d1a6cd97dbe51c5f30d85a367547ccb1b8281ced` | Six whole native Models,24selected members and37owned meshes because pair projections retain extra seeds. Actual visibility36–754pixels, frame3107021861 |
 | [#973 circular patterns / Pixi3D](https://github.com/barocss/barocss/issues/973#issuecomment-6079286944) | Clean child `93e7b43e0978f012094e5dc85caa0e80e7157f8c` | CLOSED, local `d3b8530a20f2fd47ee962b10f850e970980c176e`; [Integration receipt](https://github.com/barocss/barocss/issues/973#issuecomment-6079651949) | Seven native Models,25visible selected members,31owned meshes; actual merged-head WebGL2/refusal/disposal passed. Combined3059pixels/frame473189518 |
 | [#982 complete-source capacity](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371) | Clean child `6c15756919895b3d5c837f773b7decf72d5d21f2`; native tests and three target flows passed | CLOSED, local `7a05da10f71fee42a6a8d08251b2976fc35112c3`; [Integration receipt](https://github.com/barocss/barocss/issues/982#issuecomment-6080581477) |12focused native/neutral tests and actual Three20direct objects/pairs0/12refusals/owned disposal passed. CPU16-object and browser5-member-per-file evidence remain distinct. Native Babylon/Pixi results are author evidence. |
-| [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988) | Planned after #982 integrated receipt | Pending | Current input/entry guide, typed consumer and minimal public-export Three host |
+| [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988#issuecomment-6080604573) | Active on exact integrated #982 parent | Pending | Frozen current input/entry guide, typed consumer and minimal public-export Three host |
 | [#1007 Babylon public SDK host](https://github.com/barocss/barocss/issues/1007) | Planned; runtime dependency #982 | Pending | Minimal declared-public-export Surface host and caller right-handed Scene/resource contract |
 | [#1008 Pixi3D public SDK host](https://github.com/barocss/barocss/issues/1008) | Planned; runtime dependency #982 | Pending | Pinned public-export Curve-v1/Surface host and caller Stage/resource contract |
 | [#990 expanded asset/document selection](https://github.com/barocss/barocss/issues/990) | Planned; runtime dependency #982 | Pending | Whole five-Curve asset, four selected bodies, qualified binding and all prepared resource ownership |
@@ -41,7 +41,9 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
-Direct whole-file consumption is locally available through982at7a05da10. Native source0permits16declarations; the explicit nativeCapacityv1profile admits at most16original objects. Legacy omission remains4. Pair-projection966/973evidence retains its original declared profile. The982Integration actual Threeflow displayed20members fromfourcomplete5memberfiles withoutpairs. Runtime dependencies for existing988/990/991/1007/1008cards are available; those contracts/hosts still need their own delivery receipts.
+Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
+
+Runtime dependencies for #988/#990/#991/#1007/#1008 are now available; each consumer still needs its own delivery receipt.
 
 ## Stage 1 — complete native sources in existing engine adapters
 
@@ -97,7 +99,11 @@ Each actual target fetched the pinned complete source files over HTTP, selected 
 - [x] Frozen public profile and actual file hashes.
 - [x] Native implementation, actual exported declaration, preserved default/limits and focused checks.
 - [x] Direct complete-file Three/Babylon/Pixi3D target proof and resource lifecycle.
-- [ ] Local Integration adoption and its actual merged-head acceptance.
+- [x] Local Integration adoption and its actual merged-head acceptance.
+
+### Stage1 actual local integration
+
+[#982 Integration acceptance](https://github.com/barocss/barocss/issues/982#issuecomment-6080581477): CLOSED at no-ff merge `7a05da10f71fee42a6a8d08251b2976fc35112c3`; parents `fb9f919365787ec0ed0fa4b06eea5d890440686e` and native child `6c15756919895b3d5c837f773b7decf72d5d21f2`. All15nonREADME blobs match the native child; adjacent #973/#982 README additions were retained mechanically after the first merge conflict. Runtime/API unchanged. Node22 interop build,12/12contract checks and actual four saved-file/public-owned/native-neutral verifier passed first execution; existing verified CADdist was reused, not rebuilt. Actual merged Three0.186.1 HTTP/WebGL2 displayed20members from four complete five-member files, zero pair sources,24–1058pixels each, combined6162/frame1246420879. Twelve UI refusals retained accepted source/Scene/frame; fourGroups/20geometries/20materials disposed exactly once and callers survived; GL/console0. Integration browser scope is Three only; native Babylon/Pixi and CPU16object evidence are separately recorded above. No16objectGPU/packed/registry acceptance follows.
 
 ## Stage 2 — usable public SDK contracts and host examples
 
@@ -127,14 +133,18 @@ These target cards prefer the accepted #988 guide but depend at runtime only on 
 
 | Card | Actual start condition | Preferred order / parallel scope | Current state |
 |---|---|---|---|
-| #988 shared SDK / Three | Exact integrated #982 receipt + built declarations | First shared guide/public-entry pattern | Planned, dependency pending |
-| #1007 Babylon SDK | Exact integrated #982; #988 guidance preferred | Parallel new Babylon host paths after parent freeze | Planned, dependency pending |
-| #1008 Pixi3D SDK | Exact integrated #982; #988 guidance preferred | Parallel new Pixi host paths after parent freeze | Planned, dependency pending |
-| #990 document capacity | Exact integrated #982 + current document public API | Independent of target quickstart completion | Planned, dependency pending |
-| #991 host replacement | Exact integrated #982 + real original/edited saved sources | Reuse #988 pattern when available; host semantics stay local | Planned, dependency pending |
+| #988 shared SDK / Three | Exact integrated #982 receipt + built declarations | First shared guide/public-entry pattern | Active, exact parent/contract frozen |
+| #1007 Babylon SDK | Exact integrated #982; #988 guidance preferred | Parallel new Babylon host paths after parent freeze | Runtime dependency ready; planned/unclaimed |
+| #1008 Pixi3D SDK | Exact integrated #982; #988 guidance preferred | Parallel new Pixi host paths after parent freeze | Runtime dependency ready; planned/unclaimed |
+| #990 document capacity | Exact integrated #982 + current document public API | Independent of target quickstart completion | Runtime dependency ready; planned/unclaimed |
+| #991 host replacement | Exact integrated #982 + real original/edited saved sources | Reuse #988 pattern when available; host semantics stay local | Runtime dependency ready; planned/unclaimed |
 | #992 metadata repair | Existing integrated #964/#966; no #982 dependency | Owned implementation complete | Native complete; Integration pending |
 
 When #982 is locally accepted, update its exact merge/path and actually executed gates first, then freeze the chosen next card's exact current clean parent and commands. A prepared Issue is not an implementation claim. If contracts change, revise the same card and record the change before code. During further waits, inspect newly delivered producer or host evidence and update readiness; create an additional card only for a distinct concrete roadmap requirement. Never create duplicate waiting cards just to fill time.
+
+### Active #988 pre-code freeze
+
+[Exact Issue freeze](https://github.com/barocss/barocss/issues/988#issuecomment-6080604573): clean parent `7a05da10f71fee42a6a8d08251b2976fc35112c3`, isolated `codex/issue-988-sdk-quickstart`; only README and new `sdk-quickstart-contract.ts`, `sdk-quickstart-three.html`, `sdk-quickstart-three.mjs`. Existing `native-capacity-data/linear-quarter-five.barocad`819bytes/SHA256`f40feb68dab3f96e30922c82ab4e872d585154fad33f559bb561bdc223a5b8e2` supplies `quarter_pattern`/`quarter_seed`/`quarter_copy_1..4`. Explicit capacityv1/Curve-v1/grid8/0.001scale; original source/Model/sample parameters remain authoritative. Host imports declared `@barocss/cad-interop/three` and optional native entry with no src/dist alias. Caller Scene/camera/renderer/canvas/marker survive owned display cleanup. Final focused public TypeScript consumer command uses NodeNext/ES2022/DOM/noEmit/skipLibCheck; host syntax check and actual headed Three0.186.1 HTTP/WebGL2 load/five-visible-members/refusal/double-disposal run once at clean child. Private Vite root is the isolated checkout, port5191, no public entry remapping; report resolved entry and any tool failure. Two helpers own README/type file; primary owns host/Wiki/combined gates. This is compiled workspace proof, not #801 packed acceptance.
 
 ## Stage 3 — observed host lifecycle and identity gaps
 
