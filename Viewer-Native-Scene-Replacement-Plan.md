@@ -1,3 +1,7 @@
+# Original native scene replacement — existing1061
+
+Current stage: exact contract6084692340/profile6084736175 frozen before code; disjoint implementation active from clean1056author5aabfacb. No build/browser/native acceptance yet. Original native Source0 OR canonical multi-asset document; exact current10-field binding pins and initial pose/visibility/camera in one candidate. See the full frozen contract below.
+
 ## Viewer owner preparation — existing native replacement card
 
 Reuse this existing card; no duplicate Viewer Issue or runtime API claim. Read actual #1048/#1049 caller need and current Viewer998author81a1414c (and its prepared next uniform1056 contract). The owner records this card in the detailed Viewer roadmap while prepared1056 implementation is next. No Planner assignment/approval gate.

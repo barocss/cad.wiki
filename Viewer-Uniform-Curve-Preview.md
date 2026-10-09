@@ -1,16 +1,18 @@
-# Viewer uniform Curve preview — planned #1056
+# Viewer uniform Curve preview — native complete #1056
 
 [Issue #1056](https://github.com/barocss/barocss/issues/1056).
 
 ## Stage and actual user gap
 
-**PLANNED — provider adoption and exact Viewer contract still required; no implementation claim.** Reuse GPU #1036 rather than creating another GPU kernel or relabelling adaptive data. This Viewer card prepares the real display gap for CAD #1026's authored degree5 contour and the CAD editor freeform-geometry roadmap. Existing #998 Shell preparation remains the active next contract.
+**NATIVE COMPLETE — author5aabfacbd8d66a3d8a80a06518f3fc2dd5f6ec77/actual receipt6084614551; separate serial Integration pending.** GPU1036/1055 are independently adopted; this command admits SINGLE Curve DTO0 only. Current next implementation is existing1061. The following planning facts are historical and are superseded by the exact contract/native ledger below.
+
+Historical preparation: Reuse GPU #1036 rather than creating another GPU kernel or relabelling adaptive data. This Viewer card prepares the real display gap for CAD #1026's authored degree5 contour and the CAD editor freeform-geometry roadmap. Existing #998 Shell preparation remains the active next contract.
 
 Current clean Viewer author9d3eda0953ab6f414805ce03a973e1758f171eed has only ViewerCurveEntry sampleVersion0/1 and existing adaptive curveDisplay options. Both adaptive providers admit degree1..3. A source/native quintic can be valid while Viewer has no admitted display DTO for it. Duplicate all-state Viewer/quintic/uniform-profile searches found #1036 and adjacent existing appearance/pose cards, no Viewer adoption card.
 
 ## Actual provider facts and start gate
 
-GPU #1036 has native parent60fc24e79a2dd93ada0d51a2ebbf0f1ac00652b6 → a43703ab793b80f04af1590c5cfb9884015bcba1, actual receipt https://github.com/barocss/barocss/issues/1036#issuecomment-6083442531 . It is OPEN and not an ancestor of inspected local develop397ac1e5. Native implementation is not adopted Viewer availability.
+At the historical preparation checkpoint, GPU #1036 had native parent60fc24e79a2dd93ada0d51a2ebbf0f1ac00652b6 → a43703ab793b80f04af1590c5cfb9884015bcba1, actual receipt https://github.com/barocss/barocss/issues/1036#issuecomment-6083442531 . It is OPEN and not an ancestor of inspected local develop397ac1e5. Native implementation is not adopted Viewer availability.
 
 Public prepareUniformCurvePreview({source,count})/validateUniformCurvePreview and frozen UniformCurvePreview preserve exact original Source0, complete single-Curve Model0/mm, degree1..5/poles2..64/knots<=70, explicit count2..129, source<=65536UTF8 bytes/codeunits. Distinct DTO0/profile native-uniform-curve-v0 is carried by additive Scene1/2 sampleVersion2. Qualified ref must match exact native model.name/Curve.id. Derived points/parameters reconstruct with Object.is; original F64 and private F32 remain separate. Existing adaptive0/1 and legacyScene0 stay unchanged. Constant native segments are allowed; genuine nonzero segments collapsing in F32 refuse.
 
@@ -35,7 +37,7 @@ One affected Node22 Viewer build and one actual original-source/file→public pr
 
 Immutable native author/parent and actual consumer evidence precede separate Integration receipt/Issue closure. Registry publication, editor ownership transfer, coherent editor Apply/Save/Open, mixed whole-model admission, maximum-capacity/rational coverage and exact/native picking remain separate unless actually frozen and verified. Planner receives only this new Issue number/title/link; no assignment or approval gate.
 
-## New actual provider preparation — selected full Model source
+## Historical provider preparation — selected full Model source
 
 GPU #1055 now has clean native061adf54b07cd49d4bac0733321bdf26f1ca8087 from1036a43703ab and actual receipt https://github.com/barocss/barocss/issues/1055#issuecomment-6083786781 . Current checked local develop24d35fb3 contains neither author, and1055/1036 remain OPEN. This is provider native completion, not adopted Viewer API availability.
 
@@ -49,7 +51,7 @@ Viewer preparation receipt: https://github.com/barocss/barocss/issues/1056#issue
 
 # Viewer #1056 — single original Curve uniform preview contract
 
-SPECIFICATION FROZEN BEFORE CODE. Own next branch codex/issue-1056-viewer-uniform-curve has clean alignment base `fb2d6158c02f8f0c356eacad5dcacf9ad31a83b6` (parents Viewer998native81a1414cb12af4d44e9911672cf9aa1d84568503 and accepted GPU provider Integrationecad28578745a1299833b385c77c8dc181efd496). This imports already adopted provider history only; Viewer files match81a byte-for-byte and there is no1056feature delta yet. 998 remains separately native complete/OPEN/Integration pending, not adopted by this author alignment. Shared dirty develop unchanged. GPU1036 CLOSED/merge730e849b/receipt6083874517 supplies DTO0; later1055 CLOSED/ecad285/receipt6083951963 supplies a distinct DTO1, not a requirement or implicit admission in this single-Curve Issue.
+SPECIFICATION FROZEN BEFORE CODE. At that immutable before-code checkpoint, the next branch codex/issue-1056-viewer-uniform-curve has clean alignment base `fb2d6158c02f8f0c356eacad5dcacf9ad31a83b6` (parents Viewer998native81a1414cb12af4d44e9911672cf9aa1d84568503 and accepted GPU provider Integrationecad28578745a1299833b385c77c8dc181efd496). This imports already adopted provider history only; Viewer files match81a byte-for-byte and there is no1056feature delta yet. 998 remains separately native complete/OPEN/Integration pending, not adopted by this author alignment. Shared dirty develop unchanged. GPU1036 CLOSED/merge730e849b/receipt6083874517 supplies DTO0; later1055 CLOSED/ecad285/receipt6083951963 supplies a distinct DTO1, not a requirement or implicit admission in this single-Curve Issue.
 
 ## Public operation and copied authority
 
