@@ -1,0 +1,27 @@
+# Native uniform Curve preview — #1036
+
+[#1036](https://github.com/barocss/barocss/issues/1036). PLANNED specification; no available runtime profile.
+
+## PLANNED native Curve display preparation
+
+New actual native CAD1026 (receipt6082704348, clean3107af54421670189f4dcb32979ea9587885fcc0) creates a degree5 polynomial Curve with six original poles, unit weights, authored domain and original endpoint D2. This commit is not an ancestor of inspected Integration397ac1e5. GPU therefore records native availability separately from adoption. Source and math kernel accept degree5 already; neither current adaptive sampling profile supports it.
+
+A bounded read-only GPU helper inspected fixed source: CAD index exports public sampleCurve; math validateKnots supports degrees1..5/poles2..64; sampleCurve accepts count2..4096 and returns uniform {parameter,point}[] including authored endpoints. GPU679/725 admission in primitive-scene-renderer.ts at nativee5d0031f accepts only sampleVersion0/1, full AdaptiveCurveSamplingResult/WideAdaptiveCurveSamplingResult, actual matchingversion/sourceVersion0 and corresponding validator. Both adaptive providers remain degree1..3. Plain uniform samples cannot be retagged as either result. All-state duplicate search found no matching degree5 uniform GPU card. Existing renderer can draw lines; no replacement kernel is justified.
+
+## Owned deliverable and stage
+
+Execute GPU owns this bounded specification and future isolated package/example admission. PLANNED preparation, not a runtime support or assignment to CAD/Viewer. Keep629paused and existingeditor/Integration/shared claims. No actual provider/API/build/browser run for this source audit. Implement only after final public contract and one named source/native/GL acceptance are frozen with actual matching compiled/source providers. If the acceptance invokes the new CAD builder, its matching adopted/source/compiled receipt is required. A source-only preview can instead recompile authentic saved1026 Source0 using the already accepted native kernel and uniform sampler. Do not impose constructor adoption as a false gate on that route; both routes still need the frozen GPU admission contract.
+
+## Proposed exact contract to settle
+
+- A distinct explicitly NONADAPTIVE GPU preview profile preserves complete original Source0 single-Curve model/source/IDs/degree/knots/poles/weights/domain. Uniform samples are derived observations and regenerate through actual public sampleCurve. They certify no error tolerance, chord length, topology or new native Curve.
+- Proposed additive sampleVersion2 for the current version1/2 Curve entry, with a separately tagged GPU preview DTO version0. Existing sampleVersion0/1 DTOs/validators and legacy scene0 remain exact; no version relabelling. Actual type/API names and full-frame compatibility must be agreed before READY.
+- Proposed source64KiB UTF-8; degree1..5, original2..64 poles/knots<=70; exactly one original Curve/model, ASCII identities matching actual Model0. Proposed count2..129, default129; actual sampler includes both endpoints and authored uniform parameter formula. Zero/stationary segments need an explicit accepted/rejected display policy, not invented regularity. Whole caller data must be owned plain copies with accessor0 and frozen source/native/parameters; imported derivedpoints must reconstruct and compare bitwise, not blindly validate by shape.
+- Authored XYZ/mm and explicit declared authored-xyz-matches-rhyup basis, caller scale/translation/display pose once; original F64 versus derived privateF32 remains separate. Preserve existing unsafe range/collapse/finite refusal and aggregate object/frame limits. Proposed per-Curve max129positions =1548F32bytes, up to128line segments. This is arithmetic preparation, not measured support; accepted+candidate and existing mixed-scene limits must be settled.
+- Primitive whole-frame source/native/ref/options/layers/appearance transaction rules remain; Curve material restrictions unchanged. No persistentVertex IDs or exact picking arise from uniform sample indices. Contextloss/resize/clear/disposal and public errors must follow existing backend and retain prior accepted frame on candidate refusal.
+
+## One future acceptance and remaining decisions
+
+Use actual saved1026 quintic sources (nonunitdomain, originalweighted data where supported, editedendpointjets) and current public sampleCurve; independent endpoint/originalparameter controls and allcomplete source/F64/IDs/ownership retained. Reopen originalsource+request and reconstruct preview, then actual shared-depth Curve/Surface scene with copied uploads/pixels/camera/resize, malformed/sourceprofile/getter/foreignref/forgedpoints/unsafeF32/lateallocation retention and disposal0. Uniformpolyline may miss unsampled extrema; no adaptive tolerance claim or samplingaccuracy campaign. Native constructor correctness is not rerun.
+
+Open gates: a chosen source-only versus constructor route and its actual matching source/compiled providers, named bounded GPU reference consumer, final API/DTO names/version composition, full imported reconstruction/error policy, stationary/collapsed segments and maximumresource/whole-frame admission. Settle these in this card/Wiki before code. Do not ask Planner for execution-order approval; Planner receives only the new number/title. No new Work/model/schedule/root/manifest/editor or publication action.
