@@ -132,6 +132,8 @@ Freeform work includes unlike section bases, guides/transport frames, periodic C
 
 [CAD-selected #1014](https://github.com/barocss/barocss/issues/1014) is native complete after a concrete one-line fixture-ID repair. The first build passed and first flow correctly refused a fixture/context ID collision; original logs/files stay preserved. Repaired build and same flow passed with six accepted families/22 refusals and the actual952 weight guard. Two same-degree sections retain exact original domains. A bit-aware numeric knot union uses maximum multiplicities and checks all IDs, complete budgets and final common U poles<=16 before any refinement. Changed sections call actual #686 once; untouched sections retain original IDs and null refinement with zero work. Actual #630 builds the independent-weight ruled Surface. Signed-zero ambiguity refuses; actual original/aligned D1 states stay distinct if insertion introduces a formal C0 guard. #952's weight-bit requirement remains unchanged. Original/refinement/ruled Source0 models stay separate; no global shape/continuity/Solid certificate.
 
+[Next planned #1026](https://github.com/barocss/barocss/issues/1026) adds one quintic Hermite Curve constructor from two positions, original-domain first derivatives and second derivatives. Existing through-point interpolation explicitly omits these constraints; actual971 D2 and Source0 are available providers. The operation will retain authored constraints, derived six poles, actual source and endpoint D2 residuals. Current1015 continues; exact parent/API/numeric policy must freeze before1026 code. This is parametric endpoint interpolation, not a scalar curvature solver or multi-segment G2 certificate.
+
 Local residual, global approximation error, G1/G2 patch continuity and whole-Solid validity remain distinct completion claims.
 
 ## Stage 7 — Assemblies, interchange and engineering
@@ -168,4 +170,18 @@ Actual TypeScript execution still needs the existing capable bundler/runner; ord
 6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
 7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → native-complete #1013 curved Face adjacency → selected #1015 embedded part replacement. Integration and target-consumer receipts remain separate; sequence records actual CAD work and is not a forced Integration FIFO.
+Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → native-complete #1014 unlike-knot construction → native-complete #1013 curved Face adjacency → active #1015 embedded part replacement → planned #1026 endpoint-D2 Hermite construction. Integration and target-consumer receipts remain separate; sequence records actual CAD work and is not a forced Integration FIFO.
+
+## Concrete next slices and dependencies
+
+These rows define outcomes to turn into bounded Issues. A planned row is not a support claim. Link a new leaf only after duplicate and provider checks.
+
+| Slice | Available providers | Required observable result | Remaining boundary |
+|---|---|---|---|
+| #1015 embedded part replacement | Canonical documentV1, assembly0, qualified refs, actual native edits | Changed shared-part points and all fresh instance refs survive cold assembly reopen; unrelated parts/poses stay bit-identical; incomplete repairs refuse | External registry refresh, topology matching and mates remain open |
+| #1026 endpoint-D2 Curve construction | Source0 degree5, actual native D2 | Two original-unit endpoint position/D1/D2 constraints produce a real six-pole Curve and saved source; independent nonplanar polynomial and atomic-failure controls | Rational/periodic/multi-segment fitting and global fairness remain open |
+| Local join inspection | Actual D1/D2/curvature and source-qualified boundary relations | Declared original parameters report point/tangent/curvature mismatches and singularity; reversals and unit conventions stay explicit | A point check is not whole-boundary G1/G2 proof |
+| General closed patch incidence | Exact curved whole-boundary pairing and restricted box Shell | Complete source-qualified edge uses, free-boundary diagnostics, connectedness, orientability and vertex-link checks on admitted saved Faces | Closed topology is not embedded manifold geometry or Solid inside/outside certification |
+| General native trims | Existing Curve/Plane roots, linear material classifier and UV ownership | Retain support Surface and original-domain trim geometry with explicit transverse/tangent/overlap/uncertain states | Preview polylines cannot become native trims |
+| General authored feature regeneration | Existing specialized Boolean/extrusion graph and lifecycle | A mixed admitted feature sequence changes by parameter edit/suppression/reorder and cold source rebuild; stale refs and failed recomputation preserve old state | Each newly supported feature needs its actual native operation and typed contract |
+| Commercial-scale acceptance | Current bounded source/file/native checks | Define model size and error/time/memory budgets, then run a scoped realistic edit/save/rebuild flow | Small current fixtures do not certify large assemblies or manufacturing tolerance |
