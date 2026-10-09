@@ -59,3 +59,61 @@ Publicrenderer getScene/updateScene/resize/readPixels/dispose; NOpublicrender/bo
 Bounded actual gate: authenticsixwhole original savedfiles, completeFace/topology/UV/signedbits/sourceIds/copies, onegenuine interior-source edit with currentcompleteFace reconstruction versus mismatchrefusal, commondepth near/far/reversed order and actualF32positions,2/6 capacity/current source-row labels, strict reflection/getters0/camera/resize/latecandidate/failedrecovery/oldmode/Clear/URL/lifecycle, source-vs-fullytransitivecompiledtargetproof, normalonecontextGL0sevenresources0actualconsole0. OriginalFaceassociation is not globalclosedShell/Solid/history/certifiednativepicking. NativeGPU1072 evidence remains separate, not replayed or relabelled as Viewer flow.
 
 Preserve1075immutable branch69055c23/evidence before new independent1080branch aligns only alreadymergedrequired GPU code. Later1102/1103/1107 conversion changes are native/mergedCPU guard snapshots, not automaticGLproof or new waitinggate; record exactconsumedprovider version and actual safe/refusedown profile only where tested. No sharedIntegration/root/lock/render/Canvas2D WIP editing, provider/editor ownership transfer, productpush/PR/npm/deploy or publish. Final exactAPI/state/limits/atomic/unavailable/refusal acceptance go to thisIssue/Wiki BEFOREcode. Current1080 is CONTRACT PREPARATION ACTIVE, nofinalAPI/code yet.
+
+
+## Frozen executable contract before code —1080
+
+Issue receipt: https://github.com/barocss/barocss/issues/1080#issuecomment-6088892002
+
+# Viewer1080 — independent original Face assets contract
+
+FROZEN BEFORE CODE. Independentcodex/issue-1080-viewer-qualified-faces fromclean NON-Integration alignmentb034c0ef90254a49859d1ed041525c7be1481aae (parentsunchanged1075native69055c23 andALREADYMERGED1072nativefc0ed9b). Four provider paths only imported;1075branch remains69055. GPU1072actualmerge711aa374/nativeproof6085106477/codeavailability6085656614; integratedUI/file/recoverypending is not anextra entry gate under674/6085589830. No1080featurecode yet.
+
+## Exact public API and source authority
+
+```ts
+export interface ViewerQualifiedFaceInputV0 {
+ version:0;
+ basis:'authored-xyz-matches-rhyup';
+ assets:QualifiedFaceAssetV0[]; // publicGPU {sourceId,source,face:FaceBundle,color}
+ countU:number;
+ countV:number;
+ camera:MeshCamera;
+ translateScene:[number,number,number];
+}
+loadQualifiedFaceScene(input:ViewerQualifiedFaceInputV0):void;
+// getState adds qualifiedFaceScene:QualifiedFaceSceneV0|null;
+```
+
+Strictseven own plain enumerable inputfields/noextra/accessors/symbols, densearrays. PublicprepareQualifiedFaceScene constructs exactqualifiedsceneformat/version0/profile source-qualified-forward-face-v0/sourceVersion0/basis. Viewer supplies its fixedmmToSceneUnit and background; explicittranslateScene appliedAFTERnativeMMscale globally, not perasset pose. Exactcamera/inputcount/basis fields/copiedwholeassets delegate current public native/source validation. PUBLICvalidatorreturnsowneddeepcopiedscene; no private resolve/target/resource getter.
+
+Eachasset keeps uniqueASCII sourceId1..48, WHOLEoriginalSource0 file/Model0/mm EXACTF64geometry matching FaceBundle.geometry throughObject.is; nativeforwardFace topology/Surface/loop/edge/Curves/vertices/pcurves/UV and repeatedlocalIDs stayoriginal. Eachcompletefile exactlyFIVEobjects(oneSurface/fourCurves), NOTmodelversion5. No merging30objects, truncation, renamingIDs, aliasing asoldprimitive.Surface, BooleanShell/nativeunion/globalclosedSolid or invoked1057constructor. Publiccompile/validateforwardFace/tessellate originalSurface suffices.2..6assets/grid2..17/perfile65536UTF8bytes/aggregate393216, currentpublicreflection65536values/depth24/array1536/record16/camera/nativeDisplay/F32 caps remain. At17gridaggregate≤1734vertices/3072triangles/60048position-normal-indexGPUbytes; originalUV keptCPU, not fakeUVupload. Canvas1..1024axis/≤1Mp followsactualrenderer. Model0.Fiveobjects shape and fullnativevalidation make genuineemptyassets invalid; this mode always2..6 completeassets.
+
+## Copied mode and operation limits
+
+Store qualifiedFaceScene originalownedscene; getState deepcopiesentireassets/source/Face/nativeModel/camera. Oldnative/modelSet/document/assembly/Shell/uniform/mixedsourcefields andprimitivepacket/surface/Curveinventories are cleared aftersuccess: Faceinventory lives ONLY inqualifiedFaceScene.assets and qualifiedsourceId, not a forgedViewerRef or displaystateNative union. Statusready whenthisnonnullsceneexists. Caller mutation cannotchangeoriginalauthority. Currentonecanvas/context rendersall2..6 admittedFaces withperassetstaticRGB/currentcommoncamera.
+
+Initiallyexplicitlyrefuselegacyunqualifiednativepoint/curve/surface/mixedmetrics because originalmodel/geometryIDs may repeat acrosssourceId; also primitiveprojection/pick/selectionincludingnull/visibility/motion/reset/fit/fitGeometry/native-document-fit/materials/particles/clothincludingnull. No unqualifiedsource-resolutionguess. Caller can inspect copiedsourceId/Face.geometry/topology with publicCAD math underits ownsource-qualifiedscope; no new conveniencequery/highlight/picking API. No face-aware exacthit/globaltopology/history claim. Read-onlysource copies remain afterunavailability/loss,legacyqueriesstillrefuse.
+
+Explicitcamera mandatory; no providerbounds getter or combinedfit. setView/orbit/pan/zoom constructcompletepublicsceneupdate withcandidatecamera; commitViewercamera+scene onlyonok. NativeMmscale+translate once,currentViewerbackground apply allFaces. resize checksstructuredresult/currentdimensions, notvoidsetter. readPixels onlyavailablepresentation. No publicrenderer.render/clear/privateFramebuffer/corekernelcopy.
+
+## Atomic transaction/recovery/generation
+
+Prepare/copy/wholeSource/Face validation BEFOREonecandidatepresentation. SameFacebackendupdateScene usesstructuredresults; otherbackend→Face mount oncallerCanvas,retireprioronlysuccess. CommitqualifiedFaceScene/camera; clearoldmodes/bindings/inventory/selection/poses/measurements/material/sim onlysuccess andsceneRequest++ once aftersuccess. Failure keepspreviousCPU/source/frame/layers andURLeligibility ifpresentation recovers. ChangingassetSource/Face mustsubmitwholecompletecurrentcandidate; sourceeditplusstaleFacegeometry refuses.
+
+Extend1075private recoverydispatch: Face.restore usesPUBLICupdateScene(prior.getScene());Mixed usesPUBLICupdateFrame(getFrame());otheroldbackendsrender. A failedcrossmode restore/structuredFaceCONTEXT keepsoldCPUauthority butstickyViewerstatusunavailable withGPUoperationsblocked/freshViewerrequired, distinctactualcontextloss. Do notpromiseoldpixelswhenrecoveryfails. Oldmixed code/nativequery boundaries preserve. ALLotherSUCCESSgenerations resetqualifiedFaceScene AFTERadmission; failed onesretain. NativeScope explicitlyrefusesFace; status prioritydisposed/context-lost/unavailable/ready/empty. Failedfirstmountwithnoacceptedprior preservesemptyCPUunlessactualrecoverydenied.
+
+AvailableClearstagesemptyPrimitiveViewport(lastacceptedcamera/normalViewerbackground) thenretiresFace/resetmetadata; noemptyscene/zeroasset sentinel. ActualcontextlosspreventDefault/retireOWNEDFace duringloss/CPUscene+sourcecopies retained/stickyGPUrefusalaftercallerrestore; requirefreshViewer, no automaticrecreate. Disposeclearsqualifiedscene/inventory/poses/measurements/resources, idempotent. Lostdelete0notclaimed.
+
+## Owned paths and authentic originals
+
+ONLY newpackages/barocss-viewer/src/qualified-faces.ts, additiveindex.ts/README and newexamples/viewer-qualified-face-scene/{app.js,index.html,server.mjs,README.md,fixtures/*}. Fixtures onlyEXACTGPU1072portableoriginalsixSource0/forwardFaceBundle inputs andits authentic interior-editedSurface-source+correspondingFacecandidate; recordfilehashes. No CAD1057construction/producerreplay: copyvalidatednativeJSON/sourcefromactualrecorded1072files. GPU/CAD/Loader/Shader/editor/root/lock/policy/sharedWIP remainotherowners. Core/helperagent ownsindex+newhelper;exampleagent new4files+BYTEoriginalfixtures;rootdocs/build/actual. Alreadymergedprovideralignment is notproductIntegration or a featuredelta. Later1102/1103/1107guard snapshots notautomaticGLacceptance/gate; bindactualconsumedprovider/newsourceprofile inproof.
+
+HostoriginalsourceId/currentFace/Surface/UV/fiveobjectrows withstaticcurrentassociationandread-onlysourcepeek; no phantomGPUhighlight. Assetset2or6 selector/counts/color ororiginalinterioredit controls stageWHOLEcandidate thencommitUIonlysuccess; refusals retainacceptedselection/source/pixels ortruthfulunavailable. Successfulscene replacement/Clear/Dispose clearsstaleinspection,failedcandidate keepsoldreport. Originalcompletefiles editableonlythroughauthenticcandidatecontrol, nevertruncatefullmodel; no savedEditorhistory.
+
+## One actual acceptance
+
+FirstneededGPU+affectedViewer Node22build/client syntax and actualHTTPoriginalsixSource0+Facefiles→publicprepare/mount→ViewerChromiumWebGL2. WholeSource/FaceModelF64/ref/sourceId/localrepeatedIDs/topology/UV/signedbits/copies retained; NativeGLFloat32positions nativeMM*ViewerScale+sceneTranslate exactlyonce undercommonF32camera. AllsixFacepixels/shareddepth/2capacity/reversedorder, authenticFinterior-sourcechange/currentrebuiltFace versus mismatchrefusal keepsA..Ebits/wholemodels. Currentphysical2/6/source rows/query/color/count/camera/resize/sourceupdate/refusal/Clear/Dispose. Legacyquery/pick/fit/unqualifiedrefs/oldlayers refuse; strictbudget/namespace/sourceFace mismatch/getters0/camera/privateF32/lateallocation retainsoldframe. OnepresentationbeforeCPUcommit, actualpriorMixed/Shell/assembly/uniform/primitive/cloth mode switching+failures,HTTPsuccessAbortErrorvsfailedURLwinner,structuredresize restoration andcrosscandidate+recoveryfailure/unavailableCPUidentity/GPUrefusal distinctactualcontextloss. Source0owndist versusALLtransitivepublishConfigcompiled0ownsrc actualstartup/loss→restore→CPUsourcecopies/stickyGPUrefusal/Disposeconsole0;normalonecontextGL0sevenresources0actualconsole0. Preservefirstfailure/hostrepair/sourceprooflimits; noGPUoldcampaign or policydenialworkaround.
+
+Nativecompletion/actualownflow, exactmerge/codeavailability, laterintegratedchecks andpublication separate. Open1080throughnativehandoff; soleIntegrationadoptsONLYexactb034→newauthorfeaturedeltaafterprior1075codeandacceptedproviderhistory. No selfmerge/productpush/PR/npm/deploy/fullCADeditor/globalclosure/topology/precision/deviceperformance or newGPUrenderer.
+
