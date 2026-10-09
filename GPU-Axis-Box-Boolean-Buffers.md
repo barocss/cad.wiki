@@ -1,6 +1,6 @@
 # Complete integer axis-box Boolean CPU buffers — GPU1111
 
-Status: READY CPU preparation. [Issue1111](https://github.com/barocss/barocss/issues/1111). Renderer/Viewer adoption is separate.
+Current status: native CPU preparation COMPLETE at9831bd0e. The initial READY freeze is retained below. [Issue1111](https://github.com/barocss/barocss/issues/1111). Renderer/Viewer adoption is separate.
 
 ## Concrete next GPU seam and provider receipts
 
@@ -39,3 +39,20 @@ First affectedGPUbuild then ONE new Node22 source/API/file flow using actual rec
 Native COMPLETE means whole CPU buffer preparation only. CADrestrictedSolidproof stays native; derivedF32 is not a geometric/manufacturing certificate. No automatic renderer/Viewer/Loader/editor adoption/publication.1095's denied actualbrowserflow cannot be substituted; no browser/port/tool/CDP/proxy workaround. Exactcleanparent/head/results/firstfailures/repairs/supportlimits inIssue/Wiki, oneimmutablefourpathhandoff tosoleIntegration andactualfutureconsumer when defined. Immediatelynextownedroadmapneed; no Planner assignment/ordergate/newpermanentWork/model/cadence/release change.
 
 [3D capability map](3D-Capability-Issue-Map) · [native Shell buffer manual](GPU-Manual-Native-Shell-Buffers) · [qualified Face contract](GPU-Source-Qualified-Face-Scene) · [GPU roadmap](GPU-Product-Roadmap).
+
+
+## Native whole Boolean CPU preparation complete
+
+Clean immutable parent `9ab76c4fd846ef75760b2615936f9ca4b4cf1f38` → initial `c38c987896333c76f802dbcb7fb2c23f42077cf4` → final `9831bd0eca5a750cc2607c57b0cddd531bad4bb4`. Branch codex/gpu-axis-box-boolean-buffers, isolated /Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss. Exactly four paths: new axis-box-boolean-buffers.ts, GPU index.ts, README and new axis-box-boolean-buffers-flow.mjs. Author/committer easylogic <cyberuls@gmail.com>, gh easylogic. No CAD/kernel/Viewer/Loader/editor/shared/root/lock/manifest changes.
+
+FIRST affected GPU build0 (697.9KiB) and FIRST ONE focused source/emitted-public API/cold-file flow0:8 accepted preparations and16 actual refusals across2 providers. Before handoff, incoming CAD1108 broadened the same producer schema/API to separated/contact inputs. Final9831bd0e therefore explicitly retains this frozen first GPU profile's positive-overlap requirement on ALL3 axes. Same owned flow reran after that concrete scope guard at clean final head: affected build0 (698.2KiB), same8 accepted/16 refusals passed. Earlier proof and hashes remain preserved. No first build/flow failure. This is not a timer-driven replay or new contact adoption.
+
+Public prepareAxisBoxBooleanBuffers and AxisBoxBooleanBufferError plus4 public types are available in actual source and compiled JS/declarations. Root runtime exports54; old52 names retained. Whole copied native result is validated once, then actual native2×2 tessellation stages every panel. Generated versus original source/model/Face/Surface qualification, body/shell ownership, outward normals including cavity, native vertex order[0,3,1,2], actual indices and exact lineage retained. No Boolean or tessellation kernel was replaced; new direct source compilation0, inherited validator work stays in native report.
+
+Actual recorded1101 union/cavity/sever/empty files were consumed, not producer demos rerun. Cavity60 panels/2 shells/volume208mm3, sever2 bodies and valid empty zero arrays/null bounds/solid:false passed. All originals, unused degree5 Curve, generated source text, source/native/caller bits and cold files survived. Typed-buffer and caller mutation isolation passed. Maximum executed geometry6480bytes; declared72-panel/288-vertex/144-triangle/7776-byte cap is arithmetic, not executed72 capacity or device/memory/performance certification. Getter0, real child causes and prior accepted files retained on generated-source/body-binding/foreign-family/options/getter/F32 loss/translated-collapse refusals. Explicit wrong basis has no invented cause.
+
+Final actual hashes: ordinary GPU source79f6825755976756f964c0bf98fe86a2f4e106c0a05b4d4772f1ca1a9b093302; compiled root641649938ec9a97ebd17d355adc62deb56d22697fe71ae61ad5864a57ec06ed1; root declarations1a053e26308500aada122107823add113842a9ab0e4ba28ada51c65bf1012944. Evidence `/Users/user/.barocss-ai/v3/evidence-axis-box-buffers-gpu/{contract.md,checkpoint.json,checkpoint.scope.json,build-first.log,flow-first.log,build-scope.log,flow-scope.log,flow-first/actual-result.json,flow-scope/actual-result.json}` plus copied original/generated/cold native/prepared files. Helper only wrote the new flow and checked syntax; root owns executed evidence. A pre-run fixture correction allowed cause:null for a direct basis check; no runtime failure or fake cause.
+
+Native COMPLETE is whole CPU panel-buffer preparation only. actualGL:false/successfulRenderer:false; no renderer, Viewer/Loader/editor target, pixels, recovery, manufacturing or global floating certificate. Native restricted integer-cell Solid certification remains native and unchanged; individual Face bundles remain open/not-Solid. No legacy profile widening or synthetic aggregate Surface. CAD1108 separated/contact domain remains an explicit follow-up with its own actual provider/input acceptance. No extra CAD build, old producer replay, broad reader/packed/gallery/performance/Review campaign, publication or browser workaround.1095 still needs its actual authorized browser flow after policy restoration.
+
+One immutable final four-path delta to sole Integration; actual consumers are tracked separately. Next owned work freezes the actual new1108 input domain and a future complete-result renderer. Native, merged, current integrated, consumer and publication stages remain separate; no Planner order gate.
