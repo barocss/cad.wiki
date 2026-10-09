@@ -1,0 +1,25 @@
+# GPU material compile-time locals — #975
+
+Status: frozen implementation contract, not implemented or accepted yet. Parent #660/#744/#779. GPU selects this independent CPU grammar capability; #974 is a separate shorthand delta. Existing browser #908/#874 now have real native PASS receipts; Integration and consumer stages remain separate.
+
+## Ownership and exact parent
+
+GPU claims #975 on **5e79457b37817d2a855940ab9b15b1c351e5be4d**, clean `codex/gpu-material-locals`, `/Users/user/.barocss-ai/v3/wt/gpu-material-locals`. Existing compiler source SHA2560c8a8a9ad63552dc71cdfbb78a63a0852073ae214fff655bf40927ec89a0b783. Own exactly packages/barocss-gpu/src/mesh-material.ts, GPU README and new examples/gpu-scene/material-locals-flow.mjs. Separate additive Wiki page is this specification. No index/renderer/root/lock/policy/other-module edits. Preserve prior974/908/874 branches and source.
+
+## Syntax and public compatibility
+
+Keep public compileMeshMaterial/validateMeshMaterialIR/lowerMeshMaterial signatures/results and format/version0/profile mesh-opaque-fragment-v0. MeshMaterialBinding TYPE is public; actual validateMeshMaterialBinding FUNCTION remains internal compiled code, not a public export. Public source/IR/lowering proof and internal binding witness are distinct.
+
+Grammar: zero through16 declarations **after all @uniform declarations and before @fragment**. Exact forms `@let fade: float(clamp(amount,0,1));` and `@let tint: color(mix(#112233,#AABBCC,fade));`. References are bare identifiers in later local definitions or the fragment color expression. Definition type must equal its expression type. Each local name ASCII identifier1..32, starts letter/underscore; case-sensitive. Refuse names that collide with any uniform, earlier local, or reserved sin/cos/mix/clamp/float/color. Existing uniform-name grammar/behavior remains unchanged. No self/forward/unknown/cyclic reference; definition becomes available only after its terminator. Invalid declaration/name/order is SYNTAX; name collision/unknown reference/type mismatch is TYPE, with original relevant token's half-open UTF16 range. Existing INPUT/IR/UNIFORM/BUDGET/RANGE behavior remains.
+
+Locals are immutable compile-time expressions. Inline original typed float/color expressions into the existing final IR; **no local node, locals field, uniform slot, runtime evaluation, public schema or shader branch**. Original complete source retained; whole source reconstruction validates reopened IR. Equivalent explicit old inline source yields identical final typed expression and uniform layout/trusted lowering. Source identity differs intentionally. Materials and local values are dimensionless; native CAD/frame/units/IDs untouched. Binding a local-only name as a caller uniform refuses UNIFORM. Accepted compiler IR/bindings remain frozen/copied under existing own-data rules.
+
+## Honest bounded work
+
+Keep source64KiBUTF8/tokens4096/uniforms16/expression-depth16/nodes256/interval±1e6/sin-cos±1000/own-data8192values-depth24. Add local count16/name32 only. Every definition node and every actual reference expansion node counts against the **same256 compile-work budget**, including unused definitions and repeated references. Store bounded subtree size/depth/range during parsing; a reference charges the complete inlined subtree before acceptance. Aggregate children establish final expanded depth; no graph sharing evades snapshot/JSON/lowering limits. This is deliberately stricter than counting only final output for local sources. Explicit old sources preserve their existing admission budget. Oversized reference fails BUDGET at that reference token; depth/cumulative definition failures retain existing relevant expression token. No partial accepted IR. No arbitrary source-evaluation loops or callbacks.
+
+## One actual source/API/file acceptance
+
+Node22 affected GPU build followed by `node examples/gpu-scene/material-locals-flow.mjs --output /Users/user/.barocss-ai/v3/evidence-975-gpu/run-1`. Manifest-resolved compiled public entry/hash, separate compiled internal binding path/hash. Fixtures typed float fade plus color tint, source-ordered local chain/repeated color references, and literal typed color. Compare final IR/uniforms/trusted lowering to old explicit inline equivalents; serialize each complete IR and cold-reopen/validate source. Check caller amount/default/copy ownership; no local uniforms generated. Refuse unknown/forward/self/cycle/type/name/uniform/function collision, count17, depth17 and repeated-reference expansion >256, local external uniform, forged source/expression/extra locals and getter records without invoking getters. Preserve original accepted result/input/source locations. Record first failure/repair and exact results, no mock GL/server/browser/broad tests.
+
+This supplies CPU authoring only, not a new rendered material/adoption or CSS/GLSL/UV/texture/PBR/deformation certificate. Native clean delta and exact receipt go once to sole Integration for independent serial adoption/build/short compiler flow. Continue next ready owned Issue; no Planner FIFO or waiting gate, publication/new Work/model/schedule change.
