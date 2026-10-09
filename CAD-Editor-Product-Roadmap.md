@@ -1,6 +1,10 @@
 # CAD Editor Product Roadmap
 
-Draft for owner review and Wiki publication — 2026-10-09.
+## Latest owner requirement — commercial product UX
+
+Both editors target commercial authoring products. Follow [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract): refined task UI, complete staged feature/interaction inventory, contextual Help for explanations, honest capability status, stable viewport/focus and actual error recovery. packages/ holds reusable modules; apps/cad-editor and apps/render-editor are the full shadcn applications. Maintain references to established editors as design research. Current functional milestones continue; broader validation remains separately deferred.
+
+Status: owner-authorized roadmap published before startup Issues and Work creation; commercial UX requirement added 2026-10-10. Implementation acceptance requires actual receipts.
 
 ## Product and authorization
 

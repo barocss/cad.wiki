@@ -10,6 +10,10 @@ These current decisions supersede tentative example-host/old UI transfer proposa
 
 Owner requested design consideration for two additional Execute lanes. [Planning Issue #1029](https://github.com/barocss/barocss/issues/1029) contains exact source-backed capabilities, boundaries and first acceptance workflows. This page is a PROPOSAL. No new Work, editor implementation or merged product support is claimed.
 
+## Commercial product quality
+
+Both applications target commercial editors. [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract) defines refined task UI, contextual Help, staged feature and interaction inventory, reference research and evidence boundaries. Current prototypes remain limited executed checkpoints.
+
 ## Two authors, one Studio direction
 
 Present CAD and Scene workspaces over shared native asset identity and reusable UI components. Split author responsibilities into Execute CAD Editor and Execute Render Editor. Start from the existing React/shadcn CAD workspace and a separate rendering host; shared navigation/components/tooling are Integration-owned when genuinely needed. No extra Editor Core lane is needed initially.
