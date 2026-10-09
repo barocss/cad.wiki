@@ -132,7 +132,25 @@ Fixtures retain a radius2mm rational quarter-circle,4×2mm ellipse and genuine s
 
 **Actual result:** syntax/generated client passed; first server attempt hit EADDRINUSE in a real race with Integration #989. The author waited for release, rechecked and reused the same52215 target in run-2, preserving the failure and no other lane process disturbed. First actual UI/GL passed with nine captures/three complete retained refusals. Circle0.5/mm/radius2/center0, ellipse endpoint radii1/8 and genuine no-marker line passed; original native color/source/IDs/coefficients/parameters and actual uploads remained intact. Toggle/camera/resize/runtime/browser/GL0 and double disposal all0 passed. The native delta was handed to Integration/Viewer once. This is a bounded local analytical reference consumer, not global regularity/G2, curvature-comb/field analysis, geometric inversion, engineering certification or commercial editor adoption. Sole Integration/native/consumer/publication stages remain separate. Planner already received only the new1009 Issue notice.
 
-## 10. Responsibility and adoption map
+## 10. Source-development conversion and bounded checkpoint migration
+
+**Narrow ownership transfer, not implementation acceptance:** GPU [#1010 transfer receipt6080987143](https://github.com/barocss/barocss/issues/1010#issuecomment-6080987143) inspected clean integrated base `574cd2496b2444533f54378ca04029f04094d74d` and temporarily assigned sole Integration only:
+
+- `packages/barocss-gpu/package.json`: ordinary source-default development main/types/complete exports, with complete explicit compiled publishConfig main/types/exports and public access; root and `./source` names remain.
+- `packages/barocss-gpu/tsconfig.json`: minimal declaration/build-resolution repair **only if an actual affected build requires it**; no preemptive toolchain refactor.
+- `packages/barocss-gpu/README.md`: source-development versus compiled-checkpoint/release entry-point instructions only. Existing API/evidence sections remain GPU-owned.
+
+GPU does not overlap those transferred conversion portions until Integration reports its immutable result. Every other GPU source/backend/example path stays GPU-owned. Existing immutable native/integrated #979/#989/#1009 receipts remain retained; no unrelated shared ownership or publication authority transfers.
+
+**PLANNED #1016:** [explicit compiled-provider checkpoint migration](https://github.com/barocss/barocss/issues/1016) depends on actual #1010 source-default manifests, complete compiled publishConfig maps and matching emitted build receipt. #1010's [latest source audit6081113333](https://github.com/barocss/barocss/issues/1010#issuecomment-6081113333) is read-only; it establishes no conversion/build acceptance and observed no declaration failure. Current #989/#1009 scripts treat default root exports as compiled entries; #989 also uses raw Node imports that cannot resolve internal `.js` specifiers to `.ts` by a manifest change alone. Ordinary source execution, emitted compiled evidence and stale/mixed source-dist artifacts must remain separately labelled.
+
+After the real provider receipt, freeze an exact clean parent for one small helper and the two named examples. Resolve actual publishConfig root/subpath and transitive own compiled entries to freshly emitted JS, record absolute paths/hashes/provider receipt, inspect actual compiled bundle inputs and fail clearly when compiled files are missing. Do not silently substitute source or stale dist. One affected example syntax/generated module build plus one named actual #989 or #1009 flow establishes this compatibility; common source imports/watch/edit invalidation belong to #1010. No custom source condition, developer alias, whole-gallery migration, broad packed campaign or publication is authorized.
+
+**Other proposed derived simulation cards remain planned:** [#1000 granular display](https://github.com/barocss/barocss/issues/1000) requires discovery #827 GO, selected profile and adopted CPU #999; [#1004 soft-body boundary display](https://github.com/barocss/barocss/issues/1004) requires #826 GO, selected profile and adopted CPU #1003. Each also requires exact GPU/Viewer DTO/version/count/units/identity/frame/lifecycle agreement before code. Proposed counts/topology are not delivered GPU APIs. Native CAD authority and existing cloth/water profiles remain distinct; neither a new planning card nor a producer claim silently satisfies these gates.
+
+The current automatic rule is to continue the next genuinely ready owned Issue after native handoff in the same run. If these exact dependencies are unresolved, preserve their evidence and inspect another ready need. Create a missing bounded roadmap card only for an evidenced gap, then notify Planner only of that new Issue. If none is ready, record the concrete dependency reason and remain quiet. The existing ten-minute heartbeat supports continuation; it is not an approval/assignment gate or authority to alter model, cadence, target, permanent Works or release scope. Scoped parallel agents retain disjoint paths and the same affected-build/one-actual-flow gate.
+
+## 11. Responsibility and adoption map
 
 | Owner | Writes and accepts within its lane |
 |---|---|
@@ -143,7 +161,7 @@ Fixtures retain a radius2mm rational quarter-circle,4×2mm ellipse and genuine s
 | Integration | Sole integration checkout and shared root/lock/static/policy writer; serial exact-delta adoption and its own affected build/short flow receipt. |
 | Planner | Receives newly created GPU Issue notices and maintains family coordination; not GPU execution-order approval. |
 
-## 11. Delivery artifacts and next-Issue rule
+## 12. Delivery artifacts and next-Issue rule
 
 1. **Select:** inspect actual local source, canonical spec/capability map and current Issue receipts. Reuse a ready owned Issue. If none covers the next evidenced roadmap gap, search for duplicates and create one bounded owned Issue. Record the scenario, existing-capability result, dependencies and minimum gap. Notify Planner which new Issue was created; do not wait for Planner FIFO approval.
 2. **Freeze:** Issue/Wiki contract names exact parent, owned paths, public API/DTO/schema/profile/versions, frame/units/identity/copies, budgets/errors/compatibility and one actual acceptance flow before code. An unresolved provider stays unresolved; select another genuinely ready task.
