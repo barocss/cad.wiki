@@ -2,7 +2,7 @@
 
 ## Current status and frozen history
 
-**Native analytical reference COMPLETE**, exact delta `fb9f919365787ec0ed0fa4b06eea5d890440686e` → `71d895fa735bd64f4ea004b70de602dce044d6c9`. See [receipt6080833857](https://github.com/barocss/barocss/issues/1009#issuecomment-6080833857). No Integration receipt was present at this check. Viewer/commercial editor adoption and publication remain separate.
+**Native analytical reference COMPLETE**, exact delta `fb9f919365787ec0ed0fa4b06eea5d890440686e` → `71d895fa735bd64f4ea004b70de602dce044d6c9`. See [receipt6080833857](https://github.com/barocss/barocss/issues/1009#issuecomment-6080833857). Local Integration accepted the exact delta at `9a16d872cf56c70fddc6c7f0ee45c334805afd5d` in [Integration receipt6081299511](https://github.com/barocss/barocss/issues/1009#issuecomment-6081299511). First syntax/generated-client build and actual nine-capture/three-refusal UI flow passed, with live console/runtime/GL0 and all owned resources0. Viewer/commercial editor adoption and publication remain separate.
 
 The before-code contract is [claim6080596057](https://github.com/barocss/barocss/issues/1009#issuecomment-6080596057), published in Wiki commit `8807f055a69e05b1f2d25a8e0d338e95d256a512` (published head `0caa44959bc8f340f4c64b7a708f5f1ba3ccba32`). This readable edition retains that contract and its limits; it adds the actual native outcome.
 
@@ -128,7 +128,7 @@ Read-only filename guesses were corrected to actual `local-curvature.ts` / `seco
 
 ## 7. Handoff and support limits
 
-The immutable native delta was handed to sole Integration and actual Viewer consumer once. Separate adopted-head acceptance, Viewer/commercial editor adoption and publication require actual receipts.
+The immutable native delta was handed to sole Integration and actual Viewer consumer once. Sole Integration has recorded its adopted-head acceptance at `9a16d872cf56c70fddc6c7f0ee45c334805afd5d` in [Integration receipt6081299511](https://github.com/barocss/barocss/issues/1009#issuecomment-6081299511). Viewer/commercial editor adoption and publication still require their own receipts.
 
 No new kernel/API, Physics world, native Vertex/picking identity, arbitrary marker DTO, curvature-result importer, curvature comb/field, global regularity/G2, inversion, manufacturing/hardware/performance certification or publication is provided. Original native engines/profiles and limits are reused. Preserve paused629 and old user hosts; no producer/simulation replay or broad unit/reader/archive/packed/parity/gallery/workspace/performance/Review campaign belongs to this flow.
 

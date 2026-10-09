@@ -46,7 +46,7 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 | Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908/#874 integrated; #941 active; #974/#975 CPU integrated |
 | Typed compile-time material locals | [Exact locals contract](GPU-Material-Locals) | #975 CPU integrated; rendered adoption separate |
 | Editable material source reference consumer | [Frozen authoring consumer](GPU-Material-Authoring-Consumer) | #989 locally integrated at `efb5f7d0bbc41aae2a45def401af29e9f8072d6f`; product/commercial editor adoption separate |
-| Native analytical Curve query display | [Frozen Curve diagnostics reference](GPU-Native-Curve-Diagnostics) | #1009 native analytical reference complete; Integration/Viewer adoption separate |
+| Native analytical Curve query display | [Frozen Curve diagnostics reference](GPU-Native-Curve-Diagnostics) | #1009 native and local Integration complete at9a16d872; Viewer adoption/publication separate |
 | Source-development and explicit compiled checkpoints | [GPU roadmap dependency phase](GPU-Product-Roadmap#10-source-development-conversion-and-bounded-checkpoint-migration) | #1010 narrow conversion portions temporarily Integration-owned; #1016 planned behind actual manifest/build receipt |
 | Derived simulation cloth display | [Frozen cloth-layer contract](GPU-Cloth-Layer) | #979 locally integrated at2503bbcb; Viewer/host adoption separate |
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
