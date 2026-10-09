@@ -82,3 +82,11 @@ Actual saved-source flow covered a rational curved split, a disconnected pair an
 ```sh
 node examples/cad-nurbs/exact-boundary-face-adjacency-demo.mjs --source EVIDENCE_DIR
 ```
+
+## Closed exact quad-patch incidence — active #1057
+
+[Frozen contract](https://github.com/barocss/barocss/issues/1057#issuecomment-6083652748) at immutableparent39fe2200. Implementation is active; no new runtime pass is inferred.
+
+The operation composes existing exact pair proofs across2..6 source-qualified FaceBundles. Exactly2N pairs cover all4N local boundaries once. Complete budgets/IDs/Face connectedness precede child work. Each of up to12 actual children receives2 assets/1pair and keeps its entire original open report/free boundaries. Global closure derives only from explicit actual endpoint-class associations and a complete qualified Edge/Face/vertex-link graph. Vertex-link degree counts arc multiplicity and allows two-node parallel-arc cycles. Euler is diagnostic; no forced sphere/volume.
+
+`buildClosedExactPatchShell` and its full owned validator will return originalassets/pairs/options/fullpairResults/globalgraph/report. Options shellId/resultIdPrefix/maximumPairEvaluations/maximumObservationPairs have prefix<=5,12children/36observations. Parent1013 API/limits/owned report schema remain unchanged. Closed and abstract incidence-manifold status stay distinct from geometric embedding/self-intersection/inside-outside/Solid. This is a Boolean foundation; general3D Boolean remains open.
