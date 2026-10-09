@@ -165,4 +165,25 @@ CAD created and started [#1105](https://github.com/barocss/barocss/issues/1105),
 
 The exact four-path native range346c07fa→f83a80fb is now adopted at `9ab76c4fd846ef75760b2615936f9ca4b4cf1f38`; first-parent delta and all native child blobs match. Status: **merged; integration validation pending**. No new integrated build, display, file or recovery run is claimed.
 
-CAD created, froze and started [#1108](https://github.com/barocss/barocss/issues/1108), regularized disjoint and face-contact integer box Boolean support. It changes only contact admission and current documentation/demo expectations. The existing API, schema, diagnostics, native providers, manifold/material proof and Point classifier stay unchanged. Disjoint and face-touch operations become valid; edge/corner-only union remains unsupported CONTACT. Intersection and difference use regularized empty/unchanged material. Frozen actual positive-overlap digests check all eight original results in the new flow. This is in implementation; no1108 native pass is claimed.
+CAD created, froze and started [#1108](https://github.com/barocss/barocss/issues/1108), regularized disjoint and face-contact integer box Boolean support. It changes only contact admission and current documentation/demo expectations. The existing API, schema, diagnostics, native providers, manifold/material proof and Point classifier stay unchanged. Disjoint and face-touch operations become valid; edge/corner-only union remains unsupported CONTACT. Intersection and difference use regularized empty/unchanged material. Frozen actual positive-overlap digests check all eight original results in the new flow. The native pass is now complete; see the current #1108 receipt below.
+
+## Disjoint and face-contact Boolean: native complete — #1108
+
+[Native receipt](https://github.com/barocss/barocss/issues/1108#issuecomment-6087656018) records clean `de09dfc13184428d62aa200dfc9a39648ecb8ab2`, exact four-path range from `f83a80fbec00442e5e36889526a737d73115182e`. FIRST affected build and FIRST new contact flow passed27Boolean cases (19new +8 frozen baselines),15Point queries,19refusals and zero getter executions. Source152/runtimeJS153; no new public names. Existing Boolean and Point APIs, result schema, diagnostics and all providers remain unchanged.
+
+| New union case | Volume mm3 | Area mm2 | Panels | Bodies |
+|---|---:|---:|---:|---:|
+| Disjoint |72|120|12|2|
+| Full face contact |128|160|10|1|
+| Partial face contact |96|152|30|1|
+| Far unit boxes |2|12|12|2|
+
+All three operations support disjoint and face contacts. Edge/corner-only union remains CONTACT; intersection is regularized empty and difference retains A material. Negative separation on another axis is disjoint even if plane coordinates coincide. Exact source/native boundary/manifold/material/volume checks still run. Far EMPTY gap volume19998^3 is a safe integer and never becomes occupied material or a native panel. All eight original positive-overlap request/result digests match exactly, including source strings, signed zero, coefficients, IDs, order and counters. Old demo maintenance was static; the old producer was not replayed. New source/JSON/cold/owned/actual compiled consumers passed.
+
+Native completion and integrated display/file/recovery remain distinct. This is integer-cell coefficient-model Solid support; arbitrary curved/floating/rotated/cylindrical geometry, pinched touching compounds, manufacturing tolerance and global evaluator error remain open. Historical #1101 positive-only receipt is preserved and not rewritten as broader evidence.
+
+CAD created and selected [#1112](https://github.com/barocss/barocss/issues/1112), exact mass/centroid/inertia moments for this owned cell Solid under ENG-02. Existing units are densitykg/m3, masskg, centroidmm and inertiakg*m2. Occupied-cell analytical moments must retain per-Body/total/cavity/empty results and exact model/conversion authority. The existing normal-prism construction estimate cannot accept this family. Source/math/API/limits are in contract preparation; no1112 code or native pass is claimed.
+
+## Current code availability — #1108
+
+#1108 native `de09dfc13184428d62aa200dfc9a39648ecb8ab2` is adopted at `beb947f95dda87586b74613c6346d5602c5bb6a1`. The first-parent merge delta has four owned paths; all resulting file blobs match the native child. Status: **merged; integration validation pending**. Native first build/contact flow and unchanged positive baselines remain preserved. No new integrated build, screen, Save/Open or recovery pass is claimed. The widened integer-box Boolean and unchanged exact XYZ Point API are available for dependent implementation.

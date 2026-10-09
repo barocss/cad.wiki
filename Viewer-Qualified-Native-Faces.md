@@ -42,3 +42,20 @@ Exact required provider merge SHA/current public exports and retained native bui
 ## Current code-ready checkpoint
 
 GPU1072 native code is actually present at exactmerge `711aa374354d0fd98521a19490f67efb9949e5a9`, [receipt6085656614](https://github.com/barocss/barocss/issues/1072#issuecomment-6085656614), verified as ancestor of localdevelopbbfd8b6d. Integrated consumerbuild/UI/file/recovery remains pending, not passed; retainednativeauthorproof and current publicexports permit finalViewercontractwork under674/6085589830. Earlier unadopted/planning entry statements are historical. Viewer chooses1090first, then finalizes this existing card with exact originalauthority/mode/camera/lifecycle/ownactualgate beforecode. No implementation or integratedvalidation is implied by code-ready.
+
+
+## Next Viewer contract preparation ACTIVE
+
+Receipt: https://github.com/barocss/barocss/issues/1080#issuecomment-6087681326
+
+## Viewer next selected contract — after1075 native completion
+
+Viewer1075native69055c23 from019478alignment is actually verified; receipt6087649741, separate serialmerge pending. Existing1080 is the next real prepared originalFace consumer, no duplicate Issue/new GPU renderer. GPU1072 nativefc0ed9b is codeavailable through actual merge711aa374/6085656614 and nativeproof6085106477; pendingintegrated UI/file/recovery is not a code-start permission gate under674/6085589830.
+
+Read-only public source audit confirms QualifiedFaceSceneV0/version0/profile source-qualified-forward-face-v0/sourceVersion0/basis plus2..6assets{sourceId,source,face,color},countU/V,camera,mmToSceneUnit,translate,background. prepareQualifiedFaceScene fully recompiles each whole Source0/Model0 and Object.is-matches FaceBundle.geometry, validates nativeforward Face then derives its original Surface. Five objects per original file means Model0, not schema5. Unique sourceId qualifies repeated local Face/loop/Surface/Curve IDs without source rewriting/globalunion. Already adopted compile/forwardFace/tessellation suffice; no new1057closed-shell constructor gate unless used.
+
+Publicrenderer getScene/updateScene/resize/readPixels/dispose; NOpublicrender/bounds getter. Reuse1075's structured results/private recovery dispatch and truthful unavailable status with Face.getScene/updateScene, not a fake method/privateGPU target. Final contract must choose copiedFace authority/mode/inventory/native-query qualification under sourceId (or explicit legacy-query refusal when refs are ambiguous), explicitcamera/fit-or-refusal, nativeMMscale versus scene-translation, currentprimitive/Mixed/Shell/assembly/uniform/cloth/Clear transitions, CPUretention/loss/Dispose and exact ownpaths. Existing fourprimitive limits remain, no broad increase. Per-assetvisibility/motion/material/highlight/pick are unsupported unless a real adopted provider contract is frozen.
+
+Bounded actual gate: authenticsixwhole original savedfiles, completeFace/topology/UV/signedbits/sourceIds/copies, onegenuine interior-source edit with currentcompleteFace reconstruction versus mismatchrefusal, commondepth near/far/reversed order and actualF32positions,2/6 capacity/current source-row labels, strict reflection/getters0/camera/resize/latecandidate/failedrecovery/oldmode/Clear/URL/lifecycle, source-vs-fullytransitivecompiledtargetproof, normalonecontextGL0sevenresources0actualconsole0. OriginalFaceassociation is not globalclosedShell/Solid/history/certifiednativepicking. NativeGPU1072 evidence remains separate, not replayed or relabelled as Viewer flow.
+
+Preserve1075immutable branch69055c23/evidence before new independent1080branch aligns only alreadymergedrequired GPU code. Later1102/1103/1107 conversion changes are native/mergedCPU guard snapshots, not automaticGLproof or new waitinggate; record exactconsumedprovider version and actual safe/refusedown profile only where tested. No sharedIntegration/root/lock/render/Canvas2D WIP editing, provider/editor ownership transfer, productpush/PR/npm/deploy or publish. Final exactAPI/state/limits/atomic/unavailable/refusal acceptance go to thisIssue/Wiki BEFOREcode. Current1080 is CONTRACT PREPARATION ACTIVE, nofinalAPI/code yet.
