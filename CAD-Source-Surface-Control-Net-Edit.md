@@ -51,3 +51,7 @@ One affected CAD build and one actual source/API/file/compiled-public flow at a 
 - Consume actual compiled JS and emitted public declarations through the existing publishConfig map; retain first build/flow failures and repair only the same flow.
 
 Native implementation, Integration adoption and actual editor use are separate receipts. No additional reader/unit/packed/gallery campaign, external kernel, publication or commercial parity is inferred. A later Curve variant may reuse the same source-authority contract under its own actual need.
+
+## CAD implementation freeze — 2026-10-10
+
+[Author contract](https://github.com/barocss/barocss/issues/1071#issuecomment-6084903389) is frozen at clean82bde19d after1069native completion. Implementation is active; no native1071 pass or editable1045 adoption is claimed. Proposed API names and request4/result7/patch7 are accepted. Patches return ascending original UTF16 offsets and apply descending; at most64changed scalar literals. Direct original/candidate compile1each/native619edit1 exclude the child's internal work. No-op retains exact source; positivezero→negativezero changes. SourceUTF8andUTF16 caps262144 and wholeowned1M/depth64 limits apply. Defensive BINDING checks do not fabricate Source0 expression/missing-field cases already refused by actual compiler or VERSION input. Existing editor1045 truthful read-only state and other claims continue.
