@@ -2,7 +2,7 @@
 
 ## Current own Shell consumer — 2026-10-09
 
-[Native Shell CPU buffer usage](GPU-Manual-Native-Shell-Buffers) is prototype-integrated under #904 at `60734bb81999163918078e9461e6345a15344fef`, with actual affected build and saved-file compiled API evidence. This is CPU preparation only; own filled Shell draw is planned [#908](https://github.com/barocss/barocss/issues/908). Actual browser-policy denial #874 is preserved. [Current family specification](3D-Library-Specification) and exact Issue receipts supersede older stage/ownership wording below; prior feature evidence remains retained. GPU owns its implementation, Integration owns serial product adoption, and modules choose their own Issues.
+[Native Shell CPU buffer usage](GPU-Manual-Native-Shell-Buffers) is prototype-integrated under #904 at `60734bb81999163918078e9461e6345a15344fef`, with actual affected build and saved-file compiled API evidence. This is CPU preparation only. Own filled Shell renderer [#908](https://github.com/barocss/barocss/issues/908) has provisional source/build evidence at `1c3a8a2cc99fb4beb6876b9e6a40092695385782`; actual GL verification is unrun under #874's preserved browser-policy denial. [The GPU roadmap](GPU-Product-Roadmap) links the actual next stages, including planned qualified multi-leaf scene #941 after #908 acceptance. [Current family specification](3D-Library-Specification) and exact Issue receipts supersede older stage/ownership wording below; prior feature evidence remains retained. GPU owns its implementation, Integration owns serial product adoption, and modules choose their own Issues.
 
 ## Latest visible own GPU torus597
 
@@ -38,7 +38,8 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 |---|---|---|
 | Scene language and styles | [Scene language and styles](GPU-Manual-Scene-Language) | Integrated |
 | Compiler and diagnostics | [Compiler and diagnostics](GPU-Manual-Compiler-and-Diagnostics) | Integrated |
-| Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; renderer #908 planned |
+| Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; #908 source/build only, actual GL unrun |
+| Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908 verification blocked; #941 planned behind it |
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
 | Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |
