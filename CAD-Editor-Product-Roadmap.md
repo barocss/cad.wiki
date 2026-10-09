@@ -291,3 +291,10 @@ The reviewed Wiki is the product roadmap and must be published before executable
 Execute CAD Editor chooses ready scoped work, freezes any still-proposed editor API in its Issue, implements the new package/app and records module/native/display/file evidence. CAD engine work stays with Execute CAD. Viewer/GPU/Physics contracts stay with their owners. A missing upstream capability is recorded precisely and is not silently implemented inside the editor.
 
 The primary may use at most two disjoint helpers with the same `gpt-6.1-sol/high` settings. Primary owns shared in-scope files, combined verification and handoff. Integration alone owns common root/lock/workspace and serial product integration. Preserve other authors' edits, native branches, old editor artifacts, paused #629 and deferred quality evidence. No npm publication or release follows from editor implementation.
+
+
+## Active startup tracking
+
+The owner-authorized Work 01a12128-1ee0-7222-9acb-7f3433255b6c is active on local with saved gpt-6.1-sol/high. This roadmap was published at aa762e6cfc1a396b6a54b464bbad3bef6e72cdc0 before the following Issues and before Work creation.
+
+[#1043](https://github.com/barocss/barocss/issues/1043), [#1044](https://github.com/barocss/barocss/issues/1044), [#1045](https://github.com/barocss/barocss/issues/1045), [#1046](https://github.com/barocss/barocss/issues/1046) are the initial bounded candidates; the first is the startup module/application milestone. [Shared registration #1051](https://github.com/barocss/barocss/issues/1051) belongs to sole Integration. Each author chooses next ready work and maintains this page from actual receipts. Runtime/API/UI completion is not inferred from task creation.
