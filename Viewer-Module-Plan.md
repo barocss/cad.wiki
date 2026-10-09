@@ -20,7 +20,7 @@ The product goal is a usable `@barocss/viewer` consumer with ordinary source dev
 
 **#1020 now has separate native implementation and actual Escape acceptance at0cf59efa, queued for Integration after its immutable #987 parent. #1001/#1005 have Viewer-prepared dependency and identity gates; their public providers remain unavailable.**
 
-**#977 is CLOSED after separate local Integration acceptance at7e4e7c7d.** The active #987 host workflow now has native implementation and actual16-corner/HTTP/WebGL2 acceptance at author `5c3f8b4e215f65e94948069a83a091c58338394d`, with separate Integration pending. #980 now has completed native implementation and actual author evidence at049a1c39 under [receipt6082347466](https://github.com/barocss/barocss/issues/980#issuecomment-6082347466); its separate Integration remains pending. #997/#998 are pre-created planned assembly/Shell consumers, not implemented APIs. Keep native and local Integration stages separate. Shared render manifest/kiosk changes and other module checkouts remain under their owners.
+**#977 is CLOSED after separate local Integration acceptance at7e4e7c7d.** The active #987 host workflow now has native implementation and actual16-corner/HTTP/WebGL2 acceptance at author `5c3f8b4e215f65e94948069a83a091c58338394d`, with separate Integration pending. #980 now has completed native implementation and actual author evidence at049a1c39 under [receipt6082347466](https://github.com/barocss/barocss/issues/980#issuecomment-6082347466); its separate Integration remains pending. #997 is native complete at9d3eda09 and awaits separate Integration. #998 now has a frozen first no-pick Shell consumer contract; implementation is next. Keep native and local Integration stages separate. Shared render manifest/kiosk changes and other module checkouts remain under their owners.
 
 ## Delivery 1: eligible Surface/Curve selection filters — #977
 
@@ -184,3 +184,7 @@ DisplayallacceptedSurfaces together, independentqualifiedobjectselection. Origin
 OneaffectedViewerbuild andone compilednativefile→realown GPUbrowserflow: twooriginalweighted/nonunitSurfaces visible together, fit/orbit/panzoom, eachobjectpick, metadata/native/source/UVretained, invalidretention, dispose/recreate. Actualframebuffer/state/sourceevidence plususableURL/screenshot; isolateduserhost. Broadvalidation/hardwareperformance/formats/paritynotclaimed.
 
 LaterMotion/annotations/displaymeasurements/sectionplanes/explodedviews/extraformats/largescene/accessibility are plannedchildren. Canvas2D linking requires explicitlogical pixels/Ydown versus3D unit/frame contract. [Familybacklog](3D-Library-Backlog) · [Specification](3D-Library-Specification).
+
+## #998 before-code checkpoint
+
+[Exact Shell contract](Viewer-Native-Shell-Scene) is frozen by the Viewer author in [receipt6083713740](https://github.com/barocss/barocss/issues/998#issuecomment-6083713740). Whole validated graph, explicit0..4 qualified leaves, public existing Loader derivation, copied native scene/bounds, atomic same-canvas replacement, camera controls/fit and explicit no-pick first mode. Providers available; no new backend or Planner gate. Native997 remains unchanged/pending Integration. Separate helper/core/example ownership begins after this checkpoint. Future qualified approximate picking is a separate roadmap scope.
