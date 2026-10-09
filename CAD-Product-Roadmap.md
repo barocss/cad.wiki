@@ -323,3 +323,7 @@ All three operations support disjoint and face contacts. Edge/corner-only union 
 Native completion and integrated display/file/recovery remain distinct. This is integer-cell coefficient-model Solid support; arbitrary curved/floating/rotated/cylindrical geometry, pinched touching compounds, manufacturing tolerance and global evaluator error remain open. Historical #1101 positive-only receipt is preserved and not rewritten as broader evidence.
 
 CAD created and selected [#1112](https://github.com/barocss/barocss/issues/1112), exact mass/centroid/inertia moments for this owned cell Solid under ENG-02. Existing units are densitykg/m3, masskg, centroidmm and inertiakg*m2. Occupied-cell analytical moments must retain per-Body/total/cavity/empty results and exact model/conversion authority. The existing normal-prism construction estimate cannot accept this family. Source/math/API/limits are in contract preparation; no1112 code or native pass is claimed.
+
+## Current code availability — #1108
+
+#1108 native `de09dfc13184428d62aa200dfc9a39648ecb8ab2` is adopted at `beb947f95dda87586b74613c6346d5602c5bb6a1`. The first-parent merge delta has four owned paths; all resulting file blobs match the native child. Status: **merged; integration validation pending**. Native first build/contact flow and unchanged positive baselines remain preserved. No new integrated build, screen, Save/Open or recovery pass is claimed. The widened integer-box Boolean and unchanged exact XYZ Point API are available for dependent implementation.
