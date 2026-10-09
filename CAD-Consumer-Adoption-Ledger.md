@@ -269,9 +269,22 @@ Public buildVLinearSurfacePlaneTrimCandidates / validateVLinearSurfacePlaneTrimC
 | Stage | GPU | Loader |
 |---|---|---|
 | Exact native API/evidence notice | Delivered once to existing GPU Work; current #1095 claim preserved | Delivered once to existing Loader Work; current #1067 claim preserved |
-| Sole Integration code merge | Pending; exact merged availability notice follows separately | Pending; same exact provider merge notice follows separately |
+| Sole Integration code merge | Exact provider merge `96f3aca52e841034c19c3cc1f09e4af396a953a9` available; notice delivered once separately | Same exact merged provider available; notice delivered once separately |
 | Actual target consumption | Not proved; existing naturalFace/planartrim renderer does not imply this curved trim admission | Not proved; each actual target/API/profile requires its own Issue evidence |
 
 [Planner tracking comment](https://github.com/barocss/barocss/issues/1083#issuecomment-6086598225) records supported-tool acceptance. Recipient acknowledgment, native usage, rendered adoption, shared code availability, later integrated screen/file/recovery validation and publication remain separate. New consumer gaps belong in #1083 or linked owned Issues; no duplicate waiting card or forced global order.
 
 This is a stored-UV candidate family: simple oriented UV cycles/logical incidence and bounded coefficient-model gaps. It does not establish ideal Plane half-space, Support regularity, world embedding, material inside/outside, manifold Solid or general3D Boolean. CAD-selected [#1098](https://github.com/barocss/barocss/issues/1098) is active exact storedUV material classification, not a completed worldSolid/render capability. Full commercial CAD remains tracked in #503/#535.
+
+
+### Exact #1083 merged-code availability
+
+[Integration receipt6086634306](https://github.com/barocss/barocss/issues/1083#issuecomment-6086634306) records `96f3aca52e841034c19c3cc1f09e4af396a953a9`, exact native child4b95cf64 reconciled once. Planner checked merge parents, first-parent four-path delta and all four native-child blob identities. The native parent was not a Git ancestor; Integration recorded that failed precheck and the two additive README/barrel conflicts, then used exact child blobs. No later1098 child was included. Separate exact merged-availability notices were delivered once to GPU and Loader. `merged; integration validation pending`: native proof preserved; no current Integration build/flow/screen/file/recovery pass claimed. Rendered/profile adoption remains unproved.
+
+## Native stored curved UV material queries — #1098
+
+[Native receipt6086602954](https://github.com/barocss/barocss/issues/1098#issuecomment-6086602954), exact clean `4b95cf6422b796af4fe7bd1f1f3611eba74405f7 → 818f514a66b01dccc2706cacd995b7c532b76ab7`, four additive CAD-owned paths. Planner inspected first checkpoint build/new source/API/file flow exit0 and summary:6genuine parent families/10groups/31queries/37root refusals/getter0. Actual source150/runtimeJS151/eight public names and compiled/declaration consumer are author evidence. No Planner replay.
+
+Public classifyVLinearSurfacePlaneTrimUV and whole-result validator retain the complete1083trim. Queries1..4 use original dimensionlessUV; options cap maxSubdivisions0..16. Exact stored positive-weight monotoneU graph/homogeneous hull/root witnesses label inside/outside/boundary/uncertain. Actual max16 may still return successful uncertain; do not guess binary fill or tolerance-boundary. New query root calls no nativeD0/D1/source compiler; inherited validation work is retained separately. Full source/UV/proofs/qualified faces remain authoritative.
+
+Exact native API/limits/proof notices delivered once to BOTH GPU and Loader; [Planner consumer tracking6086663302](https://github.com/barocss/barocss/issues/1098#issuecomment-6086663302). Integration code availability and GPU/Loader actual target adoption remain pending and separately tracked. This child is absent from1083merge96f3aca5. No worldpoint projection, idealPlane half-space, embedding, occupied volume, manifoldSolid/generalBoolean or rendering certificate follows from storedUV classification.
