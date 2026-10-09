@@ -105,7 +105,7 @@ These are separate **discovery Issues**. Each must identify an actual CAD/Viewer
 
 | Research ID | Question and first observable fixture | Prerequisite | Status |
 | --- | --- | --- | --- |
-| SOFT-00 | Cloth: can a bounded sheet drape over one static proxy with stable topology, constraints and a real 3D display? | FLUID render path; collision boundary | Open [#825](https://github.com/barocss/barocss/issues/825); discovery |
+| SOFT-00 | Cloth: can a bounded sheet drape over one static proxy with stable topology, constraints and a real 3D display? | FLUID render path; collision boundary | Open [#825 discovery checkpoint](https://github.com/barocss/barocss/issues/825#issuecomment-6072182070); no named cloth consumer or dynamic triangle display contract yet, so no solver admitted |
 | SOFT-01 | Volumetric soft body: what tetrahedral/material model and compression fixture would a consumer need? | SOFT-00 learnings; rigid contacts | Open [#826](https://github.com/barocss/barocss/issues/826); discovery |
 | GRANULAR-00 | Sand or grains: what pile, friction and contact workload gives a useful visual result within browser limits? | FLUID particle data/render path | Open [#827](https://github.com/barocss/barocss/issues/827); discovery |
 | FRACTURE-00 | Breakable solids: how are authored geometry, fragments, IDs and energy limits represented without editing CAD source? | Rigid proxy and replay rules | Open [#828](https://github.com/barocss/barocss/issues/828); discovery |
@@ -116,9 +116,11 @@ These are separate **discovery Issues**. Each must identify an actual CAD/Viewer
 | CFD-00 | Engineering fluid analysis: what quantitative flow/pressure use case and independent reference data justify a validated CFD product? | Separate scientific validation owner | Open [#833](https://github.com/barocss/barocss/issues/833); discovery |
 | FEM-00 | Finite-element solids: what stress/deformation case, material data and independent reference justify engineering claims? | Separate scientific validation owner | Open [#834](https://github.com/barocss/barocss/issues/834); discovery |
 | GEOM-00 | Exact CAD collision: which native surface pair and geometric tolerance would need more than a labelled proxy? | CAD geometry authority; RIGID-03 | Open [#835](https://github.com/barocss/barocss/issues/835); discovery |
-| COMPUTE-00 | GPU or parallel solver: does a frozen workload exceed CPU limits enough to justify a new backend, and can outputs match the reference within a declared tolerance? | FLUID-06 or measured RIGID workload | Open [#836](https://github.com/barocss/barocss/issues/836); discovery |
+| COMPUTE-00 | GPU or parallel solver: does a frozen workload exceed CPU limits enough to justify a new backend, and can outputs match the reference within a declared tolerance? | FLUID-06 or measured RIGID workload | [#836 discovery decision](https://github.com/barocss/barocss/issues/836#issuecomment-6072183815); closed, no-go for measured 256-particle CPU workload; new larger consumer needs a fresh gate |
 
 Other physical domains such as thermal, acoustic, optical and electromagnetic simulation remain unscoped. A consumer request must first define the product need, authoritative data and validation method; then add a discovery row and Issue here. This roadmap does not claim that one engine can provide all scientific simulation. None of the discovery rows is included in the current release candidate or initial water demo.
+
+The first post-water discovery pass found no current cloth consumer or indexed dynamic cloth display path. #825 stays open until a real application supplies a bounded sheet, obstacle and visual outcome. Model options and draft fixture are recorded in its Issue; no cloth solver or material accuracy follows from that note. The actual #818 Viewer consumer gives a measured answer to #836 for the current 256-particle basin: CPU solver p95 1.4–1.5 ms and playback ratio 0.9808–0.9814 passed the frozen gate, so a GPU or worker solver is not justified for that profile. Earlier 1,024/4,096 prototype timings are exploratory and do not define a supported larger consumer. A future larger scene needs its own reference, tolerance and end-to-end browser measurement.
 
 ## Deferred Canvas2D consumer
 
