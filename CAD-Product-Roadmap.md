@@ -42,7 +42,7 @@ CAD 담당은 이 페이지와 CAD 범위의 문서를 직접 갱신한다. 다�
 | [#958](https://github.com/barocss/barocss/issues/958) | 원래 basis를 유지하는 affine Curve/Surface 복사 | 로컬 통합. topology와 face orientation을 변환하거나 인증하지 않음 |
 | [#964](https://github.com/barocss/barocss/issues/964#issuecomment-6077823462) | 원본 포함 1..5개 구성원의 atomic 직선 geometry pattern | 로컬 통합 `0cb33f5adb4332dc9e16794acbc24eab5e4048e8`. 6 정상 상태·21 거부 |
 | [#967](https://github.com/barocss/barocss/issues/967#issuecomment-6079009674) | authored 축과 angle step의 atomic 원형 geometry pattern | 로컬 통합 `61efe7d74d0890cc6b3eed189a79a3014bca9f18`. 7 정상 상태·25 거부. 원본 포함 1..5개 |
-| [#971](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) | 분석적 Curve D2와 Surface duu/duv/dvv | native 완료 `1d23a72e279d06aa3ba789ed301e80f19cc1251d`. 23 가족·86 query·41 거부. 로컬 통합은 별도 확인 |
+| [#971](https://github.com/barocss/barocss/issues/971) | 분석적 Curve D2와 Surface duu/duv/dvv | 로컬 통합 `f44e5bb8967207acf8c029b54acaeccf6bee519e`. 실제 빌드와 source/file/compiled 소비에서 23 가족·86 query·41 거부 통과. D1 bit와 원본 파일 보존. 곡률·regularity·G2 인증은 별도 |
 
 현재 직접 native Model은 Curve/Surface를 담는다. 완전한 상용 Part/Body/Feature/Assembly/Drawing 문서와 같지 않다. 작업별 허용 degree, pole 수, 좌표, 예산은 해당 함수 계약을 따른다. native 코어의 큰 한계를 좁은 작업이나 렌더러에 자동 적용하지 않는다.
 

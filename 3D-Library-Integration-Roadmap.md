@@ -10,11 +10,13 @@ Before code or adoption, record owner, touched paths, real dependencies, API/ver
 
 This 2026-10-09 direct owner decision supersedes older Planner-owned roadmap/Issue/Wiki statements for Integration execution. Existing module roadmaps remain the detailed requirement sources. Update their task status when appropriate; do not duplicate an active module claim. Historical evidence keeps its original SHA and limits.
 
+The owner also requires ongoing dependency checks and progress sharing. Three agents inspect CAD, Canvas2D and Loader/cloth Issues in parallel. Their audits are read-only; Integration verifies and adopts product changes serially. At each completion, report the verified result, the next ready Issue and any concrete unavailable dependency. A native receipt alone is not local integration.
+
 ## Product work lanes
 
 | Lane | Detailed roadmap | Current bounded direction |
 |---|---|---|
-| CAD | [CAD feature backlog](CAD-Feature-Backlog) | Native derivatives, authored transforms/patterns and later geometry/topology requirements |
+| CAD | [CAD product roadmap](CAD-Product-Roadmap), [feature backlog](CAD-Feature-Backlog) | Native derivatives, authored transforms/patterns and later geometry/topology requirements |
 | GPU | [GPU roadmap](GPU-Product-Roadmap) | Compiler authoring and qualified shared-depth native geometry consumers |
 | Loader | [Loader manual](Loader-Manual), [capability map](3D-Capability-Issue-Map) | Explicit native identity/axis/loss mapping for named targets |
 | Canvas2D | [Canvas2D roadmap](Canvas2D-Product-Roadmap) | Declared retained scene fills/backgrounds and subsequent unmet product requirements |
@@ -35,7 +37,8 @@ These receipts describe executed affected builds and actual consumers at the exa
 | [#874](https://github.com/barocss/barocss/issues/874) | Four selected assembly instances; actual native/buffer/pixel/retention proof | `5e79457b37817d2a855940ab9b15b1c351e5be4d` | [receipt](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709) |
 | [#969](https://github.com/barocss/barocss/issues/969) | Surface/Curve yaw drag; actual input, draft/distance refusal and disposal | `2c7c00dce40390e834ec40b85f3490ba9797e550` | [receipt](https://github.com/barocss/barocss/issues/969#issuecomment-6079311875) |
 | [#974](https://github.com/barocss/barocss/issues/974) | Opaque #RGB compiler; five cases/15refusals | `2b1ebab4bed2f8c56f146e1a7a3c652d4a2b0c21` | [receipt](https://github.com/barocss/barocss/issues/974#issuecomment-6079333498) |
-| [#975](https://github.com/barocss/barocss/issues/975) | Typed compile-time locals; four cases/20refusals; shorthand preservation passed | `a1c89e604287d1204a8f6c1c7ad66f6507cbc759` | Issue contains the executed Integration receipt |
+| [#975](https://github.com/barocss/barocss/issues/975) | Typed compile-time locals; four cases/20refusals; shorthand preservation passed | `a1c89e604287d1204a8f6c1c7ad66f6507cbc759` | [receipt](https://github.com/barocss/barocss/issues/975#issuecomment-6079363842) |
+| [#971](https://github.com/barocss/barocss/issues/971) | Analytic D2;23families/86queries/41refusals, exact D1 and cold files retained | `f44e5bb8967207acf8c029b54acaeccf6bee519e` | Issue contains the executed Integration receipt |
 
 ## Next selection
 
@@ -43,9 +46,10 @@ These receipts describe executed affected builds and actual consumers at the exa
 |---|---|---|
 | NOW | [#970](https://github.com/barocss/barocss/issues/970): two-stop radial path fills | Native receipt exists. Inspect clean exact parent/child and ownership before serial adoption. |
 | NEXT | [#976](https://github.com/barocss/barocss/issues/976): renderer background color/alpha | Native receipt exists on independent #965 parent. Preserve #970 changes during adoption. |
-| READY CHECK | [#971](https://github.com/barocss/barocss/issues/971): analytic second derivatives; [#973](https://github.com/barocss/barocss/issues/973): Pixi circular patterns | Verify actual native receipts, clean commits and dependencies before selection. |
-| AUTHOR ACTIVE | [#941](https://github.com/barocss/barocss/issues/941), [#977](https://github.com/barocss/barocss/issues/977) | #908 dependency is integrated. Each new card needs its own author result. |
-| ROADMAP DEPENDENT | [#978](https://github.com/barocss/barocss/issues/978) → [#979](https://github.com/barocss/barocss/issues/979) → [#980](https://github.com/barocss/barocss/issues/980) → [#981](https://github.com/barocss/barocss/issues/981) | Cloth CPU/GPU/Viewer/demo contracts are new work, not completed functionality. |
+| READY | [#973](https://github.com/barocss/barocss/issues/973): Pixi circular patterns | Clean native `61efe7d→93e7b43`; #967 integrated. Preserve adjacent #966 README addition. Its actual browser consumer remains to be run at adopted head. |
+| DEPENDENCY UNBLOCK | [#825](https://github.com/barocss/barocss/issues/825): bounded cloth discovery | Native numerical discovery ready; local adoption is the current prerequisite for #978. Inspect exact delta and declared gates, then adopt. |
+| AUTHOR ACTIVE | [#941](https://github.com/barocss/barocss/issues/941), [#977](https://github.com/barocss/barocss/issues/977) | #941 has accepted #908/#927; #977 has accepted #969 and does not depend on #941. Neither has a completed native handoff in this audit. |
+| ROADMAP DEPENDENT | [#978](https://github.com/barocss/barocss/issues/978) → [#979](https://github.com/barocss/barocss/issues/979) → [#980](https://github.com/barocss/barocss/issues/980) → [#981](https://github.com/barocss/barocss/issues/981) | #978 needs #825 adopted. #979 API agreement can proceed in parallel with #978; actual GPU/Viewer acceptance needs delivered inputs. #980 waits #978+#979. #981 waits all three integrated consumers. |
 
 The next selection is based on current dependency facts, not a permanent FIFO. A blocked candidate does not stop independent work. Suitable existing cards are available at this checkpoint, so Integration did not create a duplicate Issue or send a creation notification to Planner.
 
