@@ -8,7 +8,7 @@ Status: owner-authorized roadmap published before startup Issues and Work creati
 
 ## Product and authorization
 
-Build a reusable `@barocss/cad-editor` module and a real shadcn application at `apps/cad-editor`. The owner authorized this new package and a new Execute CAD Editor lane. Root publishes the reviewed Wiki first, then creates bounded Issues and starts the Work. This draft does not create a Work or claim implementation.
+Build a reusable `@barocss/cad-editor` module and a real shadcn application at `apps/cad-editor`. The owner authorized this new package and a new Execute CAD Editor lane. The reviewed Wiki was published first at aa762e6cfc1a396b6a54b464bbad3bef6e72cdc0. The owner-authorized CAD Editor Work is active. Current native and integration receipts are recorded below.
 
 The full target is a commercial CAD authoring application using our own CAD, GPU and Viewer engines: parametric parts, native sketches and constraints, NURBS/freeform construction, topology, assemblies, exchange, drawings and measured reliability. The first prototype is a bounded native Surface editing workflow. Its completion does not complete the full target.
 
@@ -302,3 +302,26 @@ The primary may use at most two disjoint helpers with the same `gpt-6.1-sol/high
 The owner-authorized Work 01a12128-1ee0-7222-9acb-7f3433255b6c is active on local with saved gpt-6.1-sol/high. This roadmap was published at aa762e6cfc1a396b6a54b464bbad3bef6e72cdc0 before the following Issues and before Work creation.
 
 [#1043](https://github.com/barocss/barocss/issues/1043), [#1044](https://github.com/barocss/barocss/issues/1044), [#1045](https://github.com/barocss/barocss/issues/1045), [#1046](https://github.com/barocss/barocss/issues/1046) are the initial bounded candidates; the first is the startup module/application milestone. [Shared registration #1051](https://github.com/barocss/barocss/issues/1051) belongs to sole Integration. Each author chooses next ready work and maintains this page from actual receipts. Runtime/API/UI completion is not inferred from task creation.
+
+## Native delivery checkpoint — CE-F01 / #1043 (2026-10-10)
+
+**Native module/application complete; serial Integration pending.** Clean immutable parent `397ac1e591375d8b5ce67ffc859bebcbd98db409` → child `dadc5bc7fddfb0f7c6d40994b73f4d743378edc5`, branch `codex/cad-editor-foundation`, managed worktree `/Users/user/.codex/worktrees/cad-editor-1043/barocss`. Only `packages/barocss-cad-editor/**` and `apps/cad-editor/**` changed. Git identity is easylogic `<cyberuls@gmail.com>`. The prior primary checkout, Integration dirty files, existing editor and paused #629 remain preserved.
+
+| Feature / user flow | Actual provider and authority | UX and refusal | Receipt / status |
+|---|---|---|---|
+| Open and Surface control-point fields | Actual document1 parser/create/validator; #619 control-net edit; #713 qualified references | Named tree/object and U/V, mm coordinates/weight, unapplied/current values, Apply/Discard | #1043 native complete; source-attempt-009.json |
+| Accepted candidate and history | Private native candidate; complete document; fresh document/changed-asset revisions | Whole-document Viewer admission before commit; camera excluded; real weight0/parser/profile/display refusal retains source/history/frame | Same source flow; fresh actual readPixels hash/readIndex/dimensions/camera/selection compared |
+| Download / fresh Open / same-pole re-edit | Actual serialize/parseCadDocument; genuine downloaded file bytes | Download accepted data, leave drafts pending; truthful Download started status | Center native point70/9 →56/5 →64/5 mm; Curve point[-15,20,-5] and complete asset/binding remain exact |
+| Embedded component and context lifetime | Actual Viewer controls/loadDocument/selectGeometry/readPixels/dispose | One viewport; component unmount/remount retains host session; Help Escape restores focus | Source and compiled flows; no page errors; one real disposal per mount |
+| Public compiled entries | Complete editor root/React/CSS maps plus exact transitive CAD/GPU/Viewer/interop JS/declaration maps | Pure built root imports with no browser globals; actual built React entry mounted in host | compiled-attempt-003.json; published declaration consumer passed; no source runtime fallback |
+| Commercial task UI | Reused installed shadcn patterns; [commercial UX contract](Editor-Commercial-UX-Contract) | Main panels show names, units, selection, draft/current values and actionable errors. Native IDs/revisions/source/history/limits live in contextual Help. Notices preserve viewport dimensions. | Actual screenshot, Help keyboard close/focus and same edit/file flow; broad accessibility/IME acceptance remains #1044 |
+
+Evidence is at `/Users/user/.barocss-ai/v3/evidence-cad-editor-foundation/`. Immutable handoff is `handoff-1043-dadc5bc7.json`. Affected package/app builds passed. Source and compiled clean-commit flows both exited0. Earlier launch/flow failures remain intact: missing requested Chromium before launch; composited notification screenshot versus real RGBA comparison; missing fresh host file-error read; unsupported test asset missing a body binding. Corrected evidence requires a new actual Viewer RGBA read on refusal. Installed Chromium1223 was selected explicitly; no downloads occurred.
+
+Support remains the declared CE-F01 one-original-Surface plus separate-original-Curve profile. Whole valid inputs outside that editor profile are refused; no selected-object overwrite can discard siblings. Authored XYZ has no axis conversion, native sampling units1 and one positive mm-to-scene scale0.01. Native points and actual pixels are separate evidence. No general Part/feature/assembly/exchange/Curve-pole editing, manufacturing certification, full commercial parity, npm publication or release is inferred.
+
+Shared importer/dev command registration is proposed in [#1051](https://github.com/barocss/barocss/issues/1051). Integration alone adopts this delta once and records its own merged-head result; that receipt is still pending. Next ready owned task is [#1044](https://github.com/barocss/barocss/issues/1044), draft/keyboard/selection transitions. #1045 complete body inventory and #1046 native feature-tree stages remain distinct prepared candidates; their order follows actual dependencies rather than FIFO.
+
+### Current external task-flow references
+
+[Onshape Edit Curve](https://cad.onshape.com/help/Content/PartStudio/edit_curve.htm) exposes original control-point index, position/weight overrides and optional structural details. The adapted decision is explicit original U/V and native fields, with extended details in Help. [Fusion Edit Form](https://help.autodesk.com/view/fusion360/ENU/?contextId=FORM-EDIT-FORM-CMD) organizes selection and form edits as a contextual command. The adapted decision is a focused selection/inspector workspace. These are external UX references only. They do not prove our geometry, feature, manipulator or downstream support.
