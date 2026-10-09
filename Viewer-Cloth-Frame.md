@@ -1,6 +1,8 @@
 # Viewer #980 CLOTH-03 — caller-owned cloth frame contract
 
-Status: SPECIFICATION FROZEN BY THE VIEWER OWNER BEFORE CODE. The eight decisions below are accepted for this bounded bridge. #987 remains the active implementation; this existing #980 is the next prepared consumer after its separate native/Integration sequence. Both upstream dependencies are accepted. No new Viewer implementation or producer replay is claimed by this specification.
+Status: SPECIFICATION FROZEN BY THE VIEWER OWNER BEFORE CODE.
+
+Execution selected on independent branch codex/issue-980-viewer-cloth from committed local develop ab81aacade3def44e1736ab0b935a8f6b72278ae. Existing987/1020 are native complete and await separate example Integration; they are not cloth-provider gates. Three disjoint owners handle helper/example/main connection. No manifest/config/root/lock edits. The source-default1010 manifests are committed locally; its separate final acceptance remains unclaimed. Ordinary public-name source development and test-only transitive publishConfig compiled browser checkpoint with zero own src are explicitly distinct. The eight decisions below are accepted for this bounded bridge. #987 remains the active implementation; this existing #980 is the next prepared consumer after its separate native/Integration sequence. Both upstream dependencies are accepted. No new Viewer implementation or producer replay is claimed by this specification.
 
 ## Verified dependencies and product result
 
