@@ -176,3 +176,9 @@ Merged evidence: `/Users/user/.barocss-ai/v3/evidence-896-cad/integration/demo-o
 | GPU #908 dedicated own renderer | Frozen source/build scope, actual GL run still constrained by #874 policy | No alternative browser/tool/URL/Integration proxy bypass and no rendered support claim |
 
 #905's optional `@barocss/cad-interop/three-boolean-extrusion-mesh` exports `createBaroCadBooleanExtrusionThreeMesh` with exact options `{unitsPerMillimeter:0.001,basis:'authored-xyz-matches-rhyup'}`. The host attaches returned `root` and optionally `edgeRoot` to its right-handed Scene; adapter disposal releases only owned geometry/material/groups. Face-local data and original Shell/face/Curve/source bindings are preserved. `_CAD_UV` is per-face native parameter data; sampled true-edge Lines are display approximations. Generic planar adapters and another renderer do not imply this multi-face profile is supported. [Loader-owned LDR-42 contract](Loader-Manual) retains the exact public types, usage and native verification.
+
+
+| Additional Shell consumer | Stage | Actual limits and boundary |
+|---|---|---|
+| Loader #910 portable display GLB | Prototype-integrated `aac168a3348e57103dac6d5a756d835cf9496234` | [Saved-file/Node/HTTP-WebGL2 receipt](https://github.com/barocss/barocss/issues/910#issuecomment-6072142734); one triangle node per Shell and sampled Lines for true Curves, fixed0.001metres/mm/customCAD_UV/source metadata. GLB is not authored graph or exact continuous Curve. |
+| Loader #913 Babylon face/edge adapter | Native actual target complete; separate Integration pending | [Native receipt](https://github.com/barocss/barocss/issues/913#issuecomment-6072203714); caller RHScene, original hard normals/source bindings and separate disabled true-edge root. Not other-target parity or native inverse/Solid. |
