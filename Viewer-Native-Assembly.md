@@ -1,6 +1,8 @@
 # Viewer #997 — atomic selected native assembly contract
 
-Status: SPECIFICATION FROZEN BY VIEWER BEFORE CODE. Start independent `codex/issue-997-viewer-assembly` from clean author049a1c399d2b07a259c622f0f856a14b5c8d8be7; that parent includes the native980 cloth bridge.987/1020/980 separate Integration remains pending. CAD863/876, Loader875 and GPU874 providers are adopted ancestors. No upstream backend, Planner approval or new Issue is required.
+Status: **native implementation and actual author verification complete; separate Integration pending**. Parent049a1c399d2b07a259c622f0f856a14b5c8d8be7 → author9d3eda0953ab6f414805ce03a973e1758f171eed. [Native receipt](https://github.com/barocss/barocss/issues/997#issuecomment-6083190136) records seven owned paths, first five-package build plus source-found admission repair/rebuild, first actual compiled original-file flow, independent world/query/upload proofs,22main refusals/prior980cloth retention/reset, oneinitialposed presentation, actual posed-only valid-native bounds and URL races, normal onecontext/GL0/resources0/console0, separate source startup/loss/CPUinspection. Compiled0ownsrc/160owndist and source194ownsrc/0owndist remain distinct. First extra instrument/API error-name assumptions are preserved, not product failures. #997 remains OPEN; Integration must adopt980 before997. No assemblyeditor/mates/32display/physicalprecision/publication claim.
+
+The specification below was frozen before code in6082584629 and Wiki e8e1e27. Start independent `codex/issue-997-viewer-assembly` from clean author049a1c399d2b07a259c622f0f856a14b5c8d8be7; that parent includes the native980 cloth bridge.987/1020/980 separate Integration remains pending. CAD863/876, Loader875 and GPU874 providers are adopted ancestors. No upstream backend, Planner approval or new Issue is required.
 
 ## User result and public shape
 

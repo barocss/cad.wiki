@@ -145,7 +145,7 @@ Syntax/diff/semantic manifest comparison and read-only review passed. First fixe
 
 ## Other existing discovery parents
 
-These eight Issues already exist. Their first-scene addenda below prepare actual bounded work instead of duplicating generic family cards. Detailed child contracts are split when a concrete output boundary is ready. Only #828 below now has actual bounded Node numerical evidence; the remaining first-scene plans are unmeasured.
+These eight Issues already exist. Their first-scene addenda below prepare actual bounded work instead of duplicating generic family cards. Detailed child contracts are split when a concrete output boundary is ready. Only #828 and #829 below now have actual bounded Node numerical evidence; the remaining first-scene plans are unmeasured.
 
 ### FRACTURE-00 — Developer pre-fragmented block release preview
 
@@ -182,6 +182,16 @@ Existing [#829 planning addendum](https://github.com/barocss/barocss/issues/829#
 **Comparison / gate:** Separate source-free transport and pressure-projection tests from visible smoke. Proposed targets: finite/nonnegative density; source-free transported mass loss ≤5%; normalized divergence reduction ≥90% for the frozen projection input; CPU p95 ≤16.67 ms. These targets are unmeasured. A copied volume-frame contract is needed before actual shared-depth smoke rendering, invalid/stale retention and clear/disposal gates.
 
 **Boundary:** No combustion, calibrated temperature/buoyancy, compressible flow or turbulence certification. Water particles cannot silently become a gas model.
+
+
+**Executed reference phase:** [#829 frozen contract](https://github.com/barocss/barocss/issues/829#issuecomment-6083045559), [actual receipt](https://github.com/barocss/barocss/issues/829#issuecomment-6083214252). Exact397ac1e5→2d92e071, clean source73d7c95a; standalone example-local Node/esbuild modules only, no public gas API or package change. Periodic32³source-free upwind tracer240steps conserves mass within8.43769498715119e-15 relative and matches all accepted-step discrete Fourier within7.327471962526033e-15. Continuous-field error.09957540955929978kg/m3 reveals dissipation. Input/output/refusals/cap/disposal and exactrepeat pass.
+
+Exactly64Jacobi MAC projection matches discrete references but k1divergence reduction33.7% fails90%, k4reduces99.86%; preserve low-mode NO-GO.26rawlossless F64payloads verified including actual zero initial pressure. Node transport p95≤.398ms, projection fulltrials≤10.794ms; separate costs, not coupled plume/browser/GPU/FPS. No emitter/buoyancy/walls/outflow or actual display. Native adoption remains pending.
+
+**Actual source-only renderer gap:** GPU/Viewer have no scalar-volume/3Dtexture frame. Existing256opaque particles and unsampled native depth renderbuffer cannot supply density integration or native-ray occlusion. Copied original SIgrid/revision/step, explicit density→extinction/colour, physical raydistance, depth access, finite sampling and complete-frame carry/clear/lifecycle must be frozen. Proposed constant-density alpha1−exp(−2) is a reference, not an observed pixel.
+
+**Precreated delivery chain:** [CPU GAS-01 #1039](https://github.com/barocss/barocss/issues/1039) → [GPU GAS-02 #1040](https://github.com/barocss/barocss/issues/1040) → [Viewer GAS-03 #1041](https://github.com/barocss/barocss/issues/1041) → [actualhost GAS-04 #1042](https://github.com/barocss/barocss/issues/1042). All PLANNED after selected parent numerical GO/adoption and required actual public interfaces; currentk1failure does not qualify. Each card names consumer, ownerpaths,units,input/output/refusal/copies,numeric/realpixels/resources/cost, exact pre-code freeze and native→Integration gates. Producer owns solver/clock, GPU owns optical/depth implementation, Viewer owns preservation/facade, Physics example owns controls/full playback. Proposed emitter nearY.1 and p95/playback targets remain unmeasured. No code/available API or newownerassignment inferred.
+
 
 ### CHARACTER-00 — Developer capsule walk/step preview
 
