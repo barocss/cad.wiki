@@ -1,14 +1,52 @@
-# Own Physics manual — prototype v0
+# Own Physics manual — bounded 3D profiles
+
+## Current implemented scope
+
+Audited on 2026-10-09 against local Integration `develop` at `cd03a361998d9ebe6ed0849cc746181442d0efd4` under [PHYS-DOC-02 #972](https://github.com/barocss/barocss/issues/972). The package provides bounded rigid simulation and a separate visual-water world. The tables below describe integrated profiles. The original prototype records remain below as historical evidence. The [product roadmap](Physics-Product-Roadmap) owns future scope and Issue stages.
+
+| Integrated profile | What it provides | Acceptance record |
+| --- | --- | --- |
+| Rigid world | Sphere, oriented-box and capsule contacts; copied poses, forces/impulses, torque, events and queries | [PHYS-00..12](Physics-Product-Roadmap); [primitive pair #819](https://github.com/barocss/barocss/issues/819#issuecomment-6063158888) |
+| Rest and scale | Opt-in clipped persistent box contacts for at most four bodies; `large-v1` admits at most 64 bodies with filters and sleeping | [#820](https://github.com/barocss/barocss/issues/820#issuecomment-6063229711), [#821](https://github.com/barocss/barocss/issues/821#issuecomment-6064043979) |
+| Simulation joints | Anchored fixed/hinge joints, bounded motor, one dynamic fixed pair, centred dynamic hinge, and one exact offset-hinge fixture | [#823](https://github.com/barocss/barocss/issues/823#issuecomment-6077035916), [#939](https://github.com/barocss/barocss/issues/939#issuecomment-6077079018) |
+| CCD | Opt-in sphere/static-box, two-dynamic-sphere and one axis-aligned dynamic-box/static-box profiles | [#824](https://github.com/barocss/barocss/issues/824#issuecomment-6064125829), [#864](https://github.com/barocss/barocss/issues/864#issuecomment-6064899550) |
+| CAD proxy and replay | Admit labelled sphere/box control-net proxies with source pins; save and validate accepted command logs | [#773](https://github.com/barocss/barocss/issues/773#issuecomment-6060710173), [#774](https://github.com/barocss/barocss/issues/774#issuecomment-6060720887) |
+| Visual water | Exactly 256 particles in the fixed 0.7 × 1.3 × 0.5 m basin at 1/120 s; v1 and opt-in visual settling v2 | [#813](https://github.com/barocss/barocss/issues/813#issuecomment-6063254927), [#815](https://github.com/barocss/barocss/issues/815#issuecomment-6065661821), [#818](https://github.com/barocss/barocss/issues/818#issuecomment-6072266857) |
+| Water with CAD obstacle | One static CAD-derived axis-aligned box for v1, with stale-source refusal | [#816](https://github.com/barocss/barocss/issues/816#issuecomment-6065954711) |
+
+Default rigid worlds admit 1–32 bodies, a caller-selected fixed step of 1/240–1/30 s and at most 3600 accepted steps. Each optional profile has additional limits. Read its frozen contract before combining features. The offset hinge is exactly two 1 kg/0.1 m spheres with centres `[-0.1,0,0]` and `[0.1,0,0]` m, local anchors at one pivot, zero initial motion/gravity, one +Z hinge and the fixed motor values in #939. It does not establish a general articulated assembly. Reaction caps are numeric refusal limits, not material break strength.
+
+## Package entries and ownership
+
+| Import | Entry and purpose |
+| --- | --- |
+| `@barocss/physics` | `src/index.ts`: rigid world, state, commands and queries |
+| `@barocss/physics/cad-proxy` | `src/cad-proxy.ts`: native Surface proxy admission and pose mapping |
+| `@barocss/physics/replay` | `src/replay.ts`: versioned accepted command-log reconstruction |
+| `@barocss/physics/fluid` | `src/fluid.ts`: bounded visual-water particle world |
+| `@barocss/physics/fluid-cad` | `src/fluid-cad.ts`: one admitted static CAD box for v1 water |
+
+Normal package imports use compiled `dist` JavaScript and declarations. TypeScript-capable workspace bundlers can select the `barocss-source` condition to read the matching source entry; plain Node still needs the compiled path. [DEV-00 #811](https://github.com/barocss/barocss/issues/811#issuecomment-6062065073) and [package overview #963](https://github.com/barocss/barocss/issues/963#issuecomment-6077601320) record this contract.
+
+Physics owns admitted simulation state and fixed steps. The host owns playback, reset/replacement and applying accepted frames to Viewer. CAD retains geometry and revision authority. Physics uses metres, kilograms and seconds; the host converts Viewer/CAD millimetres once. The CAD Surface is display geometry; a CAD collision proxy is an explicitly labelled sphere or box approximation. The water floor in the basic visual sample is display-only, while the fixed basin supplies collisions.
+
+The native-Surface Viewer entry now names the four rigid demos ([#959 receipt](https://github.com/barocss/barocss/issues/959#issuecomment-6077307151)). The same-server water link in [#968](https://github.com/barocss/barocss/issues/968#issuecomment-6078895269) has native child `7cec2554` merged at `cd03a361`; the merged-head receipt is pending at this audit. Existing standalone water and CAD-shelf examples remain integrated.
+
+No-go scope decisions for new compound/convex/mesh shapes ([#822](https://github.com/barocss/barocss/issues/822#issuecomment-6077445465)), automatic joint disconnection ([#940](https://github.com/barocss/barocss/issues/940#issuecomment-6077083475)) and a GPU solver for the measured 256-particle workload ([#836](https://github.com/barocss/barocss/issues/836#issuecomment-6072183815)) remain in force. Cloth, grains, gas and engineering analysis are discovery scope. Canvas2D [#776](https://github.com/barocss/barocss/issues/776) remains deferred by the 3D priority.
+
+The rigid local candidate is pinned to `0a5a1546`; the water candidate is pinned to product commit `dd362114` with evidence integrated at `4939c701`. Later feature receipts validate only their declared slices. This wiki audit does not renew either full candidate gate or authorize publication.
+
+## Historical PHYS-00..12 records
 
 Owner decision and task: [#751](https://github.com/barocss/barocss/issues/751). [Frozen contract](https://github.com/barocss/barocss/issues/751#issuecomment-6057569679). [Native receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057733827). [Ordered product roadmap](Physics-Product-Roadmap).
 
-## Current stage and purpose
+### Original v0 stage and purpose
 
 Native `42a9c3bab20fab66039e9d8d9d48e82e51dcfa31` on immutable parent `8161b222e21bb0fc47f92a60d39ba47ca45d35ff` provides an independent `@barocss/physics` compiled JS/types prototype. The affected build, compiled probe and short headed fall/contact/pause/step/reset flow passed. Local Integration is complete at `30e0aeab7a366105a68274833c90c12d15c07ef2` ([receipt](https://github.com/barocss/barocss/issues/751#issuecomment-6057901031)): affected build, compiled consumer probe and actual Chromium proxy-host flow passed. The named Viewer consumer [PHYS-01 #764](https://github.com/barocss/barocss/issues/764#issuecomment-6058767629) is locally integrated at `5228ccae98942057b1945ef8e4e65dc4bf2900f9` with actual WebGL and proxy/contact proof. Viewer pose migration #749 is integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e` with direct Surface/Curve browser proof. Motion retirement #750 is locally integrated at `d57b2c23677d0e8f3a109873f4c070658eb3bf80`; the independent package and examples were removed. Historical Motion evidence remains in Git and the Wiki.
 
 The first engine models translational spheres against supported spheres/static axis-aligned boxes. It uses own integration/contact code, not clip playback or a vendor Physics runtime. Rendering shapes are host proxies; native CAD source/coefficients/topology remain authoritative and unchanged.
 
-## 3D extension stages
+### Original 3D extension stages
 
 [PHYS-02 #765](https://github.com/barocss/barocss/issues/765#issuecomment-6058706829) has a clean native package commit `0d8b93b74d3be310af02c2878a240aed0f5a9e78` and compiled probe. It adds optional one-step `force`, `impulse` and `kinematicTarget` commands to `step(dt, commands)`. A kinematic sphere or axis-aligned box has no mass, follows an absolute target for that step, and can contact a dynamic sphere. Force/impulse commands act only on dynamic bodies. The command limit is 64; input bounds are ±1,000,000 N for force and ±100,000 N·s for impulse. Invalid commands use `INVALID_COMMAND` and retain the accepted world. The exact [frozen contract](https://github.com/barocss/barocss/issues/765#issuecomment-6058662978) defines step order, target velocity and exclusions.
 
@@ -42,7 +80,7 @@ The [local Integration receipt](https://github.com/barocss/barocss/issues/775#is
 
 The later [full gate decision](https://github.com/barocss/barocss/issues/775#issuecomment-6061577605) accepted a **local release candidate only for committed Integration head `0a5a154696b324a400ad6d3a84a245771f8171d3`**. An isolated clone of that head passed the frozen offline install, five CAD/GPU/interop/Viewer/Physics builds, eleven compiled probes, bounded numeric/scale criteria and an independent offline consumer of local CAD/Physics tarballs. In a headed Chromium browser on the same head, the actual WebGL Viewer showed both native Surfaces; paused step 187 mapped Physics Y 0.13385164807134506 m to Viewer Y 133.85164807134507 mm. Rev1→rev2 refused the stale binding without changing accepted Physics/Viewer state; re-admission reset step to zero. Console errors and warnings were zero. Evidence commit `2ced38fd5b21a63d937dc7093269d6b9ce49cb10` contains the exact full JSON, screenshot and separate decision. The runner JSON says `releaseCandidate:false` because it cannot include the later browser check; the combined decision says `releaseCandidate:true` for this one head. Another commit needs its own gate run. No tag, version bump or npm publication occurred. Unsupported pairs, limited CCD/joints, proxy approximation, replay bounds and untested platforms remain excluded.
 
-## API and data ownership
+## Historical v0 API and data ownership
 
 `createPhysicsWorld(config)` returns `getState()`, `step(fixedStepSeconds)` and `dispose()`. Config has `fixedStepSeconds`, `gravityMps2:[x,y,z]` and `bodies`.
 
@@ -52,7 +90,7 @@ The later [full gate decision](https://github.com/barocss/barocss/issues/775#iss
 
 The engine owns simulation state, step index/time and last-step contacts. Config/state/result copies are independent. The host owns clock, rendering and reset (create a new world). No hidden timer or runtime body insertion/removal exists. Idempotent disposal makes later state/step calls refuse.
 
-## Units, frame and admission
+## Historical v0 units, frame and admission
 
 Use SI metres, kilograms and seconds. The host explicitly maps its XYZ basis and converts CAD/Viewer mm to m and back once. The example's downward gravity is a fixture choice, not an implicit universal CAD frame.
 
@@ -71,7 +109,7 @@ Use SI metres, kilograms and seconds. The host explicitly maps its XYZ basis and
 
 These are numerical/work admission limits, not realistic or accurate results at every extreme. `PhysicsError` codes are `INVALID_CONFIG`, `INVALID_STEP`, `WORLD_LIMIT`, `NUMERIC_LIMIT`, `DISPOSED`. Failed steps retain positions, velocities, contacts, time and index. Unsupported shape/field/ID or unsafe values refuse.
 
-## Step and contact semantics
+## Historical v0 step and contact semantics
 
 Each fixed step uses semi-implicit Euler: velocity receives gravity times step, then position receives the updated velocity times step. Eligible pairs are processed in ID order with eight sequential solver passes. Sphere/sphere uses center distance; sphere/box uses closest point on the static AABB. Touching is a contact with zero penetration. Initial overlap is resolved on the first step within numerical limits. Box-inside ties use X/Y/Z then negative/positive face order; coincident sphere centers use positive X.
 
@@ -79,7 +117,7 @@ Normal impulses use inverse masses, with static inverse mass zero. Closing speed
 
 Rotation, torque, friction, joints, deformables, mesh/convex CAD collision, continuous collision detection and exact conservation are unsupported. Fast objects can tunnel. The valid demo fixture avoids that case; no arbitrary-step frame-rate independence, global physical accuracy or cross-platform bitwise guarantee is claimed.
 
-## Actual native evidence
+## Historical v0 native evidence
 
 The probe observed first-step free-fall Y1.99931875 m, static-box first contact at step62,120 further stable contacts at rest height0.7 m, and equal-mass sphere collision impulse2 N·s. It checked repeated fixed-step results, copied outputs, overlap, invalid config/step/numerical retention and disposal. The separate headed fixture reached height0.560 m/zero vertical speed, paused, single-stepped1407→1408 and reset to2.200 m/time0/index0. Final reload console errors/warnings were zero.
 
