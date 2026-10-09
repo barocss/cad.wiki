@@ -61,16 +61,16 @@ Use Node 22 and existing repository dependencies. The linked exact receipts reco
 
 General feature-to-feature geometry edges, arbitrary native support, mixed operations, selective regeneration, reorder rules, persistent topology naming and whole-document integration are open under #551/#533. The specialized graphs above must not be relabelled as that full engine.
 
-[Native Boolean extrusion #888](CAD-Manual-Boolean-Regions#native-capped-extrusion) is now integrated geometry/topology along an arbitrary affine support normal; [#896](https://github.com/barocss/barocss/issues/896) separately prepares filled Shell preview. Neither is editable construction intent. [#903](https://github.com/barocss/barocss/issues/903) now tracks the planned native Boolean/extrusion intent graph. It owns original Plane/Line Face inputs, operation/length parameters and typed dependencies, composes actual #648/#881/#888, rejects failed candidates atomically and saves/cold-rebuilds intent. It does not serialize derived mesh/pcurve/report caches as editing authority. CAD froze the exact schema/API/work limits and immutable native parent in [claim6071624214](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214). The dedicated Boolean/extrusion profile is now **frozen, implementation active**, not yet a clean completed native or integrated API. CAD chooses its order and preserves #896. No root FIFO or implicit canonical-document widening follows.
+[Native Boolean extrusion #888](CAD-Manual-Boolean-Regions#native-capped-extrusion) is now integrated geometry/topology along an arbitrary affine support normal; [#896](https://github.com/barocss/barocss/issues/896) separately prepares filled Shell preview. Neither is editable construction intent. [#903](https://github.com/barocss/barocss/issues/903) now tracks the planned native Boolean/extrusion intent graph. It owns original Plane/Line Face inputs, operation/length parameters and typed dependencies, composes actual #648/#881/#888, rejects failed candidates atomically and saves/cold-rebuilds intent. It does not serialize derived mesh/pcurve/report caches as editing authority. CAD froze the exact schema/API/work limits and immutable native parent in [claim6071624214](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214). The dedicated Boolean/extrusion profile is now **prototype-integrated** at `558dfbf3286609684c2dde40b18361efa036bcca`, with [actual merged receipt6072171540](https://github.com/barocss/barocss/issues/903#issuecomment-6072171540). CAD chooses its order and preserves #896. No root FIFO or implicit canonical-document widening follows.
 
 [Capability map](3D-Capability-Issue-Map) · [CAD backlog](CAD-Feature-Backlog) · [Native Boolean functions](CAD-Manual-Boolean-Regions).
 
 
 ## Frozen native Boolean/extrusion graph — #903
 
-**Stage: frozen contract, implementation active.** [Author claim](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214) fixes clean native parent `2b56381a428f32caa92490d1539d94b0b2cb43a9`. The table below specifies future public names; it is not a current completed-import or build claim. CAD owns implementation. No original producer campaign or broader verification was rerun for this manual.
+**Stage: prototype-integrated current contract.** [Author claim](https://github.com/barocss/barocss/issues/903#issuecomment-6071624214) fixes clean native parent `2b56381a428f32caa92490d1539d94b0b2cb43a9`. The nineteen public runtime/type names passed native and separate merged affected builds and actual compiled/source/file flows. The table below is the admitted current public profile. CAD owns implementation. No original producer campaign or broader verification was rerun for this manual.
 
-| Responsibility | Frozen public runtime |
+| Responsibility | Public runtime |
 |---|---|
 | Build real native dependencies | `evaluateBooleanExtrusionFeatureGraph(document, options)` |
 | Stage revision-checked edits | `updateBooleanExtrusionFeatureGraph(previousResult, edits)` |
@@ -79,7 +79,7 @@ General feature-to-feature geometry edges, arbitrary native support, mixed opera
 | Rebuild and check complete owned result | `validateBooleanExtrusionFeatureGraph(result)` |
 | Errors and bounded context | `BooleanExtrusionFeatureGraphError`, `BooleanExtrusionFeatureGraphDiagnosticCode` |
 
-Twelve frozen public types are `BooleanExtrusionLengthDefinition`, `BooleanExtrusionLengthParameter`, `BooleanExtrusionFaceFeature`, `BooleanExtrusionBooleanFeature`, `BooleanExtrusionExtrusionFeature`, `BooleanExtrusionFeatureGraphV0`, `BooleanExtrusionFeatureGraphOptions`, `BooleanExtrusionFeatureGraphEdits`, `BooleanExtrusionFeatureGraphResolvedParameter`, `BooleanExtrusionFeatureGraphEvaluatedFeature`, `BooleanExtrusionFeatureGraphReport` and `BooleanExtrusionFeatureGraphResult`. The actual completed runtime/type evidence for these nineteen names remains pending.
+Twelve frozen public types are `BooleanExtrusionLengthDefinition`, `BooleanExtrusionLengthParameter`, `BooleanExtrusionFaceFeature`, `BooleanExtrusionBooleanFeature`, `BooleanExtrusionExtrusionFeature`, `BooleanExtrusionFeatureGraphV0`, `BooleanExtrusionFeatureGraphOptions`, `BooleanExtrusionFeatureGraphEdits`, `BooleanExtrusionFeatureGraphResolvedParameter`, `BooleanExtrusionFeatureGraphEvaluatedFeature`, `BooleanExtrusionFeatureGraphReport` and `BooleanExtrusionFeatureGraphResult`. Actual native and merged runtime/type evidence for these nineteen names is recorded in the #903 receipts.
 
 ### Authored data and dependencies
 
@@ -116,11 +116,63 @@ Authored-copy bounds are16,384 values/depth12/array64/record16/string128; owned-
 
 This format is separate from the canonical direct-geometry document and specialized XY graphs. Existing GPU/Loader/Viewer support is not widened by a frozen authored contract; actual downstream adoption requires its own Issue and receipt.
 
-### Planned executable acceptance
+### Actual executable acceptance
 
 ```
 pnpm --filter @barocss/cad build:library
 node examples/cad-nurbs/boolean-extrusion-feature-graph-demo.mjs --source <output-directory> --boolean-directory <actual-881-saved-directory>
 ```
 
-The author will read four actual saved #881 original operand contexts for union/hole/disconnected/empty, preserving bytes/hashes. Deliberately out-of-order authored nodes must rebuild in valid dependency order. Planned edits include referenced height2→3mm, union→intersection material24→4 in native UV, and original incident-Line corner edit giving intersection4→4.75 in UV; these are planned assertions, not executed results. UV area is dimensionless, distinct from world mm². Save/cold parse/rebuild, nineteen compiled names and bounded native/source/getter/reference/revision/JSON/output refusals must have actual evidence before native completion. Separate Integration follows exact clean delta once. No Solid/sewing/manufacturing/global-error or renderer certificate is claimed.
+The author and Integration read four unchanged actual saved #881 original operand contexts for union/hole/disconnected/empty, preserving bytes/hashes. Deliberately out-of-order authored nodes must rebuild in valid dependency order. Actual edits included referenced height2→3mm, union→intersection material24→4 in native UV, and original incident-Line corner edit giving intersection4→4.75 in UV; these are executed native observations, with exact original operand bytes/source retained. UV area is dimensionless, distinct from world mm². Seven authored-only and seven owned files cold rebuilt; thirty refusals retained earlier data, and nineteen compiled names passed. Separate Integration reconciled the exact native delta once. No Solid/sewing/manufacturing/global-error or renderer certificate is claimed.
+
+
+### Integrated native graph usage — #903
+
+Immutable native `2b56381a428f32caa92490d1539d94b0b2cb43a9` → `a1c44d521b9c6883f33341ede9538b62ac550247` was reconciled once in four native commits to local `558dfbf3286609684c2dde40b18361efa036bcca`. The five-path binary patch matches SHA-256 `4b8d3bd228391c766f333b846ddabd5390e3315e010793293dff44733332afa6`. [Merged receipt](https://github.com/barocss/barocss/issues/903#issuecomment-6072171540) records first Node22 affected CAD build and actual file flow without repair; native build/source flow also passed on its first execution. Source graph121 inputs and nineteen public runtime/type names were checked; native built runtime122 JS files is a separate author observation.
+
+```js
+import {
+  parseBooleanExtrusionFeatureGraph,
+  updateBooleanExtrusionFeatureGraph,
+  serializeBooleanExtrusionFeatureGraph,
+  validateBooleanExtrusionFeatureGraph,
+} from '@barocss/cad';
+
+const options = {
+  maximumParameterResolutions: 8,
+  maximumFeatureEvaluations: 4,
+};
+// text is an actual authored #903 graph file from the demo.
+// Parse returns a complete native result, not only the authored document.
+const before = parseBooleanExtrusionFeatureGraph(text, options);
+const after = updateBooleanExtrusionFeatureGraph(before, {
+  expectedRevision: before.document.revision,
+  revision: before.document.revision + 1,
+  parameterEdits: [{
+    parameterId: 'base_height',
+    definition: { kind: 'literal', valueMM: 3 },
+  }],
+  faceEdits: [],
+  booleanEdits: [],
+  distanceEdits: [],
+});
+validateBooleanExtrusionFeatureGraph(after);
+const saved = serializeBooleanExtrusionFeatureGraph(after.document, options);
+const reopened = parseBooleanExtrusionFeatureGraph(saved, options);
+```
+
+`base_height` is an existing ID in the actual demo. The snippet illustrates the checked API; Planner did not run it again. Serialization retains authored native Plane/Line inputs and length/operation intent, never derived pcurve/mesh/GLB editing authority. Native parser and validator can rebuild the chain; callers must record actual work rather than assume every helper costs only four builder calls.
+
+| Actual accepted state | Distance mm | Native material area in UV | Shells |
+|---|---:|---:|---:|
+| Cross union | 2 | 24 | 1 |
+| Containment hole | 2 | 32 | 1 |
+| Disconnected difference | 2 | 18 | 2 |
+| Genuine empty | 2 | 0 | 0 |
+| Referenced length edit | 3 | 24 | 1 |
+| Union→intersection edit | 3 | 4 | 1 |
+| Original incident-Line corner edit | 3 | 4.75 | 1 |
+
+Seven authored and seven owned-result files saved/cold-rebuilt;37 genuine native Source0 files cold-compiled. Authored array `[extrusion,FaceB,Boolean,FaceA]` stayed unchanged while dependency evaluation used FaceB→FaceA→Boolean→extrusion. Thirty getter/budget/reference/cycle/revision/native/JSON/owned-output refusals preserved accepted artifacts. Qualified flat native bindings enumerate actual entities owned by each feature, excluding transitive contributors. The same `original_line_0` in two inputs remains two distinct Face-feature refs; contributor provenance routes to its original owning node instead of becoming a false global alias. Advancing revision invalidates old qualified refs, not a persistent topology/history certificate.
+
+Merged evidence `/Users/user/.barocss-ai/v3/evidence-903-cad/integration/demo-output/summary.json`. Combined exact native/integrated availability was sent once to GPU and once to Loader. [Loader #914](https://github.com/barocss/barocss/issues/914) is a planned renderer-neutral authored reader; the real native dependency is ready, but no Loader graph support is inferred until its own acceptance. CAD's module-created [#915](https://github.com/barocss/barocss/issues/915) plans explicit parameter upsert/remove with dependent-reference repair; it is not included in this current API. Full feature lifecycle/suppression/rebinding/selective regeneration/general operation graph/editor adoption/Solid/manufacturing remains open under #551/#503.
