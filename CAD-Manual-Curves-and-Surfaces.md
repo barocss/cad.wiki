@@ -1277,3 +1277,7 @@ node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DI
 #1069 native `82bde19d3873de1b35b61e70d7563473e7ab08b0` is adopted at `1f4ba97f95dd0ae009d5e52398149b5127df2faf`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.
 
 #1071 native `e9d59973512b06b7d67ed177487942b8ce6cb8c3` is adopted at `5c1d0c9ec84b0a692745c04ab25699092f7a8751`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.
+
+## Curved section trim candidates
+
+[#1083 native receipt](https://github.com/barocss/barocss/issues/1083#issuecomment-6086364869) records two original-Support trim candidates with an unchanged shared world/SurfaceUV section, opposite uses, four actual boundary and interval children and exact whole edge position model-gap bounds. See [Topology and Solids](CAD-Manual-Topology-and-Solids) for the retained-source/UV contract and current limits. [#1098](https://github.com/barocss/barocss/issues/1098) will add exact storedUV material queries; it is in implementation, not yet verified.
