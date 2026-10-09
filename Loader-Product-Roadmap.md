@@ -48,7 +48,8 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#1074 original endpoint Pixi3D consumer](https://github.com/barocss/barocss/issues/1074#issuecomment-6085074185) | Native-complete762d71f3/16paths | Pending exact merged acceptance | Real150src/0dist/Pixi500+500pixels/equalRGBA/7native+v0guard/fourownedresourcesonce |
 | [#1076 original Surface curvature Babylon](https://github.com/barocss/barocss/issues/1076#issuecomment-6085455975) | Native-completea6dde4d3/14paths | Pending exact merged acceptance | Actualsource151src0dist/headedBabylon4projectednativequeries/8refusals/9resourcesonce; firstverifierprecisionerrorcorrected |
 | [#1084 original Surface curvature Pixi3D](https://github.com/barocss/barocss/issues/1084) | Prepared next;6pins/14paths/actualpublictargetprofile | Accepted984+existingPixiSurfaceAPI ready; finalcamera/parentfreeze beforecode | OriginalU/V/D2 besideactualSurface+point-normaloverlay; target/browsergatespending |
-| [#1078 uniform original section Curve core](https://github.com/barocss/barocss/issues/1078) | Prepared;fiveoriginalpins/newexplicituniformCPUprofile planned | Wait actual1069mergedreceipt; finalAPI/export/result/parent freeze | New single-Curve degree1..5/count2..129 uniformnativeprofile; laterengineadoptionseparate |
+| [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078) | Prepared independent core; ready afterselected1084 | Accepted compiler/sampleCurve alreadyready; finalAPI/export/result/parentfreeze | Source-onlysingleCurve degree1..5/count2..129, no1069builderreplay; compiledJS/type gate; targetseparate |
+| [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089) | Prepared;fiveoriginalpins/newThreeuniformadapter+CPUcontext | Wait actual1078core +actual1069builder/wholevalidatoradoption | DrawoneoriginalworldCurve; preserve/coldreopen/fullvalidateoriginalparentSources/twodimensionlessUV charts |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
@@ -1014,3 +1015,100 @@ Selectafter1076ownedcompletion, recheckcurrentduplicate/sourcepins/actualaccepte
 Completion: sixactualdisk+HTTPpins/all8nativequery+D2/originalcoefficient/signedzero/nativeUV/F32previewbuffers/.001once/worldidentity. Fourqueryrealpreview/point/normalindependentnonzeropixels, projectedactualnativepointandnormalend correctwithinexplicitrastertolerance/fixedcamera/declaredlength/radius. Recordactualframe/pixels/sourceURL0dist/GLconsole/screenshots. Eightactualrefusals retainfullstate/RGBA/Stage/caller; actual5root/9mesh-geometry-materialeachdestroyonce/double/nativeCPUreadable/standinggreenmarkerpostcleanup/caller0. No publishedJS/type/packed/registry/otherengineinference.
 
 Exactparent→cleanchild/actualfiles/sourceversusbrowser/firstfailureandrepair inIssue+#674, ownhostsclose/rootlockunchanged/nodist. DirectWikiroadmap/manual/3Dspec/backlog and PlannernewIssue/majorresults only. SoleIntegrationexactmergedSHA+actualverificationbeforeclosure. #801held; #1067waitactual1057; #1078wait1069+newuniformcorecontract. No productpush/PR/npm/release.
+
+## Uniform source core dependency refinement and section-context follow-up — 2026-10-10 KST
+
+Before any #1078 code: currentGPU1082native source-onlyreceipt6085425924 and1069comment6085439003 explicitlyusealreadyacceptedparser/math/uniform route, not1069builder/validator. ActualLoadercoredependency is acceptedcompileCadModel/sampleCurve degree1..5 ataa2d. Removed unnecessary1069adoption gate from CPUcore, whilekeepingcomplete section reproduction in newprepared #1089 (requiresactual1078core+1069adoption). Core1078 firstsource/coldworld/nativeuniformpoints/params/intervals/F32/profileerrors/publiccompiledJS+types remainactualgates; fiveoriginalcontextfixtures preserved opaque/unmodified, no sectionproof semanticacceptancehere. Core isreadyafterselected1084 andfinalexisting-APIonlypreflight/parent/API/pathcontractfreeze, no codeyet. FutureThree1089 singleworldLine/publicuniformadapter/nativecontextwholeproof/parentSources/dualUV remainsindependentactualtargetscope; plannedcamera/error/API namesfreezeafterproviders. GPU'sauthornative receipt isreference, notLoader/publication proof. No nativebranchcomposition. Preparedoriginalplanhistory preservedprivately; currentIssuebodyupdatedbeforecode. #1067wait1057/#801held.
+
+### Current #1078 source-only core plan
+
+## Prepared feature / actual dependency wait
+
+Stage4 Loader roadmap gap reported by actual native CAD1069: its original world section Curve is degree4; current external Loader adaptive profile admits degree1..3. No Loader uniform source card found in current Issue/Wiki audit. GPU1036/Viewer1056 use their own DTO contract and do not establish external Loader support. Active1074 and ready1076 remain in their own order.
+
+CAD1069 is OPEN/native-only, receipt https://github.com/barocss/barocss/issues/1069#issuecomment-6084860680, exactfc54be6d3eb3515be13b71240a02488fd6445235→82bde19d3873de1b35b61e70d7563473e7ab08b0/fiveCAD-demo paths. Its finalauthor build/source/file/API/compiled public flow7families24refusals/getters0 and twofixture-onlyfailures are provider evidence, not Loader execution. The section operation remains native-only. The uniform source core uses already accepted compileCadModel/sampleCurve and does not invoke1069; its actual dependency is those accepted APIs. Complete section-builder/whole-validator/context adoption is a separate follow-up, gated by actual1069 andcoreacceptance. No native1069composition oroperationacceptance is inferred.
+
+## Actual frozen planning inputs
+
+Finalproducer `/Users/user/.barocss-ai/v3/evidence-vlinear-plane-section-cad/demo-output/`; never first-failure outputs. Bytehashes freshly read:
+
+| Original input | Bytes | SHA256 |
+|---|---:|---|
+| polynomial.actual-world.source0.css | 253 | e81ab0a741e21c7e67fef91474fbc8af6e00bbdad55601d3637c943b58bfc0aa |
+| polynomial.authored-request.json | 1425 | e03e88358163c3b9dbf10644af97fd61cd3fbbb5f97be17b4dbfdbb44356332c |
+| polynomial.owned-section.json | 29713 | fed476d35708334073dfe85d564af4813dad144b42f212bf974201c9315cd2c0 |
+| polynomial.surface-uv.dimensionless-sidecar.json | 310 | d303318d3f1d8597afc61891e7bfc72c92af4f28e3deb892c47d2dd1ad37d676 |
+| polynomial.plane-uv.dimensionless-sidecar.json | 290 | cb271feaa6557dc8136e7753f1e4e9770662a6486ac6a0ad5f637dd6e98b22fc |
+
+
+World Source0 is Modelprofile/Curvepoly_world, degree4/domain[0,1]/fivepoles/equalweights24000. Wholeowned original Surfaceparent Model3 and Planeparent Model1 remain separate. SurfaceUVsidecar degree3 and PlaneUVsidecar degree4 are dimensionless JSON, not mm geometrySource0. Preserveoriginalrequests/sourcequalification/completeownedcoefficients, rationalproof/rounding/hull/Lipschitz bounds and original U/V maps; do not apply .001 to sidecars or combineparents/world into aninventedSource0. Nativeexactproof is separate from globalbinary64evaluation/regularity/embedding/Solid/render certification.
+
+## First bounded core contract (future API, not currently exported)
+
+Existingaccepted publicCAD `sampleCurve(curve,count)` accepts degree1..5/poles2..64/count2..4096 and includes originalknot-domain endpoints. Returns ordered {parameter,point} samples, without adaptiveerror/tolerance report. Reuse this actual API; no CAD/kernel changes. The new first core profile is **single-Curve source0 uniform v1**, countinteger2..129, onecompleteModel/oneCurve/noSurface, explicitunitsPerMillimeter usingexistingvalidatedscaleconstraints. Originalworldfile alreadyfits Model1. Preserveoriginalcurvebits/source/model/degree/domain, Float64 nativepoints and parameters plus separate Float32 display positions. Exactsourcebyte/ID/weight/knot/coordinate/CADcompiler limits stay.
+
+Proposed exported API for codefreeze: `parseBaroCadUniformCurveSource(source, options)` from new optional `@barocss/cad-interop/native-uniform-curve`; options contain sourceVersion0, unitsPerMillimeter and required `uniformCurveDisplay:{version:1,count}`. New independentuniformresult type/`mode:'uniform-original-parameter'` orderednativeparameters/pointMM/intervals/positions/quality. Never cast this as currentadaptive Curve sample/report or manufacturechord-error certificate. Exactpublicnames/typefields validated/frozen beforeimplementation, absentuntil delivery.
+
+Refuse non-own/accessor/unknown/contradictoryoptions before sourcework, unsupportedcounts/versions/multipleobjects, nonfiniteoverflow/unsafeFloat32 and any adjacentzero display segment (including constantCurve/Float32collapseddistinctnativepoints) in this explicit firstprofile. No silentresample/degree lowering/coordinate repair/skipsegment. Recordexactconstant/underflow refusalcode and fullownedinput retention. Nativeuniformsamplecount129 means128 ordered intervals; originalpositiveknotdomain endpointsstay. Finitepositions andactualorderedsegments are display validation, not curvature/arc-length/adaptiveerror/regularitycertification.
+
+Existingroot/native/adaptive/default behavior and resulttypes remain. Newoptionalentry keeps targetenginesoutof CPU closure. This first core card does not alter GLB/document/model-set/picking or target adapters. LaterThree/Babylon/Pixi optionaltargetconsumer cards depend on actualcoreacceptance and must eachspecify originalbuffers/nativeparams/intervals/.001/ownership/loadtransport/HTTPWebGL2/refusal/lifecycle. Theirnames andproof are separate; no automatictargetuse inferred. DetailedWiki records this core→engine sequence beforecode.
+
+## Ownership and start
+
+Only packages/barocss-cad-interop: newsrc/native-uniform-curve.ts; package.json optionaldev/publish exportmap/typeentry forit; README.md; newfocusedtest/uniform-curve-source.test.mjs; newexamples/native-uniform-curve-source-verify.mjs andfixture; fivecopiedproducerdata paths under examples/native-uniform-curve-source-data/. Existing root/lock/policy,CAD math/adaptivekernel, GPU/ViewerDTO, transport/otheradapter/sharedfilesstay with owners. Finalexactpathlist andAPI/type/options/budgets/code/errorpolicy/actualacceptedparent/branch/commands fixedinIssue+Wiki beforecode. Genuinebroaderrequiredrepairgetsseparatecontract.
+
+Start after selected1084ownedwork, actualacceptedcompiler/sampleCurve source-only preflight, duplicateaudit and finalnewuniformAPI/path/bounds/refusal/parent contractfreeze. Acceptedaa2d supports the complete core operation;1069builder/validator is not invoked by this core. Worldfixture is an authenticsavedsource, not a producer-operation replay. Do notclaim complete section acceptance from this gate. The separate section-context Three consumer waits actual1069 +coreacceptance. Node22/offlinefrozeninstall/noowndist before sourcegate/rootlockbaseline.
+
+## Completion
+
+Onefocusedpublic source/file/newnativeuniform gate: fivepins/actualdegree4fullsource/nativebits/domain, count2/17/129 orderedoriginalparameters/endpoints/pointMM match realpublicCADsampleCurve, exactFloat32scaleonce, refusals including actualzero/underflow/unsafe options withgetter0 andunchangedoriginalCPUdata. All five fixture bytes/hash/JSON originalparents/dualUV remain unchanged as producer data. This core does not semantically validate sectionproof or replay its builder. The separate section-context consumer performs actualbuilder/wholevalidator/originalparent/UV association after1069 adoption. Node actualownsourcegraph/0dist/noengineimports, firstfailure/repair retained. Afteractualsourcegate, explicitaffectedCAD/interopbuild/newpublishedJS+emittedtype entry checkpoint, exactobservedresolution/type diagnostics; recordsource, compiled andpublishedtype scopes separately. No packed/registry or engineproof.
+
+Commitexactparent→cleanchild/scopedfiles andactualverification inIssue/#674; Wiki roadmap/manual/3Dspec/backlogdirectupdate; PlannercreatedIssue/mainresults only. SoleIntegration mergedSHA+actualverificationbeforeIssueclosure. Coreacceptance releases separatelyspecifiedThree/Babylon/Pixi target integration. First Three section-context card additionally requires actual1069 and reproduces wholeproducer proof, originalparents and UV maps before realtargetproof. #801held; #1067still1057actualadoptionwait. No productpush/PR/npm/release.
+
+
+
+## Dependency refinement before any code — 2026-10-10 KST
+
+CurrentGPU [1082 source-onlynative receipt6085425924](https://github.com/barocss/barocss/issues/1082#issuecomment-6085425924), producercontext [6085439003](https://github.com/barocss/barocss/issues/1069#issuecomment-6085439003), explicitly uses existingpublicparser/math/uniformGPUprofile;1069builder/wholevalidator NOTinvoked. AuthenticWorldSource0Curve4 withweights24000/domain[0,1]/129points can be read using acceptedcompileCadModel/sampleCurve. GPU's actualpixels/native receipt is reference input feasibility, not LoaderAPI/adoption/mergedacceptance.
+
+The earlier before-code plan overcoupled this CPUcore to complete section replay. Core is now READY aftercurrent1084and finalexisting-API-only preflight/contractfreeze. Its own firstgate checks originalworldsource/nativebits/uniformpositions/parameters/orderedintervals/errorpolicy/source+compiledJS/typeexports. Wholesectionproof/parents/UV semantics and actualThree target are the separate preparedfollow-up. Proposednewpublic API is still absent/notfrozen untilcodecontract; no core/targetcodewritten yet. Fivecontextfixturefiles stay opaque unchanged data here; dimensionlessUV is never mm-scaled or displayed. No weakening of actual fullsection verification; it belongs to the follow-up that uses1069.
+
+### Prepared #1089 original section context / Three target
+
+## Prepared first external uniform target and full original section context
+
+Stage4 Loader follow-up to boundeduniformcore #1078. Existing GPU1082 source-only operation and Viewer/GPU DTO cards are different owners/contracts; no externalThreeuniformsection loader card found. Core1078now usesalreadyacceptedcompiler/sampleCurve independently; this card handles originalsectionbuilder/whole-ownedproof/parentmodels/dualUV association and firstThree engine integration afteractualproviders. Current1084 SurfacePixiorder stays.
+
+## Actual originals / prerequisites
+
+Five unchangedfinalproducer artifacts from evidence-vlinear-plane-section-cad/demo-output, neverfailedfixtures:
+
+| Original input | Bytes | SHA256 |
+|---|---:|---|
+| polynomial.actual-world.source0.css | 253 | e81ab0a741e21c7e67fef91474fbc8af6e00bbdad55601d3637c943b58bfc0aa |
+| polynomial.authored-request.json | 1425 | e03e88358163c3b9dbf10644af97fd61cd3fbbb5f97be17b4dbfdbb44356332c |
+| polynomial.owned-section.json | 29713 | fed476d35708334073dfe85d564af4813dad144b42f212bf974201c9315cd2c0 |
+| polynomial.surface-uv.dimensionless-sidecar.json | 310 | d303318d3f1d8597afc61891e7bfc72c92af4f28e3deb892c47d2dd1ad37d676 |
+| polynomial.plane-uv.dimensionless-sidecar.json | 290 | cb271feaa6557dc8136e7753f1e4e9770662a6486ac6a0ad5f637dd6e98b22fc |
+
+
+WorldModelprofile/Curvepoly_world degree4/domain[0,1]/fivepoles/equalweights24000; SurfaceUV3 andPlaneUV4 are dimensionlessJSON withthirdcoordinate0, not worldmm orSource0geometry. Complete originalSurfaceparentModel3 andPlaneparentModel1/sourcequalifications remainseparate. Wholeownedresult includesexactrationalcoefficient/rounding/hull/Lipschitz representationgap proof andfive originallocal D0/D1 observations; these remainseparatefrombinary64-evaluator/globalregularity/embedding/Solid certificates.
+
+Dependencies: actual1078coremergedacceptance/publicuniformAPI and actual1069builder/validatormergedSHA+verification. Current1069 OPEN/native-only82bde19; GPU1082native source-onlytarget doesnot invokeconstructor/wholevalidator andisnotproducerorLoaderadoption. No providerbranchcomposition. Startonlyafteracceptedboth/currentduplicateaudit/exactparent andpublicnames/bounds/path/camera/target/transport/refusal/commands freeze. Preparedonly; no code.
+
+## Planned scope / ownership / future APIs
+
+Onlypackages/barocss-cad-interop: new optionalThreeuniform-curve adaptermodule and package.json ownexport/publishConfigregistration; README/focusedtargettype+runtimecheckpoint; newexamples/section-uniform-curve-three HTML/browser/config/fixture/checkpoint/observer/verifier plusfiveoriginaldata. Finalexactfilelistfrozenbeforecode, no root/lock/policy/CADkernel/math/GPU/Viewer/otheradapter changes. ProposedThree entry/class/resultname is a futureAPI, not currentlyavailable; alignwithactual1078delivered resulttypesbeforefreeze. Keep oldBaroCADLoader/adaptive1..3/defaults/pick/GLB/document/model-set unchanged. Resultretainsoriginaluniformsource/nativeModel/Curve/Float64sampleparameters+points/orderedintervals andownsThreeGroup/Line geometry/material/dispose. Actualtransportparse/loadasync/abortsupport getsboundedexistingreaderreuse andbeforecoderesource/refusalcontract, no automaticborrowedabort proof.
+
+Wholeoriginalbuilder/validatorreproduction matchesfullsaved ownedsection andcoldworldsource/sidecar coefficient/domains/weights/IDs after1069adoption; compare allbits without coefficientrepair. PreserveoriginalparentSource0Models andbothUVJSON charts independently inCPU/readout/file reopen; never `.001`scaleUV orcompile/uploadUVasworldline. Readout reports originalworldCurve/sourcequalification, nativeworldparameter andbothauthoritativeUVmaps, actualfive localpoints/residuals plusrepresentationgaplimits, no global certificate inference. Sourceonlyadapter doesnotpretend wholeproofvalidation; examplecallsactual1069APIs separately.
+
+First publicThreeuniformworldCurve display usesCore1078exactprofile: singleCurveSource0degree1..5/count2..129; actualprimarycount129/128intervals/Float32positions convertedonce .001. Uniform result mustnotbecasttoadaptiveparameters/segments/report; noclaimedchord-error tolerance orpick map. CallerScene/renderer/camera/canvas/standingmarker remainlive; loaderGroup/Line geometry/material actualonce/double. Candidatefullnative/context/query/previewvalidatedbeforeacceptedGroup/readoutreplacement; runtime/constructor/ownedtamper/UVassociation/invaliduniformoptions/refusal retainsaccepted source/world/frame/resources, no silentprofilefallback. Normal nonzeroF64segments collapsinginF32 andconstant/zero segments followcoreexplicitfirstprofile refusal. Actualfirst targeterrors/counts fixedwhenAPIsadopted, notfabricated now.
+
+Originalparents are preserved, cold-reopened and shown in the authoritative CPU source/native readout. This first target draws only the worldCurve. A complete visual parent scene requires a separate concrete display/visibility contract. The first verticalcapability is worldCurve +completeauthoritativeCPUcontext. Fixedcamera/sourceposes/explicitmaterialstyle/fullROI beforecode; no camera refit orsourceaxisremapping duringactions. No section editor/picking/Solid scene acceptance follows.
+
+
+## Completion
+
+FocusedactualNode source/newCore+ThreeCPU/publicbuilder/wholevalidator/readoriginalfivepins/source/polesweightsdomain/nativeuniformpoints/parameters/intervals/.001F32/completeparentUVproof/contextretention/refusals/disposal. DistinctactualcompiledJS+publicdeclarationcheckfornewentry, exactownsrc/dist/type graph/diagnostics andfirstfailure preserved. One actualimmutableheadedThreeHTTPWebGL2: fiveHTTPhashes/originalworldline buffers/nativeparams/visiblepixels/filecoldreload/contextreadout/actualrefusalframepreservation/GroupcleanupcallerGPU/GLconsole/screenshots. Recordexecutedscopes only; GPU1082proofnotThreeacceptance. Actualsectionbuilder/fullvalidator proof independentfromvisualLine.
+
+Exactparent→cleanchild/ownedpaths/firstfailure+repair/realfiles/browser inIssue+#674; directWikiroadmap/spec/manual/backlog; ownhostsclose/Integrationexactmergedverificationbeforeclosure. PlannernewIssue/title/mainresults only. No productpush/PR/npm/release/packed/globalcertificate. #801held,#1067wait1057; no new broad campaign.
