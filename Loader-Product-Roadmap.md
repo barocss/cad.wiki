@@ -42,8 +42,9 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
-| [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053) | Selected active;16-path before-code freeze complete | Provider1031 accepted aa2d507a | Original degree2 C/G report beside unchanged previews; consumer implementation pending |
+| [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053#issuecomment-6084451609) | Native-complete8c6bec16fef7a8520fee4d74ae757d1ea80966ec | Pending exact merged acceptance | Two original Curve traces/fullRGBA equal while native C1/C2 changes,7refusals/4pairs once |
 | [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait accepted1057 and selected1053 completion | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
+| [#1070 original endpoint Babylon consumer](https://github.com/barocss/barocss/issues/1070) | Active;16-path before-code contract frozen | Provider1031 accepted aa2d507a; final clean parent/path/camera freeze before code | Same8originals/two local endpoint cases, actual Babylon HTTP/WebGL2 remains pending |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
@@ -632,3 +633,143 @@ One focused source/file/public API/real Three CPU flow plus one headed Three0.18
 Verify original eight HTTP/file bytes/hashes, full saved authored/native/owned results, independent two Curve pixel contributions/correct readouts, native source/parameter/interval/Float32buffer/.001 consistency, fixedpose, correct equal spatialtrace and unequal native jets. Two normal case admissions create total4 geometry+4material pairs; all once after replacement/final doublecleanup, no markerannotation resources. Caller geometry/material/renderer disposals0 and original Scene/camera/canvas/standing marker remain. Refusals preserve prior frame/report/livecounts. Native CPU originals stayreadable; actual GL/console/sourceURLs/0dist/screenshots/firstfailure and repair recorded. Commit clean exactparent→child/ownedpaths, Issue/#674 receipt. Sole Integration actual merged acceptance closes later. No emitted types/librarybuild/packed/npm/other-engine/picking/globalCAD/quality certificate claim. #801held; #1067 prepared future consumer waits actual1057 acceptance.
 
 #1053 narrow config implementation detail, fixed before config code: the four frozen .source0.css data URLs are authentic CAD text, not application CSS. The already-owned Vite config serves only those exact four routes from their copied disk files with text/plain and actual Content-Length before CSS transformation. JSON and all JS/TS modules retain ordinary Vite resolution. Same16paths/eight SHA pins/public source contract; no alias, source rewrite, fixture response simulation or runtime change. This implements the already-frozen byte-identical HTTP original-input requirement. Actual browser crypto/hash verification remains required.
+
+## #1053 native completion — 2026-10-10 KST
+
+[Native receipt](https://github.com/barocss/barocss/issues/1053#issuecomment-6084451609); [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6084452085).
+
+## Loader native completion — 2026-10-10 KST
+
+Exact accepted parent **aa2d507a860748f422ed1de99047df74cdc7746b → clean child8c6bec16fef7a8520fee4d74ae757d1ea80966ec**, `codex/issue-1053-endpoint-continuity`, `/Users/user/.codex/worktrees/endpoint-continuity-1053/barocss`, author/committer easylogic. Exactly16 paths fixed in [before-code contract](https://github.com/barocss/barocss/issues/1053#issuecomment-6084244941): README, seven new example HTML/modules/config and eight copied original data files. [Exact original CSS HTTP detail](https://github.com/barocss/barocss/issues/1053#issuecomment-6084269936) was fixed before config code: only four pinned CAD text routes read real disk bytes; all module/JSON resolution remains ordinary Vite. No runtime/API/kernel/export/manifest/root/lock/policy change. Accepted CAD1031/aa2d is already present; native Loader1033/SDK branches are not prerequisites.
+
+### Actual source/file/public API and Three CPU
+
+Node22/offline frozen install first0/no downloads; root/lock hashes unchanged, CAD/interop dist absent before and after. First verifier exit1 occurred before CPU execution: esbuild stdin resolveDir at workspace root could not resolve interop self package native entry. Set actual package resolveDir and local example import paths; same ordinary package source resolution, no alias/condition/library repair. First logs/exit/failure JSON preserved. Corrected focused verifier exit0/empty stderr, real graph **CAD144+interop7=151 ownsrc/0dist**. This includes actual Three transport closure; private neutral149source preflight was a smaller planning scope.
+
+All eight original bytes/hashes passed, complete cold native query and whole-owned validator matched saved reports. Native source/model/Curve/poles/knots/weights/order/sign bits preserved; actual degree2 nine sample points/eight native intervals/108 position bytes per Curve, .001 conversion once and Float32 buffers matched public neutral output. Left native domain[-1,0], right[0,1] versus slower[0,2] retained; no parameter normalization. Complete spatial position buffers match across cases while the second native sample parameters change.
+
+First quadratic case C0/C1/C2/G1/G2 true. Unequal speed case C0/G1/G2 true but C1/C2 false; original D1[1,0,0]/[.5,0,0], D2[0,2,0]/[0,.5,0], actual residuals.5/.75, both curvature vectors[0,2,0]1/mm. Exact original endpoint/traversal/signs/report/numericPolicy floors retained. These are local native observations; no welded/joined Curve or global G2 certificate. Native degree5 query capability does not widen adapter degree1..3 previews.
+
+### Actual immutable-child headed Three HTTP/WebGL2
+
+First navigation to5199 succeeded; no retry or browser assertion failure. Eight real HTTP producer files retained exact bytes/SHA, with original .source0.css text untransformed. Standard public source entries loaded **151 ownsrc URLs/0dist**. Actual Three0.186.1 WebGL2, fixed1000×640 camera, original XYZ/.001; host colors magenta/yellow only, default line depth and ordering retained. No annotation resources or source/pose refit.
+
+| Case | First/second isolated pixels | Combined pixels | Full frame |
+|---|---|---:|---:|
+| quadratic_c2 |500/500|1000|2490233881|
+| g2_unequal_speed |500/500|1000|2490233881|
+
+Actual complete positional Float32 buffers, both independent RGBA frames and entire combined RGBA frame were byte-equal across replacement. Native second domain/parameters/readout and D1/D2/C1/C2 differed correctly. Saved both screenshots and inspected them directly; visible two original Curves and independent green caller marker. Native readout/whole report show real sourceId/model/Curve endpoint/traversal/mm/original-parameter units and actual1e-7 numeric floors.
+
+Six real UI refusals before candidate allocation: changed native pole without source change→BINDING, duplicate source qualification→IDENTITY, invalid endpoint→INPUT, budget1→BUDGET, changed whole-owned analysis→OWNED, authentic stationary source→REGULARITY with actual REGULARITY cause. Repeat OWNED after unequal-speed admission also passed. All7 retained full native/report, Scene/frame and live resources; no candidate allocation. Same six+repeat failures passed source/CPU independently.
+
+Controller validates actual query and saved whole-owned result before both detached display results; then mounts both and releases old pair before render. Direct resource listeners attached immediately after genuine synchronous parses, no prototype/global class patch. Actual total **4 geometry+4 material pairs** released once across replacement/final double cleanup. Caller geometry/material/renderer counts0, Scene/camera/canvas/standing marker retained; post-cleanup actual framebuffer still has300 green caller pixels, context live and GL0. Original/native CPU source/model/report remain readable. All recorded GL0, console errors0/warnings0, server stderr empty. Own loader1053 browser and own Vite5199 stopped. Product tree clean/diff check passed. Guard for a second real preparation failure exists, but this narrow gate does not claim an injected allocated-failure execution.
+
+Private evidence `/Users/user/.barocss-ai/v3/evidence-1053-loader/`: baseline/contract/http-detail, preflight, node-first/node-repaired raw outputs/exit/metafile/whole flow, browser raw+parsed snapshots/evidence/screenshots/console/cleanup-frame and native-summary.json. Frozen actual commands remain in before-code contract. Source transforms are actual execution, not emitted JS/type/library-build/packed/npm/other-engine acceptance.
+
+**Native complete; Issue remains OPEN for sole Integration exact16-path adoption and affected merged acceptance.** Preserve other pending README additions. No product push/PR/npm/release. #801held. Existing #1067 is prepared and still waits actual1057 acceptance; independent original-engine inspection parity is being checked for the next ready card, with no Planner assignment or approval request.
+
+## Next selected #1070 — original endpoint Babylon parity
+
+[Issue #1070](https://github.com/barocss/barocss/issues/1070)
+
+## Next ready plan: original native endpoint inspection in Babylon
+
+Stage4 engine parity child of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Provider ready; selected next after #1053 native work.** Original user requires reusable CAD loading in Three/Babylon/Pixi3D. Actual native inspection host acceptance is renderer-specific; #1053 Three evidence does not establish Babylon.
+
+### Duplicate and dependency check
+
+Current all-Issue endpoint/continuity/Babylon audit found no existing Babylon original two-endpoint consumer. Existing #733 wide Curve sampling and #1007 minimal Surface SDK host are separate input/behavior contracts. #1031 is the native query provider; #1053 is the Three consumer; #1067 consumes closed patch incidence and remains gated by actual CAD1057 acceptance. This independent Babylon card needs neither1033/1057/1067 nor pending SDK/native-only branches.
+
+CAD1031 is CLOSED, accepted aa2d507a860748f422ed1de99047df74cdc7746b, receipt6083797215. Existing public `BaroCADBabylonLoader` source Curve v1 is available at that accepted parent. Private Node22/public source/actual Babylon9.29.0 NullEngine feasibility passed first: two whole saved native reports/validators, each real LinesMesh9vertices/8segments and actual neutral position/native parameters, case replacement/finaldoublecleanup total4mesh/geometry/automatic line materials eachonce. Caller marker/Scene remained. This is private CPU planning evidence, not HTTP/browser/GPU parity. Summary and exact probe are under `/Users/user/.barocss-ai/v3/evidence-next-endpoint-babylon-plan/`.
+
+Before product code, freeze actual clean accepted parent, exact owned files/copied originals/camera/policies/commands in this Issue and Wiki. Current intended parent is acceptedaa2d, with no pending1053 composition. Check dependencies again; local develop/root/lock/policy remain sole Integration-owned.
+
+### Actual inputs
+
+Same eight authentic originals as #1053, from `/Users/user/.barocss-ai/v3/evidence-curve-endpoint-continuity-cad/demo-output/`, never rewritten:
+
+| Original file | Bytes | SHA256 |
+|---|---:|---|
+| left_source.source0.css | 188 | dbb897891d1cfea04f33345e558bc35f798d669cdbcd031f584f12ee8fa26230 |
+| right_source.source0.css | 185 | bea492929df5852aa8f82eda85ae9d25e970dd74d34c8b6fcf979c8c0a14359c |
+| slower_source.source0.css | 187 | ae3552a2d069f9436a40c83c49842458adec078d6e6554d44e34b92536d29c4a |
+| quadratic_c2.authored-request.json | 876 | f112df63f24aa8e5603f3c30d6b6717ead7b6e10a08a0bedc5eb0333354b27aa |
+| quadratic_c2.owned-continuity.json | 4295 | c67576d56c9cbc125865a5c86fe54bec564d6df43e41febb83351214a08d73c5 |
+| g2_unequal_speed.authored-request.json | 884 | 00329c6f7dac48dbd4d308e0ca21342583df177ae06bec22edc7d2eda6c603fe |
+| g2_unequal_speed.owned-continuity.json | 4327 | 2c34ffd5cac2ed778ac26bb8e440390cf465be76a5451948b0d3f89facba2788 |
+| singular_source.source0.css | 183 | 6f4e5eae6b663aea8b15382d46c62f9ddc6669b6d0029ca68baf4598ed62d0be |
+
+Two separately qualified degree2 sources per admitted case; full authored request/owned query retained. quadratic_c2 observed C0/C1/C2/G1/G2 true; g2_unequal_speed C0/G1/G2 true,C1/C2false. Original D1[1,0,0]/[.5,0,0],D2[0,2,0]/[0,.5,0], residuals.5/.75,curvature vectors[0,2,0]1/mm. Left[-1,0],right[0,1],slower[0,2] original domains and native endpoint/traversal/signs/numeric floors remain; no curve joining/welding/globalG2 certificate or mesh-derived query. Authentic stationary singular source183bytes is compiled then original query refuses actualREGULARITY.
+
+### Bounded owned scope
+
+Interop README plus new examples/native-curve-endpoint-continuity-babylon HTML/browser/config/fixture/checkpoint/observer/source-verifier/data only; exact paths fixed before code. No CAD/kernel/runtime/adapter/API/export/manifest/root/lock/policy change. Use public CAD inspectCurveEndpointContinuity/whole validator and public interop native/Babylon entries, standard source resolution without aliases/prebuild/new condition. Existing sourceVersion0,countU2/countV2,.001,curveDisplayv1 chordToleranceMM.01/maxSegments64/maxDepth16, no nativeCapacity needed. Native degree5 query does not widen degree1..3 display admission.
+
+Caller supplies live Babylon9.29.0 Engine/canvas/camera and right-handed Scene. Two original native Curve displays are separate LinesMesh resources with complete source/model/ID/metadata/parameter provenance; Scene-generated names are not native authority. LinesMesh automatically owns its line material: track genuine material/geometry/mesh onDispose once, do not replace it with a caller/shared material. Fix camera and declared distinct first/second line colors before code; no source/pose refit or native coordinate remapping, no marker/tangent annotations beyond separate caller standing marker.
+
+Validate original query and saved full owned result before real display preparation. Babylon parse registers meshes into the supplied Scene, so candidate meshes must be immediately disabled during synchronous staging; do not falsely claim detached Three-style groups. Prepare both, then enable candidate pair, release prior pair before render and update accepted native readout. On a real preparation failure dispose only candidate resources and retain old accepted Lines/native/report. Actual source/native data remains readable after display disposal.
+
+### Refusal/retention gates
+
+Reuse genuine source/Curvebit mismatch BINDING, duplicate qualification IDENTITY, endpoint INPUT, budget BUDGET, tampered whole owned OWNED and actual stationary REGULARITY/cause. Trigger from UI with actual public operations, retain accepted native/report/fullframe/live resources; repeat OWNED aftersecondcase. Add actual existing Loader rejection for a separate left-handed candidate Scene without changing accepted caller Scene basis; explicitly track candidateScene ownership/cleanup. Freeze final exact refusal implementation before code. No fabricated diagnostic or repaired substitute source.
+
+### Completion criteria
+
+One focused actual Node22 source/file/public API/NullEngine flow and one headed Babylon HTTP/WebGL2 flow. Eight real HTTP hashes/CAD source text bytes (serve only exact copied CSSroutes from disk), complete query/wholevalidator, original degrees/domains/knots/poles/weights/signedbits, actual LinesMesh position buffers/indices/native parameters/intervals and .001 once must pass. Each of two original Curves must contribute real isolated pixels. Readout preserves unequal-speed native C1C2false even if full spatialtrace/frames match; record actual equality/differences after browser observation, never infer from Three result. Track actual meshes/geometry/automatic materials acrosstwoadmissions/finaldoublecleanup; caller Engine/Scene/camera/canvas/marker/material remains live. Post-cleanup render/GL/caller pixels verify actual survival. Record own source graph/zero dist, real console/GL/first failure and repair/screenshots, exact parent→child and files in Issue/#674. Sole Integration verifies merged affected scope before closure.
+
+No product push/PR/npm/release, emitted/packed/other-engine/publication/globalCAD/quality certificate claim. #801held. Loader directly maintains roadmap/Wiki; Planner gets this creation and material results only, no assignment/approval request. Prepared1067 stays dependency gated instead of blocking this ready independent consumer.
+
+## #1070 final before-code contract — 2026-10-10 KST
+
+Actual clean accepted parent **aa2d507a860748f422ed1de99047df74cdc7746b**, branch codex/issue-1070-endpoint-babylon, `/Users/user/.codex/worktrees/endpoint-babylon-1070/barocss`. CAD1031 CLOSED acceptance6083797215 verified current; existing733 Babylon Curvev1 public adapter is present. Latest shared84ee44ea is unrelated editor/root Integration work, read only. Pending1053/1033/SDK native branches not composed or required. Root/lock hashes and no CAD/interop dist saved before code. Offline frozen Node22 install first0/no downloads.
+
+Exactly16 owned interop paths, relative to packages/barocss-cad-interop:
+
+- README.md
+- examples/native-curve-endpoint-continuity-babylon.html
+- examples/native-curve-endpoint-continuity-babylon.mjs
+- examples/native-curve-endpoint-continuity-babylon.config.mjs
+- examples/native-curve-endpoint-continuity-babylon-fixture.mjs
+- examples/native-curve-endpoint-continuity-babylon-checkpoint.mjs
+- examples/native-curve-endpoint-continuity-babylon-observer.mjs
+- examples/native-curve-endpoint-continuity-babylon-verify.mjs
+- examples/native-curve-endpoint-continuity-babylon-data/left_source.source0.css
+- examples/native-curve-endpoint-continuity-babylon-data/right_source.source0.css
+- examples/native-curve-endpoint-continuity-babylon-data/slower_source.source0.css
+- examples/native-curve-endpoint-continuity-babylon-data/quadratic_c2.authored-request.json
+- examples/native-curve-endpoint-continuity-babylon-data/quadratic_c2.owned-continuity.json
+- examples/native-curve-endpoint-continuity-babylon-data/g2_unequal_speed.authored-request.json
+- examples/native-curve-endpoint-continuity-babylon-data/g2_unequal_speed.owned-continuity.json
+- examples/native-curve-endpoint-continuity-babylon-data/singular_source.source0.css
+
+No product files written before freeze. Only README/new example/original-data scope; no runtime/API/kernel/adapter/export/manifest/tsconfig/root/lock/policy change. Two helpers split12 fixture/checkpoint/observer/verifier+8data and3 HTML/browser/config paths; primary README/review/browser/commit/receipts. No other thread assignment needed.
+
+| Authentic producer file | Bytes | SHA256 |
+|---|---:|---|
+| left_source.source0.css | 188 | dbb897891d1cfea04f33345e558bc35f798d669cdbcd031f584f12ee8fa26230 |
+| right_source.source0.css | 185 | bea492929df5852aa8f82eda85ae9d25e970dd74d34c8b6fcf979c8c0a14359c |
+| slower_source.source0.css | 187 | ae3552a2d069f9436a40c83c49842458adec078d6e6554d44e34b92536d29c4a |
+| quadratic_c2.authored-request.json | 876 | f112df63f24aa8e5603f3c30d6b6717ead7b6e10a08a0bedc5eb0333354b27aa |
+| quadratic_c2.owned-continuity.json | 4295 | c67576d56c9cbc125865a5c86fe54bec564d6df43e41febb83351214a08d73c5 |
+| g2_unequal_speed.authored-request.json | 884 | 00329c6f7dac48dbd4d308e0ca21342583df177ae06bec22edc7d2eda6c603fe |
+| g2_unequal_speed.owned-continuity.json | 4327 | 2c34ffd5cac2ed778ac26bb8e440390cf465be76a5451948b0d3f89facba2788 |
+| singular_source.source0.css | 183 | 6f4e5eae6b663aea8b15382d46c62f9ddc6669b6d0029ca68baf4598ed62d0be |
+
+Private source/realNullEngine feasibility first0 preserved in evidence-next-endpoint-babylon-plan/summary.json: two complete public native query/wholevalidator matches, actual two LinesMesh9vertices/8segments perpair, targetpositions/nativeparameters match neutral, total4mesh/geometry/automaticline materials eachonce/finaldouble, callerMarker/Scene live before private teardown. CPU planning is not actual HTTP/WebGL2 proof. Current eight original hashes rechecked; no input simplification or copying pending1053code as a prerequisite.
+
+Public CAD inspectCurveEndpointContinuity(request.first,request.second,request.options) and validateCurveEndpointContinuity(owned), complete whole saved outputs/source/model/Curve/degree2/poles/knots/weights/order/signbits preserved. Two cases retain left[-1,0],right[0,1],slower[0,2],endpoint/traversal/signs/numericfloors. C2 pair allC/Gtrue; unequal-speed C0/G1/G2true C1/C2false/D1[1,0,0]/[.5,0,0],D2[0,2,0]/[0,.5,0]/residuals.5,.75/curvaturevectors[0,2,0]1/mm. Authentic stationary183byte source compiles then native query genuinelyREGULARITY/causeREGULARITY. Native degree5 queries do not widen degree1..3 adaptive display. Readout is local observed native conditions, no joining/welding/globalG2/mesh-derivedquery/certificate.
+
+Existing public source0 native and Babylon entries/options sourceVersion0,countU2/countV2,unitsPerMillimeter.001,curveDisplay{version:1,chordToleranceMM:.01,maxSegments64,maxDepth16}; no capacity profile needed. Native source two separate contexts and completequerydata remain CPU-owned and readable after displaycleanup. No source/coordinate/placement remapping. Automatic LinesMesh owns its material, no shared/caller material replacement. CallerEngine/Babylon9.29.0/Scene/canvas/FreeCamera all host-owned, useRightHandedSystemtrue.
+
+Fixed actual viewport1000x640, FreeCamera ORTHOGRAPHIC, bounds left/right±.00125,top/bottom±.0008; position(0,.0005,.01),target(0,.0005,0),Yup,minZ.0001/maxZ1. Explicit firstline magenta/second yellow colors only; nativepose/depth/order default remains. Separate caller green standing sphere/box marker near(.00115,-.0002,0),radius.000025 or equivalentboundedsize. Caller marker/material/geometry, Engine/Scene/camera disposal counters real-instance0; no annotation resources. Fix marker concrete mesh choice beforebrowsercode (Sphere diameter.00005/segments8 is fixed), no source refit or actioncamera changes. Await real Scene/shader readiness before first pixel observation; no fabricated render readiness.
+
+Example fixture exports PINS/loadFixtures/actual refusal builders. Checkpoint exports options/createContinuityHost(scene) with admit(caseInput), getters native/results/records,snapshot()/dispose(), and actual left-handed refusal helper. Validate actual nativequery pluswholeowned beforepreparing realpublic BaroCADBabylonLoader.parse results. Babylon parser registers meshes in suppliedScene: disable each returnedcandidate immediately during synchronous staging; do not claim detachedThreeGroups. Track actualmesh/geometry/material immediately afterrealparse. Bothvalid results prepared before enablingcandidatepair, mountingacceptedreadout and disposingoldpair before next render. If secondpreparation fails release firstcandidate only and retain oldaccepted pair; this neednotclaim injectedallocatedfailure unlessactuallyrun.
+
+Observer uses realmesh/material onDisposeObservable and actualgeometry-instance dispose wrapper calling original once peractual call; no global/prototype patches, inventedreturnedfields, fakeallocation counters. Mesh nativeidentity uses metadata modelName/curveId/source qualification; resourceuuid/name are separate. Totaltwoadmissions four LinesMesh/geometry/automaticmaterials; finaldoublecleanup each1. NullEngine and browser run same controller/fixtures and genuine APIs, not mocked engine/admission.
+
+Seven actual before-candidate UI refusals: nativepoleX+.125 withoutsourcechange BINDING; duplicatequalification IDENTITY; endpointmiddle INPUT; budget1 BUDGET; changedanalysis.c2 OWNED; authenticstationarysource REGULARITY withcause; existing targetparse rejection from a separate actual left-handed candidate Scene on sameEngine, RangeError. AcceptedcallerScene staysright-handed. CandidateScene tracked/disposedonce in finally, containszeroLoadercreatedmeshes/materials after actual guard, neverdisposescallerEngine/Scene. Sixnativefailure builders plusownedrepeataftersecondcase; native/report/acceptedScene/fullRGBA/frame/liveresources stay. LHcandidateScene actualresources and statecleanup recorded separately, not fournormalpairownership.
+
+FourCSS originalCAD dataURLs are served from exact copieddiskbytes/textplain/actualContentLength by already-owned Viteconfig before CSStransform; eight realHTTPpins/hash needed. Standardpublicmodule/JSON Viteresolution, no alias/newcondition/prebuild. One focused actual source/file/API/NullEngine flow and one headed actual Babylon9.29.0HTTP/WebGL2 flow. Commands Node22PATH: `node packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-babylon-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1070-loader/node`; `pnpm exec vite --config packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-babylon.config.mjs --host 127.0.0.1 --port 5200 --strictPort`; URL /packages/barocss-cad-interop/examples/native-curve-endpoint-continuity-babylon.html. Actualownsourcegraph/0dist counts recorded, no guessedgraph acceptance. Own CAD/interop dist absent beforeafter; no library builds/emittedtype claims.
+
+Verify eightbytes/hashes/fullnativequery/owned/models/nativeknots/poles/weights/signedbits,actual9vertices/8intervals/nativeparameters/.001positions/indices/metadata/worldposes, two independentvisible Curvepixelcontributions bothcases. Compare full spatialtrace/buffers/isolatedRGBA/combinedRGBA across nativeparameterspeedchange; record actualpixel/hash/equality after observation, do not infer fromThree. ShownativeD1D2/C1C2 changes/numericfloor/traversalpolicy/unitcorrectness. Actual7refusals+OWNEDaftersecond retainacceptedstate/caller; normal4mesh/geometry/automaterials events1/double, LHcandidateSceneevents1 separately, callerEngineSceneCameraMarkerGeometryMaterial0/postcleanup actualcaller pixels/render/context/GL. NativeCPUreadable, actualsourceURLs0dist/console/GL/screenshots/firstfailure and repair/parent→child inIssue/#674; closeownhostonly. Sole Integration adopts exact16pathdelta then records mergedacceptance beforeclosure. #801held; prepared1067waitsactual1057acceptance. No productpush/PR/npm/release/certified/globalCAD/picking/other-engine/publication claim.

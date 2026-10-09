@@ -83,10 +83,20 @@ Actual saved-source flow covered a rational curved split, a disconnected pair an
 node examples/cad-nurbs/exact-boundary-face-adjacency-demo.mjs --source EVIDENCE_DIR
 ```
 
-## Closed exact quad-patch incidence — active #1057
+## Closed exact quad-patch incidence — #1057 native complete
 
-[Frozen contract](https://github.com/barocss/barocss/issues/1057#issuecomment-6083652748) at immutableparent39fe2200. Implementation is active; no new runtime pass is inferred.
+[Native receipt](https://github.com/barocss/barocss/issues/1057#issuecomment-6084073719), immutable39fe2200 → cleanfc54be6d3eb3515be13b71240a02488fd6445235. First affected build/source-file flow passed three families/20 refusals,145sourceinputs/146compiledJS/EIGHTpublicnames. Integration/consumers remain separate.
 
-The operation composes existing exact pair proofs across2..6 source-qualified FaceBundles. Exactly2N pairs cover all4N local boundaries once. Complete budgets/IDs/Face connectedness precede child work. Each of up to12 actual children receives2 assets/1pair and keeps its entire original open report/free boundaries. Global closure derives only from explicit actual endpoint-class associations and a complete qualified Edge/Face/vertex-link graph. Vertex-link degree counts arc multiplicity and allows two-node parallel-arc cycles. Euler is diagnostic; no forced sphere/volume.
+`buildClosedExactPatchShell(assets,pairs,options)` composes unchanged exact pair proofs across2..6 source-qualified FaceBundles. Exactly2N pairs cover all4N boundaries once. Options shellId/resultIdPrefix/maximumPairEvaluations/maximumObservationPairs use prefix<=5,max12children/36observations. Complete budgets/IDs/Face connectivity precede child work. Each child has2assets/1pair and retains its ENTIREoriginal open report/free6 boundary data. Parent1013API/caps/ownedreport remain unchanged.
 
-`buildClosedExactPatchShell` and its full owned validator will return originalassets/pairs/options/fullpairResults/globalgraph/report. Options shellId/resultIdPrefix/maximumPairEvaluations/maximumObservationPairs have prefix<=5,12children/36observations. Parent1013 API/limits/owned report schema remain unchanged. Closed and abstract incidence-manifold status stay distinct from geometric embedding/self-intersection/inside-outside/Solid. This is a Boolean foundation; general3D Boolean remains open.
+Global endpoint union uses actualchild class members and exactqualified source/Face/vertex/pointbits, not coordinate welding. EveryEdge has distinctends/twooppositeuses; alloriginalentities areaccounted. EachFaceCORNER contributes a vertex-link arc(previousGlobalEdge,nextGlobalEdge). Degree includes multiplicity; connectedorienteddegree2cycles permit2-nodeparallel-arclinks. The wholeownedvalidator reconstructs everychild/source/globalgraph/link/counter. EulerV-E+F is diagnostic, not a forced sphere/volume.
+
+Actualsix p2/p2 warpedpatches give12Edges/8Vertexclasses/triangularlinks. Boundarymidpoint[5,10,1] differsfromchord[5,10,2]. Publicinteriorpoleedit changes actualSurfacecenterz10.5→11 withunchangedboundary/graphbits. Abstracttwo-Face flatpillowcloses butSTILLSolidfalse/noembeddedcertificate. Disconnectedcomponents/missingpairs/repeateduses/nativeSource/orientation/gap/middlepole/budget/getter/owned tamper refuseatomically. ExistingaxisBoxShellbuilder genuinelyrefuses canonicaldegree1unitrectangle requirements.
+
+At12pairs, summedchildDIRECTcounts are compile24/Facevalidate24/boundaryextract24/reverse12/obspairs36/D0calls72/D1calls72. Rootchildcalls12; parentinternalworkexcluded. Wholepayload1Mvalues/depth64/arrays8192/fields64/source262144 canrefuseoverlargeproofs. OriginalC1/degree1..3/grid16²/source/Facecorner profiles apply unchanged.
+
+Reportsclosed/orientedabstractincidencemanifold are DISTINCTfrom geometricembedding/selfintersection/insideoutside/occupiedvolume/Solid. GeometricValiditynot-certified/solidfalse remain. General3DBoolean stillneedsoriginal intersections/trims/classification/geometricvalidity. No source/use/pcurveID invention, tolerancehealing or renderer claim.
+
+```sh
+node examples/cad-nurbs/closed-exact-patch-shell-demo.mjs --source EVIDENCE_DIR
+```

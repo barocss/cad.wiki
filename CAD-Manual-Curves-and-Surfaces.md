@@ -1249,3 +1249,9 @@ node examples/cad-nurbs/curve-endpoint-continuity-demo.mjs --source EVIDENCE_DIR
 ```
 
 Integration/consumers/publication remain separate from these native receipts.
+
+## V-linear Surface–finite Plane section — active #1069
+
+[Frozen contract](https://github.com/barocss/barocss/issues/1069#issuecomment-6084550158), parentfc54be6d. Implementation is active; no native pass is claimed. The first profile is UBezier1..2/Vdegree1, original nonunit domains and whole original Source0 models, exact affine2x2 equal-weight Plane, and strict opposite V-column plane signs across the whole strip.
+
+Exact rational Bernstein construction and exactly represented native-range derived weights yield degree2p world/PlaneUV and degreep+1 SurfaceUV. UV curves are dimensionless JSON sidecars, not world mm Source0. Exact Cartesian nearest-even rounding and positive-weight/Lipschitz bounds constrain whole coefficient-defined model gaps to1e-7mm. Upward Float bounds include subnormals; operation/GCD/bit/string/search limits are explicit. Five actual native D0/D1 world/UV/Surface chain observations remain separate from those model bounds. Global evaluator roundoff, regularity, embedding, trimming/Solid and renderer acceptance remain open. Adaptive samplers still cap degree3.
