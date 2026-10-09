@@ -187,3 +187,7 @@ Actualclean2237b37acf74ff6464f715eb77af5609f8e898b6/codex-issue1100-isolated, ex
 - #801: explicitly held.
 
 [Detailed Loader roadmap](Loader-Product-Roadmap) owns exact contracts and receipts. New readiness releases code dependencies only; actual validation and closure remain tracked. No product push/PR/npm/release.
+
+### #1078 before-code uniform source contract
+
+Selected independent CPUcore at actual merged parent `bf8114e4be163050e9d44f9eed1ae729fcb09478`, isolated codex/issue-1078-uniform-curve-source. New optional native-uniform-curve entry, explicit sourceVersion0/positive scale/uniform version1 count2..129, original Model/Curve and uniform native points/parameters/intervals plus separate F32positions. Seven explicit error codes preserve compiler diagnostics and actual sampling cause; unsafe conversions and collapsed segments refuse. Exactly11 owned paths and five unchanged producer pins; source gate before affected builds, distinct publishConfig JS/emitted-type checkpoint after. No engines/transport/adaptive certificate/section-context acceptance. [Final complete API/error/path/command contract](Loader-Product-Roadmap) and [Issue1078](https://github.com/barocss/barocss/issues/1078) frozen before code.

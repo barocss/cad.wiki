@@ -1450,3 +1450,46 @@ No curved trim triangulation, arbitrary trimmed Surface rendering, world Solid/m
 | `edited.original-support-whole.source0.css` | 511 | `38c9ceee0ffbba81c991ec029424d5471dcfed4481e575e8ad92fac86eb0e656` |
 | `edited.original-plane-whole.source0.css` | 231 | `e70f44cf151ec1d319ad897b3d60a7b427d23b8de3164877847f627b45285292` |
 
+## #1078 final before-code contract — uniform original Curve source
+
+Selected after native1100 completion. Actual clean merged parent **bf8114e4be163050e9d44f9eed1ae729fcb09478**, isolated `codex/issue-1078-uniform-curve-source`, attached `/Users/user/.codex/worktrees/uniform-curve-source-1078/barocss`. Existing accepted CAD compiler/curveDomain/sampleCurve are the dependency. No1069 operation replay, no unmerged Loader/provider branch composition. Current AGENTS/policy/identity checked; easylogic <cyberuls@gmail.com>. Node22 offline frozen install exited0; both own dist absent; shared render/kiosk/root/lock/policy preserved.
+
+### Frozen public API
+
+New optional `@barocss/cad-interop/native-uniform-curve`, development source import/types `./src/native-uniform-curve.ts`, publishConfig import `./dist/native-uniform-curve.js` and types `./dist/native-uniform-curve.d.ts`. Existing exports unchanged. Runtime exports only `parseBaroCadUniformCurveSource(source, options)` and `BaroCadUniformCurveSourceError`; type exports `BaroCadUniformCurveDisplayV1`, `BaroCadUniformCurveSourceOptions`, `BaroCadUniformCurveSourceResult`, `BaroCadUniformCurveSourceDiagnosticCode`.
+
+Options exact own enumerable data fields `{sourceVersion:0, unitsPerMillimeter:number, uniformCurveDisplay:{version:1,count:number}}`. Plain Object.prototype or null prototype only; reject accessors, hidden/symbol/unknown/inherited/class/array/missing fields without invoking getters or coercion. Count integer2..129; positive finite scale; snapshot both levels before source work. Null-prototype own data is valid. No optional defaults, Curve adaptive options or nativeCapacity.
+
+Result exact shape: `format:'barocad-uniform-curve-preview', version:1, mode:'uniform-original-parameter', source:string, model:Model, curveId:string, options:BaroCadUniformCurveSourceOptions, domain:[number,number], parameters:number[], pointsMM:Point[], intervals:[number,number][], positions:Float32Array, quality:{approximateDisplay:true, adaptiveErrorBound:false, geometricValidity:'not-certified', topologyCertified:false, solid:false}`. Model retains original single Curve; native points/parameters/intervals are independent copied CPU data. Options snapshot is independent. Renderer positions are derived exactly once from each original point and supplied scale. No surface/report/pick/GLB/transport/dispose/engine import/adaptive certificate. Caller owns CPU data through GC.
+
+`BaroCadUniformCurveSourceError extends Error`: readonly `code:BaroCadUniformCurveSourceDiagnosticCode`, `diagnostics:CadDiagnostic[]`, `cause:unknown`; constructor `(code,message,diagnostics=[],cause?)`; name is exact class name. Codes:
+
+- OPTIONS: any invalid option structure/value, checked first with getter0.
+- SOURCE: compiler refusal, preserving actual CadDiagnostic array; compiler remains authority for source type/dialect/length/IDs/knots/weights/coordinates. No new source-size budget or weakened parser limits.
+- PROFILE: compiled Model must be version0/mm and exactly one Curve, degree1..5 (accepted CAD poles2..64 remain). Reject Surface/multiple objects; never truncate.
+- SAMPLING: actual curveDomain/sampleCurve exception (retain cause), sample count mismatch. No resampling.
+- PARAMETERS: domain or parameters nonfinite, nonincreasing, outside domain, or endpoints not Object.is-equal to original domain endpoints; refuse narrow-domain duplicate samples.
+- POSITIONS: nonfinite native/scaled/F32 coordinate, original nonzero→scaled binary64 zero or scaled nonzero→F32zero; original source/native values unchanged.
+- SEGMENTS: any adjacent target XYZ equals, including constant Curve or Float32 collapse; no skip/repair.
+
+Uniform interval pairs are the actual ordered adjacent original parameters. Match public sampleCurve exactly, preserving endpoint and signed-zero bits. Degree4 primary fixture count2/17/129 means1/16/128 intervals, no adaptive chord-error claim. Native domain can be nonunit/negative/signed-zero if valid and samples remain ordered. Legitimate zero/native signed zero are allowed when complete segments remain distinct.
+
+### Exactly eleven owned paths
+
+1. `packages/barocss-cad-interop/src/native-uniform-curve.ts`
+2. `packages/barocss-cad-interop/package.json` (only new optional development/publishConfig entries)
+3. `packages/barocss-cad-interop/README.md`
+4. `packages/barocss-cad-interop/test/uniform-curve-source.test.mjs`
+5. `packages/barocss-cad-interop/examples/native-uniform-curve-source-verify.mjs`
+6. `packages/barocss-cad-interop/examples/native-uniform-curve-source-fixture.mjs`
+7–11. Five exact original files under `packages/barocss-cad-interop/examples/native-uniform-curve-source-data/`: polynomial.actual-world.source0.css, polynomial.authored-request.json, polynomial.owned-section.json, polynomial.surface-uv.dimensionless-sidecar.json, polynomial.plane-uv.dimensionless-sidecar.json.
+
+Five byte/hash pins remain exactly the original Issue table (253/1425/29713/310/290bytes). Original source is degree4 poly_world/domain[0,1]/weights24000. Four other context files stay unchanged opaque data; no section builder/whole-validator/parent/dualUV semantic acceptance. No other product path/CAD/kernel/legacy native.ts/target/shared root/lock/policy edits.
+
+### Actual verification gates
+
+First source-only public entry gate, before build: five hash pins, compiler original Model/bits, real sampleCurve counts2/17/129 points/parameters/domain/intervals and exact F32 scaling, result/options independence, degree1..5 representative inputs including degree5/nonunit/signed-zero domain, safe zero/signed-zero/F32 subnormal components, actual options SOURCE/PROFILE/narrow duplicate PARAMETER/constant/collapsed/F64-underflow/F32-underflow/overflow refusals and getter0. Retain every original input across refusal. Observe own source module closure/0dist and no target-engine code; source fixture/publicesbuild resolution uses ordinary existing entry, no aliases/prebuild/new condition. New API absence at parent is expected before implementation, not an unexpected failure. Do not mirror the implementation or synthesize sampler outputs.
+
+Commands Node22: `node packages/barocss-cad-interop/test/uniform-curve-source.test.mjs --output EVIDENCE_DIR`; `node packages/barocss-cad-interop/examples/native-uniform-curve-source-verify.mjs --mode source --output EVIDENCE_DIR` only if it is the single source harness, not an unnecessary repeat. After actual source gate: CAD build:library, interop build:library, interop type-check, interop lint. Explicit distinct compiled checkpoint `node packages/barocss-cad-interop/examples/native-uniform-curve-source-verify.mjs --mode compiled --output EVIDENCE_DIR`: use actual publishConfig import/type entries, observe emitted ownJS and declaration resolution/no source resolution, zero actual type diagnostics for public options/result/function/error/code types. Explicit compiled mapping is checkpoint infrastructure, not development source aliases or an independent packed install. Dist created only after source gate. Record first exits/logs/failures and scoped repairs; no broad historical tests/workspace campaign/verify-local.py. Browser/engine/HTTP/packed/registry not required or claimed by this CPUcore.
+
+Primary owns freeze, source/compiled evidence, affected gates, final review/commit/receipts/Wiki. At most two helpers with disjoint ownership: runtime/manifest/README versus test/fixture/verifier/five data. Neither commits, writes GH/Wiki or touches shared files. Exact parent→clean child11path delta in Issue and sole674 handoff. Native complete/actual merged availability/pending integration validation/publication distinct. Next prepared1089 owns actual Three adapter and full1069 context;1094/1106 are independent ready examples.801 held; no product push/PR/npm/deploy/release.
