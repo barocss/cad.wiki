@@ -16,7 +16,7 @@ Read the [family specification](3D-Library-Specification), [capability map](3D-C
 | Selected assembly consumer, [#874](https://github.com/barocss/barocss/issues/874) | `b8fd90668c6408601932588e8947364de22e1980`; actual four selected instances from six native instances, six GL captures | `5e79457b37817d2a855940ab9b15b1c351e5be4d`; [acceptance](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709); CLOSED | Bounded example consumer; not 32-instance capacity, mates or another module's adoption |
 | Opaque material shorthand, [#974](https://github.com/barocss/barocss/issues/974) | `73c895bd1ca5a3747aa693a53ce46d4326704021`, parent `d1a6cd97dbe51c5f30d85a367547ccb1b8281ced`; [CPU completion](https://github.com/barocss/barocss/issues/974#issuecomment-6079181993): five fixtures, 15 refusals | `2b1ebab4bed2f8c56f146e1a7a3c652d4a2b0c21`; [acceptance](https://github.com/barocss/barocss/issues/974#issuecomment-6079333498); CLOSED | CPU compiler acceptance, not new material pixels |
 | Typed compile-time material locals, [#975](https://github.com/barocss/barocss/issues/975) | `1c5c8ff805c6198ab39a55cadb318fbb6670886c`, parent `5e79457b37817d2a855940ab9b15b1c351e5be4d`; [CPU completion](https://github.com/barocss/barocss/issues/975#issuecomment-6079283466): four fixtures, 20 refusals | `a1c89e604287d1204a8f6c1c7ad66f6507cbc759`; [acceptance](https://github.com/barocss/barocss/issues/975#issuecomment-6079363842); CLOSED | CPU authoring only; shorthand preserved on the adopted parser |
-| Qualified native Shell scene, [#941](https://github.com/barocss/barocss/issues/941) | Current implementation claimed on `2c7c00dce40390e834ec40b85f3490ba9797e550`; [frozen contract](https://github.com/barocss/barocss/issues/941#issuecomment-6079350439) | Dependency #908 accepted; no #941 completion/adoption claim | One through four complete native leaves sharing one depth scene |
+| Qualified native Shell scene, [#941](https://github.com/barocss/barocss/issues/941) | Native functional COMPLETE, `2c7c00dce40390e834ec40b85f3490ba9797e550` → `abe3b5076dbf7d99049604b7c780618a8e8a5fed`; [actual receipt](https://github.com/barocss/barocss/issues/941#issuecomment-6079499385) | Ready immutable handoff; no Integration receipt at this check; OPEN | One through four complete native leaves sharing one depth scene; Viewer/Loader adoption separate |
 
 The prior #874 access error said policy verification failed. It did not prove deliberate administrator blocking. After the owner's permission change and app reopen, actual access succeeded at the same `http://127.0.0.1:52215/` in-app target. #908 and #874 now have separate native and adopted-head actual receipts. Preserve the prior denial and first failures as history; do not repeat completed flows solely to update this page.
 
@@ -84,7 +84,9 @@ Copied original entries/ref/native/appearance, options and aggregate bounds rema
 
 **Limits:** complete admitted leaves, no union/welding, assembly pose, implicit first-leaf selection, graph mutation, topology certification or persistent naming. Aggregate capacities must be explicit and refuse over-budget scenes; the single-mesh limits must not be multiplied silently.
 
-**Next gate:** clean native #941 runtime receipt → sole Integration adoption → named consumer Issue. GPU continues another ready independent owned card while serial adoption proceeds.
+**Current completion:** five owned files at `abe3b5076dbf7d99049604b7c780618a8e8a5fed` supply the frozen public scene API. First affected build exited2 on TS2551 descriptor typing; one type annotation repaired it, then build exited0. The actual same-target WebGL2 flow passed on its first UI execution: nine cases, six refusals, original uploads/qualified identities retained. One depth clear and all triangles before all true-edge lines were observed. The nearest cap RGB[227,168,24] won in both forward and reversed whole-scene order; the farther cap alone was RGB[203,48,36]. Context-loss retention and double disposal ended with all seven resource classes0. The [native receipt](https://github.com/barocss/barocss/issues/941#issuecomment-6079499385) preserves exact inputs/hashes, first failures, actual outputs and unchanged single-mesh code. The immutable delta was handed to sole Integration and actual Viewer/Loader consumers once; integration, consumer adoption and publication remain separate and unclaimed here.
+
+**Next gate:** sole Integration adopts the exact native delta and records its own affected build/short actual flow. GPU selects independent owned work while that serial adoption proceeds; it does not repeat #941 proof as a roadmap campaign.
 
 ## 6. Phase C — true-edge and selection consumers
 
@@ -108,7 +110,11 @@ Copied original entries/ref/native/appearance, options and aggregate bounds rema
 
 **Limits and exit:** no textures, implicit UV mapping, PBR, arbitrary GLSL, alpha sorting, deformation or commercial color accuracy from the current opaque prototype. A concrete Issue and frozen contract are required before code; this phase is a direction, not an implemented API or automatic backlog card.
 
-## 8. Responsibility and adoption map
+## 8. Next bounded candidate — derived cloth display
+
+GPU [#979](https://github.com/barocss/barocss/issues/979) proposes one explicitly derived simulation triangle layer alongside native geometry in a shared depth scene. It follows Physics #825 and actual Viewer consumer #978, with exact public API/input agreement required in #979 before implementation. The current proposal is **not frozen, implemented or integrated**. Simulation positions/normals/layer identity must remain separate from original CAD F64/source/control/UV/IDs and native picking authority; never retag cloth as a Surface/PreviewPacket or simulate a native source revision. Freeze actual source versions, metre-to-scene conversion exactly once, fixed topology/work and array/GL limits, same-step/stale/revision admission, two-sided visual material, copies, atomic retention and clear/disposal ownership from real providers. One future affected build and short actual provider-step → derived frame → own WebGL2 shared-depth/face/refusal/cleanup flow will establish only that bounded consumer. #979's proposed capacities and earlier timing language are not executed evidence or permission for a p95/performance campaign; the current gate stays implementation → affected build → one meaningful actual flow. No solver/kernel replacement, tearing/general deformation framework, native topology certificate or release is implied.
+
+## 9. Responsibility and adoption map
 
 | Owner | Writes and accepts within its lane |
 |---|---|
@@ -119,7 +125,7 @@ Copied original entries/ref/native/appearance, options and aggregate bounds rema
 | Integration | Sole integration checkout and shared root/lock/static/policy writer; serial exact-delta adoption and its own affected build/short flow receipt. |
 | Planner | Receives newly created GPU Issue notices and maintains family coordination; not GPU execution-order approval. |
 
-## 9. Delivery artifacts and next-Issue rule
+## 10. Delivery artifacts and next-Issue rule
 
 1. **Select:** inspect actual local source, canonical spec/capability map and current Issue receipts. Reuse a ready owned Issue. If none covers the next evidenced roadmap gap, search for duplicates and create one bounded owned Issue. Record the scenario, existing-capability result, dependencies and minimum gap. Notify Planner which new Issue was created; do not wait for Planner FIFO approval.
 2. **Freeze:** Issue/Wiki contract names exact parent, owned paths, public API/DTO/schema/profile/versions, frame/units/identity/copies, budgets/errors/compatibility and one actual acceptance flow before code. An unresolved provider stays unresolved; select another genuinely ready task.
