@@ -205,3 +205,11 @@ These rows define outcomes to turn into bounded Issues. A planned row is not a s
 ## Integration checkpoint — #1015, 2026-10-10
 
 Exact native13626328→b4561ba5 was adopted as a four-path aggregate at `421afe93917673bbe9f56a4dc714cf0516b85415`; [receipt](https://github.com/barocss/barocss/issues/1015#issuecomment-6083724136). Full CAD/cad-nurbs bases matched the non-ancestor parent, including the accepted source-default manifest, and resulting owned blobs match the child. First CAD build and first actual source/request/result/assembly/cold-file plus published compiled consumer passed: 4 families, 29 refusals, 10 native point receipts, zero getters, 142 source inputs and five new public names. Changed-coefficient713 rebind still refuses stale references. No renderer/Boolean/Solid/publication acceptance is implied. #1026→#1031 remains the next CAD chain.
+
+## Integration checkpoints — #1026 and #1031, 2026-10-10
+
+#1026 exactb4561ba5→3107af54 adopted at `e602d9cadd5d4c0858cb536ee67d0e4171bbfb87`; [receipt](https://github.com/barocss/barocss/issues/1026#issuecomment-6083768732). First build and first actual source/native derivative/independent polynomial/cold-file/public compiled flow passed: 10 families, 22 refusals, zero getters, 143 source inputs and eight public names. The actual2^-538 domain with separately underflowed span² passed native D2 and finite scaled subnormal poles. Existing adaptive degree1..3 remains; no global regularity/G2/accuracy certificate.
+
+#1031 exact3107af54→39fe2200 adopted at `aa2d507a860748f422ed1de99047df74cdc7746b`; [receipt](https://github.com/barocss/barocss/issues/1031#issuecomment-6083797215). First build and first actual source-qualified endpoint/D2/curvature/cold-file/public compiled flow passed: 11 families, 20 refusals, zero getters, 144 source inputs and eight public names. Original Model1 bits/traversal/units and actual667 formal C0 join remain; unsafe/stationary native causes were preserved. Local C/G observations do not weld curves or certify global G2/topology/Solid.
+
+Both were four-path exact aggregates with full owned-base matches and resulting child-blob equality. Accepted source-default manifests and explicit published compiled JS/declarations remain. No build/flow repair/replay, renderer/editor/Boolean or publication claim.
