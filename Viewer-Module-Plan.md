@@ -86,9 +86,17 @@ Existing [GPU #941 native receipt](https://github.com/barocss/barocss/issues/941
 
 **Acceptance after delivered dependencies:** compiled Viewer and actual WebGL2 step0/60/240 metre conversion, original CAD/shared depth, both sheet faces, copied arrays, invalid/stale/idempotent controls, atomic retention and normal resources0. The host solver/playback and measured sampled triangle/sphere loss belong to #981's separate gate; submission CPU timing is not GPU completion or calibrated fabric quality. Freeze exact Viewer names/paths before code, after #978/#979 public/native/Integration receipts exist. Current stage: **existing Issue with both public producers locally available; final Viewer API/implementation and actual consumer gate remain**.
 
+## Prepared keyboard workflow: cancel an active handle preview — #1020
+
+[#1020](https://github.com/barocss/barocss/issues/1020) records the actual UI-08 gap: the current body-list host has pointer cancellation but no keydown/Escape gesture handler. Existing #916 canvas selection keys do not own DOM Move/Y-yaw preview state. Integrated #962/#969 provide the needed local helpers; no new GPU/native/package API is required.
+
+The before-code host contract cancels only an active captured Move/Y-yaw preview on unmodified, nonrepeat, noncomposing Escape outside editable controls. Use the abortable capture-phase host listener, release capture, clear the private gesture and reproject handles without a full property/list render. Preserve numeric draft text, focus, primary selection, fit membership, source, camera and poses. A later pointerup cannot commit the cancelled preview; a fresh gesture remains usable. Outside an active gesture the host does not intercept Escape. Dispose removes the listener.
+
+Acceptance is actual physical Move and Y-yaw previews followed by physical Escape, state/pixel/capture retention, ignored modifier/repeat/composition/editable controls with honest physical-versus-dispatched labels, fresh-gesture recovery and normal one-context/GL0/resources0/browser logs0. Scope is the existing example app/HTML/README only. Stage: **specification prepared; no implementation yet; queued after current #987/#980 or selected if a real dependency blocks another planned scope**.
+
 ## Further requirements with explicit readiness gates
 
-- **Keyboard cancellation and accessible controls (UI-08):** F/Escape exists for a focused canvas; an active DOM gesture needs a separately specified focus/Escape/cleanup path. Prepare a bounded child after the current pointer controls integrate. Verify actual keys on canvas, handles and text input; avoid clearing unrelated text drafts or changing accepted poses during cancellation.
+- **Keyboard cancellation and accessible controls (UI-08):** prepared #1020 owns active DOM gesture Escape cancellation. Broader shortcuts/accessibility need separate actual gaps; preserve text drafts and accepted poses rather than introduce a global key interceptor.
 - **Multi-selection (UI-04):** first agree a public GPU/Viewer highlight-set and qualified selection DTO, limits, ambiguity and visibility behavior. One selected-ref field or host-only array does not prove multiple displayed selections. Combine original fit-set #912 only after selection authority exists.
 - **Topology selection (UI-03):** requires actual original face/edge/vertex providers and compatible display lineage; sampled Surface triangles and Curve IDs cannot be renamed native topology. Track the native/backend gates before an executable child.
 - **Workplane/grid/snapping (UI-06):** requires a stated authored frame and actual native constraint/snap authority. Prepare only after the user task and backend contract are available; a decorative overlay does not close this requirement.
@@ -102,6 +110,7 @@ Existing [GPU #941 native receipt](https://github.com/barocss/barocss/issues/941
 | [#980](https://github.com/barocss/barocss/issues/980) cloth frame bridge | Exact spec frozen; providers accepted | #987 integrated; implement the published Viewer contract | Real copied Physics frames, one conversion, preservingV1/shared depth/retention |
 | [#997](https://github.com/barocss/barocss/issues/997) native assemblies | Pre-created planned design | Freeze atomic posed admission/state/compatibility and exact paths | Four qualified instances from original graph, world/native authority and whole-candidate refusal |
 | [#998](https://github.com/barocss/barocss/issues/998) native Shell scene | Pre-created planned design | Freeze native graph association/mode/camera/pick/lifecycle | Genuine hole/components/empty/shared depth and primitive↔Shell transaction |
+| [#1020](https://github.com/barocss/barocss/issues/1020) Escape gesture cancellation | Exact host scope prepared; no code | Current native controls accepted; select after active work | Physical cancellation without pose/draft/selection mutation and listener cleanup |
 
 Planned Issues are maintained during dependency waits. Readiness follows actual APIs, native and Integration receipts; this table is not a fixed external assignment queue. Select the next useful ready scope autonomously and keep old evidence/stages accurate.
 
