@@ -461,3 +461,59 @@ The first dirty campaign passed 22 cases but used 100 warmup campaigns, so that 
 Next private question: can EXACT identical copied geometry reuse work while preserving every original ID, exclusion, original bits, all-box initial overlap and global-minimum ties under the same single-warmup/2 ms gates? It is unfrozen and unimplemented. Do not discard duplicate fixtures or claim a measured cause/fix. A new contract within existing #830 is required; #1062 already covers later public delivery.
 
 Local Integration `7c8a1446139b02df52c56628da488056d8b3839f` lacks raw e296, new 1817 and Viewer 980/049a as ancestors. Shared render/recording WIP remains untouched. Sole Integration can adopt bc38→e296 and e296→1817 once, or an unadopted aggregate once; never both. Latest #674 permits downstream code after an exact actual merge retaining native proof and the necessary model/API GO. Current Integration UI/Save/Open/recovery remains separately tracked as **merged; integration validation pending** after such a merge. That pending validation does not supply missing query GO. No product push, PR, pack, deployment, publication or release.
+
+
+## CHARACTER-00 exact geometry reuse — bounded native reference GO
+
+[Pre-code contract](https://github.com/barocss/barocss/issues/830#issuecomment-6086709289); [actual native receipt](https://github.com/barocss/barocss/issues/830#issuecomment-6087042633). Exact additive native `1817567e02432916295f3d517849a5947f3108d0` → `024442d839eac343076aa336c5525b89d2934bbb`. Clean measured source `69de9359d220699287fa77d3fe832bca09eb40bb`, branch codex/physics-capsule-reuse-830. Only 26 new Physics-owned research paths. Baseline sweep and raw character files are byte-identical; the prior failing trial remains saved. No package, root, lockfile, CAD, GPU, Viewer or Integration edit.
+
+### Consumer, authority and change
+
+The first consumer remains the authored developer upright capsule query reference. The same 22 scenes, SI geometry, fixed radius/height, query limits, contact/initial tolerances, cap64, output fields and independent references remain frozen. No movement, step-up, slope rejection or source-ID deletion is introduced.
+
+At construction, exactly identical ORIGINAL centre/half-extents/XYZW values share a group using explicit 80-byte little-endian binary64 /160-hex keys. Negative zero and different original near-unit quaternions remain distinct keys. Original boxes, order, IDs, revision and numeric bits remain stored and copied. Each eligible group calls the unchanged scalar sweep once, chooses an eligible original ID, visits all active groups before returning and anchors ties to the global minimum fraction. Excluding the representative does not exclude its other members. No previous-query cache or cross-pose shape equivalence is inferred.
+
+Private diagnostics are copied source/group/member/key counts. A diagnostic callback counts actual scalar calls in controls; it is absent from all measured queries. Serialized key bytes are counts, not measured heap. Query output fields are unchanged.
+
+### Actual numerical, copy and work-count proof
+
+All 22 fixed cases pass in clean Node 22.22.0 and actual Chrome 155.0.8059.39: 13 hits, seven clear queries and two complete initial-overlap refusals. Original input/output bytes, IDs, errors and complete sidecar fields match the immutable baseline. Two full repeats per environment are exact. The independent Hamilton/piecewise/analytic geometry and the unchanged decoder pass.
+
+Nineteen actual refusals plus source/state/output/diagnostic copies, query unchanged, getters0, original signed-zero/near-unit key distinction, representative exclusion, all-box overlap, global-minimum near-tie permutations, stale revision and dispose pass. Actual callback counts show:
+
+| Authored control | Source boxes | Unique exact groups | Scalar calls |
+|---|---:|---:|---:|
+| Identical geometry |32|1|1|
+| Distinct geometry |32|32|32|
+| Excluded singleton |1|1|0|
+
+These counts establish performed work. They do not establish which runtime phase caused the old cold-cost failure.
+
+### Actual serial CPU and constructor observations
+
+Clean69de sourceTreeDirtyfalse, Node invoked from `/tmp`; provenance comes from module location. Helpers stopped numerical work. One full warmup precedes three serial trials of 100 queries per each of 20 accepted named cases. Full query admission/group loop/scalar calculation/returned copies are timed; constructor, independent references, hashes and writes are excluded.
+
+| Environment | Identical32 trial1 p95, ms | Trial2 | Trial3 | Median | Min–max, ms |
+|---|---:|---:|---:|---:|---|
+| Node 22.22.0 |0.205792|0.043709|0.034125|0.043709|0.034125–0.205792|
+| Actual Chrome155 |0.100000009|0.199999988|0.100000009|0.100000009|0.100000009–0.199999988|
+
+Every case/trial meets 2 ms. Node overall maximum is 0.263875 ms, STEP_GRAZE trial1. Chrome maximum is 0.200000003 ms. The observed minimum positive Chrome clock increment is 0.099999994 ms, measured after timing. Small browser values are quantized observations. Node/browser costs are separate; no GPU/FPS or cross-session speedup factor is claimed.
+
+Construction is separately observed after query timing, one observation per fixture. Identical32 source/group1 takes 0.193875 ms; maximum across 22 constructors is 0.346459 ms. The retained serialized geometry count is 80 bytes/group. No constructor budget, heap, allocation/GC or phase attribution is claimed.
+
+### Actual Chromium and portable raw data
+
+The driver launches its own Chrome and ephemeral loopback server serving only the two Physics reference folders. All cases, repeats, refusals, per-case three-trial cost and exact Node/baseline raw/identity checks pass. Errors and warnings are zero. The inspected screenshot is explicitly a labelled numerical table, not a rendered Physics world or Viewer scene. Its own browser and server close in finally; process exits0. Existing user tabs are untouched. No GPU, world motion or playback acceptance.
+
+Original input5552bytes SHA `198ab5023230c8ab84ffc65aa48ec3064a507489fce9641c10d4854a880806db`; output1496bytes SHA `63e359a7386ff9b1b83d2b79a9f97cf8786efe85c1134b6b527c7ea062c29b8f`. Total7048bytes in the same explicit LE format. The unchanged decoder imports no new candidate/snapshot/fixture and independently verifies all22responses, memberships, norms, fractions and SHA. Saved-evidence decode passes. Firstdirty, clean, browser and original baseline bytes agree. Captured primary buffers contain no negative-zero values; separate signed-zero source controls pass.
+
+First controls/campaign had no failure. Read-only review repaired browser final-gate composition and clock reporting before browser execution, with no numerical behavior change. Final review found no remaining material defect. Plain ESM syntax/module loading and actual query flow were executed; no affected product package build or compiled public query is claimed.
+
+### Admission limits and next public work
+
+This is **bounded native geometric-reference GO** for the selected fixed inputs and checks. The timed32 case has exactly coincident world geometry. Different poses do not group. The distinct32 control proves32calls and copies, but its cost is UNMEASURED. No generic32distinct latency or ordinary asset-instance reuse across poses follows. Public #1062 must freeze the actual demonstrated capacity/cost envelope, or qualify a broader one before claiming it.
+
+#830 stays OPEN for exact adoption and remaining controller/display discovery. #1062 stays PLANNED until actual reference adoption and public profile/API/modules/errors/source+compiled lease; #1064 and #1065 remain later. Physics #1022 typed compiled error identity remains a separate public-consumer gate. No actual Viewer/CAD collision authority or publication GO.
+
+Local Integration `bf8114e4be163050e9d44f9eed1ae729fcb09478` lacks baseline1817, Viewer980/049a and Physics1022 as ancestors. Shared render manifest/recordings WIP is preserved. Sole Integration adopts bc38→e296 raw, e296→1817 sweep and1817→0244reuse once, or one aggregate if unadopted; never both. Latest#674 makes exact merged code with retained native proof available while current Integration UI/Save/Open/recovery remains **merged; integration validation pending**. Native GO is not integrated/fully validated/published status. No product push, PR, pack, deployment, publication or release.
