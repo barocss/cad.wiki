@@ -1,5 +1,7 @@
 # Viewer1090 — selected uniform Curve with whole original source
 
+Current stage: NATIVE COMPLETE/actually verified at989e0cf28f160603e99021f8f0072bf5d114d885 frome401d318; [native6086524060](https://github.com/barocss/barocss/issues/1090#issuecomment-6086524060). Separate product merge and later integrated checks remain pending.
+
 Issue: https://github.com/barocss/barocss/issues/1090
 
 # Viewer selected original uniform Curve from a complete mixed Model
@@ -12,7 +14,7 @@ GPU1055 is CLOSED/actually adopted at ecad28578745a1299833b385c77c8dc181efd496, 
 
 ## Stage and next selection
 
-Exact author contract6086071628 frozen before code; independent1090 implementation selected, no code yet at this checkpoint. Viewer selects this as the next independent ready requirement after native1087. Start from the immutable current native Viewer author after its exact contract is frozen; existing serial native adoption remains separate. Latest owner674/6085589830 permits actual merged provider code plus retained native evidence to unblock consumer work while integrated screen/file/recovery checks stay explicitly pending. Do not mark unrun checks passed or infer Viewer native adoption.
+Historical before-code stage: exact author contract6086071628 frozen before implementation; the current native completion above supersedes its planned status. Viewer selects this as the next independent ready requirement after native1087. Start from the immutable current native Viewer author after its exact contract is frozen; existing serial native adoption remains separate. Latest owner674/6085589830 permits actual merged provider code plus retained native evidence to unblock consumer work while integrated screen/file/recovery checks stay explicitly pending. Do not mark unrun checks passed or infer Viewer native adoption.
 
 ## Exact decisions required before code
 
@@ -86,3 +88,44 @@ Physical source/selector/count/list/query/Select/HideShow/Fit/TurnPan, copied fu
 Native author completion, actual native consumer, exact local merge/code availability and later integrated checks/release are separate stages per674/6085589830. Code-ready1059/1072 mergers f043159f/711aa374 now unblock prepared1075/1080 contracts, but this author chooses1090 first; do not wait for unrunmergedUIchecks or create duplicatecards.
 
 Before any code: the initial original-file SHA transcription was corrected to the exact current sha256 verified against the committed1055 source and local bytes; scopes/DTO/implementation are unchanged.
+
+
+## Native completion and actual evidence
+
+## Native complete — selected Curve with the complete original mixed source
+
+Clean immutable parent `e401d318ea2debfb1164504d0d7662135d929006` → author `989e0cf28f160603e99021f8f0072bf5d114d885`, branch `codex/issue-1090-viewer-selected-uniform`, isolated `/Users/user/.codex/worktrees/viewer-object-tree-935/barocss`. Nine owned Viewer index/README/new-example/original-fixture paths only,503insertions/18deletions. Git author/committer easylogic <cyberuls@gmail.com> and GitHub easylogic verified; clean checkout. Exact [before-code contract6086071628](https://github.com/barocss/barocss/issues/1090#issuecomment-6086071628) / Wiki0a4ee8d preceded code; its initial original-file SHA transcription was corrected against actual bytes BEFORE implementation and disclosed in that contract. Core/index and new example had disjoint ownership; root reviewed combined changes, built and ran actual evidence.
+
+### Public result
+
+Adds loadSelectedUniformCurvePreview(public GPU DTO1,{basis}), copied getState.selectedUniformCurve and curveSampleVersion3. Existing uniformCurve keeps DTO0 and is null in this mode. Public validation reconstructs the WHOLE unchanged original Source0 Model0/mm1..4objects and explicitly selected curveId/parameters/observations. Only one selected Curve is drawn/fitted/picked/posed; other original Curves/Surfaces remain copied CPU authority. Existing native Surface/Curve/mixed-point methods can inspect retained geometry under original refs/domains. Projection/selection/visibility/pose use the displayed Curve only; valid hidden projection returns null after native domain validation. No source truncation, aliasing, adaptive retag, fake native result, additional GPU renderer or constructor.
+
+One qualified complete candidate presents before CPU source/mode/request commit. Success clears unsupported previous modes/layers; failure retains them and pending URL eligibility. Other successful generations/Clear reset DTO1; failed loads preserve it. Actual loss retires this owned backend during loss and retains CPU full source/native queries under sticky GPU refusal; Dispose clears this mode's source/inventory/measurement authority.
+
+### Build and authentic files
+
+First affected Node22 Viewer build and new example/client syntax passed. No manifest/config/GPU/CAD/Loader/Physics/root/shared edit or unchanged provider campaign. Explicit compiled actual browser resolves0ownsrc/168owndist through all transitive publishConfig maps; ordinary source203ownsrc/0owndist. Actual served bundle/input audits and compiled CAD/GPU/Viewer entry/types fingerprints are recorded. Three original1055 files are byte-identical to actual-flow-repaired originals:
+
+- mixed-original720bytes SHA256 efb097a36d4e59127073576a4bf94c6e07aab418e4c18e429dc392c49005f637.
+- mixed-quintic800bytes SHA25655d41e8e7021232f9fb5e92d9dd6305aa7749fc802cdb5dd3aea9ce08468e947.
+- old-single228bytes SHA256a9e358cec37337eb820c78dfc4a5a79927a807e88f3ef93ed0f72455474d98fa.
+
+No producer/constructor or GPU1055 proof was replayed. The accepted1055 provider is already present in the immutable parent.
+
+### Actual HTTP/Chromium WebGL2
+
+First main flow passed seven captures/eleven refusals without product or driver repair. Primary quintic129/33/2, weighted-right33 selector and original weighted-left33 retain full four-object source/coefficients/IDs/weights/domains. Independent rational Bernstein/native points and actual one-scale Float32 upload readback agree; selected-only fit excludes far unshown Surfaces, genuine line pixels and qualified hit retain original native association. Selected/unshown Curve/Surface/mixed native queries, hidden/foreign restrictions, copies/getters0, changed unselected coefficient reconstruction, wrong DTO/profile/count/selector and consumed texture after actual upload retain the old accepted state/pixels/resources. Pose/camera/resize, old DTO0 and Clear boundaries pass.
+
+First extra flow passed four cases/sixteen refusals: full unselected Surface reconstruction versus source, truncated Model refusal, DTO0/Surface-selector/bounds/nested+option accessor getter0 and consumed late texture. Actual previous three-leaf Shell, four-instance assembly and genuine Physics cloth867 positions/1536indices each survive late failure and clear after accepted selected replacement. Reverse Shell/assembly allocation failures retain DTO1. Two held HTTP native URLs prove success supersedes with AbortError while failed candidate leaves the URL winner eligible. One actual blit occurs with old CPU state, then new selector metadata commits. Hidden ref/domain controls remain truthful.
+
+Physical Curve/count/query/retained-CPU/Select/HideShow/Fit/TurnPan and pointer30/14/focused F/Escape passed, with full source and original pose authority retained and controller errors0. Four visible inventory rows show exactly one Selected display and three Retained CPU only; screenshot was visually inspected. Additional genuine nonzero F32-collapse refusal, all-retained measureNativePoints, unshown pose refusal, adaptive0/1, four-body original document, atomic native replacement and DTO1 signed-zero compatibility passed. Consumed Clear failure retains the accepted frame; normal physical Clear removes stale inventory. Normal doubleDispose: onecontext, GL0, all seven tracked owned resource classes0, actual console messages/errors/warnings0 and DTO1/inventory/poses/measurements clear.
+
+First boundary driver correctly hit the existing document limit because its authentic canonical fixture has SIX bodies and the test omitted bodyIds. This was a TEST setup error. Preserve controls-first.js/controls-first-failed.json and its already-passed two physical cases. Only the affected boundary block resumed with explicit current body_0_curve/body_0_surface/body_1_curve/body_1_surface; final controls-final-passed.json passed. No product repair or fake document truncation was used.
+
+Separate ordinary-source visible and compiled all-hidden/empty-viewport contexts each actually started, lost/restored GL, retained copied complete original source/camera and selected/unshown native CPU queries, refused eight GPU operations during loss and three remount/Clear operations after restore, then disposed with actual console0. Lost explicit deletion counters0 are not claimed. All own three browsers/two servers are closed. Private evidence `/Users/user/.barocss-ai/v3/evidence-1090-viewer/native/`: main-basic-passed.json, extra-first-passed.json, first/final controls, source-loss.json, compiled-hidden-loss-result.json, exact drivers/audits/build/console/fingerprints/screenshots.
+
+### Serial handoff and next requirement
+
+OPEN/native complete and actual author verified, not a product merge or publication. Sole Integration must preserve exact e401→989e nine-path delta and prior native code dependencies. Earlier980/997/998/1056/1061/1087 and separate987/1020 are independent native handoffs, not adopted by this result. Shared Integration/inherited render manifest/kiosk work untouched.
+
+Actual GPU1059 mergef043159f/receipt6085656162 and1072 merge711aa374/receipt6085656614 now establish code availability for existing Viewer1075/1080. Their integrated UI/file/recovery follows674 and remains pending, not passed; do not invent another dependency gate. Viewer selects existing1075 original Sphere+native Surface contract preparation next;1090 source-only display does not imply that mixed mode or full editor authoring. No whole-source rendering/Surface material layers, global NURBS approximation/native topology/history certificate, editor Save/Open, product push, deployment or publication.

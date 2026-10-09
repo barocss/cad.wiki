@@ -35,3 +35,24 @@ Exact required provider merge SHA/current public exports and retained native bui
 ## Current code-ready checkpoint
 
 GPU1059 native code is actually present at exactmerge `f043159f971644a0890bded899d092fed8568309`, [receipt6085656162](https://github.com/barocss/barocss/issues/1059#issuecomment-6085656162), verified as ancestor of localdevelopbbfd8b6d. Integrated consumerbuild/UI/file/recovery remains pending, not passed; retainednativeauthorproof and current publicexports permit finalViewercontractwork under674/6085589830. Earlier unadopted/planning entry statements are historical. Viewer chooses1090first, then finalizes this existing card with exact originalauthority/mode/camera/lifecycle/ownactualgate beforecode. No implementation or integratedvalidation is implied by code-ready.
+
+
+## Viewer next selection —contract preparation ACTIVE
+
+Receipt: https://github.com/barocss/barocss/issues/1075#issuecomment-6086551263
+
+## Viewer owner selects the next code-ready contract — after1090 native completion
+
+Actual GPU1059 nativeecad285→249c0a6c is merged at f043159f971644a0890bded899d092fed8568309, receipt6085656162; native actual proof6084434984 is retained. Localdevelop7c8a1446 includes that code and public exports. Integrated build/UI/file/recovery checks remain pending under674 and do not block code consumption alone under authenticated owner6085589830. This is actual code availability, not integrated validation or a Viewer implementation. Existing1072 code711aa374 also readies1080 separately.
+
+Current Viewer author is clean1090native989e0cf28f160603e99021f8f0072bf5d114d885 frome401d318; native/actual1090receipt6086524060 and prior native chain remain independent serial handoffs. Select existing1075 next; no duplicate Issue/renderer/Planner approval. Exact executable Viewer contract still needs to be frozen BEFOREcode. Current static source audit at immutable249c0a6c confirms:
+
+- MixedDepthFrameV0 format/version0/profile sdf-sphere-native-surface-v0/sourceVersion1 has original Source1 string, one qualified Surface packet/color, explicit camera/mmToSceneUnit/translate. GPU compiles exactly one Sphere; original native CAD source association stays host-owned.
+- Public prepareMixedDepthFrame, MixedDepthRenderer/mountMixedDepthScene support complete updateFrame, resize, copied getFrame/readPixels/render/dispose. updateFrame/resize use structured result/retention/unavailable semantics; do not assume a void successful setter or hidden generic camera/fit/clear API.
+- First Viewer input should carry TWO complete original sources plus an explicit selected native Surface ref/options. Rebuild from full native Source0 through the actual Loader/CAD path, validate source/ref/packet association, and copy both authorities before one GPU candidate. Keep Source1 Sphere scene units separate from native mm, convert native once, and preserve all unused original native coefficients on CPU.
+- Freeze named copied mixed mode/state and current CPU native query scope; do not fabricate Surface identity for the Sphere. Explicitly refuse primitive picking/selection if SDF occlusion is unsupported. Decide saved camera and fit-or-refusal from actual provider bounds/limits, mm scale versus native scene translation, dimensions and all prior-mode/Clear/restoration boundaries.
+- Freeze loss-time backend ownership, CPU copies/sticky refusal/Dispose, original source/class/ref/profile/accessor rejection and old-mode late failure/heldURL/onepresentation acceptance. Existing bounding oneSphere/oneSurface,1024axis/1Mp/travel100/camera-inside/clipping refusals remain; no extra particles/cloth/Shell/material/multiSphere claim.
+
+Before provider alignment, preserve1090 branch/SHA/evidence. An independent new author branch may align ONLY already merged1059 code/history; that is not Viewer Integration and must not fold the1090 handoff into an undisclosed delta. Rebuild only actual needed providers in the author checkout before compiled consumer proof. No shared develop/root/lock/render/editor/WIP changes. Exact DTO/paths/negative cases/source-vs-transitivecompiled actual flow go to this Issue/Wiki before implementation. RenderEditor1092 is an independent bounded direct-GPU consumer and does not transfer its app ownership or validate this facade.
+
+No1075 code/build/browser/merge/publication is claimed by this preparation. The prepared card now has a real available provider rather than an unavailable-dependency wait.
