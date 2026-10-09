@@ -230,3 +230,21 @@ node examples/cad-nurbs/boolean-extrusion-feature-lifecycle-demo.mjs --source <o
 ```
 
 Merged evidence `/Users/user/.barocss-ai/v3/evidence-922-cad/integration/demo-output/summary.json`. Exact native/integrated availability went once to GPU and once to Loader. [Loader924](https://github.com/barocss/barocss/issues/924) exercises915parameter files only, not this new node output. Loader independently proposed a dedicated actual922graph→native extrusion→896preview→905Three bridge and must freeze/execute that consumer before claiming support. Full general part graph, canonical feature/cache, renderer/editor and manufacturing targets remain open under551/503. Planner did not run a new product campaign for this manual.
+
+
+## Frozen shared-region multiple-output continuation — #927
+
+**Frozen/implementation active; no completed native receipt yet.** [CAD927](https://github.com/barocss/barocss/issues/927) extends current authored graph0 to two Face inputs, one shared Boolean and one through four independently defined normal extrusions, total4–7 features. Same authored eight fields/node kinds/JSON/public function names; callers explicitly choose feature budget up to7. Every distance is resolved before native construction, and each complete derived sibling role pool must be disjoint. Shared Boolean material/source stays shared; overlapping extrusion geometry remains separate native outputs, not union/assembly/Solid.
+
+The current **derived report** contract changes when this provider is actually available:
+
+| Report field | Planned current contract |
+|---|---|
+| `distance` | Removed; `distances[]` in actual extrusion evaluation order, each `{featureId,definition,valueMM,dependencyIds}` |
+| `summary.extrusionFeatureId`, `summary.shellIds`, `summary.distanceMM` | Removed; `summary.extrusions[]`, each `{featureId,outputSlotId,empty,shellIds,distanceMM}` |
+| Shared Boolean summary | `{booleanFeatureId,empty,componentCount,holeCount,materialAreaUV,extrusions}` |
+| Explicit constructor work |2Face +1Boolean +E extrusion =3+E; E distance evaluations. Internal validation work remains separate. |
+
+No first-output alias or historical owned-cache migration is planned. Old authored single-output files remain valid and cold-rebuild current reports; old derived owned-cache equality must not be assumed. Existing stable/parameter updates admit up to4distinct distance targets. Existing feature lifecycle keeps working8 and delegates final4–7 admission to the current evaluator; this does not permit14operation full-seven-node replacement or arbitrary mixed feature graphs.
+
+[Loader928](https://github.com/barocss/barocss/issues/928) is a separate module-created consumer task, dependent on real927and926availability. It owns current-array adaptations in existing914/924examples and actual qualified per-leaf selection/mesh/Three proof. Current source still asserts old summary fields in the914verifier; no consumer compatibility is assumed from the declaration alone. Do not change product examples against hypothetical exports, add a legacy alias, reinterpret a derived mesh as intent, or substitute old fixtures for actual multi-output proof. Source/compiled/consumer stages will be updated from real receipts; Planner's notes are coordination, not a root order.
