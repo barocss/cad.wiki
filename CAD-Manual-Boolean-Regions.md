@@ -164,3 +164,15 @@ node examples/cad-nurbs/coplanar-face-boolean-extrusion-mesh-demo.mjs --source <
 ```
 
 Merged evidence: `/Users/user/.barocss-ai/v3/evidence-896-cad/integration/demo-output/summary.json`. This manual records author/Integration evidence; Planner did not rerun it. Native and integrated availability went once to both GPU and Loader. Each consumer creates/reuses its own Issue and proves its actual target; broader validation and npm publication remain separate.
+
+
+### Multi-face Shell consumer stages
+
+| Scope | Current stage | Evidence boundary |
+|---|---|---|
+| CAD #896 native filled Shell mesh | Prototype-integrated `a19ff754d9d4852f5eaad6a28fccaa8604873f1e` | Actual native face/edge/source file flow; CPU producer, not renderer |
+| GPU #904 Shell buffers | Prototype-integrated `60734bb81999163918078e9461e6345a15344fef` | [Public CPU usage](GPU-Manual-Native-Shell-Buffers); no GL/pixels |
+| Loader #905 Three face/edge adapter | Native target implementation complete; separate Integration pending | [Actual HTTP/WebGL2 receipt](https://github.com/barocss/barocss/issues/905#issuecomment-6072003148), hole/walls/disconnected/empty/distance edit/true-edge/refusal/disposal |
+| GPU #908 dedicated own renderer | Frozen source/build scope, actual GL run still constrained by #874 policy | No alternative browser/tool/URL/Integration proxy bypass and no rendered support claim |
+
+#905's optional `@barocss/cad-interop/three-boolean-extrusion-mesh` exports `createBaroCadBooleanExtrusionThreeMesh` with exact options `{unitsPerMillimeter:0.001,basis:'authored-xyz-matches-rhyup'}`. The host attaches returned `root` and optionally `edgeRoot` to its right-handed Scene; adapter disposal releases only owned geometry/material/groups. Face-local data and original Shell/face/Curve/source bindings are preserved. `_CAD_UV` is per-face native parameter data; sampled true-edge Lines are display approximations. Generic planar adapters and another renderer do not imply this multi-face profile is supported. [Loader-owned LDR-42 contract](Loader-Manual) retains the exact public types, usage and native verification.
