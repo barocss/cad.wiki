@@ -196,3 +196,20 @@ node examples/cad-preview/circle-prism-workspace-smoke.mjs
 ```
 
 Next [602 shared-height circle graph workspace](https://github.com/barocss/barocss/issues/602) is ready/dispatched after601's real clean native graph/file handoff; GPU first integrates601 once. Multiple-feature edit/Save/Open UI is not implemented in600. Original typed radius driving and lifecycle remain separate follow-ups.
+
+
+## Planned native construction measures — #931
+
+**Frozen, implementation active; no native build/flow completion claimed.** [CAD931](https://github.com/barocss/barocss/issues/931) measures the admitted #888 affine-support, linear-boundary normal-extrusion construction. Source/trim/geometry remains native authority. Proposed public functions are `measureCoplanarFaceBooleanExtrusion` and `validateCoplanarFaceBooleanExtrusionProperties`, with an owned Error/DiagnosticCode and Options/Component/Report/Result types. Exact clean native parent is `3b8f7d4fadf62a884db9810f7065e7c02bc6ebcb`; only the new CAD leaf/index/README and one native demo are owned by CAD.
+
+The frozen calculation uses signed original canonical trim loops: outer area contributes positively, hole area negatively. First UV moments use an outer-point shift to reduce cancellation. Actual native support D1 at each component centroid supplies the constant affine area Jacobian. Planned component metrics are UV area, world area mm², construction volume mm³, cap centroid XYZ/mm and the normal-sweep centroid at half the actual translation. All disconnected components retain their own Shell/source/loop IDs; aggregate centroid is volume-weighted. Empty returns zero area/volume, null centroid and no new D1. This is not a triangle mesh/bounding-box substitution, density/mass/inertia calculation, overlapping-output union, sewn Solid or manufacturing certificate. A geometric centroid may lie inside a hole or outside material and is not an interior witness.
+
+Options are exact `{maximumBoundarySegments,maximumSurfaceEvaluations}`, lower caller budgets within64segments/8components. Full parent owned validation precedes measure/copy work; native parent reconstruction and new D1 counts remain separate. The result owns `{extrusion,options,components,report}` with schema `barocss-native-coplanar-face-boolean-extrusion-properties` v0. Finite/nonzero arithmetic/cancellation/represented centroid guards can refuse without replacing earlier data. Whole-owned validation rebuilds actual native metrics and bit-sensitive source/report data. Descriptor-safe copies reject getters, hidden/symbol/sparse/foreign/cyclic/nonfinite data.
+
+Planned actual gate is one affected CAD build followed by:
+
+```
+node examples/cad-nurbs/boolean-extrusion-properties-demo.mjs --source <output-directory> --extrusion-directory <actual-888-saved-directory>
+```
+
+Six authentic tilted/holed/disconnected/empty/distance-edited native files, a shifted-hole first-moment fixture and cold native source/result reconstruction will supply actual evidence. Existing896mesh can be an independent signed-tetrahedral observation, never measure authority. No analytic value or numerical/global-quality result has been executed by Planner or claimed complete here. [ENG-02/#540](https://github.com/barocss/barocss/issues/540) still owns general trimmed/Solid measures, centre of mass/material data and certified quality.
