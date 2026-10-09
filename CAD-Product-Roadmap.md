@@ -116,6 +116,8 @@ Generate actual intersections in original domains and use them to construct trim
 
 Integrated [#986](https://github.com/barocss/barocss/issues/986) composes wide degree1..3 Curve–Plane roots with owned holed planar Face material. Every contribution bracket is restricted on its local Bezier; positive controls are projected into original dimensionless UV and checked against every loop halfspace. Three observations are not a whole-bracket proof. Uncertain local hulls refuse. Face Model16 and Curve/Plane Model2 sources stay separate. The accepted result is guarded local query/provenance, not Face trimming/sewing or an original global binary64 enclosure.
 
+[CAD-active #1069](https://github.com/barocss/barocss/issues/1069#issuecomment-6084550158) is frozen at cleanfc54be6d after1057 native completion. First scope is U-single-Bezier degree1..2/Vdegree1 Surface and finite exact-affine Plane, whole original Source0 models and domains retained. Exact rational homogeneous/Bernstein construction yields a world section and dimensionless dualUV sidecars. Exactly represented positive weights plus pole-rounding/control-derivative bounds constrain the whole MODEL representation gap to1e-7mm. This is separate from native evaluator floating-point error, embedding, general Surface–Surface or Solid. Native execution is pending. Nonlinear V2 is deliberately outside the frozen profile; a rounded midpoint is not a linearity certificate.
+
 Freeze Curve-Curve, Curve-Surface and Surface-Surface profiles separately. Distinguish isolated points, curves, transverse crossings, tangency, overlap and uncertainty. Bound iterations/subdivision/root isolation and actual work.
 
 Trim retains the support Surface and original UV boundaries. A display polyline is not a native trim. Classify open boundaries, seams, holes, separate material components and small slivers. Preserve original-domain query/provenance and defined contact/degeneracy failures.
@@ -186,7 +188,7 @@ Actual TypeScript execution still needs the existing capable bundler/runner; ord
 6. Record the native receipt and give sole Integration the exact parent-to-child delta. Notify Planner briefly of creation/completion.
 7. Update this roadmap and the function/capability documents, then continue to the next Issue.
 
-Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → integrated #1014 unlike-knot construction → native-complete #1013 curved Face adjacency → native-complete #1015 embedded part replacement → native-complete #1026 endpoint-D2 Hermite construction → native-complete #1031 local endpoint continuity → native-complete #1057 closed-Shell incidence → next bounded Surface–Plane section for general 3D Boolean foundations. Integration and target-consumer receipts remain separate; sequence records actual CAD work and is not a forced Integration FIFO.
+Current sequence: completed D2/curvature/planar material query/mass → integrated #1012 principal analysis → integrated #1014 unlike-knot construction → native-complete #1013 curved Face adjacency → native-complete #1015 embedded part replacement → native-complete #1026 endpoint-D2 Hermite construction → native-complete #1031 local endpoint continuity → native-complete #1057 closed-Shell incidence → active #1069 bounded Surface–Plane section for general 3D Boolean foundations. Integration and target-consumer receipts remain separate; sequence records actual CAD work and is not a forced Integration FIFO.
 
 ## Concrete next slices and dependencies
 
@@ -213,3 +215,7 @@ Exact native13626328→b4561ba5 was adopted as a four-path aggregate at `421afe9
 #1031 exact3107af54→39fe2200 adopted at `aa2d507a860748f422ed1de99047df74cdc7746b`; [receipt](https://github.com/barocss/barocss/issues/1031#issuecomment-6083797215). First build and first actual source-qualified endpoint/D2/curvature/cold-file/public compiled flow passed: 11 families, 20 refusals, zero getters, 144 source inputs and eight public names. Original Model1 bits/traversal/units and actual667 formal C0 join remain; unsafe/stationary native causes were preserved. Local C/G observations do not weld curves or certify global G2/topology/Solid.
 
 Both were four-path exact aggregates with full owned-base matches and resulting child-blob equality. Accepted source-default manifests and explicit published compiled JS/declarations remain. No build/flow repair/replay, renderer/editor/Boolean or publication claim.
+
+## Ready source-edit candidate
+
+[Candidate #1071](https://github.com/barocss/barocss/issues/1071) proposes AST-backed edits of explicit authored Surface scalar fields while retaining the complete mixed Source0 Model/name/order/sibling bits. Current619 selected-Surface writer does not preserve a mixed original file. CAD keeps active1069;1071 needs owner-frozen clean parent/API/paths before code. Existing editor1045 stays read-only until a native/integrated provider exists.
