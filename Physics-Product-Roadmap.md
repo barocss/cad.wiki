@@ -8,6 +8,20 @@ A developer loads a real native BaroCAD part, assigns an explicit collision prox
 
 The completed first target is **bounded interactive assembly preview**, not engineering certification. The next chosen outcome is **visual water/particle simulation in a real 3D Viewer scene**. A visible demo must say when a box or sphere proxy differs from the CAD surface. We will not call mesh triangles exact NURBS contact, a simulation joint an authored CAD constraint, or a Viewer pose a native model edit. The host owns the wall clock and rendering. Physics owns admitted simulation state and its fixed steps. The host declares XYZ mapping and converts CAD/Viewer mm to Physics metres once at the boundary.
 
+## Roadmap checkpoint and next sequence
+
+The 2026-10-09 audit under [#972](https://github.com/barocss/barocss/issues/972) compared live Issue states, package exports/source and local Integration `cd03a361998d9ebe6ed0849cc746181442d0efd4`. The completed rigid and 256-particle water profiles are milestones within this roadmap. The whole roadmap remains active.
+
+| Next step | Current stage | Work to advance it |
+| --- | --- | --- |
+| PHYS-DEMO-01 #968 | Native child `7cec2554` merged at `cd03a361`; merged-head receipt pending at this checkpoint | Confirm Integration numeric and real-browser route checks, then close and update both wiki pages |
+| SOFT-00 #825 | Cloth discovery; no solver admitted | Use the developer's 3D Physics Viewer demonstration as the product scenario; freeze sheet, pins, obstacle, units, topology and numeric/visual limits; compare a bounded CPU approach before splitting Physics and GPU/Viewer delivery Issues |
+| GRANULAR-00 #827 | Granular discovery | Define the next visual pile fixture and contact workload after the cloth gate; the water solver/render path alone does not validate grains |
+| SOFT-01, FRACTURE, GAS, CHARACTER, VEHICLE, ROBOT, CFD, FEM, GEOM | Open discovery backlog #826, #828–#835 | Specify each first scene, authoritative inputs, reference and acceptance gate before implementation; record progress in its existing Issue |
+| PHYS-13 #776 | Deferred Canvas2D consumer | Keep the owner's 3D priority; later admit its independent planar bridge |
+
+The existing #822, #940 and #836 no-go decisions apply to their measured cases. New evidence and a concrete consumer can justify a new narrow extension Issue. Discovery work is part of delivery planning; an open discovery row is not a completed capability.
+
 ## Actual starting point
 
 - Viewer owns its direct pose frame after [#749](https://github.com/barocss/barocss/issues/749), locally integrated at `ec424fbcabd35275f6a64377eb8b96d2fe9b587e` with a Surface/Curve browser flow.
@@ -41,7 +55,7 @@ The completed first target is **bounded interactive assembly preview**, not engi
 | --- | --- | --- | --- |
 | DEV-00 | Physics examples read `src` through a bundler without a manual Physics build; normal Node imports and published package exports still read `dist`. Verify root, CAD proxy and replay subpaths plus one independent built-package consumer. | PHYS-12 package contract | [#811 local Integration receipt](https://github.com/barocss/barocss/issues/811#issuecomment-6062065073); completed at `e8d1b8e1` |
 
-The current examples import or serve `packages/barocss-physics/dist` directly. Changing `package.json` exports alone will not remove their build step. DEV-00 adds an **opt-in workspace source condition** before the normal `dist` conditions and updates the example bundlers/imports to use it. Keep the public default compiled path and release gate. Do not silently require all package consumers to load TypeScript. [Node conditional exports](https://nodejs.org/download/release/latest-jod/docs/api/packages.html) and [esbuild conditions](https://esbuild.github.io/api/#conditions) document this resolution pattern.
+DEV-00 is integrated. Workspace bundlers can select the **opt-in `barocss-source` condition** before normal `dist` conditions; the base and water example servers bundle Physics source, while some rigid joint examples still import compiled packages. Default Node imports and declarations use `dist`. The source condition needs a TypeScript-capable bundler. [Node conditional exports](https://nodejs.org/download/release/latest-jod/docs/api/packages.html) and [esbuild conditions](https://esbuild.github.io/api/#conditions) document this resolution pattern.
 
 ## Next product result: visible water particles
 
@@ -114,6 +128,7 @@ Do not claim these rows are supported because an API name or test file exists. E
 | PHYS-DEMO-00 | The Physics Viewer `/` page names and links its bounded fixed-pair, anchored-motor, centred-hinge and offset-hinge scenes. Each link distinguishes original CAD Surfaces from derived sphere proxies and states the visible limit. The offset demo documents its camera-projected proxy centres and common pivot; no solver or package API changes. | Closed [#959 merged-head receipt](https://github.com/barocss/barocss/issues/959#issuecomment-6077307151); child `f2285805` merged locally at `e9e40777`. Node 22 numeric and actual Chromium/WebGL2 navigation for all four links passed. No solver or publication claim. |
 | PHYS-DEMO-01 | The same Physics Viewer example server links from `/` to the admitted 256-particle visual-water Viewer scene at `/water/`. The existing standalone water server still works; both routes use one basin source. The original CAD floor is display geometry, while Physics uses its fixed basin boundary. No solver or Viewer API change. | [#968 local candidate](https://github.com/barocss/barocss/issues/968#issuecomment-6078895269): `0cb33f5a` → `7cec2554`. Node 22 builds and v1/v2 numeric fixtures passed; actual Chromium/WebGL2 matched mounted and standalone step-0/1 particle hashes, with GL and console errors 0. Await local Integration receipt before closure. |
 | PHYS-DOC-01 | The Physics package README maps the root rigid world and CAD proxy, replay, visual water and water-CAD subpaths. It explains source versus built imports and the integrated offset-hinge limit, and points to the numeric and actual Viewer examples. The package description reflects the bounded 3D range. No API or solver change. | Closed [#963 merged-head receipt](https://github.com/barocss/barocss/issues/963#issuecomment-6077601320); child `9e92e2b3` merged locally at `963b7476`. Node 22 builds, numeric probe and actual Chromium/WebGL2 Viewer gate passed. No solver or publication claim. |
+| PHYS-DOC-02 | Reconcile the wiki manual's current feature map, historical v0 records and roadmap queue with Issue states and local Git. | [#972](https://github.com/barocss/barocss/issues/972); wiki audit in progress. This documentation task adds no solver or release gate. |
 
 ## Other physics families: research gates first
 
