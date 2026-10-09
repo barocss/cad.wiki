@@ -406,3 +406,8 @@ Subsequent actual receipts supersede those two preparation stages:1083 is now **
 
 
 1102 native CPU conversion repair COMPLETE at clean14f650de→6507b1c2, exactly three owned paths. FIRST affected GPU build0 and ONE actual ordinary-source/emitted-publicAPI/cold-file flow0:34cases,10refusals/7safe context-boundary admissions perprovider. No successful renderer/GL/pixel/update-retention claim; no browser bypass or1095proof substitution. [Exact proof/limits](GPU-Curve-Coordinate-Admission#native-cpu-admission-repair-complete) records original bits, stage guards, legacy segment policy, currentpublicJS/types hashes and first operational failures. Integration/Viewer adoption/publication remain separate. Next concrete owned conversion need is assessed immediately, without speculative backlog.
+
+
+## Immediate next READY Surface coordinate repair — #1103
+
+1102 is now actually merged atc38bd8d7710d6e0f33cbab7c3b0d58db2a92d1cf, integrated checks pending. GPU immediately reproduced an independent publicprepareMesh Surface conversion gap: original tinyconstantZ is lost while XYtriangles survive; both binary64scalezero and finalF32zero are accepted. [New1103](https://github.com/barocss/barocss/issues/1103) freezes actualc38bd8d parent, reused isolatedGPU checkout/newcodexbranch, four ownedpaths, one internalshared scalar guard, unchangedpublicAPI/nativeprofiles/authority, per-axisposed semantics and ONE real CPU source/API/coldfile flow. [Exact spec](GPU-Surface-Coordinate-Admission) separates directGPU/prospectiveconsumer claims from actualViewer/RenderEditor adoption. Implementation proceeds now; no browser restoration/GLproof1095 or newkernel is inferred.
