@@ -54,7 +54,7 @@ First uncommitted observations remain labelled dirty/baseHEAD. An intermediate N
 | [GRANULAR-03: Apply caller-owned grain-pile frames through Viewer](https://github.com/barocss/barocss/issues/1001) | Viewer | PLANNED; adopted #999/#1000; one metre conversion, complete frame retention and actual Viewer flow. |
 | [GRANULAR-04: Deliver and gate the real 3D grain-pile Viewer host](https://github.com/barocss/barocss/issues/1002) | Physics example | PLANNED; adopted #999/#1000/#1001; public live producer, paired 0/120/240/480 screenshots/numerics, controls, solver budget and actual playback ≥0.90 simulated/wall. No current rendered acceptance. |
 
-## Volumetric soft body: independent topology/reference preparation
+## Volumetric soft body: native static reference prepared; dynamic discovery pending
 
 Parent [#826](https://github.com/barocss/barocss/issues/826), [first-scene proposal](https://github.com/barocss/barocss/issues/826#issuecomment-6080492315). Consumer: our developer soft-block compression preview.
 
@@ -65,9 +65,36 @@ Parent [#826](https://github.com/barocss/barocss/issues/826), [first-scene propo
 - Proposed gates: positive signed volumes, relative per-tetrahedron volume error ≤0.20, maximum edge extension ≤0.25, fixed-face drift 0 and plane penetration ≤0.002 m. Freeze recovery bounds and norms before experiment. Independent scalar tetrahedral/affine/boundary checks, time-step refinement and repeat states are required; CPU p95 target ≤8.33 ms, later live playback ≥0.90.
 - Tetrahedra are simulation authority. Boundary triangles are derived display geometry. #979's fixed 17×17 cloth layer is not this boundary contract; no native CAD Surface ID is invented.
 
+### Executed reference preparation; not a solver GO
+
+[Pre-code reference contract](https://github.com/barocss/barocss/issues/826#issuecomment-6080968602); [native executed reference receipt](https://github.com/barocss/barocss/issues/826#issuecomment-6081114729). Aggregate `574cd2496b2444533f54378ca04029f04094d74d` → `4519e54da7ae7f3b83ff8bc84d20139388b14518`, branch `codex/physics-soft-reference-826`. Measured clean source `ab0b0648cd7c70b403baf69f3c7846bd18980ede`; final child adds only saved receipts. Only new `examples/physics-soft-spike/**`. This is a static reference handoff; no Integration adoption or full #826 acceptance is claimed.
+
+| Verified reference | Result |
+| --- | --- |
+| Vertex / positive tet / outward boundary triangle count | 125 / 384 / 192 |
+| Unique tet edges / paired internal faces / lower fixed vertices | 604 / 672 / 25 |
+| Total signed rest volume | 0.06400000000000035 m³; target 0.064 within 1e−12 m³ |
+| External area | 0.9600000000000007 m²; target 0.96 within 1e−12 m² |
+| Total positive lumped mass | 0.19999999999999976 kg; target 0.2 within 1e−12 kg |
+| Min / max vertex mass, including future pins | 0.00026041666666666655 / 0.0031250000000000006 kg |
+| Independent finite-difference volume-gradient error | 2.4932035602720504e−12 m²; target ≤1e−9 m² |
+| Rigid/scale/affine determinant ratio error | 2.6645352591003757e−15; target ≤1e−12 |
+
+Node 22.22.0 affected existing Physics build, module syntax, scoped diff and read-only review passed. Independently expanded determinants, geometric face incidence/normals, closed boundary edges, lumped masses and scalar gradient controls passed. Rigid translate/rotate preserves volume; scale 1.5 gives volume factor 3.375; prescribed Y compression 0.8 gives factor 0.8. This last transform is algebra input, not solved compression. Prospective plane at 0/120/240/360/480 and invalid-index RangeError controls passed. Every returned reference array has a fresh buffer and stable repeated raw hash.
+
+Four actual compiled existing-capability refusals returned INVALID_CONFIG: unsupported rigid soft shape, unsupported rigid soft scene, fixed cloth's unknown soft profile and extra tetrahedral field. Caller inputs and both valid live worlds stayed unchanged. This proves only that current constructors do not admit the volumetric fixture. It does not prove material behavior or a new soft solver.
+
+First harness failures remain in evidence: missing required AABB, then missing restitution; source inspection also found omitted velocity. Repairs add explicit research control fields only. First uncommitted passing report stays dirty=true/baseHEAD; clean receipt pins the actual source commit. No product source/config was modified.
+
+### Remaining dynamic decisions and start gates
+
+#826 remains OPEN with **no dynamic GO**. Before any dynamic code, choose shape matching versus XPBD edge/volume; freeze exact energy, constraint normalization and compliance units, parameter values, masses, integration/substeps/iterations, moving-plane collision, inversion/refusal and recovery norms. Declare an independent time-step refinement comparison. For a later unnormalised volume constraint C=V−Vrest, C is m³ and its gradient is m²: an energy C²/(2α) would require α in m⁵/N; an edge-distance constraint would require α in m/N. Relative-volume normalization changes the units. This is a dimensional requirement, not selected material data or an executed XPBD model.
+
+Dynamic volume error ≤0.20, edge extension ≤0.25, fixed drift 0, plane penetration ≤0.002 m, CPU p95 ≤8.33 ms and later playback ≥0.90 remain unmeasured. Existing static rest-volume/affine checks must not be labelled dynamic acceptance. No browser, soft-body GPU/Viewer, calibrated material/FEM/stress or publication follows. #1003 starts only after the later dynamic GO is adopted with its public contract; #1004–#1006 need their own actual preceding DTO/interface adoption.
+
 | Planned delivery | Owner / minimum contract | Start gate and acceptance |
 | --- | --- | --- |
-| [SOFT-02: Provide the bounded soft-block CPU Physics world](https://github.com/barocss/barocss/issues/1003) | Physics | PLANNED; #826 GO; selected volume/edge model, copied tetra/boundary state, lifecycle/refusal and numerical reference |
+| [SOFT-02: Provide the bounded soft-block CPU Physics world](https://github.com/barocss/barocss/issues/1003) | Physics | PLANNED; adopted dynamic #826 GO; static reference is not GO. Freeze selected volume/edge model and exact units/public fields; copied tetra/boundary state, lifecycle/refusal and numerical reference |
 | [SOFT-03: Render a derived soft-block boundary layer in the shared-depth GPU scene](https://github.com/barocss/barocss/issues/1004) | GPU | PLANNED; adopted #1003 plus agreed boundary DTO; correct topology/normals/shared depth/resources, no cloth DTO shortcut |
 | [SOFT-04: Apply caller-owned soft-block frames through Viewer](https://github.com/barocss/barocss/issues/1005) | Viewer | PLANNED; adopted #1003/#1004; one metre conversion, original tetra-derived identity and retained complete display |
 | [SOFT-05: Deliver and gate the real 3D soft-block compression Viewer host](https://github.com/barocss/barocss/issues/1006) | Physics example | PLANNED; adopted #1003/#1004/#1005; public compression/recovery producer, paired 0/120/240/480 state/screenshots and browser budget |
