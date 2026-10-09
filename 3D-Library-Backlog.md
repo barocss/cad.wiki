@@ -77,3 +77,7 @@ Fouractualmesh/geometry/automaticmaterials eachonce/finaldouble; geometry livebu
 ### Next selected #1074
 
 [Detailed Issue1074](https://github.com/barocss/barocss/issues/1074) fixes actual8originals/16Loader-ownedpaths/publicsource0/nativequery/wholeowned/PixiLINE_STRIP/declaredcamera/realrefusals/lifecycle gates. Existingaccepted1031/aa2d provider makes this independent engine parity ready; finalparent freeze precedescode. #1067 remains prepared1057wait/#801held.
+
+### Loader1074 before-code freeze — 2026-10-10 KST
+
+[Contract6084864061](https://github.com/barocss/barocss/issues/1074#issuecomment-6084864061), acceptedclean aa2d507a parent, codex/issue-1074-endpoint-pixi3d and16paths are fixed. [Detailed roadmap](Loader-Product-Roadmap) holds actual8pins/publicAPI/options/camera/refusal/ownership/commands. Node22 offlinefrozeninstall first0/download0/rootlockbaseline/noowndist. Source native/neutral flow and actualheadedPixi target remainpending; no fabricatedheadlessengine or candidatecounter. MainCamera actualcallerRenderer/identitynegativeZ/orthographic.0008/near.0001/fixed1000x640; actualcallerGraphicscircle(950,590)/r10. Preparetwo rootsdetached/nativefullqueryandvalidator beforemount, realroot/mesh/geometry/materialdestroycounts, originalCPUretention,6native+realv0guard+OWNEDrepeat/fullstateframe/callerchecks. No productcode beforefreeze. #1070 nativehandoffcompleted/mergedpending,#1067 wait1057/#801held.
