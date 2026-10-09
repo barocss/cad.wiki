@@ -245,3 +245,5 @@ Each row proves only its named native or display subset. These are existing exec
 ## Current BREP-05/07/09 child
 
 [#1101](https://github.com/barocss/barocss/issues/1101) is the frozen and active integer axis-box3D Boolean child. It adds a new native orthogonal-cell boundary/material family, not an AABB or mesh-only approximation and not a six-Face Box output. Exact source binding, regularized occupied cells, native Face panels, opposed incidence, vertex links, void/cavity/material components and volume agreement are required. Its [native receipt](https://github.com/barocss/barocss/issues/1101#issuecomment-6086967511) at346c07fa records firstbuild/flow0,8cases33refusals/getter0, realnative3D boundary and exactmaterial/manifold/volume witnesses including cavity/throughhole/severed/empty. Its scope is positive-overlapintegeraxisBoxes; general BREP requirements remain incomplete.
+
+#1101 is now merged at059891face3efa449cebe06bf4d674c6f3467315 with native evidence preserved; integrated validation is pending. [#1105](https://github.com/barocss/barocss/issues/1105) is the active bounded World XYZ material-query child. General BREP requirements remain incomplete.
