@@ -1,6 +1,6 @@
 # Selected uniform Curve preview — #1055
 
-[Issue #1055](https://github.com/barocss/barocss/issues/1055). READY, frozen before code.
+[Issue #1055](https://github.com/barocss/barocss/issues/1055). Native COMPLETE; Integration and consumer adoption remain separate. The following contract was frozen before code.
 
 # Selected native uniform Curve preview from an unchanged mixed source
 
@@ -41,3 +41,16 @@ Root records first build/flow failures and repairs, exact clean parent/head and 
 ### Native bound correction before the actual acceptance
 
 Fixed parent math.ts actually limits Surface axes to2..16 and total256 poles. The earlier frozen preparation mistakenly stated64 per axis (the Curve pole bound and tessellation sample cap are separate). Public native compilation already enforces16; no producer/runtime capability was widened and no kernel code changed. This body now records the exact admitted Surface bound. The independent131072-value imported DTO reflection limit remains its declared upper bound; it is not a claim that native64x64 Surface data exist. This source-read correction is retained as the first specification failure/repair, separate from first CAD/GPU builds0 and the not-yet-run acceptance.
+
+
+## Native completion and retained first failure
+
+Clean parent `a43703ab793b80f04af1590c5cfb9884015bcba1` → clean native head `061adf54b07cd49d4bac0733321bdf26f1ca8087`. [Exact native receipt6083786781](https://github.com/barocss/barocss/issues/1055#issuecomment-6083786781) records four claimed files, first CAD dependency/GPU builds0, own compiled hashes and full limits. No product source repair or affected-build replay.
+
+First specification failure was the Surface bound confusion: actual native axes2..16/256 poles, corrected before the flow. First browser attempt refused example pose scale700 with actual existing [0.001,100] limit. Native source/DTO checks had passed; no mixed frame had been accepted. Only the owned example pose and pose-derived expectations were repaired to scale100, keeping original source/model/coefficients and translation. Same target/tab, one retry of the same actual flow PASS. Both failures and first outputs are retained.
+
+Five actual GL captures, sixteen expected refusals, three selected full-model DTOs plus old single-Curve signed-zero compatibility control, four saved source/nativeJSON DTO files with cold public reconstruction and complete native compilation. Actual quintic/weighted Curve/Surface pixels, uploads, common native depth, camera/resize and late allocation retention passed. Getter calls0; live console[], runtime errors/warnings[], GL0; all owned handles0 after double disposal. Observed peaks4 programs/2 shaders/6 VAOs/10 buffers/2 attachment sets. This is measured short-flow scope, not maximum-capacity, physical-memory, timing, adaptive accuracy, topology, picking, context-loss or editor acceptance.
+
+Own CAD dist SHA256 `11073b22db587d98850ad29f247bc2fbaa1f10d3788cd13a11238e44d51fad98`; GPU dist `81865d008dcd5375370ff09584016a420a5bf3c0cee9a9b00edd7d682ba027d1`. Evidence includes first/repaired logs and accepted-frame.png. Servers were deliberately stopped after results; lifetime130 is distinct from gate results. One immutable handoff was sent to sole Integration and actual Viewer consumer. No repeated handoff, product push/PR/merge or publication.
+
+GPU immediately continues [mixed SDF/native depth preparation #1059](GPU-Mixed-SDF-Native-Depth) from the actual Render Editor Stage5 need. This is a different PLANNED profile, not an inferred capability of this delivered Curve renderer. #1043/#1047 first editor milestones remain independent.
