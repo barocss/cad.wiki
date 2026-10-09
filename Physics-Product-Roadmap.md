@@ -107,6 +107,12 @@ The integrated CAD Surface example exposed a thin-box tunneling case: its existi
 
 Do not claim these rows are supported because an API name or test file exists. Each Issue needs an observed 3D consumer, frozen input/output contract, numeric threshold and a built-package plus browser check where visible behavior is part of the result.
 
+## 3D Physics example entry point
+
+| Order | Product result and boundary | Status |
+| --- | --- | --- |
+| PHYS-DEMO-00 | The Physics Viewer `/` page names and links its bounded fixed-pair, anchored-motor, centred-hinge and offset-hinge scenes. Each link distinguishes original CAD Surfaces from derived sphere proxies and states the visible limit. The offset demo documents its camera-projected proxy centres and common pivot; no solver or package API changes. | Open [#959](https://github.com/barocss/barocss/issues/959); ready after integrated #823 and #939. Requires a real Chromium/WebGL2 navigation check and local Integration receipt. |
+
 ## Other physics families: research gates first
 
 These are separate **discovery Issues**. Each must identify an actual CAD/Viewer or independent consumer, a frozen fixture, units, numeric and visual checks, an owner, and a supported environment. A discovery Issue closes with a go/no-go decision and a set of narrow implementation Issues if justified. It does not deliver a solver. Work starts after the water v0 path unless a user need changes the order.
