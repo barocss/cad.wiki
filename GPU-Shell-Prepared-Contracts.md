@@ -125,3 +125,13 @@ Copied scene/options/bounds/empty are readable after context loss until disposal
 5. If code remains blocked, advance another useful preparation item. Keep unchanged polling quiet. Do not rerun already accepted producer flows or inflate the queue with duplicate or hypothetical work.
 
 [GPU roadmap](GPU-Product-Roadmap) · [GPU manual](GPU-Manual) · [Viewer Shell adoption #998](https://github.com/barocss/barocss/issues/998) · [Current capability map](3D-Capability-Issue-Map).
+
+## Prospective editor caller and narrowed start gates — #1029
+
+The actual [editor architecture proposal](https://github.com/barocss/barocss/issues/1029) separates CAD asset editing from render-scene appearance. It is a proposal, with no new Execute host or path transfer. Its first scene-source milestone uses existing GPU scene APIs and does not need #1018/#1019. A native Surface appearance milestone can use the current qualified Viewer Surface method; this does not establish generic Shell support.
+
+Before turning #1018 into implementation, the caller must name the admitted native asset route, full graph/feature/output qualification, whether different Shell leaves need separate source/uniforms, and the accepted-only file Open transaction. Fixed RGB/lighting remains sufficient for a caller that does not author material expressions. Surface authoring stays on its existing API. Persist original source/uniforms and qualified native references; derived IR/GLSL/F32 buffers are regenerated, not saved as native authority.
+
+The current Shell proposal would atomically admit GPU geometry/camera/material state, but Viewer loading and multiple material calls are separate operations. An editor cannot label those calls a whole-file transaction merely because GPU has a complete-frame design. Viewer/host must settle the candidate swap or its own minimal public seam, in its owned card. Selection highlight restrictions require a caller-owned authoring target; #1019's approximate leaf query remains host-owned and is not required for an initial no-pick route.
+
+Accepted1010source defaults and delivered1016compiled references remove the earlier provider gate. Actual caller choice, names/version, maximum-program/lowered-text witness and resize rollback are still the precise #1018 start gates. No native runtime, editor progress, picking or publication is claimed by this preparation update.
