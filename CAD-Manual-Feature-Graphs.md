@@ -175,4 +175,40 @@ const reopened = parseBooleanExtrusionFeatureGraph(saved, options);
 
 Seven authored and seven owned-result files saved/cold-rebuilt;37 genuine native Source0 files cold-compiled. Authored array `[extrusion,FaceB,Boolean,FaceA]` stayed unchanged while dependency evaluation used FaceB→FaceA→Boolean→extrusion. Thirty getter/budget/reference/cycle/revision/native/JSON/owned-output refusals preserved accepted artifacts. Qualified flat native bindings enumerate actual entities owned by each feature, excluding transitive contributors. The same `original_line_0` in two inputs remains two distinct Face-feature refs; contributor provenance routes to its original owning node instead of becoming a false global alias. Advancing revision invalidates old qualified refs, not a persistent topology/history certificate.
 
-Merged evidence `/Users/user/.barocss-ai/v3/evidence-903-cad/integration/demo-output/summary.json`. Combined exact native/integrated availability was sent once to GPU and once to Loader. [Loader #914](https://github.com/barocss/barocss/issues/914) is a planned renderer-neutral authored reader; the real native dependency is ready, but no Loader graph support is inferred until its own acceptance. CAD's module-created [#915](https://github.com/barocss/barocss/issues/915) plans explicit parameter upsert/remove with dependent-reference repair; it is not included in this current API. Full feature lifecycle/suppression/rebinding/selective regeneration/general operation graph/editor adoption/Solid/manufacturing remains open under #551/#503.
+Merged evidence `/Users/user/.barocss-ai/v3/evidence-903-cad/integration/demo-output/summary.json`. Combined exact native/integrated availability was sent once to GPU and once to Loader. [Loader #914](https://github.com/barocss/barocss/issues/914) is a planned renderer-neutral authored reader; the real native dependency is ready, but no Loader graph support is inferred until its own acceptance. CAD's module-created [#915](https://github.com/barocss/barocss/issues/915#issuecomment-6072462999) is separately integrated parameter upsert/remove with explicit dependent-reference repair; it is a distinct public transaction API below. Full feature lifecycle/suppression/rebinding/selective regeneration/general operation graph/editor adoption/Solid/manufacturing remains open under #551/#503.
+
+
+## Integrated parameter lifecycle — #915
+
+**Prototype-integrated** at `548d0f6766cfb07bd13e9f56b9348dcc430a367c`, [merged receipt6072462999](https://github.com/barocss/barocss/issues/915#issuecomment-6072462999). Immutable native `a1c44d521b9c6883f33341ede9538b62ac550247` → `dc162723d313a708f649b9899b56482c34fc8a14` was reconciled once in three commits. All four final file object IDs match the native child; no product repair. Public names are `transactBooleanExtrusionFeatureGraphParameters`, `BooleanExtrusionParameterOperation` and `BooleanExtrusionParameterTransaction`.
+
+```js
+import { transactBooleanExtrusionFeatureGraphParameters } from '@barocss/cad';
+
+// before is the actual revision0 cross-union result from the #903 demo/reader.
+const after = transactBooleanExtrusionFeatureGraphParameters(before, {
+  expectedRevision: before.document.revision,
+  revision: before.document.revision + 1,
+  parameterOperations: [
+    { kind: 'upsert', parameter: { id: 'design_height', type: 'length',
+      definition: { kind: 'literal', valueMM: 3 } } },
+    { kind: 'remove', parameterId: 'height' },
+    { kind: 'remove', parameterId: 'base_height' },
+  ],
+  distanceEdits: [{ featureId: 'extrusion_feature',
+    definition: { kind: 'offset', parameterId: 'design_height', offsetMM: 0 } }],
+});
+```
+
+The exact four-field transaction keeps current graph0 and returns the existing complete native graph result. Existing parameters upsert in their author slot; new parameters append in declared operation order. Removal targets starting parameters; each target appears once. Required1–16 operations and optional0–1 explicit distance repair stage one independent authored candidate. No hidden replacement height or cascading deletion occurs. Every final dependency, even unused definitions, resolves through the original parser/resolver. Current revisions, finite mm bounds, native distance bounds and caller options remain unchanged.
+
+Starting graph/parameter/feature/output-slot/native identities remain reserved **within the transaction**, even after an item is removed. New names cannot recycle a reserved identity in that transaction. There are no persisted tombstones or cross-transaction history guarantees. Original feature order/kinds/references/native geometry/options/output slots stay intact; only revision, parameter definitions/table and explicit distance definition change. One complete previous-owned validation and one final public evaluation are separate rebuilds. No geometry rebuild per intermediate operation or selective-computation claim.
+
+A working parameter table can contain up to16 entries, while the final graph stays0–8 and obeys the previous caller budget. Actual working9→final8 passed; final9 refused. The real seven snapshots were: original height2/three parameters; replacement height3/two; new dependency height4/three; repaired removed dependency height5/two; literal height2/zero; height2/eight unused; temporary9/final8 at height2. Twenty-five malformed/getter/identity/reference/revision/budget/native/owned failures retained earlier data and files. Native first build/flow and separate merged Node22 first build/source-file flow passed. Source graph122 inputs, native built runtime123JS and three new public names are distinct observations. Seven authored/seven owned files cold-rebuilt and48 native Source0 files cold-compiled.
+
+```
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/boolean-extrusion-parameter-lifecycle-demo.mjs --source <output-directory> --graph-directory <actual-903-saved-directory>
+```
+
+Merged evidence `/Users/user/.barocss-ai/v3/evidence-915-cad/integration/demo-output/summary.json`. The snippet documents authentic demo names and the checked API; Planner did not rerun it. Whole graph0 input/Boolean/extrusion/native sources remain authority. Combined exact native/integrated availability went once to GPU and once to Loader. Actual consumer/editor adoption of these lifecycle-produced files remains separately unproven. Feature/node lifecycle, suppression, general rebinding, persistent topology/history, canonical feature/cache ownership, renderer and Solid/manufacturing support stay open under #551/#503.
