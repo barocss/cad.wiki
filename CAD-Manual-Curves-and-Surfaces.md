@@ -1263,3 +1263,11 @@ Five actualworld/twoUV/twoSurface D0/D1 observations/derivativechains are local 
 ```sh
 node examples/cad-nurbs/vlinear-plane-section-demo.mjs --source EVIDENCE_DIR
 ```
+
+## Complete Source0 selected-Surface edit — #1071
+
+[Native receipt](https://github.com/barocss/barocss/issues/1071#issuecomment-6085094726), cleane9d59973. Firstbuild/source-file flow passed fivefamilies/27refusals/maximum64patches. `editSourceSurfaceControlNet({source,sourceVersion:0,surfaceId,edits})` preservesfullmixedModel/source, patchesonlyactualchangedASTnumberliterals andretainscomplete619child. PatchrangesareUTF16exclusive,returnedascending/applieddescending. Noopspellings/signedzero/modelname/order/degree5siblings/comments/Unicode remainexact. Fullownedvalidator recompilesbothsourcefiles andmatches allnative/child/patch/reportbits. SourceUTF8+UTF16 limits262144 andexistingselected619profileapply. Actualeditoradoption remainsseparate.
+
+```sh
+node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DIR
+```

@@ -59,3 +59,13 @@ Native implementation, Integration adoption and actual editor use are separate r
 ## CAD implementation freeze — 2026-10-10
 
 [Author contract](https://github.com/barocss/barocss/issues/1071#issuecomment-6084903389) is frozen at clean82bde19d after1069native completion. Implementation is active; no native1071 pass or editable1045 adoption is claimed. Proposed API names and request4/result7/patch7 are accepted. Patches return ascending original UTF16 offsets and apply descending; at most64changed scalar literals. Direct original/candidate compile1each/native619edit1 exclude the child's internal work. No-op retains exact source; positivezero→negativezero changes. SourceUTF8andUTF16 caps262144 and wholeowned1M/depth64 limits apply. Defensive BINDING checks do not fabricate Source0 expression/missing-field cases already refused by actual compiler or VERSION input. Existing editor1045 truthful read-only state and other claims continue.
+
+## Native author completion — 2026-10-10
+
+[Native receipt](https://github.com/barocss/barocss/issues/1071#issuecomment-6085094726), parent82bde19d → cleane9d59973512b06b7d67ed177487942b8ce6cb8c3. FIRSTaffectedbuild/newsource-file-compiledflow passed five families/27 refusals/getters0;148sourceinputs/149compiledJS/EIGHTnames/max64scalarpatches. Fourownedpaths only;619/compiler/parser/IR/manifest/editor unchanged.
+
+Actualmixedfour-objectSource0 retains differentmodelname,untouchedCurve/secondSurface/degree5Curve,commentsUnicode/whitespace/signbits. Sevenchangedscalarpatches preserve1085untouchedUTF16units. No-op preservesoriginalspellings; +0→-0 changesoneactualASTliteral; coldcandidate re-edit and16uniqueedits/64patches passed. Native619fullproof andindependentSurfaceD0/D1 observations,exactoriginalASTrange binding/ASCpatch/DESCapply/fullModel+siblingbits/coldsource/request/owned/built compare agree.
+
+Request4/result7/patch7 names and scope in the frozen contract are implemented. Directoriginalcompile1/candidatecompile1/nativeedit1 excludechildinternalwork; fullownedvalidator rebuildswholeoperation. ActualSource0/VERSION/compiler/native619/growth/getter/ownedrefusals preservepreviousfiles. No implicitliteral/expression support inferred. Whole-sourceUTF8+UTF16 caps262144/copy1M limits apply.
+
+Integration,actualeditable1045/consumerdisplay andpublication remainseparate. Currentread-onlyinventory mustchangeonly after its owner'sactualadoption; nativecompletion alone doesnotproveeditorUI.
