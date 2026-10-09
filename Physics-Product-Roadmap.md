@@ -111,7 +111,7 @@ Do not claim these rows are supported because an API name or test file exists. E
 
 | Order | Product result and boundary | Status |
 | --- | --- | --- |
-| PHYS-DEMO-00 | The Physics Viewer `/` page names and links its bounded fixed-pair, anchored-motor, centred-hinge and offset-hinge scenes. Each link distinguishes original CAD Surfaces from derived sphere proxies and states the visible limit. The offset demo documents its camera-projected proxy centres and common pivot; no solver or package API changes. | Open [#959](https://github.com/barocss/barocss/issues/959); ready after integrated #823 and #939. Requires a real Chromium/WebGL2 navigation check and local Integration receipt. |
+| PHYS-DEMO-00 | The Physics Viewer `/` page names and links its bounded fixed-pair, anchored-motor, centred-hinge and offset-hinge scenes. Each link distinguishes original CAD Surfaces from derived sphere proxies and states the visible limit. The offset demo documents its camera-projected proxy centres and common pivot; no solver or package API changes. | [#959](https://github.com/barocss/barocss/issues/959): local candidate `f2cf40de` → `f2285805`; Node 22 builds, numeric fixture and actual Chromium/WebGL2 navigation pass. Await local Integration merged-head receipt before closure. |
 
 ## Other physics families: research gates first
 
