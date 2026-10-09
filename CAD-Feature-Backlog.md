@@ -18,6 +18,10 @@ CAD created [#896](https://github.com/barocss/barocss/issues/896) for the missin
 
 [Parent #551](https://github.com/barocss/barocss/issues/551) now links actual integrated rectangle/circle/driven graph children #585/#589/#601/#603/#604/#608. The [function manual](CAD-Manual-Feature-Graphs) describes public evaluation, atomic parameter/feature edits, authored-only files and profile-specific limits. Old fixed-queue/private/full-gate text remains historical rather than current instructions. General operation mixing, geometry dependencies, selective regeneration, reorder rules, topology naming and whole-document feature/cache ownership remain open. Native #888 and mesh #896 do not imply editable feature intent; a later matching native graph child must be frozen in an Issue before code and is selected by CAD.
 
+## Concrete native feature-graph candidate — #903
+
+[#903](https://github.com/barocss/barocss/issues/903) is a planned CAD child of #551/#533/#534. Public source confirms #881 keeps original faceA/faceB plane/loop/options, so actual #648 input Faces can rebuild before native Boolean and #888 extrusion. The frozen functional direction is authored raw XYZ/mm Plane/Line input records, typed length references/offset dependencies, two Face nodes → Boolean → Extrusion, atomic original-input/operation/distance edits and authored-only save/cold reconstruction. Derived topology/meshes remain separate, and old topology references cannot silently claim persistent naming after operation changes. Exact public format/API/count/work/ownership limits are frozen by CAD before code. #896 remains its active native preview claim; no root FIFO or canonical-document widening. All broad requirement IDs/checkmarks remain.
+
 <details>
 <summary>Historical delivery checkpoints and old ownership/order — preserved chronology</summary>
 
