@@ -78,3 +78,8 @@ Affected Node22 builds and actual permitted HTTP/Chromium WebGL2 original native
 No real Render Editor package/saved app file exists in this checkout. Provider actual fixtures plus restored display settings prove the provider seam; actual Editor Save/fresh Open/history acceptance remains #1048's independent consumer gate. No complete editor publication, SDF+CAD startup, global native precision, saved materials or whole application transaction claim. Keep1061 OPEN through native and separate serial Integration evidence.
 
 Frozen receipt: https://github.com/barocss/barocss/issues/1061#issuecomment-6084692340
+
+
+### Before-code document native option subset
+
+Before implementation, freeze the document-native options subset explicitly: this first replacement uses the existing Viewer NativeLoadOptions/Curve0/1 fields plus required unitsPerMillimeter:1. CountU/countV2..17 and existing Viewer adaptive limits apply. Optional Loader nativeCapacity is not admitted by this command; unknown native option fields refuse. The TypeScript document options reuse the public provider type, but runtime support is this smaller named Viewer profile. Default original source object capacity and public canonical document validation still apply. Existing loadDocument remains unchanged; no full16-object native-source composition claim. Authentic canonical1061 fixture has3original objects per asset and selected4current bodies. All other frozen6084692340 fields/order/authority/actual gates remain unchanged.
