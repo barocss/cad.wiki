@@ -1,6 +1,6 @@
 # Native pose scalar admission — GPU1107
 
-Status: READY independent earlier-stage scalar repair. [Issue1107](https://github.com/barocss/barocss/issues/1107).
+Current status: native CPU admission COMPLETE at ee25156d. The initial READY freeze is retained below. [Issue1107](https://github.com/barocss/barocss/issues/1107).
 
 ## Immediate next actual GPU pose-stage defect
 
@@ -25,3 +25,18 @@ NativeCOMPLETE is scalarCPUadmission only; actualGL/pixels/update-retention/cont
 Record exactcleanparent/head/fourpaths/build/ONEflow/firstfailures+repairs/supportlimits inIssue/Wiki; immutablehandoffonce soleIntegration andactualCurve/Surfaceconsumers afterCPUproof. Immediatelynextactualownedroadmapneed; noPlannerorderapproval/selfmerge/releases/model/cadence change. Preservepaused629/inheritedhosts/renderkiosk/Release0.12.2.
 
 [3D capability map](3D-Capability-Issue-Map) · [Surface1103](GPU-Surface-Coordinate-Admission) · [Curve1102](GPU-Curve-Coordinate-Admission) · [GPU roadmap](GPU-Product-Roadmap).
+
+
+## Native pose scalar repair complete
+
+Clean immutable parent `3f581537d8b4618edc30de813bf3b6ccccee604e` → child `ee25156de98f9f58962081ee60c9d3b01912ea27`, branch `codex/gpu-pose-scale-loss`, isolated checkout `/Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss`. Exactly four owned paths: primitive-scene-renderer.ts, mesh-scene-transform.ts, GPU README and new pose-scale-admission-flow.mjs. Git author/committer and gh account are easylogic. No public barrel, source/native/CAD kernel, shared root, lock or manifest change. Earlier native branches and #1095 remain preserved.
+
+FIRST affected GPU build passed, exit0, 639.3KiB. FIRST and only new source/API/file flow passed, exit0:64 preparation receipts across ordinary GPU source and actual compiled public JS;22 actual refusals and42 safe admissions to the intentional null-context boundary. No first build/flow failure or repair. The helper wrote only the new flow and checked Node22 syntax; root ran the build and actual flow at the clean committed child.
+
+Actual original Source0, uniform Curve sampleVersion2, selected complete-source Curve3 with retained sibling, and genuine Surface2×2 tessellation were used. Minimum positive/negative and alternate-axis scalar loss, with and without scene-translation masking, now refuse before output Float32 arrays or context requests. Curve keeps GPUError; Surface keeps RangeError. Exact raw zero/signed zero, preserved nonzero minimum value at scales1/100, representable1e-320*.001, standard nonzero data, and a real half-turn/native-translation cancellation remain admitted. Actual original control value/sign, source/model/packet/points, caller pose/options and cold native/source files were retained. Existing per-axis operation order, later unit/F32 guards and segment/triangle checks are unchanged. Three scalar locals add no new output arrays or resource classes.
+
+Public root exports52 match both current providers; actual root declaration hash remains `fedb7e0a8511abb40c95c8c7e75296d6ad808bd3a98cafdf463273d6c253ecfe`. CAD source bundle hash `708eff4c9a4fd58c41875f476bd39cb771d31a60451e354ed655721304838a7e`; GPU ordinary source `392219dc75c141ead0793865e94e31e0b1289737f197e966a56589a2afdb0eb1`; compiled GPU root `772cb70b4554e22b633d66b56886d7b346ba6ff151e4500ce748d88059697c5c`. Evidence: `/Users/user/.barocss-ai/v3/evidence-pose-scale-gpu/{contract.md,discovery.json,build-first.log,build-first.exit,flow-first.log,flow-first.exit,checkpoint.json,flow-first/actual-result.json}` and original/cold source/native/caller files.
+
+Support is explicitly CPU scalar admission only: actualGL:false, successfulRenderer:false. Safe preparations reached an instrumented NULL context and the real existing WebGL2-unavailable error. No renderer, pixels, update retention, Viewer/RenderEditor reproduction, device capacity or global pose/addition precision is certified. Original and derived values remain separate. No extra CAD build, old producer flow, browser request, denied-target workaround or broad validation campaign ran. #1095 still requires its own actual browser flow after policy restoration.
+
+Native COMPLETE under the frozen CPU acceptance. Exact four-path delta is ready for sole Integration and actual Curve/Surface consumers once. Merge, current integrated checks, consumer use and publication remain separate. Next owned preparation assesses the newly available native integer-box Boolean result against actual GPU profiles; no automatic72-panel admission, speculative shader or CAD kernel replacement follows.
