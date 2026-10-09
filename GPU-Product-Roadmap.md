@@ -430,3 +430,8 @@ After1103nativeproof/handoff, GPU actuallyreproduced originalcoordinate5e-324 mu
 
 
 1111 native CPU preparation COMPLETE at clean9ab76c4f→9831bd0e. First build/flow passed; incoming1108 same-schema domain expansion triggered an explicit old positive-overlap scope guard before handoff, then the same owned build/flow passed at final head.8 accepted/16 refusals, complete cavity60/sever2/empty data, actual buffers/source/cold files and54 root exports. [Exact proof/limits](GPU-Axis-Box-Boolean-Buffers#native-whole-boolean-cpu-preparation-complete) separates native Solid proof from derived CPU/GL/consumer support. New contact/separated admission and full rendering require their own frozen actual contracts; no silent scope inheritance or browser-denial bypass.
+
+
+## Immediate next READY actual contact/separated domain — #1117
+
+[New1117](https://github.com/barocss/barocss/issues/1117) follows complete1111 CPU preparation. Actual1108 mergedbeb947f9 broadens native input admission while keeping schema/API/native limits. CurrentGPUsource accepts its complete nativevalidation then refuses the deliberately retained positive-overlap guard; this actual gap is recorded. [Frozen extension](GPU-Axis-Box-Contact-Buffers) removes only that guard, preserves all output/54exports/geometry/copy/frame/error budgets and tests representative newwholeinputs through one freshsource/compiled/coldfileflow. Clean6249d7e7 composes actualca22e770 plus exactown1111 patches, preserving originalhanded-off range; newdeltaexcludesbasecopies. No newkernel/renderer or automaticconsumeradoption. Implementationproceeds; subsequentwhole-renderer card keeps a realGLgate.
