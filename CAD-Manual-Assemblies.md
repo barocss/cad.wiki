@@ -107,3 +107,9 @@ node examples/cad-nurbs/cad-assembly-members-demo.mjs --source /tmp/barocss-asse
 ```
 
 The assembly-file is the genuine preceding863 demo output. These commands reflect the actual recorded flows; this documentation did not rerun them. Original parts/ref authority remains revision/snapshot-based, not a hidden source hash. Renderer edit/refresh, external parts/mates/solid and global quality remain separate; native32 members do not widen target capacity.
+
+## Embedded part replacement — active #1015
+
+[Bounded contract](https://github.com/barocss/barocss/issues/1015#issuecomment-6082128943) is frozen at native parent1362632877a736642ee6782f82f23b464dba0098. Implementation is active; no successful new operation is claimed yet.
+
+The operation will replace one same-identity direct-geometry document in its existing part slot. Source-text edits advance document and affected asset revisions. Every instance of that document needs a fresh explicit qualified reference; even unchanged asset refs become stale when documentRevision advances. Unrelated parts and instance order/parents/placements/world matrices retain their bits. Existing coefficient-preserving rebind refuses changed geometry. No external refresh, automatic persistent-topology matching or mate solver is included.
