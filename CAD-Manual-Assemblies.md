@@ -107,3 +107,19 @@ node examples/cad-nurbs/cad-assembly-members-demo.mjs --source /tmp/barocss-asse
 ```
 
 The assembly-file is the genuine preceding863 demo output. These commands reflect the actual recorded flows; this documentation did not rerun them. Original parts/ref authority remains revision/snapshot-based, not a hidden source hash. Renderer edit/refresh, external parts/mates/solid and global quality remain separate; native32 members do not widen target capacity.
+
+## Embedded part replacement — #1015 native complete
+
+[Native receipt](https://github.com/barocss/barocss/issues/1015#issuecomment-6082389518), immutable13626328 → b4561ba5d9547da03a456b30a3c28566f48dc578. First affected build and source/file flow passed; Integration and consumers remain separate.
+
+`replaceCadAssemblyPart(previous,transaction)` takes exact expectedRevision/revision/documentId/expectedDocumentRevision/replacementDocument/referenceRepairs. Each repair has instanceId/previousReference/reference. Result fields are previous/transaction/result/report. `validateCadAssemblyPartReplacement(owned)` reconstructs the whole operation. Three new transaction/report/result types accompany the two functions; existing CadAssemblyError/Code are reused.
+
+Replace one same-identity document in its existing part slot. Assembly/document revisions advance exactly one. Source-text-changed assets advance exactly one; unchanged source assets retain all bits/revisions. At least one text edit is required, including valid whitespace-only edits. Asset IDs/order/metadata and all body records/bindings remain unchanged. Every target-document instance needs a fresh explicit qualified reference, including unchanged assets. Existing coefficient-preserving rebind refuses changed geometry; fresh native refs implement replacement.
+
+Four actual accepted families cover a native Curve edit shared by two instances, unchanged same-asset Surface, unchanged second asset, unrelated document with the same local Curve ID; whitespace-only edit; uninstanced part; and32 affected instances. Ten independent native local/world points and29 refusals passed. Caller/source/file and unrelated part/instance ID/order/parent/pose/local/world-matrix bits remain unchanged. Reversed repair-input order remains separate from authored report order.
+
+Limits remain1..4 parts,1..4 assets and1..16 bodies per document,0..32 instances,depth16,actual source0 and direct-geometry documentV1. The full retained prior/final payload can refuse the existing1M own-value budget. Report counts direct public calls, not total internal recompilation. Old/new sources/revisions/references and actual native-change flags are retained. No external refresh,hidden hash/history,persistent-topology matching,mates,Solid or renderer certificate.
+
+```sh
+node examples/cad-nurbs/assembly-part-replacement-demo.mjs --source EVIDENCE_DIR
+```

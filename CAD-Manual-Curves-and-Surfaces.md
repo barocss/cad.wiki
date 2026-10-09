@@ -2,7 +2,7 @@
 
 ## Unlike section knot alignment and actual ruled Surface — #1014
 
-[Native receipt](https://github.com/barocss/barocss/issues/1014#issuecomment-6081454619) records actual source/file proof at repaired head `dc8687fab2c3106be5721b5a98a75f491736e4b4`. First build passed; first flow refused accepted fixture ID guard_a colliding with refinement context guard_a. Only that original ID changed to guard_seed_a. The initial logs/files remain, and repair-only build/same flow passed: six families/22 API refusals/getters0/eight built names plus unchanged actual952 BASIS guard. Integration and targets remain separate.
+[Native receipt](https://github.com/barocss/barocss/issues/1014#issuecomment-6081454619) records actual source/file proof at repaired head `dc8687fab2c3106be5721b5a98a75f491736e4b4`. First build passed; first flow refused accepted fixture ID guard_a colliding with refinement context guard_a. Only that original ID changed to guard_seed_a. The initial logs/files remain, and repair-only build/same flow passed: six families/22 API refusals/getters0/eight built names plus unchanged actual952 BASIS guard. [Integration receipt](https://github.com/barocss/barocss/issues/1014#issuecomment-6082263428) records local fea84fe423c1ae91202ae2f546f242c2b8c8ab05, first adopted build/source-file/published-map compiled flow passing and all four result blobs matching the native child. Target consumption remains separate.
 
 ```ts
 const result = cad.buildAlignedRationalRuledSurface(first, second, {
