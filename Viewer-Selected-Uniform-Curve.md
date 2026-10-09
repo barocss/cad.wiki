@@ -12,11 +12,11 @@ Choose one native degree1..5 Curve for display while preserving its complete ori
 
 GPU1055 is CLOSED/actually adopted at ecad28578745a1299833b385c77c8dc181efd496, receipt6083951963. It already exports prepareSelectedUniformCurvePreview({source,curveId,count}), validateSelectedUniformCurvePreview (RETURNS reconstructed copied DTO), SelectedUniformCurvePreview/version1/profile native-selected-uniform-curve-v1 and complete primitive sampleVersion3 carrier. Both current localdevelop and clean Viewer author e401d318 include the provider. This is a real available capability, not a new renderer/dependency. All-state Viewer/selected/uniform searches found1056 single-Curve and1055 provider but no distinct Viewer full-original-model adoption card. No duplicate1056 scope change.
 
-## Stage and next selection
+## Historical stage and before-code selection
 
 Historical before-code stage: exact author contract6086071628 frozen before implementation; the current native completion above supersedes its planned status. Viewer selects this as the next independent ready requirement after native1087. Start from the immutable current native Viewer author after its exact contract is frozen; existing serial native adoption remains separate. Latest owner674/6085589830 permits actual merged provider code plus retained native evidence to unblock consumer work while integrated screen/file/recovery checks stay explicitly pending. Do not mark unrun checks passed or infer Viewer native adoption.
 
-## Exact decisions required before code
+## Historical decisions prepared before the frozen contract
 
 - Choose a separate named Viewer admission and copied state discriminator for selected DTO1, preserving existing DTO0 uniformCurve consumers and old adaptive0/1 behavior. Public validation reconstructs WHOLE original Source0/model/selected curveId/count/parameters/points using Object.is, including unselected source data and signed zero. No source rewrite/alias/fake native result or DTO1→DTO0 retag.
 - Admit one displayed selected Curve only, with explicit authored XYZ/mm basis and one mm scale conversion; complete original1..4objectModel remains copied authority. Provider limits selecteddegree1..5/poles2..64/knots≤70/count2..129/source64KiB; exact current Viewer ID subset/display bounds/privateF32 collapse limits must be frozen. Unselected Surfaces/Curves are retained CPU authority, not secretly drawn or included in fit. No Surface/Curve mixture display, material/particle/cloth/assembly/document alias assumption.
