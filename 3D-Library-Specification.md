@@ -1,5 +1,16 @@
 # Own 3D library specification
 
+## Current declared Loader entry points — 2026-10-09
+
+The earlier manifest table is a historical baseline. The complete current [public package entry map](3D-Library-Package-Entries) lists all27 declared `@barocss/cad-interop` entry points from exact local `f2cf40de802346813afbfcea6f63fb1e82fd970d`, including qualified graph/mesh/native-property, assembly and Boolean adapters/GLB routes. Their local compiled JS/type paths exist. This was a read-only manifest/path observation, not a fresh all-entry import, packed-install or target campaign. Normal public imports use compiled `dist`; target peer declarations and actually run versions remain separate.
+
+[Loader #956 native receipt](https://github.com/barocss/barocss/issues/956#issuecomment-6077086553) now proves actual consumption of all six original #934profile/rail/Surface native files: five Three meshes, one native-valid zero-translation preview refusal, real rail edit, HTTP/refusal/cleanup/console0. Its immutable `bbfda071dc9105f09292fd7868005eeac66fd948` → `3205d39ca7643465fce4b85e232c4cdbf6f8238c` is ready for separate serial Integration. Viewer #957 is independently author-complete at `4db0473e65444eac3ff41908d9548c8336ae8e58` from `3acba2d270d87ef51ccc93fe308a14e7cff2f216`, with actual unitless uniform display-scale/refusal/pose-retention flow; source geometry is unchanged.
+
+CAD [#958](https://github.com/barocss/barocss/issues/958) is a frozen active PART-08 native geometry-copy contract, not a completed function: explicit affine3×4 coefficients create a new Curve/Surface ID and new original control coefficients while retaining original knot/weight/domain bits. Reflections report actual determinant parity and native D0/D1 evidence; display poses, assembly placement and B-Rep orientation/sewing remain distinct. No new native/target completion is inferred.
+
+Physics [#939 merged receipt](https://github.com/barocss/barocss/issues/939#issuecomment-6077079018) accepts the bounded planar offset-anchor hinge at `f2cf40de802346813afbfcea6f63fb1e82fd970d`. [#940 discovery](https://github.com/barocss/barocss/issues/940#issuecomment-6077083475) closes with **no-go for automatic break now**: no named consumer/threshold justifies it, and numerical reaction refusal caps are not material strength. General joints/collisions/calibrated loads stay open. No schedule/publication/broad validation follows.
+
+
 ## Current native geometry checkpoint — 2026-10-09
 
 This checkpoint supersedes older pending notes for #931/#934/#943/#946/#947/#949/#952. CAD #931 is integrated at `6288af61eed5d2d634ececeeaf3b4523a7755e57` ([actual receipt](https://github.com/barocss/barocss/issues/931#issuecomment-6074144289)): bounded construction volume/geometric centroid, not mass/inertia/general Solid.
@@ -36,7 +47,7 @@ All six manifests at `34052e10` declare `private:false` and `publishConfig.acces
 |---|---|---|
 | `@barocss/gpu` | root; explicit `./source` TypeScript development entry | [Compiler](GPU-Compiler-Pipeline), [render/lifecycle](GPU-Manual-Rendering-and-Lifecycle), [materials](GPU-Material-Authoring-Requirements) |
 | `@barocss/cad` | root | [CAD manual](CAD-Manual), [native source](CAD-Native-Model-Spec), [document](CAD-Document-Contract), [NURBS](CAD-NURBS-Authoring-Contract) |
-| `@barocss/cad-interop` | root, `./native`, `./document`, `./document-glb`, `./three-document`, `./three`, `./babylon`, `./babylon-document`, `./pixi3d`, `./pixi3d-document`, `./model-set` | [Loader manual](Loader-Manual): actual target versions/runs/units/basis/limits |
+| `@barocss/cad-interop` | root +26 declared subpaths; [complete current entry map](3D-Library-Package-Entries) | [Loader manual](Loader-Manual): actual target versions/runs/units/basis/limits; file presence is not broad compatibility |
 | `@barocss/canvas2d` | root, `./document` | [Canvas2D specification](Canvas2D-Product-Specification) |
 | `@barocss/viewer` | root | [Viewer contract](Viewer-v0-Contract) |
 | `@barocss/physics` | root, `./cad-proxy`, `./replay`, `./fluid`; each declares opt-in `barocss-source` TypeScript condition | [Physics manual](Physics-Manual), [roadmap](Physics-Product-Roadmap) |

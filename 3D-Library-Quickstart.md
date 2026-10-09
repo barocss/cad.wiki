@@ -1,5 +1,7 @@
 # Own 3D libraries: start with a compiled consumer
 
+Current public import navigation: [complete Loader entry map](3D-Library-Package-Entries) lists all27 compiled JS/type declarations, qualified native property versus display mesh routes and exact target peers. This documentation does not rerun all examples or certify packed npm.
+
 Receipt refresh: 2026-10-09. Original revision: 2026-10-08. [Documentation task #730](https://github.com/barocss/barocss/issues/730) · [current contracts](3D-Library-Specification) · [module contracts](3D-Library-Module-Contracts).
 
 ## Product transition to track
