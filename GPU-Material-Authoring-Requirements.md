@@ -65,3 +65,9 @@ The complete-frame API requires exactly version, scene, options, particles and m
 ## Planned camera-persistent Viewer appearance
 
 Source inspection confirms qualified primitive `update` prepares new primitives without material bindings, while Viewer `present` calls it for camera/pose/visibility. A post-presentation `setMaterial` is a second transaction. #868 freezes one public complete-frame scene/options/particles/materials path with candidate-scene reference validation, staged program failure retention and unchanged legacy reset semantics. #869 carries accepted copied appearance through that path and must preserve selection feedback or explicitly refuse unsupported highlight combinations. Material time remains caller-owned; native source/IDs/UV/measurement remain unchanged. One affected build and actual compiled/WebGL2 flow per owner; no new renderer/parser/Shader package/Work, implicit target support, broad campaign or publication.
+
+## Current independent material-language backlog — 2026-10-09
+
+[#974](https://github.com/barocss/barocss/issues/974) adds opaque #RGB authoring normalized to existing color IR and identical trusted lowering. [#975](https://github.com/barocss/barocss/issues/975) freezes typed immutable local expressions with canonical inlining and honest expansion budgets. GPU-owned source/API/file compiler acceptance executes without DOM/WebGL; it is not a browser workaround or renderer claim.
+
+The old missing independent cards were a backlog gap, not absence of the language engine. Same-target #908/#874 native WebGL2 completion after owner restoration is separately tracked; #941 still needs accepted #908 integration. See [GPU roadmap](GPU-Product-Roadmap). Existing source/IR/renderer evidence is preserved.

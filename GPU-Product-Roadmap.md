@@ -1,5 +1,43 @@
 # GPU implementation and consumer roadmap
 
+## Current owner checkpoint — 2026-10-09
+
+Owner: Execute GPU. Tracking: [#660](https://github.com/barocss/barocss/issues/660). Maintain independent compiler, rendering and native-consumer lanes. Modules choose ready work; these are not a global FIFO or Planner approval gate.
+
+### Why GPU became idle
+
+The remaining open cards were #874/#908 runtime flows and #941 behind #908, plus historical #517 and paused #629. There was no independent compiler-language child. That was a backlog gap. The existing scene and CSS-shaped material compilers were already implemented.
+
+The browser error said its security check could not verify the admin-enforced policy and access was not granted. It did not prove a deliberate administrator block. The owner subsequently changed site permission, reopened the app and requested the same-target recheck. [#908 native receipt](https://github.com/barocss/barocss/issues/908#issuecomment-6079080815) proves current same-target access and real WebGL2. No alternate surface/host/port/proxy or global permission is inferred; earlier failures are preserved.
+
+### Executable lanes
+
+| Lane | Issue | Dependency and observable acceptance |
+|---|---|---|
+| Material grammar | [#974](https://github.com/barocss/barocss/issues/974) opaque #RGB shorthand | Existing material compiler. Canonical existing #RRGGBB/color IR; GPU build and actual compiled source/IR/file/validation/lowering/binding flow. No new renderer branch or GL requirement for this compiler result. |
+| Reusable expressions | [#975](https://github.com/barocss/barocss/issues/975) typed immutable local float/color expressions | Freeze exact grammar/names/version/expansion budgets. Inline into existing typed IR and trusted lowering; actual CPU/file proof, not a new rendered feature. |
+| Filled Shell rendering | [#908](https://github.com/barocss/barocss/issues/908) | Native `60734bb81999163918078e9461e6345a15344fef`→`1c3a8a2cc99fb4beb6876b9e6a40092695385782` now has actual five-case WebGL2 proof; exact Integration/consumers remain separate. |
+| Assembly display | [#874](https://github.com/barocss/barocss/issues/874) | [New native actual-flow receipt](https://github.com/barocss/barocss/issues/874#issuecomment-6079106436) for preserved WIP. Local Integration/closure needs its own receipt. |
+| Qualified multi-leaf shared depth | [#941](https://github.com/barocss/barocss/issues/941) | Actual accepted #908 integrated availability, then frozen new scene/aggregate identity/resource contract. Native #927 is available. |
+
+GPU received #974/#975 while continuing its selected permitted runtime work. They do not interrupt an existing claim. An access failure on a runtime flow does not block unrelated DOM-free compiler APIs.
+
+### Existing implemented grammar
+
+Scene source0/source1, style cascade, sphere/box and source1 cylinder/capsule/rounded-box/torus/rotation fields feed semantic IR and trusted shaders. Material #779 supports typed caller float uniforms, opaque #RRGGBB, scalar +/−/* and sin/cos/mix/clamp, with type/range/node/depth limits. #837/#868 and named consumers have their own receipts. #974 adds a missing color spelling; #975 adds reuse. No separate Shader package or replacement renderer is created.
+
+### Current limits and operating contract
+
+GPU owns isolated package/compiler/backend and claimed examples. Integration alone writes product/shared/root/lock/static/policy. Freeze API/version/frame/units/IDs/ownership/budgets/dependencies and one actual flow before code. Compiler, native runtime, integrated and named-consumer acceptance are distinct.
+
+Native source/coefficients/IDs/domains/mm remain separate from Float32 display/GLB/poses. Current primitive scenes admit at most4 entries and declared Curve sampling admits degrees1–3. Native degree4/5 or count5 providers do not extend those profiles; do not drop a member to claim full support.
+
+Direct owner model: **gpt-6.1-sol/high** for the seven existing Executes, verified in saved settings. This supersedes the old model-preservation rule for that requested change. Cadence/status/notifications/immutable claims are preserved. No new Work, product push/PR/npm/release or broader validation campaign is authorized.
+
+<details>
+<summary>Previous roadmap preserved; older pending access stages are historical</summary>
+# GPU implementation and consumer roadmap
+
 Checked: 2026-10-09. Owner: Execute GPU. Parent: [#660](https://github.com/barocss/barocss/issues/660). This page records implementation order from actual dependencies. It is not a release plan or a complete GPU specification.
 
 Read the [family specification](3D-Library-Specification), [capability map](3D-Capability-Issue-Map), [GPU manual](GPU-Manual), [compiler pipeline](GPU-Compiler-Pipeline) and each linked Issue contract together. Historical gallery URLs and older serial-GPU integration rules do not describe current availability or ownership.
@@ -49,3 +87,5 @@ Implementation → affected build → one actual source/API/file/browser flow �
 GPU writes only its isolated package/backend and explicitly claimed examples. Integration alone writes the integration checkout and shared root/lock/static/policy files. Viewer and Loader adopt public exports through their own Issues. No product push, PR, deployment or package publication follows from this roadmap.
 
 Paused #629, historical #517 dependencies, existing user hosts/scenes and inherited render/kiosk changes remain preserved. Broad unit/reader/packed/archive/parity/gallery/workspace/Review/performance campaigns require separate scope. General CAD topology, engineering certification and commercial quality remain open in the canonical capability map.
+
+</details>

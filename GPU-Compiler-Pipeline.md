@@ -133,3 +133,9 @@ Live `/`, `/gallery.mjs`, `/workspace.html` and `/gpu.js` return200 with exact f
 Native `265e6718050d73405a0629090d842ff9ea0ba928` adds a separate CPU material language inside GPU: bounded CSS-shaped source → ranged tokens/parser → typed and interval-checked expression IR → imported-source reconstruction → trusted expression/uniform GLSL → existing MeshRenderer compile/link/candidate frame. It is not another renderer or scene grammar version. Caller supplies bounded uniform/time data. GL ownership and atomic refusal remain existing renderer responsibilities; native geometry/source/Float64 and derived buffers/colors remain distinct.
 
 [Exact syntax/API/color/budget and observed limits](GPU-Manual-Scene-Language#standalone-opaque-mesh-material-source-779-native-checkpoint), [Issue779](https://github.com/barocss/barocss/issues/779). The actual compiled Node+native Surface browser flow passed; sole Integration adoption/publication are separate. Other targets/textures/UV/deformation/PBR/WGSL and program-reuse/performance are not inferred.
+
+## Current independent material-language backlog — 2026-10-09
+
+[#974](https://github.com/barocss/barocss/issues/974) adds opaque #RGB authoring normalized to existing color IR and identical trusted lowering. [#975](https://github.com/barocss/barocss/issues/975) freezes typed immutable local expressions with canonical inlining and honest expansion budgets. GPU-owned source/API/file compiler acceptance executes without DOM/WebGL; it is not a browser workaround or renderer claim.
+
+The old missing independent cards were a backlog gap, not absence of the language engine. Same-target #908/#874 native WebGL2 completion after owner restoration is separately tracked; #941 still needs accepted #908 integration. See [GPU roadmap](GPU-Product-Roadmap). Existing source/IR/renderer evidence is preserved.
