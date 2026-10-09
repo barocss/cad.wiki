@@ -12,22 +12,47 @@ Updated 2026-10-09. Canonical order and accepted receipts: [Physics Product Road
 
 Physics owns SI simulation state and fixed steps; CAD owns original geometry/revisions; GPU owns validated derived drawing; Viewer owns copied frame mapping/composition; the host owns wall time/playback. Keep typed admission, topology, constraints/solver, metrics, lifecycle and host display mapping in separate modules. Planning can continue across an unavailable display; author claims and actual implementation dependencies remain intact.
 
-## Granular: next independent preparation
+## Granular: native numerical discovery complete; Integration pending
 
-Parent [#827](https://github.com/barocss/barocss/issues/827), [current first-scene contract proposal](https://github.com/barocss/barocss/issues/827#issuecomment-6080491950). Consumer: our developer grain-pile preview. This is an owned demonstration, not external market evidence.
+Parent [#827](https://github.com/barocss/barocss/issues/827). Consumer: our owned developer grain-pile preview. This is an owned demonstration, not external market evidence. [Pre-code experiment contract](https://github.com/barocss/barocss/issues/827#issuecomment-6080606422); [executed native receipt](https://github.com/barocss/barocss/issues/827#issuecomment-6080820227).
 
-- 256 spheres in an 8×8×4 pack, spacing 0.033 m; X/Z centred; Y=0.35+0.033×layer m. Radius 0.015 m, mass 0.005 kg, zero velocity, gravity [0,-9.81,0] m/s².
-- Finite 1×1 m ground footprint at Y=0; no hidden walls. Caller 1/120 s, 480 steps. Freeze ground/escape semantics and deterministic pack bytes before experiment.
-- First compare the admitted rigid 64-grain subset; then evaluate a narrow DEM/contact or position-based-friction hypothesis for 256. Record contact-pair count and broad-phase cost. Select friction, restitution, rotation/spin and schedule only from the parent experiment. Water density constraints do not establish grain contacts.
-- Proposed targets: finite state and stable indices; floor/grain overlap ≤0.003 m; measured footprint escapes, height/spread and kinetic settling. Freeze settling norm/window before code. Warm CPU p95 target ≤8.33 ms; actual browser playback target ≥0.90 simulated/wall.
-- Independent two-sphere and plane-contact checks plus the existing rigid subset are references. Repeat hashes and selected snapshots are reproducibility evidence, not calibrated sand/angle of repose.
+Native aggregate `7a05da10f71fee42a6a8d08251b2976fc35112c3` → `9a945bf3be69a377c9b2086bb2b408352708d9a9`, branch `codex/physics-granular-827`. Measured clean source `23bb35b95fe18057069b464724c95000e49b6621`; final child adds only receipts. Only `examples/physics-granular-spike/**`. #827 is OPEN until Integration adopts and runs the focused acceptance. No supported granular API or actual grain renderer/Viewer host exists from this receipt.
+
+### Frozen input and selected model
+
+- 256 spheres in an aligned 8×8×4 pack. Index=layer×64+z×8+x; spacing 0.033 m; X/Z=(coordinate−3.5)×0.033m; Y=0.35+0.033×layer m. Radius 0.015 m, mass 0.005 kg, zero velocity, gravity[0,−9.81,0]m/s².
+- Finite 1×1 m floor at Y=0; no walls or floor-edge solver. Accepted centres must stay within |X/Z|≤0.485m. Caller dt1/120s,480host steps.
+- Selected numerical visual rule: equal-mass centre projection, static 0.6 / dynamic 0.4 positional tangent correction, no angular state, decay exp(−innerDt), four substeps/four iterations, stable exhaustive i<j visits. This is not calibrated Coulomb/rolling friction or DEM material.
+- Existing rigid large-v1 refuses 256 grains + floor and 64 grains + floor with INVALID_CONFIG. Its cap is 64 **total bodies**. Correct comparison is 63 grains + one floor; this corrects the earlier “64-grain baseline” shorthand. That independent angular model is a capability baseline, not quantitative truth for 256-centre projection.
+
+### Executed numerical/browser CPU gates
+
+Independent scalar two-sphere/floor/static-dynamic tangent controls, affected Physics build, module syntax and scoped review passed. Every-host-step independent pair scan checked finite and stable state, max|position|≤2m, max|velocity|≤100m/s, grain/floor overlap≤0.003m, escapes 0 and mean translational KE at 421..480 / mean KE at 31..90 ≤0.01. Raw snapshots at 0/120/240/480 include positions, velocities, height/spread, near-contact pairs and separate solver projection counts. Repeat positions and velocities SHA matched in Node 22.22.0 / macOS 15.6.1 arm64.
+
+| Frozen schedule | Peak grain overlap (m) | Floor overlap / escapes | KE ratio | Clean Node solver p95 (ms) |
+| --- | --- | --- | --- | --- |
+| Friction off 4×4 | 0.000682410874060832 | 0 / 0 | 0 | 3.410708 |
+| Friction on 4×4, selected | 0.000682410874060832 | 0 / 0 | 0 | 3.632375 |
+| Friction on 8×4 | 0.0001496221117592983 | 0 / 0 | 0 | 7.242459 |
+
+Actual Chromium button trial of selected 4×4: numerical/repeat/CPU gates passed, same final position AND velocity SHA as Node, solver p95 3.200000003 ms, console messages/errors/warnings 0. The report is visible in the browser; no 3D grain scene was rendered. Solver timings exclude independent metrics/snapshots/hash and public granular copies. GPU execution time, heap and full rendered playback are unmeasured.
+
+63 grains + floor existing rigid comparison passed 480 steps: peak grain overlap 0.001768945312500006 m, floor overlap 0.0025016845703125044 m, escapes 0, KE ratio 0.008622394183263457, warm public step p95 4.121667 ms including public copies/diagnostics. It does not admit 256 grains.
+
+Selected raw pair visits 250,675,200; repeated sphere projections 1,329,088; floor projections 448,448. These are solver visits, not unique physical contacts. Selected final position SHA `493adc3ec9cebc4606b2944fc1af8661da3f9f6e3c333f34d108f54ab6341bcd`; velocity SHA `fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0`.
+
+### Bounded GO and remaining evidence
+
+GO covers only this frozen aligned-column numerical visual profile. X/Z spread remains 0.231 m; 192 near-contact pairs remain at 120/240/480. Friction on/off 4×4 gives identical position and velocity hashes because this scene does not excite tangent motion. Scalar controls validate only the declared tangent rule. Rotation, rolling, asymmetric piles, calibrated sand, angle of repose, continuous inner-step overlap and floor edges are unproven. An asymmetric grain consumer must freeze its own experiment before stronger pile claims.
+
+First uncommitted observations remain labelled dirty/baseHEAD. An intermediate Node run saw only two generated CLI YAML files; its dirty=true report is retained. After removing only those owned temporary artifacts, clean-source Node/baseline were rerun. Browser bundle metadata captured the same clean source. Saved reports and UI snapshots are under `examples/physics-granular-spike/evidence/`; no product push/publication followed.
 
 | Planned delivery | Owner / minimum contract | Start gate and acceptance |
 | --- | --- | --- |
-| [GRANULAR-01: Provide the bounded grain-pile CPU Physics world](https://github.com/barocss/barocss/issues/999) | Physics | PLANNED; #827 GO; copied public state/lifecycle/refusal, compiled/source imports and frozen numerical profile |
-| [GRANULAR-02: Render a derived grain-sphere layer in the shared-depth GPU scene](https://github.com/barocss/barocss/issues/1000) | GPU | PLANNED; adopted #999 plus exact agreed DTO; actual shared-depth physical-radius display, copies/refusals/resources |
-| [GRANULAR-03: Apply caller-owned grain-pile frames through Viewer](https://github.com/barocss/barocss/issues/1001) | Viewer | PLANNED; adopted #999/#1000; one metre conversion, complete frame retention and actual Viewer flow |
-| [GRANULAR-04: Deliver and gate the real 3D grain-pile Viewer host](https://github.com/barocss/barocss/issues/1002) | Physics example | PLANNED; adopted #999/#1000/#1001; public live producer, 0/120/240/480 screenshots/numerics, controls and browser budget |
+| [GRANULAR-01: Provide the bounded grain-pile CPU Physics world](https://github.com/barocss/barocss/issues/999) | Physics | PLANNED; adopt #827 bounded GO first; freeze exact public profile/fields/errors; copied state/lifecycle/refusal, source/dist imports and independent raw-reference parity. Public copy/diagnostic CPU p95 ≤8.33 ms still needs measurement. |
+| [GRANULAR-02: Render a derived grain-sphere layer in the shared-depth GPU scene](https://github.com/barocss/barocss/issues/1000) | GPU | PLANNED; adopted #999 plus agreed DTO; actual shared-depth physical-radius display, copies/refusals/resources. Existing water POINTS are not physical spheres. |
+| [GRANULAR-03: Apply caller-owned grain-pile frames through Viewer](https://github.com/barocss/barocss/issues/1001) | Viewer | PLANNED; adopted #999/#1000; one metre conversion, complete frame retention and actual Viewer flow. |
+| [GRANULAR-04: Deliver and gate the real 3D grain-pile Viewer host](https://github.com/barocss/barocss/issues/1002) | Physics example | PLANNED; adopted #999/#1000/#1001; public live producer, paired 0/120/240/480 screenshots/numerics, controls, solver budget and actual playback ≥0.90 simulated/wall. No current rendered acceptance. |
 
 ## Volumetric soft body: independent topology/reference preparation
 
