@@ -43,11 +43,11 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#801 independent packed consumer](https://github.com/barocss/barocss/issues/801#issuecomment-6061291099) | Incomplete external runtime check | Explicitly deferred | Workspace builds and browser demos do not prove a tarball install in an independent ESM project |
 | [#1033 native assembly part replacement](https://github.com/barocss/barocss/issues/1033#issuecomment-6084165620) | Native-complete7120b06ebbbe3a35c813c4bf5a2277689ddbb12a | Pending exact merged acceptance | Five qualified instances, fresh4refs, actual old/new HTTP/Three pixels,10 refusals and16 owned pairs once |
 | [#1053 original Curve endpoint continuity](https://github.com/barocss/barocss/issues/1053#issuecomment-6084451609) | Native-complete8c6bec16fef7a8520fee4d74ae757d1ea80966ec | Pending exact merged acceptance | Two original Curve traces/fullRGBA equal while native C1/C2 changes,7refusals/4pairs once |
-| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | Wait actual accepted1057; independent1076 selectednext | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
+| [#1067 qualified closed patch incidence](https://github.com/barocss/barocss/issues/1067) | Prepared; exact15 original files pinned | 1057codeavailable1c1f262c/validationpending; selectaftercurrent1084+ownfreeze | Reuse original source0/Three Model5 displays; abstract graph closure stays separate from Solid |
 | [#1070 original endpoint Babylon consumer](https://github.com/barocss/barocss/issues/1070#issuecomment-6084798988) | Native-complete918d8b0a/16paths | Pending exact merged acceptance | Actual151src/0dist/BabylonHTTP twoCurve500/500pixels/equalRGBA/nativeconditions/7refusals+LH/fourresourcesonce |
 | [#1074 original endpoint Pixi3D consumer](https://github.com/barocss/barocss/issues/1074#issuecomment-6085074185) | Native-complete762d71f3/16paths | Pending exact merged acceptance | Real150src/0dist/Pixi500+500pixels/equalRGBA/7native+v0guard/fourownedresourcesonce |
 | [#1076 original Surface curvature Babylon](https://github.com/barocss/barocss/issues/1076#issuecomment-6085455975) | Native-completea6dde4d3/14paths | Pending exact merged acceptance | Actualsource151src0dist/headedBabylon4projectednativequeries/8refusals/9resourcesonce; firstverifierprecisionerrorcorrected |
-| [#1084 original Surface curvature Pixi3D](https://github.com/barocss/barocss/issues/1084) | Prepared next;6pins/14paths/actualpublictargetprofile | Accepted984+existingPixiSurfaceAPI ready; finalcamera/parentfreeze beforecode | OriginalU/V/D2 besideactualSurface+point-normaloverlay; target/browsergatespending |
+| [#1084 original Surface curvature Pixi3D](https://github.com/barocss/barocss/issues/1084) | Active;f5ebc2a0/14path before-codefreeze | Accepted984+existingPixiSurfaceAPI; actualheadedcamera directionpreflightpass | OriginalU/V/D2/explicitpoint-normaloverlay/5roots9resources; actualproductsource+targetgatespending |
 | [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078) | Prepared independent core; ready afterselected1084 | Accepted compiler/sampleCurve alreadyready; finalAPI/export/result/parentfreeze | Source-onlysingleCurve degree1..5/count2..129, no1069builderreplay; compiledJS/type gate; targetseparate |
 | [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089) | Prepared;fiveoriginalpins/newThreeuniformadapter+CPUcontext | Wait actual1078core +actual1069builder/wholevalidatoradoption | DrawoneoriginalworldCurve; preserve/coldreopen/fullvalidateoriginalparentSources/twodimensionlessUV charts |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
@@ -1118,3 +1118,68 @@ Exactparent→cleanchild/ownedpaths/firstfailure+repair/realfiles/browser inIssu
 [#674 owner record6085589830](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830) includes authenticatedhuman transcriptSentinel_23f7733188748191ab659a36051f9322. ReadcurrentIntegrationAGENTS at policycommitd68ed115b00a55c4154ccbbdf696fd22eabee34d: soleIntegration seriallymergeseligibleimmutableauthor deltas, immediatelynotifiesexactmergedSHA/scope/codeavailability, andtracks integratedscreen/SaveOpen/recovery separately. Stage is **merged; integration validation pending**, not passed/fullyvalidated/published. Native authors stillprovideaffectedbuild/ownshortactualflow; realABI/profile/API incompatibility andmissingactualmerge remain blockers. Consumers mayuseactualmergedcode+retainednativeproof withoutwaitingsolelyforunrunpostmergeUI/filechecks. LoaderdirectIssue/Wiki/self-selectedorder remainsauthorized bycurrentuser; #801held/release/sharedowner boundariesunchanged.
 
 Current1076 nativea6dde4d3 hasactualsource+headedBabylonreceipt6085455975/#6746085467167; noownmergedreceipt yet. Existing1067'sactual1057codeand1089'sactual1078/1069code are stillrequired. Theirstartgatesmeanactualcodeavailability/profiles/authorproof andownconsumerverification, notpostmergeUIapproval. Source-onlycore1078 isindependentof1069 andreadyafter1084+finalcontractfreeze. Historicalearlierstrongermergedvalidation wording is superseded forcodeavailability only; unrunverification remainsopen/tracked.
+
+## #1084 final before-code contract — 2026-10-10 KST
+
+Actual clean localmerged parent **f5ebc2a0db1951d448f5621ade4f52851a400200**, isolated codex/issue-1084-surface-curvature-pixi3d, attached /Users/user/.codex/worktrees/surface-curvature-pixi3d-1084/barocss. SourceCurvature984accepted4c777c38/Source0defaults alreadyancestor; allinterop blobs unchangedfromaa2d. RecentCAD1057/1069/1071andGPU1082 merges are codeavailable, integratedvalidationpending; not newCurvature UIacceptance. No pendingLoader1038/1076/SDK branches composed. CurrentAGENTS/HANDOFF/autonomy merge-firstheaderread, main91f027ce/.playwright-cli/sharedrender/kiosk preserved; userLoaderdirectWiki/Issueauthorityretained. Identitieseasylogic/cyberulsverified; Node22offlinefrozeninstallfirst0/download0/rootlocknewparenthashes/noowndist recorded. No productfileswritten beforefreeze.
+
+Exactly14 ownedpaths under packages/barocss-cad-interop: README.md; examples/native-surface-curvature-pixi3d.html; .mjs; .config.mjs; -fixture.mjs; -checkpoint.mjs; -observer.mjs; -verify.mjs; sixexactproducer fileslistedbelow inexamples/native-surface-curvature-pixi3d-data/. Corehelper10fixture/checkpoint/observer/verifier+6data; targethelper3HTML/browser/config; primaryREADME/review/commit/actualbrowser/receipts/Wiki. No runtime/API/kernel/export/manifest/root/lock/policy changes.
+
+ExactcallerPixi3D2.5.0/PixiJS7.2.4 Application stopped/autoStartfalse/manualrender/resolution1/antialiasfalse/preserveDrawingBuffertrue/840x560/bg16,27,44. Fresh Camera(renderer), Camera.main boundtocaller; orthographictrue/halfheight.0023333333333333335, near.0001/far1, authoredposition(.008,.008,.008), target(.001,.001,.0015). **Fixed Euler(36.23371869592981,-132.87890360333859,0)**. ActualprivateheadedApplication/Camera directionpreflight record:
+
+{
+  "position": [
+    0.00800000037997961,
+    0.00800000037997961,
+    0.00800000037997961
+  ],
+  "authoredPosition": [
+    0.008,
+    0.008,
+    0.008
+  ],
+  "target": [
+    0.001,
+    0.001,
+    0.0015
+  ],
+  "euler": [
+    36.23371869592981,
+    -132.87890360333859,
+    0
+  ],
+  "quaternion": [
+    0.12429474294185638,
+    -0.8711951971054077,
+    0.2850342392921448,
+    0.379901647567749
+  ],
+  "actualForward": [
+    -0.5910804271697998,
+    -0.5910804271697998,
+    -0.5488604307174683
+  ],
+  "expectedForward": [
+    -0.5910804632890486,
+    -0.5910804632890486,
+    -0.5488604301969738
+  ],
+  "rendererBound": true,
+  "mainBound": true,
+  "webgl2": true,
+  "scope": "Actual pinned Pixi Application/Camera public APIs in headed browser; directional planning only, no CAD/product display acceptance."
+}
+
+Before-code planning attemptedNodeimportactualPixipackage; failedrealbrowserresourceauto-detection onmoduleinitialization. No fakeDOM/Renderer/NullEngine introduced. Firstprivatebrowserdirectionprobe readworldTransform beforeactualrender/prerender andfailedstaleidentitytransform; sourceCamera constructor registersrealrenderer.prerender to updateTransform. CorrectedONLYprivateplanningprogram byactualrenderer.render(stage) beforeforwardread; actualdirection<1e-6match/main+rendererbinding/WebGL2/console0 passed. FirstNode/browserlogs preserved in evidence-1084-loader/camera*. Productsource/native/targetgatesnotexecutedyet. FreezeRenderer lifecycle: actualframe renderbeforecameraForward/worldmatrix/pixelchecks; no directmanualtransform spoof/refit. Native/source/previewrootposesidentity/fixedEulerunchanged throughoutactions.
+
+CallerstandinggreenGraphicscircle(800,520)/r10/actualGraphicsGeometryseparate. Actualapp/renderer/Stage/Camera/Graphics/GraphicsGeometry.destroy instancewrappers call originals, all0beforeprivatebrowserteardown. No annotation resource belongs tocaller. PointactualMesh3D.createSphere(ownStandardMaterial,{radius:.00008,segments12,rings8}), Point3Dpositionoriginalpoint*.001 (actualF32storagecheckedwithMath.fround), unlitdoubleSidedmagenta. NormalactualnewMeshGeometry3D Float32positions[point*.001,point*.001+nativeunitNormal*.0008], indicesUint16[0,1], derivedshadernormals[0,0,1]both, ownunlitdoubleSidedyellowStandardMaterial.drawModeLINE_STRIP. Bothactualmaterial.state.depthTest=false/depthMask=false; no sourcepreviewmaterial replacement. Point/normalrootContainer3D identity; worldpointPoseF32/matrixtranslationconcreteafterrealrender; originalnativeF64point/d2/normalreadoutseparatefromderiveddisplay/F32.
+
+createInspection(stage),source0/countU8/countV8/unitsPerMillimeter.001/options/ANNOTATION_DIMENSIONS; admit(source,u=-3,v=2),query(u,v,surface=acceptedOriginal),gettersresult/originalSurface/annotations/readout/resources/roots/identity,snapshot()/dispose(). ActualpublicBaroCADPixi3DLoader returnsownedroot/Mesh3D/geometry/material. ValidateexactnativeSurface/reference+wholeCurvature/D2; preparecompletepreviewroot+annotationpairdetached untilallvalid; attachcompletecandidate thenpriorannotationreleasebeforenextrender. Fourqueries once: autoload(-3,2),UI(-1,2.75),(2,3.5),(7,4.25). Previewroot1 +annotationroots4 =5root; previewMesh1+point4+normal4=9mesh/geometry/material. Actualinstance originaldestroy tracking/noglobalprototype/fakeallocationcounter. Finaldoublecleanup eachonce, source/model/Surface/readout/cachedCPUnative/observedarraysreadable; GPUcallerstandingmarker/contextusable. Allocatedsecondpreparation failureinjection notclaimedunlessrun.
+
+Nativefixturesfull8curvature+D2/signedbits/independentanalyticradius2 expectation, no whole-ownedvalidator/report.numericPolicy. ActualnormalizedMetric/secondForm/umbilicDiscriminantshown,Gaussian-0 literal originalJSONpreserved/Object.is. Exactoriginalrationalcylinder64vertices98triangles294indices/nativeUV/normals/F32positions/.001once/nativeSurfacebinding/model/source/worldidentity checked. Originalspherefourvalidnativequeries preservegenuinewholegrid8CollapsedTrianglepreviewrefusal. Model/version0; numericalModel3/Model5 shorthand meansobjectcount, notsourceschemaversion.
+
+Sevenexactfirstqueryrefusals: query(NaN,2),query(-3,Infinity),query(-4,2),query(-3,6),publicevaluateSurfaceCurvature({...structuredClone(originalSurface),degreeU:0},-3,2) actualNativeCurvatureErrorDERIVATIVE/causeNativeSecondDerivativeErrorINPUT; query(-3,2,structuredClone(originalSurface)) scopedTypeErroraccepted-reference; admit(authenticSphereSource,-3,2) actualpublicRangeErrorCollapsedornonfinitepreviewtriangle. Repeatforgedreferenceafterq3 total8. Acceptedfullsource/model/native/query/readout/root+resourcecounts/Stagechildidentities/fullRGBA/caller retained. No fakecode/material/allocator or native geometryrepair/degreeprofilewidening.
+
+Actual840x560rendererframe+camera lifecycle beforeprojection. Independentlyvisiblepreview/pointmagenta/normalyellow perquery; nativePoint/normalEndprojectbyactualCamera.worldToScreen thenconvertGLYorigin. Markerbounds radiusPixels=.00008*height/(2*.0023333333333333335)+3rasterpixels, normalsegmentdistance<=2pixels. Fourchangedqueryframes expectedactualobservation, no guessedpixels/sourcecounts orcrossengineframeequivalence. SixHTTPpins/onlytwoCADCSSdiskroutesexacttextplainContentLength; ordinarypublicVitesource/JSONresolution/noaliases/newconditions/prebuild. Recordobservedownsrc/0dist/GLconsole/screenshots/readiness(actualrenderer manualrender+realpixels, no inventedSceneisReady).
+
+ExactcommandsNode22PATH: `node packages/barocss-cad-interop/examples/native-surface-curvature-pixi3d-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1084-loader/node-first`; `pnpm exec vite --config packages/barocss-cad-interop/examples/native-surface-curvature-pixi3d.config.mjs --host 127.0.0.1 --port 5203 --strictPort`; /packages/barocss-cad-interop/examples/native-surface-curvature-pixi3d.html. SourceNodeactualnative/neutralfile API only, noPixiNullEngine/DOMshims; browserexecutesactualtargetcontroller/Stage/allocations/lifetime. Scopedsourceexamplebundling/syntax+actualshortflow, no ownlibrarybuild/emittedtype gate. Actualparent→child/firstproductfailureandrepair plusseparateprivateplanningfailures inIssue/#674; ownhostsclose/treeclean/rootlockunchanged/owndistabsent. Nativecomplete/mergedcodeavailable/integrationvalidationpending/publicationdistinct. Newpolicyactualcode+nativeproof releasesdependency, no postmergeUIapprovalgate. #801held;1067providercodeavailable/nextcandidate,1078coreindependentlyreadyafterselectedorder,1089waitactualcore.
