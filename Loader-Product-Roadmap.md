@@ -35,7 +35,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#988 SDK contracts/host quickstart](https://github.com/barocss/barocss/issues/988#issuecomment-6080803899) | Native-complete `157672166746011b187844a5136dd11b2ad3fc59` | Pending | Typed public exports and actual Three five-Curve HTTP/refusal/disposal host passed |
 | [#1007 Babylon public SDK host](https://github.com/barocss/barocss/issues/1007#issuecomment-6081061800) | Native-complete `cf7c6bc68412e759aa2a902221628c410b324065` | Pending | Actual typed public Surface host/five member isolation/refusal/sharedmaterial cleanup passed |
 | [#1008 Pixi3D public SDK host](https://github.com/barocss/barocss/issues/1008#issuecomment-6081634546) | Native-complete `a1088c7c3aaf62283c09e7f4782a6f6dfaf4a70d` | Pending | Actual public typed/tenmember Pixi HTTP/refusal/32ownedresources/caller proof passed after host camera repair |
-| [#1017 source/compiled SDK compatibility](https://github.com/barocss/barocss/issues/1017) | Accepted #1010 dependency ready; selected after current #991 | Pending | Ordinary source host instructions plus explicit transitive published-map JS/types checkpoint |
+| [#1017 source/compiled SDK compatibility](https://github.com/barocss/barocss/issues/1017#issuecomment-6083252526) | Native-complete dd00cf6a96e38d376b64b7ab6562435d839ec287 | Pending; first adopt988 once | Source browser with no dist; distinct146dist JS/136published declaration checkpoint |
 | [#990 expanded asset/document selection](https://github.com/barocss/barocss/issues/990#issuecomment-6082504140) | Native-complete 2aebe90578e9608cedd12656ca09ea52a99c9541 | Pending | Source imports preserve five native objects; four selected bodies visible; detached fifth pair released once |
 | [#991 host replacement/cancellation](https://github.com/barocss/barocss/issues/991#issuecomment-6082936553) | Native-complete 5b9c196337220b9c5a68d343a7c7edb8a350218d | Pending | Actual source HTTP abort/edit/stale-success retention;20 geometry/material pairs released once |
 | [#992 pattern metadata correction](https://github.com/barocss/barocss/issues/992#issuecomment-6080375987) | Native-complete `5a26eda82c582b71ec3dd42fac77193a02b9ab48` | Pending | Actual mismatch detected; corrected all-row native-kind comparison passes six authentic files/24members |
@@ -140,7 +140,7 @@ These target cards prefer the accepted #988 guide but depend at runtime only on 
 | #990 document capacity | Accepted #982/#1010 + current document public API | Independent of target quickstart completion | Native complete; Integration pending |
 | #991 host replacement | Exact integrated #982 + real original/edited saved sources | Reuse #988 pattern when available; host semantics stay local | Native complete; Integration pending |
 | #992 metadata repair | Existing integrated #964/#966; no #982 dependency | Owned implementation complete | Native complete; Integration pending |
-| #1017 source/compiled SDK compatibility | Exact accepted #1010 manifests/build/source/compiled receipt | Preserve SDK native README deltas; reuse common compiled helper | Selected next; exact parent/SDK overlap freeze pending |
+| #1017 source/compiled SDK compatibility | Exact accepted #1010 manifests/build/source/compiled receipt | Preserve SDK native README deltas; reuse common compiled helper | Native complete; prerequisite988/Integration pending |
 
 When #982 is locally accepted, update its exact merge/path and actually executed gates first, then freeze the chosen next card's exact current clean parent and commands. A prepared Issue is not an implementation claim. If contracts change, revise the same card and record the change before code. During further waits, inspect newly delivered producer or host evidence and update readiness; create an additional card only for a distinct concrete roadmap requirement. Never create duplicate waiting cards just to fill time.
 
@@ -335,3 +335,111 @@ Actual unchanged original source is819 bytes SHA256 f40feb68dab3f96e30922c82ab4e
 Commands with Node22: offline frozen-lock dependency preparation; CAD build:library then interop build:library once to provide actual published JS/declarations in THIS checkout; `node packages/barocss-cad-interop/examples/sdk-entry-checkpoint-verify.mjs --output EVIDENCE_DIR`; `node --check` new verifier. Script uses existing esbuild write:false and only the published resolver for explicit compiled checkpoint, actual compiled source graph src0/dist>0 for CAD/interop. TypeScript compiler API checks actual published d.ts with existing normal peer typings. No tsconfig or new dependency.
 
 Ordinary source browser flow requires NO prebuild: prove it FIRST while neither CAD nor interop dist exists, using unchanged committed #988 single-entry Vite config/HTML/JS from the local prerequisite. Port5191, public bare native/three imports, no alias/condition/plugin for source. Actual headed Three0.186.1 HTTP/WebGL2 load/refuse/dispose uses original819 bytes and five independent native members, source module URLs/zero own dist, true pixel/frame/native/buffer/ownership/GL/console evidence. Then close own host and perform distinct compiled build/checker CPU verification. Old #988/#1007/#1008 compiled receipts remain historical; source host does not establish new emitted types or all-target acceptance. First failures/repairs retained. Helpers own new verifier versus README; primary source browser/build/final commit/handoff/Wiki. #801 held, no tarball/registry/product push/PR/npm/deploy/release.
+
+### #1017 actual separate source and published checkpoints
+
+[#1017 native receipt](https://github.com/barocss/barocss/issues/1017#issuecomment-6083252526): exact TWO-PATH delta `a197669b8a88c86df183143a36f048bc60757b73 -> dd00cf6a96e38d376b64b7ab6562435d839ec287` changes README/new sdk-entry-checkpoint-verify.mjs only. Local prerequisite a197 composes actual accepted ab81 with immutable native SDK #988; it is not an Integration receipt. Integration must adopt988 once then apply only the two-path child, retaining other pending SDK README sections. Before any dist existed, the unchanged SDK Three source host at dd00 used146 ownsrc/0dist and authentic819bytes/fiveCurves/parameters/buffers/.001. Independent189/189/188/189/189pixels, combined944/frame175022141, three refusals, fivegeometry/fivematerial events once, caller0/GL0/no observed errors/warnings, own host closed. Original CAD and interop builds then each first0/empty stderr. First explicit published JS/type verifier0/empty stderr:146owndist(CAD139+interop7)/0src with real transitive publishConfig resolution;136own emitted declarations(CAD131+interop5)/0src/0diagnostics, strict/noEmit/skipLibCheck disclosed. All27export map files exist, only native/Three APIs exercised. Native source/20signedzeros/target buffers/refusals/lifecycle pass. No source alias/prebuild requirement, runtime/config/common-helper change, repair, tarball or registry claim. Native complete/Integration pending; #801 held. Next independent #1038 uses accepted984 cylinder/native curvature; #1033 remains gated by actual1015acceptance.
+
+### Selected #1038 — original Surface curvature beside admitted preview
+
+[New Issue #1038](https://github.com/barocss/barocss/issues/1038), selected after1017native completion. Execute Loader owns this Stage4 [roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap) child under #658/#660. Current #1017 has completed source browser and separate published JS/types gates; its native handoff remains separate. Planned #1033 waits for actual #1015 adoption. This is a ready independent follow-up after its final parent/path freeze, with no new library API or renderer/kernel change.
+
+Duplicate audit: #984 delivers native local differential geometry. GPU #1009 is a Curve curvature-center consumer of its own engine. #757 is an earlier editor Surface point/D1 query. No existing Loader Issue supplies an original Surface U/V curvature readout beside an admitted Three Surface, with honest native-versus-preview refusal. Existing Loader source/pick/adapter APIs remain unchanged; this card is a runnable public consumer.
+
+## Exact available producer and authentic inputs
+
+CAD #984 is CLOSED and accepted at `4c777c38d0c21e01c326a6f57891e4da24f529ac`, [receipt](https://github.com/barocss/barocss/issues/984#issuecomment-6079673002). Public `evaluateSurfaceCurvature(surface,u,v)` retains actual D2/original U/V and native signed normal/mean/principals in1/mm, Gaussian in1/mm². Accepted source-default #1010 supplies normal source import tooling. No #1015/#1026/Viewer dependency.
+
+Actual producer files are in `/Users/user/.barocss-ai/v3/evidence-local-curvature-cad/demo-output/`:
+
+| Original file | Bytes | SHA256 | Native identity |
+|---|---:|---|---|
+| rational_cylinder_r2.original.source0.css | 298 | dc7d319c61e9263b5a6918267231c710eb0c531cbee94a323ff396d4dd48ba8f | cylinder_r2_input / cylinder_r2 |
+| rational_sphere_r2_away_pole.original.source0.css | 379 | fd480a515641a573fb8e28cb52389cfa8f5c66ad797e18059668509ec9078fe1 | sphere_r2_input / sphere_r2 |
+
+Both use original U[-3,7], V[2,5], rational degree2 U. Saved query pairs (-3,2),(-1,2.75),(2,3.5),(7,4.25) are declared native queries, not texture UV or exact screen hits. Preserve producer authored-query/result hashes in the final artifact manifest. For the cylinder, query metadata SHA f5c85cd6fd93964b123fecc6c44f96e57a1fd56c88a8c05ccbfdd6cdb98dd842 and result SHA e51aeb4c3bf126d7e392f611a9cfa4e6d19dad151606e38f324e42aab2793d0d are already observed.
+
+## Private feasibility result, not product acceptance
+
+Before Issue creation, a bounded actual public source preflight used standard esbuild write:false (146 own src/0dist, neither CAD nor interop dist existed). Full source/model/basis/nativeUV/Float32/.001 checks passed for the cylinder. Existing neutral and Three Surface-only grid8 preview admitted64vertices/98triangles; actual CPUgeometry/material disposal events each1 after double call, caller Scene retained. All four saved native queries for each of the two original Surfaces matched producer curvature and embedded original D2 exactly.
+
+The valid native sphere's whole grid8 preview actually refuses **RangeError: Collapsed or nonfinite preview triangle**. Preserve that observation and its authentic source; do not truncate, perturb poles, degree-repair or substitute a mesh to display it. Its native local queries remain valid. No sphere browser rendering is claimed. Private evidence `/Users/user/.barocss-ai/v3/evidence-1017-loader/future-curvature-preflight/summary.json` is planning evidence only.
+
+## Proposed owned scope and host contract
+
+Only interop README and new examples/native-surface-curvature-three HTML/JS/source-verifier/checkpoint/config/data files. Freeze exact final paths, copied original/source/query hashes, actual accepted starting parent and commands before product code. No CAD/native kernel, Loader runtime/API/export/manifest, GPU/Viewer/root/lock/policy edit. Ordinary public source imports through existing Vite/esbuild, no prebuild/alias/condition. Separate published types/runtime acceptance remains #1017 scope; #801 remains held.
+
+Load the complete authentic cylinder over HTTP through public BaroCADLoader; retain its original source/Model/Surface and exact native U/V mesh attributes. Caller owns Scene/camera/renderer/canvas and query annotations. Provide explicit original U/V inputs plus four saved query controls. Compute read-only native point, original unit normal, mean/Gaussian/principal curvature using public CAD on the accepted original Surface. Show original units and qualified Model/Surface/query beside the derived preview. Derive one marker/normal annotation with exactly0.001position scale and a separately declared display length; never infer curvature from triangles or normalize native parameters to texture UV. Native sample coordinates and source stay unchanged.
+
+Candidate admission and query changes validate before replacing accepted readout/annotations. Out-of-domain/nonfinite/invalid Surface/query/forged native identity and valid-native sphere preview refusal retain the accepted cylinder, source, query, marker and frame. Sphere local query validity is proved independently in Node; its refused display does not silently overwrite the cylinder readout. Original native data stays authoritative when a preview is refused.
+
+## Start and completion
+
+Start after selecting this card, rechecking duplicate ownership and accepted #984/#1010 APIs, and freezing exact parent/files/commands/options in Issue/Wiki. Surface-only source0/grid8/.001; capacity remains existing limits. Local curvature is not global regularity, signed Face/Solid orientation, exact display picking, B-Rep or engineering certification.
+
+Complete one focused source/saved-file/native-query/real Three CPU flow and one headed Three0.186.1 HTTP/WebGL2 flow. Verify original bytes/basis/IDs/nonunit U/V/sample buffers/nativeUV/.001, true cylinder pixels, four original query fields against independent radius2 cylinder expectations (mean approximately-0.25/mm, Gaussian signedzero/mm², principals approximately[-0.5,0]/mm), native D2 and original normal. Actual query marker/normal pixels must follow the declared native query; preserve camera and authored geometry. Exercise refusals above and genuine sphere collapsed-triangle refusal without a kernel repair. Track loaded geometry/material and all caller query annotation instances through replacements and final double cleanup; release each owned resource once while caller renderer/Scene/canvas/marker survive. Record actual GL/console, source graph/zero dist, first failures/repairs and exact parent->child in Issue/#674. Sole Integration later adopts the immutable delta and runs focused merged acceptance before closure.
+
+No new exact native-hit picker, other-engine parity, sphere display, mesh-derived curvature, performance/packed/registry/globalCAD claim. No product push/PR/npm/deploy/release. Planner receives the created Issue/material result only, no assignment or approval gate.
+
+## #1038 before-code contract — 2026-10-09
+
+Actual accepted starting parent: **ab81aacade3def44e1736ab0b935a8f6b72278ae**, accepted #1010 source defaults and ancestor accepted CAD #984. Shared Integration HEAD397ac1e is read only and adds unrelated work. Isolated codex/issue-1038-surface-curvature worktree starts clean at ab81; author/committer easylogic <cyberuls@gmail.com>. No pending native SDK prerequisites are composed.
+
+Exactly13 owned paths: packages/barocss-cad-interop/README.md; examples/native-surface-curvature-three.html; examples/native-surface-curvature-three.mjs; examples/native-surface-curvature-three.config.mjs; examples/native-surface-curvature-three-fixture.mjs; examples/native-surface-curvature-three-checkpoint.mjs; examples/native-surface-curvature-three-verify.mjs; and six byte-identical producer files in examples/native-surface-curvature-three-data/ named below. Product code has not started. Existing manifests, runtime, kernels, root/lock/policy stay with their owners.
+
+| Byte-identical producer file | Bytes | SHA256 |
+|---|---:|---|
+| rational_cylinder_r2.original.source0.css | 298 | dc7d319c61e9263b5a6918267231c710eb0c531cbee94a323ff396d4dd48ba8f |
+| rational_cylinder_r2.authored-queries.json | 477 | f5c85cd6fd93964b123fecc6c44f96e57a1fd56c88a8c05ccbfdd6cdb98dd842 |
+| rational_cylinder_r2.results.json | 5373 | e51aeb4c3bf126d7e392f611a9cfa4e6d19dad151606e38f324e42aab2793d0d |
+| rational_sphere_r2_away_pole.original.source0.css | 379 | fd480a515641a573fb8e28cb52389cfa8f5c66ad797e18059668509ec9078fe1 |
+| rational_sphere_r2_away_pole.authored-queries.json | 568 | 398d8be3a0ed56fdb5fd7cd5b2e938364fd0f885a5a6b09796eab9a4433faad1 |
+| rational_sphere_r2_away_pole.results.json | 7229 | d101f15542d44bdcb2b5cc5ed35f5eba50ecc39723e36ff5e8ccf1f9999de1af |
+
+Authored-query records retain their producer sourceFile strings as historical metadata; host fetches copied original complete CSS bytes, never the old absolute path. Native cylinder Model cylinder_r2_input / Surface cylinder_r2; original U[-3,7],V[2,5]; saved queries(-3,2),(-1,2.75),(2,3.5),(7,4.25). Source0, Surface-only countU8/countV8, unitsPerMillimeter0.001. Public BaroCADLoader.loadAsync/parse and evaluateSurfaceCurvature, no runtime API change. Native results/D2/signedzero and independent radius2 analytic expectations checked, not mesh curvature. Host identity binding must use the accepted result's exact original Surface; forged object reference and invalid Surface invoke explicit host/public native refusal.
+
+Host Scene/camera/renderer/canvas/standing marker are caller-owned. Inspection owns its loaded preview and each point-marker/normal-line geometry/material. A point is native point*.001, normal-line endpoint adds unitNormal*0.0008 display units (0.8mm declared annotation length); marker radius0.00008. Annotation depthTest=false gives declared overlay visibility without moving native geometry; separate fixed camera, no query refit. Show original U/V, qualified identity, point/mm, normal/unitless, mean/principals1/mm, Gaussian1/mm² and signedzero. Query validation and candidate admission finish before readout/annotation replacement. Whole sphere grid8 collapsed-triangle refusal keeps accepted cylinder/query/frame; its four original native local queries checked separately. Invalid/nonfinite/out-of-domain query, invalid native Surface and forged identity keep accepted state. Disposal listeners cover every genuine preview and annotation resource across query replacement/final double cleanup; caller standing marker/renderer geometry/material dispose counts0, Scene/canvas/context stay usable.
+
+Commands (Node22 PATH required; no CAD/interop dist before or after): offline frozen-lock install, `node packages/barocss-cad-interop/examples/native-surface-curvature-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1038-loader/node`; `pnpm exec vite --config packages/barocss-cad-interop/examples/native-surface-curvature-three.config.mjs --host 127.0.0.1 --port 5197 --strictPort`; headed actual Three0.186.1 HTTP/WebGL2 at /packages/barocss-cad-interop/examples/native-surface-curvature-three.html. Standard source Vite/esbuild resolution with actual ownsrc/0owndist graph, no build/alias/new conditions. Pixel/readout/query/retention/lifecycle/GL/console checks and first failure/repair recorded. One focused source Node flow and one headed browser flow; no published/packed/npm/global-CAD claim. Sole Integration later verifies exact merged delta before closure. #801 held; #1033 waits accepted1015.
+
+## #1038 exact original CSS HTTP bytes amendment before config implementation
+
+The two original producer files end in .source0.css. Standard Vite CSS transforms can return module content to a Loader fetch, violating original source. The owned example config will serve only those two exact committed original file URLs from disk using configureServer middleware, text/plain UTF-8 and actual Content-Length. This is a real HTTP disk response, not generated/mock data or a source alias; no filename/content/hash change. Other modules remain ordinary Vite public source resolution. Browser records actual loaded UTF-8 bytes/SHA and full source equality. No API/root/lock/build change. Existing thirteen owned paths/parent/commands unchanged.
+
+### Prepared #1053 — original endpoint continuity consumer
+
+[Issue #1053](https://github.com/barocss/barocss/issues/1053)
+
+## Advance plan: native endpoint continuity beside unchanged Three Curve previews
+
+Loader Stage4 source-qualified native inspection child of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Current active #1038 Surface curvature stays first. #1033 assembly replacement waits accepted1015. This card is **prepared, dependency blocked**, not an active implementation or new CAD API. Duplicate audit: native CAD1031 provider, GPU1009 Curve curvature-center, Loader682 approximate Curve display association, Loader1038 Surface local curvature and editor757 Surface point inspection are distinct; no Loader two-original-endpoint C/G inspection consumer found by current all-Issue search.
+
+## Actual provider and start gate
+
+CAD [#1031 native receipt](https://github.com/barocss/barocss/issues/1031#issuecomment-6083250978) is immutable3107af54421670189f4dcb32979ea9587885fcc0→39fe2200effd90612fc53a379eebb0366ece5acd. Public inspectCurveEndpointContinuity/validateCurveEndpointContinuity and source-qualified original D2/curvature/traversal/residual report exist natively, but Issue remains OPEN and actual accepted Integration receipt is absent. Start only after exact producer adoption SHA and public source contract are accepted, active1038 owned completion, final actual starting parent/source hashes/options/files/commands fixed in Issue and Wiki. Never compose native-only1031 or infer availability from elapsed time. Its degree1..5 query profile does not widen Loader adaptive display's degree1..3 limit; this consumer uses original **degree2 only**. #801 remains held.
+
+## Actual saved inputs
+
+Authentic files already exist under /Users/user/.barocss-ai/v3/evidence-curve-endpoint-continuity-cad/demo-output/:
+
+| Original producer file | Bytes | SHA256 |
+|---|---:|---|
+| left_source.source0.css | 188 | dbb897891d1cfea04f33345e558bc35f798d669cdbcd031f584f12ee8fa26230 |
+| right_source.source0.css | 185 | bea492929df5852aa8f82eda85ae9d25e970dd74d34c8b6fcf979c8c0a14359c |
+| slower_source.source0.css | 187 | ae3552a2d069f9436a40c83c49842458adec078d6e6554d44e34b92536d29c4a |
+| quadratic_c2.authored-request.json | 876 | f112df63f24aa8e5603f3c30d6b6717ead7b6e10a08a0bedc5eb0333354b27aa |
+| quadratic_c2.owned-continuity.json | 4295 | c67576d56c9cbc125865a5c86fe54bec564d6df43e41febb83351214a08d73c5 |
+| g2_unequal_speed.authored-request.json | 884 | 00329c6f7dac48dbd4d308e0ca21342583df177ae06bec22edc7d2eda6c603fe |
+| g2_unequal_speed.owned-continuity.json | 4327 | 2c34ffd5cac2ed778ac26bb8e440390cf465be76a5451948b0d3f89facba2788 |
+
+Original left_source_model/left_curve uses U[-1,0], right_source_model/right_curve U[0,1], slower_source_model/slower_curve U[0,2]. Keep whole source bytes/poles/weights/domains/signedzero and separate qualified source IDs. Saved quadratic_c2 pair reports C0/C1/C2/G1/G2 true; g2_unequal_speed reports C0/G1/G2 true but C1/C2 false, actual original derivatives [1,0,0] versus [.5,0,0], second derivatives [0,2,0] versus [0,.5,0], residual .5/.75. No renderer evidence yet.
+
+## Bounded owned scope and flow
+
+Only interop README plus new examples/native-curve-endpoint-continuity-three HTML/browser/controller/source-verifier/Viteconfig/data files; freeze exact final paths before code. Existing CAD/Loader kernel/runtime/export/manifest/root/lock/policy untouched. Standard public source imports, no prebuild/alias/new condition. Existing native source0/curveDisplay.version1 with explicit chord tolerance/segment/depth and .001 mm scale, bounded TWO complete HTTP sources per admitted pair. Freeze real tolerance/profile after actual preflight; do not assert mesh sample counts now.
+
+Expose a two-case host selection. Admit complete original inputs/display results plus public native inspect/owned validator BEFORE replacing previous two preview Groups/native readout. Source IDs, original endpoint start/end and traversal signs shown with C/G booleans, derivative/curvature units and actual residual floors. Native query operates on original Curves, not tessellation, normalized textureUV or display hit. Caller can annotate original endpoint/tangent as declared derived display only. Keep fixed authored coordinates/camera and exact native IDs; no pole welding, remapping, join or source rewriting. Match full saved owned results including actual native D2/curvature and qualified models using signed-bit equality where required. Explicitly show unequal speed G2 true/C1 false despite identical visual traces; no whole-Curve/global G2 or formal joined continuity certification.
+
+Refuse source/Curve bit mismatch, duplicate source qualification, invalid endpoint, budget<2, tampered owned analysis and actual singular endpoint with native REGULARITY cause; prior displayed pair/native report/caller Scene/frame retained. If extra authentic singular input is needed, freeze its actual producer file/hash before code. Failure candidates cannot overwrite accepted report. Do not relabel degree5 quintic previews as supported.
+
+One focused source Node22 saved-file/public API/real Three CPU flow and one headed Three0.186.1 HTTP/WebGL2 flow with actual original paths/hash/domain/sample buffers/.001, both independently visible Curve contributions, correct case readouts, native source identity and atomic retention. Track every actual owned line/annotation geometry/material once across replacement/final double cleanup; caller Scene/camera/renderer/canvas/standing marker survive. Record source graph/0own dist, actual GL/console, first failure/fix and exact parent→child in this Issue/#674. Sole Integration later runs affected merged acceptance before closing. No CPU-only claim presented as browser proof, no packed/npm/other-engine/global-quality acceptance. Planner gets this Issue creation/material result only; no selection/approval/Wiki edit request.

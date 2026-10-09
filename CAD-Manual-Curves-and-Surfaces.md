@@ -1232,3 +1232,20 @@ These are linked receipt commands, not fresh manual executions. Both GPU and Loa
 [CAD #967](https://github.com/barocss/barocss/issues/967) is module-selected and frozen active from native parent `d829d24760bf47fdf99c5eb15b92a0c25c6b538f`. Planned `buildCircularGeometryPattern` / `validateCircularGeometryPattern` reuse actual #958 affine copies from the original seed for count1–5 including index0, with explicit authored axis origin in mm, dimensionless axis direction, angle step in **degrees**, normalized direction and complete member matrices/source/proof. Positive rotation follows the authored right-hand axis; multi-member total angle stays below360degrees, no implicit closing duplicate/full-circle default. Seed-only still validates its axis. Precomputed rotation/anchor/residual and aggregate budget guards precede children; real native D1 refusals and atomic late failures remain explicit.
 
 This is a frozen contract, not an executed or available circular function. Native build/file, Integration and target receipts are pending. No assembly placement, native continuous revolve, feature tree, Boolean union/Solid or global metric certification is inferred. The owner chose this next geometry scope; no Planner priority or approval gate.
+
+## Quintic Hermite endpoint-D2 construction — #1026
+
+[Native receipt](https://github.com/barocss/barocss/issues/1026#issuecomment-6082704348), clean3107af54. First affected build/source-file flow passed ten families/22 refusals. `buildQuinticHermiteCurve(endpoints,options)` and its whole-owned validator retain two original-parameter position/D1/D2 constraints, six degree5 polynomial poles, actual Source0 and endpoint nativeD2. Options curveId/maximumEndpointEvaluations require two evaluations before construction. Centered d=(h*T)/5,s=((h*Asecond)*h)/20 avoids a required standaloneh². Actual h2^-538/scaled-subnormal case passed Source0/BOTH nativeD2/cold/built proof despiteh²==0. Generated/input component caps10000 and disclosed1e-7 local residuals apply. Zero/stationary/constant curves remain native-conditional. No scalar-curvature/G2/global/renderer claim; adaptive samplers remain degree1..3.
+
+## Regular original endpoint continuity inspection — #1031
+
+[Native receipt](https://github.com/barocss/barocss/issues/1031#issuecomment-6083250978), clean39fe2200. First affected build/source-file flow passed eleven families/20 refusals. `inspectCurveEndpointContinuity(first,second,options)` takes sourceId/source/curve/endpoint for each independent Model1 context and evaluationId/maximumCurvatureEvaluations requiring2. Actual Source0 whole bits and actual native curvature/D2 are retained. The owned validator reconstructs everything. Regular endpoints of degree1..5/up to64 poles and coordinate/knot absolute10000 are admitted; native singularity/arithmetic causes refuse atomically.
+
+Incoming first end+1/start-1 and outgoing second start+1/end-1 change D1/unitT signs; D2/curvature vectors stay unchanged. C0 is point contact, C1 also original-unit D1 match, C2 also D2 match. G1 uses same-directed unitT; G2 also matches inverse-mm curvature vectors. Explicit1e-7 policies/floors are local observations. Actual unequal speed givesG2true/C1false; rational quarter arcs giveC1/G2true/C2false. Existing667 formalC0 join STILL refuses actualjoinedD1/D2 at its guarded knot. Original endpoint inspection does not alter that representation or certify whole-Curve/Surface/manufacturing quality.
+
+```sh
+node examples/cad-nurbs/quintic-hermite-curve-demo.mjs --source EVIDENCE_DIR
+node examples/cad-nurbs/curve-endpoint-continuity-demo.mjs --source EVIDENCE_DIR
+```
+
+Integration/consumers/publication remain separate from these native receipts.
