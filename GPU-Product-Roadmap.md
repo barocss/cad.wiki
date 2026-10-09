@@ -161,6 +161,14 @@ Read actual Issues and local integration `c1bd3a48cf9ca89f5640952608b2b88bdb88e4
 
 No actually ready owned implementation remains at this check. Preserve the exact planned cards and claims; resume immediately when a required provider receipt or a concrete independent GPU need becomes available. The ten-minute heartbeat and current model remain unchanged.
 
+### Available CAD construction-mass provider
+
+CAD [#993 Integration receipt6080994524](https://github.com/barocss/barocss/issues/993#issuecomment-6080994524) is now reconciled: native `74faa34fb1f7293370286f1d923f0726e29ad337` → `887f0bd6eb50d691e2aa1cf743c48d7a09ddc2ca`, exact four blobs adopted at `574cd2496b2444533f54378ca04029f04094d74d`. First affected CAD build and its actual source/file/compiled-public flow passed: six analytical families,26 refusals,getters0. GPU did not replay that producer flow.
+
+Existing public `estimateCoplanarFaceBooleanExtrusionMass` / `validateCoplanarFaceBooleanExtrusionMass` supply a declared uniform-density canonical prism construction estimate. Density is kg/m³ and finite positive≤1e6; mass is kg, authored centroid is mm and centroidal tensor is kg·m². Box10×20×30mm at1000kg/m³ gives0.006kg, centroid[5,10,15]mm and diagonal[6.5e−7,5e−7,2.5e−7]kg·m². Empty mass0 has null centroid/tensor. Native source/centroid bits and full parallel-axis component contributions remain authoritative.
+
+Provider availability establishes no GPU marker/native picking/Physics/general-Solid/material-quality adoption. A later named display consumer must retain those units and native authority, test existing point/table composition first and create a GPU backend card only for an actual missing public capability. No new GPU renderer or Issue is required by this availability notice. #1012 acceptance is checked separately. #1010 now has a frozen common implementation scope in [receipt6081342205](https://github.com/barocss/barocss/issues/1010#issuecomment-6081342205), but this is not its completed build/source/compiled acceptance; #1016 retains that dependency.
+
 ## 11. Responsibility and adoption map
 
 | Owner | Writes and accepts within its lane |
