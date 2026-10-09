@@ -64,3 +64,10 @@ For #1018, ask the future caller to choose an admitted leaf type before freezing
 
 
 1082 READY from nativefc0ed9b8 parent under [degree4 source contract](GPU-Degree4-Section-Source-Preview). Existing Source0/math/uniform/line providers suffice. One new owned example proves authentic world-source display and separate dimensionless UV/native-parent authority; it neither retags adaptive profiles nor claims new1069constructor or Loader1078 adoption. Exact first client/actualflow/file receipts follow implementation.
+
+
+## Named consumer decision — Viewer1063
+
+Actual [Viewer1063 design receipt6085165000](https://github.com/barocss/barocss/issues/1063#issuecomment-6085165000) now supplies the previously missing named query caller. Its proposed pickShell result retains qualified graphId/graphRevision/featureId/outputSlotId, derived triangle index/display point/positive view depth, approximate:true and ambiguity. It uses current public prepareBooleanShellBuffers/prepareCamera, a CPU near-to-far triangle query and no GPU allocation/readback/state mutation. Max4leaves/1152triangles and global-min-depth tolerance1e-6scene with deterministic qualified tie order are explicit proposals, not executed pixel/native certificates. Exact intersection/singularity tolerances and actual adopted998 base remain Viewer-owned before-code gates.
+
+GPU1019 ownership/existing-capability decision is now concrete: no new GPU pick/unprojection/depth API is justified. Original source/buffers/camera getter seams suffice. GPU does not copy Viewer CPU query or make its runtime available. Filled two-sided triangles versus edge polygonoffset/LEQUAL and native UV/persistent topology remain distinct. Source audit and consumer design are preparation; Viewer1063 actual query/UI/retention/lifecycle receipt still pending. Historical proposal-only998 wording is retained. No new Issue, root/runtime/producer/build replay or routine Planner notice.
