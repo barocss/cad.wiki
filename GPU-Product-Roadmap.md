@@ -414,3 +414,8 @@ Subsequent actual receipts supersede those two preparation stages:1083 is now **
 
 
 1103 native CPU conversion COMPLETE clean c38bd8d→3f581537, fourownedpaths. FIRSTaffectedbuild0 andONEfirstactualsource/emittedAPI/coldfileflow0:15Surfacefixtures/58preparations/32refusals; direct realF32arrays and posed intentionalNULLcontext only, actualGLfalse. [Exactproof/supportlimits](GPU-Surface-Coordinate-Admission#native-surface-cpu-admission-repair-complete) retains originalsignedzero/native/source/packet/pose data, unchangedroot52exports/declarationhash andlegacytrianglepolicy. Immutablehandoff followsonce; actualIntegration/Viewer/RenderEditor adoption andpublication remainseparate. Nextactualpose/source gap isassessedimmediately;1095browserdenial untouched.
+
+
+## Immediate next READY positive-pose scalar repair — #1107
+
+After1103nativeproof/handoff, GPU actuallyreproduced originalcoordinate5e-324 multiplied byadmittedpositivepose.scale.001 becomingzero BEFORErotation; later sceneTranslate1 conceals theloss inbothCurve/Surface CPUmountpreparation. [New1107](https://github.com/barocss/barocss/issues/1107) freezes clean3f581537 nativeparent/newisolatedcodexbranch/fourpaths, three scalar locals andfinite/nonzeroguard BEFORE existingrotation, distinctexistingCurveGPUError/SurfaceRangeError, unchangedlateunit/F32guards andONEsource/emittedAPI/coldfileCPUflow. [Exactcontract](GPU-Pose-Scale-Admission) preserves legitimate laterrotation/cancellation andnativeauthority.1103parent is now actuallymerged29d66ad566a98f3268ce27fca315db38db722e41; integratedchecks pending, not a codegate. Implementationproceeds;1095actualbrowserdenial unchanged.
