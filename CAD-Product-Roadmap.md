@@ -19,6 +19,7 @@ Keep targets and executed evidence separate. Do not mark a broad requirement com
 | Planned | Requirement ID, actual gap, dependency and candidate | Implementation or support |
 | Frozen contract | Inputs, outputs, units, limits, failure, ownership and verification scope | A successful run |
 | Native complete | Clean immutable code SHA, affected build and actual source/file flow | Integration or rendering |
+| Merged; integration validation pending | Exact adopted delta, merge SHA, affected-path and native-blob checks | Unrun integration screen/file/recovery checks |
 | Locally integrated | Exact adopted delta, integrated SHA and adopted-head build/flow | Consumer support or publication |
 | Consumer verified | Actual saved files used by the named target and recorded execution/display | Another renderer's support |
 | Product feature complete | Declared edit/save/rebuild/failure and user scenario acceptance | Whole-engine commercial quality or release |
@@ -229,3 +230,16 @@ Beforecode, freezeexactnativebase/API/IDs/budgets/ownership. RequirestoredcutUV 
 ## Merge-first code availability — 2026-10-10
 
 Exact core1057→1069→1071 aggregates are now in develop at1c1f262c/1f4ba97f/5c1d0c9e. Current full owned bases matched and child blobs are exact. Assigned CAD+Planner notices were sent immediately;1071availability also reached CAD Editor. Native build/actual flow proof and two1069fixture-first failures stay separate. Root integrated build/source/file/target checks are tracked pending in674/[Integrationqueue](3D-Library-Integration-Roadmap#merged-code--integrated-validation-pending). Abstract closure is not Solid; section coefficient-model bounds are not global float-evaluator bounds; source-full edits preserve siblings but actual editor facade remains separate.
+## Available native foundations and current trim work — 2026-10-10
+
+The owner merge-first policy records code availability immediately. Required integrated screen, Save/Open and recovery checks remain tracked separately. A merge does not turn pending checks into passed evidence. Earlier executed integration receipts remain valid within their recorded scope.
+
+| Issue | Native child | Local merge | Current integration status |
+|---|---|---|---|
+| [#1057](https://github.com/barocss/barocss/issues/1057) | `fc54be6d3eb3515be13b71240a02488fd6445235` | `1c1f262c875f0dddb18dd3e6f5433c7cfb44a056` | Merged; integration validation pending |
+| [#1069](https://github.com/barocss/barocss/issues/1069) | `82bde19d3873de1b35b61e70d7563473e7ab08b0` | `1f4ba97f95dd0ae009d5e52398149b5127df2faf` | Merged; integration validation pending |
+| [#1071](https://github.com/barocss/barocss/issues/1071) | `e9d59973512b06b7d67ed177487942b8ce6cb8c3` | `5c1d0c9ec84b0a692745c04ab25699092f7a8751` | Merged; integration validation pending |
+
+Affected-path counts are4/5/4. Every resulting adopted file blob matches its immutable native child. This was a Git/source check; no new build, browser, file or recovery run is claimed. All three native providers are available for dependent implementation.
+
+[#1083 frozen contract](https://github.com/barocss/barocss/issues/1083#issuecomment-6086085598) is now in implementation from native basee9d59973512b06b7d67ed177487942b8ce6cb8c3. The scope is two original-support trim candidates, one shared cut with opposite uses, exact simple storedUV graph proof and seven whole edge-to-support coefficient-model gap bounds. Full parent/interval receipts and actualSource0Model8 remain retained. Native verification has not yet run. World embedding, inside/outside, manifold Solid and general3D Boolean remain open.

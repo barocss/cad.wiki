@@ -100,3 +100,7 @@ Reportsclosed/orientedabstractincidencemanifold are DISTINCTfrom geometricembedd
 ```sh
 node examples/cad-nurbs/closed-exact-patch-shell-demo.mjs --source EVIDENCE_DIR
 ```
+
+## Local code availability — 2026-10-10
+
+#1057 native `fc54be6d3eb3515be13b71240a02488fd6445235` is adopted at `1c1f262c875f0dddb18dd3e6f5433c7cfb44a056`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.

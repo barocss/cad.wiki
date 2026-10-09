@@ -69,3 +69,7 @@ Actualmixedfour-objectSource0 retains differentmodelname,untouchedCurve/secondSu
 Request4/result7/patch7 names and scope in the frozen contract are implemented. Directoriginalcompile1/candidatecompile1/nativeedit1 excludechildinternalwork; fullownedvalidator rebuildswholeoperation. ActualSource0/VERSION/compiler/native619/growth/getter/ownedrefusals preservepreviousfiles. No implicitliteral/expression support inferred. Whole-sourceUTF8+UTF16 caps262144/copy1M limits apply.
 
 Integration,actualeditable1045/consumerdisplay andpublication remainseparate. Currentread-onlyinventory mustchangeonly after its owner'sactualadoption; nativecompletion alone doesnotproveeditorUI.
+
+## Local code availability — 2026-10-10
+
+#1071 native `e9d59973512b06b7d67ed177487942b8ce6cb8c3` is adopted at `5c1d0c9ec84b0a692745c04ab25699092f7a8751`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.

@@ -1271,3 +1271,9 @@ node examples/cad-nurbs/vlinear-plane-section-demo.mjs --source EVIDENCE_DIR
 ```sh
 node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DIR
 ```
+
+## Local code availability — 2026-10-10
+
+#1069 native `82bde19d3873de1b35b61e70d7563473e7ab08b0` is adopted at `1f4ba97f95dd0ae009d5e52398149b5127df2faf`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.
+
+#1071 native `e9d59973512b06b7d67ed177487942b8ce6cb8c3` is adopted at `5c1d0c9ec84b0a692745c04ab25699092f7a8751`. Status: **merged; integration validation pending**. Native receipts are preserved; integrated screen/file/recovery checks are pending. Dependent native implementation can use the actual code.
