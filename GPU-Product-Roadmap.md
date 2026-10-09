@@ -14,11 +14,11 @@ The browser error said its security check could not verify the admin-enforced po
 
 | Lane | Issue | Dependency and observable acceptance |
 |---|---|---|
-| Material grammar | [#974](https://github.com/barocss/barocss/issues/974) opaque #RGB shorthand | Existing material compiler. Canonical existing #RRGGBB/color IR; GPU build and actual compiled source/IR/file/validation/lowering/binding flow. No new renderer branch or GL requirement for this compiler result. |
+| Material grammar | [#974](https://github.com/barocss/barocss/issues/974) opaque #RGB shorthand | Native public compile/IR/file/lowering proof passed five cases/15 refusals after one harness correction. Binding type is public; validation function is internal. Local Integration remains separate. |
 | Reusable expressions | [#975](https://github.com/barocss/barocss/issues/975) typed immutable local float/color expressions | Freeze exact grammar/names/version/expansion budgets. Inline into existing typed IR and trusted lowering; actual CPU/file proof, not a new rendered feature. |
-| Filled Shell rendering | [#908](https://github.com/barocss/barocss/issues/908) | Native `60734bb81999163918078e9461e6345a15344fef`→`1c3a8a2cc99fb4beb6876b9e6a40092695385782` now has actual five-case WebGL2 proof; exact Integration/consumers remain separate. |
-| Assembly display | [#874](https://github.com/barocss/barocss/issues/874) | [New native actual-flow receipt](https://github.com/barocss/barocss/issues/874#issuecomment-6079106436) for preserved WIP. Local Integration/closure needs its own receipt. |
-| Qualified multi-leaf shared depth | [#941](https://github.com/barocss/barocss/issues/941) | Actual accepted #908 integrated availability, then frozen new scene/aggregate identity/resource contract. Native #927 is available. |
+| Filled Shell rendering | [#908](https://github.com/barocss/barocss/issues/908) | CLOSED at local `38ff3bcc1bfa16aa979e80f050cf8a36ed152892`; adopted-head actual five-case WebGL2 receipt6079171142. Existing source/native true-path/profile limits retained. |
+| Assembly display | [#874](https://github.com/barocss/barocss/issues/874) | CLOSED at local `5e79457b37817d2a855940ab9b15b1c351e5be4d`; adopted-head same-target actual four-selected-instance WebGL2 receipt6079202709. This does not display the whole32-instance profile. |
+| Qualified multi-leaf shared depth | [#941](https://github.com/barocss/barocss/issues/941) | #908 accepted dependency is now available. GPU freezes the new qualified scene/aggregate-budget/API contract before implementation; #941 itself is not completed. |
 
 GPU received #974/#975 while continuing its selected permitted runtime work. They do not interrupt an existing claim. An access failure on a runtime flow does not block unrelated DOM-free compiler APIs.
 
