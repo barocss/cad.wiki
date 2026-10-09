@@ -1,5 +1,7 @@
 # Viewer1075 — original Sphere and native Surface common depth
 
+Current stage: NATIVE COMPLETE/actual verified at69055c23d98c89fd0ccbb03f4d5690af979c593e from019478c2; [native6087649741](https://github.com/barocss/barocss/issues/1075#issuecomment-6087649741). Separate serial product merge/laterintegratedvalidation pending. Earlierplanning/audit/freeze stages below are historical.
+
 Issue: https://github.com/barocss/barocss/issues/1075
 
 ## User result and scope
@@ -133,3 +135,42 @@ ONLY newpackages/barocss-viewer/src/mixed-depth.ts, additiveindex.ts/README and 
 FirstaffectedNode22Viewer+neededGPU build/newclient syntax. ActualoriginalHTTPtwoSources→public native/GPUpack→Viewer onpermittedChromiumWebGL2, source/originalModel/UV/signedbits/copies, exact native scale+scene translate/F32upload/sharedF32camera, bothnear-depthdirections/SDFmiss/originalsourceedit pixels. Fullnewmetadata beforecommit witnessonepresentation; explicitcamera/retainedCPUqueries/nativeScope/unshown/pick-fitrefusals; fakepacket/ref/source/profile/accessors/getters0/limits/camera failures. Actualoldprimitive/document/assembly/Shell/DTO0/DTO1/genuinecloth latefailure retention whereprofileavailable, native/mixed/Clear switches/URLsuccessAbortErrorvsfailedwinner. Injectcandidate failure andseparate failedoldMixed recovery toprove truthful'unavailable' witholdCPUretained, GPUblocked/Dispose, notclaimedpixels. Actualpublicview/orbit/pan/zoom/resize failure retains dimensions/camera/CPUframe. NormalsinglecontextGL0sevenresources0actualconsole0. Separate source0owndist andcompleteALLtransitivepublishConfigcompiled0ownsrc actualstartup/loss→restore→CPUretain/stickyGPUrefusal/Disposeconsole0. Preservefirstfailures/limits; do notcountNULLcontext CPUproof asGLsuccess.
 
 This is boundedViewer1Sphere/1originalSurface mode, not fullSDF/nativeCAD/editorSaveOpen/Physics/materiallanguage/precision/deviceperformance/release. Nativeauthor actual verification, exactmerge/codeavailable, laterintegratedchecks andpublication stayseparate. Existing1080source-qualifiedFaces remainsnextpreparedcard;1063needsactual998code. Planner noapproval/statusmessage.
+
+
+## Native completion and current evidence
+
+## Native complete — two original sources, one shared-depth Viewer
+
+Clean parent019478c2b08647f4ac09b4eb47b21c39ac327893 → author69055c23d98c89fd0ccbb03f4d5690af979c593e, branchcodex/issue-1075-viewer-mixed-depth, isolated /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. Seven owned Viewer helper/index/README/new-example paths only,647insertions/65deletions. easylogic author/committer <cyberuls@gmail.com> and GitHub easylogic checked; worktree clean. Parent is a NON-Integration alignment of unchanged1090native989e and alreadymergedGPU1059native249, four provider paths only.1090branch remains immutable989e. Exact before-code6087099908/Wiki99b5634 preceded all feature edits; earlier missing-publicrender audit6086961008 was resolved before freeze. Core/helper and example had disjoint ownership; root reviewed/build/actual evidence.
+
+### Implemented profile
+
+loadMixedDepthScene(ViewerMixedDepthInputV0) owns exact nine-field input and copies mixedDepth{complete original native result,accepted public mixed frame}. Original Source0 is rebuilt by public Loader atunitsPerMillimeter1 and exact selected original Surface ref, not a supplied foreign packet. Source1 exact oneSphere source remains separate scene-unit authority. NativeMM*ViewerScale then nativeTranslateScene; no CAD scale/translation applies to Sphere. One Surface displayed, all original othergeometry retainedCPU; original native Surface/Curve/mixed-point queries remain usable. Explicit camera, no initial combined fit/pick/projection/selection/motion/layers. Surface color explicit; Source1 mixed background/shading separate from Viewer other-mode configuration.
+
+Complete candidate presents before CPU/request commit; structured updateFrame/resize results checked. Other source/mode generations and Clear clear mixed only after admission. Cross-mode failure restores oldMixed through publicupdateFrame(getFrame()), never nonexistentrender/privatetargets. If restoration fails, CPU identity remains and sticky statusunavailable blocks GPU; this is distinct from actualcontext-lost. Available Clear stages emptyPrimitiveViewport, noemptySphere. Actual loss retires ownedMixed duringloss/CPUretain/stickyGPUrefusal; Dispose clears mixedauthority.
+
+### Builds, snapshots and first actual flow
+
+First neededGPU build0 (590.2KiB) and affectedViewer Node22build0; example syntax/client bundles pass. Exact own provider is aligned1059baseline, not later1102/1103/1107guard acceptance. Actual source206ownsrc/0owndist; fully transitivepublishConfigcompiled0ownsrc/169owndist. Source, compiled, finalUI servedbundle audits and CAD/GPU/Viewer root/types fingerprints retained. No provider/root/config/lock/editor changes or producer replay.
+
+Authentic HTTP originals match SphereSHA de0afd42c32989e64f7b6374eeea01e4ebdedfcea5eb3a97ef6bab943ec678ca, rationalSurface78609ece16a89aa608cc4067e4e93c803a0f0a9d1620aa4c07dba0cc0ad5b86e, completefour-objectnativeefb097a36d4e59127073576a4bf94c6e07aab418e4c18e429dc392c49005f637. Originalweights/UV/nonunitdomain/signedzero/source retained.
+
+First actual HTTP/ChromiumWebGL2 main flow passed five captures/fifteen refusals without product repair: original Surface front centreRGBA23,46,232,255 versus Spherefront232,0,0,255; SDFmiss position(.8,0,-.75) pixel389,240 remains nativeblue. Exact native GL buffer readback agrees with original packetMM*.001 then sceneZ±.75, same explicit publicF32camera. Source1color edit changespixels, one displayedSurface/four original CPUobjects/nativeSurface+otherCurvequeries/copies/getter0/ref/basis/source/camera/translation/latebuffer3 retention, unsupported operations, camera/orbit/pan/zoom/resize/Clear pass.
+
+Actual oldthreeShell leaves/fourassemblyinstances/genuinePhysicscloth867positions+1536indices each survive consumed thirdbuffer failure after upload, then clear on acceptedmixed load. Reverse Shell/assembly failures preserve oldMixed publicrestore. Actual DTO0/DTO1 transitions and latefailure pass. Two heldHTTPnativeURL requests prove acceptedmixed supersedesAbortError, failedinput keepsURLwinner. One actualblit occurs whileCPUstillold, then newnativeZ commits. Actualresize allocation failure retainsbackingdimensions/camera/source/pixels/counts. Documentwithfour explicitly selectedoriginalbodyIDs and atomicnative replacement cross-mode texture failures recoverexactCPU/pixels/counts; success resetsmixed.
+
+First extra driver reused the old two-argument uniform negative control. loadMixedDepthScene takes ONE nine-field input, so the extra argument was correctly ignored and the valid candidate accepted. TEST ERROR only; extra-first.js/extra-first-failed.json and completedold-modecase/refusals remain. Resume only URL/subsequent controls in freshcontext with invalidbasis INSIDE the single input; extra-final-passed.json passed. No Viewer or GPU repair was needed for that test correction.
+
+Actual persistenttexture-null failure consumed both cross-modecandidate and oldMixedrecovery. Aggregateerror/oldwholeCPUsource retained, statusunavailable with gl.isContextLost false, nativeCPUqueries stillwork, sixGPUoperations refuse, hosttruthfully disablesGPUcontrols and keepsCPUquery. No pixelretention claim onthisunavailablecase. Separate actualcandidate+old-target blit faults produce structuredMixedDepthErrorCONTEXT and the same truthfulstatus witholdCPU/camera retained; normalDispose cleansallsevenresourceclasses0/GL0/console0.
+
+Physical source/Surface selection/count/currentnativequery/near-both directions/TurnPan/Originalcamera/Clear pass; completefourrows showoneSelectednative display andthreeCPUonly. NormaldoubleDispose onecontext/GL0/sevenownedresources0 and actualbrowserconsolemessages/errors/warnings0. Source206src0dist andcompiled0src169dist each actuallystarted, lost/restoredGL, retained originalfour-objectCPUauthority/camera/copies/queries, refusedfiveGPUops duringloss and mixedremountafterrestore, Disposeclears/actualconsole0. Lostexplicitdelete0 notclaimed.
+
+Visual inspection found stale native inspectiontext after switching originals. Two-line HOST ONLY repair clears that report after successfulload and whenmixedmodeclears; earlierfirstscreenshots remain. A fresh finalcompiledclient/physicalsource-switch→query→switch→query→Clear/Dispose proved currentrational_native/rightsource IDs and reportcleanup, resources0/GL0/console0. No corebuild or completecampaign replay; originalruntime proofs remain bound to their logged bundles. Final screenshot visually checked. All own fourbrowser sessions/initialtwo+finalone servers closed.
+
+Private evidence /Users/user/.barocss-ai/v3/evidence-1075-viewer/native/: main-basic-passed.json, extra-first-failed/final-passed, physical-dispose-passed, document-boundaries-passed, unavailable-passed, structured-unavailable-passed, source-loss.json, compiled-loss-passed.json, ui-final.json, allscripts/first-builds/audits/fingerprints/console/first+finalscreenshots. Exact first assumptions and limited hostrepair retained.
+
+### Separate merge and next card
+
+OPEN/nativecomplete/actualauthorverified; no selfmerge/productpush/PR/npm/deploy/wholeeditor/globalSDF or nativeprecision claim. SoleIntegration preserves1090native/priorchain, accepted1059 alignmenthistory and ONLY exact019478→69055 sevenpathfeaturedelta. Latestshareddevelop255fb8cc includes otherowners/newCPUguards; inheritedrender/kiosk untouched.1102/1103/1107 CPUguards were not consumed by thisbaseline and not re-labelled as currentViewerGLproof.
+
+Next existing1080 source-qualifiedoriginalFaces has realGPU1072mergedcode711aa374/nativeactual6085106477. Finalize exact Viewerinput/copiedwholeSourceFace/mode/camera/no-pick/nativeCPU/limits/atomic/unavailable/lifecycle/actual sixoriginalfile acceptance BEFOREcode. No duplicate card/newrenderer/privatebackend or postmergeUIapproval gate. Current1075prototype doesnot prove1080/editorSaveOpen or publication.
