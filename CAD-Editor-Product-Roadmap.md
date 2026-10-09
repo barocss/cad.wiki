@@ -325,3 +325,21 @@ Shared importer/dev command registration is proposed in [#1051](https://github.c
 ### Current external task-flow references
 
 [Onshape Edit Curve](https://cad.onshape.com/help/Content/PartStudio/edit_curve.htm) exposes original control-point index, position/weight overrides and optional structural details. The adapted decision is explicit original U/V and native fields, with extended details in Help. [Fusion Edit Form](https://help.autodesk.com/view/fusion360/ENU/?contextId=FORM-EDIT-FORM-CMD) organizes selection and form edits as a contextual command. The adapted decision is a focused selection/inspector workspace. These are external UX references only. They do not prove our geometry, feature, manipulator or downstream support.
+
+## Native delivery checkpoint — CE-F02 / #1044 (2026-10-10)
+
+Native authoring implementation is complete in isolated `codex/cad-editor-foundation`: clean parent `dadc5bc7fddfb0f7c6d40994b73f4d743378edc5` → child `004f8b4969116df45ae4a8044ceba8e959d3b2b9`. Author/committer is `easylogic <cyberuls@gmail.com>`. The 13-file delta is confined to `packages/barocss-cad-editor/**` and `apps/cad-editor/**`. Integration adoption and release acceptance remain separate.
+
+| User action | Implemented behavior and executed evidence |
+| --- | --- |
+| Change an object or original U/V pole with a draft | Public `requestSelection` queues a validated revision-qualified target. Apply/Discard/Cancel uses a single actual shadcn dialog. Same target preserves pending text. Curve bodies can be selected read-only. |
+| Apply before changing selection | Actual native edit prepares the candidate. Viewer admits the requested body and reads actual RGBA before atomic commit. Native weight0 and Viewer sampling-count1 refusals retain accepted document, history, draft, decision, prior selection, camera and frame. |
+| Cancel or Escape | Cancel keeps the old selection and raw values. Real Escape closes the decision and restores the last coefficient input focus. Escape in a field and canvas retains the editor selection. |
+| Enter during text composition | Actual Chromium CDP composition events include `compositionstart`, composing `input`, `keydown Enter` with `isComposing:true`, and `compositionend`. Enter did not apply during composition. This is browser composition evidence, not certification of every OS input method. |
+| Undo and Redo | Actual Cmd/Ctrl+Z inside an input changes browser text only. Outside inputs, accepted Undo/Redo uses native candidates with fresh revisions. Shift+Cmd/Ctrl+Z and Ctrl+Y were both exercised. Drafts block document history without loss. |
+| Invalid or stale selection | Out-of-grid target and actual native stale-reference resolution refuse before mutation. Stale decision tokens refuse. Copied caller transition mutation cannot change the private commit target. Valid Open/history refusal retains even the prepared candidate. |
+| Genuine file round trip | Selection Apply gives independent native midpoint `[30,20,68/5]`; Enter edit gives `[30,20,72/5]`. Real downloaded native bytes are reopened in a fresh browser context and Enter re-edit gives `[30,20,76/5]`. Complete Curve asset/source/model/body/revision stays exact and its point stays `[-15,20,-5]`. |
+
+Affected package/app builds passed with installed Node22. Source and compiled `--draft --headed` focused flows passed. Evidence is retained in `/Users/user/.barocss-ai/v3/evidence-cad-editor-drafts`; the immutable native handoff is `handoff-1044-004f8b49.json`. The compiled checkpoint checks actual built editor root/React/CSS and explicit transitive native runtime/declaration maps, including a published declaration consumer. No product push, PR, npm/deploy, dependency/browser download, packed-consumer, parity, full-suite or release claim is made. Owned browser/server resources were closed and the native checkout remained clean.
+
+The next owned candidate is CE-F03 / #1045. Its full native inventory and bounded displayed body set require a separate provider/profile freeze. Feature/Boolean/extrusion graph authoring remains #1046 and is not implied by this draft/selection checkpoint.
