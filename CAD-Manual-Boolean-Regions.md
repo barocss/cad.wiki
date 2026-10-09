@@ -1,5 +1,31 @@
 # Native coplanar Face Boolean regions
 
+## Native transverse Curve crossings against Face material — #986
+
+[Native receipt](https://github.com/barocss/barocss/issues/986#issuecomment-6080118835) confirms the first CAD build and actual source/file flow at `74faa34fb1f7293370286f1d923f0726e29ad337`: 13 families, 14 events and 23 expected refusals. Local Integration and target use remain separate. [Detailed roadmap](CAD-Product-Roadmap#단계-4--교차와-trim) records the next work.
+
+```ts
+const result = cad.intersectCurveWithPlanarFaceMaterial(curve, face, {
+  evaluationId: 'crossings', resultIdPrefix: 'cross',
+  pointEventIds: ['crossing_0', 'crossing_1', 'crossing_2'],
+  maximumBracketRestrictions: 192, maximumClassifications: 192,
+});
+cad.validateCurvePlanarFaceMaterialIntersection(result);
+```
+
+The Face must be an actual owned `buildConvexPlanarFaceWithHoles` result. The query retains the actual wide degree1/2 or cubic Curve–Plane result and requires original D1 plus safely opposite side observations. Every contribution keeps its original bracket and actual local Bezier interval extraction. All positive-weight restricted controls are mapped into original dimensionless UV; every chart/loop halfspace must support one consistent decision. The real Face classifier then supplies material/hole/outside/chart/boundary data and original edge/curve/use/pcurve/Line parameter/D1 contributors.
+
+Supported Curve degree1..3/poles<=64 and Face1..2holes/3..8Lines per loop/total<=15 use originalXYZabs<=10000mm. Knot domains remain original. Prefix<=8, root event slots128/192 and explicit direct trim budgets<=192. Rootwork occurs before complete trim-stage admission; no restriction/classification precedes that admission. Face Source0 Model16, parent Curve/Plane Model2 and interval models remain separate. The actual maximum-Face and64-pole/63-span cases passed cold source/owned reconstruction and copied ownership.
+
+A boundary-crossing or near-boundary hull refuses UNCERTAINTY. Exact boundary constraints retain genuine classifier contributors. The stronger512EPS hull guard normally preempts the native65064EPS uncertainty check. A separate classifier reference failure is not attached as a fabricated production cause; actually reached native failures retain their causes. Unsupported endpoint/tangent/coincident data, budgets and tampering refuse atomically.
+
+This is guarded local constructed-control-hull evidence with the inherited1e-7 interval binding policy. It is not an original/global binary64 enclosure or manufacturing certificate. Point/provenance records are not sewn topology, Face trimming, Boolean Solid or persistent naming.
+
+```sh
+node examples/cad-nurbs/curve-planar-face-material-demo.mjs --source /tmp/cad-face-crossings
+```
+
+
 Status: **prototype-integrated**, [#881](https://github.com/barocss/barocss/issues/881#issuecomment-6069084692), local `59c1c02b095c6b3ddbf5bd9f9b14754589b9f3f9`. Native aggregate `8f533898` → `69027a2c` was adopted once. Affected CAD build and one source/file/public-compiled flow passed11 cases and15 refusals. This is a native planar-region foundation; solid Boolean/sewing/curved boundaries/general B-Rep naming/global quality and actual renderer adoption remain separate.
 
 ## Functions and caller input
