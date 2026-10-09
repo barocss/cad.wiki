@@ -1,5 +1,29 @@
 # Surface regions and wide Curve refinement — local integration
 
+## Native analytic second derivatives — #971
+
+[Native receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) records the first successful CAD build and actual source/file flow at `1d23a72e279d06aa3ba789ed301e80f19cc1251d`: 23 fixture families, 86 accepted queries and 41 expected refusals. Local Integration and target consumption need separate receipts. [CAD-owned product roadmap](CAD-Product-Roadmap) tracks the next work.
+
+```ts
+const curveQuery = cad.evaluateCurveD2(curve, parameter);
+// point, derivative, secondDerivative
+const surfaceQuery = cad.evaluateSurfaceD2(surface, u, v);
+// point, du, dv, duu, duv, dvv
+```
+
+The point and first derivatives retain the actual unchanged D1 evaluator values bit for bit. Second derivatives use analytic homogeneous derivatives and rational quotient rules, reusing the current native basis. They use original knot units, without finite differences, unit-tangent normalization or parameter nudging. Rational degree1 can have nonzero Cartesian second derivative. Every returned Point array is independent.
+
+The query profile admits degrees1..5, Curve2..64poles, Surface axes2..16/total256, XYZ/knots/parameters finite abs<=10000, and native positive weights1e-6..1e6. Endpoints use the interior one-sided span. At an exact interior knot, p-m<2 refuses; Surface checks both axes. Discontinuities or overflowing coefficients outside the active query support do not by themselves block a valid local query. Zero derivatives and singular geometry are valid finite data, not a regularity/normal certificate.
+
+`NativeSecondDerivativeError` reports bounded INPUT/CONTINUITY/ARITHMETIC/NATIVE diagnostics. Native validation and actual D1/basis errors retain their real cause. The flow verified finite-D1/D2-overflow, homogeneous product underflow, native D1 failure, ownership, prior file retention, cold Source0/JSON recomputation and all six built public runtime/type names. Independent analytic vectors passed the stated local tolerance1e-8*max(1,expected norm). This is not a global error or patch-G2 certificate.
+
+```sh
+node examples/cad-nurbs/second-derivatives-demo.mjs --source /tmp/cad-native-d2
+```
+
+Curvature/torsion, Surface regularity and analysis displays are next separate contracts. No topology/Solid/manufacturing acceptance follows from D2.
+
+
 ## Current native interpolation and loft functions — 2026-10-09
 
 **Prototype-integrated, not fully validated or published.** These exact receipts supersede older pending notes. Planner inspected current source signatures, receipt commands, saved summaries and local commit ancestry; no product flow was rerun for this documentation.
