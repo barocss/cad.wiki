@@ -376,3 +376,8 @@ CAD1071 is actual merged code at5c1d0c9e with integrated checks pending. The [cu
 
 
 Soft-boundary1004 now tracks actual826 order-successor NO-GO383f5761→1c37c160 ([receipt6086063454](https://github.com/barocss/barocss/issues/826#issuecomment-6086063454)): volume passes but edge extension0.302261052247 exceeds0.25 fromstep106. [CPU1003](https://github.com/barocss/barocss/issues/1003#issuecomment-6086114843) remains PLANNED. The [prepared queue](GPU-Prepared-Execution-Queue#soft-boundary-provider-update--numerical-admission-still-missing) distinguishes this real model-admission gate from pending integrated UI checks; no static reference is retagged as dynamic output and no new GPU card is justified.
+
+
+## READY rendered Source1 identity query — #1096
+
+Actual Render Editor canvas-to-source requirement supplies an independent GPU gap: same-color SDF objects cannot be selected from visible RGB or inventory rows. [New owned1096](https://github.com/barocss/barocss/issues/1096) freezes current compiler/camera reuse, Source1-only synchronous pickObject, strict CSS-to-backing coordinates, source-qualified approximate result, lazy private RGBA8 identity pass/cache/rollback/budgets and ONE actual source/browser/file flow in [canonical spec](GPU-Rendered-Source-Object-Picking#frozen-ready-implementation--gpu1096). Cleanbbfd8b6d parent, isolated codex/gpu-source-picking and exact GPU/example paths are claimed before code. No native/mixed/Viewer/editor/provider gate or new kernel is needed. Root continues implementation now; prior no-new-gap audit remains dated history.

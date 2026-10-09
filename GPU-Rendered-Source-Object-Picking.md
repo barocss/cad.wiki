@@ -44,3 +44,38 @@ Affected GPU build and one short source/API/file/actual browser flow:
 - Ordinary source and actual compiled JS/declarations remain separately labelled; broader suites/readers/packed/gallery/Review remain deferred.
 
 Native proof, exact serial merge and later integrated screen/file checks are separate under [merge-first workflow](Integration-Merge-First-Workflow). The module chooses its next ready order; this candidate does not reopen completed work.
+
+
+# Frozen READY implementation — GPU1096
+
+[Issue1096](https://github.com/barocss/barocss/issues/1096). The exact before-code contract below supersedes proposed coordinate/result/error/allocation choices above.
+
+## Concrete need and existing-capability check
+
+Render Editor requires a canvas location associated with an authored Source1 object, including same-color overlapping objects and a torus hole. Its existing inventory selection and GPU RGB readback cannot recover source identity. Canonical prepared Wiki: https://github.com/barocss/barocss/wiki/GPU-Rendered-Source-Object-Picking . Current compiler retains nearest color with strict d<nearest, SceneRenderer has no identity query; no matching existing execution leaf found in all-state searches.1019 is native Shell ownership and Viewer primitive queries do not cover Source1 SDF. Existing trusted kernel/camera/compiler suffice; no separate SDF evaluator or editor work.
+
+## Claim, immutable base and owned paths
+
+Execute GPU claims clean parent bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4, branch codex/gpu-source-picking, isolated /Users/user/.barocss-ai/v3/wt/gpu-source-picking. App-managed creation failed Git ref lookup (current ambient checkout absent); normal git worktree from existing immutable GPU checkout succeeded, preserving handed-off branches.
+
+Only packages/barocss-gpu/src/{compiler.ts,renderer.ts,index.ts}, optionally new source-object-pick.ts for coordinate/types/state helpers; package README and new examples/gpu-scene/source-object-picking-flow.mjs. Root owns compiler/index/README/freeze/build/actual evidence. Existing renderer helper owns renderer.ts and optional new helper; flow helper owns only new example. Helpers must preserve others; no concurrent same-file writes. No native/Viewer/editor/root/lock/shared/policy edits or self-merge.
+
+## Frozen public contract and compatibility
+
+SceneRenderer<1>.pickObject(point:SceneObjectPickPoint):SceneObjectPick|null synchronously throws existing GPUError on refusal. Types exported from public barrel: point exact {xCss:number,yCss:number}; result exact {sceneName:string,sourceVersion:1,objectId:string,approximate:true}. Method this:SceneRenderer<1> rejects Source0 at type level and runtime. No persistent generation/topology/native point/UV/depth/highlight result. Copied independent result, consumers discard after accepted scene/camera/resize changes. Existing Source0/1 parser/IR/export behavior and visible shaders stay byte-identical for identical admitted inputs. No new source grammar/profile or caller GLSL.
+
+Require own enumerable data fields only on Object.prototype/null plain object, exactly two keys, no symbols/hidden/accessors/foreign prototypes. Finite coordinates 0<=xCss<actual canvas CSS width and 0<=yCss<height (right/bottom excluded), CSS dimensions positive finite <=16384. Floor(xCss*backingWidth/cssWidth), floor(yCss*backingHeight/cssHeight), GL Y=backingHeight-1-y. Query exact backing pixel center; CSS coords are element-relative before border/transform, host owns event conversion. Backing size must match accepted drawn frame; external canvas width/height mutation refuses until renderer resize accepts. No inferred DPR; existing backing4096/4194304 limits remain. Null on encoded miss. Disposed/lost/wrongversion/invalid inputs refuse before new allocations; getter calls0.
+
+Private shared compiler lowering mode changes nearest material to vec3((index+1)/255,0,0), miss background0, writes raw material before visible normal/light/gamma. Strict source order tie1..32, zero miss. Distances/transforms/rays/128steps/travel100/epsilon.001/current radial near/far remain same generated kernel. Private identity lowering not exported publicly and no IR mutation. No CPU AABB/second kernel/RGB guessing/native picking. Approximate SDF raster association, not analytic geometry accuracy or MSAA/physical-depth certification.
+
+## Allocation, caching, failure and lifecycle freeze
+
+Lazy one private RGBA8 texture/framebuffer+one identity program, reused for unchanged accepted scene/camera/size; no depth/renderbuffer/second canvas/timer. NEAREST/CLAMP_TO_EDGE; DITHER disabled for identity codes. First query/candidate target compile has <=2 transient shaders; identity fragment<=65536 bytes. At most1 accepted identity target, target bytes<=16777216; visible framebuffer driver memory not measured. Successful update/setCamera/resize deletes cache only after accepted visible draw; failed candidate retains cache/mapping. Identity query stages all handles before cache assignment; failed allocation/link/framebuffer/draw/readback deletes candidate, preserves accepted metadata/default pixels. Restore captured program,VAO,draw/read framebuffer,viewport,active texture/binding2D,blend/depth/scissor/cull/dither,color mask; read-only query has no accepted frame/selection mutation. No generic external GL sharing guarantee; public renderer remains sole context owner.
+
+Steady owned caps2programs/1VAO/1texture/1framebuffer/0buffers/0renderbuffers/0shaders; accepted-cache plus visible update candidate peak3programs/2shaders, still1target. Query unaccepted candidate peak2programs/2shaders/1target. Cached readback copies4 bytes/query. Maximum dimension refused by actual device texture/framebuffer before adoption. IdentityGL error refuses and cache cleared if no longer trustworthy; context loss refuses truthfully, no context restoration/old-pixel promise. Dispose deletes own cache/program/VAO/listener idempotently.
+
+## One bounded implementing flow
+
+Affected GPU build then ONE actual authorized52215 browser/source/API/file flow using ordinary source and real compiled JS/declarations. Authentic Source1 two same-color overlapping spheres and rotated torus; physical clicks identify front/exposed back/torus body/hole/background, independent interior projections verify IDs. Actual readPixels default bytes unchanged by queries; source/camera/getter/result mutation safety, strict tie/source reorder/replacement/near-far/camera/resize/currentcache behavior. Wrongversion/boundary/nonfinite/getter/externalcanvas and genuine failed source update/late identity texture failure retain accepted scene/camera/default pixels/handles. Save real original source+query receipt, cold compile/mount/query in same flow; preserve names/IDs. Live console/GL0 and all own resources0 after double dispose. No broad units/parent/reader/packed/performance/gallery/review/producer campaign. Exact first failures/repair/support limits/parent/head are retained.
+
+Native completion/build/actual proof -> exact immutable handoff once to sole Integration and actual Render Editor consumer -> immediately inspect next ready owned gap. Native/merged integrated-validation-pending/consumer/editor/publication stages separate. No product push/PR/release/deploy/model/cadence/new permanent Work. Preserve paused629/oldhosts/inheritedrender-kiosk/Release0.12.2.
