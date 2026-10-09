@@ -1250,8 +1250,24 @@ node examples/cad-nurbs/curve-endpoint-continuity-demo.mjs --source EVIDENCE_DIR
 
 Integration/consumers/publication remain separate from these native receipts.
 
-## V-linear Surface–finite Plane section — active #1069
+## V-linear Surface–finite Plane section — #1069 native complete
 
-[Frozen contract](https://github.com/barocss/barocss/issues/1069#issuecomment-6084550158), parentfc54be6d. Implementation is active; no native pass is claimed. The first profile is UBezier1..2/Vdegree1, original nonunit domains and whole original Source0 models, exact affine2x2 equal-weight Plane, and strict opposite V-column plane signs across the whole strip.
+[Native receipt](https://github.com/barocss/barocss/issues/1069#issuecomment-6084860680), repaired82bde19d. Final affected build/same source-file flow passed seven families/24 refusals/147sourceinputs/148compiledJS/EIGHTnames. Initial sorted-key and unselected-source negative-fixture failures remain; only demo fixtures changed. Core/proof unchanged. Integration/consumers separate.
 
-Exact rational Bernstein construction and exactly represented native-range derived weights yield degree2p world/PlaneUV and degreep+1 SurfaceUV. UV curves are dimensionless JSON sidecars, not world mm Source0. Exact Cartesian nearest-even rounding and positive-weight/Lipschitz bounds constrain whole coefficient-defined model gaps to1e-7mm. Upward Float bounds include subnormals; operation/GCD/bit/string/search limits are explicit. Five actual native D0/D1 world/UV/Surface chain observations remain separate from those model bounds. Global evaluator roundoff, regularity, embedding, trimming/Solid and renderer acceptance remain open. Adaptive samplers still cap degree3.
+`buildVLinearSurfacePlaneSection(surfaceAsset,planeAsset,options)` uses sourceId/source/surface assets and evaluationId/curveId/surfacePcurveId/planePcurveId/maximumObservations requiring5. Selected original surfaces match wholeSource0 bits; models up to16objects remain. UBezier1..2/V1,exact affine2x2 equalweights/originaldomains/spans>=1e-6 and strictopposite V-column plane signs admit one full parametric strip. Partial/tangent/coincident/V2/nonaffine/outside-chart inputs refuse.
+
+ExactIEEE64rational rawPlane/Gram/HC products use homogeneous scales2/12 andUV2/3. Derivedweights must be exactlybinary64/native1e-6..1e6, no sourceweight normalization. CartesianCPs round nearest-even. WorldcurveSource0 degree2p and dimensionlessSurfaceUVdegreep+1/PlaneUVdegree2p sidecars remain separate. Wholepositiveweight control-hull/exactCPerror/Lipschitz bounds certify MODELgaps<=1e-7mm; UVhulls insidefiniteoriginalcharts. PrimarystoredWorld-toSurface/Plane UV-image upperbounds1.45e-15/1.33e-15mm. Actualtie1+2^-53→1 andMIN/2→0 withupwardpositiveboundMIN passedpublicsource/native/cold/built flow.
+
+Five actualworld/twoUV/twoSurface D0/D1 observations/derivativechains are local measurements, distinctfrommodelgapproof. Fixedexactarithmetic/copy budgets andwholeownedreconstruction apply. Global evaluatorroundoff/regularity/embedding/manufacturing/generalSurface–Surface/trim/Solid/renderer areuncertified. Adaptivecurvesampling remainsdegree<=3.
+
+```sh
+node examples/cad-nurbs/vlinear-plane-section-demo.mjs --source EVIDENCE_DIR
+```
+
+## Complete Source0 selected-Surface edit — #1071
+
+[Native receipt](https://github.com/barocss/barocss/issues/1071#issuecomment-6085094726), cleane9d59973. Firstbuild/source-file flow passed fivefamilies/27refusals/maximum64patches. `editSourceSurfaceControlNet({source,sourceVersion:0,surfaceId,edits})` preservesfullmixedModel/source, patchesonlyactualchangedASTnumberliterals andretainscomplete619child. PatchrangesareUTF16exclusive,returnedascending/applieddescending. Noopspellings/signedzero/modelname/order/degree5siblings/comments/Unicode remainexact. Fullownedvalidator recompilesbothsourcefiles andmatches allnative/child/patch/reportbits. SourceUTF8+UTF16 limits262144 andexistingselected619profileapply. Actualeditoradoption remainsseparate.
+
+```sh
+node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DIR
+```

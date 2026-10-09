@@ -1,6 +1,8 @@
 # Viewer #998 — native qualified Shell contract frozen before code
 
-Status: SPECIFICATION FROZEN; implementation starts from immutable Viewer997 author9d3eda0953ab6f414805ce03a973e1758f171eed. Providers CAD927/GPU908/941 are adopted. Viewer980/997 separate Integration remains pending. No new provider API or approval gate.
+Current status: NATIVE COMPLETE at81a1414cb12af4d44e9911672cf9aa1d84568503 with [actual receipt6084127838](https://github.com/barocss/barocss/issues/998#issuecomment-6084127838); separate serial Integration pending.
+
+Before-code frozen status: implementation started from immutable Viewer997 author9d3eda0953ab6f414805ce03a973e1758f171eed. Providers CAD927/GPU908/941 are adopted. Viewer980/997 separate Integration remains pending. No new provider API or approval gate.
 
 ## Public result and exact inputs
 

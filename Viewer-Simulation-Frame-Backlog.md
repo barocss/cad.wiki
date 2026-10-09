@@ -9,6 +9,7 @@ Viewer owns its Issue specifications, roadmap and bridge implementation. This pa
 | See copied pinned-sheet frames beside original CAD | [#980](https://github.com/barocss/barocss/issues/980) | Physics#978 and GPU#979 locally adopted; exact Viewer contract frozen | Native049a1c39 verified under receipt6082347466; separate Integration next; preserve completeV1 |
 | See a grain pile with physical sphere radius and shared depth | [#1001](https://github.com/barocss/barocss/issues/1001) | #827 native discovery only; #999/#1000 planned public providers | Actual public Physics/GPU exports plus separate native/Integration receipts; freeze exact Viewer DTO/combination contract |
 | See volumetric soft-block compression/recovery as a boundary layer | [#1005](https://github.com/barocss/barocss/issues/1005) | #826 static reference only; dynamic GO and #1003/#1004 missing | Measured dynamic model adopted, public producer/backend receipts, exact identity/normal/lifecycle contract |
+| See copied32³density volume with native common depth | [#1041](https://github.com/barocss/barocss/issues/1041) | #829 native CG alternative GO is unadopted; #1039/#1040 planned, no public producer/renderer | Adopt measured public copied CPU frames and actual GPU optical/depth complete frame, then freeze exact Viewer DTO/lifecycle |
 
 ## Grain bridge — prepared requirements
 
@@ -29,3 +30,16 @@ Actual consumer gate uses real measured producer compression/recovery snapshots,
 ## Maintenance
 
 When dependencies change, inspect actual exports and immutable native/Integration receipts. Update these existing cards and freeze exact executable contracts before implementation. If another genuine consumer requirement is absent, duplicate-search and pre-create a useful planned Issue with its start gate and acceptance. Select a ready Viewer scope while providers remain unavailable; do not manufacture substitute backend support.
+
+
+## Gas bridge — existing1041 owner preparation
+
+Viewer owner preparation: reuse existing GAS-03 #1041; no duplicate gas bridge or facade implementation yet. Current local develop84ee44ea has no gas/density-volume public Physics/GPU/Viewer exports. #829 periodic CG alternative nativeGO/receipt6083537358 is not adopted or a coupled plume/public producer. #1039 GAS-01 and #1040 GAS-02 remain planned. Earlier Jacobi NO-GO remains historical, but the Issue's stage text now records native CG alternative accurately.
+
+Before code require actual adopted copied public CPU density producer and actual common-depth GPU volume frame. Freeze exact32768F64/dims32³/origin/spacing metre authority, density/optical transfer units and colour separately; convert spatial origin/spacing exactly once. Source density bits, simulation identity/context/revision/step and native CAD identity remain separate. Freeze ordinary intrinsic arrays/copied offsets/current topology, same-step original-bit idempotence/stale/reset, finite/nonnegative/domain and F32 safety, complete atomic camera/pose/selection/visibility/fit/resize carry-through and actual material/particle/cloth compatibility. Do not assume one complete renderer mode can carry every old layer without a provider contract.
+
+Existing proposed set/clear/getState names are not callable exports. Native pick/fit/bounds inclusion or exclusion, hide-last native policy, volume opacity/near-far clipping, failed candidate ownership and loss/Dispose must be exact. Native source/measurements cannot be replaced by density or cloth/particle markers. Retain real first/middle/final producer observations; actual nonunit spatial conversion, analytic constant-opacity control/native front-back depth/pixel change/late refusal/resources0/console0 prove the Viewer bridge, not calibrated plume/CFD or full-frame FPS. CPU submission target16.67ms is not GPU completion.
+
+Physics owns GAS-04 #1042 actual host/playback, and existing CHARACTER03 #1065/VEHICLE01 #1068/ROBOT01 #1073 host cards. They currently propose existing packet/pose/view reuse and do not by themselves require new Viewer SDK bridge Issues. Viewer roadmap records their caller/gate distinction and continues ready native-document replacement1061 while gas/grain/soft providers wait.
+
+Receipt: https://github.com/barocss/barocss/issues/1041#issuecomment-6084806120

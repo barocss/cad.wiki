@@ -1,4 +1,8 @@
-## Viewer owner preparation — existing native replacement card
+# Original native scene replacement — existing1061
+
+Current stage: native complete/actually verified at `f19bb2c728e46f58aae82819bf4a190ee9176f54` from1056parent5aabfacb; [receipt6085043693](https://github.com/barocss/barocss/issues/1061#issuecomment-6085043693). Separate serial Integration pending; Issue remains OPEN. Exact before-code contract6084692340/profile6084736175 and historical preparation below remain preserved.
+
+## Historical Viewer owner preparation — existing native replacement card
 
 Reuse this existing card; no duplicate Viewer Issue or runtime API claim. Read actual #1048/#1049 caller need and current Viewer998author81a1414c (and its prepared next uniform1056 contract). The owner records this card in the detailed Viewer roadmap while prepared1056 implementation is next. No Planner assignment/approval gate.
 
@@ -78,3 +82,45 @@ Affected Node22 builds and actual permitted HTTP/Chromium WebGL2 original native
 No real Render Editor package/saved app file exists in this checkout. Provider actual fixtures plus restored display settings prove the provider seam; actual Editor Save/fresh Open/history acceptance remains #1048's independent consumer gate. No complete editor publication, SDF+CAD startup, global native precision, saved materials or whole application transaction claim. Keep1061 OPEN through native and separate serial Integration evidence.
 
 Frozen receipt: https://github.com/barocss/barocss/issues/1061#issuecomment-6084692340
+
+
+### Before-code document native option subset
+
+Before implementation, freeze the document-native options subset explicitly: this first replacement uses the existing Viewer NativeLoadOptions/Curve0/1 fields plus required unitsPerMillimeter:1. CountU/countV2..17 and existing Viewer adaptive limits apply. Optional Loader nativeCapacity is not admitted by this command; unknown native option fields refuse. The TypeScript document options reuse the public provider type, but runtime support is this smaller named Viewer profile. Default original source object capacity and public canonical document validation still apply. Existing loadDocument remains unchanged; no full16-object native-source composition claim. Authentic canonical1061 fixture has3original objects per asset and selected4current bodies. All other frozen6084692340 fields/order/authority/actual gates remain unchanged.
+
+
+## Native completion and actual acceptance —2026-10-10
+
+## Native complete — original native scene replacement with initial display settings
+
+Clean parent `5aabfacbd8d66a3d8a80a06518f3fc2dd5f6ec77` → native author `f19bb2c728e46f58aae82819bf4a190ee9176f54`, branch `codex/issue-1061-viewer-native-replacement`, isolated worktree `/Users/user/.codex/worktrees/viewer-object-tree-935/barocss`. Six owned paths only: Viewer index/README and four new `examples/viewer-native-scene-replacement` files;597 insertions/14 deletions. Git author/committer easylogic <cyberuls@gmail.com>, GitHub easylogic and clean worktree verified. Core/API and new example had separate file ownership; root reviewed the complete delta and collected final build/actual evidence.
+
+Exact contract [6084692340](https://github.com/barocss/barocss/issues/1061#issuecomment-6084692340) and document option amendment [6084736175](https://github.com/barocss/barocss/issues/1061#issuecomment-6084736175), with Wiki ad60152/94faf295, preceded code. Native1056 is the direct parent, not an Integration receipt. Sole Integration must preserve separate980→997→998→1056→1061 acceptance and already adopted provider history;987/1020 are separate example handoffs.
+
+### Implemented boundary
+
+`replaceNativeScene(ViewerNativeSceneReplacementV0)` stages one complete original native Source0 or whole canonical document. Document previews are rebuilt by the public Loader from complete original asset sources; each selected body's ten original binding fields must match the caller's exact current pins. One to four admitted original Surface/Curve objects have full initial motion coverage, explicit visible subset and saved camera or visible posed fit. Even hidden objects pass posed GPU scene bounds. One qualified candidate presents before CPU metadata/request generation commits. Successful replacement clears old source modes, layers, selection and measurements; failure preserves them and pending URL eligibility. The ownership marker preserves qualified rendering through later camera/visibility changes, retires owned handles during actual loss and clears this generation's CPU authority on Dispose.
+
+Document-native runtime options remain the frozen existing Viewer count2..17/Curve0-or1 subset, with unitsPerMillimeter1; nativeCapacity is refused. Expected binding order can differ; original model IDs remain distinct from display namespaces. Declared revisions are caller pins, not a content hash or immutable history certificate. No model-set packet authority, Shell/assembly/uniform/SDF input, saved materials or editor Save/Open transaction is added.
+
+### Build and actual browser proof
+
+First Node22 Viewer build passed; original tsconfigs/manifests and unchanged already-built providers were used. Example syntax and diff checks passed. Actual HTTP/Chromium WebGL2 consumer ran against the unchanged3,172-byte canonical revision5 document, two complete original assets and four selected Curve/Surface bodies. Original byte/hash witnesses are retained. The first main flow passed four cases and13 refusals without product or test repair:
+
+- Complete original document/bindings/source IDs and signed zero, explicit initial motion/three-visible saved camera, copied state and native Curve query; independent GPU upload readback proves original points transformed once with mmToSceneUnit0.13.
+- Independent visible posed fit target/eye, all-hidden explicit-camera ready state, all-hidden/null fit refusal, stale/foreign/duplicate pins and refs, non-unit quaternion, hidden posed bound, camera and accessor refusal with getter calls0.
+- Consumed late texture allocation after native buffer upload retains old state, pixels and resources; native Source0 replacement, old document loading, later selection/visibility/orbit/pan/zoom/fit/resize and Clear preserve their specified mode boundary.
+
+A separate actual extra flow passed five cases and17 refusals: exact envelope/options/basis/hidden-motion/current-binding guards, nested original-source and binding getters0, unordered bindings and caller copy isolation; original geometry whose unposed scene coordinate1196 exceeds1000 is admitted with initial translation when posed maximum936 is valid. Actual previous three-leaf Shell, four-instance assembly, uniform129-Curve and genuine public Physics cloth867 coordinates/1,536 indices each survive consumed late replacement failure, then clear on success. Replacement→Shell failure also retains the accepted frame. Two held HTTP requests prove successful sync replacement supersedes the URL with AbortError while failed replacement lets it win. An actual presentation observer records exactly one presentation while CPU state is still the previous accepted generation, then the new four-visible state.
+
+Physical host actions exercised Saved/Fitted document, native Curve query, visibility checkboxes, Hide/Show All, Fit, saved view, pointer28/14 and focused F/Escape. Controller errors0. Additional actual native adaptive0 replacement and later camera/visibility queries retained original source and sampleVersion0. Consumed Clear texture failure retained the accepted frame. Normal double Dispose: one context, GL errors0, all seven tracked owned resource classes0, actual browser console messages/errors/warnings0; this generation's source/document/bindings/inventory/poses clear and public native query refuses `Viewer is disposed`.
+
+Ordinary source resolves203 own src/0 own dist; explicit compiled resolves0 own src/168 own dist through all transitive publishConfig maps. Both actually started and exercised WebGL context loss→restore, retained copied original CPU source/camera/native query, sticky GPU mutation/read/pick/clear/remount refusal, then Dispose and actual console0. Compiled loss used an all-hidden explicit-camera candidate to test the owned empty PrimitiveViewport carrier; source loss used visible qualified primitives. Lost-context explicit deletion counters0 are not claimed. Bundles, input audits, screenshots and source hashes are preserved.
+
+### First assumptions and limits
+
+No1061 product repair was needed. The extra counterexample initially used auto-fit whose computed camera.eye exceeded the existing public1000 bound; it correctly refused. Only that test selected a valid explicit camera, then passed. A physical driver initially matched two Saved-view buttons; only its locator was tightened to exact:true and execution resumed. Both first scripts/results are retained.
+
+Private actual evidence: `/Users/user/.barocss-ai/v3/evidence-1061-viewer/native/` (`basic-main-passed.json`, `extra-final-result.json`, `controls-dispose-result.json`, `source-loss.json`, `compiled-hidden-loss-result.json`, build/fingerprint/hash/console/first-assumption files). All five final results are PASS. Own three browser sessions and two servers are closed.
+
+This is bounded Viewer provider native completion and actual author verification. Actual Render Editor application persistence/history/fresh Open remains1048/1049 consumer work; no editor original-file receipt, publication, deployment, product push, global native precision or unsupported profile is claimed. Keep1061 OPEN until separate serial Integration and merged-head actual consumer evidence.
