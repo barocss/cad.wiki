@@ -2,7 +2,7 @@
 
 ## Native transverse Curve crossings against Face material — #986
 
-[Native receipt](https://github.com/barocss/barocss/issues/986#issuecomment-6080118835) confirms the first CAD build and actual source/file flow at `74faa34fb1f7293370286f1d923f0726e29ad337`: 13 families, 14 events and 23 expected refusals. [Integration receipt](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) confirms the first Node22 build and same14-event flow at `fb9f919365787ec0ed0fa4b06eea5d890440686e`. Target use remains separate. [Detailed roadmap](CAD-Product-Roadmap#단계-4--교차와-trim) records the next work.
+[Native receipt](https://github.com/barocss/barocss/issues/986#issuecomment-6080118835) confirms the first CAD build and actual source/file flow at `74faa34fb1f7293370286f1d923f0726e29ad337`: 13 families, 14 events and 23 expected refusals. [Integration receipt](https://github.com/barocss/barocss/issues/986#issuecomment-6080332989) confirms the first Node22 build and same14-event flow at `fb9f919365787ec0ed0fa4b06eea5d890440686e`. Target use remains separate. [Detailed roadmap](CAD-Product-Roadmap#stage-4--intersections-and-trims) records the next work.
 
 ```ts
 const result = cad.intersectCurveWithPlanarFaceMaterial(curve, face, {
