@@ -42,3 +42,8 @@ Planner read the receipt, public implementation and merged summary; it did not r
 ## Renderer continuation
 
 [GPU #908](https://github.com/barocss/barocss/issues/908) is a planned dedicated own filled Shell/true Curve renderer. It keeps full producer capacities, native authority and candidate-frame atomicity. GPU chooses/freezes its own exact API and implementation. Existing #874 actual browser-policy denial remains in force: no alternative browser/tool/URL/host/port/Integration proxy bypass. Permitted source/build progress is provisional; CPU/build/Three evidence cannot prove GPU pixels, depth, shaders or resource cleanup. The renderer card stays incomplete until a permitted actual target run proves those facts. Loader's separate [#905 Three adapter](https://github.com/barocss/barocss/issues/905) has its own target evidence requirement.
+
+
+### Provisional renderer source checkpoint — #908
+
+Clean native parent `60734bb81999163918078e9461e6345a15344fef` → `1c3a8a2cc99fb4beb6876b9e6a40092695385782` contains the frozen `mountBooleanShell` source and affected/generated browser-module builds. This is **provisional source/built**, not native functional completion or integrated renderer support. Actual server/context/GL/shader/draw/depth/pixel/refusal/resource behavior remains UNRUN under #874's administrative browser access denial. The source receipt is not an accepted integration handoff; #908 stays OPEN. Preserve the exact built source while other own native and external-consumer work proceeds. No alternate browser/tool/URL/proxy or mock GL proof is authorized.
