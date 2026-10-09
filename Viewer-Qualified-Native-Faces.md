@@ -37,3 +37,8 @@ This card owns a bounded Viewer facade and original-source consumer. Actual CAD 
 ## Current availability rule —authenticated owner674/6085589830
 
 Exact required provider merge SHA/current public exports and retained native build/actual target proof establish downstream code availability. Integrated screen/Save/Open/recovery follow-ups are tracked separately as pending; do not wait solely for their unrun state after code is merged, and do not claim them passed. This supersedes older wording requiring full integrated UI validation before code use. The current provider is still unadopted at this checkpoint, so its actual merge remains a real entry gate. Native author must still freeze its exact contract and perform its own affected build/short actual consumer; concrete build/runtime/target denials remain blockers. No ownership, publication or shared-writer change.
+
+
+## Current code-ready checkpoint
+
+GPU1072 native code is actually present at exactmerge `711aa374354d0fd98521a19490f67efb9949e5a9`, [receipt6085656614](https://github.com/barocss/barocss/issues/1072#issuecomment-6085656614), verified as ancestor of localdevelopbbfd8b6d. Integrated consumerbuild/UI/file/recovery remains pending, not passed; retainednativeauthorproof and current publicexports permit finalViewercontractwork under674/6085589830. Earlier unadopted/planning entry statements are historical. Viewer chooses1090first, then finalizes this existing card with exact originalauthority/mode/camera/lifecycle/ownactualgate beforecode. No implementation or integratedvalidation is implied by code-ready.
