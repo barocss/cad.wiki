@@ -147,6 +147,9 @@ This table is distinct from Verified local completion above. No current integrat
 | [#1066](https://github.com/barocss/barocss/issues/1066) | `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e` | 6owned paths; source errors separate from Preview notice, retained Retry/Details versus unavailable Restore UI | [receipt](https://github.com/barocss/barocss/issues/1066#issuecomment-6085804804) | Pending integrated package/app/screen/file/refusal/recovery |
 
 | [#1088](https://github.com/barocss/barocss/issues/1088) | `bbfd8b6d6823f824a23a69d9285ec8e7197ae4e4` |10owned CAD Editor paths; extrusion upsert/remove and resultingrevision viewrepair, nextsource-fullfacade parent available | [receipt](https://github.com/barocss/barocss/issues/1088#issuecomment-6085919321) | Pending integrated graph/UI/fullfile/refusal/recovery |
+| [#1093](https://github.com/barocss/barocss/issues/1093) | `0aa5ee031d2afd8aee0ae4461d179e9c38f218a0` | 11 editor/app paths; complete-source Surface pole edits preserve siblings and hidden assets | [receipt](https://github.com/barocss/barocss/issues/1093#issuecomment-6086289744) | Pending current build/UI/native file/refusal/recovery |
+| [#1092](https://github.com/barocss/barocss/issues/1092) | `475791e5fb2a42dd27cf446c1c86727f29497a7e` | 6 paths; pure mixed document and actual source qualification; CAD importer/link registered at `7c8a1446` | [receipt](https://github.com/barocss/barocss/issues/1092#issuecomment-6086591176) | Pending current library/source/API/cold-file checks; mixed app is separate #1099 |
+| [#1083](https://github.com/barocss/barocss/issues/1083) | `96f3aca52e841034c19c3cc1f09e4af396a953a9` | 4 CAD/example paths; original-Support storedUV trim candidates and bounded coefficient-model gaps | [receipt](https://github.com/barocss/barocss/issues/1083#issuecomment-6086634306) | Pending current CAD build/declared source/file flow |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -168,4 +171,24 @@ These are open674followups, not unexecuted passes or code dependency blockers. N
 
 - [ ]1088: current extrusionAdd/Edit/Remove/resultingrevision viewrepair/modal/focus/history/refusal and genuinegraphSave/Open/re-edit/recovery follow-up in674. Native source003/compiled001 andearlierinvalidhost/pre-finalfocus/layoutreceipts remainseparate.
 
-1088exact2642→eb993f5e codewasmergedoncebbfd8b6d, withimmediate assignedCAD Editor+Planner toolacceptednotices. Core1071isalsoactuallypresent fornextsource-fullSurfacefacade; neither entry assertsa newcurrentUIpass. Currentlastcodeheadbbfd8b6d. Earlier12verifiedscopesremainseparatefrom11merge-firstpendingcodeIssues.
+1088 exact2642→eb993f5e was merged once at bbfd8b6d. Assigned CAD Editor and Planner received the exact notice. Core1071 is present for the source-full Surface facade. No new integrated UI pass is inferred.
+
+### Current serial integration checkpoint — 2026-10-10
+
+Current local develop: `96f3aca52e841034c19c3cc1f09e4af396a953a9`. The earlier 12 verified scopes remain separate from 14 merge-first code Issues with pending integrated checks.
+
+- [ ] #1093: current whole-source Surface edits, complete inventory and genuine native Save/Open/re-edit, refusal/history/draft/focus/recovery. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126).
+- [ ] #1092: current library build and pure mixed source/API/qualification/cold-file checks. Native `actualGL:false` and `appMixedMode:false` remain explicit. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499). Actual mixed app acceptance belongs to #1099.
+- [ ] #1083: current CAD build and declared original-Support trim source/file flow. StoredUV graph and coefficient-model bounds do not certify ideal Plane half-space, world embedding or Solid. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086634701).
+
+The #1083 CAD base contents matched native parent e9d59973, but that parent was not a Git ancestor. The first precheck found this; Integration attempted a normal merge prematurely and encountered additive README/barrel conflicts. Both were resolved to the exact immutable child blobs. The final delta contains only the four declared paths and passes diff-check. No new runtime proof follows from conflict resolution. Later author work was excluded.
+
+Assigned authors and Planner received exact notices for these merges. Tools accepted the recipients; Render Editor subsequently acknowledged #1092 in [comment6086484658](https://github.com/barocss/barocss/issues/1092#issuecomment-6086484658). Tool acceptance is not a human read receipt.
+
+Existing CAD #1097 and Render #1099 remain active independent author claims. #1059 → #1092 → #1099 is the mixed dependency route. Direct public GPU consumption in #1099 does not require Viewer #1075. The [commercial UX contract](https://github.com/barocss/barocss/wiki/Editor-Commercial-UX-Contract) requires concise task controls and actionable errors, contextual Help/manual bindings, preserved draft/focus, and normal/failure UI observation within each focused feature flow. No extra merge gate or broad campaign is added.
+
+Next independent existing candidate: #1037 Canvas2D application. Its exact native receipt, actual current path, owned range and dependencies are being checked. Recovery of a checkout alone is not validation.
+
+### Additional completed-copy cleanup — 2026-10-10
+
+Removed six clean historical copies: issue507/509/511/515-integration and issue660-policy/six-lanes. All heads were in develop; no active open files or incoming source links were found. All named branches and six exact recovery references remain. Removal failures: zero; no force removal. Active, dirty, managed, paused629, Review, Release and validation-pending work remain. Final cleanup snapshot:69 registered copies,10 locked,0 missing directories; concurrent author work may change these counts. Receipt: `/Users/user/.barocss-ai/v3/worktree-cleanup-20261010/report.md`. No automatic cleanup schedule was installed.
