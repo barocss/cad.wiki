@@ -1,8 +1,12 @@
 # GPU feature manual
 
-## Current own Shell consumer — 2026-10-09
+## Current own Shell and source-authoring consumers — 2026-10-09
 
-[Native Shell CPU buffer usage](GPU-Manual-Native-Shell-Buffers) is prototype-integrated under #904 at `60734bb81999163918078e9461e6345a15344fef`, with actual affected build and saved-file compiled API evidence. This is CPU preparation only. Own filled Shell renderer [#908](https://github.com/barocss/barocss/issues/908) has provisional source/build evidence at `1c3a8a2cc99fb4beb6876b9e6a40092695385782`; actual GL verification is unrun under #874's preserved browser-policy denial. [The GPU roadmap](GPU-Product-Roadmap) links the actual next stages, including planned qualified multi-leaf scene #941 after #908 acceptance. [Current family specification](3D-Library-Specification) and exact Issue receipts supersede older stage/ownership wording below; prior feature evidence remains retained. GPU owns its implementation, Integration owns serial product adoption, and modules choose their own Issues.
+[Native Shell CPU buffers](GPU-Manual-Native-Shell-Buffers) are locally integrated under #904 at `60734bb81999163918078e9461e6345a15344fef`. Own filled Shell renderer [#908](https://github.com/barocss/barocss/issues/908#issuecomment-6079171142) is now CLOSED and locally integrated at `38ff3bcc1bfa16aa979e80f050cf8a36ed152892`, with authentic five-file actual WebGL2, true-edge, refusal/context-loss/disposal evidence. Selected native assembly example [#874](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709) is CLOSED and integrated at `5e79457b37817d2a855940ab9b15b1c351e5be4d`, with four explicitly selected instances from six and six actual GL captures. Prior access-denial records remain history; same-target actual access succeeded after the owner's permission change/app reopen. A failure to verify policy did not prove deliberate administrator blocking.
+
+[The detailed GPU roadmap](GPU-Product-Roadmap) records next qualified multi-leaf/shared-depth scene #941, now claimed under its frozen contract through #908 adoption, plus source authoring and later evidenced consumer gaps. Material shorthand #974 and [typed compile-time locals #975](GPU-Material-Locals) have separate native CPU completion receipts at `73c895bd1ca5a3747aa693a53ce46d4326704021` and `1c5c8ff805c6198ab39a55cadb318fbb6670886c`. They are now CLOSED and separately integrated at `2b1ebab4bed2f8c56f146e1a7a3c652d4a2b0c21` and `a1c89e604287d1204a8f6c1c7ad66f6507cbc759`, with actual compiled source/file evidence. See [#974 acceptance](https://github.com/barocss/barocss/issues/974#issuecomment-6079333498) and [#975 acceptance](https://github.com/barocss/barocss/issues/975#issuecomment-6079363842). New rendered material adoption remains separate.
+
+GPU maintains its roadmap/cards, selects ready owned work immediately and informs Planner of newly created Issues. Integration alone owns serial product adoption. [Current family specification](3D-Library-Specification), this current section and exact later receipts supersede older stage/ownership wording below. Historical gallery/application checkpoints remain retained; none establishes publication or release.
 
 ## Latest visible own GPU torus597
 
@@ -38,8 +42,10 @@ Local examples import `./packages/barocss-gpu/dist/index.js`. A separately packe
 |---|---|---|
 | Scene language and styles | [Scene language and styles](GPU-Manual-Scene-Language) | Integrated |
 | Compiler and diagnostics | [Compiler and diagnostics](GPU-Manual-Compiler-and-Diagnostics) | Integrated |
-| Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; #908 source/build only, actual GL unrun |
-| Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908 verification blocked; #941 planned behind it |
+| Native multi-face Shell buffers | [Shell CPU preparation](GPU-Manual-Native-Shell-Buffers) | CPU prototype integrated #904; own #908 renderer separately integrated with actual GL |
+| Next implementation and consumer stages | [GPU roadmap](GPU-Product-Roadmap) | #908/#874 integrated; #941 active; #974/#975 CPU integrated |
+| Typed compile-time material locals | [Exact locals contract](GPU-Material-Locals) | #975 CPU integrated; rendered adoption separate |
+| Derived simulation cloth display | [Frozen cloth-layer contract](GPU-Cloth-Layer) | #979 active frozen contract; implementation/actual runtime acceptance pending |
 | Mesh packets and buffers | [Mesh packets and buffers](GPU-Manual-Mesh-Packets) | Integrated |
 | Cameras and orbit | [Cameras and orbit](GPU-Manual-Cameras-and-Orbit) | Integrated |
 | Rendering and resource lifetime | [Rendering and resource lifetime](GPU-Manual-Rendering-and-Lifecycle) | Integrated |

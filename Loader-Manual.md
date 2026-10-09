@@ -35,6 +35,21 @@ This section is the current Loader contract for `@barocss/cad-interop`. [#699](h
 | LDR-29 | Cold-read three authored Curve sections, call public CAD #847 to produce a four-object source0 loft, validate the owned result and show its Surface plus three sampled sections in one Three.js/WebGL2 Scene. Preserve native V=0/.5/1 interpolation evidence, source IDs, authored XYZ and separate target buffers/resources. | CAD #847 [local Integration `615a0b30`](https://github.com/barocss/barocss/issues/847#issuecomment-6063133624) complete. Native Loader `bc94e603` ([#855 native receipt](https://github.com/barocss/barocss/issues/855#issuecomment-6063221815)); [local Integration `a825def4` merged-head WebGL2 receipt](https://github.com/barocss/barocss/issues/855#issuecomment-6063376294) complete: one Surface, three sections, five refusals, one injected staged cleanup and owned disposal. No target API or npm publication claim. |
 | LDR-30 | Starting with LDR-29's accepted original, edit only the middle native section through public CAD, rebuild the three-section Surface, and display both source-owned loft results in one Three.js Scene. Native IDs and preserved original remain source authority. | [#854 narrowed to edited-middle rebuild](https://github.com/barocss/barocss/issues/854) after overlapping the base #855 scope. Base #855 is locally integrated at `a825def4`; no edited-middle target result yet. |
 
+## Current roadmap and result checkpoints — 2026-10-09
+
+[Detailed Loader product roadmap](Loader-Product-Roadmap) defines complete-source capacity, usable SDK contracts, observed lifecycle/identity gaps, producer-dependent inputs, deferred package consumption and release stages. Execute Loader directly maintains the roadmap and next Issues; Planner receives created Issue/result notices.
+
+| Scope | Current exact stage |
+|---|---|
+| #961 native affine copies in Three | CLOSED at `a24dc08056533d995b9c33b0167c557ae7e14198`; seven saved source files and fourteen actual visible objects; [merged receipt](https://github.com/barocss/barocss/issues/961#issuecomment-6077764755) |
+| #966 native linear patterns in Babylon | CLOSED at `d1a6cd97dbe51c5f30d85a367547ccb1b8281ced`;24selected members/37owned meshes with genuine pair-source composition; [merged receipt](https://github.com/barocss/barocss/issues/966#issuecomment-6079117267) |
+| #973 native circular patterns in Pixi3D | CLOSED at `d3b8530a20f2fd47ee962b10f850e970980c176e`; 25 visible members/31 owned meshes; [merged receipt](https://github.com/barocss/barocss/issues/973#issuecomment-6079651949) |
+| #982 reusable complete-source capacity | Native-complete child `6c15756919895b3d5c837f773b7decf72d5d21f2`: strict explicit capacity v1, 12/12 contract tests and direct complete 5-member files in all three headed targets; [actual receipt](https://github.com/barocss/barocss/issues/982#issuecomment-6079670371); merged-head acceptance pending |
+| #988 SDK public-entry quickstart | Planned after #982 integrated receipt; exact current entry/type/ownership guide and one small declared-public-export host; [Issue](https://github.com/barocss/barocss/issues/988). Independent packed #801 remains deferred |
+| #801 independent packed consumer | Explicitly deferred; no independent packed-runtime or registry release acceptance |
+
+The current source0 adapters keep the native Model/source and use selected target exports. Later Pixi Curve-v1/document support supersedes earlier Surface-only baseline rows for those exact scoped features. Historical receipts below retain their original checkpoint wording. The direct full-source capacity contract and three target results remain separate from pair-source examples.
+
 ## Shared admission, identity, and lifecycle
 
 - LDR-01 through LDR-03 and native LDR-06 accept 1–4 supported source0 Surfaces, `countU`/`countV` 2–17, and an explicit finite positive `unitsPerMillimeter`. Source0 Surface XYZ is authored with right-handed Y-up intent; the loader applies millimetre scaling once and does not rotate it as a part-XYZ face mesh. Original native U/V is parameter data, not texture UV. Source1/2, document/feature graphs, assemblies, generic exchange and native hole-face DTO loading are outside this profile.

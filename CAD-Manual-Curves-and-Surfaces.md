@@ -1,5 +1,52 @@
 # Surface regions and wide Curve refinement — local integration
 
+## Native local curvature — #984
+
+[Native receipt](https://github.com/barocss/barocss/issues/984#issuecomment-6079599142) records the first CAD build and actual Source0/JSON/built API flow at `a7799039e258a5f7d73c81e65977ccb90e912e32`: 10 analytic families, 41 accepted queries, 18 expected refusals. Integration and actual analysis displays are separate.
+
+```ts
+const curve = cad.evaluateCurveCurvature(originalCurve, parameter);
+// derivatives, speedMM, unitTangent, curvaturePerMM, curvatureVectorPerMM, radiusMM
+const surface = cad.evaluateSurfaceCurvature(originalSurface, u, v);
+// derivatives, unitNormal, normalizedMetric, normalizedSecondFormPerMM,
+// meanCurvaturePerMM, gaussianCurvaturePerMM2, principalCurvaturesPerMM, umbilicDiscriminant
+```
+
+Each query uses the unchanged actual D2 once and retains its fields bitwise. Curve curvature is nonnegative in1/mm, its vector points towards the local curvature centre, and radius usesmm. Exactzero curvature gives null radius; zero tangents refuse. Surface normal follows native du cross dv. II uses that normal dot second partials. Outward sphere radius2 has mean/principals-0.5 and Gaussian0.25; U reversal flips normal/mean/principal signs and preserves Gaussian.
+
+The normalized metric, normalized second form and scaled principal discriminant retain actual numbers. A negative discriminant clamps tozero only within its recorded roundoff bound, with the raw value and flag retained. Finite/nonzero arithmetic guards and regularity checks refuse uncertain or unrepresentable required data. `NativeCurvatureError` codes are DERIVATIVE/REGULARITY/ARITHMETIC; actual D2 admission/native/continuity causes remain attached.
+
+The flow checked genuine straight/rational circle/parabola/plane/saddle/rational cylinder/rational sphere geometry, domain changes and U reversal, cold source/query/results files, independent output ownership, getterCalls0, six built public runtime/type names and actual finite-D2 curvature/radius/Gaussian arithmetic failure. Local analytical tolerance1e-7*max(1,expected magnitude) is not a global certificate. No torsion/principal directions, patchG2, topology/Solid orientation or manufacturing/display acceptance.
+
+```sh
+node examples/cad-nurbs/local-curvature-demo.mjs --source /tmp/cad-local-curvature
+```
+
+
+## Native analytic second derivatives — #971
+
+[Native receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079344851) records the first successful CAD build and actual source/file flow at `1d23a72e279d06aa3ba789ed301e80f19cc1251d`: 23 fixture families, 86 accepted queries and 41 expected refusals. [Local Integration receipt](https://github.com/barocss/barocss/issues/971#issuecomment-6079414207) confirms the first Node22 build and same86-query flow at `f44e5bb8967207acf8c029b54acaeccf6bee519e`. Target consumption remains separate. [CAD-owned product roadmap](CAD-Product-Roadmap) tracks the next work.
+
+```ts
+const curveQuery = cad.evaluateCurveD2(curve, parameter);
+// point, derivative, secondDerivative
+const surfaceQuery = cad.evaluateSurfaceD2(surface, u, v);
+// point, du, dv, duu, duv, dvv
+```
+
+The point and first derivatives retain the actual unchanged D1 evaluator values bit for bit. Second derivatives use analytic homogeneous derivatives and rational quotient rules, reusing the current native basis. They use original knot units, without finite differences, unit-tangent normalization or parameter nudging. Rational degree1 can have nonzero Cartesian second derivative. Every returned Point array is independent.
+
+The query profile admits degrees1..5, Curve2..64poles, Surface axes2..16/total256, XYZ/knots/parameters finite abs<=10000, and native positive weights1e-6..1e6. Endpoints use the interior one-sided span. At an exact interior knot, p-m<2 refuses; Surface checks both axes. Discontinuities or overflowing coefficients outside the active query support do not by themselves block a valid local query. Zero derivatives and singular geometry are valid finite data, not a regularity/normal certificate.
+
+`NativeSecondDerivativeError` reports bounded INPUT/CONTINUITY/ARITHMETIC/NATIVE diagnostics. Native validation and actual D1/basis errors retain their real cause. The flow verified finite-D1/D2-overflow, homogeneous product underflow, native D1 failure, ownership, prior file retention, cold Source0/JSON recomputation and all six built public runtime/type names. Independent analytic vectors passed the stated local tolerance1e-8*max(1,expected norm). This is not a global error or patch-G2 certificate.
+
+```sh
+node examples/cad-nurbs/second-derivatives-demo.mjs --source /tmp/cad-native-d2
+```
+
+Curvature/torsion, Surface regularity and analysis displays are next separate contracts. No topology/Solid/manufacturing acceptance follows from D2.
+
+
 ## Current native interpolation and loft functions — 2026-10-09
 
 **Prototype-integrated, not fully validated or published.** These exact receipts supersede older pending notes. Planner inspected current source signatures, receipt commands, saved summaries and local commit ancestry; no product flow was rerun for this documentation.

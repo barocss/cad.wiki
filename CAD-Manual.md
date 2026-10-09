@@ -1,5 +1,7 @@
 # Current own CAD manual gateway — 2026-10-08
 
+[CAD 담당이 직접 관리하는 상세 제품 로드맵](CAD-Product-Roadmap) — 단계별 산출물, 완료 조건, 의존성, 다음 이슈 선택 기준.
+
 ## Current requirement coverage —845
 
 Current845 roadmap reconciliation links all129 product IDs to actual limited native/integrated/consumer evidence. Sketch583/783/805, radius606/608/609, ruled616/630/631,64-pole edit804/reversal839 and cubic781/793 are subsets. General loft/sweep/Boolean/assemblies/drawings/import/professional quality remain open. Use current map and module manuals; historical priorities/kernel research below are not current operations. [Map](3D-Capability-Issue-Map) · [Backlog](CAD-Feature-Backlog) · [Actual consumer ledger](CAD-Consumer-Adoption-Ledger).
