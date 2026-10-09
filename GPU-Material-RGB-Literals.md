@@ -23,3 +23,7 @@ Recordexactcleanparent/head/build+ONEflow/firstfailures/limits; handimmutableonc
 ## Native completion and editor boundary
 
 Clean6229d911f651f1dbe5d009834e92cd0882647abc → 5b54e3e901232754c8298f93eceedc39ee582fc8, twoownedpaths; [actualreceipt6082499215](https://github.com/barocss/barocss/issues/1027#issuecomment-6082499215). Firstbuild0(557.3KiB),firstcompiledCPU/source/fileflow0,eightcases/20refusals/getters0,exacthexIR/lowering/independentgamma/cold/copies/spans/budgets/forgedguards. CompiledSHA79dffe75ebdedef3e6053ade30cb1c3bee87e8f2b38578ac98d2c0d0e1ea5bff. HandedonceIntegration/Viewer. CPUgrammarcompletion is notCADeditor/Viewerpixeladoption orpublication. Owner'slatesteditorstatusquestionrequires thatprogress distinction; preservepaused629/oldhosts andsharedownership.
+
+## Verified local integration — 2026-10-10
+
+Exact native6229d911→5b54e3e9 adopted once at `e863f3ec3ae90ae34cec611c42f1e703f375d5ee`; [receipt](https://github.com/barocss/barocss/issues/1027#issuecomment-6083575260). First GPU build and first public compiled CPU/source/IR/lowering/cold-file flow passed: 8 cases, 20 expected refusals, zero getter calls. Actual publishConfig dist JS/type entries were selected; accepted source-default manifests remain. Current integrated compiled SHA25693cf5569a6f01d20af53f0b9a148f4d88f84d7c2c1fa0c87f2d38d071dace9b6 is recorded separately from native hashes. No repair/replay, browser/editor adoption or publication claim. #1030 can consume this compiler parent next.

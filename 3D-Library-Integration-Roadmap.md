@@ -63,11 +63,13 @@ These receipts describe executed affected builds and actual consumers at the exa
 
 | [#1016](https://github.com/barocss/barocss/issues/1016) | Explicit compiled checkpoints; both clients 0 source/142 dist inputs, fresh CAD/GPU builds and one actual Curve flow with 9 captures/3 refusals; GL/logs/remaining handles 0. | `397ac1e591375d8b5ce67ffc859bebcbd98db409` | [receipt](https://github.com/barocss/barocss/issues/1016#issuecomment-6082494426) |
 
+| [#1027](https://github.com/barocss/barocss/issues/1027) | Literal RGB bytes; 8 compiled CPU/source/IR/file cases, 20 refusals and zero getters. Existing canonical hex IR/lowering retained. | `e863f3ec3ae90ae34cec611c42f1e703f375d5ee` | [receipt](https://github.com/barocss/barocss/issues/1027#issuecomment-6083575260) |
+
 ## Next selection
 
 | Order | Existing Issue | Selection state and dependencies |
 |---|---|---|
-| NEXT AUDIT | [#1015](https://github.com/barocss/barocss/issues/1015): CAD part replacement | Native handoff `13626328→b4561ba5` is available for exact-delta audit. #1026 follows that CAD parent. GPU #1027→#1030 is a separate native chain. Cleanup did not adopt these deltas; verify current owned bases and the declared consumer before integration. |
+| NEXT AUDIT | [#1030](https://github.com/barocss/barocss/issues/1030): material line comments | #1027 is adopted and CLOSED. Verify the exact child delta and run its affected GPU build and compiled CPU flow. CAD #1015 remains independently ready; #1026→#1031 follow it. GPU #1034→#1036 follow #1030. |
 | AUTHOR / CONTRACT POOL | [#1015](https://github.com/barocss/barocss/issues/1015), [#1026](https://github.com/barocss/barocss/issues/1026), [#985](https://github.com/barocss/barocss/issues/985), [#987](https://github.com/barocss/barocss/issues/987) | Existing source/default, native API and example contracts retain their own gates. Do not infer ready implementation from Issue existence. Source-aware explicit compiled checks are required after1010. |
 | UNBLOCKED AUTHOR | [#980](https://github.com/barocss/barocss/issues/980): Viewer cloth bridge | Both978/979adopted and CLOSED. [Availability recorded](https://github.com/barocss/barocss/issues/980#issuecomment-6080296498). Use preserving FrameV1 and disclose native-only picking/bounds; its own implementation/real public-producer consumer remains pending. |
 | AUTHOR / CONTRACT QUEUE | [#982](https://github.com/barocss/barocss/issues/982), [#983](https://github.com/barocss/barocss/issues/983), [#985](https://github.com/barocss/barocss/issues/985), [#986](https://github.com/barocss/barocss/issues/986), [#987](https://github.com/barocss/barocss/issues/987) | Existing roadmap cards cover direct16-object loading, transformed clips, SVG snapshot export, holed Face crossings and selected-body fit. Verify exact native completion/dependencies before selecting; their existence does not imply delivered APIs. #983 has accepted #970. |
