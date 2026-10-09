@@ -81,3 +81,14 @@ Five local SurfaceUV3/PlaneUV4 observations remained dimensionless and reproduce
 
 
 Next owned preparation after1082:1018 actual per-leaf material caller decision. No new GPU runtime is justified for1019's actual Viewer1063 CPU query.1000/1004 keep actual missing999/dynamic1003 gates; no new speculative card or replay is needed. New direct source/compiler need is selected when actual source/caller evidence establishes it.
+
+
+## Current owner policy — merge availability and later integration validation
+
+Authenticated owner transcript Sentinel_23f7733188748191ab659a36051f9322, recorded in [tracking674/comment6085589830](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830) and current HANDOFF, changes barocss Integration to serial merge first, immediate exact-SHA/scope/dependency notice, and explicit later screen/Save/Open/recovery follow-ups. This policy applies to barocss only and does not expand GPU ownership or release authority.
+
+GPU uses an ACTUAL exact merged SHA and compatible code/native receipts as dependency availability. Pending integrated UI/file/recovery checks alone do not block the next owned implementation. Record `merged; integration validation pending` until those checks actually execute; a code merge is not passed validation, consumer adoption or publication. Real merge/build/API/profile/ABI incompatibility and true tool denial remain concrete gates. Native GPU authors still complete affected build and ONE own actual flow before an immutable handoff, with original source/F64/UV/IDs, first failures and limits retained.
+
+Integration alone writes/adopts shared product state. It sends each actual merge notice immediately to affected Executes and Planner under the new specific owner authorization. GPU does not repeat native handoffs or issue merge notices for another lane, and Planner remains no order gate. GPU's normal newly-created-Issue notice rule continues. Receipt delivery-tool acceptance, recipient acknowledgment and human read are separate.
+
+At this policy checkpoint, the first actual new-policy merge receipt is CAD Editor1045 at d7665217c4a7ec5f9f85f7e96d239ba8594e4981, [receipt6085592416](https://github.com/barocss/barocss/issues/674#issuecomment-6085592416), with integrated follow-ups pending. It is not a GPU1059/1072/1082 merge. Those exact GPU native children remain their recorded stages until their own actual merge notices/SHAs arrive; neither policy intent nor unrelated merge makes them adopted. Existing completed proofs are not rerun.
