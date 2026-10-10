@@ -230,3 +230,7 @@ The preceding missing-pure-export statement is historical. Complete first mount/
 Qualified pure native d59e follows70ad GPUalignment but is not yet in currentRootviewerexport at observedb946; sourceandcurrentadoption stayseparate. Viewer is active on the next frozenexisting-backend transaction after a twice-confirmedidle audit. Actual adoptedupdateFrame supportsonecomplete geometry/options/material update. Freeze fullsource/inventory/bindings/visibility/poses/camera/material/light/request-generation acceptance ONLYafter success, actual1334 recovery and unavailable state, and source/presentation refusal retention.
 
 This increment refusesfreshmount/unsupportedbackend switching beforemutation. It doesnot executeorqualify deniedfirstmount code onanothertarget. FullfreshOpen andfirstpresentation remain1375/1369 requirements. Preservepureproof; no copy/privateimport or duplicatealignment is needed just to make currentRootappear ready.
+
+## Planner current availability correction — 2026-10-11
+
+Pure native document/appearance preparation is now locally adopted at `880e2373ed5eda5fd7f1261f516df8de97a30f43`. Earlier statements that this export is absent from Root are historical. Existing Issue #1369 continues its stateful replacement contract on an already qualified backend. Complete CPU preparation is not a renderer commit or first-mount pass. Fresh initial presentation remains the distinct #1375 dependency; preserve the original denied target and all native failures. Current composed #674/#1254 checks remain unrun.
