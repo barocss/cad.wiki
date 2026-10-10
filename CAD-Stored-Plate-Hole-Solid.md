@@ -1,6 +1,6 @@
 # Restricted Stored-Rational Plate-Hole Solid Qualification
 
-Status: next native child [#1177](https://github.com/barocss/barocss/issues/1177) created after #1168. Before-code contract preparation; no implementation or executed certificate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
+Status: next native child [#1177](https://github.com/barocss/barocss/issues/1177) created after #1168. Implementation active in the owned native checkout; no executed certificate yet. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
 
 ## Plasticity target relationship
 
@@ -41,3 +41,12 @@ One affected library build and one new actual native/source/request/owned/file/c
 Candidate scope is a new native qualifier, additive index/README and new cad-nurbs demo in a new immutable-parent owned checkout. Existing candidate/arithmetic/geometry/box validators stay unchanged. Return a NEW named restricted Solid certificate and retain old parent `solid:false`; no fake AxisBox report or general Solid operand cast. Own copied CPU data and full owned replay are required. Sole Integration receives the exact immutable delta once, reports actual merge and tracks remaining execution separately.
 
 This certificate would prepare one curved-boundary family for further native material/operation work. It does not implement plate-minus-cylinder general Boolean, rotated/freeform solids, persistent naming, STEP Solid exchange, renderer/editor adoption, exact pi mass/volume, manufacturing or commercial-engine completion. Keep all129 requirements and existing Boolean roadmap open.
+
+
+## Frozen contract and active implementation — #1177
+
+[Exact before-code contract](https://github.com/barocss/barocss/issues/1177#issuecomment-6094577279), [26 planar uses /66 stored-pole clarification](https://github.com/barocss/barocss/issues/1177#issuecomment-6094606909). Immutable native parentb129abee. Root owns one new stored-plate-hole-solid module and additive index/README; one helper authors the new source/file flow statically and one reviews proof statically. Only root runs the affected build and new actual flow at clean committed HEAD.
+
+Public functions: qualifyStoredPlateHoleSolid(bundle), validateStoredPlateHoleSolid(result), serializeStoredPlateHoleSolid(result), parseStoredPlateHoleSolid(text), with named Error and diagnostic codes. Result contains the unchanged original bundle, complete parentReport and separately named certificate. Authored file stores schema/version0/original request; actual parent construction and new qualification rebuild all native source/geometry/proof on open. Owned validation reconstructs and compares the entire result. Fixed family is7Faces/10Vertices/15Edges/9Loops/30uses/7Source0Models; all26planaruses have66 exact stored-pole chart compositions. Certificate includes ten three-germ link cycles, all30actual corners, weightedEuler0, original ring derivative-numerator fractions and request-local arithmetic counts.
+
+This is an active implementation contract. No affected build, actual flow, accepted certificate, integration or rendering receipt is claimed by this paragraph.
