@@ -625,3 +625,8 @@ Actual2x1/nonround/max128 geometry/UV/CCW/copies, two shared Scene instances wit
 Actual low W4H2 radius2 control13V8tri464B, predeclared trig tolerance, seam bit copies, sector pole UVs, radial normals versus facets, all triangle winding, max16639V32512tri727520B/U16, nonround scalar/F32 distinction, copies/edit/nullroot/refusals/priorfiles and shared two-instance EngineScene/cold Node22 pass. Native generic sampled mesh and source params remain distinct from SDF/nativeCAD/pixels/analytic enclosure. Exact new leaf/helper/example blobs and additive index/manual handoff delivered once to sole Integration; delivery-tool acceptance is not adoption/read. Native COMPLETE; current1254/674/consumers/publication separate.
 
 Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatically removed incomplete new directory; exact branch/path restored with own sparse8.7MiB checkout, no other-lane/native/evidence cleanup. Actual free space537MiB afterflow; no global cleanup. Existing originalIAB policydenials and user-owned server/tab remain protected. Immediate next readiness assessment covers actual new knot provider composition and generic authoring contracts; no old gate replay or graphics availability invented.
+
+
+## Next periodic mesh authoring proposal
+
+[Generic Torus preparation](GPU-Torus-Geometry-Preparation), PLANNED specification. Actual static nofactory/noequivalentcard is recorded; source-level parameter/manual probe and frozen Issue/parent/paths must precede implementation. Critical seam/winding/SDF-versus-mesh coefficient distinction and exact caps/future one flow are prepared. No existing graphics/provider receipt replay or availability fiction.
