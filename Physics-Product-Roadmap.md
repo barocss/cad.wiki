@@ -4,7 +4,7 @@ Updated: 2026-10-10. Scope: BaroCSS's own reusable 3D rigid-body engine, with bo
 
 ## Current Physics execution
 
-#1263 detached coupled-position reference is native GO; exact adoption pending. #1264 nextworld has the mathematical-reference gate satisfied; actual adopted interface and full world source/error/quality freeze remain required. #1252 localization is native complete and #1234 remains physicalNO-GO. Independent separated-hinge #1279 and fast-capsule #1280 gaps from actual #1179 admission failures have separate implementation lanes and frozen acceptance contracts. Results remain unmeasured. Engine#1179/family#660 remainOPEN. [Reference evidence](Physics-Rigid-Coupled-Position-Reference), [world gates](Physics-Rigid-Coupled-Position-World).
+#1263 detached coupled-position reference is native GO; exact adoption pending. #1264 nextworld has the mathematical-reference gate satisfied; actual adopted interface and full world source/error/quality freeze remain required. #1252 localization is native complete and #1234 remains physicalNO-GO. Independent separated-hinge #1279 is native complete with retained197-step physicalNO-GO; fast-capsule #1280 has private selected-face nativeGO. Both exact adoptions remainpending. Next #1294 diagnoses archived final angle/anchor residuals; no historical cause or worldrepair is yetproven. Engine#1179/family#660 remainOPEN. [Reference evidence](Physics-Rigid-Coupled-Position-Reference), [world gates](Physics-Rigid-Coupled-Position-World).
 
 ## Latest Integration availability policy
 
@@ -815,3 +815,15 @@ Both lanes start at actually adopted `6bd3376d6943a8d84b83ca62b0031a9ec8927bea`,
 
 
 #1264의 다음 월드 단계는 [구체적인 단계·API·오류·자료 계약](Physics-Rigid-Coupled-Position-World)에 기록했다. 기존64회 속도 풀이를 유지하고, 새 위치 단계에서 모든36쌍을 검사한다. 기존8+32회 위치 보정을 대체한다. 구현은 실제 인터페이스 병합 후 시작한다. 현재 에이전트3개는 힌지 구현, 캡슐 구현, 캡슐 독립 수치 참조를 동시에 작성한다. 결과는 아직 미측정이다.
+
+
+## Parallel rigid native results and next question — 2026-10-10
+
+Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, capsulefaceimplementation and independentoracle/static/evidenceverification. Twoisolatedbranches implemented concurrently. Planner received onlynewIssue numbers/titles.
+
+| Issue | Actual native outcome | Exact native / next action |
+| --- | --- | --- |
+| [#1279](Physics-Rigid-Multi-Hinge-Reference) | CAD/Physicsbuild/types/consumer0; threegraphs accept197/198states, then trueangle.8000000413549193 vsreported.8 exceeds1e-9rad. Publicsingle-pair parity passes. Physical10sNO-GO retained. | 0de27c51574e2da6b09966c7ef0c28435d9c9592; soleadoptionpending; [#1294](Physics-Rigid-Hinge-Limit-Diagnostic) archived196/197angle/anchor diagnosis next, no worldrerun/tuning. |
+| [#1280](Physics-Rigid-Capsule-CCD-Reference) | Originalcapsulesize and100m/s selectednegative-XfaceTOI/remainingtimeGO. 24oraclecontrols,10cases/58receipts pergraph;raw4664bytesexact. Initialcompilerfailurepreserved, compiler/guard-only repair beforeONE numericaltrial. | 43ea7abcb83475b3beee1ceafbb40e45c94c2551; soleadoptionpending. FullworldCCD/angular/frictionremainunmeasured. |
+
+[Serialnativehandoff6097250045](https://github.com/barocss/barocss/issues/674#issuecomment-6097250045). At currentactual Integration8a744dadf52cd941303463df405d9da315f24c8c, neither nativeisancestor and all41/46newpaths areabsent. Sharedrender/kiosk WIP remainsuntouched. Scopednativecompletion isnotadoption/fullquality/publication. #1263 detachedpositionGO and #1264 actualinterface/fullworldgatesstayseparate; #1179/#660remainOPEN.

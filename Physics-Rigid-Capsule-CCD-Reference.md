@@ -77,3 +77,16 @@ GO means only the selected original-size fixed-orientation face sweep/remaining-
 ## Pre-trial interface clarification
 
 Pre-trial interface clarification from static review: snapshot declares selectedFace=negative-x (original fixture and frozen yaw control approach that face). Positive-side clear approach explicitly refuses INVALID_QUERY. No-hit response tHit=0 / remaining=dt; response validates same movement/overlap/face and received TOI/witnesses before translating. Unexpected execution/control failures are recorded separately from independent numerical NO-GO. Sources and controls still await full trial freeze; no parameter or gate retuning.
+
+
+## #1280 native selected-face qualification GO
+
+[Native receipt6097239806](https://github.com/barocss/barocss/issues/1280#issuecomment-6097239806). Adopted base6bd3376d6943a8d84b83ca62b0031a9ec8927bea → initialsourcefeb43c66d247f5d7bffcb8f8d6190ca68dcf0509 → preservedcompilerfailurede27ba9e → repaired measuredsource19b30fce5b333a41e2cae1102fe8e0c4c23ebee4 → clean native43ea7abcb83475b3beee1ceafbb40e45c94c2551. Fourlocalcommits/46ONLYNEWownedpaths. Sourcefreeze556ba18d and actualstrictTS18048errors atadmission13/19 are retained; compiler-only narrowing and nonnullreferenceguards were frozen501eee4f9f61fddf4b499bd2d5974742b0e723df2c13c1c4e1f95799e03d9e57 before retry. No numeric trial ran before repair; one numerical campaign, no tolerance/model tuning.
+
+Actual CAD/Physicsbuild0,repairedstrictadaptertypes0 and ONEsource/repeat/genuinecompiled consumer0. Eachgraph10privatecases/58error-copyreceipts;24independentoraclecontrols. Originalsize.1/.2m at100m/s vs.002mthinwall: tHit.0029900000000000005s,fraction.35880000000000006, centre[-.10099999999999998,0,0],finalvelocity[0,0,0],remaining.005343333333333333s. Derivedyaw/head-on and two-half-step controls pass. Current publicquery remains its OWN.15/.35m profile/fraction.2988; the originalworld capsuleCCD refusal is unchanged.
+
+MaxTOIerror6.314441035056315e-19s,fraction7.67774732679527e-17,contactcentre6.314441035056314e-17m,witnessdistance7.47279786838765e-17m,normal4.0652699819383584e-17,finalcentre4.85722573273506e-17m,velocity1.4601662185926434e-14m/s,timeaccounting0. Qualifiedhit closingresidual<=1.3221768499853344e-14m/s. Aggregatepositiveclearance or untouched10m/s clear-case approachingvelocity is not a hit-response error.
+
+Source13src0dist/compiled0src13dist; exact4664byteFloat64raw/source-repeat-compiled reports/controls/oraclematch, SHAfa99ecd2d5bdc456a03b9b8b4d61cb88aab020bbf0a694f9fa679ea2970b8baa. Root verified all276sourcepins and28artifacthashes. Native manifestaa80b2a2c3dee24f9af44d6c9ac6baf364786f09a98914a4cb6c03098d1b6302.
+
+**GO only private selected negative-X face sweep and fixed-orientation remaining-time response.** No PhysicsWorld created/stepped; fullWorldCCDGO=false,rigidAngularResponseMeasured=false,contactFrictionMeasured=false. Exact soleIntegration adoption pending. #1179/#660 stayOPEN; currentintegratedscreen/file/recovery remainsseparate#674. No public support expansion/Viewer/cost/release.

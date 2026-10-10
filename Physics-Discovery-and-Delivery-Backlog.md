@@ -863,3 +863,15 @@ Two independent gaps from the retained #1179 admission fixture have concrete con
 | [#1280](https://github.com/barocss/barocss/issues/1280) / [detailed contract](Physics-Rigid-Capsule-CCD-Reference) | `examples/physics-rigid-capsule-ccd-reference/**` | Original 0.1/0.2 m capsule at 100 m/s against a 0.002 m wall; selected head-on face TOI and remaining-time response, independent segment/OBB distance and error/copy/graph gates. No fullWorldCCD or angular response claim. | Implementation authorized; results unmeasured. |
 
 Both lanes start at actually adopted `6bd3376d6943a8d84b83ca62b0031a9ec8927bea`, own their ignored build/dependency outputs, and freeze complete sources/controls/errors before trials. Physics manages Issue/Wiki and immutable native handoff. Sole Integration owns shared develop. #1263 native detached-reference GO and #1264 actual interface/full-world gates remain as recorded. #1179/#660 stay OPEN. No product push, PR, publication or release is authorized.
+
+
+## Parallel rigid native results and next question — 2026-10-10
+
+Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, capsulefaceimplementation and independentoracle/static/evidenceverification. Twoisolatedbranches implemented concurrently. Planner received onlynewIssue numbers/titles.
+
+| Issue | Actual native outcome | Exact native / next action |
+| --- | --- | --- |
+| [#1279](Physics-Rigid-Multi-Hinge-Reference) | CAD/Physicsbuild/types/consumer0; threegraphs accept197/198states, then trueangle.8000000413549193 vsreported.8 exceeds1e-9rad. Publicsingle-pair parity passes. Physical10sNO-GO retained. | 0de27c51574e2da6b09966c7ef0c28435d9c9592; soleadoptionpending; [#1294](Physics-Rigid-Hinge-Limit-Diagnostic) archived196/197angle/anchor diagnosis next, no worldrerun/tuning. |
+| [#1280](Physics-Rigid-Capsule-CCD-Reference) | Originalcapsulesize and100m/s selectednegative-XfaceTOI/remainingtimeGO. 24oraclecontrols,10cases/58receipts pergraph;raw4664bytesexact. Initialcompilerfailurepreserved, compiler/guard-only repair beforeONE numericaltrial. | 43ea7abcb83475b3beee1ceafbb40e45c94c2551; soleadoptionpending. FullworldCCD/angular/frictionremainunmeasured. |
+
+[Serialnativehandoff6097250045](https://github.com/barocss/barocss/issues/674#issuecomment-6097250045). At currentactual Integration8a744dadf52cd941303463df405d9da315f24c8c, neither nativeisancestor and all41/46newpaths areabsent. Sharedrender/kiosk WIP remainsuntouched. Scopednativecompletion isnotadoption/fullquality/publication. #1263 detachedpositionGO and #1264 actualinterface/fullworldgatesstayseparate; #1179/#660remainOPEN.
