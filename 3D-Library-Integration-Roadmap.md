@@ -429,3 +429,7 @@ Actual feature dependency order:980→997→998→1056→1061→1090→1075→10
 Literal ordered edges/reciprocal≤1000/x±1000/intermediate±1e6 and oldIR clamped cubic are preserved. Generated15nodes plus two extra t trees and unused parsed upper edge are actually charged under256nodes/depth16;37-term/two nested acceptance versus38-term/depth refusal passed. No runtime intrinsic/API/profile/type/schema/renderer/kernel change. GPU/Planner received immediate exact code notice and material current-verification update.1152can consume actual parent code under its own radians contract;1144remains an independent source-curve composition.
 
 Next actual code waits being audited:1064public factory→1065host and1024Canvas source contract→1150consumer. Private830andViewercloth are not public1064runtime prerequisites. Existing native pools remain eligible only after exact scope/base/minimum checks; no new or duplicate Issue is needed. Inherited render/kiosk/root/lock/manifest and other active claims remain.
+
+## Canvas2D historical worktree cleanup — 2026-10-10
+
+The recovered #1037, #1054, #1109 and #1011 directories under `.barocss-ai/v3/wt/` were removed after clean status, exact develop ancestry and inactive-use checks. Their named branches, tracked proof files and exact recovery refs remain. Earlier directory references describe the historical recovery location. See [exact refs and restoration instructions](https://github.com/barocss/barocss/wiki/Worktree-Cleanup-2026-10-10). Pending integrated validation remains pending; cleanup is not an acceptance result.
