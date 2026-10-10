@@ -564,3 +564,10 @@ Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatic
 ## Plane code adopted — exact reconciliation
 
 Sole Integration adopted1376 at472429d3f3bcd6dfc264959d8bdc772a7a34988c from actualbase88f5c33a753f29f334fd3237251425521e23fe26. Read-only fixed-SHA checks confirm exactfivepaths, three native new blobs and complete actual index/manual base plus exact native suffix. No failed inspection or gate replay. Code availability is distinct from current1254/674/UI/GL/consumer/publication. Native c34c56ba and first qualifier failure/repair remain immutable. Sphere1379 separate native2449de36 awaits adoption receipt.
+
+
+## READY pure complete-frame preflight subclaim — #1375
+
+Actual Viewer1369 requires complete qualified native geometry/poses/material/light/camera admission before first presentation. Existing private prepareCompleteFrame depends on live prepareSceneParticles; public constructors cannot present complete materials first. [Issue1375 freeze6100277771](https://github.com/barocss/barocss/issues/1375#issuecomment-6100277771), [exact CPU contract](GPU-Primitive-Frame-Preflight) define preparePrimitiveSceneFrame over existing frame0, particles:null, profiles qualified-v2/viewport-v2. One shared pure native/options/candidate-qualified opaque binder, copied canonical frame plus independently mutable derivedbuffers. Existing native versions/caps/copies/material defaults/+0/errors retained; actual Surface7938triangles budget corrected before code. No duplicateIssue/renderer or graphics-denial bypass.
+
+READY from clean9e00c357 adoptedSphere, own sparsecheckout. Root shared preparation extraction/barrel/manual/final gates; three helpers own public CPU module, one genuine source/emitted/API/file/cold qualifier and private limits/identity assessment. Five exact paths, no overlapping writes or sharedroot/lock/CAD/otherlane change. Future mounts revalidate returned frame; no trusted opaque token or first-mount/rollback promise. CPU native proof will be separate from required1375 first complete presentation/lifecycle and1369/1048/1049 renderedOpen. Current1254/674/consumer/publication stay separate.
