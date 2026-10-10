@@ -1,3 +1,7 @@
+## Actual1203 codeadopted; integratedchecks pending
+
+Root4fd862b85ee7108d61c62ec78fedc0ab67af3d38 exact8childblobs/currentbasesverified; no parent-providerreplay. Ownnative/adopted-1203.json/Rootmerge-first-20261010/1203/merge.json. Requiredpubliccodeavailable; currentRootbuild-UI-queryUNRUNpending/IssueOPEN/no fullvalidation-release. Native6095681008 unchangedhead-providerbound; no authorcampaignreplay/taskreply.
+
 ## #1203 NATIVE COMPLETE — approximate original parameters, fresh native evaluation
 
 Clean native6cd399371a080fed4451a584a70c1658b87af8eb from immutable1195 813181352508fe4d67906ce1a13fb0c9e761463f; branchcodex/issue-1203-qualified-face-native-sample, owncheckout /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. EIGHTownedpaths156insertions/25deletions: narrow sharedray/pick/index, NEWnative-samplehelper, packageREADME/existingFaceappHTMLREADME. BEFORECODE6095536830/Wiki88b8f11 and BEFOREactual scaleclarification6095560477 preceded campaign. No provider/root/config/manifest/fixture edits/nativepush/PR/publication. Git/GitHub easylogic/cyberuls@gmail.com verified. OPEN separate exactserialadoption pending; Rootcurrentintegratedchecks separate.

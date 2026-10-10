@@ -1,3 +1,9 @@
+## Current1211 native proof / actual1203codeadoption / next1218
+
+1211 nativebc030779cd36b690aa51dd47d2ee1796131e28e5 fromimmutable1203, FOURexamplepaths208/11, ownboundedactualpassed; OPEN separateexactadoptionpending. [[Viewer-Qualified-Face-Picked-Chord]] records currentcontent-vs-viewscope/publicCPUchord/callerlabels/sharedclickcallcounts/sourcecompiled-lifecycle/firstTESTdisposed-snapshotfailure andremaining-onlycleanupfix. Native https://github.com/barocss/barocss/issues/1211#issuecomment-6095924025. No productrepair/packagebuildclaim/publication; twoownbrowsers/twoserversclosed.
+
+Actual1203codeadopted4fd862b85ee7108d61c62ec78fedc0ab67af3d38 independentlyALL8currentbases/nativechildblobsverified; ownadopted-1203.json/Rootmerge-firstrecord; currentRootbuild-UI-queryUNRUNpendingin674/IssueOPEN/nativeproofsameownhash. NEXT1218 PLANNED/CONTRACTPREPARATION [[Viewer-Qualified-Face-Picked-Angle]], threeapproximateScreenSamples+existingmanualnative-anglehelper/twooriginalCPUqueries. No finalAPI-UI-math-lifetime-paths/code/proofyet; no newSDK/provider/waitgate. PlannerONLYnew1218title-number-linknotice sent. Prior1080anomalyseparate/unconfirmed.
+
 ## Current1211 BEFORECODE freeze
 
 Example-onlyfourpaths/two approximateScreenSamples→strictoriginalbarepins→publicCPUchord/callerlabels. [[Viewer-Qualified-Face-Picked-Chord]] freezesexacthelper-snapshot-schema/scope-first-second-third-reset/onepublicsample-perclickdispatch/lifecycle/actualcriteria BEFORE implementation. FirstCPUpointretainscamera/CSS while1203ephemeralscreenreportclears; no newSDK/API/certificate.
