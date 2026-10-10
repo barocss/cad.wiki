@@ -586,3 +586,8 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 ## Ready mixed Arc target #1172 selected
 
 [New1172](https://github.com/barocss/barocss/issues/1172) consumes the distinct actual1161 envelope from clean2ffb259f through existing selected-source previews. Exact original Arc radians/nativeparameter/seam/centre-radius/source/copy/error/cap and one new CPU/file acceptance are frozen; source language and public GPU contracts remain unchanged. It starts immediately after native1159, with no native producer/linear proof replay or unrelated dependency gate. Planner receives only the newnumber/title notice.
+
+
+## Three completed examples now code adopted
+
+Exact1144 at75086fbe,1149 at6c2a356b and final1159 aggregate at08fd7474 are independently confirmed with matching sole adopted example blobs. Each stage is merged; integration validation pending, requiring current source-matched emitted artifacts. Native first results/failures remain separate; no current Root/API/file/GL/editor/publish result is invented. [Curve](GPU-Source-Curve-Edit-Preview), [Surface](GPU-Native-Surface-Edit-Mesh), [linear workplane](GPU-Workplane-World-Curve-Preview) receipts and this new1172 mixed target are independent.

@@ -61,3 +61,8 @@ Next selected concrete prepared card [1149](https://github.com/barocss/barocss/i
 ## Actual CAD provider integration receipt received
 
 Sole Integration reports CAD1134 validation complete at exact local adoption6cb37048c08ee5c99266111d4fd710636b38e25f, native dbd7d389 ->436f8d29/four CAD blobs. [Receipt6093509596](https://github.com/barocss/barocss/issues/1134#issuecomment-6093509596): first Node22 CAD build and ONE whole-source/API/request/file/cold/owned/compiled declaration-presence flow exit0,10cases49refusals/getter0/runtime4+type4. Native D0 is mandatory; actual C0/tiny-domain D1 refusals remain preserved. This is the CAD provider's integrated acceptance. It does not adopt or validate GPU1144 itself; that consumer retains its own65536-source/four-object/count129 admission and native993ab241 receipt. No provider or completed GPU flow replay follows this notice.
+
+
+## Exact local example adoption — integration validation pending
+
+GPU independently confirmed native child `993ab241e8af1fbfc205da07d7d14607cf5e6d7d` at exact sole Integration merge `75086fbeff4598f6130d1c7d3e0b727a049dca08`. ONE adopted example blob `4b8313ee428cf877bdbbafc68fb1ada3242ddd85` equals the native final file. Actual merge parents were checked; no author tree/shared WIP changes or history rewrite. Stage **merged; integration validation pending**. Current source/emitted/runtime/file execution remains queued and needs fresh matching provider artifacts. Native/source/emitted receipts and first failures/repairs are preserved without replay; no current Root/GL/editor/publication pass is inferred.
