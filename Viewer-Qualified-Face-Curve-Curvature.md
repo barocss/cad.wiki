@@ -19,3 +19,16 @@ Compute a complete copied CPU report before adoption. Wrong/stale pin/domain/con
 Authentic straight A/c0 regular curvature0/radiusnull; original E/c1 and F/c2 quadratic at declared original t with independent curvature80/(100+64*t*t)^(3/2), using correct reversed F domain direction; derivative fields bitwise public actual D2. Source F interior edit invalidates full pin while unchanged boundaryCurve returns same local result. Current duplicate local IDs/fullModelbits/getter0/copies/refusals/source+compiled public paths/read-only GPU/state/pixels/resources/otherCPUoutputs. Physical t/action/currentfinite vs straight status/view/CSS/sourcefailure/edit/Clear/Dispose. Native derivative/regularity/arithmetic gates tested only on genuine admitted original source controls; no fake injected derivatives or old provider campaign replay. Source default and ALL actual transitivepublishConfig compiled0ownsrc, actual loss/restoration and unavailable CPUretain/projectionrefusal; normalonecontext GL0sevenresources0/actualconsole0. No FPS/GPUtime/globalaccuracy/editorSaveOpen/history/release claim. Prior1080 unconfirmed transition anomaly remains independent.
 
 Stage PLANNED / CONTRACT PREPARATION. Before-code executable names/current scope/parameter/numerical controls and actual provider admission will be frozen in this Issue/Wiki. Planner receives only this new creation title/number/link.
+
+
+## Author contract preparation — actual public CPU readiness, no Viewer implementation
+
+Already adopted CAD984 `4c777c38d0c21e01c326a6f57891e4da24f529ac` is an actual shareddevelop ancestor; source/runtime exports and immutable receipt6079673002 checked. In the retained Viewer author checkout, actual compiled public `compileCadModel`, `evaluateCurveCurvature`, `evaluateCurveD2` consumed unchanged full original A/E/F/edited-F Source0, five objects each. First CPU readiness command exit0; no retry/repair.
+
+At original t=.5:
+- A/c0 regular straight: curvature0, radiusnull.
+- E/c1 and F/c2: curvature `0.06403287523346615`1/mm, local radius `15.616977940690063`mm.
+- Independent original quadratic radius `(116**1.5)/80`; embedded actualD2 equals separate publicD2 output.
+- F Surface interior edit changes whole source pin but unchanged c2 coefficients preserve the exact local radius.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1141-viewer/next-1145-readiness.mjs` and `.json`. This is CPU provider readiness only, not new Viewer code/browser acceptance/global accuracy. Final helper/currentpins/parameter/refusal/copy/host/lifecycle/actual contract must still be frozen before code. Next retained immutable Viewer parent is1141b9a5f737; shared Integration WIP stays preserved. Radiusnull means regular local zero curvature, not a failed derivative or invented0mm/Infinity.
