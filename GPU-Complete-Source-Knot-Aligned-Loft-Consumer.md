@@ -1,5 +1,7 @@
 # GPU: consume actual complete-source aligned-Loft output
 
+Tracked candidate: [#1391](https://github.com/barocss/barocss/issues/1391). Planned; exact owner freeze before code.
+
 ## Missing consumer and actual providers
 
 Planned bounded source/file-to-frame consumer under #660/#537. CAD1373 is adopted dc133251f835bd4e432586cc580971b440331afd. Actual whole validator, tessellateSurface, sampleCurveWideAdaptive and GPU preparePrimitiveSceneFrame are available. All-state aligned-Loft GPU searches found no match; older853 three-section construction does not own this complete original/refinement result.
@@ -8,7 +10,7 @@ GPU owns a new bounded gpu-scene example and only required public consumer helpe
 
 ## Whole result, binding and preparation
 
-Validate the WHOLE1373 result before deriving display. Preserve original/aligned sources, siblings/metadata/IDs, every ordered child receipt and explicit construction-copy mappings alongside any derived frame. Generate the Surface packet from actual loft.surface through tessellateSurface; generate three actual construction-section samples through sampleCurveWideAdaptive. Four entries use existing preparePrimitiveSceneFrame with genuinely qualified native references.
+Validate the WHOLE1373 result before deriving display. Preserve original/aligned sources, siblings/metadata/IDs, every ordered child receipt and explicit construction-copy mappings alongside any derived frame. Generate the Surface packet from actual loft.surface through tessellateSurface; generate three actual construction-section samples through sampleCurveWideAdaptive. Four entries use existing preparePrimitiveSceneFrame with genuinely qualified native references. The owner must freeze the actual public sample-to-packet/qualification route; missing converter support is a real dependency, never an unchecked cast or forged packet.
 
 Freeze display IDs and the exact bindings.output/sections mapping to construction source/Model/Surface/Curve IDs. Original aligned author IDs are not silently renamed or merged; repeated original names remain source-qualified. Binary64 native geometry/source/mm and F32 buffers stay distinct. Apply authored XYZ/mm display scale exactly once and keep original parameter domains.
 
