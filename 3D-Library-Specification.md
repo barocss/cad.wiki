@@ -1,3 +1,9 @@
+## 2026-10-10 - #1193 before-code contract fixed
+
+[#1193](https://github.com/barocss/barocss/issues/1193#issuecomment-6095275380) has fixed actual merged parent61e14d8d/35maps/48ownedpaths. Private realBabylon9.29/Chrome155/WebGL2 preparation rendered all10unchanged originals with separate portable authority,129vertices/256pairedArrayindices/identityline/nullquaternion and actualfixedRHSorthographic camera. Tenprivatecapturedtriples destroyedonce/caller0/31GL0/97green3Dmarker. Product11/16sync5async/cold/emitted UNRUN. Implementation follows thisfreeze in isolated1193branch. See [detailed contract](Loader-XY-Angle-Arc-Babylon). #1162/#1178 adopted/currentverificationpending; #801held.
+
+---
+
 ## #1162 code adopted; #1193 private CPU preparation — 2026-10-10
 
 [Independent exact1162ack6095177175](https://github.com/barocss/barocss/issues/1162#issuecomment-6095177175): merge**73a979d8efd3ed8db9323cac1579eb5ececc608b**, parents2b6fbd8a760381ea75ed8c9860273607bcf9bc82/native9785a3767df693897929afa0c23a13985b41a701. All47newnativeblobs andwholepriorREADME+native suffix exact; manifest/source+published35maps unchanged. Actual1176artifact/oldstrictArc/nativeuniform/Threeuniformproviderblobs unchanged fromnativebe6;40originalfiles124357bytes/SHA preserved. Native6095082281/sole674handoff6095082470 remainseparate. **Merged; currentbuild/types/source+emittedThree/cold/file/recovery checksUNRUN, IssueOPEN, unpublished.** Existing1017/1162targetedguardfollowup: nativecompiledverifier exactfrozenbe6mapcount34 nowshared35; soleIntegration reconciles actualcurrentmapcontract beforecurrentcompiledreceipt. This is astaticreadfollowup, notexecutedcurrentfailure/pass ornewfeatureissue.
