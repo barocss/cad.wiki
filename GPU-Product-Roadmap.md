@@ -523,3 +523,7 @@ Current remaining owned gates reconciled from actualIssues:1000 lacks999publicco
 ## Smoothstep1146 integrated CPU gate complete
 
 [Integration receipt6093747729](https://github.com/barocss/barocss/issues/1146#issuecomment-6093747729) closes1146 at24577d90 after its first current Root build and ONE CPU/compiler/file flow:22accepted36refusals/getter0/54exports/actualGL:false. This supersedes its earlier integration-validation-pending stage for that CPU gate. No GL/editor/publication or1152/CAD1147 adoption is inferred.
+
+## Current Root material ramp scope verified — 2026-10-10
+
+Exact adoption **24577d901532a715afd6b82b9e6f9919d4d9b2aa**, native4de3294c→774f5c18/three exact GPU blobs. Current Node22 build and ONE frozen source/emitted/canonical IR/independent cubic/saved-cold flow passed first0:22accepted/36refusals/getter0/54exports/actualGL:false. [Verified receipt](https://github.com/barocss/barocss/issues/1146#issuecomment-6093747729), [checked674 scope](https://github.com/barocss/barocss/issues/674#issuecomment-6093747769).1146is CLOSED for this bounded CPU/compiler/file scope. Current704.4KB and native703.3KB artifacts are separate. Actual node/depth charging and literal/intermediate bounds retain oldIR; no renderer/GL/global-floating/release certificate.1152actual parent code is available;1144is independent.
