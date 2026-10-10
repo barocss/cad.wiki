@@ -40,3 +40,10 @@ node examples/gpu-scene/engine-translation-clip-flow.mjs --output <fresh-owned-d
 ## Existing-capability execution record
 
 Actual initial control invocation failed before source import because an external evidence directory could not resolve esbuild (ERR_MODULE_NOT_FOUND). The evidence-only control uses createRequire anchored at the actual own repo package.json; repaired control exit0, manual parent1->3/childworld3->5/originalretained/publicsamplerabsent. This is a prerequisite tool-location repair, not a product failure or completed producer replay. The native gate has not yet run.
+
+
+## Native CPU completion — #1221
+
+[Receipt6096066376](https://github.com/barocss/barocss/issues/1221#issuecomment-6096066376): clean687273f308960f1c98f74ef5009fa6d003886309 ->b1085b34ed0de9a0c901e29c33917d242e1a469b, ONEcommit/FOURclaimedpaths. FIRSTGPUbuild0/764.3KiB; static reference-order refinement before interpolation then affected rebuild0/764.4KiB; FIRSTsyntax0 and FIRSTONEsource/emitted/API/query/file/cold flow0:32accepted90refusals/getters0/2proxyreflections/72exports/actualGL:false. No executed native failure. Prerequisite external esbuild resolution firstfailure/repaired actual control retained separately. Independent held/exact/nonuniformposes/signedzero/worldbounds/sharedresources/actualqueryUV/cold fullsource copies, exact512key cap, real SCENE/FRAME providers and retained originals/files are proved for selected CPU frames. No clock, rotation/blend/global interval, rendering or native coefficients claim.
+
+Qualified immutable delta delivered once to sole Integration; tool acceptance is not recipient read/adoption. Native complete, merged/current-root/consumer/publication separate. GPU immediately assesses E4 original-camera/AABB frustum authoring need, retaining1119/1183/1184 graphics evidence and current denial.
