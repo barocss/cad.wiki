@@ -1,3 +1,7 @@
+## Current1195 actual code adoption / next1203 CPU readiness
+
+1195 exactchild81318135 adopted at `eb9f8ecbc1a684f9eccd7c5fc1c8e4ed81ee5d07`; read-only verified SIX matchingcurrentbases/nativechildblobs/no parentreplay/WIPoverlap. Ownadopted-1195.json andRoot merge-first-20261010/1195/merge.json preserved. Codeavailable; currentRootbuild-UIchecks UNRUN/pendingin674, IssueOPEN/no fullvalidation-publication. Native6095405625 remains ownhead/providerbound. NEXT1203 activecontractpreparation uses publicoriginalpacket.parameters/indices/evaluation; first6compiledCPUassociation cases passed ONLY, no Viewer screen/nativehit/browser claim. [[Viewer-Qualified-Face-Screen-Native-Sample]] retains distinction/native-domain/numericfreeze gates. No taskreply/Plannercompletion notice. Prior1080anomalyseparate/unconfirmed.
+
 ## Current1195 native result / next1203 preparation
 
 1195 native813181352508fe4d67906ce1a13fb0c9e761463f fromimmutable1189, sixpaths88/15, ownboundedactual passed. [[Viewer-Qualified-Face-Asset-Fit]] records strictsourcepin/wholevalidation/singleF32target/8native-retention/sourcecompiled-lifecycle/firstCLIstartup errors preserved. Native https://github.com/barocss/barocss/issues/1195#issuecomment-6095405625. OPEN separateadoptionpending; no productrepair/publication or integratedvalidationclaim. Twoownbrowsers/twoserversclosed.

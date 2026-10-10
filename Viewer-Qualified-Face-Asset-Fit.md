@@ -1,3 +1,7 @@
+## Current1195 actual code adoption / next1203 CPU readiness
+
+1195 exactchild81318135 adopted at `eb9f8ecbc1a684f9eccd7c5fc1c8e4ed81ee5d07`; read-only verified SIX matchingcurrentbases/nativechildblobs/no parentreplay/WIPoverlap. Ownadopted-1195.json andRoot merge-first-20261010/1195/merge.json preserved. Codeavailable; currentRootbuild-UIchecks UNRUN/pendingin674, IssueOPEN/no fullvalidation-publication. Native6095405625 remains ownhead/providerbound. NEXT1203 activecontractpreparation uses publicoriginalpacket.parameters/indices/evaluation; first6compiledCPUassociation cases passed ONLY, no Viewer screen/nativehit/browser claim. [[Viewer-Qualified-Face-Screen-Native-Sample]] retains distinction/native-domain/numericfreeze gates. No taskreply/Plannercompletion notice. Prior1080anomalyseparate/unconfirmed.
+
 ## #1195 NATIVE COMPLETE — source-pinned single Face display framing
 
 Clean native813181352508fe4d67906ce1a13fb0c9e761463f from immutable1189 29591a76393a19d7155715090e73f98a62d52eb4, branchcodex/issue-1195-qualified-face-asset-fit, owncheckout /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. Exact SIXownedpaths88insertions/15deletions: existingfithelper/index/packageREADME/Faceapp-HTML-README. BEFORECODE6095276473/Wiki4deb9dc plus BEFOREHTML ownershipamendment6095284020/Wikie522800 preceded edits. Git/GitHub easylogic/cyberuls@gmail.com verified. No provider/root/config/manifest/fixture changes/nativepush/PR/publication. OPEN separate exactserialadoption pending; integratedchecks separate.

@@ -1,3 +1,13 @@
+## First public compiled CPU readiness — not Viewer screen/native-hit proof
+
+Own unchanged1195native81318135/providerhashes. PublicprepareQualifiedFaceScene validates six original sources/allfiveModelobjects/Face association; publictessellateSurface packet.parameters are originalbinary64U/V pervertex; publicprepareMesh Uint16indices match originalpacketindices. Twoactual grids2/17 and originalA/E/F, centroidweights1/3 over selectedoriginaltriangle parameter samples, publicevaluateSurface originalatinterpolatedparameters. Source-qualified wholeSceneModel+units retained. No renderer/GL/browser/Viewer screenquery/selectedcamera ray was executed.
+
+First6CPUcases passed with original native evaluation distinct fromF32displaytriangle centroid. DifferenceScene Agrid2 2.6358165691655897e-8, Agrid17 2.3888701418927114e-8 (Float32 rounding, notexactplaneidentity); curvedE/Fgrid2 .017777765856852423/.017777777777781445; grid17 4.325972891103046e-6/4.337893819386806e-6. These are local executed examples, not tolerance/globalaccuracy/native-rayhit certificate. FinalAPI/barycentricnumericpolicy/strictdomain-lifecycle/actualVieweracceptance remainsNOTfrozen/implemented. Publicpacket.parameters is NOT a normalized0..1UV assumption.
+
+Artifacts /Users/user/.barocss-ai/v3/evidence-1195-viewer/next-1203-readiness.mjs/.json/.bundle.mjs/.audit.json. ActualalltransitivepublishConfigcompilednoownsrc; notordinarysource/browserproof. Originalnineproductfixturesunchanged. ExactRenderer/math/queryintegration stilltofreezeBEFORE1203code. No native1195campaignreplay.
+
+
+## Original preparation
 # [#1203](https://github.com/barocss/barocss/issues/1203)
 
 # Viewer roadmap — approximate native parameters from a qualified Face screen sample
