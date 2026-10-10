@@ -36,6 +36,10 @@ Actualwhole1373nativebuild+WHOLEREPORTvalidation/bindings/copiedcoefficients,9x9
 Complete native results compared/retainedinmemory, semanticdigestONLY; notsaved/readasrawexchange payload. ActualsourceREQUEST/CSS files preserveoriginal+aligned+construction/fullModels/siblings/orderedreceipts; public1390rawresultcodec16MiB/4Mvalue remains separatepending. SOURCE_BUILDER_CPU_COMPLETE, full1391 OPENacross rawfile/GL. Immutable subclaimhandoffonce tosoleIntegration; tool delivery separatefromread/adoption. No externalconsumerfake/current1254/674/globalshape/G1G2/BodySolid/renderer/lifetime/parity/publication. OriginalIABdenial/userproofport preserved.
 
 
-## Source-builder code adopted — exact reconciliation
+## Corrected fixed-SHA adoption reconciliation
 
-Sole Integration1391 SOURCE_BUILDER_CPU adoption85cf445be8cafd795ae2815998c7b941df252c03. Read-only fixed-SHA comparison confirms exacttwo nativeexampleblobs andunchangedGPU/CADsource trees between nativeparent9d8cb20e andactualbase. No oldgate replay/inspectionfailure. Nativea8678b26/firstV8digest failure+qualifierrepair/repaired6admissions24refusals remainimmutable. Codeavailable; full1391 remainsOPEN across1390rawfile andGL/firstmount/lifetime/current1254/674/consumer/publication. GPUdidnotmerge/close. Next1396sourceauthoring proceedsindependently.
+Sole Integration adopted SOURCE_BUILDER_CPU at `85cf445be8cafd795ae2815998c7b941df252c03`, actual parent `880e2373ed5eda5fd7f1261f516df8de97a30f43`. Both example blobs exactly match native `a8678b2648fe22ed96669992b5aea5d5431e04e8`.
+
+First inspection failed: the blanket assertion that both entire GPU and CAD source trees were unchanged was false. The Wiki statement claiming that assertion passed was incorrect and is corrected. GPU source is unchanged; independent CAD degree-elevation changes affect `curve-c0-degree-elevation-internal.ts`, `source-curve-degree-elevation.ts` and CAD `index.ts`. This receipt does not certify all current CAD providers. No old native flow or current Root build/flow was rerun.
+
+The native first V8 digest failure, qualifier-only repair and repaired 6 admissions / 24 refusals remain immutable. The source-builder code is adopted. Whole #1391 remains OPEN for #1390 raw-result file support and actual graphics/first mount/lifetime/consumer/publication gates. GPU did not merge or close.
