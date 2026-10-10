@@ -1,6 +1,6 @@
 # Original Multi-Span V-Linear Plane Trim Candidates
 
-Status: before-code native scope. Issue creation follows the duplicate audit below.
+Status: [#1212](https://github.com/barocss/barocss/issues/1212) native complete at `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`. Qualified immutable handoff submitted once to sole Integration; shared adoption/current-root/consumer checks and publication are separate. Frozen before-code contract below is retained.
 
 ## Original multi-span trim continuation
 
@@ -42,3 +42,37 @@ Bundled Node24 /Users/user/.cache/codex-runtimes/codex-primary-runtime/dependenc
 Main actual warped four-span polynomial S=(10u,2u²+v(1+u²),8v), Plane z=2+x/16, storedgraph corresponding to v=.25+5u/64. Complete sources with siblings/signbits; nonuniform exactly reflected original domains; reversed Plane; multispan linear; single-span compatibility when admitted. Audit independent exact per-span derivative signs, reflection fractions, restrictions, shared cut senses/native C0 states and loops. Actual source pole edit rebuilds section/trim and preserves prior values/files. Cold original source + request/result/Model8/UV JSON reconstruction uses signedzero serializer, each file<=1048576UTF16/UTF8. Public compiled map import and declarations at actual clean HEAD. Genuine reflection-rounding/identity/budget/getter0/sparse/owned endpoint/link/proof/counter tamper/unsupported parent cases; never fabricate unreachable failure.
 
 Completion is bounded native trimmed Face candidates only. General Surface–Surface, arbitrary/holed trim classification, embedded Surface/Solid, material Boolean, ideal Plane side, manufacturing, STEP/parity remain open. Sole Integration adopts immutable native delta once; merged/current-root/UI/file/recovery/publication separate. CAD2 continues next ready native task without validation wait. English Issue/Wiki/inter-Work; Korean concise user updates.
+
+
+## CAD2 native completion and immutable handoff
+
+Native range `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4` → `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`; three immutable local commits, exactly FOUR owned paths/571 additions. Checkout `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`, branch `codex/cad2-multispan-trim-1212`; clean status and every Author/Committer `easylogic <cyberuls@gmail.com>` verified. Parent #1201 is separately merged at `0f404ec671d120384200d47eb340af770b35e022`, integration validation pending.
+
+### Actual commands and preserved first failure
+
+FIRST clean-head `8da2d687786aefdaa93e9a11342a6f817269e832`: affected build exit0, actual flow exit1 at original nonuniform U[-3,-1,2,5,9]/V[-2,6]. Actual unchanged UV evaluator produced constant V=6.000000000000001 outside originalVmax6; original Support D0 refused with its real domain cause. First logs,76partial outputfiles and340first-emitted JS/declarationfiles are preserved. [Concrete failure and repair](https://github.com/barocss/barocss/issues/1212#issuecomment-6095775036).
+
+No clamp, healing, native/compiler/parent changes or mathematical proof relaxation. Root diagnostics now report actual edge/parameter/UV. Accepted nonuniform U family uses explicit original V[-2,2]; ORIGINAL V[-2,6] is retained and independently witnessed as genuine `NATIVE` refusal. An actual two-span U[.1,1.1,4.1] rounded top-knot reflection separately refuses `REPRESENTABILITY`.
+
+FINAL same bounded flow at clean HEAD `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`: build exit0 and flow exit0. Exact commands:
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/multispan-vlinear-plane-trim-demo.mjs --source /Users/user/.barocss-ai/v3/evidence-multispan-vlinear-trim-cad2/demo-output.retry1
+```
+Bundled Node24.19.0 via `/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin`; `REPO_DEPS_ROOT=/Users/user/.barocss-ai/v3/integration`. Checkpoint/logs/initialfailure snapshots/runtime closure/native-handoff.json under `/Users/user/.barocss-ai/v3/evidence-multispan-vlinear-trim-cad2`. Retry has a distinct directory and does not overwrite first evidence.
+
+### Executed result
+
+6positive families: warped_four/reversed_plane/nonuniform_u/linear_four/single_compat/edited_source_rebuild;342observation slots,38new typed refusals,2genuine inherited degree4 interval/reversal refusals, getter0. Actual whole original Plane source edit +1/8Z regenerates a changed section and trim while retaining original siblings and prior data/files. Actual old single-span geometry/intervals/world/vertices/edges/loops/faces compatibility passes.
+
+Source169input files; emitted170JS+170declaration files with340SHA256entries. Actual public compiled import +8publicruntime/type names and cold files passed.219outputfiles, largest214682bytes within1048576file cap. Full source/request/result/Model8/UV/signbits/ownership/proof/counters reconstructed and compared by actual source and emitted APIs.
+
+Main four-span output: two original-Support candidate Faces, two opposite shared-cut uses, six logical vertices, seven native World edges, complete Support+7Curve Source0Model8 and dimensionless UV.63actual slots; WorldD1 evaluated54/refused9, UV evaluated60/refused3, Support evaluated54/refused9. Nonuniform Support actually evaluates56/refuses7; provider coordinate states are retained rather than inferred. Chains unavailable at real C0 joins remainnull.
+
+Exact per-span degree<=5 positive U-derivative numerator, actual natural knot reflection fractions, V1 restriction homogeneous cross-products/positiveweight bounds, original affine-map residuals and inherited global cut bound independently audited. Main whole edge model bound5.958196898821674e-15mm; all6maximum7.142434791755175e-15mm. Maximum observed point gap4.189529226675416e-15mm; chainrelative4.4151639420351365e-16. These are coefficient-model bounds and local native observations, not a global binary64/manufacturing certificate. Newroot max70843/200000operations,1081/8192bits; inherited section max188579/200000operations is retained separately, not counted as newroot.
+
+### Availability and limits
+
+Public API: build/validateMultiSpanVLinearSurfacePlaneTrimCandidates, MultiSpanVLinearSurfacePlaneTrimError/DiagnosticCode; Options/Edge/Report/Result types. Maximum4original UBezierintervals/Udegree1..2/Vdegree1, strict interior stored V poles, exact reflected natural basis and exact per-span positive U numerator, actual native comparison/representation budgets. No aliases, coordinate welding, degree4 reversal or hidden derived kernel runtime.
+
+Native COMPLETE only for stored-UV trim Face candidates and bounded position proof. Physical Support embedding/regularity, topology/manifold/Solid, ideal Plane side, generic/holed material classification, general Surface–Surface/Boolean, STEP/manufacturing/Plasticity parity and degree4 GPU/Loader support remain unproved. Sole Integration receives this qualified immutable delta once; merged/current-root/consumer/publication status remains separate. Integrated screen/file/recovery checks are deferred in existing tracking, not a dependency wait. Next useful native foundation is multi-span storedUV material classification followed by actual oriented caps/material Boolean; #535 remains incomplete.

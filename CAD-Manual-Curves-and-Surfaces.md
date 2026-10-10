@@ -1289,3 +1289,12 @@ node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DI
 ### Original multi-span Surface–Plane section
 
 [#1201](https://github.com/barocss/barocss/issues/1201) is native complete at `03d28fbf`. Use `buildMultiSpanVLinearSurfacePlaneSection(surfaceAsset, planeAsset, options)` for one through four original U Bezier intervals (Udegree1..2/Vdegree1). Keep full Source0 context and dimensionless UV sidecars; use `validateMultiSpanVLinearSurfacePlaneSection` after whole-result reconstruction. [Exact API, executed file flow and limits](CAD-Multispan-VLinear-Plane-Section) include strict crossings, exact derived-weight refusals and coefficient-model bounds. Local Integration availability and degree4 renderer/Loader support require their own receipts.
+
+
+### Original multi-span stored-UV trim candidates
+
+After `buildMultiSpanVLinearSurfacePlaneSection`, use `buildMultiSpanVLinearSurfacePlaneTrimCandidates(section, {evaluationId, resultIdPrefix, maximumBoundaries:4, maximumIntervals:4, maximumObservations:63})`. Preserve the complete section; prefix must be ASCII1..12. Native [#1212](https://github.com/barocss/barocss/issues/1212) receipt is `75dfdd49`; Integration availability remains separate.
+
+The result contains two original-Support Face candidates, two four-use oriented loops, six vertices and seven edges. Both loops share the unchanged cut with opposite senses. World Source0 holds the complete selected Support and seven Curves; original whole operand Models remain separate. UV sidecars are dimensionless. Whole coefficient-model gap bounds and real native C0 derivative refusals are explicit.
+
+Save the complete signed-zero-preserving request/result and original sources. Reopen/rebuild them, then use `validateMultiSpanVLinearSurfacePlaneTrimCandidates`. [Exact contract, actual source edit/rebuild flow and preserved first failure](CAD-Multispan-VLinear-Plane-Trim) explain the required per-span UV monotonicity, exact reflected knots and genuine native domain/representation refusals. Never clamp a rounded UV coordinate to make a refused Support query pass. This result does not certify physical embedding, Solid, ideal Plane-side material or general Boolean.

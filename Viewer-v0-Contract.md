@@ -1,3 +1,7 @@
+## Current1211 BEFORECODE freeze
+
+Example-onlyfourpaths/two approximateScreenSamples→strictoriginalbarepins→publicCPUchord/callerlabels. [[Viewer-Qualified-Face-Picked-Chord]] freezesexacthelper-snapshot-schema/scope-first-second-third-reset/onepublicsample-perclickdispatch/lifecycle/actualcriteria BEFORE implementation. FirstCPUpointretainscamera/CSS while1203ephemeralscreenreportclears; no newSDK/API/certificate.
+
 ## Current1203 native result / next1211 preparation
 
 1203 native6cd399371a080fed4451a584a70c1658b87af8eb fromimmutable1195, EIGHTpaths156/25, ownboundedactualpassed; OPEN separateadoptionpending. [[Viewer-Qualified-Face-Screen-Native-Sample]] records exactoriginalparameter/sameacceptedbarycentric/native-eval-vs-display/sourcecompiled/lifecycleproof and BOTHfirstTESTfixturefailures beforecorrectnonunitFaceadmission. Native https://github.com/barocss/barocss/issues/1203#issuecomment-6095681008. No productrepair/native-raycertificate/publication; twoownbrowsers/twoserversclosed.

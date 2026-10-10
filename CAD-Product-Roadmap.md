@@ -659,11 +659,11 @@ The existing ten-minute Execute monitor now checks the CAD Issue queue and actua
 #1190 is adopted at96e9c260 with all native paths/blobs checked. Shared execution remains pending. Before creating its next child, CAD checks existing637/638 circle-wall sections and1069 exact single-Bezier sections so the next task fills a real curved-intersection/UV-trim gap. A roadmap requirement stays open until its complete declared outcome is verified.
 
 
-## Next actual curved-intersection child — #1201
+## Original curved-intersection checkpoint — #1201
 
 [#1201](https://github.com/barocss/barocss/issues/1201), [original multi-span V-linear Surface–Plane section](CAD-Multispan-VLinear-Plane-Section), was created after source and duplicate checks. It extends the single-Bezier whole-model-gap provider to original piecewise Surfaces and global World/dual-UV curves. Existing637/638 circle-wall sections are preserved and are not counted as missing. A noncircular warped Surface is the independent construction control. Exact derived-weight representation and global work limits remain explicit admission constraints.
 
-This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. General Boolean remains open. #1201 is in contract preparation; no intersection result or consumer support is claimed yet.
+This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. #1201 native03d28fbf passed its affected build and five-family source/file/public-emitted flow, and is adopted at0f404ec671d120384200d47eb340af770b35e022; current integrated and consumer checks are separate. CAD2 next completed bounded trim candidates #1212 at75dfdd49, with actual build/flow after preserved domain refusal. [Trim manual](CAD-Multispan-VLinear-Plane-Trim) records admission and failure limits. Multi-span material classification, valid embedding/topology, Solid and general Boolean remain unfinished. Planned Loader #1213 consumes sections and does not imply trim or consumer support.
 
 
 ## Bounded current #1190 completed while merge queue had no ready handoff
@@ -671,3 +671,12 @@ This follows1190 material classification and advances BREP-03/04/09 toward origi
 At local develop **63aeed09c67ffdbc481756bd727d687007993c2a**, actual Node22.22.0 CAD library build FIRST exit0/3.797s and ONE existing source/exact-material/whole-parent/query/proof/file/cold/public-emitted flow FIRST exit0/6.163s passed. Eight batches/57 original points/67 refusals/getter0/one actual rounded D0 fixture retain whole qualified Solid/7 Source0 Models/original query bits/native provenance/full owned files. Native first proof is unchanged. [Current receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095358320), [#674 scoped record](https://github.com/barocss/barocss/issues/674#issuecomment-6095358600). #1190 is CLOSED for this bounded source/file/public-runtime scope; renderer/UI/general Boolean/ideal circle/manufacturing/STEP/parity remains unclaimed. CAD and Planner received the material result. Authors continue without waiting for it.
 
 Latest readiness: no new completed fixed handoff in the last scan. Viewer1195 passed its first native build and is checking its actual screen; Render1196 is preparing build/screen proof; Loader1193 prepared unchanged40files and is checking Babylon loading/retention/cold files/resources; Physics1197 traces its saved step14–16 event. CAD Editor1198/Canvas1199/Loader1200/GPU1184 are existing preparation candidates; GPU1183 still lacks required actual graphics proof. None is labelled complete from code existence. No duplicate issue/new approval gate or broad campaign.
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1201](https://github.com/barocss/barocss/issues/1201#issuecomment-6095747005): `0f404ec671d120384200d47eb340af770b35e022`, exact `96e9c260de6687cce587b3b6a57f04de53a26e8c` → `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4`, 1 commits/4 owned paths. Original multi-span V-linear section; World/SurfaceUV/PlaneUV; CAD2 handoff. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
+
+The human-authorized CAD2 replacement owns the next CAD scope; old CAD checkpoint evidence remains intact. Native1201 Node24 first proof is separate from unrun RootNode22/global consumer acceptance.

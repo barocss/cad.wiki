@@ -1,3 +1,7 @@
+## Current1211 BEFORECODE freeze
+
+Example-onlyfourpaths/two approximateScreenSamples→strictoriginalbarepins→publicCPUchord/callerlabels. [[Viewer-Qualified-Face-Picked-Chord]] freezesexacthelper-snapshot-schema/scope-first-second-third-reset/onepublicsample-perclickdispatch/lifecycle/actualcriteria BEFORE implementation. FirstCPUpointretainscamera/CSS while1203ephemeralscreenreportclears; no newSDK/API/certificate.
+
 ## Current1203 native result / next1211 preparation
 
 1203 native6cd399371a080fed4451a584a70c1658b87af8eb fromimmutable1195, EIGHTpaths156/25, ownboundedactualpassed; OPEN separateadoptionpending. [[Viewer-Qualified-Face-Screen-Native-Sample]] records exactoriginalparameter/sameacceptedbarycentric/native-eval-vs-display/sourcecompiled/lifecycleproof and BOTHfirstTESTfixturefailures beforecorrectnonunitFaceadmission. Native https://github.com/barocss/barocss/issues/1203#issuecomment-6095681008. No productrepair/native-raycertificate/publication; twoownbrowsers/twoserversclosed.
@@ -574,3 +578,10 @@ Exact `1a6c29f87298cf23b084206a318fb258bfff056f` → `29591a76393a19d7155715090e
 Exact `29591a76393a19d7155715090e73f98a62d52eb4` → `813181352508fe4d67906ce1a13fb0c9e761463f` adopted at **eb9f8ecbc1a684f9eccd7c5fc1c8e4ed81ee5d07**, one commit/six owned Viewer/example paths. Native parent is not a Root ancestor; all current base blobs match, so exact child-only cherry-pick -x preserves earlier scopes without parent replay. Final native blobs match without conflict/WIP overlap. Additive strict source/Model/Face/Surface pin selects one actual F32 display bound while keeping full current validation/all drawn assets/whole fit/camera/authority/pending URL. Native extrema/Solid bounds and pixel rollback are not promised; original1080 anomaly stays separate.
 
 [Adoption receipt](https://github.com/barocss/barocss/issues/1195#issuecomment-6095477878), [pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095478288), [native completion](https://github.com/barocss/barocss/issues/1195#issuecomment-6095405625). Local native5 passed-record hashes/7 compiled fingerprints match, source215/0dist and compiled0source/176dist, own2 browsers/2 servers closed. Original startup context-close/about:blank errors remain separate from actual later successful native gates. **Merged; integration validation pending.** No current Root build/UI/runtime claim. Exact Viewer/Planner notices followed immediately; delivery acceptance is not read acknowledgment. Protected WIP and staged-empty state remain. All authors continue without integrated-validation waits. Viewer next existing screen/native-sample contract is preparation; other current authors remain in implementation/proof, not completed handoffs. No duplicate issue or broad campaign/publication.
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1203](https://github.com/barocss/barocss/issues/1203#issuecomment-6095786637): `4fd862b85ee7108d61c62ec78fedc0ab67af3d38`, exact `813181352508fe4d67906ce1a13fb0c9e761463f` → `6cd399371a080fed4451a584a70c1658b87af8eb`, 1 commits/8 owned paths. Approximate screen UV plus fresh native sample; old pick/fit preserved. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
