@@ -1,3 +1,16 @@
+## Four further Viewer code adoptions independently qualified
+
+Fresh issue reads showed #1302, #1307, #1312 and #1318 already CLOSED by Integration. Independent bounded source review qualifies their exact scoped code adoption under1254/674; no reopen/reclose, author campaign replay or shared WIP mutation occurred.
+
+- [#1302 independent receipt](https://github.com/barocss/barocss/issues/1302#issuecomment-6100735804): native`c8c76865d7226eeb85e0f1505d6f9f11135d6954` →actual`23beb41cd6c7701b3f64cea9006779a5a875a08f`. FOUR native added/removed sets and exact14-line Surface curvature helper; explicit U/V/full-source Face scope and independent report lifecycle retained.
+- [#1307 independent receipt](https://github.com/barocss/barocss/issues/1307#issuecomment-6100737241): native`9405a310df6afdfc17e8e22c7f79c7b6ff0eddbe` →actual`ab88b58f022bac5918e54cd7a3cdf0fd65fd044e`. FOUR native added/removed sets and exact19-line Curve tangent helper; captured source pins survive row/view changes and invalidate on referenced source changes.
+- [#1312 independent receipt](https://github.com/barocss/barocss/issues/1312#issuecomment-6100738417): native`e49aa736fd1a502402f57cc3ac19542b41c9bcb5` →actual`b8d736f46e8b5fa7b06b094191b1e8cbc6057ee3`. FOUR native added/removed multisets and exact20-line normal helper; source-based pair validation remains separate from current view/pointer scope.
+- [#1318 independent receipt](https://github.com/barocss/barocss/issues/1318#issuecomment-6100739467): native`3cc3669f1cdae5917724304f15ec9fb1dab8eebc` →actual`1c3ac9a387a30d37d83d0ee2ef5c9ba665bd6d51`. Exact105-line pointer helper and README delta. App/HTML differ explicitly to preserve1343keyboard declarations/disposal/proof exports, tabindex/aria shortcuts and already-separated initial load. Other native delta content matches; all mismatch sets are recorded, not called all-four line equality.
+
+App/HTML/README are guarded compositions, not whole native-child blob copies. Original first failures/remaining-only author receipts remain immutable. CurrentRoot1217/D1/numeric/UI/file/recovery/graphics/release acceptance is separate and unrun by this review. Evidence: `evidence-1369-viewer/adopted-1302-semantic-qualification.json`, corresponding1307/1312/1318 files. Own native CPU d59e3773 and whole1369 status are unchanged.
+
+---
+
 ## #1369 native CPU preparation completed; full transaction remains OPEN
 
 [Qualified CPU receipt6100644042](https://github.com/barocss/barocss/issues/1369#issuecomment-6100644042) binds native **d59e3773f2a0de531928489868be2bb2a766c781**, direct own GPU CPU alignment70ad1c5d. Before-code freeze6100491149/Wiki19443940 preceded FIVE Viewer/CPU-example paths,624 insertions. Root plus THREE transient helpers implemented separate core, example and private verification files. Exact runtime export `prepareViewerNativeSceneAppearance(input,context)` and THREE public types are available in own source/emitted build.
