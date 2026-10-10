@@ -692,3 +692,8 @@ The owner named Box3D and required a clear engine goal. [Physics-3D-Engine-Targe
 ## ENGINE-00 actual admission stage; selected next discovery
 
 [Actual1179 result](https://github.com/barocss/barocss/issues/1179#issuecomment-6094677172):9616f178 -> deebb4e5/clean e6e9acb9/12new example-only paths; source39/0dist, compiled0src/2dist, all nine exact inputs agree. Four admitted short API flows and five real INVALID_CONFIG profile/feature refusals. Original affected CAD/Physics builds pass after recorded fresh-checkout dependency-link failure; genuine compiled type dependency lease is documented, runtime source target preserved. No10s/refinement/CPUcost/Viewerquality claim. First reusable combination gate thereforeNO-GO; selected [#1185](https://github.com/barocss/barocss/issues/1185) private eight-box persistent discovery PLANNED until exact parent-reference adoption and candidate/hash/math freeze. Existing820/821 original caps/receipts preserved; no public cap update or solver implementation.1179OPEN/adoptionpending, Planner only1185number/title.
+
+
+## Cloth/capsule exact host adoption; next core preparation
+
+981scopedCLOSED afterba443963/20626afe/3293native modes+blobs;1065scopedCLOSED afterdeff1d1b/c9083c71/955native modes+blobs. Native own allgates retained; current integrated validationpending674/currentFlowExecutedfalse. No new build/runtime proof from Git audit.1179nativeadoptionpending,1185planned; [independent contact reference preparation](Physics-Rigid-Contact-Reference) states geometry/copy/import/precision boundaries with unmeasured algebraic controls, not a candidate implementation or new modelGO.
