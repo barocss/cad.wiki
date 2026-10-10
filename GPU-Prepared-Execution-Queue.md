@@ -327,3 +327,8 @@ The explicit repeating companion reuses actual source compiler, profile binder, 
 Qualified immutable handoff delivered once to sole Integration and planned Render #1236; tool acceptance is not read/adoption. Actual serial adoption remains pending its receipt. CurrentRoot #674/#1254, consumer document/profile choice, actual shader/interpolation/wrapping precision/pixels/resources/lifetime #1183/#1184/access and publication remain separate. No browser retry/server, new kernel/evaluator or Three.js parity claim. This bounded source leaf closes after exact adoption; graphics gates stay open where actually required.
 
 The owner now explicitly asks concurrent independent implementation. Root completed this leaf and starts disjoint geometry and scene authoring capability assessments immediately. Shared public exports/manual/Wiki/final gates remain root-owned; helpers receive separate new module/flow paths after before-code Issue/Wiki freezes.
+
+
+## READY parallel geometry authoring — #1272
+
+[Original indexed triangle normal generation](GPU-Triangle-Normal-Generation) freezes one new module and one new flow, separate source profile, original Number area-weighted indexed sums and ONE actual existing geometry provider. Existing admission refuses missing normals; fixed cloth and CAD providers have different authority. Independent geometry worker owns only these two new files in an isolated checkout, root retains public exports/manual/final gates. CPU work is READY; browser/renderer/consumer/publication stages remain separate. New Issue1272 number/title sent Planner once.
