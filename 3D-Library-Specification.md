@@ -2093,3 +2093,8 @@ Completed author checkout is now managed-archived: exact root /Users/user/.codex
 Evidence: /Users/user/.barocss-ai/v3/evidence-body-mesh-three-loader-plan/native-audit.json, native-handoff.json, adoption-audit.json, compiled-output-archive-audit.json, large-receipts-archive.json. No productpushPRnpmrelease.
 
 https://github.com/barocss/barocss/issues/1381#issuecomment-6101026188
+
+
+## Loader #1374 native complete source Surface knot reader
+
+Exact native a00224258c15e00d0dee04ba82312db207648a92→86dc1a3e6e372c877580fa33b72e17cb0abc8726; optional source-surface-knot-insertion/parse+read/full independent native8+actualreport/profile/sourceText. Source and actualpublishedJS each12admissions18refusals/getter0/66mutablepairs0; strict183DTS/43maps and5affectedFIRSTgates0. Dedicated4MiB/1M codec preserves strict signs/Unicode/descriptors; original4native+4tensorDATA byteexact; no renderer/newglobal/storedexact proof. Native handoff6101215789/SAME6746100985032. Actualscopedadoptpending, current1254/674composedUNRUN. Full contract and original failure/private history remain in [[Loader-Source-Surface-Knot-Insertion-Ingestion-Plan]]. #1390 private16MiB/4Mcodec+consumer preparation selected separately; actualFIRST pending. #1382 actualBabylonHEADfirstpackage-resolution failure retained, one importerrepair and actualMAIN sixFacespositive, fullGPU flow stillpending. #801HELD; no productpushPRnpmrelease.
