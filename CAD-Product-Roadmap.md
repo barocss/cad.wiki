@@ -371,3 +371,11 @@ The analytical box gives sorted[2.5e-7,5e-7,6.5e-7]kg*m2 and axesZ/Y/-X with zer
 Old prism principal and all geometry/mass providers remain unchanged. One actual owned1112validation retains the full selected measure and exact/conversion/PD proof. Pivots, raw annihilation, similarity traces, unit/orthogonality/right-handed checks, sorted moments/sign policy and cluster state reconstruct from saved requests/results and actual compiled exports. Genuine zero-rotation budget failure on an off-diagonal tensor is atomic. Native completion/merge/integrated display-file-recovery remain separate.
 
 CAD created and selected [#1125](https://github.com/barocss/barocss/issues/1125), explicit rigid-frame centroid/inertia for this owned mass family. First scope is proper signed-axis rotations and bounded translation with explicit target frame and SI parallel-axis conversion. Existing assembly point placement is not inertia transformation or whole-Solid assembly binding; those dependencies remain explicit. Contract preparation only; no1125 code or native pass is claimed.
+
+## Local principal code availability — #1118
+
+Native `bff08ca1c3cbf95243997f834db41c082ca872b8` is adopted at local develop `1a348c7771c01919ad53768ac1aea9300b619a2e`. The first-parent delta contains four owned paths, and all adopted file blobs match the native child. Status: **merged; integration validation pending**.
+
+The native first build passed; the first flow's overlong fixture prefix and label-only repair remain preserved. The same build/flow retry passed10cases/46refusals/getters0. Stored-tensor Jacobi observations, full parent exact/conversion/PD proof, empty null state and cluster/nonunique-axis semantics remain separate. Two observed rotations and residual checks are not rigorous global eigenanalysis, physical pose, manufacturing or renderer certification.
+
+This update checks Git/source adoption only. No new integrated build, screen, Save/Open or recovery run is claimed. Dependent native code may use the actual merged provider. [#1125](https://github.com/barocss/barocss/issues/1125) remains selected for explicit rigid-frame mass transformation; no implementation or native pass is claimed.

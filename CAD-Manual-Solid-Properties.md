@@ -88,3 +88,11 @@ const report = cad.validateAxisBoxSolidPrincipalInertia(result);
 ```
 
 The complete owned mass is authoritative; the numerical operation analyzes its selected stored symmetric SI tensor. Results retain mass/options/measure/principal/report. Raw exact moments and conversion errors are not replaced by eigenvalue estimates. First two axis signs follow dominant XYZ components; the third completes the right-handed basis. Exact zero components are+0. Clusters identify observed nonunique local representatives, not persistent geometry axes. Missing Body and invalid options refuse; empty total has no axes. Rotation budget0 is legal for a diagonal tensor and fails for unresolved off-diagonal work.
+
+## Local principal code availability — #1118
+
+Native `bff08ca1c3cbf95243997f834db41c082ca872b8` is adopted at local develop `1a348c7771c01919ad53768ac1aea9300b619a2e`. The first-parent delta contains four owned paths, and all adopted file blobs match the native child. Status: **merged; integration validation pending**.
+
+The native first build passed; the first flow's overlong fixture prefix and label-only repair remain preserved. The same build/flow retry passed10cases/46refusals/getters0. Stored-tensor Jacobi observations, full parent exact/conversion/PD proof, empty null state and cluster/nonunique-axis semantics remain separate. Two observed rotations and residual checks are not rigorous global eigenanalysis, physical pose, manufacturing or renderer certification.
+
+This update checks Git/source adoption only. No new integrated build, screen, Save/Open or recovery run is claimed. Dependent native code may use the actual merged provider. [#1125](https://github.com/barocss/barocss/issues/1125) remains selected for explicit rigid-frame mass transformation; no implementation or native pass is claimed.
