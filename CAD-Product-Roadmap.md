@@ -650,3 +650,10 @@ Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plat
 ## Immediate local adoption — #1190, 2026-10-10
 
 Exact `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` → `9030c619884c14788dcd5f3e2495adf7992f3f6a` adopted once at **96e9c260de6687cce587b3b6a57f04de53a26e8c**, one commit / 4 owned paths. Exact XYZ material classification for qualified stored curved plate-hole Solid. All current scoped bases and final native blobs match without conflict or dirty overlap. Complete qualified Solid/7 original Source0 Models/query -0/native topology provenance remain. Exact nonzero conic rounded D0 is not boundary; no ideal-circle/general Boolean/manufacturing acceptance. Native first build/flow8 batches/57 points/67 refusals/getter0 remain native evidence. [Adoption receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095244978), [pending integrated checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095265187). Immediate assigned-author/Planner notices were accepted by delivery tools; read acknowledgment is separate. **Merged; integration validation pending.** Current Root build/runtime/UI/file checks were not run. Native proof and first failures remain at their exact heads. Protected render/kiosk WIP and staged-empty state remain. No product push/PR/npm/deploy/release.
+
+
+## Continuous Plasticity roadmap checks — owner request on 2026-10-10
+
+The existing ten-minute Execute monitor now checks the CAD Issue queue and actual source/build/file/consumer receipts against this roadmap and CAD-Plasticity-Engine-Target. Its cadence, target, name, status and prior prompt are preserved. No duplicate monitor was created. It remains quiet for unchanged progress and reports meaningful completions, failures, direction changes or required actions.
+
+#1190 is adopted at96e9c260 with all native paths/blobs checked. Shared execution remains pending. Before creating its next child, CAD checks existing637/638 circle-wall sections and1069 exact single-Bezier sections so the next task fills a real curved-intersection/UV-trim gap. A roadmap requirement stays open until its complete declared outcome is verified.

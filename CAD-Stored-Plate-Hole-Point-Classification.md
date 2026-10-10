@@ -54,3 +54,8 @@ The actual result preserves all four constructed parent Solids and all seven Sou
 One rounded native D0 fixture has a NONZERO exact conic predicate and is correctly not boundary. Native evaluation is only a separate fixture witness. Full source/certificate/query/fraction/provenance/count/quality/codec negatives and previous-result/file preservation passed. Parent candidate solid:false and uncertified pi formulas remain unchanged. This does not certify general Boolean, ideal-circle accuracy, manufacturing, STEP or renderer picking.
 
 Native complete; exact sole Integration adoption and current shared checks remain separate. Next source-backed task is being checked for actual multi-span curved Surface/Plane intersection and original UV correspondence. No new intersection operation or pass is claimed here.
+
+
+## Exact local adoption
+
+Adopted once at96e9c260de6687cce587b3b6a57f04de53a26e8c. CAD checked the four first-parent changed paths and every native final blob against9030c619. Status: **merged; integration validation pending**. Native build/query/file proof remains separate from unrun shared or consumer checks. [Adoption receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095242611).
