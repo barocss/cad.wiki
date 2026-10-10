@@ -1,3 +1,11 @@
+## Planned next native-family reader — #1362
+
+Root created [1362 complete-source Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) after ALL-state exact-title knot0/refinementonlyclosed792 and native1353consumer audit. Actual1353 code is available at **e95eaeda→d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, nativeed508→6be84ff2 sourceleaf67e06f86 byte-identical. This renderer-free card preserves exact8fieldwholeSource0/Model3/selectedthreeASTpatches/request/provenance/report-onlyvalidator/147stored observations/-0/C0refusals/ideal-versus-rounded difference. Eight authentic result+oracle pins259171B; proposed13paths/fixedold2MiB1McodecREADONLY reuse requires actualprivate measurement. Actual128 capacity stations are ORIGINAL+REFINED union, not refined-only. No new renderer/globalshape/Loftcapacity/G1G2/Solidcertificate.
+
+[Detailed input/scope/ownership/dependencies/start/done](Loader-Source-Curve-Knot-Insertion-Ingestion-Plan). StatePLANNED/privatecodec-native/source-emitted/publicAPIallUNRUN; existing1325active/privateThreeexternalwritersparallel. Root directly manages this roadmap and Issues; Planner receives the new number/title only. No duplicatecard/#801HELD/current1254/674pending/no publication.
+
+---
+
 ## Current #1325 private target preparation
 
 Private A/B passed. Root now fixed before-code https://github.com/barocss/barocss/issues/1325#issuecomment-6099648420 / [detailed contract](Loader-Qualified-Body-Boundary-Mesh-Plan): actual41925/sessionloader1325-private-three, fixed all-three bounds camera, original6file HTTP/whole6Face buffers/actual isolated pixels/fullrestore/caller-disposal. Three independent STATICONLY writers may implement external fixture-checkpoint/host-config/observer-verifier in parallel. Root FIRST actualheaded target remainsUNRUN; public neutral SDK/product/emitted/type/build UNRUN.
@@ -282,6 +290,7 @@ Evidence `/Users/user/.barocss-ai/v3/evidence-1314-loader/adoption-audit/summary
 | [1340 degree-five Surface Three host](https://github.com/barocss/barocss/issues/1340) | CLOSED implementation; native533f95bc adoptedf00e2d19,parentc41a5d08. | Exact16paths/15blobs/CURRENTREADME+45/current38maps/186unchangedsource+additivebarrel verified; native187source/emitted/177DTS/fivegates/headed6phases14refusals/fullbits-RGBA/file/lifetimes retained. Composed1254/674 pending. [Root closure](https://github.com/barocss/barocss/issues/1340#issuecomment-6099621999). |
 | [1342 exact two-cut Band Face Three inspection](https://github.com/barocss/barocss/issues/1342) | PLANNED private readiness; actualCAD1327 adopted7e96b959 nowavailable. | Eightactualpins1101560B/11fieldproof/Model5; measureexistingnativeCapacityV1+CurveDisplayV1/Support+4actualWorldCurve/camera. NofilledBand/Bodymesh. |
 | [1345 restricted interval Boolean ingestion](https://github.com/barocss/barocss/issues/1345) | PLANNED private readiness; actual1328adopted508 available. | Three whole seven-field wrappers+three oracles/0..2Bodies; separate12MiB4M codec measurementUNRUN; old2MiB Body/region families unchanged; rendererfree/restricted common-map operations/no general Boolean. |
+| [1362 Source0 Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) | PLANNED; actual1353d9a4 code available; private measurement UNRUN. | Four whole8field receipts+four ideal/actual oracles/259171B; proposed13paths/fixed2MiB1Mcodec unchanged; original+refined128station union; rendererfree/rounded exactness distinction. [Detailed contract](Loader-Source-Curve-Knot-Insertion-Ingestion-Plan). |
 
 The table above and latest completion blocks define current status. Older preparation, before-code and native-handoff sections below preserve their recorded state at that time; historical UNRUN and pending statements are not current task assignments.
 
