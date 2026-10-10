@@ -1,3 +1,12 @@
+## Current completed Loader implementations and active preparation
+
+- #1299 is CLOSED after exact local adoption `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`, actual parent `ee87676c7b08e675dcbe426e9fc9ca9b72ff0939`. Root checked29new native blobs/all35maps/current fullREADME+exact24-line suffix, exactly30owned paths.
+- #1300 is CLOSED after exact local adoption `1291c6e22bb1a1f54022f636110bcbc56cbc9e99`, actual parent `06262807c54c23cdecb7b8c78ef923476a85eada`. Root checked7new native blobs/all35maps/current fullREADME+exact26-line suffix retaining1299 and every prior block, exactly8owned paths.
+- Both are actual one-parent scoped adoptions; native SHAs are not ancestors. Native gates, first failures and corrections remain preserved. Current composed build/browser/file Save/Open/recovery is UNRUN1254/674; no merge-only acceptance claim.
+- #1313 Babylon and #1314 Pixi3D original exact Face consumers are selected for independent private preparation at immutable integrated012455ec. Each clean managed branch has10814 tracked baseline hashes/all35maps, Node22 frozen offline install0/empty stderr and own CAD/interop dist absent. Initial before-preparation Issues, exact22inputpins/684264bytes,30owned paths, target-specific start and completion criteria were published at Wiki76efbf8.
+- Root+three transient helpers use allfour active slots: native/publicCPU, Babylon actual headed target, and Pixi actual headed target run in separate external evidence. **No product implementation for1313/1314 yet.** Actual engine profiles and measured final Issue+Wiki code freeze must precede product edits. No borrowed engine/camera/GL/lifetime evidence or fake Pixi Node target.
+- Root owns roadmap/Issue/Wiki; Planner receives newcards and majorresults only. #801 held; no productremote push/PR/npm/deployment/release or broader validation campaign.
+
 ## Selected parallel preparation — #1313 and #1314
 
 | Issue | Product result | Actual input | Independent start | Status |
@@ -25,7 +34,7 @@ Next independent cards #1313 Babylon and #1314 Pixi3D original exact lower-strip
 
 ---
 
-## Current Loader state — two parallel native implementations complete
+## Historical native handoff state — before exact local adoption
 
 Root and three transient helpers used all four active slots. #1299 Three exact lower-strip Face and #1300 Babylon complete-source asynchronous replacement were implemented on separate immutable-parent branches with disjoint file ownership. Root executed the first actual product CPU/build/type/lint/headed-browser gates and committed both clean native results.
 
