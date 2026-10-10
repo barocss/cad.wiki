@@ -539,3 +539,6 @@ At inspected shared ec20329c, CAD e9d03e79 is not adopted. The new consumer rema
 ## Prepared independent grammar candidate — bounded integer power
 
 [Integer-power material authoring](GPU-Material-Integer-Power) records an unmet scalar intensity/fade task: pow(base,literal2..8), expanded to existing left-associated multiplication IR. It preserves the current source/diagnostics/profile, conservative arithmetic bounds, depth16/work256 and actual duplicated-subtree charges. This is prepared scope, not implemented/GL/full-language support. Current #1149 and #1159 retain their real missing shared CAD code dependencies; those waits do not imply an independent compiler task is blocked. The GPU author chooses whether to select this candidate after its clean parent/API/one-flow freeze. No repeated smoothstep/radians/native work, extra standing approval gate or browser-policy bypass.
+
+
+[Issue #1164](https://github.com/barocss/barocss/issues/1164) now tracks the prepared integer-power candidate. Wiki preparation preceded creation; owner easylogic/Execute GPU, compiler+README+one new CPU flow only. Native/merged radians1152 remains separate (actual merge1d66ae0a); no pow support, GL result or owner selection is yet inferred.

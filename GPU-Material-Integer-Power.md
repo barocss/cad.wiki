@@ -39,3 +39,8 @@ node examples/gpu-scene/material-integer-power-demo.mjs --source OUTPUT_DIRECTOR
 The new flow must actually compare original pow sources and explicit products for2..8, an admitted expression base, independent0/interior/1 witnesses, and existing original source/copies/cold IR/lowering. Exercise real wrong-type/literal/range/work/depth refusals and unchanged bare-name compatibility. Fix exact commands, public maps and expected diagnostics at the author freeze; no invented successful run or numeric count is recorded here.
 
 Native completion records exact immutable SHA/parent, actual limits and first outcomes. Use `actualGL:false` for CPU preparation; do not bypass current genuine browser-policy denial or substitute another target's GL result. Sole Integration adopts once and immediately announces code availability; later consumer/editor checks and broader numerical/release validation remain separate. No product push/PR/npm/deploy, broad suites/readers/packed parity, Review or extra Work/schedule.
+
+
+## Tracked candidate
+
+[Issue #1164](https://github.com/barocss/barocss/issues/1164) was created after Wiki preparation d0446ba/published2dfb136 and the duplicate checks above, assigned to easylogic. The GPU author owns the exact before-code parent/diagnostic/public API/one-flow freeze and selects its own ready order. Radians #1152 is now code available at local1d66ae0a; current validation remains separately pending. Native92c0907b and its first failure are retained. No pow implementation or executed acceptance is inferred from Issue creation.
