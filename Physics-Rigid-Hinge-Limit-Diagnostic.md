@@ -48,4 +48,4 @@ Measured3245bf5a → native **4e4f307097eb54b9173552edad68a704457a7f76**,2commit
 
 ## Next candidate
 
-[#1309 coupled hinge reference](Physics-Rigid-Coupled-Hinge-Reference) defines one clamp/held-orientation/COM-preserving anchor correction and an explicit velocity/reaction rule. It tests original196/197archives and independentpose/momentum controls first. The law is untested; no extraoriginalpasses/tolerancetuning or worldrepairclaim. A laterworld/motorconsumerrequiresitsownIssueandGO.
+[#1309 coupled hinge reference](Physics-Rigid-Coupled-Hinge-Reference) defines one clamp/held-orientation/COM-preserving anchor correction while preserving v/omega bit-for-bit in the detached first candidate. No reactions are invented. A velocity/motor law remains a separate later design. It tests original196/197archives and independentpose/momentum controls first. The law is untested; no extraoriginalpasses/tolerancetuning or worldrepairclaim. A laterworld/motorconsumerrequiresitsownIssueandGO.
