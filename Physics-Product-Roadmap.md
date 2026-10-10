@@ -833,3 +833,7 @@ Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, cap
 Root checked all52/42/53finalowned modes/blobs and second-parent/ancestor relationships at actual Integration6825189972fc21c015fe5c1cf2ccf708e2ffbb21. Closure receipts: [#1234](https://github.com/barocss/barocss/issues/1234#issuecomment-6097320449), [#1252](https://github.com/barocss/barocss/issues/1252#issuecomment-6097321043), [#1263](https://github.com/barocss/barocss/issues/1263#issuecomment-6097321667). No new world run follows from adoption.
 
 All four runtime slots are used: root manages source freezes/evidence/roadmap; one helper implements#1294diagnostic; a second independently implementsitsPythonreference; a third prepares the nextCCDcontract then implements#1264world. Owned file responsibilities are disjoint. Code, controls and originaldependencies are frozen before any actualtrial. [#1264start](https://github.com/barocss/barocss/issues/1264#issuecomment-6097325179). No productpush/PR/release.
+
+## #1298 planned capsule world transaction consumer
+
+[#1298 contract](Physics-Rigid-Capsule-Face-World-Reference) is the next CCD step after1280selectedfaceGO. It preserves original.1/.2m capsule,100m/s, finite.002mwall, onefullstep/twohalfsteps and acceptedcopy/error/time/CCD/contactfields. Exact1280adoption and source-difference/API/errorfreeze precede implementation. It is independent of contact1264 and hinge1294. General/angular/frictionCCD,10s/Viewer/cost/publicAPI remainseparate gates. No newworldresult is claimed.
