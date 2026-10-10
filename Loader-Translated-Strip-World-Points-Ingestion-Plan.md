@@ -1,3 +1,38 @@
+## Native owner completion — #1333
+
+Actual immutable integrated **4ccbb8101024a485158b13a3430db37b07d75aab →4b8caa5c54eb8588337cc02e8c76f353e3379b1b**, single clean branchcodex/issue-1333-world-points-native in/Users/user/.codex/worktrees/world-points-native-1333/barocss. EXACT9ownedpaths/500additions;11101unownedtracked hashes unchanged/450actualCADinteropgenerated pinned. RootFULLparentREADME+EXACT45suffix, wholemanifestONLYoptionaltranslated-strip-world-points37map/all36olddevelopment+publishedmaps preserved. Parent is independent4cc; no1330dependency. Fixedsharedqualified-body-json.ts/CAD/publicproviders/root/lock/policy unchanged.
+
+FinalIssue6098619174/Wikif7f731d before productcode, corrected canonical donor published6098670978/Wiki20db89c before FIRSTfunctional. Root+3disjointhelpers maximum4slots implemented SDK1/verifier1/type+4literal5paths concurrently; helpersNode22STATICONLY thenSTOP. Root2paths/FIRSTgates/nativecommit. Independentstaticreview plus finalnarrowrepairaudit preserved.
+
+Optional @barocss/cad-interop/translated-strip-world-points exports2parse/read APIs/Read/newnamedError/6codeconst+union. EXACTnative/independentactualvalidationReport/deepfrozenprofile/sourceText. Fullsixfieldsvolume/queries/options/classifications/proof/report retained; matchingactualCADwholevalidatorONEcallsite afterfamilyraw/canonicalguards andschema;reportindependentlyrecopied. WorldsourceRegion true; Body/BRep/Solid/picking/collision/manufacturing notclaimed. AuthoredXYZ/mm/UVdimensionless unchanged; irrationalnativeU null preserved. RawUTF16/UTF8≤1MiB BEFOREdecode;copiedcanonical-0newlineUTF16/UTF8≤1MiB BEFOREschema/native;sharedtransient2MiBunchanged, perpass1Mvalues/depth64/field64/array8192/string262144/key128;no falseallocationstopped1MiB claim. Namederror preservesactualcodec/nativecause.
+
+### Actual FIRST failure and repair
+
+FIRSTsource beforeownDIST exit1/5.3337328434s: verifier `padding` field gave1094345 signedbytes versus measuredprivatecontrol1094357. Narrow example-only one-line repair `padding`→`privateQuotaPadding` (+12B); exact-sizeassertion/caps/SDK/originalfiles/other8paths unchanged. Firststdoutstderr/bundle/exit retained/source-first, Issue6098687831 andONE6746098688117. StaticrepairreviewSHAe99f508496413ab184f6ddf365461946192d6b157ae5d3eaa43272a8d70eb13a. No weakenedassertion, SDKrepair, providerregeneration or productfailurehidden.
+
+### Actual source/emitted/file gates
+
+RepairedFIRSTsource still BEFOREownDIST exit0/empty stderr/6.8551938534s,182actualownsource0compiled/noenginepeers. Threecompleteunchangedold/new/zeroLResults eachtext→owncopy→private alreadyadmittednative-0newlinefile save/coldreopen=9success. Fourthoriginaloracle1660764Btotal4pins ONLYsource/classifications/reportmapping/14constant-remainderandexactKsign/fivenullirrationalparams—not10thadmission. ActualsameXYZ[10,6.75,1] outside→inside;zeroLinside1/outside2/boundary4. Input/native/reportseparation +36crossadmissionmutableintersectionpairs0/getter0. Caller/native/reportmutations local, everyacceptedwholevalue/reference/24numeric-0pathseach/inputfile/nativefilemetadata/proof/report/profile retained. Three actual rewrittenfiles EXACToriginalbytes/SHA.
+
+17genuinerefusals/26publicattempts: wrongtext/ownprimitiveINPUT;malformed/decodedduplicate/lonesurrogate/nonfiniteJSON;rawUTF16/rawUTF8over1MiB BUDGET;freshOLD694318B+privateQuotaPadding5x80000=1094357canonicalB≤2MiB BUDGET;getterOWNED/getter0;cycleOWNED;wrongschema/versionSCHEMA;fourfreshzeroLwholechanges classificationboundary→inside/lowerresultSign0→1/xBernsteinnumerator3→4/falseSolid→true allNATIVE/causeexactactualCAD OWNED. Everyrefusalretainsacceptedwholedata/refs/-0. Publicattemptledger andstaticnativecallsite/guardorder distinct;no inventedruntimeCADcounter.
+
+5affectedgates CADbuild/type+interopbuild/type/lint all0/emptystderr. FIRSTemitted exit0/empty/7.4065878391s,182actualownJS0ownsourcefallback/nopeers;same9success17refusal26attempt36pairs. TS5.9.3strictNodeNext/noEmit/skipLibCheck173actualownemittedDTS/0diagnostics/0sourcefallback/all37JS+DTSentries/old36maps unchanged. Whole rawsignedsource/emitted Object.is142910values/72numeric-0 andall3actualfilebytes/SHA exact; no numeric/ID/metadata normalization. All9producthashesrepairedsource→beforecommit unchanged.
+
+External evidence evidence-1333-loader/source-first,source-repaired,compiled-first rawfullsummary/bundles/metafiles/graphs/actualtypes/stdoutstderr/executions/3savedfiles/comparison.json/parent-ninepath11101unowned450generated37map45README snapshots/native-handoff.json. SeparatePRIVATEprerequisite proofs remain evidence-1333-loader-plan,notproductacceptance. Nativecomplete/exactscopedlocaladoptionpending. IntegrationadoptEXACT7newblobs +CURRENTwholepackageONLYownmap andCURRENTFULLREADME+45suffixonce preserving1330Loftmap/otherlaterchanges/nativehistory. CurrentcomposedRoot/build/browser/fileSaveOpen/recovery1254/674UNRUN;no browser/renderer/transport/publicserializer/genericSolid/Boolean/publication. #801HELD/#1325realtrimmedproviderPLANNED. RootdirectWiki/nextcards;Plannermajorresults only/no approvalwait.
+
+Ownedpaths:
+- `packages/barocss-cad-interop/README.md`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-contract.ts`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-data/newedit_0.point-result.json`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-data/oldedit_0.point-result.json`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-data/zeroL_0.independent-oracle.json`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-data/zeroL_0.point-result.json`
+- `packages/barocss-cad-interop/examples/translated-strip-world-points-native-verify.mjs`
+- `packages/barocss-cad-interop/package.json`
+- `packages/barocss-cad-interop/src/translated-strip-world-points.ts`
+
+---
+
 ## #1333 FIRST source gate failure and narrow example repair
 
 Actual Root FIRST source gate before own CAD/interop dist exited1,5.3337328434s. Signed canonical control had1094345 bytes, while the private measured control was1094357. The public SDK did not fail: the example used the shorter property `padding` instead of the measured private control property `privateQuotaPadding` (12-byte difference). The failed exact-size assertion ran before this ninth refusal invocation.
