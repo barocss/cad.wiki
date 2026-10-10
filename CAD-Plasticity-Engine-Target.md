@@ -178,3 +178,17 @@ Fifteen authored cases produce fourteen initial actual Bodies,154 direct provide
 53 genuine refusals, zero getters and zero prior producer refusals pass. Source-qualified original Model names may repeat; fixed profile namespaces are retained; fresh ID sets are reserved and verified. Original endpoint coefficient/source bits stay unchanged. Root q operations10372/bits15/float conversions0. Largest complete request3968473/result7983259UTF16/UTF8 fit the pre-frozen new6MiB/12MiB caps; parent2MiB/Source262144/Model16+2 limits remain unchanged.409 full output files,181source inputs,364emitted hashes and actual runtime/types are preserved. [Full contract](CAD-Translated-Strip-Interval-Boolean).
 
 Native handoff is sent once. Exact local adoption and later1254/674checks are separate. Generic curved/rotated/X-or-roof-clipped Boolean, ID repair, tolerance welding, global C1/binary64, manufacturing, renderer and publication remain open. Next source/math work prepares an actual trimmed-sixFace mesh provider for the current qualified Body family and Loader1325; whole-Support preview is not a material boundary. No new packet API or native pass is claimed yet. All129 requirements/eight stages remain.
+
+
+## Exact local adoption — #1327
+
+Integration adopted qualified native `876f38fbb21729453fdb5c440322b16564c88307` once at local develop `7e96b959746a3fee957644fd1b5ccaf79c992c6c`. The 2 new product leaf/demo file blobs exactly match native. Current index/README preserve every earlier family and the exact new native additions. Status: **merged; integration validation pending**. This receipt verifies local Git/source only. Native FIRST build/new source/API/file/cold/owned/public flow remains preserved. Current-root Node22, renderer, screen, Save/Open and recovery remain pending#1254/#674; dependent authors may continue from actual merged code.
+
+Next independent author scope is an actual trimmed-sixFace native mesh packet for the qualified Body family and existing Loader1325. Source/domain/math plans are ready; complete before-code API/records/counters/budgets/one-flow freeze is in progress. No new packet API or native acceptance is claimed. No ownership or publication authority changes.
+
+
+## Exact local adoption — #1328
+
+Integration adopted qualified native `d0f84deb63fc087838abe20d1c6e6d15456c6cc8` once at local develop `ed5084bcb443e4844524b21bb3ddd315366b2c97`. The 3 new product leaf/demo file blobs exactly match native. Current index/README preserve every earlier family and the exact new native additions. Status: **merged; integration validation pending**. This receipt verifies local Git/source only. Native FIRST build/new source/API/file/cold/owned/public flow remains preserved. Current-root Node22, renderer, screen, Save/Open and recovery remain pending#1254/#674; dependent authors may continue from actual merged code.
+
+Next independent author scope is an actual trimmed-sixFace native mesh packet for the qualified Body family and existing Loader1325. Source/domain/math plans are ready; complete before-code API/records/counters/budgets/one-flow freeze is in progress. No new packet API or native acceptance is claimed. No ownership or publication authority changes.

@@ -148,3 +148,10 @@ Side UV lines preserve actual parent endpoint bits. Exact fixed-U equality allow
 Evidence `/Users/user/.barocss-ai/v3/evidence-exact-surface-band-trim-cad2` includes exact frozen contract, FIRST checkpoint/logs/exits, source API/metafile, native-handofffourblobs and full output manifest. This is an individual embedded original-Surface band Face. BodySplit/caps/sewn Body topology/manifold/Solid/occupied volume/general trim/Boolean/manufacturing/global binary64/publication remain excluded and every inherited flag unchanged. Sole Integration adopts exact native delta once; exact merge-first notice immediate, later1254/674consumer/screen/file checks separate. Planner handles once-only GPU/Loader qualified availability.1328 Boolean first flow continues independently atd0f84deb; no unrun Boolean pass claimed.
 
 Completion: https://github.com/barocss/barocss/issues/1327#issuecomment-6098735141. Message tools accepted delivery; recipient acknowledgement and local adoption remain separate.
+
+
+## Exact local adoption — #1327
+
+Integration adopted qualified native `876f38fbb21729453fdb5c440322b16564c88307` once at local develop `7e96b959746a3fee957644fd1b5ccaf79c992c6c`. The 2 new product leaf/demo file blobs exactly match native. Current index/README preserve every earlier family and the exact new native additions. Status: **merged; integration validation pending**. This receipt verifies local Git/source only. Native FIRST build/new source/API/file/cold/owned/public flow remains preserved. Current-root Node22, renderer, screen, Save/Open and recovery remain pending#1254/#674; dependent authors may continue from actual merged code.
+
+Next independent author scope is an actual trimmed-sixFace native mesh packet for the qualified Body family and existing Loader1325. Source/domain/math plans are ready; complete before-code API/records/counters/budgets/one-flow freeze is in progress. No new packet API or native acceptance is claimed. No ownership or publication authority changes.
