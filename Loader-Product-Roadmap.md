@@ -122,3 +122,8 @@ Existing1398 has detailed fourwhole+threefixedmutants+sevencodec private readine
 ## Current parallel implementation selection
 
 #1397 Root privateFIRST passed4whole+3native+7codec/getter0;8decode19copy/4byteexactcold/0nativecold/189CAD/noDIST. Pure artifact audit remains separate. After exactpostbaseline, own clean dc133 author switched to isolated eecc publicBJS branch,12047tracked/43→44ALLmaps/0ownDIST. #1382 public before-code Issue6101425904 fixes14paths/SDK+browser+verifier disjoint writers/sevenearly+onelate disposed guard/actualNode andheaded/source-emitted+DTS/borrowedoriginalcleanup. All public gates currentlyUNRUN. Existing1408 retained withoutduplicate; current/update measured input audit continues.
+
+
+## #1397 private acceptance and #1408 authentic input readiness
+
+#1397 RootFIRST passed4whole+3fixednative+7codec/getter0;8decode19copy/4exactcold0native. PureartifactauditFIRST passed; complete8/source/Models/D1/+0→-0/C0/data/hashes retained, old11827/41unchanged. Publicreader/emitted/DTS/freshprocessremain next. Existing1408 plannedboth current/update:3realcurrent+2realupdates570875B measured (active/bypassed/re-edited/selective/noop), exact7current and2update wrapper, Source namespaces/native-0/allreceipts retained. Current16MiB4M/update32MiB8M, authored2MiBparse notrawreceiptreader. StagedA/B privatequalificationproposal9matching/10decode24copy not executed. No duplicatecards/providercampaign. #1382 SDK/browser/verifier three disjoint writers nowimplement concurrently on frozeneeccpublicbranch.
