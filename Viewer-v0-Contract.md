@@ -1,3 +1,9 @@
+## #1365 exact BEFORE-code freeze
+
+Exact Issue contract published before product code: `Viewer-Qualified-Face-Tree-Iso-Curve`. Immutable parent1358 `a26559909fb767fafea7ebf9a7019222ef74346e`. Four example paths; one public original Surface extraction after explicit native axis/parameter/fullSource+five-Model+Face qualification. Whole copied CPU Curve/result and finite native observation table; no marker/trace or Curve GPU layer. Separate core helper, host app/HTML and private actual driver lanes run together. Existing provider source/emitted API and CPU readiness available; current sharedUI is not an approval gate. Actual helper/UI/loss acceptance remains unrun until stable clients and INITIAL fingerprints.
+
+---
+
 ## Current #1358 native implementation complete; exact adoption separate
 
 [Qualified native receipt6099748336](https://github.com/barocss/barocss/issues/1358#issuecomment-6099748336). Immutable `a26559909fb767fafea7ebf9a7019222ef74346e`, direct parent `eb00c34c`. Four example paths105 insertions/9 deletions. Exact BEFORE-code6099516981/Wikibb5763f and actual old-host repro precede implementation.
