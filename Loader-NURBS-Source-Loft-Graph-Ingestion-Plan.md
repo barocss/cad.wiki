@@ -1,0 +1,87 @@
+# Planned Loader #1330 — complete source NURBS Loft Graph and update receipt ingestion
+
+## Planned need and actual availability
+
+[Issue #1330](https://github.com/barocss/barocss/issues/1330). Planned before-code contract. Root owns Issue creation, Wiki, final contract, native gates and adoption. No new implementation or consumer acceptance is claimed.
+
+CAD #1316 is CLOSED. Native `ded1ef68b9877de2b487721bc7228e37daed2865 -> 2890765ad18b871f9aa69a3f6106ac6e2617bb91` was adopted at `7b4341ea6cc9d7959121dcd42bff99102141f9f1` (single parent `9174fbf3d6f804eb1e6679bdbc3d9d17e67148c7`). Captured develop `40da4fe2b0df8a0d3227ff47e5f420db70bb06b0` includes it. New provider leaf native/adopt/current blob is exactly `3ec491d00161ff669a4329895b777b2826865483`; additive index/README additions retain preceding native groups. [Native receipt](https://github.com/barocss/barocss/issues/1316#issuecomment-6098195675), [adoption](https://github.com/barocss/barocss/issues/1316#issuecomment-6098279189). Original demo field-order failure and demo-only retry remain preserved. Current integrated acceptance is still tracked in #1254/#674.
+
+ALL-state Loft searches found no complete #1316 Graph/update ingestion card. Existing Loader #854/#855/#954 display earlier constructed Surfaces; they do not admit complete original source-qualified writer/Loft receipts or selective transactions. This card adds one explicit renderer-free ingestion entry for the two related packet roles. Existing CAD authored parsing already evaluates its own graph; this card does not duplicate that authored-only parser.
+
+## Actual packet roles and authority
+
+Public CAD entry already exports the graph evaluator/updater, both whole validators, authored serializer/parser, Error and codes. Provider `packages/barocss-cad/src/nurbs-source-loft-feature-graph.ts` defines:
+
+- Current Graph result EXACT seven fields: `document,options,originalSources,evaluatedNodes,loft,bindings,report`.
+- Update result EXACT `result,transaction`; transaction `request,report`; request `previousDocument,options,edits` is nonrecursive.
+- Graph report schema `barocss-nurbs-source-loft-feature-graph`, version0.
+- Transaction report schema `barocss-nurbs-source-loft-feature-graph-transaction`, version0.
+- Authored document uses separate `format:'barocss-nurbs-source-loft-feature-graph'`, version0.
+
+`validateNurbsSourceLoftFeatureGraph` reconstructs and compares the complete current Graph. `validateNurbsSourceLoftFeatureGraphUpdate` reconstructs the previous authored baseline and selective operation, then compares BOTH complete next Graph and transaction. Each returns a copied report, not the complete input. The reader must retain a safe independent complete candidate and the actual separate validator report. Report/schema recognition or validating only update.result is insufficient.
+
+Current Graph receiptCounts report retained current native receipts. Only separately validated transaction.directCounts reports actual selective wrapper producer calls, excluding prior whole validation and provider internals. No Loader runtime telemetry is invented from those stored counts.
+
+Preserve full original complete Source0/Models/siblings/comments/Unicode/CRLF/lexemes/numeric -0, writer edits/patches/provenance, selected Curves, independent weights, ordered V stations, dependencies, namespaces, qualified bindings and reports. Active Loft is a NEW construction Model4; it does not silently include an unrelated original mixed-source Surface. Suppressed state legitimately has null Loft evaluation. Use actual stored orientation/parameter values; do not normalize numbers or retag native data.
+
+## Five unchanged original files
+
+Source directory: `/Users/user/.barocss-ai/v3/evidence-nurbs-source-loft-feature-cad2/demo-output.retry1/`. Total **209501 bytes**. Pins were checked by byte reading/SHA and static metadata decoding; no new native call was made for this draft.
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| main-revision0.authored.json | 2927 | c2504c0e257860b092145c804345471fa0c4079cb6bdb85af6319b222a3f09ed |
+| main-revision0.whole-graph-result.json | 52312 | f6285395c97bdb4bf14cc271a15589810aa68fe311386f61e3950158a9116dba |
+| main-revision1-middle-z-weight.whole-update-wrapper.json | 56753 | d114b02b3dbf9337eea812c6062a8fdd1b718d41b2805205ba40006ceaf62b4a |
+| main-revision2-suppressed.whole-update-wrapper.json | 40743 | c9ff6cca9344d27d32b9135b55ded0224912413bb3c6241657f13023b05f1ebc |
+| main-revision5-semantic-noop.whole-update-wrapper.json | 56766 | 7e080eb7c8626096537af15fcd941c12ae4d6c93bceaa7c3e25f9966b1f1f42b |
+
+Decoded numeric negative-zero counts are respectively 1/301/302/200/302. Every saved Graph retains source_main1566 code units/Model4. Active derived construction source is971 or975 units/Model4. No reduced donor, regenerated positive or producer rerun is allowed. The authored file is provenance compared with initial Graph.document, not a complete-result parse input.
+
+## Proposed public reader contract — freeze before code
+
+One optional engine-free entry: `@barocss/cad-interop/nurbs-source-loft-feature-graph`. Proposed four separate names (not existing APIs):
+
+- `parseBaroCadNurbsSourceLoftFeatureGraph(text:string)` — complete saved Graph result JSON.
+- `readBaroCadNurbsSourceLoftFeatureGraph(input:unknown)` — complete own-data Graph result.
+- `parseBaroCadNurbsSourceLoftFeatureGraphUpdate(text:string)` — complete saved update wrapper JSON.
+- `readBaroCadNurbsSourceLoftFeatureGraphUpdate(input:unknown)` — complete own-data update wrapper.
+
+Each output proposes `{native,validationReport,profile,sourceText}`. Native types stay exact CAD GraphResult or UpdateResult; the matching independent report is GraphReport or TransactionReport. Profile identifies the packet role/capabilities outside native. Preserve exact admitted text including final newline; own-data sourceText is null. Mutable native/report/input/cross-read references remain independent; shared profile is permitted only if deeply frozen. No public serializer/byte input/URL/async/resource-dispose API.
+
+Reuse compatible interop strict finite JSON and descriptor-copy primitives from #1321 **only after actual local adoption** and a fixed source/API/limits check. Its Body schema dispatch must not accept Graph packets. Do not import old example modules, widen legacy readers or silently add a codec file. If reuse is unsuitable, publish a revised measured path/API contract before code.
+
+### Bounds
+
+Complete Graph and update raw UTF8/UTF16 each <=2097152. Raw over-cap formatting refuses without compaction. The separate authored native limit remains1048576 each. Provider aggregate original sources262144 UTF8/UTF16, per Source0 Model16, sources3, source-edit nodes3, total nodes4, Loft sections3, selected Udegree1..5/poles2..16, revision0..1e9 remain unchanged. Full receipts stay complete.
+
+Descriptor/decoder profile: values1048576 per pass, depth64, dense arrays8192, record fields64, keys128, strings262144. Copy acyclic aliases independently and charge each occurrence; reject accessors/cycles/symbols/hidden/foreign/sparse/nonfinite data with zero getter calls. No Proxy trap side-effect guarantee. Native authored strict codec depth12/values65536/record16 is separate and cannot be assumed sufficient for full saved results. Preserve standard finite represented JSON numbers/-0; no new decimal arithmetic/global error claim. Native file-size metadata and retained work scopes remain unchanged.
+
+### Small actual-authority refusal checkpoint
+
+Final names/order/errors are **UNRUN** until private measurement and Root's final freeze. Use fresh whole saved copies, with four meaningful mutations: originalSources[0].source mismatch; evaluated selected Curve value mismatch; qualified bindings revision/source mismatch; transaction.report.directCounts.sourceEditEvaluationCount mismatch. Each must reach the matching real whole validator and preserve actual `NurbsSourceLoftFeatureGraphError` OWNED cause in a named Loader native refusal. Do not discard or relabel cause data. Malformed source compiler causes may be the actual failed compiler result, not an assumed array.
+
+Add only bounded wrong family/schema/version, own getter0, malformed/decoded-duplicate JSON and raw over-cap controls. Failed reads preserve prior accepted whole CPU references, native values and signed-zero paths. No duplicate68-native-refusal campaign.
+
+## Exact proposed ten owned paths
+
+Under `packages/barocss-cad-interop/` only:
+
+1. `src/nurbs-source-loft-feature-graph.ts`
+2. `package.json` — one additive development/published JS+d.ts map; preserve every actual baseline map.
+3. `README.md` — scoped current-prefix-preserving suffix.
+4. `examples/nurbs-source-loft-feature-graph-native-verify.mjs`
+5. `examples/nurbs-source-loft-feature-graph-native-contract.ts`
+6–10. `examples/nurbs-source-loft-feature-graph-native-data/` plus the five exact filenames above.
+
+Loader owns the optional reader/public types/errors/profile and bounded file example. CAD providers remain CAD-owned. Integration alone edits shared root/lock/policy and adopts the exact native delta once. Helpers may work only after disjoint ownership and final published code contract. No root barrel, dependency, transport, old entry or renderer change.
+
+## Start and completion
+
+Start after actual #1316 adoption is in the chosen immutable parent and actual #1321 adoption is present if reused; confirm five pins, namespace/schema/report roles, helper suitability, errors/copy quotas/paths. Perform ONE bounded private source preflight of the four retained complete receipts and a small refusal/copy set before final code freeze. Preserve actual first errors and raw output. This prerequisite is **UNRUN** here; prior author evidence is not new consumer acceptance.
+
+After final Root Issue/Wiki code freeze, ONE product flow runs through ordinary public source before own dist: initial complete Graph → actual middle update receipt → suppressed/null receipt → genuine semantic-noop receipt → bounded refused reads with accepted retention → own/text copy checks → private signed-zero native-only file save/reopen. Compare all source/Model/Curve/Loft/qualified references/reports/transaction counts and original bits. Compare authored-only original to Graph.document without rerunning the producer demonstration. Whole update validation already reconstructs the selective operation; do not execute it again solely to recreate a saved wrapper.
+
+Completion requires source-first and emitted public JS same bounded flow, zero own-source fallback/engine peer imports, actual selected strict NodeNext/noEmit/skipLibCheck declarations, all baseline maps plus the single new map, original file hashes and private reopened file equality, real independent mutable-copy intersections, affected library checks, clean exact parent->child/ten paths/native Issue+#674 receipt. Adoption and current integrated #1254/#674 acceptance remain separate.
+
+Boundaries: Vdegree1 piecewise C0 and genuine evaluated/refused D1 only. No smoothLoft/G1/G2/topology/Solid/generalBoolean/global numeric/manufacturing/editor/renderer/trim/mesh authority/WorldXYZ/URL/transport/#801 expansion. No product push/PR/npm/deploy/release. Root manages the next card and Wiki; Planner notification is not an approval gate.

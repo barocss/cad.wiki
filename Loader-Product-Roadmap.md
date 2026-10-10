@@ -1,3 +1,20 @@
+## Planned next #1330 — complete source NURBS Loft Graph and update receipts
+
+[Issue1330](https://github.com/barocss/barocss/issues/1330) / [detailed contract](Loader-NURBS-Source-Loft-Graph-Ingestion-Plan). ALL-state Loft searches confirmed that older Loader854/855/954 render constructed Surfaces and do not cover this complete writer/graph/transaction reader. Real CAD1316 native ded1ef68→2890765a was actually adopted7b4341ea (parent9174fbf3); provider leaf exact3ec491d0 confirmed. Five unchanged originals209501B pin authored intent/initial Graph/middle update/suppressed-null/genuine semantic-noop. This card is PLANNED; new consumer execution is UNRUN.
+
+### Ready boundary and planned order
+
+1. Confirm exact local1321adoption before reusing its strict own-data/JSON helper; confirm fixed new parent contains actual1316adoption and compatible helpers, not an unmerged branch.
+2. Admit only complete seven-field Graph or two-field Update with distinct public schema/report validators; preserved transaction.request previousDocument/options/edits and complete next result. Native validators return separate reports. Retained Graph receiptCounts are not selective operation directCounts.
+3. Before product writes, run one bounded private source check of four real complete saved receipts, copy/error roles and suppressed/null/noop semantics, then publish measured API/errors/profile/path/README/map/limits and actual parent. Proposed one optional entry, four explicit parse/read functions and EXACT10paths preserve current baseline maps; no native authored-parser duplication.
+4. Implement disjoint wrapper and file/type consumer paths in parallel. Root owns manifest/README, first ordinary-source before own dist, affected builds and actual emittedJS+selectedDTS, exact signed file/native/copy/refusal evidence and native handoff. Adopted source reuse must not expand Body schema dispatch or existing transports.
+
+Raw complete result/update2MiB each remains separate from authored1MiB and aggregateSource262144; originalModels/Source0/comments/Unicode/CRLF/numeric-0/writerreceipts/selectedCurves/independentweights/stations/qualifiedrefs/report retained. Udegree1..5/poles2..16, Vdegree1piecewiseC0, null suppressed state and actual unchanged/noop counts preserved. Completion requires exact original/reopened bytes/SHA and source/emittedwholevalues/copies/refusals; no renderer/URL/byte/publicserializer/smoothG1G2/BodyBoolean/manufacturing/registry claim.
+
+#1325 trimmedboundary stays real-provider blocked; #801 remainsHELD. Currentcomposed1254/674UNRUN. Root created card ahead of shared-code dependency and manages Wiki directly; Planner receives new number only, without priority or approval request.
+
+---
+
 ## Current Loader delivery — #1321 native complete; next dependencies audited
 
 #1321 immutable integrated2cb2f890d19cfb628c899be10b5b77eec0e25bd4 → native57dec18694252b418765a4a8de308c0864591205, exact9paths/490additions/35oldmaps+onequalified-body36map/53README suffix. Root FIRSTsource-beforebuild180ownsource0dist and FIRSTemitted180JS0fallback: each10successfulwholeadmissions/16genuine refusals/26publicattempts/getter0 from3unchanged complete6057119B nativeBodyfiles. Wholedata/report/material/Models16+2/sourceText/60numeric-0each/independentcopies/45crosscallpairs/exactsavedfileSHA. Signedsource/emittedwhole523350valuevisits/180numeric-0 andall3filebytes equal. Fiveaffectedgates0/empty stderr/172selectedemittedDTS0diag0fallback/36actualmaps. No FIRSTproductfailure; read-onlyreviewstrengthened verifierdeepfreezeassertiononly (actualsourceprofilealreadyfrozen). All11050unownedtracked/444generatedhashes pinned. [Native receipt6098359048](https://github.com/barocss/barocss/issues/1321#issuecomment-6098359048), [ONE6746098359270](https://github.com/barocss/barocss/issues/674#issuecomment-6098359270), [fullcontractandproof](Loader-Qualified-Body-Ingestion-Plan).
