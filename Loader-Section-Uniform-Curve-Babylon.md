@@ -1,5 +1,11 @@
 # Original section context in a Babylon uniform Curve loader
 
+## Static observer correction before any first product gate
+
+Installed Babylon9.29.0 Geometry has no public `onDispose` callback or `onDisposeObservable`. The final contract's observer sentence was a static API assumption, corrected before any functional/build/type/browser execution. Use a wrapper around each actual instance `geometry.dispose`, preserve its original call/return, and count actual invocations. Mesh/material continue to use genuine `onDisposeObservable`. Apply the same actual method wrapper to caller geometry so caller0 is observed. No resource scope/API/count change and no actual product failure or hidden rerun. Initial published contract remains history; this amendment is the current observer contract.
+
+[Issue amendment6093092088](https://github.com/barocss/barocss/issues/1138#issuecomment-6093092088).
+
 ## Current uniform Curve availability and next implementation — 2026-10-10
 
 #1089 merged at `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`; integration validation remains pending and Issue open. [Loader acknowledgment6093011203](https://github.com/barocss/barocss/issues/1089#issuecomment-6093011203). Exact native range `a2c647e3be7c46862775e3e277114dd0e71a7de5` → `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`,19 paths/18 child-equal blobs. The additive README conflict preserves the complete current SDK/#1114/#1131 content plus the exact native section. Actual maps29 and public neutral option validator confirmed by Loader. Reported Integration byte/SHA19 and syntax8 are adoption checks; affected build is in progress, not claimed passed. Native source/compiled/types/Three browser evidence remains separate.
