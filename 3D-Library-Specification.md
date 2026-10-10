@@ -2098,3 +2098,33 @@ https://github.com/barocss/barocss/issues/1381#issuecomment-6101026188
 ## Loader #1374 native complete source Surface knot reader
 
 Exact native a00224258c15e00d0dee04ba82312db207648a92→86dc1a3e6e372c877580fa33b72e17cb0abc8726; optional source-surface-knot-insertion/parse+read/full independent native8+actualreport/profile/sourceText. Source and actualpublishedJS each12admissions18refusals/getter0/66mutablepairs0; strict183DTS/43maps and5affectedFIRSTgates0. Dedicated4MiB/1M codec preserves strict signs/Unicode/descriptors; original4native+4tensorDATA byteexact; no renderer/newglobal/storedexact proof. Native handoff6101215789/SAME6746100985032. Actualscopedadoptpending, current1254/674composedUNRUN. Full contract and original failure/private history remain in [[Loader-Source-Surface-Knot-Insertion-Ingestion-Plan]]. #1390 private16MiB/4Mcodec+consumer preparation selected separately; actualFIRST pending. #1382 actualBabylonHEADfirstpackage-resolution failure retained, one importerrepair and actualMAIN sixFacespositive, fullGPU flow stillpending. #801HELD; no productpushPRnpmrelease.
+
+
+## #1374 bounded native reader closure
+
+Native `a00224258c15e00d0dee04ba82312db207648a92`→`86dc1a3e6e372c877580fa33b72e17cb0abc8726`.
+Actual Integration `572ca35de6581b634c11919de9a1881bf5a72d28`→`eecc8583c61046e6dd60887f35a7a91d1f7a74b9`.
+Root adoption-audit.json verified exact14 paths/new12 blobs; FULLCURRENT42→43 developer/published maps; FULLCURRENT README +27line1252B suffixSHA0b63cadd87d2e86d69fc3a8934140c6b861672d54911245fa8c6b79c10f6751b; actual CADprovider/oldcodecs/root/lock unchanged. No product function or gate was rerun during this pure adoption inspection.
+
+Native author FIRST source+actual published JS each12success18refusals/30attempts/getter0/66mutablepairs0/15eligible matchingcalls; five affected gates0/193modules/183strictDTS/0diagnostics0fallback, exact4signednative+4tensorDATA. Complete Read/source/report/binary64 signs and native C0 preserved. Whole audit219816visits14225 numeric-0. See native handoff6101215789/fullraw external receipts for exact executed scope.
+
+This closes the bounded native ingestion Issue after exact scoped adoption. Current composed #1254/#674 UI, Save/Open, recovery validation remain UNRUN and tracked separately. No renderer, new provider/oracle/globalshape/storedexact/solid/manufacturing/publication claim. #801 HELD/no productpushPRnpmrelease.
+
+Next existing #1390 aligned-Loft private preparation runs with separate codec/consumer/independent-review owners; #1382 actual privateBabylon headed flow completed and artifact audit in progress. Root maintains Issue/Wiki/roadmap directly; Planner receives major results only.
+
+
+## #1382 actual private headed Babylon prerequisite complete
+
+Selected before-code6100985223/Wikid0e05cc; installed immutable parentdc133251f835bd4e432586cc580971b440331afd/11827tracked/41maps/ownDISTabsent. External checkpoint/browser/HTML/config only, no publicSDK/product edits.
+
+Actual FIRST browser failed before native/Engine at Vite ordinary package resolution. Full server stderr, initial stdout, console and viewed failure photo retained in private-headed-first. Narrow config repair537759d0→f3425ee changed only ordinary resolver importer from monorepo-root package.json to actual Interop package.json; normal public exports unchanged/no sourcealias/distfallback. Fresh named headed Chrome then actual MAIN succeeded. Root run-code returned unqualified window in Node and raised ReferenceError after admission; this was an inspector error, corrected without replaying main. Root pure audit first assumed typed projection was array rather than actual{type,values}; second caught its own new CLI records in clean check. Both raw inspection errors retained; only pure audit repaired and own CLI records moved external. No additional native/GPU campaign.
+
+Actual genuineWebGL2/Babylon9.29 fixedRHScene/FreeCamera/opaque unlitPurple/greenSphere. MAIN→4guards→edited→single→fresh coldedited publicparse→doublecleanup all passed.4positive neutral calls/4early JSON,INPUT,INPUT,OWNED/getter0 =8directcore attempts.24distinct Mesh/Geometry/StandardMaterial triples, peak12/final0/all original24mesh+geometry+material once/callback5. CallerSphere/geometry/material/Camera/Scene/Engine/canvas counters0; one hostRTT disposal. Shader-ready actual Uint32GPUuploads24/actual owned draws144 type5125. RTT disabledcandidate compile→temporarysyncenable/draw→disable BEFORE awaitread→restoreSceneUBO/camera/defaultFBO/viewport→enable new6→release old6.110actual GL checks/error0/runtime0/cleanup0/consoleerrors0warnings0.
+
+At one fixed camera, all18originalFace isolated contributions positive (minimum399px), full combined frame restored. MAIN→edited changed2334pixels; full guardsRGBA equalsMAIN, coldRGBA equalsedited; cleanup restores actualcaller-only251greenpixels. Six combinedRGBA900×640 retained; no24isolated frame copies. MAIN/edit/single/cold/cleanup screenshots saved AND viewed by Root. Purple material is unlit; native facet normals remain exact CPU arrays, no GPU-normal-shading/global/solid certificate.
+
+Root whole artifact audit confirmed completeNode↔browser Read5/request/native/projection/signs and target typed arrays/F64UV exact:1751736valuevisits/4037numeric -0. Full native/source/report retains C0 refusal, originalmodel16→construction2, exact flags. Fresh HTTP8pins measured status200/contentLength/MIME/bytes/SHA and finalledger8 complete. Native cold earlierNullEngine flow3files0readreplay remains distinct from actual headed cold publicparsefresh. Actualsource580observedURLs/0ownDIST/0alias; baseline11827 and41maps unchanged/clean. Earlier NullEngine is CPU-only and did not supply this GPU evidence.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/`: private-headed-first/failures, private-headed-repaired/browser-signed.json and six full phase frames, photos/rawcommands, private-headed-artifact-audit.json, private-headed-playwright-records, final static reviews and repair receipt. Own namedbrowser/server closed; generated own CLI records retained externally. No caller host teardown or global browser kill.
+
+Public Babylon adapter/class/typing/emitted/source browser gates remain UNRUN. A separate public contract must freeze actualScene/API/captured-original disposal and explicit borrow control before code. Current composed1254/674UNRUN/#801HELD/no productpushPRnpmrelease.

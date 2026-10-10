@@ -393,3 +393,16 @@ Root pure audit additionally confirmed source↔emitted entire summary and nativ
 Evidence `/Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/`: public-source-first, public-compiled-first, affected-gates/receipts.json, public-artifact-audit.json, product-independent-static-review.json, all raw stdout/stderr/exits/graphs/full signed summaries. Exact native saved files retained.
 
 Integration alone adopts native owned delta. For metadata reconcile ONE entry against FULL CURRENT maps, preserve exact43 baseline and future siblings; for README preserve FULL CURRENT prefix and exact27line suffix (not stale whole parent replacement). Current composed #1254/#674 UI/Save/Open/recovery acceptance UNRUN. No renderer claim from this CPU reader; #801 HELD. Issue closure awaits exact scoped adoption receipt and Root audit; integrated composed validation is separately pending.
+
+
+## #1374 bounded native reader closure
+
+Native `a00224258c15e00d0dee04ba82312db207648a92`→`86dc1a3e6e372c877580fa33b72e17cb0abc8726`.
+Actual Integration `572ca35de6581b634c11919de9a1881bf5a72d28`→`eecc8583c61046e6dd60887f35a7a91d1f7a74b9`.
+Root adoption-audit.json verified exact14 paths/new12 blobs; FULLCURRENT42→43 developer/published maps; FULLCURRENT README +27line1252B suffixSHA0b63cadd87d2e86d69fc3a8934140c6b861672d54911245fa8c6b79c10f6751b; actual CADprovider/oldcodecs/root/lock unchanged. No product function or gate was rerun during this pure adoption inspection.
+
+Native author FIRST source+actual published JS each12success18refusals/30attempts/getter0/66mutablepairs0/15eligible matchingcalls; five affected gates0/193modules/183strictDTS/0diagnostics0fallback, exact4signednative+4tensorDATA. Complete Read/source/report/binary64 signs and native C0 preserved. Whole audit219816visits14225 numeric-0. See native handoff6101215789/fullraw external receipts for exact executed scope.
+
+This closes the bounded native ingestion Issue after exact scoped adoption. Current composed #1254/#674 UI, Save/Open, recovery validation remain UNRUN and tracked separately. No renderer, new provider/oracle/globalshape/storedexact/solid/manufacturing/publication claim. #801 HELD/no productpushPRnpmrelease.
+
+Next existing #1390 aligned-Loft private preparation runs with separate codec/consumer/independent-review owners; #1382 actual privateBabylon headed flow completed and artifact audit in progress. Root maintains Issue/Wiki/roadmap directly; Planner receives major results only.
