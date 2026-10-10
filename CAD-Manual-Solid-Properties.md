@@ -1,0 +1,50 @@
+# Native Solid mass properties
+
+## Status
+
+[#1112 native receipt](https://github.com/barocss/barocss/issues/1112#issuecomment-6091937301) records first build and first actual source/API/file/compiled flow passed at `3d765753fffc1b7ab74f98b8dad36030b6cc46b7`:11cases/28refusals/getters0. Geometry is the admitted integer-cell Solid from the current AxisBox Boolean. Integration display/file/recovery and publication are separate.
+
+## API
+
+```js
+const result = cad.measureAxisBoxSolidBooleanMass(boolean, {
+  densityKgPerM3: 1000,
+  maximumCells: 27,
+});
+const report = cad.validateAxisBoxSolidBooleanMass(result);
+```
+
+`boolean` is the complete current owned Boolean result. The operation validates it once and retains all sources, Models, native Face/Shell/Body/material proof. Result fields are boolean/options/bodies/total/report. Each Body measure uses its original Body ID; total uses bodyId:null. No geometry is moved or reconstructed under a fake extrusion family.
+
+Options require positive finite density at most1e6kg/m3 and the fixed cell limit27. Density is uniform and caller-declared. Units are masskg, centroidmm, centroidal inertiakg*m2. Empty material has mass0 and null centroid/tensor, with no positive-definite claim.
+
+## Exact integration and output conversion
+
+Only occupied cells contribute. Cell volume, first coordinate moments and second/cross moments are exact fractions. Total centre is first moment/volume. Subtracting the centre's outer product gives exact central second moments. Multiplying by declared density and exact integer divisors1e9/1e15 produces mass and SI inertia. This avoids overlapping operand double-counting and floating cancellation for translated geometry. Cavity removal and disconnected parallel-axis terms follow the actual cells.
+
+Returned mass, centre and six symmetric upper-triangle tensor entries use nearest-even conversion. The lower entries mirror the upper bits. Each final value retains its exact absolute conversion error and the least upward binary64 error bound. Exact zero is+0; nonzero underflow refuses. Both the exact and stored binary64 tensors must have positive leading principal minors for nonempty material. This certifies the admitted coefficient model and the reported matrix, not an arbitrary floating geometry evaluator.
+
+## Verified examples
+
+| Example | Evidence |
+|---|---|
+|10x20x30mm box, density1000|mass0.006kg, centre[5,10,15]mm, tensor diag[6.5e-7,5e-7,2.5e-7]kg*m2|
+|Density2000|exact mass and tensor double|
+|Overlapping union|occupied material counted once|
+|Cavity|outer-minus-inner centre/moments agree|
+|Disconnected/severed Bodies|per-Body and total parallel-axis identity agree|
+|Translated asymmetric difference|exact central moments and stored tensor unchanged|
+|Empty/subnormal density|mass0 and null centre/tensor|
+|Nonempty subnormal density|actual REPRESENTABILITY underflow, old result/files retained|
+
+Independent BigInt endpoint-polynomial integrals compare all cell/raw/central/SI fractions. Exact/stored principal minors and nearest/upward conversion witnesses agree. Saved sources, requests, full results and compiled public exports reconstruct identically.
+
+## Limits and failure
+
+At most27cells,2Bodies plus total,60logical final/error conversions and3840search steps. Private arithmetic remains bounded to200koperations/GCD,8192-bit integers and5000-character fractions. Own copies use1Mvalues/depth64/arrays8192/fields64/strings262144, with no getter execution or sparse/foreign/cyclic data. Actual maxima were56757operations,9416GCD steps and42float conversions. New root D0/D1/source calls are0; inherited parent work remains in the full proof.
+
+INPUT/BUDGET/BOOLEAN/BINDING/REPRESENTABILITY/OWNED diagnostics preserve actual parent causes. Whole owned validation rebuilds every moment, SI value, error, PD witness and count. Invalid density, stale parent, altered values or exhausted limits fail atomically.
+
+## Remaining work
+
+[#1118](https://github.com/barocss/barocss/issues/1118) will analyze principal moments and axes for the stored tensor. It is selected, not yet native verified. Nonuniform/physical material density, arbitrary curved/rotated/floating Solid properties, physics pose conversion, manufacturing tolerance and general eigenvector/global-error certification remain separate.
