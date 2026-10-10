@@ -100,3 +100,133 @@ Completion: exact clean parent→child14path handoff, affectedgates/publicsource
 | actual1134-retained-generated-pole-edit.json (actual1134-edit-provenance-data) | 9427 | `3948ccee76f395d91ca23dab74a1dfdff801cea840202b0a9c580dd49f49726d` |
 
 Status: PLANNED. Provider availability has been checked. New consumer function, codec, build and browser acceptance remain UNRUN. Root owns the next readiness and final before-code contract.
+
+
+# #1397 SELECTED private readiness BEFORE CODE
+
+Root selects exact clean installed parentdc133251f835bd4e432586cc580971b440331afd/tree /Users/user/.codex/worktrees/qualified-body-babylon-1382/barocss/branchcodex/issue-1382-qualified-body-mesh-babylon. Actualleaf73de3b68683f740c04eec3f47ec68fc18c765f28 equalsadopted1378. Baseline11827/current41maps/ownDISTabsent. This prefix controls older draft/proposedparent labels below. Select dedicated2MiB1Mcodec original451ea4 algorithm names/contextonly, exact names/8pins203603B/fourwholepositives/three fixedMAINmutants/sevencodecrefusals/7directwholemax/8successfuldecode19copy/signedcold4 sameprocess0native. Work envelopeBUDGET phase is occurrence-or-canonical combined, not proven occurrence-only. ExactModels2 eachobjects3; allfullsource/AST/derivative endpoint/C0/ideal-vs-stored DATA preserved.
+
+External five files ONLY in curve-interval-private-readiness/:private-json.ts+codec-static.json(codecwriter),consumer.mjs+run.mjs+consumer-static.json(consumerwriter). Rootownsbaseline/pins/IssueWiki/actualFIRST. Helpers onlyNode22--check/esbuild.transform grammarthenSTOP, independentreview beforeRootFIRST. Node22heap4096MiB/180s/8MiBstdout/128MiBreserve. OrdinarypublicCAD sourceABSvirtualentry/writefalse bundle/externalcodec/noalias/nointerop/noengine/ownDISTabsence. No productAPI/newmap/newdata/package/git/build/renderer changes. Rootactualfirstfailure preserved; noalternate mutation/producer/evaluator/oracle/nativecampaign. Publicsource/emitted/schema/profile/cold-admission/fresh-process remain laterUNRUN, #801HELD/no productpushPRnpmrelease.
+
+# #1397 private readiness contract draft — static only
+
+Root must publish the selected before-code contract before executable files are written. This document reads the existing OPEN Issue1397, actual Git blobs, public source and literal JSON files. No codec/provider/import/bundle/type/build/browser operation was executed. Static JSON inspection and hashes are evidence of the saved input, not native validation acceptance. Root owns the first private execution and later public freeze.
+
+## Actual source availability and fixed-parent requirement
+
+Read-only shared integration HEAD was first captured as `d71c50f46b45c12d023df870228e7bf55b14df85`, then advanced during this audit to `4ae895123bd37238599f1ad4f6b7db2a2b8e76ba`. No shared writes were made. Root must select one clean installed immutable author parent containing the required closure; do not use a moving shared tree for execution or transplant an old map count.
+
+CAD1378 native `413df48a5b9f5fe13f949115261d97221a512050 → 2e8c683447e9aae289008061d1e2b57b4d35c335`, adoption `0f17e67278e128f47c6fae03e0a621894f54f264`, is an ancestor of the first captured shared HEAD. Native/adopted/current source leaf all have Git blob `73de3b68683f740c04eec3f47ec68fc18c765f28`, SHA256 `42c1347be0572b64b058e7c812368b2ff083abf9f0a7b72469f33d98957dae4b`.
+
+Actual sources under packages/barocss-cad/src:
+
+- source-curve-interval-extraction.ts: actual result/report declarations at212/146; whole validator at910–921; strict native snapshot at242–287; recursive comparison at289–300.
+- index.ts399–400: runtime extractSourceCurveInterval, validateSourceCurveIntervalExtraction, SourceCurveIntervalExtractionError, DiagnosticCode; types Request/Patch/Report/Result.
+- curve-knot-insertion.ts93: internal trusted coefficient helper used by the source leaf. It is not a public index export; the consumer must not import or call it.
+- qualified-body-json.ts in interop: immutable adopted source SHA `451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683`. Copy its algorithm into a dedicated external private codec with names only; do not edit the shared codec.
+
+Exact public call form is `validateSourceCurveIntervalExtraction(input:SourceCurveIntervalExtractionResult):SourceCurveIntervalExtractionReport`. It safely snapshots the exact8 root fields; internally calls extractSourceCurveInterval(owned.request) once; compares the complete owned result using Object.is for all leaf values; returns an independent snapshot of expected.report only. The full supplied owned native remains the admission authority. Never replace it with the returned report or call the constructor independently.
+
+The operation schema has TWO complete Models, originalModel and model, each with3 objects; selectedObjectIndex1. There is no invented third Model field. Preserve the unselected Curve and Surface at indices0 and2 unchanged.
+
+## Exact original authority and role
+
+The exact donor directory is `/Users/user/.barocss-ai/v3/evidence-source-curve-interval-cad2/demo-output.retry1`. All8 original files total203603 bytes. Only the four `.result.json` files are matching whole-validator positives (169980 bytes). Two oracle files (22900 bytes) and actual1134 request/edit pair (10723 bytes) are comparison/provenance DATA, not extra interval admissions.
+
+| Original file | Role | Bytes | SHA256 |
+| --- | --- | ---: | --- |
+| main.result.json | whole-result | 41274 | `67e432d23d13b6ef76e300a1e08324ad55946d5ab4e1bb1c994936ec61dd9a97` |
+| quartic.result.json | whole-result | 17299 | `7e55bf6ea8a2ec23ea55c0c2997e95ca831520d4f8ec6225b1e3ded7fcc40a76` |
+| c0.result.json | whole-result | 15025 | `2a1606cefeb4f283acc17d4adb22362dad5681fba0d367e87640f5010cf2cd08` |
+| capacity.result.json | whole-result | 96382 | `cba552a6f057419192bd4ebc623952743f2b52193fb5b590975dfa2fe530a745` |
+| main.independent-math-oracle.json | oracle-data | 21784 | `271b83492acfbfda4bc40098189df1141725fd09822479cc1aaf2f21badc4821` |
+| c0.independent-math-oracle.json | oracle-data | 1116 | `8ee28ee3da03a4b4dee3bbb787bdfe13c5a00ac86d9944d488a1280ec95c8357` |
+| actual1134-retained-generated-pole-edit-request.json | edit-provenance-data | 1296 | `fffd8e1d783808bd7303aa6870c0fce7a6017e8ce3969ddf818c902edcd14e24` |
+| actual1134-retained-generated-pole-edit.json | edit-provenance-data | 9427 | `3948ccee76f395d91ca23dab74a1dfdff801cea840202b0a9c580dd49f49726d` |
+
+Read all literal bytes with fatal UTF8; check length/SHA before and after every refusal. JSON DATA may be parsed by built-in JSON.parse without changing text or invoking native functions; record this separately from codec pass counts. Keep actual1134 request association to edit.request and interval output source/selected ID, but never run the source editor/its validator or manufacture a fifth interval result. Do not rewrite positive JSON/source, normalize signs or perturb donors.
+
+## One bounded private positive flow
+
+For main→quartic→c0→capacity, each exactly once:
+
+1. Strict dedicated JSON decode of the full original result; compare Object.is with literal JSON.parse reference.
+2. Descriptor-safe copyA and independent copyB of decoded native; compare every field/value/order/sign to the original, observe no mutable aliases between input/decoded/A/B or prior cases.
+3. Call the matching public whole validator ONCE on A. Retain A. Compare actual returned report to A.report with Object.is; verify independent mutable references. Recopy the returned report through the dedicated codec and compare again.
+4. Apply pure stored-exclusive UTF16 patch splicing only. Require three fields weights/control-points/knots, source slice equality for originalText, nonoverlap, exact candidate text and unchanged source spans/Model headers/order/sibling bits. No compiler, extraction, evaluator or coefficient call by the consumer.
+5. Save A alone with numeric -0 tokens and exactly one LF in original compact key order. Require exact original byte length/SHA. Reopen through strict decode and safe copy; full Object.is and reference separation. This PRIVATE cold adds zero native calls. Do not save profile/report-wrapper metadata as native data.
+6. One local deliberate copyB coefficient mutation proves A/report/cold/input/cross-case isolation. Preserve the original donor and accepted A/report. Original sign paths and all accepted references are captured for later refusal retention.
+
+Retain four complete accepted native/actual report pairs once, plus compact copy/cold/alias/sign witnesses and actual per-pass metrics. Expanded evidence is not a new native2MiB input. Actual unsigned telemetry/time/RSS stays outside normative native/report data.
+
+## Saved native details to assert without new math
+
+Full exact8 root: request/source/originalModel/model/originalCurve/curve/provenance/report. Report schema `barocss-source-curve-interval-extraction-report`, version0. Complete Source0/schema0/mm retained; no authoredXYZ conversion. Parameter map exactly kind identity, formula u=t, d1Factor1. Original request bits and effective endpoint bits have distinct roles.
+
+| Case | Degree | Original→output poles | Stored stations | Helper count | Numeric -0 in full original |
+| --- | ---: | --- | ---: | ---: | ---: |
+| main |5|8→7|5|2|18|
+| quartic |4|5→5|3|1|197|
+| c0 |5|11→6|3|0|117|
+| capacity |1|64→62|123|0|1069|
+
+Quartic start requested +0, effective/domain/output start -0, origin original-domain-endpoint/adoptedOriginalEndpointBits true. C0 start requested/effective -0/interior-request; first stored originalD1 refused-c0 while outputD1 evaluated and relativeDerivativeDifference null. Capacity original domain starts -0; retained domain[1,62]; original C0 endpoint refusals versus clamped output evaluated states remain distinct. Preserve all input/refined/lower/upper/output D0+D1 unions and nulls in stages/witnesses, not just ordinary observations. No derivative-normal, G1/G2, global/tangent/shared continuity certificate.
+
+Stored report directCounts are AUTHOR work DATA: total ordinary observations134; curveD0Count292/curveD1AttemptCount292/evaluated160/refused132 across four originals. These include cut witnesses and do not equal private caller work. Consumer direct extraction/evaluator/coefficient/oracle calls0; matching-validator7-attempt plan below does perform inherited reconstruction internally.
+
+Oracle main: idealWholeRestrictedHomogeneousIdentity true/ideal48coefficients nonzero0; stored42/48 nonzero/actualStoredExact false. Oracle c0: ideal24/stored24 nonzero0/actualStoredExact true. Keep full rational witness/hashes/stages and secondTemporaryOverflow DATA unchanged. No rational replay/hash recomputation. Do not insert actualStoredExact into native report or infer source certificate from ideal identity. Preserve native quality.geometricValidity not-certified, localShapeObservations true and all original false globalShape/globalBinary64/topology/solid/G1G2/manufacturing/editor/persistence/publication flags.
+
+## Exactly three fixed native negative attempts — selected before execution
+
+Fresh dedicated copies of unchanged MAIN A, independently modified one field each:
+
+1. `$.source += ' '` (one ASCII space); request unchanged.
+2. `$.provenance.patches[1].replacementText += ' '`; precondition patch.field is control-points, original offsets416..574 and candidate binding unchanged otherwise.
+3. `$.report.quality.globalShapeErrorCertified = true`; precondition false, not a new field/schema.
+
+Call matching whole validator once on each candidate, at most3. Snapshot candidates before call; compare their full values/signs afterward, plus all4 accepted A/report/full source/model/plan/stage/maps/native witnesses/references/original and cold pins after EACH. No alternate mutations/search or author refusal matrix.
+
+Source-derived EXPECTATION, currently UNRUN: SourceCurveIntervalExtractionError/OWNED, exact message `Source Curve interval extraction: Owned source, Models, plan, stages, maps, native witnesses, stations, counts or sizes changed`, no cause. All3 preserve unchanged valid requests and reach the complete comparison at919–920. Reconstruct failure is a distinct OWNED message with actual original cause at916–918; preserve if encountered, do not relabel it. Any unexpected acceptance/class/code/cause or positive mismatch: save FIRST full raw receipt and stop; Root decides the bounded next step.
+
+## Dedicated private codec and seven controls
+
+Proposed fixed exports for the external writer:
+SOURCE_CURVE_INTERVAL_LIMITS; BaroCadSourceCurveIntervalExtractionReadError; same-name DiagnosticCode const/type; parseSourceCurveIntervalJson(text)→{value,metrics}; copySourceCurveIntervalOwnData(input)→{value,metrics}; sourceCurveIntervalUtf8Bytes. Metric types preserve adopted strict-json-decode/descriptor-own-copy fields. Dedicated algorithm identical to the old codec except frozen family names/context. No public product API exists yet.
+
+Fixed quotas:{utf8Bytes:2097152,utf16Units:2097152,values:1048576,depth:64,recordFields:64,arrayElements:8192,stringUnits:262144,keyUnits:128}. Raw UTF16→scalar UTF8→grammar; own descriptor/prototype/finite/occurrence/depth→canonical plusLF. Getters/toJSON/coercions0; strict decoded duplicate/scalar Unicode/numeric -0; aliases copied per occurrence, ancestor cycle refused. No Proxy guarantee; input arrays dense/plain records only. Source compiler separately262144/Model≤16, native limits≤64 poles/70 knots/2 cuts/10 insertions; reader does not widen them.
+
+Predeclare exactly7 private codec refusal attempts (zero matching native calls):
+
+1. parse spaces×2097153: BUDGET rawUTF16 before grammar.
+2. parse é×1048577: BUDGET rawscalarUTF8 before grammar.
+3. parse `{"report":0,"\\u0072eport":1}`: JSON decoded duplicate.
+4. copy small plain enumerable own getter: OWNED/getter0.
+5. copy small plain ancestor cycle: OWNED.
+6. copy `{padding:Array(1024).fill(Array(1024).fill(0))}`: BUDGET combined occurrence/canonical boundary. The2MiB codec may hit canonical before per-occurrence; preserve exact FIRST message/partial metrics and never call it a proven occurrence-only refusal. No4MiB quota-phase transfer. If an occurrence-only proof is required, Root must separately freeze a proven input; no search now.
+7. copy `{padding:Array(8).fill('x'.repeat(262144))}`: BUDGET canonical UTF8/UTF16 plusLF with permitted string lengths and small occurrence count.
+
+Use RECORD envelopes already compatible with later owned public dispatch. Record actual dedicated class/code/message/cause, getter0 and unchanged accepted state, no assumed same-family rewrap. Do not charge these failed attempts as successful decode/copy metrics. No public kind/schema matrix until the measured public freeze.
+
+## Exact work ledger and limits for Root FIRST
+
+- Matching whole-validator attempts:4positive+3negative=7 maximum; actual positive return report4; no extra cold/native/provenance/oracle call.
+- Successful dedicated decode:8 (4initial+4cold). Failed decode attempts3 controls; total11 entry attempts.
+- Successful dedicated copy:19 (8A/B+4returned-report+4cold+3negative-preparation). Failed copy attempts4 controls; total23 entry attempts.
+- Three changed native copies are ordinary successful preparation copies; they do not add positives. DATA built-in JSON parses separate from these metrics.
+- Four signed native-only cold files; zero native cold replays. Three negative actual native outcomes +7 codec outcomes =10refusals, getter0. If a prior positive/copy fails, report exact partial counts instead of finishing expected totals.
+
+Runner owns ONE ordinary public @barocss/cad source bundle plus external dedicated codec, no aliases/source conditions/dist fallback/runtime peers/old product example imports. Absolute virtual sourcefile avoids prior relative self-guard bugs. Snapshot immutable parent/branch/trackedfileSHA/maps/codecSHA/8pins/ownCAD+interopDISTabsence before bundle and after run; do not install or mutate shared branch. Capture actual source closure/metafile, public validator source/hash and static callsite in consumer; actual direct ledger7 is not hidden-kernel instrumentation.
+
+Import-inert CLI `node private-readiness/run.mjs --output <ABSOLUTE_FRESH_DIRECTORY>`; require fresh output, Node22, record argv/node/cwd/baselines before actions. write:false esbuild ESM/source only; consumer Node --max-old-space-size=4096, timeout180000ms/maxBuffer8MiB. Save rawfirst stdout/stderr/status/signal/error/time/RSS/graphs/partial signed failure before assertions. Runtime budget is a watchdog, not a native acceptance cap. Results169980B plus comparison-data33623B are small; no redundant full-native-per-refusal dumps or massive generated matrices. Root may change watchdog before execution if required, not hide timeout failures.
+
+## Disjoint future private file ownership and start/done
+
+All executable writes wait for Root Issue/Wiki before-code marker. Proposed directory `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/curve-interval-private-readiness/`:
+
+- codec writer:private-json.ts and codec-static.json only.
+- consumer writer:consumer.mjs/run.mjs/consumer-static.json only.
+- Root:baseline/pins metadata, chosen clean installed tree, first capture directory/summary/public final freeze. No product functions/SDK/verifier/type/data/manifest/README files in this prerequisite.
+
+Start requires clean fixed parent with equal native/adopted leaf+helper/barrel closure, literal8pins, installedNode22/no ownDIST and immutable codec template hash; Root published selected mutation/control/API/count/ownership contract first. Writers Node grammar/transforms only thenSTOP. Root FIRST functions after independent static review.
+
+Done is measured source-only4whole-positive/3unchanged-request mutations/7codec controls/actual directcounts/copy/decode/cold/isolation/error/sign/pins/0dist/0peers. Report first failure and exact unknown scope. Publicparse/ownedread/cold extra eligible calls, public error/profile/types/currentmap addition/source-emitted acceptance remain future UNRUN. No producer/helpers/math/oracles/nativecampaign/browser/GPU/sharedadoption/release/#801 unhold.

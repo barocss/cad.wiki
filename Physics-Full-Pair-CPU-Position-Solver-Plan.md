@@ -61,3 +61,7 @@ Duplicate ALL-state searches: PHYS-ENGINE+solver24,active-set+physics2,position+
 - 데이터만 추출한 입력 recipe SHA256은 `68fe22cd23a68117c35602456c3d0e7acd9dfa2d7d799486a6b7222abbf03d8e`다. JSON의 13필드와 해당 raw 936B의 일치를 확인했다. 새 SAT·솔버·참조·월드는 실행하지 않았다.
 
 계산법은 cold dual 활성 기저 방식으로 구체화한다. [기존 QP 구현 문서](https://search.r-project.org/CRAN/refmans/quadprog/help/solve.QP.html)는 이 계열의 참고 자료다. 그 구현을 가져오거나 같은 안정성을 입증한 상태는 아니다. 독립 참조는 입력만으로 시작하는 정확한 Phase I LP와 primal feasible-start QP를 검토한다. 최종 알고리즘·rank/dependence 인증·카운터 증가 위치·오류 우선순위·리터럴·참조 ABI는 아직 계약 고정 전이다. 이 선택을 측정된 솔버 GO로 표시하지 않는다.
+
+## 병렬 설계 기록
+
+[상세 source-only 설계와 남은 계약](Physics-Full-Pair-CPU-Position-Solver-Design)에 세 에이전트의 계산법, 독립 검증법, World/ABI 및 15개 core 입력군을 남겼다. Root 선택과 초안의 차이도 명시했다. 아직 새 구현이나 계산 결과는 없다.
