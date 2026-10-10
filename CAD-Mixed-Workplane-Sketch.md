@@ -1,6 +1,6 @@
 # Mixed Workplane Sketch Intent and Native World Curves
 
-Status: #1161 selected after native1148/1158; exact owner contract preparation is active. No implementation or executed pass. Requirement SK-01/SK-03/SK-08 under #531/#547/#548; the full commercial129-requirement target remains.
+Status: #1161 selected after native1148/1158; exact native contract is frozen before code; implementation starts. No implementation or executed pass. Requirement SK-01/SK-03/SK-08 under #531/#547/#548; the full commercial129-requirement target remains.
 
 ## User outcome and actual missing operation
 
@@ -35,3 +35,11 @@ CAD owns only declared package/example paths in a new immutable-parent owned che
 [#1161](https://github.com/barocss/barocss/issues/1161) was created after Wiki ed85d1c and a fresh925-Issue all-state audit. Read-only source checks confirm all three providers and the unchanged proper-frame gate. The selected future witness interleaves [Line, directedArc, Polyline, Rectangle, clockwiseFullturn] in authored order on a genuinely translated-oblique plane. Actual affine schedules are3+3+5+9+9=29observations; local1158Arc schedules are5+17=22 and remain separate. These are prepared fixture counts, not executed evidence.
 
 Proposed Arc roles always retain two ordered endpoint IDs, even when both fullturn coefficients coincide; closure roles can change without merging IDs or inventing topology. Endpoints bind actual pole0/2n and parameter0/n. Centre stays construction-only and radius a dimension intent, never a native pole/parameter. A world centre expression needs explicit guarded arithmetic/proof in the final contract; do not manufacture a constant Curve for it. Point budgets must count mixed centre+endpoint roles explicitly while preserving narrower original583 admission. The exact format/API/path/budget/copy/source/error/codec/count/transition contract is still being finalized before code.
+
+## Frozen native execution contract — #1161
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1161#issuecomment-6094007446) starts at native4dde61ac in a new owned checkout. Seven declared package/example paths: new shared internal frame gate and mixed document leaf, exact1148frame extraction, internal958mapPoint export with body unchanged, additive index/README and new demo. Public runtime7/type5, existing frame type retained, new explicit mixed format0/mm/rad and nine-field authored document. Exact profiles/edits/output/role/report/copy/codec/counts frozen in Issue before code.
+
+Eight profiles and128 TOTAL authored points; arc centre+two endpoint IDs count3, radius ID is dimension and rectangle closing row is not an extra point. All authored IDs are globally distinct, world IDs complete/stable/disjoint; fullturn keeps two endpoint IDs and changes closure roles without merging identity. Actual583linear subset plus1158arc+owned then958world+owned, original mixed order, separate affine1016/arc136 observation caps. Centre uses actual guarded internal affine point arithmetic and retained axes proof; no native Curve pole/parameter/D0 fiction. Original local/child sources aggregate4MiB and authored JSON262144bothunits; empty and no-op reconstruct correctly.
+
+One primary affected build/new actual mixed oblique/source/file/cold/owned/compiled flow. A focused1148 API witness compares the whole prior first-native result against pinned SHA256e551eca42ec427e04e0e4f8608dfb468db757bc1d5e20e12ad3becaff477c2eb plus original reflection error, protecting frame extraction without replaying old producer. Planned29world+22localArc samples remain unexecuted until the new flow. No native/merged/consumer pass or exact global circle/rigidity, region/Face/Solid/constraints/UI/manufacturing/release claim.

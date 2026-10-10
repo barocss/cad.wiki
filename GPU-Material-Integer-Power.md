@@ -41,6 +41,10 @@ The new flow must actually compare original pow sources and explicit products fo
 Native completion records exact immutable SHA/parent, actual limits and first outcomes. Use `actualGL:false` for CPU preparation; do not bypass current genuine browser-policy denial or substitute another target's GL result. Sole Integration adopts once and immediately announces code availability; later consumer/editor checks and broader numerical/release validation remain separate. No product push/PR/npm/deploy, broad suites/readers/packed parity, Review or extra Work/schedule.
 
 
+## Tracked candidate
+
+[Issue #1164](https://github.com/barocss/barocss/issues/1164) was created after Wiki preparation d0446ba/published2dfb136 and the duplicate checks above, assigned to easylogic. The GPU author owns the exact before-code parent/diagnostic/public API/one-flow freeze and selects its own ready order. Radians #1152 is now code available at local1d66ae0a; current validation remains separately pending. Native92c0907b and its first failure are retained. No pow implementation or executed acceptance is inferred from Issue creation.
+
 ## Before-code freeze — Execute GPU #1164
 
 Clean parent92c0907b729acd07201201c599929e26cdbee606, existing isolated `/Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss`, new branchcodex/gpu-material-integer-power. Exactly compiler/README/new material-integer-power-demo.mjs. Actual public compileMeshMaterial refused the complete intended pow source SYNTAX[78,81), while its explicit left-associated product compiled. Saved before-code.json. Parent radians1152 is now actually integrated and CPU-validated at1d66ae0/receipt6094008752; use its immutable source, not a replay of its native flow.
