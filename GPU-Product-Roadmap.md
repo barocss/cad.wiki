@@ -630,3 +630,7 @@ Generic geometry #1181, hierarchical shared-resource scene #1182 and original-wo
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1187 CPU source-Number nearest front-triangle selection code adopted atop1182; current flow/GL pending, native63-export scope separate and browser denial preserved. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+## New actual CAD Body availability — #1301
+
+[Native provider/compatibility assessment](GPU-Source-Qualified-Face-Scene#actual-restricted-translated-strip-body-provider--1301-native) records genuine restricted Body51821d21, adoption PENDING, six entire Face material proof and complete Source0 Models [16,2]. Existing GPU1072 forward/five-object/untrimmed-Support profile cannot consume it by cast, truncation or retagging. Native authority is preserved; no actual GPU Body caller or compatible clipped-face tessellation/identity contract is yet selected. Loader's current lower-strip viewers remain their own whole-Support scope. Three bounded helper audits and root inspection advance future complete-source/trim/basis/budget/acceptance preparation; no new Issue/API/render proof, producer replay or current graphics-policy restoration is inferred.
