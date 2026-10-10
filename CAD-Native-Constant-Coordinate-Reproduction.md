@@ -2,7 +2,7 @@
 
 Issue [#1217](https://github.com/barocss/barocss/issues/1217).
 
-Status: native complete at `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4` for #1217. FIRST affected build and FIRST genuine source/file/public-emitted flow passed. One qualified handoff submitted to sole Integration; current-root/consumer validation and publication remain separate. Original before-code history and first failure below are retained.
+Status: native complete at `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4` for #1217. FIRST affected build and FIRST genuine source/file/public-emitted flow passed. The qualified native delta was adopted once at local merge `673ac26f95fe9f36088f741eaf365d3c400893ac`; integration validation pending. Current-root/consumer validation and publication remain separate. Original before-code history and first failure below are retained.
 
 ## Actual failure and scope
 
