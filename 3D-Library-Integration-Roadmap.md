@@ -28,6 +28,7 @@ The owner also requires ongoing dependency checks and progress sharing. Three ag
 | Canvas2D | [Canvas2D roadmap](Canvas2D-Product-Roadmap) | Declared retained scene fills/backgrounds and subsequent unmet product requirements |
 | Viewer | [Viewer module plan](Viewer-Module-Plan) | Qualified selection, direct display pose and new declared consumers |
 | Physics | [Physics roadmap](Physics-Product-Roadmap) | Bounded cloth discovery → CPU world → GPU mesh → Viewer → demonstration gates |
+| AI Render | [AI UI roadmap](AI-UI-Product-Roadmap), [shared definition contract](AI-Render-Shared-Definition-and-Host-Workflow) | Actual @barocss/render descriptor/host-owned complete-screen workflow; distinct from 3D Render Editor |
 
 ## Verified local completion
 
@@ -130,7 +131,7 @@ After1027/1030/1034/1036/1055 acceptance, five more clean unused frozen GPU work
 
 ## Merged code — integrated validation pending
 
-This table is distinct from Verified local completion above. Current executed partial CPU evidence for #1017 is stated below. Other unrun integrated consumer/browser/file/recovery checks remain pending. Native author proof and first failures are preserved. Every row has an explicit follow-up in open[#674](https://github.com/barocss/barocss/issues/674).
+This table is distinct from Verified local completion above. Current executed partial CPU evidence for #1017 and build/API compatibility for #1126 are stated below. Other unrun integrated consumer/browser/file/recovery checks remain pending. Native author proof and first failures are preserved. Every row has an explicit follow-up in open[#674](https://github.com/barocss/barocss/issues/674).
 
 | Issue | Actual local merge | Scope / available dependency | Merge receipt | Integrated validation |
 |---|---|---|---|---|
@@ -188,6 +189,7 @@ This table is distinct from Verified local completion above. Current executed pa
 | [#1078](https://github.com/barocss/barocss/issues/1078) | `2b5a4d3b04882b04013dfeb4efa1445ed6f3395d` | 11 interop paths; optional original uniform Curve entry and exact source/publish maps | [receipt](https://github.com/barocss/barocss/issues/1078#issuecomment-6092536220) | Current affected builds passed in1017; own runtime cases pending |
 | [#1125](https://github.com/barocss/barocss/issues/1125) | `402e7922a67e65c78d0fab371c9e7c79e9dd5b02` | 4 CAD paths; signed-axis/integer-translation mass frame with exact declared-density authority | [receipt](https://github.com/barocss/barocss/issues/1125#issuecomment-6092536545) | Current CAD build passed in1017; own mass frame runtime flow pending |
 | [#1133](https://github.com/barocss/barocss/issues/1133) | `dc6f5006a4603ff9729c867deae341cc9b087b13` | 12 CAD Editor paths; native friendly names and one history entry, geometry/IDs retained | [receipt](https://github.com/barocss/barocss/issues/1133#issuecomment-6092746747) | Pending current editor UI/file/recovery; controlled option refusal is not device loss |
+| [#1126](https://github.com/barocss/barocss/issues/1126) | `3751c01ae6d71c5d4028479cca0ea20880a5399b` | 8 AI render paths; shared private definition and copied public descriptor; host permissions retained | [receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229) | Current affected build/compiled API/scenario import passed; current declaration/browser checks pending |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -213,7 +215,7 @@ These are open674followups, not unexecuted passes or code dependency blockers. N
 
 ### Current serial integration checkpoint — 2026-10-10
 
-Current local develop: `dc6f5006a4603ff9729c867deae341cc9b087b13`. The earlier 12 verified scopes remain separate from 54 merge-first code Issues with pending integrated checks. Existing #1017 has the explicit partial CPU follow-up recorded below.
+Current local develop: `3751c01ae6d71c5d4028479cca0ea20880a5399b`. The earlier 12 verified scopes remain separate from 55 merge-first code Issues with pending integrated checks. Existing #1017 has the explicit partial CPU follow-up recorded below.
 
 - [ ] #1093: current whole-source Surface edits, complete inventory and genuine native Save/Open/re-edit, refusal/history/draft/focus/recovery. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126).
 - [ ] #1092: current library build and pure mixed source/API/qualification/cold-file checks. Native `actualGL:false` and `appMixedMode:false` remain explicit. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499). Actual mixed app acceptance belongs to #1099.
@@ -348,3 +350,11 @@ Executed current result: maps28, actual own emitted JS162 (CAD155 + interop7), o
 Owner-requested cleanup removed four more clean, unused historical copies: barocss-operations, barocss-parallel-operations, barocss-direction and barocss-v3-redesign-9a3073. All HEADs are ancestors of local develop. External link/open-file and current-role checks found no use. All1420 original named branch refs and four exact backup refs are preserved. Failures0; no force removal. Final snapshot65 registered/10 locked/0 missing directories can change during concurrent author work. Integration HEAD and inherited render/kiosk hashes were unchanged. Active authors, dirty helpers, pending native checks, paused629, Review and Release remain. `/Users/user/.barocss-ai/v3/worktree-cleanup-20261010-next/report.md`. No cleanup schedule was installed.
 
 Next existing candidates under read-only readiness audit: #1126 AI renderer definitions and #1131 full native mass/principal Three target. Their immutable ranges, actual current bases and native proofs must pass before serial adoption. This does not assign a fixed order or prove readiness for Viewer chains or other targets.
+
+### #1126 shared renderer definition available — 2026-10-10
+
+Exact native235164d3→d2227e88/one commit/eight paths merged once at **3751c01ae6d71c5d4028479cca0ea20880a5399b**. All current bases and merged child blobs match. Inherited private render version/kiosk hashes and root/lock/policy remain intact. Immediate Execute Render/Planner notices were tool-accepted; read acknowledgment was not observed. [Adoption/current minimum compatibility](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229), [pending focused checks](https://github.com/barocss/barocss/issues/674#issuecomment-6092797276).
+
+Current Root Node22.22.0 affected build passed first0. Actual public self-package import resolves dist/index.js, and the real ai-ui scenario imports the new descriptor successfully. DefinitionVersion1/default name-save/configured name-topic-review-edit-confirm/request-ui-v1 were checked. This is current build/API/scenario compatibility only; new declaration consumer/current browser/session-retention checks remain pending. Native Node22.19.0 authored browser/type proof and its three driver repairs remain separate. Zero current model calls; no actual AI quality/latency, arbitrary remount focus, streaming or release claim. The native author working copy has been removed elsewhere; its branch/immutable commit/receipt remain, so no fresh author-clean status is claimed.
+
+Next existing ready-range audit continues with #1131 original native Solid mass/principal Three host and its real current dependencies. No new Issue is needed while eligible handoffs exist.
