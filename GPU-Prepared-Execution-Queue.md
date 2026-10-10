@@ -511,3 +511,10 @@ Future consumer acceptance remains Render-owned: independent eight-corner projec
 [CAD Editor #1326](https://github.com/barocss/barocss/issues/1326) explicitly uses existing Viewer pickGeometry/fitNativeDocumentBody/fitGeometry and three editor-owned paths. The trusted Canvas double-click gesture owns its actual pointer/capture/stale/native fit handling; it requires no new GPU provider or renderer. Historical [#517 receipt](https://github.com/barocss/barocss/issues/517#issuecomment-6058340445) remains held for paused #629 and excluded broad campaigns, not an unclaimed ready GPU card.
 
 Current own native bounds and renderer/picking checkouts are clean. No new READY owned source/compiler/backend requirement was established from these actual contracts. Preserve genuine graphics policy and caller/producer gates; no browser retry, native/build/flow replay, source cap change, repeated handoff or new speculative Issue. When these states are unchanged, no further Wiki edit is needed.
+
+
+## Source1 Frame consumer and Body ingestion native receipts
+
+[Actual Source1 Frame delivery](GPU-Source-Scene-Bounds-Plan#actual-source1-frame-consumer-delivered--1323) now records Render native `7e963ddd` / adoption `40da4fe2`, eight exact compared blobs and separate native CPU/default desktop/file evidence. This is actual #1320 consumer delivery; Source2/general/CAD Frame and protected GPU graphics gates are unchanged.
+
+[Body ingestion native delivery](GPU-Source-Qualified-Face-Scene#complete-body-ingestion-native-delivered--1321) now records Loader `57dec186` and preserved full native/copy/source/-0/file authority; exact adoption is pending. #1325 still requires real trimmed-six-Face packet availability. New CAD #1327/#1328 plans have no qualified output receipt and do not establish a GPU producer. No new READY owned grammar/source/backend requirement is identified; preserve actual gates and avoid repeating completed receipts or unchanged Wiki edits.
