@@ -184,3 +184,10 @@ PLANNED until sole Integration adopts exact #1148 and a clean compatible parent 
 ## Surface-consumer provider chain:1139 adopted,1147 still missing
 
 [Exact parent availability](GPU-Native-Surface-Edit-Mesh#exact-parent-loft-code-available--1139) at17848126 confirms four unchanged1139 native blobs. New-construction piecewise Loft is code available with its true original-station/C0 limits; integrated current checks pending. It does not implement the wide complete-source writer. Native1147 is not an ancestor at this head, so prepared1149 and independent1148/1159 gates are preserved. No stale recipe, derivative normal, renderer/API pass or producer replay is manufactured.
+
+
+## Completed ready authoring/consumer chain; concrete remaining gates
+
+Actual shared1147/1148/1161 code made1149/1159/1172 READY. GPU immediately implemented allthree native CPU/file compositions: native68dad2d0 Surface16accepted14refusals, finala6a79149 linear14accepted20refusals and native8bd81414 mixedArc16accepted14refusals, exactscopes/firstchecks/handoffs in canonicalpages. EarliermissingCAD gates are superseded for those codeproviders; currentIntegration/GL/editor/publication checks stayseparate.
+
+Fresh nextgate audit:1018actualcaller stilldoesnotneed per-leafmaterials,1019query isViewer-owned/existingGPUseams suffice,999publicgranular absent and1003numericGO absent. Same-target1095/1119browser denial hasnonewrestorationreceipt. No independentnewsyntax/source/ownedtarget need isestablished afterintegerpower1164andthese consumers. Driven envelopes reuse actualmixedchild/source and do not automatically create aGPUbackendgap. Preserveclaims/evidence; no producer/parent/broadproof replay, speculativefunction orduplicatecardmerelyontimer.

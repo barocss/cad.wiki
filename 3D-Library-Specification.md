@@ -1,3 +1,11 @@
+## Current library compatibility only — 2026-10-10
+
+At exact shared **08fd74740f7a8eddbe7bbed547b0ce713f61cd32**, [Integration6094359559](https://github.com/barocss/barocss/issues/674#issuecomment-6094359559) records first actual Node22 build:library0 for CAD/GPU/Viewer/CAD Editor/Render Editor/CAD interop and33matchingmaps/allprevious31preserved plus exactBabylon/Pixi entries. This is library build compatibility only. Current1138/1142typed-consumer/runtime/browser/pixel/file/recovery gates remain unrun; IssuesOPEN. Native/source/compiled target receipts retain their original heads; no librarybuild is relabeled as target acceptance. No gate replay by Loader.
+
+Active next1162actualcleanparentb097ba52/48paths/40Arcfiles/finalcontract6094349332/Wikif15e83b remains unchanged; helper43fixture/controller/observer/data stable, helper4browser/verifier finishing, firstproductgates not run. Existing1160nativea57f63f8/6094261262/sole6746094261514 remains ownadoption/currentvalidationpending. Root inheritedwork and global1080 retention follow-up belong to Integration, not this Arc consumer. #801held/no productpush/PR/npm/release.
+
+---
+
 ## #1162 final contract fixed before code — 2026-10-10
 
 Next selected existing [#1162](https://github.com/barocss/barocss/issues/1162), [exact whole authority/API/camera/48paths/40pins/refusals/flow/commands](Loader-XY-Angle-Arc-Three), [freeze6094349332](https://github.com/barocss/barocss/issues/1162#issuecomment-6094349332). Actual clean merged parent **b097ba52ab6c27e6698816c8949c86dd0a9f4540**, isolatedcodex/issue-1162-xy-angle-arc-three. Real adopted1158provider and existingThreeuniform available; no dependencyonunmerged1160 or newerBabylon/Pixi wrappers. RootREADME, helper43fixture/controller/observer+40literaldata, helper4HTML/browser/config/verifier; no productcode before this freeze.
