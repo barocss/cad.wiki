@@ -1,3 +1,43 @@
+## Loader #1325 native complete; exact scoped adoption pending
+
+Immutable native **aa25a3653922cd50637d5564a7604b2e635a2b44 →314de8f35075364298c4a81e66c5a9d72674a8e1**. Managed clean tree `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`, branchcodex/issue-1325-qualified-body-mesh; easylogic. Exactly12 interop paths/708 additions; no CAD/root/lock/policy edit. Native implementation complete; bounded Issue remains OPEN for exact local adoption and its recorded follow-ups.
+
+Actual public neutral source BEFORE own DIST:187 own files/0compiled/0enginepeer/noalias/no old example. Actual emitted JS:187compiled/0ownsource. Both9read admissions+16refusals/getter0/13eligible whole attempts,36 mutable cross-copy pairs all alias0. Full source↔emitted Object.is3156393 visits/7119 numeric negative zeros equal; full original8fields/request/report/profile/typed F32positions+facetnormals/F64nativeUV/U32indices+3remaps/F64nativegap/18upperYedit preserved. Three native-only signed saved/reopened files equal original bytes/SHA. Original6pins11288189B retained. Conversion gaps stay observed separate native/extra/total, no global error claim.
+
+Actual affected CADbuild/type and interopbuild/type/lint all0. Selected strict actualpublished177declarations/noownsrcfallback/diagnostics0, all39 JS+DTS maps available. All11360 unowned tracked hashes unchanged; old38development+publishedmaps exact and old2MiBcodec451ea4 unchanged. FULL parentREADME+EXACT28suffix lines.466 generated file hashes retained in native-audit.json.
+
+FIRST failures preserved: initial virtualstdin relative filename doubled against resolveDir, exact-self guard refused BEFORE functions; one ABS sourcefile repair, guard unchanged; repairedsourceflow0. FIRSTInteropbuild2 TS7053 atreaderline127; literal key tuple `as const` type-only repair, runtime transform identical; repairedInteropbuild/type/lint0. Initial Root status.trim metadata operation lost leading space/ENOENT before functions; raw porcelain parsing repaired. No donor change, relaxed assertion or native replay campaign.
+
+Separate private Three real headed flow passed main→edited→single→doublecleanup:18visible Faces, fixed-camera2575changedpixels, measuredpeak12/eighteen geometry+material disposal events once/live0, caller246RGBApixels/disposal0/exactcaller-onlyRGBArestored. AllactualGLerrors0/runtimeErrors0. Exact original native/request Object.is1013950visits/2427negativezeros unchanged. Photos actualedited/single/cleanup1800×1282 and fullmainRGBA retained; mainphoto absent dueoriginalbadaria-label locator timeout. See private-three-receipt/audit; this is private target readiness, not newpublicrendererSDK acceptance.
+
+Integration handoff: apply exact12pathdelta only once onto current develop; preserve CURRENT complete manifest/allmapentries and CURRENT complete README. Add only optionalqualified-body-boundary-mesh map and exact28suffix. Other new family/renderer maps may have arrived after nativeaa25; do not replace current package or README with oldnativecopies. Preserve native8fields and frozen4MiB/4M quota/typed .001 contract. No positive native-constructor campaign or whole-root replay. Record actualadopt parent→child and affected verification scope; current composed#1254/#674 remainsUNRUN/#801HELD.
+
+Artifacts `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/`: native-handoff.json/native-audit.json/generatedhashes, original+repairedrawlogs/graphs/summary/threefiles/DTS, privateA/B/C actualreceipts. ProductremotePush/PR/npm/deploy/release NOTperformed.
+
+[Native receipt](https://github.com/barocss/barocss/issues/1325#issuecomment-6099931093).
+
+---
+
+## Preserved previous contracts and evidence
+
+# Private Three actual receipt
+
+## Root private Three readiness passed; public SDK gates remain separate
+
+Immutable native parent `aa25a3653922cd50637d5564a7604b2e635a2b44`. Actual contracts:6099648420/ed76207; actual lifetime clarification6099677565/560f0c1. Seven frozen external files; no public SDK imported. Root ran one headed Chrome session with real Three/WebGL2 at900×640/pixelRatio1/deviceDPR2. Original six HTTP files11288189B all200/closed and exact bytes/SHA. No native provider or D1 calls.
+
+Actual main→edited→single→cleanup→cleanup-again:18 Faces all contributed pixels; edited changed2575 pixels under bit-identical camera. Main/edited/single frame hashes2057690375/3018972396/2116168693. Three Groups/eighteen Mesh+geometry+material pairs, measured staged peak12, each eighteen geometry/material disposal events exactly once, live0. Caller disposal/removal0; caller Sphere246 actual RGBA pixels survived, double cleanup restored initial caller-only RGBA/hash2792697189 exactly. All GL error codes0/runtimeErrors0/CLI Errors0 Warnings0. Whole native/request Object.is1013950 visits/2427 numeric negative zeros unchanged. Original binary64 UV stays CPU metadata; actual F32 positions/facet normals/U32 indices are independent uploads. This remains approximate facet rendering with observed conversion gaps, no global geometry certificate.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/private-three-first/`: browser-signed.json254135725B, browser-audit.json, http-ledger.json, actual CLI snapshots and logs. Root completed pure verifySnapshot and original literal comparisons. Three screenshots edited/single/cleanup1800×1282 inspected; PNG pixel audit962 green display pixels each. Main screenshot did not save: an absent aria-label locator timed out; changed later capture to observed `#view canvas`. Original main full RGBA remains. This is a screenshot operation failure, not a renderer/provider failure. First console.log export produced no CLI Result; returning signed string preserved raw numeric -0. Outer transport string only decoded, native never reserialized with Python.
+
+Static repair BEFORE functions: final verifier moved after actual busy=false, verifier still asserts busy=false. No executed functional LaneC failure. Browser owned session closed0; owned Vite stopped with intentional Ctrl-C130 after capture. No other process stopped.
+
+Public SDK first bundling subsequently failed before functions because a relative virtual sourcefile was doubled against examples resolveDir. Preserve product-source-command.stderr/exit1. Exact one-field repair makes sourcefile absolute; strict exact-self guard unchanged. Repaired source functional flow is running in a fresh evidence directory. No product push/PR/npm/release. Current composed #1254/#674 remains UNRUN; #801 HELD.
+
+[Actual Issue receipt](https://github.com/barocss/barocss/issues/1325#issuecomment-6099914538).
+
+---
+
 # #1325 FINAL neutral product before-code contract
 
 Root final public-product contract; actual private A/B passed6099622620/Wiki38b0b66. PrivateThree LaneC is separate readiness in progress under6099648420 and is NOT a public neutral SDK dependency. Product/API/source-emitted/DTS/build acceptance remains UNRUN at publication. This authorizes exactly12 isolated owned paths below; no renderer SDK widening. Three static writers can finish their private files and then own disjoint public SDK codec/reader/verifier paths. Root owns package map/README/FIRST all product functions/builds/types/commit/handoff/IssueWiki; no Planner approval.

@@ -590,3 +590,29 @@ Root immediately resumes existing1334actualrecovery qualification: Viewer owns p
 [GPU1334qualified6099345857](https://github.com/barocss/barocss/issues/1334#issuecomment-6099345857) now resolves itsactualrecoverygate throughactualViewersource+compilednative3->Surface1 single/twofault proof6099319471. RootcomparedALLGPU3path44/3nativechanges toactualalignment70579:exactlines; consumer eb00c34cactualproof qualifiesonlysamebackendV2/Viewport updatePrepared. OriginalError onnormalrecovery/immutablebothcauses+unavailablewhilehardwarelive/doubleDispose7zero/GL0/console0 areobserved; oldfailed1322missingcounter remains. ExactGPU5a6delta handedONCEIntegration+Viewer, actualserialadoptionpending.
 
 Nextownedneed audit followsrealcaller/source evidence; currentRender1049New/save status isconsumerCPUstate, no missingGPUoperator. Existing1095/1297/1183/1184/1119graphics remainseparatecurrentpolicy/manualgate,1018namedShellmaterialcaller and1000/1004actualPhysicsproviders unresolved. NativeBody1351doesnotimplySource1identity/browserrestoration oranothernewnativeAPI. Continue anyactualnewreadyboundedneed withoutreplayingcompletedflows orcreatingtimerspeculation.
+
+
+## Direct parallel implementation completed1359;1119backend implemented
+
+1359newgenericBoxCPUfeature native8ac645da ->actualadoptionb97647a7, ALLFIVEblobs/currentproviders exact. FIRSTbuild/syntax/ONEflow0:12accepted60refused111namespaces/getter0/840bytes/shared2instanceScene. RootAPI/core withTHREEhelpers kernel/flow/budget implementedinparallel, noNativeCAD/SDFsubstitution.
+
+1119isindependentof1183: itsoldCPUdependenciesandreal1129authoredSolidcallerareavailable. Exactbeforecode6099751826 frozeparentb976, rootbackendlifecycle/cause/exports/manual andTHREEhelpers input/flow/private resourcenotes. Newnativecode94df17f5/FIVEpaths FIRSTbuild0/881.5KiB/syntax0/ONEsource-emitted-privateinput-wholefile/newAPI/cold0:14CPUadmitted24realrefusals16unsupportedtargetrefusals/getter0/targetreads0/reflection4/113namespaces/oneauthorededit34panels. Actualrendererinstances/GL/shaders/pixels/lifetime/recoveryareFALSE. Publicwholeindexed/depthrendererimplemented; requiredoriginalIAB3tab19readagainDENIEDadminverification. No completedrendererhandoff/adoption/closure, no newattempt/bypass/killuserport. Originalfutureplan/fullnative/source/authoredDocumentauthorityretained.
+
+New1353nativeandadoptedd9a4 Curveknotinsertionsupplycompleteoriginal/refined3-objectSource0 degree1..5/<=64poles; existingselecteduniformpreview APIsarecompatiblecandidates andno newruntimeAPIrequired. PrivateboundednextpreparationrecordsfullNativeauthority/C0D1refusals/originaldomain/sameIDssequentialreplacementandideal-vs-roundedMAINlimits. No producer/GPUflow ornewCurveconsumerpasswasrun; chooseanactualcallerandfreezeexactremainingflowbeforecode, no timerduplicatecard.
+
+
+## READY generic Plane authoring — #1376
+
+[Contract](GPU-Plane-Geometry). Actual618d9dca generic geometry/scene/raycast dependencies are available. Original parameter/subdivision source currently refuses INPUT while manually authored grid succeeds; no public factory/card equivalent. Exact seven-field source,1..128 subdivision work, Number versus F32 authority, deterministic lattice/UV/CCW/error/copy gates and ONE acceptance are frozen. Root and three transient helpers own disjoint responsibilities. No graphics or unrelated provider wait. Native proof and adoption pending; no publication claim.
+
+
+## READY independent Sphere authoring — #1379
+
+[Exact contract](GPU-Sphere-Geometry), independent sibling of1376 from618d9dca. Public factory missing; actual manually authored control works. Root public admission/manual/final gates, separate lattice and qualifier worker ownership. No graphics dependency or normal/kernel replacement. Original trig/radial attributes versus typed execution, seam/pole ownership and work/error budgets frozen before code. CPU native/adoption/consumer/publication stages remain separate.
+
+
+## Native Plane CPU complete — #1376
+
+[Receipt6100156165](https://github.com/barocss/barocss/issues/1376#issuecomment-6100156165): clean618d9dca ->c34c56ba, five frozen GPU/example paths. Root and three helpers kept disjoint implementation/flow/private math responsibilities. Firstbuild0; diagnostic wording refinement then finalbuild0/867.3KiB. Firstsyntax0. First ONEflow1: three non-round negativeX expected literals were incorrect; originaloperation .3*(1/3-.5) evaluates-.05. Qualifier-only correction, no product change. Same repairedflow/freshoutput0:112exports14accepted76refused/getter0/reflection4/earlyenum0. SHA25606d57b5417d9b2253ddfae874b263d7f5e6b3f2bc304be3ef2e7473b2ae84564.
+
+Actual2x1/nonround/max128 geometry/UV/CCW/copies, two shared Scene instances withX-90ground, source-world raytriangle3/d3/UV[.5625,.25] and real Node22 coldsource/emitted files passed. No graphics/nativeCAD/parity claim. Immutable completed handoff delivered once to sole Integration, tool acceptance separate from adoption/read. No new actual external consumer invented. Next independent Sphere1379 implementation has its own firstbuild0; setupfullcheckout failedENOSPC, Git automatically removeditsincompletedirectory, exactsamepath/branch sparseownedpaths8.7MiB recoveredwithout other-lanecleanup. Actual source/file gate pending.

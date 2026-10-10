@@ -1338,3 +1338,29 @@ Next independent source-only candidate is complete-source degree4/5 Surface U/V 
 ## Exact local1353 adoption — 2026-10-11
 
 Sole Integration adopted ed5084bc→6be84ff2 at `d9a4a6203b5c9f4f2114b7fb329a1a024083551a`. Two new leaf/demo blobs match exactly; native additive index/README groups are preserved in the full current files alongside1348/all existing APIs. Status: merged; integration validation pending. Complete-source Curve structural authoring is available; actual consumer and current-root screen/file/recovery1254/674 acceptance remain separate.
+
+
+## FIRST native1363 completion — 2026-10-11
+
+[Receipt](https://github.com/barocss/barocss/issues/1363#issuecomment-6099899308).
+
+#1363 native complete-source Surface U/V knot insertion — ready for serial adoption
+
+Clean `6be84ff2b70be94298412e1efac8cebd33364ad6` → `413df48a5b9f5fe13f949115261d97221a512050`, branch codex/cad2-source-surface-knot-insertion, exactly FOUR frozen CAD package/example paths. FIRST affected library build and ONE `node examples/cad-nurbs/source-surface-knot-insertion-demo.mjs --source /Users/user/.barocss-ai/v3/evidence-source-surface-knot-insertion-cad2/demo-output` both exit0. No first failure/retry. Evidence `/Users/user/.barocss-ai/v3/evidence-source-surface-knot-insertion-cad2` has frozen contract, logs/exits/source/metafile, full output hash manifest, preserved emitted runtime and native-handoff with four native blobs.
+
+Actual public insertSourceSurfaceKnot/full owned validator/Errors/codes/four types insert ONE original U or V knot in a COMPLETE literal Source0 Surface of degrees1..5. Real original AST/IR/native bit binding and three array patches preserve all outside text, other knots (including genuine comments), full Model metadata/order/IDs and unrelated Curve/Surface siblings. Actual U columns/V rows use the unchanged trusted kernel independently; shared knots/maps/alpha steps agree while per-strip homogeneous geometry and weights remain separate. Private surface_strip_0 working ID genuinely coincides with an unrelated authored Curve and never enters the caller Model. Old620/compiler/parser/Source262144/Model16/native16×16/256 and Curve1353 caps unchanged.
+
+Four fresh source families pass: MAIN U degree5×4 8×6→9×6/45stations/helper6/emissions231; SECOND V selecteddegree4 8×6→8×7/56/helper8/emissions236; U quintic C0 10×2→11×2/15/helper2/emissions105 with actual after-only wholeD1 refusal; unit degree1 capacity15×16→16×16/992/helper16/emissions1042. Capacity D1 states are actual629 evaluated/1355 refused across1984 attempts; C0 adds3 real whole-D1 refusals and both partial comparisons remain null. Initial four reports record1108 stations,32 coefficient-helper calls,2216 D0 and2216 D1 attempts (858 evaluated/1358 refused). NativeCurveD0/D1 and root rational calls0. Owned/public/oracle replays perform additional real work and are excluded from per-constructor counts. Finite du/dv difference/original/refined norms checked before division.
+
+Independent exact sparse tensor Cox polynomials prove ALL244 union-cell IDEAL homogeneous identities/5736 coefficient residuals0; actual stored candidate residuals are separate (820/936/21 nonzero coefficient witnesses in MAIN/SECOND/C0; capacity0). No ideal equality substitutes for rounded actual models. Demo uses16692436 primitive fraction operations<20M, maximum515bits<8192, cache66bases; full Rootq0. Native actual stored points/analytic partials are independently observed. One real new MAIN pole U2/V2 is edited through unchanged1147 Wide; complete cold sources/Models, MAIN owned and ONE current compiled same-MAIN constructor/owned replay plus all8runtime/types/hashes pass.
+
+32 genuine refusals include16 nonnoop owned mutations/getters0/prior producer refusals0. Selected16 overflow, realC0 multiplicity overflow, oppositezero/comments, private maps/weights/IDs/Source/Model/native/count/byte/falseclaim tamper and atomic previous bytes are checked. Strict-alpha collapse and finite-component but infinite partial norms genuinely reach REPRESENTABILITY with actual causes/reasons. Largest full request7896 UTF8/result544240 UTF8 fits NEW4MiB envelope, all full receipts retained; oldcaps unchanged. 40 outputs/185 CAD source inputs/372 emitted JS+d.ts hashes/runtime preserved.
+
+Scope is whole-source raw Surface structural authoring/local native observations. No global shape/numeric error, G1/G2, normal/regularity/embedding/topology/Face/Body/Solid/manufacturing/editor/renderer/persistent topology or publication acceptance. Sole Integration adopts exact delta ONCE: leaf/demo blobs exact; compose native additive index/README groups preserving1348/1353/current APIs. Exact local merge notice immediate;1254/674 current-root/consumer checks separate. Planner handles once-only qualified GPU/Loader availability. No product push/PR/npm/deploy/release or broad campaign.
+
+Next source-only proposal: complete-source proper Curve interval restriction with degree4/5 and safe native temporary64 capacity; duplicate/contract audit underway, no new API/Issue/code/pass claimed.
+
+
+## Exact local1363 adoption — 2026-10-11
+
+Sole Integration adopted6be84ff2→413df48a at `b8fe1a11e23b26934df2d6d24e5169b67525b2ff`. Both new leaf/demo blobs match exactly; complete native additive index/README suffixes are preserved in full current files alongside1348/1353/all APIs. Native complete-source U/V structural authoring is available. Status: merged; integration validation pending. Current-root screen/file/recovery1254/674 and consumer acceptance remain separate.
