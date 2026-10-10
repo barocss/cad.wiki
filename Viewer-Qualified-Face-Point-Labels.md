@@ -1,0 +1,23 @@
+Issue: https://github.com/barocss/barocss/issues/1123
+
+# Viewer roadmap child — pinned qualified Face point labels
+
+## Actual task and current gap
+CAD540 ENG-01/08 requires original native measurement identity and readable display results. Existing Viewer807 projects unqualified primitive-native points for caller-owned labels; it intentionally refuses source-qualified Face mode. Viewer1080 preserves2..6 complete original Face assets with repeated local Model/Face/Curve IDs. Viewer1120 now measures pinned native points and explicit native-mm/scene-unit distances in a readonly report. The user still cannot place caller-owned point/distance labels at those source-qualified original points through the checked Viewer camera/CSS scope. Reuse807 math/conventions and1120 current-source validation; do not reuse unqualified references.
+
+## Proposed scope — PLANNED, no final API or code
+A separate source-pinned point projection query, tentatively `projectQualifiedFacePoint(input)` using the exact1120 input pin. It resolves original CAD parameter points, current scene scale+global translate and current accepted camera. Return copied qualified original identity/native parameters/pointMM/pointScene and explicit CSS coordinates/positive view depth, or null for a validated point outside near/far or the declared view rectangle. Exact right/bottom/CSS-size semantics and camera precision must be frozen before code after reading807 and current public camera preparation. Query-only: no selection, nativeMeasurement, GPU sampling/state, labels or request generation written by SDK.
+
+The example owns DOM labels for two current pinned points and chord distance; updates on accepted view/resize/source changes, removes offscreen/stale/mode/Clear/Dispose labels. Source replacement with changed exact text invalidates pins. Failed update preserves accepted label context. Use sourceId/current Face/Model/geometry pins, never packet/triangle IDs or source merging. Explicitly show that projection does not test Face depth occlusion: a projected point label may be behind another native Face. No native pixel intersection, pick/highlight, visibility certainty, curve arc length or history certificate.
+
+CPU point measurement1120 can survive lost/unavailable authority, but display projection must follow a frozen presentation policy. Prefer refuse actual loss/unavailable/disposed, since accepted CPU camera alone is not an available screen. Do not weaken sticky GPU refusal. Scene units and CSS logical pixels remain distinct; CSS geometry must be measured from the actual canvas. Renderer backing dimensions and CSS aspect/tolerance must be specified, including zero CSS size/nonfinite/out-of-domain/stale pins. No new GPU/CAD/Loader backend/API required.
+
+## Entry and ownership
+Prepare exact API/types/precision/clip/bounds/copy/refusal/lifecycle after preserving1120immutable native. Own author can continue its retained chain with alreadymerged external GPU1072. External SDK consumers still need exact parent code availability. Unrun integrated UI alone is not a code-start gate under674/6085589830. Scope: additive measurement/projection helper and Viewer index/README; existing qualified Face example app/HTML/README. No provider/config/manifest/root/shared WIP changes.
+
+## Before-code acceptance to freeze
+1. Authentic A/F native Surface and repeated c0 Curve identities at actual once-scale, independently projected under accepted camera; CSS versus backing dimensions, clip/null boundaries and nonzero scene translation. Current source pixels and query state/resource/draw counters retained.
+2. Two physical parameter rows produce caller-owned labels with explicit native-mm distance; accepted Turn/Pan/resize keep identity while coordinates move. Authentic interior F edit refuses old pin and replaces/removes stale labels. Failed source/mode/view change preserves accepted label context. Occlusion limitation visible and executed with a point behind another Face, without claiming native hit.
+3. Copies/getter0/malformed/nonfinite/wrong mode/source/model/Face/geometry/domain/CSS0/loss/unavailable/Clear/Dispose. Normal onecontext/GL0/resources0/actualconsole0; source and all-transitive compiled actual consumers. No lostdelete0/pixel-exact/native precision/full topology/performance/editorSaveOpen/release claim.
+
+Stage: PLANNED / CONTRACT PREPARATION. Exact public API and browser precision policy are not frozen. No implementation/projection result is claimed by this card. Viewer1080 first combined Mixed→Face recovery anomaly stays independently pending Integration component follow-up.
