@@ -31,3 +31,16 @@ Completion requires reproducible named pair/phase evidence or a precise INCONCLU
 ## Next physical-model decision
 
 No solver change is selected yet. A measured causal result can justify one minimum schedule/response/manifold question with its own frozen contract. Full original10s/refinement/cost/actualconsumer gates remain required for physical-modelGO. Public CPU/GPU/Viewer delivery needs that modelGO and actual interfaces. No productpush/PR/deploy/packagepublish/release.
+
+
+## Recorded boundary preparation
+
+[Actual saved-state evaluation6094892100](https://github.com/barocss/barocss/issues/1188#issuecomment-6094892100) imports the independent geometry reference, not the producer. It identifies b0/b1 as the worst pair at steps5and6in all three original scenes:
+
+| Scene | Step5 depth | Step6 depth |
+| --- | --- | --- |
+| ALIGNED | 1.793737622mm | 2.110962872mm |
+| OFFSET | 1.896028643mm | 2.240780274mm |
+| YAW | 1.900362219mm | 2.246556736mm |
+
+This locates the2mm crossing between two saved accepted states. It does not establish a cause. The planned trace must still evaluate all28cube+8floorpairs and keep immutable original final-state parity. Checked Integrationbe6a902f does not contain native11854fdb3f1c (direct ancestry exit1). Issue1188 therefore remainsPLANNED; actual1185adoption and pre-code trace freeze remain start conditions. No diagnostic code or new physical model campaign has run.
