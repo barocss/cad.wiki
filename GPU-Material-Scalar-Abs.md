@@ -28,3 +28,13 @@ Canonical Wiki: GPU-Material-Scalar-Abs; GPU-Product-Roadmap.
 
 Issue: https://github.com/barocss/barocss/issues/1124
 Status: READY; contract frozen before product code.
+
+## Native scalar abs compiler completion
+
+Clean parent `1713840d7d0b34239580dbcac29aab3635b79ee0` → child `60f8fe43b34a2366fd513df44923b9d623fb7339`, branch codex/gpu-material-scalar-abs. Exactly three owned paths: mesh-material.ts, GPU README and new material-scalar-abs-flow.mjs. Git author/committer and gh easylogic checked.
+
+First affected GPU build0 (699.8KiB), first ONE actual ordinary-source/emitted-public API/cold-file flow0:20 accepted cases,16 refusals, getters0,54 runtime exports. No first build/flow failure or repair. Exact inline clamp/unary/addition IR and trusted lowering equality passed, plus tight abs ratio, nested/local/name compatibility, trig/literal division/scalar mix, work-near-boundary and generated work/depth/range/type/forged/getter refusals. Complete authored source including -0 remains saved; scalar canonical zero follows existing policy. Original cold IR/caller copies and prior accepted data retained.
+
+The ordinary public root was bundled from source with no GPU/CAD dist fallback; the emitted public root came from the actual publishConfig map. Actual declaration hash `1a053e26308500aada122107823add113842a9ab0e4ba28ada51c65bf1012944`, compiled hash `0056290f641dcaa233df45b91b5599efc04c3bc927e5be489036a75b67fd0d55`. No public type/IR version/profile/kernel/runtime intrinsic was added. CPU Math.abs fixture observations are not GPU pixel evidence.
+
+Evidence: /Users/user/.barocss-ai/v3/evidence-material-scalar-abs-gpu/{contract.md,build-first.log,build-first.exit,flow-first.log,flow-first.exit,checkpoint.json,flow-first/actual-result.json} and source/IR files. Native COMPLETE is bounded CPU grammar only. Integration adoption, actual renderer/material consumer and publication remain separate.1095/1119 browser denial remains preserved; no retry/bypass. Immutable delta goes once to sole Integration. Next direct source gap is bounded scalar min/max authoring, assessed through actual rejected input and working existing clamp composition before any new Issue/code.
