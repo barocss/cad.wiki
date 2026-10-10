@@ -1,6 +1,6 @@
 # Integration roadmap and continuous delivery
 
-Owner checkpoint: 2026-10-09, Asia/Seoul. Tracking: [#674](https://github.com/barocss/barocss/issues/674). Direction: [family goal #660](https://github.com/barocss/barocss/issues/660), [product vision](3D-Library-Product-Vision), [living specification](3D-Library-Specification).
+Owner checkpoint: 2026-10-10, Asia/Seoul. Tracking: [#674](https://github.com/barocss/barocss/issues/674). Direction: [family goal #660](https://github.com/barocss/barocss/issues/660), [product vision](3D-Library-Product-Vision), [living specification](3D-Library-Specification).
 
 ## Latest owner instruction — merge first and notify, 2026-10-10
 
@@ -145,7 +145,7 @@ After1027/1030/1034/1036/1055 acceptance, five more clean unused frozen GPU work
 
 Delivery closure and later acceptance follow [the lifecycle](Issue-Delivery-and-Validation-Lifecycle). [#1254](https://github.com/barocss/barocss/issues/1254), under [#674](https://github.com/barocss/barocss/issues/674), retains deferred current-head checks. A closed implementation leaf does not mean those checks passed. Qualified CPU-only graphics stages and concrete missing functionality retain their own scopes. Historical rows below keep exact adoption evidence.
 
-This table is distinct from Verified local completion above. Current executed partial CPU evidence for #1017/#1089 and build/API compatibility for #1126 are stated below. Other unrun integrated consumer/browser/file/recovery checks remain pending. Native author proof and first failures are preserved. Every row has an explicit follow-up in open[#674](https://github.com/barocss/barocss/issues/674).
+This table is distinct from Verified local completion above. Current executed partial CPU evidence for #1017/#1089, build/API compatibility for #1126 and the bounded GPU source namespace check at ceba65bd for #1272/#1274 are stated below. Other unrun integrated consumer/browser/file/recovery checks remain pending. Native author proof and first failures are preserved. Every row has an explicit follow-up in open[#674](https://github.com/barocss/barocss/issues/674).
 
 | Issue | Actual local merge | Scope / available dependency | Merge receipt | Integrated validation |
 |---|---|---|---|---|
