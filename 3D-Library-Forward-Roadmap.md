@@ -1,3 +1,11 @@
+## Planned next native-family reader — #1362
+
+Root created [1362 complete-source Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) after ALL-state exact-title knot0/refinementonlyclosed792 and native1353consumer audit. Actual1353 code is available at **e95eaeda→d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, nativeed508→6be84ff2 sourceleaf67e06f86 byte-identical. This renderer-free card preserves exact8fieldwholeSource0/Model3/selectedthreeASTpatches/request/provenance/report-onlyvalidator/147stored observations/-0/C0refusals/ideal-versus-rounded difference. Eight authentic result+oracle pins259171B; proposed13paths/fixedold2MiB1McodecREADONLY reuse requires actualprivate measurement. Actual128 capacity stations are ORIGINAL+REFINED union, not refined-only. No new renderer/globalshape/Loftcapacity/G1G2/Solidcertificate.
+
+[Detailed input/scope/ownership/dependencies/start/done](Loader-Source-Curve-Knot-Insertion-Ingestion-Plan). StatePLANNED/privatecodec-native/source-emitted/publicAPIallUNRUN; existing1325active/privateThreeexternalwritersparallel. Root directly manages this roadmap and Issues; Planner receives the new number/title only. No duplicatecard/#801HELD/current1254/674pending/no publication.
+
+---
+
 ## Current Loader delivery — exact adoption and next measured work
 
 [#1340 CLOSED implementation](https://github.com/barocss/barocss/issues/1340#issuecomment-6099621999): native d96315f0→533f95bc, actual single-parent adoption **c41a5d08→f00e2d190fed7121b1a726f565992aa6180c4657**. Root exact16paths/15newblobs/CURRENTREADME+45suffix/38maps/186unchangedsource modules+additiveCADbarrel audit passed. Actual author source/emitted187inputs/headed6phases14refusals/fullsignednative-buffer-camera-RGBA/cold/lifetime/177DTS/fivegates retained; no current-root replay. ONE6746099145932 updated in place. Current composed1254/674/source-emitted/types/UI/file/recovery pending; #801HELD/publicationUNRUN.
