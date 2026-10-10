@@ -1,6 +1,50 @@
 # Complete Integer Boolean Adoption in Three
 
-Current final before-code freeze: https://github.com/barocss/barocss/issues/1114#issuecomment-6092200120.183ownedpaths/175pins/clean actual1713840d; product code has not started.
+Current status: **native complete; own merge and integration validation pending**. [Native6092340921](https://github.com/barocss/barocss/issues/1114#issuecomment-6092340921), [sole674handoff6092341158](https://github.com/barocss/barocss/issues/674#issuecomment-6092341158). Earlier freezes and unrun statements below are historical.
+
+## Native completion — complete integer Boolean / Three / original XYZ
+
+Status: **native complete; own merge and integrated validation pending**. Issue remains open. [Native receipt6092340921](https://github.com/barocss/barocss/issues/1114#issuecomment-6092340921), [sole674 handoff6092341158](https://github.com/barocss/barocss/issues/674#issuecomment-6092341158). Frozen contract6092200120 and observation amendment6092269114 were published before the first functional gate; Wiki64b5ca000c79fa3df41da7794a5c061ea93bd1a9.
+
+### Immutable author range and scope
+
+Actual merged parent **1713840d7d0b34239580dbcac29aab3635b79ee0 → clean native child 6ffe31275841f2864334382829cc5d3407b1f46c**, one local commit, **183 paths / 2117 insertions**. Branch `codex/issue-1114-axis-box-boolean-three`, managed `/Users/user/.codex/worktrees/axis-box-boolean-three-1114/barocss`. Interop README, seven `examples/axis-box-boolean-three*` modules and175 unchanged originals only. Git/GH easylogic <cyberuls@gmail.com> checked. No kernel, adapter, API, export, dependency, root, lock or policy delta.
+
+The exact183 committed file hashes equal before-first/after-first/after-browser observations; tree clean. Protected root/lock/policy hashes unchanged and own CAD/interop dist absent. Genuine175 coherent1105 input files total5,256,300bytes:146 full panel CSS +20 authored requests/owned outputs +9 original whole operand CSS. Full byte/SHA pins remain in frozen Issue contract and fixture. Never mix same-name1101 regenerated originals.
+
+### First scoped source gate — passed without a product repair
+
+Executed Node22.22.0:
+`node packages/barocss-cad-interop/examples/axis-box-boolean-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1114-loader/node-first`
+
+Exit0; empty stderr. Three affected write:false preparations (ordinary public source consumer, browser entry, Vite config), each actual160 ownsrc=153CAD+7interop/0dist/0foreign engine inputs. This is an affected source preparation, not a full library build or compiled/packed/type acceptance.
+
+Reproduced all23 original World XYZ/mm query outputs with public whole validators and untouched native inputs/bits/proofs. All complete original operand Models0/sevenobjects and146 panel Models0/oneSurface+fourCurves retained. Full Body/Shell/void/nativeFace/Surface qualified contexts survive. Cavity54outer+6inner; sever6+6 across twoBodies; empty0 has genuine native empty proof/outside queries and no fabricated display.
+
+Surface-only options: sourceVersion0,countU2,countV2,unitsPerMillimeter.001,nativeCapacity{version:1,maximumObjects:16}; curveDisplay omitted. Each actual Surface pair4vertices/2triangles; four native Curves retained without Lines. Neutral and target position/normal/_CAD_UV/index exact; original XYZ/identity poses/single mm scale/default DoubleSide MeshNormalMaterial/no lights. Complete root→Body→Shell→original result.group→Mesh preserved. Local open FaceBundle solid:false remains distinct from restricted nonempty aggregate solid:true.
+
+### First actual headed browser flow — passed
+
+Chrome155.0.0.0 / Three0.186.1 / actual WebGL2. Owned strict Vite5214 and headed CLI sessionloader1114. Correct URL `/packages/barocss-cad-interop/examples/axis-box-boolean-three.html`.175 original HTTP200 byte/SHA matches,155 CSS text/plain+exact Content-Length; streamed per-file2MiB bound. Actual browser ResourceTiming160 own source URLs/0dist observed separately from write:false graph. No aliases/customconditions/prebuild/source fallbacks.
+
+Actual buttons: union →13refusals →cavity Exterior/Interior/Exterior →through Exterior/Front →sever Exterior/Front →empty Exterior →cold cavity Exterior/Interior/Exterior →dispose twice. All complete panels attached; every accepted panel separately yields actual pixels at its unchanged original pose, then full visibility and frame restored. Minimum per-panel pixels by nonempty accepted collection:6288/6288/6288/12577/cold6288. Whole Exterior frame hashes union3417841903/cavity4054283639/through2204815136/sever344563820/empty590252437/coldcavity4054283639. Fixed900x640 cameras and caller identities retained; actual screenshots of union,cavityExterior,originalInterior,throughFront,severFront,empty,coldInterior andcleanup visually inspected.
+
+Interior: native [3,3,3] camera control outside material/cavity_void1. Both original and cold cavity retain all60panels; six genuine per-instance ANY_SAMPLES_PASSED queries each, **three actual inner draws pass depth** each. Original/cold Interior fullRGBA exact/frame4294890785; inner-only576000pixels/fullframe matches; removal delta2pixels observed. Zero removal delta was explicitly allowed before first gate because default normal colors can alias; depth-query result, not removal color, is target visibility evidence.12 actual GL queries deleted once/active0, callbacks restored; their counts are separate from target geometry/material pairs. Native renderer-picking authority is not claimed.
+
+Front+Z through-center outside patch0 versus actual native inside material patch9. Sever gap outside patch0 versus each genuine Body inside patch9. Original native query coordinates and qualified readouts retained; projected pixel patches are target observations only.
+
+Thirteen actual refusals keep the accepted whole native proof/readout, Scene child references, geometry buffer references/data and fullRGBA exact; gettercalls0. Actual errors: BUDGET/INPUT/IDENTITY/INPUT; malformed Boolean classifier BOOLEAN with wholeBoolean OWNED cause; direct wholeBoolean OWNED; altered qualified boundary proof OWNED; altered World XYZ with old proof OWNED; countU1 and capacity15 RangeError; invalid source BaroCadSourceError diagnosticSYNTAX. Final two explicitly example-only SOURCE_BINDING and controlled STAGED_PREPARATION_REFUSAL; latter prepares and releases two real detached Surface pairs. No simulated kernel rejection or actual GL allocation failure claim.
+
+Six accepted native collections /206accepted panelresults +2controlledpartial results =**208 distinct actual geometry/material pairs**;211 attempted public target parse calls recorded separately. Actual peak102, all208 geometries and208 materials dispose exactly once after double calls, live0. Theoretical72-per-collection/144-prior-plus-candidate capacity is not an executed fixture/performance claim. Cold complete sources/Model/buffers/per-panel contributions and Exterior+Interior fullRGBA exact. All original CPU source/Model/proofs and partial CPU data readable after disposal. Acceptednull/oldrootsdetached/Scene only caller marker; caller geometry/material/renderer/canvas removal counts0; standing green marker299pixels.
+
+258 actual GL checks all NO_ERROR; no product runtime errors/warnings. Browser console has one actual unrelated `/favicon.ico`404; preserve it, do not claim console0. First tool open used an incorrect root path and returned404; corrected navigation without product repair. Unsupported CLI `network` command exit1 preserved, corrected actual `requests` command exit0. Private pre-code neutral-mesh observer and old source-count errors were repaired before code and their raw logs remain. No first product gate/flow failure or hidden rerun. Own browser explicitly closed; own Vite stopped by Ctrl-C (exit130).
+
+### Evidence and serial adoption
+
+Private `/Users/user/.barocss-ai/v3/evidence-1114-loader/`: immutable freeze/baseline, before-first/after-first/after-browser183file hashes, node-first raw stdout/stderr/exit/metafiles/consumer/sourcegraph/summary, chronological browser-first commands/executions/readonly native snapshots/actual screenshots/console/requests/close, summary.json. Pre-code evidence remains in evidence-1114-loader-plan. No editor Save/Open/recovery, integrated replay, other-engine adoption, general curved Solid, manufacturing tolerance, native picking, physical properties, registry or release proof.
+
+Integration alone adopts this exact183-path immutable delta once and announces its exact merge and remaining integrated checks. README may need append reconciliation with later SDK/host sections; preserve the author evidence. Native completion alone does not close the Issue. Loader directly manages its Wiki/spec/roadmap and audits the next existing ready card;1089 still requires actual1078core,801 held. No product remote push, PR, npm publish, deployment or release.
+
 
 ## Final before-code contract — #1114 complete Boolean Three consumer
 
