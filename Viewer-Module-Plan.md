@@ -1,3 +1,7 @@
+## #1318 BEFORE CODE freeze
+
+[6097893348](https://github.com/barocss/barocss/issues/1318#issuecomment-6097893348): fourexamplepaths directpointerFacecamera navigation usingpublicattachPointerControls/observableacceptedcamera refresh and oldgesture cancellation onnoncamera scope. Root+3helpers/parent1312e49aa736/no integratedUIwait.
+
 ## CURRENT1312 native complete / NEXT1318 direct pointer Face camera navigation
 
 [1312native](https://github.com/barocss/barocss/issues/1312#issuecomment-6097865193) clean e49aa736fd1a502402f57cc3ac19542b41c9bcb5 from9405a310/FOURexample136/4. FIRST11normalcaptures28refusals/physical/sourcecompiledloss-unavailable ALLpassed/no firstfailures/test-productrepair/normal1contextGL0seven0/CLI0/all2browsers2serversclosed. Root+3helpers disjoint; source216/0compiled0/177/initialbytes-original9-providerfingerprints/no packagebuild/currentRoot1217notaccepted. Exactadoptionpending1254/674 leafOPEN. [[Viewer-Qualified-Face-Tree-Normal-Angle]] retains fullreceipt.

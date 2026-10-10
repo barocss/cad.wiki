@@ -1,5 +1,44 @@
 # Viewer qualified Face pointer navigation — #1318
 
+BEFORE CODE exactfreeze [6097893348](https://github.com/barocss/barocss/issues/1318#issuecomment-6097893348). Childimmutable1312e49aa736.
+
+# #1318 exact BEFORE CODE contract — qualified Face pointer camera navigation
+
+FROZEN FOR IMPLEMENTATION after1312qualifiedhandoff6097865193. Immutableparent e49aa736fd1a502402f57cc3ac19542b41c9bcb5. Ownchild codex/issue-1318-qualified-face-pointer-navigation at /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. ONLYfourexamplepaths NEW pointer-navigation.js core; additive app.js/index.html host; README.md root. No SDK/provider/root/config/manifests/fixtures/oldqueryhelper edits/new math/API/publication. Existingpublic844attachPointerControls+getState/setView/orbit/pan/zoom/read-onlyhostrender sufficient; Source-default/fullactualpublishConfigdist clients unchanged. Ownerimplementation-first/no integratedUIwait.
+
+## Exact local controller
+
+NEW export createQualifiedFacePointerNavigation(viewer,canvas,{onViewChange,onError}) internalhost composition, suppliedoptions plainown exacttwo callbackfunctions only; no dynamic user JSON/cache/document authority. Return {setEnabled(boolean),sync(),snapshot(),dispose()}; no Viewerdispose/source edits. Explicitboolean only. Snapshot copied {enabled,attached,disposed,status}. Startsdisabled; dispose idempotent, subsequent sync/snapshot safe detached/setEnabled afterDispose refuses. No timer/RAF/globalhandlers/newobserver/private renderer reflection.
+
+Actualadapter attached ONLYenabled && currentstatusready && qualifiedFaceScene present. Public attachPointerControls({onError}) ONLYSDKsupportedoption; no unsupportedonChange. Freeze accepted non-cameraScope as JSON copiedscene withoutcamera (allassets Source/Face/counts/colors/scale/translate/order included), canvasbackingwidth-height + currentCSSrect x/y/width/height. ANYacceptednoncameraScope change endsoldgesture/disposesadapter/rebinds ifstillready; camera-onlychanges preserveadapter/activegesture. Captured latestcamera copiedfrompublicgetState. Sync fromhostrender/sharedCSSobserver/afteracceptedload-view-clear-mode/loss/dispose, and BEFOREpointerdown/move/up/cancel/lostcapture/wheel through localcapture-phase guards detects directobservableSDK changes beforeoldadaptercanmove. Wrongmode/loss-unavailable/noScene detaches. Failedcandidate withidenticalacceptedScene/camera/status keepsbinding/context. No unseenidenticalSDKreload/historygeneration claim.
+
+Use publicadapter's nativeevent math unchanged: primary left pointer/id capture only; drag orbit angularcaps2pi/pi scaledcurrentCSSbounds; Shiftpan 2distance*tan(FOV/2)/CSSheight existing1000caps; wheel0/1/2 deltaMode maps16line/currentheightpage then exp(-pixels*.001) factor.1..10; drag>3CSSpx SDKclickcapture suppression. No quaternion/scale/nativeparameter inference/newnumericalclamp. Controller listenerorder: localguard capture phase; SDKadapterlisteners; local accepted-motion observer bubblephase registeredAFTERadapter. On pointermove/up/wheel compareactualacceptedpubliccamera, assignlatestcopy BEFOREcallback, invoke onViewChange ONLYactualcamera changed. Host callback performs existingread-only render/epoch-invalidations/reprojection/status; no nativequery/sample replay. onError observesactualstate, sync currentbinding, invokeshosterrorrender once; oldCPU retainedready versusunavailabletruthfully. No pixelrollback claim afterfailedrecovery.
+
+Caller touch-action oldvalue+priority saved whenenabled; set none ONLYattached, restoreprior ondetach/OFF/Dispose. DoesnotdisposeViewer. For a canceled active drag (OFF/scope/loss) retain a local ONEfollowingclick suppression if >3CSSmovement occurred; localcaptureclick listener uses preventDefault+stopImmediatePropagation then clears, next freshpointerdown clears canceled flag. This cleanup guard tracks ownpointerstart/id/movementONLY forcancel click suppression; publicadapterownsactualcamera/normaldrag suppression. Do not suppress initialOFF actualclicks. Removelocalguards-observers onDispose, releaseoldpubliccapture viaadapterdispose BEFOREViewerDispose. No screenshot/nativehit/selectionexactness certificate.
+
+## Exact host UI, refresh and hooks
+
+Opt-in #navigate-face-view checkbox Navigate view initiallyOFF; #face-navigation-help nativeprimarydrag orbit/Shiftdragpan/wheelzoom/no multitouch-inertia. CanvasFocusable optional only tabIndex0 if needed; touchaction remains callerowned/restored. Existingcamera-buttons/Frame/clickinspect stillwork.
+
+Createcontrolleronce forcurrentViewer/canvas, onViewChange ()=>render()+currentreadableviewstatus; onError display actualerror thenrender; avoidrefresh recursion withlatestcamera assignedbeforecallback. Sync in existingrender afterscope checks, existingCSSobserver callback, load/loss-status/Clear/mode and DisposecontrollerBEFOREViewerDispose. No secondobserver/poll. Enablecheckboxstate preference canpersist acceptedloads/Clear; disabledwhen!readyFace whileCPUmanual/tree actionsretain. Hook setFaceNavigationEnabled(bool) callscontroller+checkbox/sync (explicitundefined/nullrefuse), syncFaceNavigation(),faceNavigationSnapshot(), copiedstate; controllerexporthook forprivateactual. No privateadapterexposure.
+
+Acceptedmotion clears ephemeralscreenFaceInspect/nativeSample viaexistingobservablecamera-scope checks. Pinnedmanual8/treepoint-length-area-curveSurfacecurvature/treeTangentNormalpairs/picked4 retain onlytheircurrentfullSourceFaceauthority and labelsreproject. CurrenttreeDOMfocus-expandedgroups-filter-params-selection stayconnected oncamera changes. No Source edits/geometrymotion/selectionhighlight/GPUallassetsfilter/capacitybypass. Genuineclickwithnodrag still sharedONEpublicsample/click (FaceInspectmayseparatepick) ifoptinmodes enabled. Drag>3 doesNOTadoptanypicked/sample/Faceinspection. Failedload/camera keepsacceptedstate; canceledoldgesturecannotactonreplacement/Clear/Dispose. Currentloss/unavailable rendersdetachcontrols/labelsGPUhide/CPUquerieskeep, no stickyrestorationnavigationresume.
+
+## FIRST meaningful actual acceptance
+
+FIRSTNode22core-hostsyntax/diff/sourcecompiledclientbundles0/publicnames-originalconfigs/INITIALclients-audits-original9/providersentry-typesfingerprints/no newpackagebuild. Source216/0 andallpublishcompiled0/177 expected actualaudit, notassumption. Buildpublicadapteralreadyavailable baseline notRoot1217/currentRootconsumerproof.
+
+Actual source and compiled original2/6Face contexts. Realmouse primarydragOrbit actualcamera ANDpixelschange; Shiftphysicaldrag eye-target deltas agree/purepan distance unchanged; realwheel zoomactualdistance changes. Independentcheckedpubliccamera comparison atcapturedprestate/deltas, nativeSource-all5Model-frameauthority same. Manual8/treepoint+nonemptyarea-curvature/treeTangentNormalpairs/picked4 nativeJSONretain (initializeknownexistingpublicAPIs solelyforindependence). Labelsreproject, DOMfocusconnected. Nativeapproxscreen ephemeralclears. WithNativeSample/Chord/PointAngle/NormalAngle/FaceInspect optins active, realdrag>3 counts0newpublicsample-andpick/actioncalls; realclickwithoutdrag count1sharedsample (separateFacepick permitted). InitialOFFdrag unchangedcamera; ON enables; OFFmidcapture/repeateddispose cleanup accepted source/CSSresize canceledgesture notreplacement; CSSobserver extraGPUdraw0.
+
+Meaningful refusals explicitnull/undefinedenable, badcontrolleroptionscallback/extra/getter0wherevalidated, wrongmode-Clear/loss/Dispose; actualfailedcamera finitebounds/nativecamera cap preservesCPU-pixels-resources and errorstatus; persistent2blit original+recoveryfault structuredunavailable/oldCPUretain/controllerdetach/noPixelRollback. Source+compiled realLoss callerRestoreCPUretain/allGPUlabels hide/newnavrefusesdisabled/CPUqueriesavailable/Dispose7zero normal1contextGL0actualCLI0/allownbrowsers-serversclosed/firstfailurespreserved-onlyremainingrepairs. Do notreplay all844primitiveadapterprovider numericalcampaign orclaimeverytouch/keyboard/multitouch/inertia/nativeprecision/FPSGPUtime/globalaccuracy/editorSaveOpen-history/release/1080fix. Testsource/nativeprovider claims separatefromactualphysical input.
+
+Root+3boundedtransienthelpers coreNEWfile/hostappHTML/privateactualdrivers; rootREADME-finalbuild-browser-evidence-GH-Wiki-commit. Nativeimmutablequalifiedhandoffoncebefore nextcard. Existinghumanparallelcapacity/cadence/model/sharedownership unchanged.
+
+
+## Preparation history
+
+# Viewer qualified Face pointer navigation — #1318
+
 [Issue1318](https://github.com/barocss/barocss/issues/1318) PLANNED/contractpreparation; no exactcontroller-input-events-lifetime-pathsfreeze/code/navigationproof yet.
 
 # Viewer qualified Face pointer navigation — next after1312
