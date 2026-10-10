@@ -47,7 +47,7 @@ INPUT/BUDGET/BOOLEAN/BINDING/REPRESENTABILITY/OWNED diagnostics preserve actual 
 
 ## Remaining work
 
-[#1118](https://github.com/barocss/barocss/issues/1118) will analyze principal moments and axes for the stored tensor. Its contract is frozen and implementation is active, not yet native verified. Nonuniform/physical material density, arbitrary curved/rotated/floating Solid properties, physics pose conversion, manufacturing tolerance and general eigenvector/global-error certification remain separate.
+[#1118](https://github.com/barocss/barocss/issues/1118) will analyze principal moments and axes for the stored tensor. Its repaired native build and actual flow are now verified; integration/consumer stages remain separate. Nonuniform/physical material density, arbitrary curved/rotated/floating Solid properties, physics pose conversion, manufacturing tolerance and general eigenvector/global-error certification remain separate.
 
 ## Local code availability — #1112
 
@@ -63,4 +63,28 @@ This update verifies Git/source adoption only. No new integrated build, screen, 
 
 Numerical authority is the selected STORED symmetric kg*m2 tensor. Bounded Jacobi rotations retain actual pivots, raw annihilation/similarity/residual traces and reconstruction checks. Limits are64rotations and disclosed residual/cluster tolerances. Sorted moments and canonical right-handed unit axes keep an explicit sign policy; repeated/near-repeated moment clusters indicate nonunique local representatives. Empty total material returns no eigensystem. Exact-geometry eigenvectors/global floating error/manufacturing/physical pose remain unclaimed.
 
-Implementation is active. One affected build and one NEW source/API/file/cold/owned/compiled flow will check analytical diagonal, actual off-diagonal, Body selection, disconnected total, repeated and near-repeated clusters, density scaling/translation/empty and real iteration-budget failure. No1118 native pass is claimed.
+The completed contract required one affected build and one NEW source/API/file/cold/owned/compiled flow to check analytical diagonal, actual off-diagonal, Body selection, disconnected total, repeated and near-repeated clusters, density scaling/translation/empty and real iteration-budget failure. The native pass is now complete; see the current #1118 receipt below.
+
+## Stored Solid principal analysis: native complete — #1118
+
+[Native receipt](https://github.com/barocss/barocss/issues/1118#issuecomment-6092199194) records clean `bff08ca1c3cbf95243997f834db41c082ca872b8`, exact four-path range from3d765753fffc1b7ab74f98b8dad36030b6cc46b7. First affected build passed. First new flow stopped at an overlong Boolean fixture prefix; a fixture-only rename then passed the same build/flow. First logs/output remain preserved. Ten cases/46refusals/getters0, source154/runtimeJS155/eight public names, original sources/exact mass/conversion/PD/cold/compiled evidence passed.
+
+The analytical box gives sorted[2.5e-7,5e-7,6.5e-7]kg*m2 and axesZ/Y/-X with zero rotations. Actual asymmetric/disconnected and near-cavity matrices use2rotations. Body selection, density scaling and translation agree. Repeated and near-repeated clusters explicitly mark nonunique observed axes. The genuine1000cube-minus1mmoffcentre-cavity case uses the declared1e-8 relative threshold; largest normalized reconstruction residual is4.257e-16. Empty returns no eigensystem. These are observed stored-tensor residuals, not rigorous global floating or exact-geometry eigenvalue/axis bounds.
+
+Old prism principal and all geometry/mass providers remain unchanged. One actual owned1112validation retains the full selected measure and exact/conversion/PD proof. Pivots, raw annihilation, similarity traces, unit/orthogonality/right-handed checks, sorted moments/sign policy and cluster state reconstruct from saved requests/results and actual compiled exports. Genuine zero-rotation budget failure on an off-diagonal tensor is atomic. Native completion/merge/integrated display-file-recovery remain separate.
+
+CAD created and selected [#1125](https://github.com/barocss/barocss/issues/1125), explicit rigid-frame centroid/inertia for this owned mass family. First scope is proper signed-axis rotations and bounded translation with explicit target frame and SI parallel-axis conversion. Existing assembly point placement is not inertia transformation or whole-Solid assembly binding; those dependencies remain explicit. Contract preparation only; no1125 code or native pass is claimed.
+
+## Principal API
+
+```js
+const result = cad.analyzeAxisBoxSolidPrincipalInertia(mass, {
+  selection: {kind: 'total'}, // or {kind: 'body', bodyId}
+  maximumRotations: 64,
+  scaledResidualTolerance: 1e-12,
+  degeneracyToleranceRelative: 1e-10,
+});
+const report = cad.validateAxisBoxSolidPrincipalInertia(result);
+```
+
+The complete owned mass is authoritative; the numerical operation analyzes its selected stored symmetric SI tensor. Results retain mass/options/measure/principal/report. Raw exact moments and conversion errors are not replaced by eigenvalue estimates. First two axis signs follow dominant XYZ components; the third completes the right-handed basis. Exact zero components are+0. Clusters identify observed nonunique local representatives, not persistent geometry axes. Missing Body and invalid options refuse; empty total has no axes. Rotation budget0 is legal for a diagonal tensor and fails for unresolved off-diagonal work.
