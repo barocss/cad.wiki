@@ -4,7 +4,7 @@
 
 ## Current commercial dependency milestones — 2026-10-11
 
-All129 requirements remain intact. Current source and Issue audits identify these next capability milestones, without replacing active #1395 or planned #1401 with a fixed order.
+All129 requirements remain intact. Current source and Issue audits identify these next capability milestones, without replacing active #1417 or module-owned follow-ups with a fixed order. #1395/#1401 have scoped native and local adoption receipts; consumer coverage remains separate.
 
 | Parent branch | Actual next capability dependency | Current evidence boundary |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ All129 requirements remain intact. Current source and Issue audits identify thes
 | #534/#535 curved construction/Boolean | Curved-wire caps, shared topology, split/classified Faces and rebuilt whole occupied material | Existing open/capped constructions and restricted #1301/#1328 Bodies cover different profiles. |
 | #536 detail operations | Native offset representation/accuracy, then self-intersection/trim repair and closure | D1/D2/curvature evaluation is not Offset/Fillet/Chamfer/Thicken. |
 | #538 assemblies | Authored mates, native solve, DOF/conflict report and atomic changes | Instances/hierarchy/replacement #863/#876/#1015/editor1364 do not implement mates. |
-| #539 exchange | [Native IGES geometry import](CAD-Native-IGES-Geometry-Import-Plan): actual126/128 bytes→native geometry→edit→Source0 cold reopen | Export500/editor1121 exist; no matching import leaf found. STEP527 research is not a product importer/writer or editable Solid round-trip. |
+| #539 exchange | [Native IGES geometry import](CAD-Native-IGES-Geometry-Import-Plan): actual126/128 bytes→native geometry→edit→Source0 cold reopen | Native geometry import #1403 is actually adopted at b63a851f. Viewer #1421 actual original-file display and Loader #1415 saved whole-result ingestion are planned distinct consumers. Export500/editor1121 remain narrower; STEP527 research is not a product importer/writer or editable Solid round-trip. |
 
 Each new executable child must name real providers, source/identity/ownership contracts, limits and ONE actual build/run outcome. General topology, robust exchange, numerical/performance quality and release remain broader required branches. Prototype completion never closes the commercial pillar.
 
