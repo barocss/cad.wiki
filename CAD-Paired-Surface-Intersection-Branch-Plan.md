@@ -1,6 +1,6 @@
 # Trace a transverse intersection branch on two original native Surfaces
 
-Status: PLANNED native functional foundation under #535 BREP-03/#503. No implementation, numerical result or run. CAD2 selects its own ready order; preserve active #1417. The final requirement remains general Surface–Surface intersections/trim Curves, all branches/contact/tangency and explicit geometric uncertainty. This step does not redefine that requirement as a fixture engine.
+Tracking: [#1426](https://github.com/barocss/barocss/issues/1426). Status: PLANNED native functional foundation under #535 BREP-03/#503. No implementation, numerical result or run. CAD2 selects its own ready order; preserve active #1417. The final requirement remains general Surface–Surface intersections/trim Curves, all branches/contact/tangency and explicit geometric uncertainty. This step does not redefine that requirement as a fixture engine.
 
 ## Actual missing function and dependencies
 
