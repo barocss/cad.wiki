@@ -1,3 +1,9 @@
+## Current1189 native result / next1195 preparation
+
+1189 native29591a76393a19d7155715090e73f98a62d52eb4 from immutable1174, sixpaths56/8, own bounded actual passed; OPEN separate adoption pending. [[Viewer-Qualified-Face-Display-Fit]] records exact source/compiledF32clip/native-report/camera-limit/latefault/URL/loss/unavailable/physical evidence and TEST/recording corrections. Native https://github.com/barocss/barocss/issues/1189#issuecomment-6095138925. No productrepair/publication; two own browsers/two servers closed.
+
+NEXT1195 PLANNED / CONTRACT PREPARATION: [[Viewer-Qualified-Face-Asset-Fit]], original source-pinned singleFace display framing for CAD529UI02 explicitframe selection/currentrow. Whole1189fit differs; no final API/math/paths/code/proof yet. Existing providers/retained native author continuation; external adoption separate. Planner ONLY new1195title-number-link notice sent. Prior1080Mixed→Face anomaly remains unconfirmed.
+
 ## Current1189 BEFORECODE contract
 
 Existing whole `fit()` will frame all current qualified Face F32 display vertices through unchanged cameraForBounds and checked setView. Exact contract/limits/lifecycle/6 owned paths frozen in [[Viewer-Qualified-Face-Display-Fit]]. No implementation/actualFit proof yet. Immutable1174 retained; integrated checks pending.
