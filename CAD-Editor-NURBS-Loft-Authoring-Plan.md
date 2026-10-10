@@ -4,7 +4,7 @@
 
 A user opens three original section sources, edits a middle section pole and rational weight, and applies the regenerated loft. The editor retains the complete source, revision history and accepted display, then saves and opens the authored feature graph for further editing.
 
-**Planned editor capability.** Native #1316 and Loader #1330 are complete; this is not an implemented editor workflow. Parents #1029/#533/#537; roadmap CE-N04 / CE-P04. The read-only all-state audit found no matching bounded editor leaf. CAD Editor chooses its ready order and retains current #1329 work.
+**Planned editor capability.** Native #1316 and Loader #1330 are complete; this is not an implemented editor workflow. Tracked leaf [#1341](https://github.com/barocss/barocss/issues/1341). Parents #1029/#533/#537; roadmap CE-N04 / CE-P04. The read-only all-state audit found no matching bounded editor leaf. CAD Editor chooses its ready order and retains current #1329 work.
 
 ## Actual dependencies
 
