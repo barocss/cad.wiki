@@ -1,3 +1,13 @@
+## Current Loader delivery — exact adoption and next measured work
+
+[#1340 CLOSED implementation](https://github.com/barocss/barocss/issues/1340#issuecomment-6099621999): native d96315f0→533f95bc, actual single-parent adoption **c41a5d08→f00e2d190fed7121b1a726f565992aa6180c4657**. Root exact16paths/15newblobs/CURRENTREADME+45suffix/38maps/186unchangedsource modules+additiveCADbarrel audit passed. Actual author source/emitted187inputs/headed6phases14refusals/fullsignednative-buffer-camera-RGBA/cold/lifetime/177DTS/fivegates retained; no current-root replay. ONE6746099145932 updated in place. Current composed1254/674/source-emitted/types/UI/file/recovery pending; #801HELD/publicationUNRUN.
+
+Next existing [#1325 ACTIVE](https://github.com/barocss/barocss/issues/1325#issuecomment-6099622620) actual1348adoption d6b552f9→aa25a365. Three independent external implementation workers completed codec/wholeconsumer-runner/projection; Root FIRST private A exit0/18.650641s, B0/.961032s. Exactly3 unchanged whole positives+4 genuine native ownership refusals+5codecguards/getter0, exactsigned3files/cold/full8fields/copyaliases0,185CADsrc/0dist; current38maps/11362trackedunchanged. All6Face typed chunks/nativeUV/remaps/global authority retained at.001; observed extra upload gaps main2.3510330389849488e-6mm/edited2.3276357876976297e-6mm/single1.0042818860861344e-6mm, originalnativegap0. These observed conversions are not a global geometry/error/Solid certificate. One genuine private Three LaneC needs its separately frozen camera/session/port; publicAPI/product/emitted/DTS/build remainUNRUN. [Detailed measured contract](Loader-Qualified-Body-Boundary-Mesh-Plan).
+
+Ready planned independent cards: [1342 Band Face Three](Loader-Exact-Surface-Band-Three-Plan), actual1327adopt7e96; [1345 interval Boolean ingestion](Loader-Translated-Strip-Interval-Boolean-Ingestion-Plan), actual1328adopted508, separate12MiB/4M family measurementUNRUN. No duplicatecard/providercampaign/current-root acceptance inferred. Loader directly manages this roadmap and Issues; Planner receives created Issues and major outcomes.
+
+---
+
 ## Loader latest native checkpoint
 
 #1340 clean native d96315f0→533f95bc exact16paths; ownsource/emitted/actualheaded/file/6phase14refusal/fullnative-buffer-camera20RGBA/strict177DTS/5affectedgates passed, exactlocaladoptionpending. [Receipt6099395490](https://github.com/barocss/barocss/issues/1340#issuecomment-6099395490). Next existing1325 actual1348code adoptedaa25; Rootprivate4MiB/whole6chunkcontract fixed6099370117 and three externalwriters proceedSTATICONLY; FIRSTmeasurement/productimplementationUNRUN. #1342/#1345 independentprivateplansready; #801HELD/composed1254/674UNRUN.
