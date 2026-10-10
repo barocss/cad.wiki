@@ -638,3 +638,10 @@ GPU selects existing1391 next. Actual1373native8bcb69dc/adoptdc133251 and constr
 ## Existing1391 compatibility preparation advanced
 
 [Actual MAIN corrected source-stage recipe](GPU-Complete-Source-Knot-Aligned-Loft-Consumer#actual-main-compatibility-and-source-stage-preparation): degree5 excludes wide-adaptive1..3; full-source selecteduniform sampleVersion3/count129 works by staticprofileintersection. NativeSurfaceD1 C0refusal is distinct from D0/triangle-normal tessellation. Proposed9x9+threeCurves/7356B/static4entries, completebindings/originals/pins/work/copies/errors now explicit. No actualpacket/provider/CPUoldflow replay. Exact sourceexample freeze/onealigned1134edit precedecode; rawfile stage still dependsLoader1390actualcodec. Current1391 is selectedpreparation, wholefile/graphics support notfake.
+
+
+## READY source-builder CPU subclaim — #1391
+
+[Exact source-stage freeze](GPU-Knot-Aligned-Loft-Source-Frame), existingIssue1391, parent9d8cb20e. Root owns main source/edit/state/qualifier; worker internalexample geometry/frame composition; otherhelpers privatebinding/math/coldgraph notes. TWOnewGPUexamplepaths, no newAPI/codec/kernel/renderer/CADsource orsharedroot change. Actual1373/CPUpreflight providers adopted.
+
+Complete pinned SourceREQUEST ->publicbuild/WHOLEvalidation ->actual9x9D0/triangle-normalSurface plus3fullSource0uniform129Curve/sampleVersion3 ->fourqualifiedCPUframe entries. Explicitnativebindings, mm-scaleonce.01/options/colours, generatedalignedpole x+.125/new evaluationId/allalignedSources rebuild, copies/error/work/count/refusal/previousstate/source-request cold contracts frozen beforecode. Proposed7356typedbytes awaitactualacceptance. No rawfullresultread/save/cold orprivatecodec: pending1390 owns thatstage; complete native results preservedinmemory andallsourceassets saved. SourcebuilderCPU is independentlyREADY, rawfiles/GL/whole1391remainOPEN.
