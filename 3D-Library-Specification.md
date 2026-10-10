@@ -1,3 +1,7 @@
+## Preplanned next actual native Face consumer — #1342
+
+[Issue1342](https://github.com/barocss/barocss/issues/1342)/[Detailed Band plan](Loader-Exact-Surface-Band-Three-Plan) created afterALL-state duplicateaudit. CAD1327 native876f38fb exists butactualadoptionpending; threefull11fieldmain/reverse/editedResults+threeModel5CSS+twooracles/eightpins1101560B fixed. Individualtwo-cutBand proof+Support/fouractualWorldCurvesinspection, nofilledBand/Bodymesher;existingnativeCapacityV1+CurveDisplayV1 must be measuredbeforeimplementation. Startactualadoptedparent/privatewholeproof+targetcamera thenRootfinalfreeze/16paths. Preserve active1340degree5host;1325trimmed-six-FaceproviderPLANNED/801HELD/currentcomposed1254/674UNRUN.
+
 ## Next independent actual-provider consumer — #1340
 
 [Issue1340](https://github.com/barocss/barocss/issues/1340) / [Detailed degree-five Three plan](Loader-Wide-Source-Surface-Three-Plan). Actual CAD1147 adopted/provider pinned; exact8originals301165B and existing native/Three Surface APIs available. Rootselected bounded PRIVATE readiness after ALL-state duplicateaudit, before any new productcode; no degree/SDK/transport widening. Three disjoint private lanes maymeasure actualnative+neutral, actualtarget/camera, and API/type/fixtures concurrently at fixed integratedd96315f0. Rootfinalmeasured16paths/options/camera/refusals/README/source-emittedbrowserflow mandatory BEFOREproductimplementation. #1333 native4b8caa5c complete/integrationpending;#1325realtrimmedproviderPLANNED/#801HELD/currentcomposed1254/674UNRUN.
