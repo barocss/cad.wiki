@@ -80,3 +80,12 @@ All129 requirement IDs and eight roadmap stages remain unchanged. #535 and comme
 [#1212](https://github.com/barocss/barocss/issues/1212) is native complete at `75dfdd49` and handed once to sole Integration. [Multi-span trim candidates](CAD-Multispan-VLinear-Plane-Trim) construct two stored-UV graph regions on the original Support, opposite shared-cut uses and whole edge coefficient-model bounds. Final affected build and actual source/API/file/cold/public-emitted flow passed after preserving a genuine first native chart-domain refusal. This is a useful intersection/trim foundation, not physical Surface embedding, manifold/Solid or general Boolean completion.
 
 Next source-backed native gap: classify original multi-span storedUV regions (existing #1098 remains the completed single-span family), then actual oriented caps, embedding/material admission and operand-family Boolean. Do not infer arbitrary-position modeling or ideal-plane sides from exact stored-graph classification. Continue native implementation without waiting for integrated screen/file/recovery campaigns; sole Integration owns shared adoption and records its checks separately.
+
+
+## Completed native classification and reliability step
+
+[#1215](https://github.com/barocss/barocss/issues/1215) completed the actual multi-span stored-UV material queries at native `662e8486`, locally merged at `e77d4142` with integration validation pending. Exact local root proofs retain original intervals, internal joins, boundaries and successful uncertainty; 62 actual queries passed in the dedicated native source/file/public flow. This is stored-UV material classification, not physical occupied volume.
+
+[#1217](https://github.com/barocss/barocss/issues/1217) repaired the actual constant-coordinate V6 defect at native `b6af407d` and sent one qualified handoff. Its FIRST affected build and actual original-source/file/public-emitted flow passed. It retains original V[-2,6] rather than substituting a different chart. The narrow global D0/D1 invariant, unchanged native refusals, intentional numeric bits and named unrun saved consumers are documented.
+
+The next geometry foundation remains actual oriented caps, embedding/material admission and operand-family Boolean construction. General Surface–Surface intersections, arbitrary curved/rotated Solid Boolean, fillet/direct edits, editable Solid exchange and commercial quality remain open. All129 requirements and eight stages are preserved; no percentage parity or complete CAD claim follows from these native children.

@@ -1305,3 +1305,12 @@ Save the complete signed-zero-preserving request/result and original sources. Re
 Native [#1215](https://github.com/barocss/barocss/issues/1215) is complete at `662e8486`. Use `classifyMultiSpanVLinearSurfacePlaneTrimUV(trim, queries, {evaluationId,maxQueries,maxSubdivisions})` with 1..4 original dimensionless UV queries and 0..16 exact subdivisions. Keep the entire original trim and reconstruct saved results with `validateMultiSpanVLinearSurfacePlaneTrimUVClassification`.
 
 The query selects an actual original span. Its U root is solved in that local positive-weight homogeneous curve; query U is not the curve parameter. Exact internal joins select the preceding endpoint and do not become chart boundaries. Each source-qualified Face receives `inside`, `outside`, `boundary` or `uncertain`. Preserve successful uncertainty and exact proof brackets. [API, executed flow and limits](CAD-Multispan-VLinear-Plane-Trim-Classification) distinguish stored UV material from physical Solid material and current Integration/consumer acceptance.
+
+
+### Global constant-axis reproduction
+
+Native [#1217](https://github.com/barocss/barocss/issues/1217) repair is complete at `b6af407d`. After the same existing native checks, Curve/Surface D0 and D1 points reproduce an axis whose full original authored coordinates are identical by `Object.is`. Uniform signed zeros and subnormal point bits are preserved; constant first derivatives/partials become generated `+0`. Mixed signed zeros, nearby different coordinates and local-only constants retain the previous computation. Samplers inherit the private D0 behavior.
+
+The [original V6 failure and actual repair](CAD-Native-Constant-Coordinate-Reproduction) now rebuild the unchanged U[-3,9]/V[-2,6] section and trim: `[7,6.000000000000001,0]` becomes `[7,6,0]` at the recorded parameter. Genuine caller coordinates outside the original domain still refuse. No clamp or domain substitution is used.
+
+An exact old owned observation snapshot is tied to its native numerical outputs. One preserved #1212 nonuniform trim passed unchanged; other saved artifacts remain separately checked. Loader #1213's 14 section files and planned #1222 operations are unrun here. Preserve old files and reconstruct a separately saved current result from original source when a real compatibility refusal requires it. D2 may inherit changed numeric inputs; no new D2 or global accuracy certificate follows.
