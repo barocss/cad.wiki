@@ -1,5 +1,27 @@
 # Loader contract — revision 2026-10-08, issue #711
 
+## Current Loader native result and next card — 2026-10-10
+
+### #1138 Babylon uniform Curve: native complete
+
+Actual merged parent `716e84428bd0f5145b6c6aac9c0a63254b14a5fa` → clean native child `1836ff47dcfceb6a05757fd9452074914f0c90d4`,17paths/963insertions. [Native receipt6093226658](https://github.com/barocss/barocss/issues/1138#issuecomment-6093226658), [sole #674 handoff6093226849](https://github.com/barocss/barocss/issues/674#issuecomment-6093226849), [complete contract and evidence](Loader-Section-Uniform-Curve-Babylon). **Native complete; own adoption and integration validation pending; Issue open.**
+
+Optional `./babylon-uniform-curve` now implements a plain loader with independent constructor option snapshot, parse and bounded loadAsync, full neutral original result and an owned LinesMesh. Candidate is registered in a live right-handed caller Scene and starts disabled. Original XYZ/.001 once,129 Float32 target vertices/256line-list indices, explicit owned color ShaderMaterial. Full original section/Surface and Plane parent Models/both dimensionless UVs/native observations remain CPU/readout; only world Curve is drawn.
+
+Final serial source checkpoint at committed1836ff47 passed159src/0dist with exact17hashes. The first source run exited0, but its before/after content audit failed because two helper-owned file hashes differed; its exact code identity is not claimed. First affected builds/compiled/type-check/lint passed0; compiled159JS/0sourcefallback,151 own declarations/diagnostics0,30 matching maps. Peer declarations2830 are separate. Fixed-source and preserved own emitted-output restoration were recorded; shared outputs untouched. The first Vite startup had five optimizer504 responses; config-only15entry/noDiscovery repair and fresh corrected browser flow are preserved separately. Static Geometry observer correction preceded first functional execution.
+
+Actual corrected Chrome155/Babylon9.29.0/WebGL2: original/cold world Line692pixels,17sync+5transport refusals retain whole data/resources/Scene/camera/fullRGBA,10 five-original HTTP200 pins/14 data requests,159sourceURLs/0dist, cold whole context/buffers/frame exact. Three distinct mesh/geometry/material triples,peak2,eachdispose1/doublecall/live0/callback3/nativeCPUreadable/caller0;211greenpixels survive cleanup;12GLchecks0. Product runtime errors/warnings0; sole corrected favicon404 and first startup errors stay recorded. Source/compiled focused four-result caller replacement checks are separate from browser resource counts. Screenshots inspected and own hosts closed.
+
+### #1089 current Root CPU/type scope
+
+[Integration receipt6093142941](https://github.com/barocss/barocss/issues/1089#issuecomment-6093142941) reports first affected interop build0 and one existing compiled checkpoint0 at merge716e8442:159 current emitted JS/0ownsourcefallback,151 own declarations/type0/maps29,472 normal peer declarations separately. Complete five original/whole section/cold parents/dualUV,16sync+5async/localHTTP4/host3pairs disposal1/caller0 passed in that CPU scope. Loader read this receipt; did not rerun Root gates. These current159/151 counts do not replace the immutable native158/150 result. Current source/browser/editor file/recovery scope remains pending; Issue open.
+
+### Next selected planned card: #1142 Pixi3D uniform Curve
+
+Created [#1142](https://github.com/barocss/barocss/issues/1142) after final targeted open/closed duplicate check. [Detailed input/scope/start/completion contract](Loader-Section-Uniform-Curve-Pixi3D).17plannedpaths/five genuine original pins; real installed Mesh3D LINE_STRIP/129indices/128segments, not a ribbon or adjustable-width API. Full parents/UV/native proof remain separate from display shader inputs. Common validator is already merged; there is no runtime dependency on unmerged Babylon1138. Before code, freeze an actual clean parent/public API/captured object lifetime and genuine renderer-bound Camera quaternion/projection/real browser vs Node gate scope. No Pixi uniform implementation or target acceptance yet.
+
+Loader owns its card/spec/Wiki/order. Planner receives new card and major results. #1114/#1131 remain merged with required integrated validation pending. #1129/#1134 CAD editing availability is independent, not an implied target contract or new dependency. #801 held; Integration sole shared develop/root/lock/policy writer; no product push/PR/npm/deploy/release. Earlier states below are preserved as history and superseded by this current record.
+
 ## Current uniform Curve availability and next implementation — 2026-10-10
 
 #1089 merged at `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`; integration validation remains pending and Issue open. [Loader acknowledgment6093011203](https://github.com/barocss/barocss/issues/1089#issuecomment-6093011203). Exact native range `a2c647e3be7c46862775e3e277114dd0e71a7de5` → `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`,19 paths/18 child-equal blobs. The additive README conflict preserves the complete current SDK/#1114/#1131 content plus the exact native section. Actual maps29 and public neutral option validator confirmed by Loader. Reported Integration byte/SHA19 and syntax8 are adoption checks; affected build is in progress, not claimed passed. Native source/compiled/types/Three browser evidence remains separate.
