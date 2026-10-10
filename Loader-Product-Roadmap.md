@@ -1,3 +1,7 @@
+## #1333 pre-gate control correction
+
+Canonical-over1MiB control uses measured oldedit_0 (694318B) +5×80000 ASCII padding =1094357B, within unchanged shared2MiB but beyond family1MiB. Published earlier zeroL recipe is historical and superseded; four actual native tamper cases stay zeroL. No product gate failure/SDK repair. Nine-path/API/45-line/9success17refusal contracts unchanged.
+
 ## Current native delivery and independent World XYZ implementation
 
 #1330 native4ccbb810→36706731849bef755cf132cfd7feec849e9092a0 NATIVE COMPLETE/exactadoptionpending.10paths544additions/8newblobs/optionalmap37old36preserved/50README/11101unowned450generated pinned. RootFIRSTsource1820dist/emitted182JS0fallback each12success16actualrefusals28attempts66copyPairs/getter0;wholesigned17540values1106-0/fourexactfiles/all5gates0/173emittedDTS0diag0fallback. SamealltenproducthashesFIRST→commit, noFIRSTproductfailure/repair/staticreviewnoactionabledefect. [Native6098590582](https://github.com/barocss/barocss/issues/1330#issuecomment-6098590582)/[ONE6746098590876](https://github.com/barocss/barocss/issues/674#issuecomment-6098590876)/[details](Loader-NURBS-Source-Loft-Graph-Ingestion-Plan). Integrationexact8newblobs/currentwholemap+ownaddition/currentFULLREADME+50suffix handedonce; currentcomposed1254/674UNRUN.

@@ -1,3 +1,11 @@
+## Before FIRST functional gate: canonical refusal control correction
+
+The frozen receipt 6098619174 remains historical evidence. The canonical-size control must use a fresh **oldedit_0.point-result.json (694318 bytes) + five dense strings of 80000 ASCII characters**, giving **1094357 canonical bytes**. This exceeds the family 1048576-byte cap and remains within the unchanged shared 2MiB transient copy guard. Fresh zeroL + the same padding is about666057 bytes and cannot demonstrate this refusal.
+
+This is a control-recipe correction caught by a static helper before the FIRST product functional gate. No product gate failure or SDK repair occurred. The 1MiB accepted limits, nine paths, two APIs, exact45 README suffix,9success/17refusal/26attempt contract remain unchanged. All four native tamper cases still use zeroL.
+
+---
+
 ## FINAL measured before-code contract — #1333
 
 ### Independent actual integrated parent and private results
