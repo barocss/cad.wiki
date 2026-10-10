@@ -1,3 +1,15 @@
+## #1244 native complete / next #1257 tree filter
+
+#1244 native358e75b5a82ca92010e160399bf6bf8fd8d89f62 fromimmutable1239d5d66558, FOURexamplepaths260/8. [[Viewer-Qualified-Face-Object-Tree]] records originalSource→Face→5geometry/strictfullsourceModelFaceproperties/current7ref/native-domainpointquery/DOM-onlyselection-focus-contentScope. OwnFIRST5mainpoints15refusals/physicalkeyboard-callback-SurfaceSync/sourcecompiledloss-unavailableALLpassed/NOtest-productrepair. ActualnonunitSurface[-2,5]×[10,20]/matchingCurve domains admitted/native midpoint1.5/15. NormalONEcontextGL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096695338/OPEN exactserialadoptionpending/notRootcurrentacceptance/publication. Providersunchanged/CAD1217notconsumed.
+
+NEXT#1257 PLANNED/CONTRACTPREPARATION [[Viewer-Qualified-Face-Tree-Filter]]: CAD529UI04-05 currenttree text/source/kind displayfilters/qualifiedIDs-fullModel retained/currenthiddenselection disclosure/noViewerGPUScene changes. Existing977primitivepickfilters/935CadDocumentlist differ/focusedduplicatesnone. No exactfilter-input-budget-helper-DTO-matching-UI-lifetime-paths/code/proofyet. Exampleonly/current1244tree+freshNodeQuery enough/no newSDK-providerAPI. PlannerONLY1257newtitle-number-linknotice already sent/no repeat-status-completion-taskreply. Continue readyownedwork withoutintegratedUIwaiting.
+
+## Scoped delivery lifecycle correction — #1254 under #674
+
+Latest owner requested backlog cleanup is recorded in [#1254](https://github.com/barocss/barocss/issues/1254) and [[Issue-Delivery-and-Validation-Lifecycle]]. It supersedes earlier blanket keepOPEN solely for deferred integrated replay. Close a scoped implementation leaf only when frozen nativefunctions, actual affected authorbuild/meaningful actualflow AND independentlyverified exactserialadoption are complete. Current integrated-head provider/numeric/UI/file/recovery checks remain pending in1254/674; closure is not current-head validation/commercial parity/release. Unadoptednativework/missingfunctions-concrete defects/requiredgraphicsproof/publicphysicsquality/commercialepics/held-paused-release gates stayopen. No newbroadreplay-campaign/publication/assignment gate. Preserveimmutableproofs/firstfailures-policydenials.
+
+#1239 scoped implementation CLOSED after native6096503445 +adoption12eea31231956d24ffad89e5cc3c011f88029a35 ALL4nativechildblobs independentlyverified; ownnative/adopted-1239.json, closure6096731048. CurrentRoot numeric/UI acceptance UNRUN/pending1254/674. Nativepre1217evidence unchanged/no replay. #1244 remainsOPEN because exactadoption is not yet verified; this does not block retainedauthor nextwork.
+
 ## #1244 BEFORECODE frozen contract
 
 [[Viewer-Qualified-Face-Object-Tree]] freezes originalsource→Face→5geometry hierarchy/strictcopiedfullcontentnodeRefs/nativeproperties/explicitdomainpointquery/DOM-onlyselection/focus/view-lifetime/CPUloss-GPUframepolicy/FOURownedpaths/FIRST actual. No code or proof yet. RetainedauthorpublicAPIready; no integratedUIwaitgate.

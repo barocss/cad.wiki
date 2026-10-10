@@ -1,3 +1,7 @@
+## Scoped delivery CLOSED / exact adoption12eea312
+
+All4nativechildblobs independentlychecked. Native6096503445/firstactualunchanged; qualifiedclose6096731048 under1254 lifecycle. CurrentRootnumeric-UI-provideracceptancepending1254/674/notpublication. Supersedes older OPENsolelyintegratedUIpending clauses. No authorreplay/incomingtaskreply.
+
 # [#1239](https://github.com/barocss/barocss/issues/1239) native receipt
 
 ## #1239 NATIVE COMPLETE — original Surface normals at two picked parameters
