@@ -1,3 +1,17 @@
+## Root confirmed exact scoped local adoption — #1321 CLOSED
+
+Actual adoption **4ccbb8101024a485158b13a3430db37b07d75aab**, single parent **1553dc8bd415be7c158743a454701b685c9199b4**. Immutable native **2cb2f890d19cfb628c899be10b5b77eec0e25bd4 →57dec18694252b418765a4a8de308c0864591205** preserved. Root's bounded read-only audit confirms EXACT9pathdelta/7newnative-adoptblob IDs+SHAs, actualCURRENTFULLREADME+exact53suffixonce, FULLcurrent-parent package preserved with only36thqualified-body map/allold35maps unchanged, all3unchanged originals6057119B. Native source graph180own(178CAD+2interop):177 actualCADmoduleblobs same; CADbarrelnativeprefix preserved with separate1319/1316additions only. Native57dec186 is NOT ancestor; exactscopedbytes proveadoption. Bothnative/adoptioneasylogic/ownnativeclean. No product/provider test/build/browser/replay in thisaudit.
+
+Implementationleaf1321 CLOSED by Integration after nativeauthorgates andexactlocaladoption, Rootindependently confirmed. Nativefirstsource180source0dist/emitted180JS0fallback/10successfuladmissions16genuine refusals26APIattempts/getter0/whole523350Object.isvalues180negativezero+threeexactfileSHAs/5affectedgates0/172emittedDTS0diag preserved. Verifieronlydeepfreezeassertionstrengthening andseparateprivatepreNodePythonfailure retained, no FIRSTproductfailure orSDKrepair.
+
+CurrentcomposedRoot/build/browser/fileSaveOpen/recovery#1254/#674 remainsUNRUN. ThisleafCPU/file only/no rendererURLbytepublicserializer/GenericBody/manufacturing/publication claim. #801HELD. No productpushPRnpmrelease. Shared .playwright-cli/ untracked observed/preserved, inheritedrender/kioskunchanged.
+
+Evidence /Users/user/.barocss-ai/v3/evidence-1321-loader/adoption-audit/summary.json (SHA8fb4ec64bea974b36438801591abd96c43e4294dbc4c30af5f4359795f342b4d) / bounded audit.mjs firstexit0emptystderr. Rootreusesnewactualintegratedparent4ccbb810 for #1330 privatepreparation, actualCAD1316 available+sharedcodecnowadopted. No approvalwait/Plannerselectionrequest.
+
+The original native and before-code sections below retain their historical state. Latest closure above defines current leaf status.
+
+---
+
 ## Planned next #1330 — complete source NURBS Loft Graph and update receipts
 
 [Issue1330](https://github.com/barocss/barocss/issues/1330) / [detailed contract](Loader-NURBS-Source-Loft-Graph-Ingestion-Plan). ALL-state Loft searches confirmed that older Loader854/855/954 render constructed Surfaces and do not cover this complete writer/graph/transaction reader. Real CAD1316 native ded1ef68→2890765a was actually adopted7b4341ea (parent9174fbf3); provider leaf exact3ec491d0 confirmed. Five unchanged originals209501B pin authored intent/initial Graph/middle update/suppressed-null/genuine semantic-noop. This card is PLANNED; new consumer execution is UNRUN.
