@@ -624,3 +624,7 @@ CAD1139/1147/1148/1158/1161 are actual Root code; original1148 payload remains. 
 ## Current shared library build compatibility
 
 Integration reports first-pass Node22.22.0 affected CAD library build0 at08fd74740f7a8eddbe7bbed547b0ce713f61cd32. [Integration receipt](https://github.com/barocss/barocss/issues/674#issuecomment-6094359559). This is library build compatibility only; current runtime/typed-consumer/browser/pixels/file/recovery checks are separate. Native1168 starts from88a37ea3 and retains its independent first-run proof. CAD did not rerun the shared build or old producers.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plate certificate adopted. Parent false certification report remains. Current numerical/file/consumer checks pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.

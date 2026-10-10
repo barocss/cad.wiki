@@ -530,3 +530,7 @@ SoleIntegrationadoptedoriginaldc6→a102fivecommit/62NEWprivatepaths once atcff9
 ## Scoped cloth/capsule hosts adopted — 2026-10-10
 
 Host981 exactec20329c->20626afe mergedba443963; all3293NEW owned modes/blobs match. Host1065 exactb097ba52->c9083c71 mergeddeff1d1b; all955NEW owned modes/blobs match. Author current ancestry and exact second parents verified. Native affected builds and actual own numerical/Viewer/control/resource/context proof retained. Scoped hosts are CLOSED; current integrated host/sourcecompiled/screen/file/recovery/cost remains **merged; integration validation pending**, OPEN674. This Git confirmation adds no runtime result and no engine-level or publication claim. Nextcore1179 adoption is stillpending; selected1185 staysPLANNED. Independent [contact reference preparation](Physics-Rigid-Contact-Reference) now states SAT/floor/tilt semantics, source/hash/import inventory and remaining pre-code precision/missed-contact freeze. No candidate simulation has run.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual830privateaggregate/981clothhost/1065controllerhost/1179limitedrigidadmission adopted. OldNO-GO/selectedGO/nativehostGO separate; current runtime/numeric/cost/3D pending,not globalstability. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.

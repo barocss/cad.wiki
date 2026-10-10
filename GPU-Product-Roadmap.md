@@ -610,3 +610,7 @@ Actuallatest1018/1019/999/1003 gate receipts were rechecked once: remainingcalle
 ## Mixed1172 code adopted; current library compatibility remains a separate gate
 
 [Exact1172 code](GPU-Mixed-Workplane-Arc-Preview#exact-local-code-adoption--integration-validation-pending) is confirmed at77b8a266 with one native finalblob equal. Current sixlibraryfirst0 at08fd7474 (674/6094359559) establish librarybuild compatibility;1172 changesonlyanexample. Runtime/targetauthoredfile/GL/editor/recovery remain pending and separate from the actual nativeCPUflow. Existing1144/1149/1159 examples are likewise codeadopted with their own queued currentflows. No broader package/pixel/publication proof or repeatednativecheck follows.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1181geometry0/triangle typedbuffers adopted,57exports; originalandF32triangles checked and referenced65535/65536 boundary preserved. Currentflow/renderedparity pending;1182authoractive. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
