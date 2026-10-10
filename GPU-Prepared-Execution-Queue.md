@@ -245,3 +245,8 @@ For #1237, the consumer has not selected a transparent material UI or opacity pe
 ## Source opacity completion and next E4 preparation — 2026-10-10
 
 #1237 independent CPU source stage is native complete at46f66a17, first build/ONE flow0/22accepted70refused/GLfalse, exact receipt6096483056. The full renderer stage retains actual1183/1184 and original-browser policy gates. Source implementation proceeded independently as directed; completed receipts remain immutable. Next actual missing generic-lit profile is prepared in [#1243](https://github.com/barocss/barocss/issues/1243), [detailed contract](GPU-Engine-Lighting), after actual accepted/rejected source and duplicate/existing-native717 inspection. Original native gamma2.2 and generic standard-sRGB authority remain distinct; no duplicate kernel or unavailable graphics is invented. Planner notified only new1243 number/title once.
+
+
+## Next compiler-to-engine preparation after light source — 2026-10-10
+
+#1243 independent light-source stage is native complete with first build/ONE flow0/26accepted114refused/GLfalse. Next concrete #1246 reuses actual existing compiler/IR/trusted lowering and internal binder to prepare generic EngineScene material ID composition. The actual public binder absence and source-only control repair are recorded, not misreported as accepted uniform binding or missing parser. [Exact planned contract](GPU-Engine-Authored-Materials) freezes original supplied versus resolved uniforms, source/profile authority, proposed8/64KiB catalog/16 reconstructions and real renderer gates. Source implementation needs its own exact before-code selection/flow; actual graphics still needs native1183/1184/original policy receipts. No old grammar/producer replays or new kernels.
