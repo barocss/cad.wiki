@@ -1,5 +1,11 @@
 # PHYS-ENGINE-JOINT-02: Qualify a coupled hinge limit and anchor reference
 
+## All three successor code dependencies available — 2026-10-10
+
+Exactadoptions1280=b8d4fb1f,1264=41d3bf35,1294=63d20195a9d980a31930c682ed56e8be87d5a11f areverifiedbyRoot.1294actualparent18a30a46,44/44nativeownedmodes/blobs from6bd3376d→4e4f3070exactandadoptedHEADancestryretained. Original1279archiveisstillpreservedat /Users/user/.codex/worktrees/physics-multi-hinge/barocss HEAD0de27c51574e2da6b09966c7ef0c28435d9c9592; itisnotcopiedintosharedRoot. The1294historicalrunnerrequiresits originalexternalparentHEAD; nocurrentRootselfcontainedreplayclaimed. OldwholeCADindexpinischangedcurrentindex, notrewritten.
+
+#1298 isIMPLEMENTING withthreehelpers atb8d4fb1. #1308 and#1309 have actualcodedependencyavailable; eachstillrequiresits ownbeforecodecontractselection/fullsource-input-error-referencefreezebeforeexecution. Detailedoriginalconsumer/numeric/copy/errorownershipplansarealreadyinWiki/Issues. Thisisnotanotherparenttrialrequestorintegratedscreenwait. #1264physicalNO-GO/#1279physicalNO-GO/#1294diagnosticGOonly remain. No publicengine/fullCCD/jointrepair/cost/Viewer/releaseGO. Currentcomposedvalidation remains**merged; integration validation pending**674/1254.
+
 Status: PLANNED. Untested pose-only candidate; exact #1294 adoption and full API/error/input/source freeze precede implementation and trials.
 Dependencies: #1294 native4e4f307097eb54b9173552edad68a704457a7f76 diagnostic agreement plus exact sole adoption; original6bd3376d APIs; immutable #1279 native0de27c archive. Preserve #1279 physical NO-GO. No historical cause claim follows from copied post-state evaluation.
 
