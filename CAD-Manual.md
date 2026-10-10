@@ -520,3 +520,8 @@ Integration adopted this exact aggregate once at `935b02c9a1a7ca3d4691ccb4b907c1
 Next scoped geometry gap: a new degree2 SurfaceUV pcurve with exact stored World↔original Surface coefficient agreement. Existing degree3 SurfaceUV, World Curve and all source/parent proof bits must stay unchanged. Exact new pcurve coefficients alone are insufficient; independently composed original Surface coefficients must match every stored World coefficient exactly.
 
 See [full cap contract and receipt](CAD-Paired-Section-Plane-Cap). All129 requirements and eight stages remain.
+
+
+## Exact original Surface section binding — #1253 native complete
+
+[Native receipt](https://github.com/barocss/barocss/issues/1253#issuecomment-6096758818): clean556c365f→45237d5d, onecommit/fourownedpaths; FIRST affectedbuild/new actual source/file/cold/owned/publicflow0/0. Sevenfamilies95slots39refusals/getters0. New actualdegree2unitweight9poleUV independently composes throughoriginalSurface to every unchangedstoredWorld coefficient exactly; inheritedoldUV/World/source/sibling/bound bits preserved. RealvalidoldZ+1/8parent's131/192 nonbinaryWorld coefficient is correctly refused. Exactmodelgap0; nativefloat observations separate. No Surface/Faceembedding/Body/Solid/Boolean/manufacturing/Plasticityparity. Nativehandoffsubmittedonce;adoption/currentrootvalidationpending. [Full contract and scope](CAD-Section-Exact-Surface-Binding). Next actualgeometry is an exact originalSurface lowerstripFace, not a cast of1212. All129requirements/eightstagesremain.

@@ -1,3 +1,5 @@
+# Status: native complete; locally merged9b439af8; integration validation pending
+
 # Exact original Surface binding for stored multi-span section Curves
 
 Parents #535/BREP-04 and #503. Exact clean native parent556c365f6dbd7da3a30344a45151d278a69b9247, cap locally merged935b02c9; integration checks pending and not an author wait. Duplicate all-state audit found no executable equivalent: #621 constant-parameter isocurve cannot emit varyingV pullback; #1069/#1201 give bounds, #1212/#1215 retain them, #1235 certifies Plane only. Preserve all129 requirements/eight stages.
@@ -30,3 +32,31 @@ Flow positive actual independent originals: warped4,nonuniformU[-3,-1,2,5,9],ori
 Genuine valid boundedparent with Plane Z+1/8 may yield nonbinary64 idealWorld coefficient131/192 and mustrefuse residual; document actual reachedrefusal. Valid nonuniformSurfaceweights and nonconstantD if admitted mustrefuse SUPPORT, valid nonrepresentable nativeU midpoint/nativeV coefficient mustrefuse REPRESENTABILITY if parent admitted; don't claim unreachedbranches. IDs/all budgets/getters0/sparse/cycles/foreign/symbols/hidden/caller-sourceDTO bitmismatch/ownedCurve/source/proof/counter/tamper guards. No sampling-based admission or promotion from small inherited gap.
 
 Native completion is this exact originalSurface↔unchangedstoredWorld position-binding leaf and actual newdegree2UV. Not wallFaceembedding/sewing/Solid/Boolean/STEP/renderer/Loader/manufacturing/Plasticityparity. Next actual exact wall trim loop construction may consume newpcurve with its own proof; old1212 result cannot be cast. SoleIntegration adopts exact delta once; notifyPlanner/GPU/Loader through authorized lane only; integrationconsumer/currentroot/publication separate. No productpush/PR/npm/deploy/release/newWorks/models/schedules or approvalwait.
+
+
+## Native receipt
+
+#1253 native complete; exact aggregate ready for serial adoption
+
+Immutable parent `556c365f6dbd7da3a30344a45151d278a69b9247` → native `45237d5da708863462d25214aaad8867b21db372`: one commit, four owned paths, 294 additions. The owned checkout is clean: `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`, branch `codex/cad2-exact-surface-binding-1253`. Author and Committer are easylogic <cyberuls@gmail.com>. Existing section, trim, rational, math, D1, compiler and source providers are unchanged. The before-code contract is in Issue1253 and Wiki91ab94a. The native-handoff ledger pins all four file blobs.
+
+The FIRST affected CAD build and FIRST dedicated original-source/API/file/cold/owned/public-emitted flow both exited0 at this clean head. Runtime: bundled Node24.19.0; REPO_DEPS_ROOT points to Integration. There were no failures or retries. The checkpoint retains commands, logs and exits. Evidence includes 346 emitted JS/declaration hashes (173 each), 172 owned CAD source inputs, 148 output files, and a largest file of139829 bytes.
+
+Seven positive families passed: warped4, nonuniform4, original V[-2,6], linear4, a single span with original U start−0, uniform Surface weight.5, and an actual original-source edit that adds4 to all six Y poles. There were95 observation slots,39 refusal checks and zero getter calls. New root arithmetic reached37407 operations and1031 bits, with up to16 exact Float conversions.
+
+The new degree2, unit-weight SurfaceUV Curve has9 poles for four spans. Every generated coefficient is exactly representable in binary64. Independent original Plane/Surface column derivation, direct Bernstein elevation and product oracles match the actual stored UV composition and unchanged stored World Curve. ALL XYZ coefficient residuals are0. For degree1 input, the stored World Curve stays degree2; elevation to formal degree3 occurs only inside the proof. Both old UV curves, original sources, siblings, signed zeros, World geometry and inherited bounds remain unchanged.
+
+The main inherited World-to-old-SurfaceUV bound remains161/27021597764222976, approximately5.958e−15mm. The new whole coefficient gap is exactly0. Native wide-V point observations can differ by7.1054e−15mm; the largest observed relative chain difference is3.6698e−16. These local floating observations are separate from the exact coefficient-model proof. In each four-span case, the actual World, new UV and original Surface D1 providers each evaluated14 slots and refused3 exact C0 joins. Their causes and null chains are retained.
+
+A genuinely valid old section with Plane Z+1/8 has an independently composed Y coefficient131/192 and a nonzero stored World residual. The new leaf refuses REPRESENTABILITY after the old bound passes1e−7. All four additional parents were actually admitted: nonuniform Surface weights and nonconstant denominator reached SUPPORT; nonbinary U midpoint and native V coefficients reached REPRESENTABILITY. A selected source ±0 DTO mismatch reached SECTION→OWNED→SOURCE. The cold compiler confirms that selected bit change and unchanged siblings. Identity, budget, owned geometry/proof/native cause/counter/Body flag and atomic caller/file retention checks passed.
+
+Actual compiled public entry use and all eight new runtime/type names passed for every saved case. No old producer, reader, packed/archive, broad suite or current-root campaign ran.
+
+Scope: exact coefficient-model position binding of this new actual pcurve to the original Surface and unchanged stored World Curve. It does not certify Surface embedding, a trimmed Face, Body sewing, manifold/Solid, outward orientation, material, Boolean, global floating evaluation, manufacturing, Plasticity parity or publication. Whole owned reconstruction checks all six result fields. All129 requirements and eight stages remain.
+
+Integration can adopt THIS exact parent-to-child aggregate once. The parent is already adopted and must not be reapplied. Current-root, Node22, consumer, UI, Save/Open and recovery checks remain separate and pending. The next geometry task is an exact original-Surface lower-strip Face. It will consume this binding, an original natural boundary and two real side Lines, with a restricted X(U)/Z(V) projection embedding theorem. It cannot be a cast of1212. Integrated replay is not an author wait.
+
+
+## Exact local adoption
+
+Integration adopted the exact four-path aggregate at `9b439af896ac707c0fa23c5d2f8b749d2d62c92f`. All final file blobs match the immutable native ledger. Status: **merged; integration validation pending**. No new Root Node22, consumer or UI check is claimed. Native authors can consume the available exact binding without waiting on those deferred checks.

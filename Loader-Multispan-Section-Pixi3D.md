@@ -1,3 +1,93 @@
+## Final before-code contract #1238 — original multi-span sections in Pixi3D
+
+### Fixed parent and actual preparation
+
+Actual adopted immutable parent **71b78a8c805fbe0922b39aab160131581f321472**, clean managed `codex/issue-1238-multispan-section-pixi3d`, `/Users/user/.codex/worktrees/multispan-section-pixi3d-1238/barocss`. All10,158 tracked baseline files and entire35 source/published maps unchanged; CAD/interop dist absent. Initial4885 private receipt preserved before clean fast-forward. Offline frozen Node22 install passed. This final contract is published BEFORE any product code.
+
+14 exact original222,356byte files from CAD1201 retained; whole parent Models3+2/2+1, extra Surface and unused Curve siblings, Worlddegree4/17poles, SurfaceUVdegree3/13poles, PlaneUVdegree4/17poles, nonunit original domains and all4span lineage remain authority. No regeneration/normalization/replacement of original signedzero. Root source saved validators/fresh whole recursiveObject.is pass170src0dist. Neutral profile176src0dist passes World129/128intervals/387F32positions and each Surface153vertices/459pos+normals/768indices/306nativeF32UV. Independent genuine native D0/D1 source CPU evaluates17 observations EACH family: World/dualUV/Support14evaluated3 exactC0 refused; Plane17evaluated. Actual source CPU18 refusals (16 common plus2 parent option controls) pass176src0dist/getter0/wholeacceptedunchanged; malformed provider SOURCE preserves full failed compiler result cause {ok:false,diagnostics}.
+
+Actual private Chrome155/PixiJS7.2.4/Pixi3D2.5/WebGL2 source flow passes both whole original families at178 ownsourceHTTP/0dist. Page14 originalHTTP200byte/SHA/content-length pins; original exactrequest/nativeModels/World+dualUV attributes admitted. Whole targetwarped4Mesh/4Geometry/4Material/3roots; nonuniform3/3/3/3. Peak7, cumulative7/7/7/6roots, final0 targetMesh, ownedMesh/Geometry/Material/root destroy each1 after doublecleanup. CallerApplication/Stage/renderer/camera/orbit/lighting/markerGeometryMaterial/canvasRemoval all0; Camera.main/LightingEnvironment.main and renderer plugin/camera matrices preserved. BothWorld385 visiblepixels/callerSphere85greenpixels; frames651343266→1645282468; Worldonoff and caller-isolation restoration exact;13GL0/runtime0/solefavicon404. Three screenshots saved AND viewed; caller/nativeCPU remains usable after disposal. Shared diagnostic server42 originalreads includes prior2 failed pages28 plus successfulpage14; NOT one-page42. First failed server separate14. Servers and ownbrowser closed.
+
+### First actual failures and host repair
+
+First private actual warped draw had World visible and callerSphere absent. Genuine diagnostic measured385World/0green while markerShader/cache ready1, actualmodel/camera/color[0,1,0,1] valid: shader-readiness hypothesis disproved. Subsequent caller-only isolation exposed actual frame restoration failure. Root retained failed modules/rawstates/screenshot and changed ONLY private caller frame: save real DEPTH_WRITEMASK, enable true, gl.clear(DEPTH_BUFFER_BIT), restore exact prior mask, then ordinary renderer.render(Stage). Actual later frame flags include priorMaskfalse; repaired frames retain85green and exact World/caller restoration. This is caller-owned 3D host depth initialization; no adapter/kernel/provider repair or stronger GPU reclamation certificate. Initial source/Vite pin reference was corrected statically to this own plan before first API; oldfile/hash retained. Oldserver intentionalSIGINT130/loggerKeyboardInterrupt and later child-onlySIGINT/pnpmexit1 are recorded shutdowns, not successful build gates.
+
+### Frozen public routes, profile and ownership
+
+Use `@barocss/cad-interop/pixi3d` `BaroCADPixi3DLoader(parentOptions).parse` / `.loadAbortable(url,transport)`, and `.../pixi3d-uniform-curve` `BaroCADUniformCurvePixi3DLoader(worldOptions).parse` / `.loadAsync(url,transport)`. Parent sourceVersion0/.001/countU17/countV9; curveDisplay and nativeCapacity omitted. World sourceVersion0/.001/uniform version1/count129. Parent option reference/parse snapshot remains existing behavior; uniform constructor snapshot remains existing behavior.
+
+Root qualifies fresh/saved entire sections plus independent original native17 evaluations and source/dualUV/whole Model bindings BEFORE attach. Genuine roots remain detached identity until all three owned results qualify. Each Surface distinct unlit/double-sided StandardMaterial, original positions/normals/index copies; nativeUV stays neutral surface.mesh.parameters, NOT uploaded texture UV/Babylon metadata. Whole original parent Curves remain native and unrendered. World129 sequential Uint16 LINE_STRIP indices0..128, copied positions and shader-only +Z normals. Public per-material actual caller Camera/LightingEnvironment, globals retained. Proven host style: Surface blendRGBA(.3,.7,.9,.32)/depthMaskfalse; cyanWorld depthTestfalse/depthMaskfalse/transparent sort10. Use caller-controlled explicit depth clear described above. No fake DOM/Pixi Engine Node target, Scene/handedness guard or borrowedBabylon indices/material/camera.
+
+Surface cleanup owns current mesh geometry/material under existing public API; uniform owns captured originals. This consumer does not replace caller resources into results and promises no stronger Surface replacement protection. Replacement fully stages/qualifies candidate before old cleanup. Preserve actual Mesh/Geometry/Material/root refs and buffer/index/nativeUV/Model data through refusal. Owned result disposal idempotent; caller stays alive. Expected product warped→nonuniform→fresh nonuniformcold:3 admissions/10distinctMesh10Geometry10Materials/9roots/peak7; one callback per admission plus cleanup=4. These product numbers remain UNRUN until actual flow.
+
+### Frozen negative/transport/cold flow
+
+18 synchronous real recipes: provider-budget/source/source-binding/getter; owned-span/world-pole/surfaceUV/bound/wholeparent/C0observation/getter; externalWorldsource binding guard; uniform mixedparent/count130/F32; Surface world-only/countU18/optiongetter. Exact current names/codes/cause come from private-refusals.json. No invented RH refusals/Pixi v0 nineteenth. Browser injects genuine public wrappers and retains acceptedsource/fullreadout/Stage/camera/targetrefs+bits and fullRGBA after EACH. Getter calls0, no successful newresult/callback/disposal.
+
+Five real shared transport refusals: preabort/progressfalse/callbackabort/standingcallerError/onProgressgetter, actual request deltas0/1/1/1/0; callerError identity/getter0. Browser uses actual World loadAsync; CPU uses public neutral `loadBaroCadSource` on whole parent with actual localHTTP, no target creation. Preserve accepted state/frame. Then accept nonuniform, fresh7 originalfiles, and cold WorldloadAsync+two fullparent loadAbortable; qualify each real obtained detached result and stage only after complete binding. Instance-only parse observation when needed for detached qualification; no prototype replacement/fakeparse. Browser successful sourceURLrequests3 plus5transport3requests =>6 after14initial+7coldpins=27originalHTTP/21bytepins; fresh whole twoparent CSSs remain intact. CPU original14filesystem/fresh7filesystem plus real neutralparent transport3/wholecoldparent2HTTP are recorded distinctly, no browser admission claim.
+
+### Frozen22 owned paths
+
+- `packages/barocss-cad-interop/README.md`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d.html`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d.config.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-fixture.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-checkpoint.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-observer.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-verify.mjs`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_four.full-original-request.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_four.owned-result.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_four.actual-world.source0.css`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_four.surface-uv.dimensionless-only.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_four.plane-uv.dimensionless-only.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/nonuniform_u.full-original-request.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/nonuniform_u.owned-result.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/nonuniform_u.actual-world.source0.css`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/nonuniform_u.surface-uv.dimensionless-only.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/nonuniform_u.plane-uv.dimensionless-only.json`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/warped_source.original.source0.css`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/plane_source.original.source0.css`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/shifted_source.original.source0.css`
+- `packages/barocss-cad-interop/examples/multispan-section-pixi3d-data/shift_plane_source.original.source0.css`
+
+RootREADME append only; independent seven examplemodules; exact14 originals. No oldexample imports, CAD/GPU/Viewer/SDK/runtime/export/dependency/manifest/root/lock/policy changes. No products remote push/PR/npm/deploy/release/broad suite. #801 held. Sole Integration serial sharedwriter.
+
+### Actual gates to run after implementation
+
+Root forces Node22. FIRST functional gate BEFORE own builds:
+`node packages/barocss-cad-interop/examples/multispan-section-pixi3d-verify.mjs --mode source --output /Users/user/.barocss-ai/v3/evidence-1238-loader/source-first`
+This genuine ordinary Node CPU fixture/neutral original/refusal/localHTTP checks forbids own dist/fake peer; source browser graph built independently (not Node Pixi target execution). Then actual headed source Vite:
+`pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-section-pixi3d.config.mjs`
+Source URL `/multispan-section-pixi3d.html`,127.0.0.1:5297. UI/source module readout includes actual17D0D1 observations/nativeC0refusals, whole original Models/span/domain/pole+dualUV proof and original sources. Button-driven warped18sync5transport→nonuniform→fresh cold→doublecleanup; observe rawnativeJSON/signedzero/fullcanvas+readout, actual World/caller visibility, all owned refs/disposal/context/pins/requests/errors before declared success.
+
+Affected @barocss/cad build:library/type-check and @barocss/cad-interop build:library/type-check/lint. CADlint/broadtests omitted. Compiled verifier same command `--mode compiled --output /Users/user/.barocss-ai/v3/evidence-1238-loader/compiled-first` verifies actual published JS graph/strict selected declaration consumer(noEmit/skipLibCheck/normal peers/no own source fallback)/entire35 unchanged maps. Vite env `BAROCSS_LOADER1238_MODE=compiled`, `BAROCSS_LOADER1238_COMPILED_DIR=/Users/user/.barocss-ai/v3/evidence-1238-loader/compiled-first` serves emitted browser.bundle.mjs; run fresh headed same genuine flow. Compare full native/source/attrs/UV/context/history/frame readouts; preserve rawJSON signedzeros. Capture first gatebytes/hashes/metafiles and actual stdout/stderr/exit before repairs. Scope-check unowned10157files against parent and all22paths/original pins before one local native commit. One Issue+#674 handoff records actual range/failures/native scope; current integrated UI/file/recovery and publication remain separate.
+
+**Final product/source-emitted/transport/cold/build/type/lint gates UNRUN at freeze.** Public original/neutral/private actual target preparation is ready; productcode remains unwritten. Next preplanned #1251 actual multi-span stored UV/Three classification uses16 originals/9queries/24paths after this owned work; Wiki contract already publishedd9a066b. Planner newcards/majorresults only; no approval/order/Wiki requests.
+
+### Original14 byte/SHA pins
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| `warped_four.full-original-request.json` | 1950 | `3a96aed7e8eb09f1351b9139d7ed1de2316cf18bee087a84b328de20b12c30bb` |
+| `warped_four.owned-result.json` | 105551 | `2c132f5c6951223b7f8d83c2957ba23decfe54b399449f964132c0999584b1e0` |
+| `warped_four.actual-world.source0.css` | 676 | `3e0a17791c359b63fcb7cdda2b155fcdea2553841caebfaaf2c0133df6ac4048` |
+| `warped_four.surface-uv.dimensionless-only.json` | 692 | `d1f7709d6ee56ea917defe8bb6a2342deb2d6457a29be23cb333e5b610b6c3f9` |
+| `warped_four.plane-uv.dimensionless-only.json` | 759 | `3037fa05b716c72d45919678f6bc88a04f1e4572a3b9723577fce1459f04cb4a` |
+| `nonuniform_u.full-original-request.json` | 1698 | `7b9b03f447cc7c3068f7a14b3dab480e50dc363868dedb4cc7738dfb138c4cca` |
+| `nonuniform_u.owned-result.json` | 107169 | `65afee12181dfc48e5027fff1bd5c38616d37a46c3c000b0eac5fddd55696621` |
+| `nonuniform_u.actual-world.source0.css` | 686 | `99498abe90a5af3579643014d6d18d487dbecedec070f943ad74e4769f9d0a56` |
+| `nonuniform_u.surface-uv.dimensionless-only.json` | 620 | `c0954cb327ee0cf0ec9a60fd2ec65ccda01276f967af9b239f75379dabb2493d` |
+| `nonuniform_u.plane-uv.dimensionless-only.json` | 727 | `a4a832a640b0062a6fe2e0c0d8dd7d93b35adc3cfed29053f46b791f9af4f075` |
+| `warped_source.original.source0.css` | 712 | `1363495df92d2ffe2cf2c200b2e5dc1cbfe0fa77dc8834e8f72e8687a2b8ba8c` |
+| `plane_source.original.source0.css` | 337 | `e9db1dd361560b5ac6690e247924279df011f4981d9bfec0e01aed28c4d4f611` |
+| `shifted_source.original.source0.css` | 546 | `5542b28e1dfd9f4eec2b829f3ac06731d286884e9c52346b056e41a1530cc588` |
+| `shift_plane_source.original.source0.css` | 233 | `16d12db4e6296aee7b2866b8c1564934a9f5c09dd9154df1a9e2d66e094a255f` |
+
+[Final before-code Issue contract6096771306](https://github.com/barocss/barocss/issues/1238#issuecomment-6096771306).
+
+---
+
 ## #1238 selected: actual adopted parent and original/native prerequisites
 
 #1222 owned native work is complete and locally adopted at **71b78a8c805fbe0922b39aab160131581f321472**. Existing #1238 is selected directly; no duplicate or Planner assignment gate. Managed `/Users/user/.codex/worktrees/multispan-section-pixi3d-1238/barocss`, clean branch `codex/issue-1238-multispan-section-pixi3d`.
