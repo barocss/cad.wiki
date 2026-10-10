@@ -1,3 +1,5 @@
+# Status: native complete; serial adoption/current-root validation pending
+
 # Exact base Face between translated original Surface strips
 
 Parents #535/BREP-04/#503. All-state audit found no equivalent ready provider. This is one actual base Face, split before code from the larger uncreated closure draft so it can run in parallel with the U-end child.
@@ -30,3 +32,18 @@ One primary gate at a new clean exact commit with Node24.19.0 and REPO_DEPS_ROOT
 Positive independently authored warped4,nonuniformU,wideV[-2,6],linear4,single−0,weight.5,real source Y edit. Build sources→sections→bindings→walls→base; retain full ruled/coldModel3/newModel5 and actual API/file/public reconstruction. Independent fraction translation/boundary/normal/Gram/loop/source/originalbits oracles. Genuine admitted degree1 upperYpole variation or Z shift reaches TRANSLATION; globalweight mismatch SUPPORT; wrong parent orientations/Plane/bases/IDs/budgets/owned/accessor/source bits/counters/certificate/atomic preservation. Record prior producer refusals honestly. No old/broad producer replay.
 
 This is one individual real base Face. End Faces run independently. Global12-edge/8-vertex Body incidence,24Uses,vertexlinks,material/volume/Solid/Boolean remain later work. Preserve model16 capacity and qualified separate Body models.
+
+
+## Native receipt
+
+#1277 native complete; exact base Face ready for serial adoption
+
+Immutable parent1038ecf8a72afde9ca45f6c1230b682f3b50ac6f → nativef4d7f9fedc32abbe8240195ebc2d8a996fdfa861, two commits/four owned paths. Clean owned branch codex/cad2-base-face-1277. Author/Committer easylogic <cyberuls@gmail.com>. Existing wall/section/binding/ruled/boundary/rational/math/D1/compiler providers unchanged. Parallel worker implemented all four paths under the owner-requested independent lane; primary committed and ran the actual gate.
+
+FIRST cfa2d6c1 build0/flow1 correctly caught a demo negative ID collision: zshift reused the wall prefix and received IDENTITY before TRANSLATION.226 partial outputs and350 emitted files/logs preserved. DEMO-only distinct negative namespace fix at f4d7f9fe; no kernel/guard change. Clean retry1 affected build and same actual source/API/file/cold/owned/public flow both0 in a distinct directory. Seven cases/232 slots/38 refusals/getters0, no prior producer refusal.258 outputs/largest433866 bytes,174 CAD source inputs,350 emitted hashes (175 JS/175 declarations). New root max15986 operations/11 bits/0 float conversions.
+
+Actual original Curve-input compatible ruled constructor is reused once, with its whole Model3/source/construction/report retained unchanged. New real base World Lines use closure_base_left/right, lower→upper/domain0..1; both original bottom Curves remain unchanged. Four actual dimensionless UV Lines, reverse loop, exact endpoints and actual Source0 Model5 are reconstructed by the owned validator. Independent fraction oracles prove EVERY source translation coefficient, actual ruled grid, all natural boundary spans, affine side endpoints and exact model gaps0. Main base normal-Z absolute lower bound40, Gram lower1600; selected reverse Face points toward negativeZ relative to its actual support. Per-patch/one-sided regularity only.
+
+Main World/UV/Support D1 evaluated/refused34/6,40/0,34/6. Nonuniform actual UV drift gives Support36/4; real states retained without snapping. Maximum observed point gap3.7943e−15mm and chain relative2.4406e−16, separate from exact coefficient proof. Genuine qualified Y variation/Z shift reach TRANSLATION, global weight mismatch SUPPORT. Original source edit, siblings/−0, full Model3/5/cold/owned/public eight names, own-data/getters/sourcebits/tamper/counters/atomic files pass.
+
+Two existing wall bottom Curves have opposite new Uses. Generated Edge IDs remain distinct. Supplied base Line IDs/directions are frozen for the independent1278 sibling, but combined sibling execution and global sewing are not claimed by this flow. No Body/Solid/manifold/occupied material/outward Solid/general Surface/global floating/manufacturing/Plasticity parity or publication acceptance. All129 requirements/eight stages remain. Full receipts/blobs/logs in evidence-translated-surface-base-face-cad2/native-handoff.json. Sole Integration adopts this exact aggregate once; preserve all additive barrel/README groups when reconciling parallel siblings. Root Node22/consumer/UI/recovery checks remain separate. Next actual shared8-vertex/12-edge/6-Face Body requires the qualified U-end and volume providers plus complete boundary/material proof.
