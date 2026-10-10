@@ -1,3 +1,61 @@
+## #1238 native completion — original multi-span Surface–Plane sections in Pixi3D
+
+**Owned implementation and bounded native verification are complete. Serial adoption is pending; Issue remains OPEN and unpublished.**
+
+Immutable actual adopted parent **71b78a8c805fbe0922b39aab160131581f321472 → 7de61d1a92d1dfeac351ca1c60bbf4c895750f29**. One local easylogic <cyberuls@gmail.com> commit, clean `codex/issue-1238-multispan-section-pixi3d`, managed `/Users/user/.codex/worktrees/multispan-section-pixi3d-1238/barocss`. Exactly22 Loader paths/605 additions: README27-line append,7 independent example modules and14 original files/222356bytes. All10157 unowned baseline files, complete README prefix, CAD/interop provider/manifests and35 source/published maps remain unchanged. All22 final file hashes stayed exact from before the first product gate through source/compiled browsers, builds and commit. Final before-code contract6096771306 and Wikic366fa3 preceded implementation.
+
+### Result and authority
+
+The runnable external Pixi3D host displays the original World Curve beside complete original Support and Plane Models, including the warped extra Surface and unused Curve siblings. Both saved whole sections and fresh whole reconstruction match recursively with Object.is, including native signed zeros. Original source/request/Models/World/dualUV/span lineage/poles/domains/proof/bounds/report and17 original observations remain CAD CPU authority. Warped Models3+2 and nonuniform2+1 objects remain complete; World degree4/17poles, SurfaceUV degree3/13poles and PlaneUV degree4/17poles retained. Original U/V domains [0,4]/[0,1] and [-3,9]/[-2,6] stay unchanged. Both native families independently run17 D0/D1 sites: World/SurfaceUV/PlaneUV/Support14 evaluated +3 exact internal-C0 refusals, Plane17 evaluated. SurfaceUV/PlaneUV stay dimensionless CPU data.
+
+Existing public uniform World loader uses sourceVersion0/.001/uniformCurveDisplay{version:1,count:129};129 actual parameters/387F32positions/sequential129 Uint16 LINE_STRIP indices. +Z shader normals are display data. Existing public whole-parent Surface loader uses sourceVersion0/.001/countU17/countV9, no curveDisplay/nativeCapacity. Each Surface153 vertices/768Uint16 triangle indices/459F32position+normal entries and306 native F32UV entries; neutral UV is not invented GPU UV. Existing adapter independent per-Surface materials and actual material.camera/lightingEnvironment are preserved.
+
+### Actual native and browser flow
+
+Source CPU FIRST passed before either own library dist existed:176 ownsource/0dist, real public CAD and neutral entries only, no Pixi import/DOM/Engine substitute. Compiled CPU FIRST passed via actual publishConfig public JS:176 owncompiled/0source. Each runs both whole original families, original filesystem14+fresh7 pins,18 genuine input refusals/getters0 and5 shared transport refusals/getters0. Neutral CPU uses3 refused progress HTTP requests plus2 cold complete-parent HTTP requests =5; World cold CPU is actual fresh filesystem/public neutral parse, not a Pixi/GPU/cold World URL claim.
+
+Actual headed Chrome155/PixiJS7.2.4/Pixi3D2.5/WebGL2 flows: warped →18 genuine source refusals →5 shared transport refusals →nonuniform →fresh7 original files →World loadAsync +2 complete-parent loadAbortable URLs →double cleanup. Each refused attempt checks unchanged accepted references, whole native/proof/readout, Stage/roots/poses, real Mesh/geometry/material/attributes/buffer refs, camera/lighting/global refs, callbacks/allocation/destruction and full actual RGBA. Standing caller Error retains identity; actual transport request deltas0,1,1,1,0/getters0. Successful cold admission has new actual target identity, exact whole native readout and full RGBA.
+
+Each whole successful browser flow captures10 distinct Mesh/geometry/material resources and9 roots, peak7 live pairs/6 roots, final0. Three admissions plus cleanup callbacks4. Each actual captured Mesh/geometry/material/root destroy delegates and counts exactly1 even after double cleanup. All original CPU readouts and current CPU attribute arrays remain exact after destruction; this is not GPU liveness. Caller Application/Stage/camera/orbit/renderer/lighting/canvas/green Sphere/geometry/material destruction and canvas-removal counters0; caller alone survives. Existing Surface disposal destroys current resources; no stronger material replacement guarantee is introduced.
+
+Each successful page reads21 real HTTP byte/SHA/contentLength/MIME pins and27 original-file requests; source browser178 ownsourceHTTP/0dist, compiled browser actual published bundle/0 ownsourceHTTP. World on/off385 pixels and caller85 green pixels for each family. Frames651343266 →1645282468; cold frame exact fullRGBA.47 actual GL_NO_ERROR reads/page/runtimeerrors0; sole console error favicon404, warnings0. Five source/compiled phases match complete native CPU/readout/resources/attributes/camera/history and fullRGBA with signed zeros preserved in raw JSON. Six product screenshots saved and visually inspected (source warped first attempt, reopened nonuniform/cleanup; emitted warped/nonuniform/cleanup). All owned browser/Vite processes closed; intentional Vite child SIGINT records pnpm exit1, separate from build/gate success.
+
+### Executed bounded checks
+
+Node22.22.0/pnpm10.11: actual CAD build:library and type-check, interop build:library/type-check/lint all FIRST exit0/emptystderr. Published strict NodeNext/noEmit/skipLibCheck selected DTO/native/Pixi declarations: TS5.9.3,168 own declarations/307 normal peer declarations,0 diagnostics/0 ownsourcefallback; all35 maps and424 emitted file hashes retained. CPU/browser source graphs176/178src0dist; compiled176/178actualJS0ownsrc. These checks do not certify every peer/public entry, other renderers, packed/archive, browser context loss, editor Save/Open/recovery, general intersections, trimmed topology, Solid or manufacturing.
+
+Runnable commands from isolated root with Node22:
+
+```sh
+node packages/barocss-cad-interop/examples/multispan-section-pixi3d-verify.mjs --mode source --output <fresh-source-evidence>
+pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-section-pixi3d.config.mjs
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/cad type-check
+pnpm --filter @barocss/cad-interop build:library
+pnpm --filter @barocss/cad-interop type-check
+pnpm --filter @barocss/cad-interop lint
+node packages/barocss-cad-interop/examples/multispan-section-pixi3d-verify.mjs --mode compiled --output <fresh-compiled-evidence>
+BAROCSS_LOADER1238_MODE=compiled BAROCSS_LOADER1238_COMPILED_DIR=<absolute fresh-compiled-evidence> pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-section-pixi3d.config.mjs
+```
+
+Source gate requires both own CAD/interop dist absent. Real host http://127.0.0.1:5297/multispan-section-pixi3d.html. Gates/rawmetafiles, original pins, native signedzero snapshots, real requests/console/photos, fullRGBA aggregate,424 emitted hashes,22-path stability and clean native handoff: `/Users/user/.barocss-ai/v3/evidence-1238-loader/`.
+
+### First failures and repairs
+
+Private real preparation first showed caller Sphere0 pixels, despite World385; marker shader/cache readiness was genuinely proved and disproved as cause. Caller-only isolation then failed fullRGBA restoration. Actual DEPTH_WRITEMASK was false after existing World depthMaskfalse. Owned caller host temporarily enables depth writes, clears real depth buffer, restores prior mask before ordinary Stage render. Repaired real World/caller isolation restores fullRGBA and caller85 pixels. No SDK/provider/kernel/material semantic repair. Private failed modules/hashes/requests/actual frame metadata are preserved under `evidence-multispan-section-pixi3d-loader-plan`; separate42-read diagnostic server totals are not claimed as single-page traffic.
+
+Static pre-first product review renamed internal stage helper to qualifyCandidate because it shadowed the caller Stage parameter. Actual product CPU/build/type/lint/compiled/browser aggregate first gates passed; no executed product bug is concealed. FIRST browser open command used obsolete --session spelling and CLI exited1 before navigation; corrected logger uses observed -s=<session>. First source page then passed initial native/target and18 refusals, but subsequent CLI click reported undefined url and tab inventory became about:blank; following snapshot reported undefined evidence. Cause is unproven; raw tool failures retained. Fresh headed source session and exact unchanged22 product hashes passed the entire flow, including transport. No product patch/relabelled first success. Native receipt distinguishes this interrupted first browser attempt from the complete reopened flow.
+
+### Serial handoff and next work
+
+Integration alone adopts this exact22-path delta once, keeping its complete current README plus the exact native27-line suffix. Current Root build/browser/file/recovery and new later-provider compatibility are UNRUN by this receipt. Issue closure follows the current implementation-delivery lifecycle after exact adoption, with deferred integrated acceptance retained under #1254/#674; no adoption-only claim of passed replay. #801 remains held. No product remote push/PR/npm/deploy/release/broad campaign.
+
+Next existing prepared **#1251 original multi-span trim UV classifications beside a Three Support Surface**:16 unchanged original1,040,567byte pins/9 original queries/24 owned paths. Available1212/1215 providers; Root directly chooses actual clean merged parent and privately validates saved/fresh whole originals, classification and real Three before freezing final code contract. No dependency on a Planner reply. Planner receives major results/new cards only.
+
+[Issue native receipt6096956277](https://github.com/barocss/barocss/issues/1238#issuecomment-6096956277); [ONE674handoff6096825247](https://github.com/barocss/barocss/issues/674#issuecomment-6096825247).
+
+---
+
 ## Final before-code contract #1238 — original multi-span sections in Pixi3D
 
 ### Fixed parent and actual preparation

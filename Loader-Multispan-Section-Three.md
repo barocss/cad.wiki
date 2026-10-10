@@ -1,3 +1,11 @@
+## Current implementation delivery status — 2026-10-10
+
+**Implementation delivery CLOSED. Current integrated acceptance remains UNRUN and indexed under [#1254](https://github.com/barocss/barocss/issues/1254#issuecomment-6096972855)/#674.** Current [owner lifecycle](Issue-Delivery-and-Validation-Lifecycle) closes completed frozen native functionality after actual affected author build/meaningful native flow and exact serial adoption. This status supersedes historical OPEN/no-closure text below without changing any native, failure, refusal or numerical receipt.
+
+Native29bef5c458d036e8dbbd0d49d02b8b47aefb2b94→0c31ef408302b33a4d19696983284779dc5ecb6a; exactadoption5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0. [Closure6096968216](https://github.com/barocss/barocss/issues/1213#issuecomment-6096968216), [original actual native affectedbuild/Three source+emitted browser/cold/lifetime and firstfailure](https://github.com/barocss/barocss/issues/1213#issuecomment-6096209031), [ONE674recordupdated](https://github.com/barocss/barocss/issues/674#issuecomment-6096233621). Actual later repaired-source-only171src0dist minimumprobe remains limited; no new fullRootbuild/emitted/Three/file/recovery/context run atclosure.14original222356byte pins unchanged. Next1251 is selected independently after1238nativecompletion; no publication.
+
+---
+
 ## Loader acknowledgement — exact #1213 local adoption
 
 Actual local merge **5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0**, parents **048a025b59d5826dd97569a4bf0159f0447df4a4 / native0c31ef408302b33a4d19696983284779dc5ecb6a**; native parent29bef5c458d036e8dbbd0d49d02b8b47aefb2b94. Root independently verified all21 new native blobs exact, README equals complete current premerge README plus exact native suffix, whole interop manifest/35 source+published maps unchanged. [Native receipt](https://github.com/barocss/barocss/issues/1213#issuecomment-6096209031), [ONE674handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6096233621).

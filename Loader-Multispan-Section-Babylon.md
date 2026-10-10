@@ -1,3 +1,11 @@
+## Current implementation delivery status — 2026-10-10
+
+**Implementation delivery CLOSED. Current integrated acceptance remains UNRUN and indexed under [#1254](https://github.com/barocss/barocss/issues/1254#issuecomment-6096972855)/#674.** Current [owner lifecycle](Issue-Delivery-and-Validation-Lifecycle) closes completed frozen native functionality after actual affected author build/meaningful native flow and exact serial adoption. This status supersedes historical OPEN/no-closure text below without changing any native, failure, refusal or numerical receipt.
+
+Ownerauditclosed#1222 atnative9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e→4a837fa48b3e74d81ec5e7a680f98935c4fbbd61/exactadoption71b78a8c805fbe0922b39aab160131581f321472. [Actual native affectedbuild/type/Babylon source+emitted browser/cold/lifetime](https://github.com/barocss/barocss/issues/1222#issuecomment-6096558900), [Root exacttree/README/mapsack](https://github.com/barocss/barocss/issues/1222#issuecomment-6096602375), [ONE674](https://github.com/barocss/barocss/issues/674#issuecomment-6096562629). No new currentRootbuild/browser/emitted/file/recovery/context run atclosure. #1238 now nativecomplete71b→7de61d1a92d1dfeac351ca1c60bbf4c895750f29/adoptionpending;1251nextselected. No publication.
+
+---
+
 ## Root verification of actual #1222 adoption
 
 Actual local adoption **71b78a8c805fbe0922b39aab160131581f321472**, with single parent **bcb03ee9b77d2283d52b3838cb35c620671f9f45**. Immutable native9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e→4a837fa48b3e74d81ec5e7a680f98935c4fbbd61 remains preserved separately. Root independently checked all21 new native blobs, complete current README plus exact31-line native suffix, and exact CAD/interop source-provider trees/manifests against native parent. No source/kernel change; all35 maps retained. [Integration adoption6096593467](https://github.com/barocss/barocss/issues/1222#issuecomment-6096593467).
