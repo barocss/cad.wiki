@@ -26,7 +26,7 @@ flowchart LR
 | 1 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node·실제 WebGL2 통과, 공개 계약 준비 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
-| 4 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | private codec·consumer 작성 완료, 첫 검증 준비 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 원본8파일689136B·16MiB/4M·3+4 matching 준비 흐름 제안. literal edit branch0와 Loft D1 nested union 확인. actual fresh-process 완료 조건은 별도 유지 |
+| 4 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | private 첫 검증 통과, 공개 계약 준비 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 원본8파일689136B·16MiB/4M·3+4 matching 준비 흐름 제안. literal edit branch0와 Loft D1 nested union 확인. actual fresh-process 완료 조건은 별도 유지 |
 | 5 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 사전 이슈 생성, 계획됨 | 전체 degree1..5 interval 결과4개와 proof·실제1134 자료 | CAD1378 실제 0f17e672 채택. 2MiB/1M·14경로·8파일203603B. private 검증 후 최종 계약과 작성 부모 고정 |
 | 6 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 이슈 생성, 계획됨 | 전체 degree1..4→2..5 결과4개와 proof·실제1134 자료 | CAD1385 실제 b946e045 채택. 2MiB/1M·14경로·8파일144846B. lower-multiplicity B-spline 확대 없음 |
 
@@ -106,3 +106,8 @@ Exact Integration572ca35d→eecc8583 matches nativea002→86dc1a3e,14paths/new12
 ## Babylon #1382 actual private GPU preparation complete
 
 4actual publicneutraladmissions+4earlyguards/getter0;24ownedtriples/peak12/final0/all24eachonce/caller0/RTT1. RealWebGL2/Babylon9.29 fixedRHcamera/unlitopaquePurple;24UInt32uploads/144owned5125draws/110GLchecks0errors.18originalisolatedFacespositive(min399px), edit2334changedpixels/coldRGBAexact/cleanup251green; photosviewed/fullRead↔Node exact1751736visits4037-0/8HTTPpinbytesexact/source580URLs/11827baseline41mapsunchanged. Firstresolvefailure plus one ordinaryimporterrepair retained. PublicSDK/emitted/DTS/newborrowcontrol remains nextcontract.
+
+
+## #1390 private first acceptance
+
+RootFIRST3wholepositives+4actualOWNEDcontrols+7codec/getter0+smallalias passed; source189/0interop0DIST0peers/old41maps11827baselineunchanged. Three byteexactnativecold/sameprocess0native; 6decode17copy. Rootpureartifactaudit passed. Fullsource/child chain/3AST/LoftD1/branch0pole2x/native -0/data pins retained. PublicSDK/emitted/freshprocess remainUNRUN. #1397 exactdc133privatecontract6101291320/Wiki21a3619, codec59bd2899ready/consumer+independentreview active. #1398 detailed privatedraft aa4e4fa1 ready, currentnew-parent needed. Newnative1395 actualadopt1614fdf9 iswhole recipegraph and cannotpass old1330reader/1390terminal; duplicate/API/input audit priorplannedissue continues.
