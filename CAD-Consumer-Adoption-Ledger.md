@@ -12,12 +12,14 @@ Retained native execution: affected CAD build and Node24 source / Node22 emitted
 |---|---|---|
 | New native availability | One notice; delivery accepted | One notice; delivery accepted |
 | Later exact merge availability | One notice; delivery accepted | One notice; delivery accepted |
-| Recipient acknowledgment/adoption | Not yet observed | Not yet observed |
-| Actual target/current integrated flow | Not yet observed | #1162 provider-code wait released; its explicit new-API contract amendment and own source/emitted Three/file/frame/lifetime flow remain pending |
+| Recipient acknowledgment/adoption | Not yet observed | Loader acknowledges exact `be6a902f` and has amended #1162's original-artifact contract; final consumer adoption is not complete |
+| Actual target/current integrated flow | Not yet observed | Provider-code wait released; private Node preparation passed, while public source/emitted Three/file/frame/lifetime acceptance remains pending |
 
 Status: **merged; integration validation pending**. Keep current claims, the original 40 files, separate original/portable reports and earlier failures. General mixed/driving Sketch portability, exact-circle/manufacturing claims and publication are not established. No duplicate consumer Issue or producer replay is required to communicate this availability.
 
 [Separate coverage correction](https://github.com/barocss/barocss/issues/1176#issuecomment-6094911362): the original first flow stays ten originals / 36 negative controls. The author corrected an overly broad individual-case list, then executed seven separate metadata/seam refusals through real Node22 and Chrome source/emitted APIs on the same immutable product. Original files and product code stayed unchanged. These seven controls are not retroactively counted in the first 36. Both consumers received this evidence clarification once; it is not another native/adoption delta or renderer acceptance.
+
+[Loader #1162 amended contract](https://github.com/barocss/barocss/issues/1162#issuecomment-6094971210), Wiki `955eb1e`: the owner selected a fresh isolated `be6a902f` parent, retains all 40 original files and separates the unchanged artifact from the new portable report. Private Node22 preparation accepted ten originals and nine new authority refusals with zero getters; source whitespace acceptance was observed and is not mislabeled as a refusal. This is preparation. Helpers are implementing the SDK/example; the actual Three source/emitted target and lifetime/file flow remain unrun.
 
 ## Stored plate-hole certificate: availability versus adoption — 2026-10-10
 
