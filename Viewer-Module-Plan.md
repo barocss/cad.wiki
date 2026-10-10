@@ -437,3 +437,8 @@ Next actual prepared [#1166](https://github.com/barocss/barocss/issues/1166), PL
 ## Latest ready-task correction — actual998 entry / next1063
 
 Actual998native81a1414c merged06106f028b08fdb8141c10a96b729d58f311b3e2 (656bb587/81a1414c); all7nativechildblobs and current loadShellGraph/getState.shell verified. Nativeproof6084127838 retained/currentintegratedchecksUNRUNpending. Next existing[#1063](https://github.com/barocss/barocss/issues/1063#issuecomment-6094070205) is CONTRACT PREPARATION ACTIVE/code entry satisfied. Exact numeric/API/ownership/actual acceptance still freezes BEFOREcode; existing draft is not implementation. Current public Shellbuffers+camera/state sufficient/no1019phantomgate; actual998merge satisfies savedentry, no waiting only integratedUI. Newly created1166normal-angle staysPLANNED/CPUreadiness after1063. Native1157completed20b3/6094031763 unchanged/pending own separateadoption. Shareddirtyrender/kiosk untouched; soleIntegrationwriter/no author replay/closure/publication.
+
+
+## Current1063 executable freeze —2026-10-10
+
+Existing1063 Shell inspection is code-ready and frozen BEFOREcode at6094153964/Viewer-Shell-Leaf-Inspection. Base immutable1157native20b3; public buffers/camera and actual998merge06106 verified. Exact strict input, binary64 inverse and clipped two-sided F32 triangle query, global-min leaf ties, host inspection lifecycle and actual source/compiled gates are defined. Implementation not yet started. Root998 Viewer build first0/4.173s at6094069809; integrated runtime/pixels/lifecycle pending, not code gate.1166 stays planned after1063; no new Planner message.

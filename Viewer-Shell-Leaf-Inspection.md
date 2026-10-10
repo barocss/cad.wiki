@@ -101,3 +101,39 @@ Before code, freeze final pickShell(point) and copied ViewerShellPick tuple/ref/
 Actual original graph/near-far/hole/components/empty-versus-zero/qualifiedrefs/order/ties/two-sided/clip/nonunitScale/currentCSS/physicalrow/query-onlycopies-getter0-state-pixel-resource/context/Dispose must run in this author's new bounded flow after contract/code. None executed for this readiness. Existing1157 is nativecomplete/actualfirstpassed20b3/6094031763 pending separateadoption;1166 notimplemented; prior1080transitionanomaly stillUNCONFIRMED.
 
 Readiness receipt: https://github.com/barocss/barocss/issues/1063#issuecomment-6094070205
+
+
+## Viewer #1063 executable contract — frozen before code
+
+Base: immutable Viewer20b3a8dca91a672ba3240f5847319304860bd904. Required998 is actually adopted06106f028b08fdb8141c10a96b729d58f311b3e2; exact seven child blobs and public Shell code verified. Integration receipt6094069809 records first Root Viewer build0/4.173s; integrated runtime/pixels/lifecycle remain UNRUN. Under674/6085589830 they do not block this author's code. Existing public prepareBooleanShellBuffers and prepareCamera suffice. This supersedes draft6085165000 numeric/nearest-triangle wording; no new provider API.
+
+### Public API and authority
+
+`Viewer.pickShell(point: ViewerGeometryPoint): ViewerShellPick | null`.
+Exported ViewerShellPick has exactly `{ref,triangleIndex,displayPositionScene,depthScene,approximate:true,ambiguous}`. Ref is copied full BooleanShellLeafRef (graphId, graphRevision, featureId, outputSlotId); triangleIndex is local derived indices offset/3, not native topology. Triple and ref are independent mutable copies. depthScene is positive depth computed from actual public prepared Float32 view matrix. This result is valid for the queried accepted scene/view only; no SDK epoch or persistent naming.
+
+Require live, available, not sticky context-lost, current Shell mode, then strict ordinary Object.prototype input with exactly two own enumerable data fields xCss/yCss, no symbols/accessors/extras. Descriptor values finite numeric0..4096. Structured clone rejects Proxy input; ordinary getters are not called. Actual bounding rect dimensions finite positive and <=4096, positive backing dimensions; coordinates inclusive0..width/height, outside refuses. CSS query coordinates use canvas bounding box; host canvas is borderless/axis-aligned. Valid zero selected, genuine-empty and off-geometry queries return null. All failures RangeError except preserved provider causes. No query writes GPU/Viewer/source/selection/cache/request/state.
+
+### Exact numeric policy
+
+Each of at most4 native leaves uses public prepareBooleanShellBuffers with current mmToSceneUnit and translate[0,0,0], returning actual Float32 filled positions/U16 indices. Provider cap384 vertices/288 triangles, so at most1152 triangle tests. Complete native preparation/reconstruction is not a runtime/latency certificate. Public prepareCamera(current accepted camera, backing width/height) yields column-major Float32 view/projection. Multiply projection*view in binary64, invert via four-column partial-pivot Gauss-Jordan with row scaling: select greatest abs(pivot)/initial row maximum; ratio<=1e-12 refuses. Require every intermediate finite and inverse residual max abs(M*inverse-I)<=1e-7. This is a bounded numerical refusal, not singularity certification.
+
+NDC x=2*xCss/width-1, y=1-2*yCss/height. Unproject z=-1 and+1 through inverse. Homogeneous abs(w)<=1e-12*max(abs(all4components)) or nonfinite/zero scale refuses; require finite divided coordinates and finite positive near-far segment norm. All arithmetic is binary64 over actual Float32 inputs, not shader operation emulation.
+
+For each triangle use two-sided Moller-Trumbore against direction=far-near (not normalized). Skip zero-edge norm or abs(det)<=1e-12*norm(edge1)*norm(edge2)*norm(segment). Finite intermediates mandatory; nonfinite refuses. Strict barycentric u>=0,v>=0,u+v<=1 and segment fraction0<=t<=1; NO barycentric/clip epsilon or clamp. Degenerate/parallel and outside triangles contribute no hit. Scene point=near+t*segment, require finite coordinates and positive prepared view depth. Filled triangle boundaries can differ from raster/edge rules; exact clip boundary may reject from rounding.
+
+Within one leaf choose exact minimum positive depth, lower triangleIndex ONLY on exact depth equality. This supersedes draft near-equal same-leaf policy and never chooses farther triangles by index. Across distinct leaves compute GLOBAL minimum depth and include candidates depth-min<=1e-6 scene units, not chained comparisons. One candidate ambiguous:false. Multiple candidates ambiguous:true; sort fixed ASCII graphId, numeric graphRevision, ASCII featureId/outputSlotId, return chosen actual point/depth/index even if slightly farther within disclosed tolerance. Input ordering does not choose the leaf. Optional edge polygon-offset/LEQUAL is ignored. No native UV, raster/Depth24/pixel-equivalence/native precision/topology certificate.
+
+### Host contract
+
+Existing Shell host has separate Inspect mode checkbox. A click in that mode queries and marks one current original full-ref inventory row plus concise current tuple/depth; no GPU highlight/color write. Default mode leaves canvas controls unchanged. Host keeps successful current scope token from Shell graph/entries+camera+backing/CSS, host epoch, and query result. Successful load/view/resize/CSS/Clear/mode/loss/Dispose invalidates inspection; failed load retains it. Detached row callbacks and late query adoption check epoch/current scope. External SDK changes are detected during render/inspection refresh. ResizeObserver disconnects at Dispose. No serialized state or SDK generation API. Caller may keep copied result but must requery after scope changes.
+
+### Ownership and bounded actual acceptance
+
+New packages/barocss-viewer/src/shell-pick.ts and additive index.ts; package README; existing examples/viewer-shell-scene app.js/index.html/README.md (server only if required). No provider/config/root/lock/policy/editor/manifests. Disjoint core/helper+index and host agents, root documentation/final review/build/actual.
+
+Affected Node22 Viewer library build first attempt recorded; public provider emitted entry/types fingerprints retained. Ordinary source and ALL actual transitive publishConfig compiled runtime audited separately. Authentic original927 three/four/edited/empty and903 hole/disconnected files byte hashes retained. Actual permitted Chromium WebGL2 near-only/far-only/full/reversed current qualified nearest result, known filled interior and hole/components/nohit, zero vs genuine-empty, two-sided reversed camera/nearfar clip, same-leaf shared boundary and distinct-leaf ties/global-min-not-chaining using actual admitted original graph edits. Independent ray/depth oracle and actual pixels scope separated. Nonunit scale, actual CSS/backing resize, physical Inspect toggle/click/current row, source replacement/failed retention/stale callbacks, copied refs/points/getter0/Proxy/malformed/outside/wrongmode/loss/Dispose; query-only state/pixels/draw/upload/resources unchanged. One context/GL0/normal seven resources0/actual console0; source+compiled actual loss restores CPU copies but pickShell sticky refuses, Dispose clears. Preserve first failures and narrow repairs. No replay of998 native campaign, pixel-exact/native hit, performance, editor Save/Open/recovery, publication or resolution of1080 unconfirmed Mixed→Face anomaly.
+
+#1166 remains planned after this existing ready requirement. No new Issue/Planner message.
+
+Frozen receipt: https://github.com/barocss/barocss/issues/1063#issuecomment-6094153964
