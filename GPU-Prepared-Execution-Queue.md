@@ -250,3 +250,8 @@ For #1237, the consumer has not selected a transparent material UI or opacity pe
 ## Next compiler-to-engine preparation after light source — 2026-10-10
 
 #1243 independent light-source stage is native complete with first build/ONE flow0/26accepted114refused/GLfalse. Next concrete #1246 reuses actual existing compiler/IR/trusted lowering and internal binder to prepare generic EngineScene material ID composition. The actual public binder absence and source-only control repair are recorded, not misreported as accepted uniform binding or missing parser. [Exact planned contract](GPU-Engine-Authored-Materials) freezes original supplied versus resolved uniforms, source/profile authority, proposed8/64KiB catalog/16 reconstructions and real renderer gates. Source implementation needs its own exact before-code selection/flow; actual graphics still needs native1183/1184/original policy receipts. No old grammar/producer replays or new kernels.
+
+
+## READY source-only #1246 — 2026-10-10
+
+Independent compiler-to-material-ID admission is selected at clean2fdf5d2b. Exact before-code contract in [GPU-Engine-Authored-Materials](GPU-Engine-Authored-Materials): original supplied uniforms/IR/signs versus actual default-filled resolved bindings and trusted lowering, all aggregate source/count/snapshot guards before providers, <=16 real reconstructions and ONE source/emitted/file/cold flow. Existing compiler and scene kernels unchanged; graphics stays PLANNED behind actual1183/1184/access gates. FOUR claimed source/example paths; sole Integration adoption and Render1236 consumer separate.
