@@ -43,3 +43,8 @@ Existing proposed set/clear/getState names are not callable exports. Native pick
 Physics owns GAS-04 #1042 actual host/playback, and existing CHARACTER03 #1065/VEHICLE01 #1068/ROBOT01 #1073 host cards. They currently propose existing packet/pose/view reuse and do not by themselves require new Viewer SDK bridge Issues. Viewer roadmap records their caller/gate distinction and continues ready native-document replacement1061 while gas/grain/soft providers wait.
 
 Receipt: https://github.com/barocss/barocss/issues/1041#issuecomment-6084806120
+
+
+## Current provider/model audit after1080 native
+
+999/1000 remainplanned/no adopted publicgrainworld orphysicalradiuslayer; existingPOINTS are not spheres.1003/1004 remainplanned: latest826 volume-first8x8 successor hasrelativevolume.133324692328 passing.20 butedgeextension.302261052247 failing.25 firststep106 (receipt6086063454/native1c37c160), noselecteddynamicGO. Preserve125original-to98boundaryidentity/27interior/25fixed constraints for future1005; do not call this newreference a delivery.1039 smoothCG reference/nativeproof does not establish coupledgasproducer;1040 has noadopted opticalvolume API. Viewer prepared1001/1005/1041 cards stayready-for-contractdesign, notimplemented. Concrete numerical/publicABI gates differ from pending integratedUI alone under674/6085589830. Viewer continues independent1120 native measurement preparation and does not substitutecloth/POINTS.
