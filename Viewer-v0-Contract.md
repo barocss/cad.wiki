@@ -1,3 +1,9 @@
+## #1369 exact BEFORE-code pure CPU subclaim
+
+[Freeze6100491149](https://github.com/barocss/barocss/issues/1369#issuecomment-6100491149). Actual1375CPU783b0e72 dependency aligned exact4runtimepaths atown70ad1c5d, ownGPUlibrary0/source+ALLcompiled3newconsumercontrols/fourtypes54namespace. Public prepareViewerNativeSceneAppearance and3types now frozen for purecanonicalDoc-TENnamespace/context/material-light-pose-visibility preparation; no canvas/Viewerinstance/mount/commit/replaceV1. Five Viewer/CPUexamplepaths/disjointroot+threehelpers, INITIALnewsource/emitted proofbeforefirstconsumer. Whole1369firstMount/atomic/Open remains required and unimplemented; oldreplaceV0 unchanged.
+
+---
+
 ## #1358 adapted parent-color SOURCE adoption independently qualified
 
 SoleIntegration9edf25490fa8e43579a07430e5daf0d9db38b0a6 adopts exact40-line helper and all FOUR native added/removed delta sets fromeb00c34c→a2655990. Zeroargs source/currentSurface-or-Curve parent actions, fullFace summary scope, changed-only ephemerals/Object.is+signed-zero no-op/tree control refresh/report-filter-draft-focus retention and existing pointer/keyboard measurements are preserved. All current four files present; guarded app/HTML/README composition is not whole child equality. [Independent receipt6100290159](https://github.com/barocss/barocss/issues/1358#issuecomment-6100290159); `evidence-1369-viewer/adopted-1358-semantic-qualification.json`.

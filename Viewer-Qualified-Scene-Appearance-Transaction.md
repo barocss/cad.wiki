@@ -1,3 +1,62 @@
+# #1369 exact BEFORE-code CPU consumer subclaim
+
+FROZEN CPU IMPLEMENTATION ONLY. Full #1369 atomic replacement/first mount/accepted state/rendered Open remains incomplete. Actual GPU1375 public CPU code783b0e72/receipt6100357110 is available, actualSoleIntegration89cf31f7 notice received; own NONIntegration exact FOUR-runtime-path dependency alignment70ad1c5d96d5bb2e3e1b3e5bc6eafb9dc8c6ab1d direct1365parent32fcf36d6b282df44f7eb8e9e4c65ad9fdf3fd53. Exactdelta-equality/buildFIRST0 GPU641.8KiB/ownpublicsource+ALLcompiled3consumercontrols/fourtypes54matchingnamespace separatefromproducer114. No qualifier/provider-history replay. Ownbranchcodex/issue-1369-native-scene-appearance-preflight.
+
+FIVE Viewer/CPUexamplepaths only: NEW packages/barocss-viewer/src/native-scene-appearance.ts; additive src/index.ts PUBLICbarrel/runtimefunction+3types; packageREADME; NEW examples/viewer-native-scene-replacement/scene-appearance-preflight.mjs; additiveexampleREADME. No existingreplaceNativeSceneV0/memberAPI/presentation/gpuOptions/light-state/renderer/GPU/provider/manifest/root/server/fixture edits inthisincrement. Core ownsNEWmodule; rootbarrel+packageREADME; hostCPUexamplequalifier+exampleREADME; thirdprivateindependentcode/source-DTS-cold-consumer evidence; rootaffectedViewerlibrarybuild-finalactual-nativehandoff-Wiki. Root+3/transient/disjoint writes, no permanent Work/model/supervisor/cadence/productpushPRpublication. This public preparation solves the real Viewer canonicalDoc TEN-provenance/displaynamespace/context boundary required by Render1380/1048/1049; it is not a duplicate GPU raw-frame API or replacementoperation.
+
+## Exact selected public contract
+
+ — supersedes alternatives above
+
+Root has now selected the public PURE CPU boundary and the following narrower exact output. This is still PRE-FREEZE until the root Issue/Wiki publication; no product edits have occurred.
+
+Public signature: `prepareViewerNativeSceneAppearance(input:unknown, context:unknown):PreparedViewerNativeSceneAppearance`.
+Public types: `ViewerNativeSceneAppearanceInputV1`, `ViewerNativeSceneAppearanceContext`, `PreparedViewerNativeSceneAppearance`.
+Implementation remains internal native-scene-appearance.ts with additive existing public Viewer barrel. Runtime imports only real public Interop/GPU, existing Viewer type imports type-only.
+
+Input is the same exact FOUR-field v1 doc-only source/display/appearance envelope. Explicit constructor context is exact mmToSceneUnit1e-6..1 and backgroundRGB0..1. No Viewer instance, canvas, state/selection/layers/lighting fallback or auto-fit.
+
+Prepared output is exact SEVEN fields, not the earlier ten-field sketch:
+
+    { format:'barocss-viewer-native-scene-appearance', version:0,
+      context:{mmToSceneUnit,background},
+      source:{kind:'document',result:COMPLETE_copied_CadDocumentResult,
+              options:ownedValidatedDocumentOptions,
+              bindings:FRESH_rebuilt_TEN_bindings},
+      inventory:ViewerGeometryRef[],
+      display:{motion:validatedOwnedGeometryMotionOrNull,
+               visibleGeometry:ownedQualifiedSubset,camera:validatedExplicitCamera},
+      prepared:PreparedPrimitiveSceneFrame }
+
+Format literal/result version0 above is a proposed final tag for root freeze. For `display.motion`, use existing ViewerGeometryMotionState when nonnull (basis/frame/bindings/displayPoses) so returned identity defaults/ref-pose mapping are explicit; root can state that exact type in freeze. No duplicated appearance/light/material result fields: canonical material SourceIR/default/override authority is `prepared.frame.materials`, explicit accepted light is `prepared.frame.options.lighting`, camera is the same canonical admitted camera in display/prepared options. Complete original Source0/compiledModels/revisions remain only authoritative source.result and rebuilt pins, never typed buffers as authored source.
+
+Mandatory preparation order: own exact field+component snapshot -> actual Interop complete result/TEN binding qualification -> current Viewer native0/Curve0-or1 capacities/refs -> all-inventory structural motion and unique visibility/material target policy -> public GPU full-inventory CPU preparation -> SECOND canonical visible-frame preparation only if filtering changes the entry list. One pass when all admitted entries visible; up to two public preflight calls is SOURCE-reviewed local implementation scope, not a measured total CAD/material call count. No implicit mount or second setter/presentation.
+
+Scene entries and palette use the existing V0 SURFACES FIRST order, then Curves with Surface-count palette offset, assigned against full admitted inventory so hiding earlier entries does not shift colors. Preserve provider documentBodies/binding provenance separately. **Surface entries MUST NOT have a basis field** (actual PrimitiveSceneEntryV2 Surface own schema); authored-xyz-matches-rhyup basis belongs ONLY to Curve entries. Surfaces carry original packet/ref/color/optionaltransform. Curves carry original sample0/1/ref/sampleVersion/basis/color/optionaltransform. Derived output does not rewrite original packet/sample/source/Model.
+
+The first full-inventory public GPU pass validates hidden pose/bounds/ref/capacity as well as visible objects under its actual CPU profile. Visible-material qualification occurs first, so a hidden Surface or Curve target never becomes eligible merely because it appears in that first full inventory. The optional second pass returns a canonical VISIBLE frame with public canonical binding defaults and whole GPU prepared DTO. Profile is viewport-v2 for empty visible frame, qualified-v2 for nonempty. Full source and inventory stay retained even allhidden; allhidden requires materials[] and explicit camera. The new pure preparation's provider checks are not a retroactive certificate of old V0 hidden F32 validation.
+
+Bounds remain exactly327680 visitedvalues/depth32/array4096/record64/string262144 codeunits ANDUTF8bytes; exact own CURRENT-REALM Object.prototype records and dense ordinary arrays. This final root choice excludes null-prototype records too, superseding the broader provisional note. Original structuredClone guards original root/nested Proxy after descriptor admission; no user getter/valueOf/coercion, no zero Proxy trap promise. Component public CAD/material/packet/sample/light/camera caps remain independently delegated and can reject a request inside the outer bound. Actual provider errors/causes pass unchanged; local prefix RangeError only for Viewer envelope/context/TEN/refs/structural qualification.
+
+Return independent owned wrapper values and the actual public GPU ownership model (frozen plain authority, independent mutable typed execution views). No JSON cloning/caching/state/request admission. Runtime GPU result must be publicly re-admitted by any future actual mount; it is not a trusted presentation token. Public firstmount remains missing/unclaimed; full1369 transaction, Render Open/mount/accepted-state/light lifecycle are NOT complete from this CPU function.
+
+Root reports actual GPU1375 library build0/641.8KiB and real new public function; planned namespace CPU qualification still root-owned. Final BEFORE-code freeze must bind owned alignment/source+emitted hashes and the independent source/ALLcompiled document-TEN/native-material defaults/context/pose/visibility/refusal/copy tests. No browser, GL/resource/pixel/atomic-operation claim.
+
+
+## Root final choices and execution gates
+
+Return format literal barocss-viewer-native-scene-appearance, resultversion0. Inputversion1 remains PURE request family, NOTa supported replaceNativeScene overload. Exports exact prepareViewerNativeSceneAppearance, ViewerNativeSceneAppearanceInputV1, ViewerNativeSceneAppearanceContext, PreparedViewerNativeSceneAppearance. Source kinddocument ONLY canonicalDIRECTgeometry; full result publicvalidated fresh byInterop, source/options/bindings strictownfields. Nativeoptions SourceVersion0/units1/grid2..17/sample0-or1/currentV0 Curve limits; no rendererCurve2/3 widening or Source0-asDoc alias. Canonicaldocument bodies1..4 matchedALLTEN reconstructed pins/bodyunique, originalallSources/Models/assets/revisions retained even unselected. Motionstructural fieldguards matcholdV0 contextid/time0..3600/targetids/poses1..4/unitXYZW1e-9/translation±10000/scale.001..100/bindingscoverALLinventory once, no new numericalpose solver; actualGPU publicpreparer owns transformeddata admission. Visibility unique0..4 candidateRefs, materials0..4 strictViewer SurfaceRef/binding envelopes and candidateVISIBLESurfaceunique; noCurve/hidden/unqualifiedoldstateIDs. Explicit camera/light/context only/no autoguessedcamera/currentlight. No Viewerinstance/globalstate/Source-request-generation/selection/callback/cache/accepted-state/layerwrite.
+
+UseexactV0PALETTE [[.14,.58,.86],[.95,.57,.22],[.36,.72,.49],[.72,.48,.87]], surfacesfirst thenCurves/offsetbeforefilter; selection highlighting absent frompurefieldinput. FullinventorypublicGPUpreflight first validateshiddenpose/bounds/capacity, thenonlyiffiltered secondvisibleframeGPUpreflight withcanonicalmaterials/options; profileempty viewport/nonemptyqualified. Return actualGPU ownership contract+independentwrappercopies. Canonical materialdefaults/+0/sourceIR/light liveinprepared.frame only; originalCADsignedzero and allSource bytes remain distinct. Method must NEVERconstructbackend/canvas/listener/GLhandle, mutate existingViewer, mountemptythenupdate, or publishpreparedtypedbuffers astrustedtarget; futurecompleteoperationre-admitsframe afteractualGPUfirstmountAPI availability.
+
+One actualCPUqualifier after FIRSTaffectedNode22Viewerbuild withoriginalconfigs: genuineoriginalcanonicalDoc2assets/full3originalobjectsEACH/all6bodies, selected2Surfaces+Curve freshTEN pins/repeatedsame nativeModel andSurfaceID underdistinctdisplaynamespace; source-assets/Models/revisions exact. TWOexistinggenuineopaqueIRs/actualproviderdefaultoverrides, explicitposes-allrefs/camera/light/context; comparewholehelperoutput toINDEPENDENTactualpublicInterop+GPUpreparedframe onfreshfixture. Newconsumer scopes1/allhiddenvisibility/invisibleunsafePose/materialrefCurve-hidden-duplicate/nativeFamilywrong/TENdocassetrevision-Model-Source/refusals/copies/pose-cover/explicitcamera-light-context/version-extra-getter0-rootnestedProxy-cycle/budget/fieldorder. PoisonknownDOMglobals reads0 isCPUisolationonly/no mockedgraphics. Copy ORIGINAL-Input/execution-views/resultmetadata/currentSource-body pins/newcalls-isolation; real Node22 coldchildreopensPRIVATEPARAMETER native/material/doc/context/source&emitted fixtures and re-admitsROOTinput plusctx/publicAPI. PARAMfileproof NOTRenderauthoredsavecodec/Open/history. DoNOTreplayproducer14/48 ornative1365browsercampaign; no fullnewSceneRaster/radius/accuracycert.
+
+Ordinarysource normal public names viaTStransformer; compiledALLactualtransitivepublishConfig publicdist/noownsrcfallback/rawNodeTS/aliases/customconditions/pack-publication. CaptureINITIALnewViewer-source/emitted/GPUprovider-entry-types+originalcanonical/shaderfixture hashes BEFORE FIRSTconsumerflows. FIRSTscript/results/logs/errors preserved; repaironlyconcretefailed/unrun blocks, no retrospectivepass. Librarybuild/qualifier/newconsumer prove CPUsubclaimonly; whole1369and1375 remainOPEN/firstMaterialMount-displayCommit-lightLifecycle-FreshRenderOpen-GPUallocation/pixels/resources-currentRootnumericUI-file-recovery-release remainseparate1254/674. Publicnative/provider errors/cause preserved; no new fakeCONTEXT or GPUrecovery-status callbacks forCPUfunction. Owner1375graphicsdenials notbypassed. Plannernew1375noticealready sent/no routinecompletionstatus/taskreply.
+
+
+---
+Historical planned full transaction and CPU preparation:
+
 ## GPU1375 producer contract now frozen; implementation availability still separate
 
 [[GPU-Primitive-Frame-Preflight]] freezes proposed runtime `preparePrimitiveSceneFrame(input, profile='qualified-v2')` and copied/frozen seven-field CPU DTO with `.frame` and independently mutable execution views. It admits existing complete frame0/scene2/options/particles:null/materials and qualified1..4 or viewport-empty profile. Native packet/UV/ID/pose/original data remains distinct from derived F32 positions/normals/U16/bounds; canonical binder fills/defaults/normalizes shader values. DTO is not a trusted token: future mounts/updates re-admit `.frame`.

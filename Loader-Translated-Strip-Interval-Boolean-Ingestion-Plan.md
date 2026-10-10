@@ -456,3 +456,14 @@ Both writers have stopped. Independent static peer review found no actionable de
 ## Public source FIRST and affected gates
 
 Root public source FIRST passed:9 complete admissions/19 expected refusals/28 public attempts/13 eligible whole-validator attempts/getter0/36 mutable-reference pairs with no shared references. Actual source flow was 129233.82ms, final RSS2060156928B; no performance guarantee. Five affected CAD and interop build/type/lint gates passed. Actual published JS and strict declaration flow is running; native commit/adoption remain pending. Initial setup and metadata failures stay recorded. Pure audit initially assumed pins were an array; the `.pins` envelope/path correction affected audit code only, with no product replay.
+
+## Loader #1345 native author complete — scoped adoption pending
+
+[Native receipt6100478916](https://github.com/barocss/barocss/issues/1345#issuecomment-6100478916), exact `d9a4a6203b5c9f4f2114b7fb329a1a024083551a` → `b3943a9ae7a71307ec019f8d0305243092496dfb`, clean isolated branch/exact12paths. Public source and actual published JS FIRST passed; each9success/19refusals/getter0/36mutablepairs0. Five affected gates passed;178 strict emitted declarations with zero own-source fallback;188source/188emitted files;39 author maps/468 generated hashes. Full signed comparison1,575,970 visits/720 numeric -0; six pins17,957,399B exact;11,456 unowned tracked files unchanged. Whole restricted interval Boolean reader preserves full operands and outputs, including empty0 Bodies; independent actual report and fixed dedicated12MiB/4M limits. No renderer or general Boolean certificate.
+
+ONE owned6746100325176 updated in place. Exact native handoff sent to Integration; tool acceptance is recorded, read/ack/adoption are separate. Integration appends only one optional map and exact32line README suffix to its CURRENT full aggregates. Product author is complete; exact scoped adoption remains pending and composed1254/674 remains UNRUN. Initial lock setup, metadata EOF and pure audit envelope first errors remain preserved. Root proceeds with #1381 public Three contract; #1382/#1383 planned, #1374 available, #801 HELD/no publication.
+
+## Loader #1345 CLOSED — exact author and scoped adoption complete
+
+[Root closure6100512553](https://github.com/barocss/barocss/issues/1345#issuecomment-6100512553). Native d9a4a620→b3943a9a; exact Integration527a4407207e32a801365f1b59c071469948aa19→26822dfe7e76334e5d726e0d45de5de09b89aff1. Twelve paths/ten new exact blobs/FULL CURRENT40→41 maps/FULL CURRENT README+32suffix/oldcodec-readers-lock unchanged/six literal pins exact. Author source+emitted FIRST/five gates/178strictDTS/fullsignedfiles already passed. Root adoption audit is immutable Git/bytes only; no currentRoot functional replay. Bounded CPU reader Issue is closed; composed1254/674 remains UNRUN, no publication. ONE6746100325176 updated in place.
+

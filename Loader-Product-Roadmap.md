@@ -1,4 +1,26 @@
-## Current Loader execution checkpoint (2026-10-11)
+## Loader #1345 CLOSED — exact author and scoped adoption complete
+
+[Root closure6100512553](https://github.com/barocss/barocss/issues/1345#issuecomment-6100512553). Native d9a4a620→b3943a9a; exact Integration527a4407207e32a801365f1b59c071469948aa19→26822dfe7e76334e5d726e0d45de5de09b89aff1. Twelve paths/ten new exact blobs/FULL CURRENT40→41 maps/FULL CURRENT README+32suffix/oldcodec-readers-lock unchanged/six literal pins exact. Author source+emitted FIRST/five gates/178strictDTS/fullsignedfiles already passed. Root adoption audit is immutable Git/bytes only; no currentRoot functional replay. Bounded CPU reader Issue is closed; composed1254/674 remains UNRUN, no publication. ONE6746100325176 updated in place.
+
+## #1381 final public contract fixed — parallel implementation
+
+[Final contract6100535994](https://github.com/barocss/barocss/issues/1381#issuecomment-6100535994) fixes actual clean0f4ae421/current40→41 author maps/exact14paths, oneSDK leaf + five consumer examples + six literal files + Root metadata. Complete neutral data, six independent Three Meshes/Float32 uploads/Uint32 indices, captured original resources, copied readonly Face bindings. Constructor exact.001 snapshot, parse/read once; no URL/nativeUV shader/globalcertificate. Four admissions/main owned→edited→single→fresh edited/4guards/borrowedcallerMesh0 pointer control/no intervening draw/oncecleanup. Fixed camera900×640 and ports58181/58182; real offscreen staging target before replacing prior canvas collection. SourceCPU+headed beforebuild; actual publishedJS/strictDTS+headed later. Existing privateNode18pairs/peak12 remains separate from new publicUNRUN.
+
+Root allocates disjoint SDK and consumer writers plus independent static peer; Root alone runs FIRST. Full detailed Issue/Wiki contract and exact README suffix precede product writes. #1382/#1383 remain independent planned target cards; #1374 is available but readerUNRUN, #801 HELD. Integration alone edits shareddevelop/root/lock/policy.
+
+---
+
+## Preserved earlier checkpoints
+
+## Loader #1345 native author complete — scoped adoption pending
+
+[Native receipt6100478916](https://github.com/barocss/barocss/issues/1345#issuecomment-6100478916), exact `d9a4a6203b5c9f4f2114b7fb329a1a024083551a` → `b3943a9ae7a71307ec019f8d0305243092496dfb`, clean isolated branch/exact12paths. Public source and actual published JS FIRST passed; each9success/19refusals/getter0/36mutablepairs0. Five affected gates passed;178 strict emitted declarations with zero own-source fallback;188source/188emitted files;39 author maps/468 generated hashes. Full signed comparison1,575,970 visits/720 numeric -0; six pins17,957,399B exact;11,456 unowned tracked files unchanged. Whole restricted interval Boolean reader preserves full operands and outputs, including empty0 Bodies; independent actual report and fixed dedicated12MiB/4M limits. No renderer or general Boolean certificate.
+
+ONE owned6746100325176 updated in place. Exact native handoff sent to Integration; tool acceptance is recorded, read/ack/adoption are separate. Integration appends only one optional map and exact32line README suffix to its CURRENT full aggregates. Product author is complete; exact scoped adoption remains pending and composed1254/674 remains UNRUN. Initial lock setup, metadata EOF and pure audit envelope first errors remain preserved. Root proceeds with #1381 public Three contract; #1382/#1383 planned, #1374 available, #801 HELD/no publication.
+
+---
+
+## Preserved earlier execution checkpoint (2026-10-11)
 
 #1345 public source FIRST passed: nine complete admissions, nineteen expected refusals, getter0, 36 mutable-reference pairs with no shared references. Five affected CAD/interop build, type and lint gates passed. Actual published JS and strict emitted declarations are in progress; no native product commit or adoption is claimed yet. Final contract remains [6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816), author parent d9a4a620/current38→39 maps. Setup and metadata first failures are preserved.
 
