@@ -1,5 +1,12 @@
 # Original multi-span Surface Plane sections in Three
 
+## Actual #1201 adoption and #1200 owned completion — 2026-10-10
+
+Actual provider1201 merge **0f404ec671d120384200d47eb340af770b35e022**, parents584d742dce9f0d1a173a5960740367ea62fe1bdb/03d28fbfe580d31fdfd1d32fea9c568b53c19fc4, independently read from localGit. Planner auditedall4exactproviderblobs and delivered availability; root will verify the actual chosen clean parent and current public module before private preparation. Provider nativeNode24build/5families73slots51refusals/169JS remains preserved; currentintegratedNode22build/runtime/consumer checks unrun. Merged availability permits preparation without waiting for integratedUI approval.
+
+Loader1200native **dd6e0cbd6311c94795e1cbbde032c1119492fbcd** complete ([receipt6095848863](https://github.com/barocss/barocss/issues/1200#issuecomment-6095848863)); currentadoption/integrationchecks pending separately. This originalsectionconsumer is next.14actualpins and allwholeModels must pass actualpublicwholevalidation/source/profile/preparation before finalIssue/Wikibeforecode freeze; code remainsunwritten. CAD1212native75dfdd49trimcandidateavailability is a separate primitive with realC0/inputdomain limits, not adoptedsectiondisplay proof or automaticdegree4target widening. No duplicatecard or addedtrimscope.
+
+
 Planned [Issue1213](https://github.com/barocss/barocss/issues/1213). Actual14originalpins/222356bytes captured; no productimplementation or finalbeforecode targetcontract.
 
 ## User outcome
