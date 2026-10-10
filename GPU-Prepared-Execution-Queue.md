@@ -477,3 +477,8 @@ The current Render continuation can compose these bounds with existing viewport 
 ### New provider preparation boundaries
 
 [Region query and complete Body ingestion preparation](GPU-Source-Qualified-Face-Scene#separate-region-query-and-complete-body-ingestion-preparation--2026-10-10) now distinguishes native #1319 represented World XYZ membership (adoption pending) from PLANNED Loader #1321 complete Body ingestion and future GPU clipped display. Signed-zero transport, full Models [16,2], explicit mm/basis conversion and the absent trim-mesh/caller gates are recorded. No new READY GPU implementation or speculative card is inferred.
+
+
+### #1319 query provider now merged
+
+[Exact region-query adoption](GPU-Source-Qualified-Face-Scene#exact-region-query-adoption--1319) records `ed8c545b76480aff2c7b37a594856cea576f64a9`, four exact reconciled paths and preserved whole #1287/XYZ/mm/false Body authority. Code availability is established; integrated runtime and GPU trim/ray/pixel consumers remain separate. This does not establish a new READY GPU requirement or justify replaying completed provider flows.
