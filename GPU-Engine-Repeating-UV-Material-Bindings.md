@@ -36,3 +36,8 @@ The explicit repeating companion reuses actual source compiler, profile binder, 
 Qualified immutable handoff delivered once to sole Integration and planned Render #1236; tool acceptance is not read/adoption. Actual serial adoption remains pending its receipt. CurrentRoot #674/#1254, consumer document/profile choice, actual shader/interpolation/wrapping precision/pixels/resources/lifetime #1183/#1184/access and publication remain separate. No browser retry/server, new kernel/evaluator or Three.js parity claim. This bounded source leaf closes after exact adoption; graphics gates stay open where actually required.
 
 The owner now explicitly asks concurrent independent implementation. Root completed this leaf and starts disjoint geometry and scene authoring capability assessments immediately. Shared public exports/manual/Wiki/final gates remain root-owned; helpers receive separate new module/flow paths after before-code Issue/Wiki freezes.
+
+
+## Repeating UV source binding adopted and closed — 2026-10-10
+
+[#1269 reconciliation6097050623](https://github.com/barocss/barocss/issues/1269#issuecomment-6097050623): sole Integration scoped adoption `e05af8313e0f79cc98a244f67146d3344eddc451`, actual parent `81468b4468a152aa5f31e7959be1583bdf9b5d3d`. All FIVE native parent/current base and native child/adopted final blobs match; scene/own providers unchanged and currentRoot ancestry valid. No inspection failure or native flow replay. Bounded source leaf CLOSED after native and actual adoption gates. CurrentRoot #674/#1254, actual shader/interpolation/wrapping precision/pixels/resources/lifetime/access and consumer/publication stages remain pending. Geometry #1272 and atomic TRS #1274 implement independent core engine features in parallel.

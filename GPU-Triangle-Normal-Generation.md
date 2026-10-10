@@ -26,3 +26,12 @@ CPU implementation is independently READY from the actual existing geometry prov
 
 
 Canonical Issue: [#1272](https://github.com/barocss/barocss/issues/1272).
+
+
+## Parallel native source completion — #1272, 2026-10-10
+
+[Immutable native receipt6097069689](https://github.com/barocss/barocss/issues/1272#issuecomment-6097069689): clean `eaad26d2faa9f87e1b64f91cbd93747110d51ade` -> `ca9dee3cc8564bfab6aa89bb3778e05b70dbf185`, one commit / four frozen paths. Independent geometry and atomic scene workers ran concurrently in separate worktrees, each owning only its new module and flow. Root owned exports/manual/FIRST gates/commits/receipts. FIRST Node22 build 0 / 824.9 KiB, syntax0, ONE ordinary-source/emitted declaration/API/full-original-sign/file/cold flow0: **12 accepted, 88 refused, 99 native exports, getters0, oversized key enumeration0, actualGLfalse**. No executed native failure or repair. Result SHA256 `e9656798c2de2633b2bcf1d233518b3554c49f92a51e9142e74459c3f83590bd`.
+
+Qualified delta delivered once to sole Integration. #1272 remains native complete with adoption pending its actual receipt. Parallel1272/1274 share baseline eaad26d2; new modules/flows are disjoint. Root-owned index/manual additive blocks require serial composition preserving both. Combined namespace102 differs from each native namespace; after composition exact new-file blobs and baseline-plus-both-additions are authoritative, not false whole-file equality. Existing providers are unchanged. Graphics/access/shader/pixels/resources/lifetime, consumer adoption/document choice, currentRoot674/1254 and publication remain separate pending. No browser retry/server, native CAD rewrite, broad campaign or Three.js parity claim.
+
+Independent original Number area weighting, precision before Float32, split index crease identities, actual scene0 admission, full cold original/sign files, distinct generated arrays and mutable buffer ownership, unused/cancelling/incident-winding/Float32 refusal and real reflection causes passed. Explicit-normal geometry0 still allows unused vertices; new generation subset requires every source vertex referenced.

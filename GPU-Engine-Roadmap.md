@@ -384,3 +384,36 @@ The owner now explicitly asks concurrent independent implementation. Root comple
 ## READY parallel atomic scene authoring — #1274
 
 [Atomic complete local TRS sampling](GPU-Engine-Atomic-Transform-Clips) freezes a complete local translation/quaternion/scale key and one caller-time sampler. Actual existing single-channel samples reject both +/-2000 intermediate worlds, while the simultaneous complete selected frame is valid at world0. A separate scene worker owns only a new module and flow in another isolated checkout. Root retains public exports/manual/final evidence; geometry1272 runs independently. Existing sparse clips/source0/kernels remain unchanged; no neutral-source workaround. CPU work is READY; graphics, consumer and publication stages remain separate. Planner receives only new1274 number/title.
+
+
+## UV source binding adopted and closed — 2026-10-10
+
+[#1262 reconciliation6097034174](https://github.com/barocss/barocss/issues/1262#issuecomment-6097034174): sole Integration scoped adoption `6bd3376d6943a8d84b83ca62b0031a9ec8927bea` has actual single parent `7523e4a30802009b56c686bbe194ae4e2d79bdbe`. GPU independently verified all FIVE native parent/current base and native child/adopted final blobs, unchanged scene/own-data providers and currentRoot ancestry. No inspection failure or native build/flow replay. Native source gates passed; bounded source leaf CLOSED. CurrentRoot #674/#1254, actual shader/UV interpolation/pixels/cache/lifetime #1183/#1184/#1246, consumer document choice and publication stay pending. Parallel geometry #1272 and atomic TRS #1274 continue in separate worktrees.
+
+
+## Repeating UV compiler adopted and closed — 2026-10-10
+
+[#1267 reconciliation6097044009](https://github.com/barocss/barocss/issues/1267#issuecomment-6097044009): sole Integration scoped adoption `81468b4468a152aa5f31e7959be1583bdf9b5d3d`, actual parent `6bd3376d6943a8d84b83ca62b0031a9ec8927bea`. All FOUR native parent/current base and native child/adopted final blobs match; catalog/scene/own providers unchanged and currentRoot ancestry valid. No inspection failure or native flow replay. Bounded source leaf CLOSED. Actual wrapping precision/shader/interpolation/pixels/resources/lifetime/access, consumer document/profile choice, integrated #674/#1254 and publication remain pending. Independent geometry #1272 and atomic TRS #1274 continue concurrently.
+
+
+## Repeating UV source binding adopted and closed — 2026-10-10
+
+[#1269 reconciliation6097050623](https://github.com/barocss/barocss/issues/1269#issuecomment-6097050623): sole Integration scoped adoption `e05af8313e0f79cc98a244f67146d3344eddc451`, actual parent `81468b4468a152aa5f31e7959be1583bdf9b5d3d`. All FIVE native parent/current base and native child/adopted final blobs match; scene/own providers unchanged and currentRoot ancestry valid. No inspection failure or native flow replay. Bounded source leaf CLOSED after native and actual adoption gates. CurrentRoot #674/#1254, actual shader/interpolation/wrapping precision/pixels/resources/lifetime/access and consumer/publication stages remain pending. Geometry #1272 and atomic TRS #1274 implement independent core engine features in parallel.
+
+
+## Parallel native source completion — #1272, 2026-10-10
+
+[Immutable native receipt6097069689](https://github.com/barocss/barocss/issues/1272#issuecomment-6097069689): clean `eaad26d2faa9f87e1b64f91cbd93747110d51ade` -> `ca9dee3cc8564bfab6aa89bb3778e05b70dbf185`, one commit / four frozen paths. Independent geometry and atomic scene workers ran concurrently in separate worktrees, each owning only its new module and flow. Root owned exports/manual/FIRST gates/commits/receipts. FIRST Node22 build 0 / 824.9 KiB, syntax0, ONE ordinary-source/emitted declaration/API/full-original-sign/file/cold flow0: **12 accepted, 88 refused, 99 native exports, getters0, oversized key enumeration0, actualGLfalse**. No executed native failure or repair. Result SHA256 `e9656798c2de2633b2bcf1d233518b3554c49f92a51e9142e74459c3f83590bd`.
+
+Qualified delta delivered once to sole Integration. #1272 remains native complete with adoption pending its actual receipt. Parallel1272/1274 share baseline eaad26d2; new modules/flows are disjoint. Root-owned index/manual additive blocks require serial composition preserving both. Combined namespace102 differs from each native namespace; after composition exact new-file blobs and baseline-plus-both-additions are authoritative, not false whole-file equality. Existing providers are unchanged. Graphics/access/shader/pixels/resources/lifetime, consumer adoption/document choice, currentRoot674/1254 and publication remain separate pending. No browser retry/server, native CAD rewrite, broad campaign or Three.js parity claim.
+
+Independent original Number area weighting, precision before Float32, split index crease identities, actual scene0 admission, full cold original/sign files, distinct generated arrays and mutable buffer ownership, unused/cancelling/incident-winding/Float32 refusal and real reflection causes passed. Explicit-normal geometry0 still allows unused vertices; new generation subset requires every source vertex referenced.
+
+
+## Parallel native source completion — #1274, 2026-10-10
+
+[Immutable native receipt6097069880](https://github.com/barocss/barocss/issues/1274#issuecomment-6097069880): clean `eaad26d2faa9f87e1b64f91cbd93747110d51ade` -> `df5cab28264f98f63dfa8eb230d87f50cec556b2`, one commit / four frozen paths. Independent geometry and atomic scene workers ran concurrently in separate worktrees, each owning only its new module and flow. Root owned exports/manual/FIRST gates/commits/receipts. FIRST Node22 build 0 / 828.2 KiB, syntax0, ONE ordinary-source/emitted declaration/API/full-original-sign/file/cold flow0: **28 accepted, 114 refused, 101 native exports, getters0, oversized key enumeration0, actualGLfalse**. No executed native failure or repair. Result SHA256 `20e65b50f20dbf86e9f86a91505ec45ed076b6af05ef97237e27cc8e93241b9e`.
+
+Qualified delta delivered once to sole Integration. #1274 remains native complete with adoption pending its actual receipt. Parallel1272/1274 share baseline eaad26d2; new modules/flows are disjoint. Root-owned index/manual additive blocks require serial composition preserving both. Combined namespace102 differs from each native namespace; after composition exact new-file blobs and baseline-plus-both-additions are authoritative, not false whole-file equality. Existing providers are unchanged. Graphics/access/shader/pixels/resources/lifetime, consumer adoption/document choice, currentRoot674/1254 and publication remain separate pending. No browser retry/server, native CAD rewrite, broad campaign or Three.js parity claim.
+
+Actual single-channel +/-2000 intermediate failures and valid atomic world0 endpoint passed. Independent interior point/ray distance/barycentrics/UV/normal, held/exact/antipodal/min-gap/hidden/empty/no-track,32 tracks512 keys and cold original/copy/real-cause guards passed. Static near-unit flow fixture was corrected before FIRST run to w=1-5e-10; no executed product failure. Optional source-animation capability notice delivered once to actual planned Render consumer; document/profile choice is not inferred.

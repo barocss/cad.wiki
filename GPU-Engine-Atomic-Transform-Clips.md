@@ -26,3 +26,12 @@ CPU source implementation independently READY; no wait on unrelated consumer or 
 
 
 Canonical Issue: [#1274](https://github.com/barocss/barocss/issues/1274).
+
+
+## Parallel native source completion — #1274, 2026-10-10
+
+[Immutable native receipt6097069880](https://github.com/barocss/barocss/issues/1274#issuecomment-6097069880): clean `eaad26d2faa9f87e1b64f91cbd93747110d51ade` -> `df5cab28264f98f63dfa8eb230d87f50cec556b2`, one commit / four frozen paths. Independent geometry and atomic scene workers ran concurrently in separate worktrees, each owning only its new module and flow. Root owned exports/manual/FIRST gates/commits/receipts. FIRST Node22 build 0 / 828.2 KiB, syntax0, ONE ordinary-source/emitted declaration/API/full-original-sign/file/cold flow0: **28 accepted, 114 refused, 101 native exports, getters0, oversized key enumeration0, actualGLfalse**. No executed native failure or repair. Result SHA256 `20e65b50f20dbf86e9f86a91505ec45ed076b6af05ef97237e27cc8e93241b9e`.
+
+Qualified delta delivered once to sole Integration. #1274 remains native complete with adoption pending its actual receipt. Parallel1272/1274 share baseline eaad26d2; new modules/flows are disjoint. Root-owned index/manual additive blocks require serial composition preserving both. Combined namespace102 differs from each native namespace; after composition exact new-file blobs and baseline-plus-both-additions are authoritative, not false whole-file equality. Existing providers are unchanged. Graphics/access/shader/pixels/resources/lifetime, consumer adoption/document choice, currentRoot674/1254 and publication remain separate pending. No browser retry/server, native CAD rewrite, broad campaign or Three.js parity claim.
+
+Actual single-channel +/-2000 intermediate failures and valid atomic world0 endpoint passed. Independent interior point/ray distance/barycentrics/UV/normal, held/exact/antipodal/min-gap/hidden/empty/no-track,32 tracks512 keys and cold original/copy/real-cause guards passed. Static near-unit flow fixture was corrected before FIRST run to w=1-5e-10; no executed product failure. Optional source-animation capability notice delivered once to actual planned Render consumer; document/profile choice is not inferred.
