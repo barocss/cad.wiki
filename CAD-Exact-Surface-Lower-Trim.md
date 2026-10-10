@@ -1,4 +1,4 @@
-# Status: native complete at1038ecf8; adoption and integrated validation pending
+# Status: native complete at1038ecf8; locally merged e201c81a; integration validation pending
 
 # Exact original Surface lower-strip Face from a bound section
 
@@ -61,3 +61,8 @@ All six negative producer families actually passed section and exact-binding con
 Scope: this individual exact lower-strip Face and the two named cap geometry relationships. No shared sewn Edge, whole Body topology, manifold/Solid, occupied volume, outward Solid orientation, general Surface regularity, Boolean, global floating evaluation, manufacturing, Plasticity parity or publication acceptance. All129 requirements and eight stages remain.
 
 Sole Integration may adopt THIS exact aggregate once without reapplying the already-adopted parent. Root Node22, consumer, UI, Save/Open and recovery checks remain separate. The next functional geometry task is three actual closure Faces (base and two U ends) for exactly translated original Surfaces. Global12-edge/8-vertex sewing, occupied-volume embedding and Solid qualification require a later real Body assembly. Current native capacity16 objects forbids a single18-object whole Body source; preserve separate source-qualified models rather than widen the shared provider.
+
+
+## Local code availability and owner-requested parallel continuation
+
+Integration adopted this exact four-path aggregate at `e201c81af540d91b948031577dd1ef1b1d338282`; every final blob matches native. Status **merged; integration validation pending**. Current Root Node22/consumer checks remain in1254/674. The owner requested parallel implementation: [#1277 base Face](https://github.com/barocss/barocss/issues/1277) and [#1278 U-end Faces](https://github.com/barocss/barocss/issues/1278) now run in separate owned native worktrees, from the same1038ecf8 parent. Two bounded helpers implement the full independent leaves while primary coordinates actual checkpoints and receipts. No Body/Solid claim or shared writer expansion.
