@@ -1,3 +1,9 @@
+## Current #1325 neutral SDK implementation freeze
+
+Root final measured before-product-code [contract](https://github.com/barocss/barocss/issues/1325#issuecomment-6099713101) / [detailed12paths/API/options/errors/ownership/firstflow](Loader-Qualified-Body-Boundary-Mesh-Plan). Actual private A/B passed; separate privateThree LaneC does not gate this renderer-free SDK. One optional qualified-body-boundary-mesh entry, two combinedparse/readfunctions explicit.001options, complete8native+independentactualreport+frozenprofile+sourceText+sixchunktypedprojection; dedicated4MiB4M family/old2MiBBodycodec unchanged/current38+one39map/FULLREADME+exact28lines/sixpins11288189B. Exactly9positive4native+12earlyrefusal=13actualnativeattempts per source/emittedmode proposed; actualFIRST/product/nativecommitUNRUN. Root owns allfirstgates/commit; three workers finishprivatefiles then splitcodec/reader/verifier+type+literalSDK work, STATICONLYthenSTOP. No new publicengineadapter or globalgeometry/Solid/errorcertificate. #1362planned/#1342/#1345prepared/#801held/current1254/674pending.
+
+---
+
 ## Planned next native-family reader — #1362
 
 Root created [1362 complete-source Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) after ALL-state exact-title knot0/refinementonlyclosed792 and native1353consumer audit. Actual1353 code is available at **e95eaeda→d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, nativeed508→6be84ff2 sourceleaf67e06f86 byte-identical. This renderer-free card preserves exact8fieldwholeSource0/Model3/selectedthreeASTpatches/request/provenance/report-onlyvalidator/147stored observations/-0/C0refusals/ideal-versus-rounded difference. Eight authentic result+oracle pins259171B; proposed13paths/fixedold2MiB1McodecREADONLY reuse requires actualprivate measurement. Actual128 capacity stations are ORIGINAL+REFINED union, not refined-only. No new renderer/globalshape/Loftcapacity/G1G2/Solidcertificate.
