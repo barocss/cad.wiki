@@ -1,0 +1,44 @@
+# Original multi-span Surface Plane sections in Three
+
+Planned [Issue1213](https://github.com/barocss/barocss/issues/1213). Actual14originalpins/222356bytes captured; no productimplementation or finalbeforecode targetcontract.
+
+## User outcome
+
+An external Three.js host loads the unchanged original multi-span Surface–Plane section. It shows the global World Curve beside admitted original Support Surface and Plane previews. It retains the whole parent Models, native nonunit domains, native span lineage, dimensionless dual UV and actual C0 derivative refusals. Replacement, refusal and cold reopen preserve the accepted source authority and caller resources.
+
+## Duplicate audit and roadmap place
+
+All-state Loader multi-span/multispan/section Issues were checked. #1089/#1138/#1142 consume CAD1069 single-span context. #1162/#1193/#1200 consume XY angle Arc artifacts. #1201 is the CAD provider. None is this original multi-span Three consumer. This is a planned next bounded consumer after Loader1200 owned completion. #801 packed consumer remains held; no release/npm task.
+
+## Real original input
+
+Fourteen existing files from `/Users/user/.barocss-ai/v3/evidence-multispan-vlinear-section-cad/demo-output/`. Use `warped_four` and `nonuniform_u`, each with full-original-request.json, owned-result.json, actual-world.source0.css, surface-uv.dimensionless-only.json and plane-uv.dimensionless-only.json. Whole-parent originals: warped_source.original.source0.css, plane_source.original.source0.css, shifted_source.original.source0.css and shift_plane_source.original.source0.css. Root has captured all14 actual byte/SHA pins in `/Users/user/.barocss-ai/v3/evidence-multispan-section-three-loader-plan/planned-original-pins.json`; do not regenerate, normalize, strip siblings or rewrite source.
+
+Actual saved World curves are degree4/17 poles. SurfaceUV degree3/13 poles and PlaneUV degree4/17 poles remain dimensionless CPU sidecars; do not draw UV as World curves. Saved domains: warped_four U[0,4]/V[0,1], nonuniform_u U[-3,9]/V[-2,6]. Original parent Models contain3+2 and2+1 objects. Saved internal-knot observations have actual World/SurfaceUV/PlaneUV/Support D1 refusals; Plane D1 is evaluated. These are source observations, not newly executed consumer acceptance.
+
+## Scope and ownership
+
+Plan only README plus new interop examples/multispan-section-three HTML/entry/config/fixture/checkpoint/observer/verifier and14 byte-identical data files (22 paths planned). Reuse actual existing `@barocss/cad-interop/three-uniform-curve` options-only BaroCADUniformCurveLoader/parse/loadAsync for a129-sample World Line. Existing public Three Surface preview is a candidate for the complete original parents; confirm actual profile admission in private preparation before freezing target resource counts. No native/kernel/provider/runtime/export/root/lock/policy changes. Do not import earlier example modules as a product dependency.
+
+Keep complete source/request/owned world+dual-pcurve result/observations/report/proof/originalModels visible and separate from display approximations. Uniform Line smoothness does not certify D1 regularity or adaptive error. CAD1176 XY Arc portable verification is specific to Arc and must not be reused as the multi-span provider validator. If complete saved artifacts or mixed parent Models are refused by actual existing public APIs, record the concrete dependency; do not silently remove siblings, rebuild the accepted source or invent a portable contract.
+
+## Prerequisites and current status
+
+CAD1201 reported native checkpoint parent96e9c260de6687cce587b3b6a57f04de53a26e8c → child03d28fbfe580d31fdfd1d32fea9c568b53c19fc4; transfer6095663467. Native build/newflow5families/73observations/51refusals are provider evidence, not Loader target proof. At the audit sharedheadf0be3eaf, multi-span provider was not yet available in sharedsource. Do not count native checkpoint as merged availability.
+
+Expected actual public provider APIs: buildMultiSpanVLinearSurfacePlaneSection(surfaceAsset,planeAsset,options), validateMultiSpanVLinearSurfacePlaneSection(result), exact original `{sourceId,source,surface}` inputs and options evaluationId/curveId/surfacePcurveId/planePcurveId/maximumObservations. Verify actual public exports/types/semantics from the adopted code before implementation; no private source entry bypass.
+
+## Start condition before code
+
+After1200 owned native completion, confirm duplicate state and the actual1201 merge/unchanged public API. Create an isolated clean worktree at the exact actual merged parent. Check14 source byte/SHA pins, native original reconstruction/validator and real Three whole-parent/World profile admission. Privately execute the actual Three camera/trace/Surface/Plane/caller/resource proof. Freeze exact observed source versions/options/parent/owned paths/attributes/resource counts/error recipes/commands in this Issue and Wiki before writing product code. No Planner assignment or integrated UI approval gate.
+
+## Completion criteria
+
+Actual Node/public native source and emitted proofs retain all14 originals, whole Models/world+dual-pcurve data/nonunit domains/span and C0 derivative observations. Actual headed Three source flow runs before own builds, followed by a saved emitted public bundle/type consumer with0 ownsource fallback. Real HTTP/byte/SHA/contentLength/rawCSS UTF8 checks cover initial inputs and fresh cold reopen. Both real World Lines and admitted original parent previews are visible using the privately proven camera. Actual source/binding/owned/domain/pcurve refusals preserve accepted native data/readout/resource references/target attributes/caller camera/whole RGBA. Cold matches native/source/target/frame data. Double cleanup releases only captured owned resources once; caller and native CPU data survive.
+
+Record first failures/repairs and exact parent→child in this Issue and ONE674 handoff. Directly update Wiki specification and Loader roadmap. Keep native completion, exact adoption, current integration verification and publication separate. Planner gets new card and major results only. Sole Integration writes shared develop/root/lock/policy. No product remote push/PR/npm/deploy/release/broad suites.
+
+
+## New CAD native availability notice
+
+Planner supplied CAD2 audited native1201 receipt[6095682788](https://github.com/barocss/barocss/issues/1201#issuecomment-6095682788): exact96e9c260→03d28fbf/4paths/FIRSTprovider source+emitted build/flow5families73slots51refusals/169emittedhashes. CAD2 owns the author lane now; do not wake legacyCAD or duplicate1201. This is nativeprovideravailability, not actualsharedmerge/currentLoader admission. Actualdegree4/17poles are within the existinguniform source profile by staticread only. NoRendering proof follows. Preserve originaldomain dualUV/C0refusals/coefficient bounds and budgets; provider180570/200000ops and1081/8192bits do not imply another consumer budget. Start after1200ownedcompletion andactual1201publicAPIadoption/preparation; no integratedUIapprovalgate.

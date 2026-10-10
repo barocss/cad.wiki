@@ -1,4 +1,4 @@
-## Current original Arc consumer roadmap - 2026-10-10
+## Current Arc consumers and next section roadmap - 2026-10-10
 
 | Step | Product result | Status and next action |
 | --- | --- | --- |
@@ -6,10 +6,18 @@
 | Three1162 | Read original mm/rad intent, native Curve observations and approximate line | Native source/emitted browser flow passed. Code merged at73a979d8; current validation pending. |
 | Babylon1193 | The same original artifact scenario in a real right handed Scene | Native35c74830 complete: source and emitted actual Babylon WebGL2 whole flows passed;48paths/10originals+1cold/11triples/16sync+5async. [Receipt6095569728](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728). Merged a04cb166; current integration checks pending; Issue OPEN. |
 | Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 is complete. Final before-code contract6095661959 fixed at actual4f6a8ce1/48paths/35maps/9739baseline. Private actualChrome155/Pixi7.2.4/Pixi3D2.5/WebGL2 all10curves/10ownedsets/caller196greenpixels/31GL0 passed. Product source/cold/emitted gates pending; implementation follows freeze. |
+| Three1213 | Inspect an original multi-span Surface–Plane section and admitted whole parents | Planned [Issue1213](https://github.com/barocss/barocss/issues/1213):14realoriginalfiles/222356bytes; actual1201adoption and real target preparation required after1200native. [Start and completion](Loader-Multispan-Section-Three). |
 
 All three engine consumers use the same40originalfiles/124357bytes and keep saved construction data separate from portable numerical association. Engine resources and real browser acceptance are proved separately. Code availability permits progress while Integration records current UI/file/recovery in existing674. #801 packed consumer remains held; no npm/publication claim.
 
 ---
+
+## Planned next consumer #1213 - original multi-span sections
+
+New [Issue1213](https://github.com/barocss/barocss/issues/1213), [realinputs/22plannedpaths/prerequisites/start/completion](Loader-Multispan-Section-Three). After1200 owned completion, use the actual adopted CAD1201 global Surface–Plane section with existing Three uniform World Curve and admitted whole parent previews. Two actual families warped_four/nonuniform_u,14unchanged original files222356bytes/pins captured. DomainsU[0,4]/V[0,1] andU[-3,9]/V[-2,6], originalModels3+2 and2+1; nativeWorlddegree4/17poles, dimensionlessdualUV, actualC0D1refusals. No duplicate1089single-span/Arcconsumer card; no new SDK/export/provider/root changes. Source/profile/wholevalidator/parentSurfacePreview/camera/lifetime/errorcounts need private actual proof before finalcodefreeze. CAD2 native1201receipt6095682788 reports03d28fbf/4paths/providerproof only; exactsharedmerge/currentLoaderadmission remains a realstartdependency. Do not reuse Arc1176portableauthority as a genericmulti-spanvalidator. #801held; no productpush/PR/npm/deploy/release. RootdirectIssue/Wiki/roadmap;Plannernewcard/majorresults only.
+
+---
+
 
 ## #1200 final before-code contract fixed - 2026-10-10
 
