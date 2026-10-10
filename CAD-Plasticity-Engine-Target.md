@@ -140,3 +140,14 @@ Next author work #1319 is independently implementing exact WorldXYZ point member
 Integration adopted native `4c7b0db85ebe43e745b49b6dc5791191d4194225 → bed16bc6cd124700756a3aee7621218c50aff1e0` once at local develop `ed8c545b76480aff2c7b37a594856cea576f64a9`. New leaf/demo blobs exactly match native. Current index/README preserve base/end/Body1301 groups and the exact native1319 additions. Status: **merged; integration validation pending**. This receipt checks local Git/source only; the native first build/new source flow is preserved. Current-root Node22/renderer/screen/file/recovery remain pending#1254/#674. Complete1287 parent false Body/BRep flags remain unchanged.
 
 Existing1316 runtime is written and stopped; its dedicated demo is still being completed and first gate remains unrun. Common-map interval Boolean is a source/math proposal only; no Boolean Issue, code or native pass yet.
+
+
+## Complete-source NURBS Loft feature — #1316 native complete
+
+[Native receipt](https://github.com/barocss/barocss/issues/1316#issuecomment-6098195675) records clean `ded1ef68 → 2890765a`, two commits/four frozen CAD paths. Initialf31 build0/flow1 was a demo field-sort assertion;16 partial outputs/360 emitted files/logs remain intact. Demo-only repair leaves kernel/source providers unchanged. Final build and same new source/API/file/cold/owned/public flow retry1 pass.
+
+Three real1134 whole-source Curve edit nodes feed actual1139 independent-weight piecewise rational Loft. Eleven current Graph cases/eight selective updates/68 refusals/getters0 pass. Degree5/six-pole lifecycle0..5 uses actual writer/Loft counts1/1,0/0suppression,1/0while suppressed,0/1resume,0/0semantic no-op; complete unaffected native receipts remain bit-identical. Chains recompute exact downstream closure; qualified namespaces admit duplicate unused original object/Model names but reject duplicate used section IDs. Whole original/comment/Unicode/CRLF/signed-zero/sibling data remain separate from the new derived Model4.
+
+Deterministic Graph reports retained receipts. Separately validated update transactions retain nonrecursive prior authored document and actual affected/reused/direct calls. Nine active Loft witnesses have135point slots/27 actual V4 C0 D1 refusals. Authored-only cold codec/full Graph+update owned/public8runtime+8types pass. Largest Graph52962/update56892/authored4707 UTF8; actual UTF16 also fits frozen2MiB/1MiB.146 final files/179 sourceinputs/360 hashes and runtime copies retained. [Full frozen contract](CAD-NURBS-Source-Loft-Feature-Graph).
+
+Native handoff sent once; adoption/current-root1254/674consumer/UI/file checks remain separate. G1/G2/smoothLoft/topology/Solid/global numeric/manufacturing/editor/publication remain open. Independent next work is a common-map translated-strip interval Boolean before-code draft, not yet implementation. All129 requirements/eight stages remain.
