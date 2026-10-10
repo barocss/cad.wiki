@@ -601,3 +601,8 @@ Exact1144 at75086fbe,1149 at6c2a356b and final1159 aggregate at08fd7474 are inde
 [Native1172](GPU-Mixed-Workplane-Arc-Preview#native-mixed-arc-target-complete--1172) at8bd81414 from2ffb259f passes firstCAD/GPUbuilds and ONE first source/emitted/authored/nativeWorld/Arcroles/parameter/coldfile flow0:16accepted14refusals/getters0,observed435+54exports. Explicit originalradians/nativeparameter distinction, wholemixedauthority, nongeometrycentre/radius roles, distinctfullturnendpointIDs/C0/periodicfalse and guardedpreviousfile retention are preserved. [Receipt6094369104](https://github.com/barocss/barocss/issues/1172#issuecomment-6094369104), immutablehandoffonce. No GL/editor/otherconsumer/publication result.
 
 Actuallatest1018/1019/999/1003 gate receipts were rechecked once: remainingcaller/ownership/numeric conditions are unchanged; they do not fabricate readyGPU support. Independentgrammar1164andnativeSurface/linear/mixed consumers proceeded while those waits remained. No additional concreteownedsource gap is established by newprovider notices, so preservecurrentclaims and preparation withouttimer-generatedtasks.
+
+
+## Mixed1172 code adopted; current library compatibility remains a separate gate
+
+[Exact1172 code](GPU-Mixed-Workplane-Arc-Preview#exact-local-code-adoption--integration-validation-pending) is confirmed at77b8a266 with one native finalblob equal. Current sixlibraryfirst0 at08fd7474 (674/6094359559) establish librarybuild compatibility;1172 changesonlyanexample. Runtime/targetauthoredfile/GL/editor/recovery remain pending and separate from the actual nativeCPUflow. Existing1144/1149/1159 examples are likewise codeadopted with their own queued currentflows. No broader package/pixel/publication proof or repeatednativecheck follows.
