@@ -1,6 +1,6 @@
 # CAD Editor original Curve pole authoring
 
-Status: bounded native author implementation complete#1173 at5b247907; source006/publiccompiled002 passed. Sole Integration adoption/current integrated checks pending; full commercial support remains open. Owner: Execute CAD Editor. Parent #1029/commercial CAD roadmap. The owner chooses ready work; no new engine, Work or approval gate.
+Status: bounded native author implementation complete#1173 at5b247907; source006/publiccompiled002 passed. Sole Integration adopted8edacc93; current integrated checks pending; full commercial support remains open. Owner: Execute CAD Editor. Parent #1029/commercial CAD roadmap. The owner chooses ready work; no new engine, Work or approval gate.
 
 ## User task and actual missing bridge
 
