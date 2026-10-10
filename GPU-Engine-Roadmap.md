@@ -176,3 +176,15 @@ Qualified immutable delta delivered once to sole Integration; tool acceptance is
 ## Immediate READY scene-service maturity — #1223
 
 [#1223](https://github.com/barocss/barocss/issues/1223), [exact original-camera/AABB contract](GPU-Engine-Scene-Frustum), follows1221 nativeCPU completion. Actual admitted outside meshworldX20..21 still appears in1draw; existing bounds/manual known plane can compose but no public versioned frustum source/query service exists. Six originalcamera Number planes and declared1e-9scaled boundaryband classify originalworldAABBs only, preserve full scene/IDs/sourceorder/visibility, and return explicit inside/intersecting/outside/hidden plus candidateIDs. This does not mutate renderer draws or prove raster/native hit. READY fromcleanb1085b34, exactlyONEsceneprovider/192planeintervals, FOURownedpaths/ONEfutureCPUsource-emitted-query-fileflow. Root proceeds immediately; unrelated graphics/access/current-root queues remain separate.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration delivered merge `193ea203c054565c2d1b243dfd3b0eefdef81c3f` for exactnative687273f3 ->b1085b34. GPU independently checked native ancestry and all FOUR final committed module/index/manual/example blobs: equal. No provider/build/flow receipt replay. Stage **merged; integration validation pending** under674. This supplies current1223 provider code without waiting for current-root/rendered motion/consumer/publication.
+
+
+## Frustum native completion and next E5 implementation — 2026-10-10
+
+#1223 native cleanb1085b34 ->6f242adf, exactfourpaths/onecommit; FIRST build0/770.2KiB/syntax0/ONE actual source-public-file flow0:32accepted/40refused/getters0/proxyreflections2/75exports. [Exact receipt6096176405](https://github.com/barocss/barocss/issues/1223#issuecomment-6096176405); [full contract](GPU-Engine-Scene-Frustum). Originalcamera/NumberworldAABB/effectivehidden/order/band/refusal/copy/coldfile controls pass; no automaticdrawculling/raster/exactcertificate/GL claim. Sole Integration handoff delivered once; adoption/currentRoot/consumer/publication separate.
+
+Next independent E5 assessment: original caller-time quaternion rotation tracks. Actual clean6f242adf source probe confirms literal parent quarter-turn rotates child[2,0,0] toY1.9999999999999996 while originalsource remains; sampleEngineRotationClip absent. Valid source parent[900,0,0]/child[-800,0,0] hasworldX100; actual literal parent half-turn refusesTRANSFORM/worldX1700. Existing complete-source replacement works; minimum authoring seam is versioned bounded exact-time local rotation keys, originals retained plus actual candidateframe refusal. All-state990card check retained:1221 is translationonly; Viewer749/retiredMotion750 and oldMotionassetcards remain distinct, no active genericengine rotation card. Exact proposed contract and ONE future flow must freeze before code. No pending unrelated Viewer/Shell dependency gates this owned implementation.

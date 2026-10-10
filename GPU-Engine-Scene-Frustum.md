@@ -32,3 +32,25 @@ FIRST affectedGPUbuild then ONE Node22 ordinary-source/emitted/public API/file/c
 pnpm_config_verify_deps_before_run=false pnpm --filter @barocss/gpu build:library
 node examples/gpu-scene/engine-scene-frustum-flow.mjs --output <fresh-owned-directory>
 ```
+
+
+## Native complete: original-camera frustum candidates; immutable handoff
+
+Clean parent `b1085b34ed0de9a0c901e29c33917d242e1a469b` -> clean head `6f242adf1df2a4bc259e8da02b23a17a042e53b2`, ONE commit and EXACT FOUR claimed paths:
+
+- `packages/barocss-gpu/src/engine-scene-frustum.ts`
+- `packages/barocss-gpu/src/index.ts`
+- `packages/barocss-gpu/README.md`
+- `examples/gpu-scene/engine-scene-frustum-flow.mjs`
+
+Author/committer both `easylogic <cyberuls@gmail.com>`; current gh login easylogic verified. Before-code frozen Issue/Wiki contract was published; implementation changes no scene0/geometry0/ray0 schema or renderer draws. Runtime namespace75 retains all preceding public exports.
+
+FIRST affected Node22 `pnpm --filter @barocss/gpu build:library`: exit0/770.2KiB. FIRST example syntax: exit0. FIRST ONE actual source/public API/file flow: exit0,32 accepted records,40 refusals,getters0,proxy reflections2. No executed native failure or repair. Evidence logs and actual-result.json remain under `/Users/user/.barocss-ai/v3/evidence-engine-frustum-gpu/`. A later mistaken result filename read failed; actual flow already passed and its real artifact is `flow-first/actual-result.json`, no product or flow repair.
+
+Rerun from the exact clean head with Node22: `node examples/gpu-scene/engine-scene-frustum-flow.mjs --output <fresh-owned-directory>`. It uses ordinary source and actual emitted public graph,16 independent fixtures per provider: six outside planes and first-plane precedence; sloped near/far crossings; side crossing/touch/declared1e-9 band and beyond-band outside; nonsquare viewport; translated/rolled/huge finite original up; nested shared geometry/source mesh order/hidden ancestry; genuine empty/groups-only scenes. Actual source ray hits retain expected original points/UV and belong to candidates; genuine null controls remain null. Source draw count14 stays unchanged. Own/cold files, source/keys/sign bits, frozen copies and prior accepted file retention pass. Actual malformed complete scene/hidden geometry/reference/camera/budget failures preserve SCENE/real EngineSceneError causes. No mocks, timers or GL.
+
+Support: inward unit plane intervals of original Number world AABBs against original camera; band1e-9*(1+abs(distance)+radius); first outside near/far/left/right/bottom/top; boundary intersections remain candidates. False positive AABBs are declared. At most32mesh*6=192 intervals after ONE complete scene preparation; original scene work budgets remain. This is CPU candidate classification, not automatic draw culling, raster visibility, occlusion, an exact floating certificate or native CAD accuracy. Actual GL/browser, integrated current Root/consumers and publication UNRUN/separate. Preserved browser policy denial6094863823 is not retried or bypassed.
+
+Ready for sole Integration's serial adoption of this exact immutable delta. Native completion does not close required integrated validation. Next own E5 implementation assessment proceeds immediately: original caller-time quaternion rotation keys, using working literal source rotation and actual complete-scene FRAME refusal controls; no waiting on unrelated consumers.
+
+Native Issue receipt: [6096176405](https://github.com/barocss/barocss/issues/1223#issuecomment-6096176405). Immutable sole Integration handoff delivered once; delivery acceptance does not mean read/adoption.
