@@ -1,3 +1,15 @@
+## Loader exact #1151 code-adoption acknowledgement
+
+Actual local merge **656bb5873b853c851c1fb4a2a063c0e71d7f842f**, parents1d66ae0adc64f65cda94367515f6b1b1dbc8a10b and nativef988544f80a4391b6346f868ee711db1711937e9. Independently inspected exact Git: native6cb37048→f988544f37path delta equals merged first-parent37path delta and ALL37 final child blobs match. Actual CAD1134 package tree equals original6cb37048; no dependency fabrication. Integration immediate notice records31maps/allprevious29retained/24files116232bytes unchanged/expectedCRLF diff warnings and strictcr-at-eol0.
+
+**Merged; required integration validation pending.** At this acknowledgement, current affected interop build and ONE compiled CPU/type checkpoint are still unreported; current UI/file/recovery unrun. No new passed gates or closure from adoption alone. Native source+compiled CPU/types/browser and first no-op build/missing-dist failure/corrected actual builds remain distinct preserved evidence. Existing Issue stays OPEN. New selected neutral public API is actual code-ready for #1160, and pending integrated checks alone do not block that consumer implementation.
+
+Loader directly updates Wiki contract/3D spec/roadmap, selects existing #1160 and freezes actual clean merged parent/API/Scene/copy/guards/lifetime/camera/36paths/24pins/commands before code. #1162 remains later prepared, actual1158provider adoption still pending. #1138/#1142 remain own pendingadoptions; no assumed target wrappers. #801held, sole Integration shared develop/root/lock/policy, no product push/PR/npm/deploy/release. Actual Git audit /Users/user/.barocss-ai/v3/evidence-1160-loader-plan/1151-actual-merge-ack.json. No provider or Integration gate replay, no new674handoff.
+
+[Issue acknowledgement6094044997](https://github.com/barocss/barocss/issues/1151#issuecomment-6094044997).
+
+---
+
 ## Next planned consumer
 
 [#1160 Babylon selected complete Source0/edit](https://github.com/barocss/barocss/issues/1160), [detailed contract](Loader-Source-Curve-Control-Polygon-Babylon). Implementation waits actual merged1151selectedCPUentry; no native-only composition or Planner gate.
