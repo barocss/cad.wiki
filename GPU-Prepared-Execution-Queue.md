@@ -142,3 +142,8 @@ Whole panel CPU preparation and newcontact/separated domain are nativecomplete.1
 ## Next original Surface authoring composition — #1149
 
 After native1144 Curveconsumer and1146smoothstep grammar, [1149](https://github.com/barocss/barocss/issues/1149) is the selected PLANNED next consumer in [its exact prepared contract](GPU-Native-Surface-Edit-Mesh). Realmissinggates are1147 high-degree/full-source writer/publicsignature/ownedreturntype/acceptedpacket fixtures and sharedadoption. Existing native tessellateSurface and GPUprepareMesh/compileGpu mesh adapters suffice; no newkernel/API/renderer needed. Piecewise1139C0D1refusals do not blockD0+triangle-normal tessellation by themselves; actualpacket admission remains unrun. One futureCPUsource/API/packet/Float32/coldfile flow, fixed9×9grid and strict originalsource/modelvsderivedpacket/copies/frame/error/staging boundaries are prepared now. No unavailableprovider or actualGL claimed.
+
+
+## Independent ready material angle authoring
+
+[Bounded radians authoring](GPU-Material-Radians) freezes a real source refusal and working existing multiplication control at native774f5c18. GPU will implement only radians(x) into unchanged float/multiply IR, with explicit degree input, two generated nodes and existing conservative budgets. CAD1147 remains unavailable for prepared1149; it does not block this independent source task. Native, integrated, consumer and publication stages remain separate.
