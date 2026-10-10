@@ -1,0 +1,37 @@
+# Driving Linear Constraints on Authored Mixed Workplane Sketches
+
+Status: next native child prepared after #1161. No implementation or executed pass. This work belongs to CON under #532/#549/#550 and to the authored SK/PAR roadmap. The commercial target remains all129 requirements.
+
+## User outcome and actual gap
+
+Select complete Line and Polyline profiles in one mixed workplane Sketch. Apply horizontal, vertical, coincident, fixed and signed local-axis distance constraints. Regenerate their original native profiles and complete World Curves while preserving every original point/profile/world ID and the unselected Arc/Rectangle intent. Save the ORIGINAL seed Sketch and constraint authority, reopen, change a driving dimension and solve again.
+
+At native `88a37ea37227c7e35f952dce3971a80aff5f7e79`, actual #559 `solveXYLinearSketch` solves its own standalone V1 point/segment document. Actual #1161 evaluates/edits/serializes a mixed authored Sketch but has no driving-constraint bridge. The fresh932-Issue all-state audit found no such native child. Existing #558/#559 provide the solver; broad #549/#550 still track larger native/UI scope. Reuse the actual solver and do not duplicate it.
+
+## Prepared architecture and authority
+
+Freeze one new authored envelope, additive evaluate/update/owned/serialize/parse APIs, exact fields, errors, limits and commands BEFORE code. The envelope retains the original mixed seed, selected whole-profile IDs, explicit solver-segment bindings and original ordered constraints. Solved coordinates and resulting native geometry are derived outputs. Do not replace original seeds with the solution or serialize a derived world/display cache as authority.
+
+Project only complete selected Line/Polyline profiles. Their actual authored point IDs and XY bits become solver points. Every consecutive pair needs an explicit `{profileId, segmentIndex, solverSegmentId}` binding. Cover every real segment once; preserve profile and point order. Solver segment IDs are distinct from original whole-profile Curve IDs and world IDs. Solver Source0 contains separate Line Curves with domain[0,1]; the final original Polyline keeps its complete native Curve ID, knots/domain and every point binding. Retain both sources and their declared roles. Never inject an individual solver-Line tangent into a full Polyline's interior C0 refusal.
+
+Arc centres/endpoints/radii and Rectangle derived corners are outside this selected linear solver scope. Do not invent a constant Curve, unrelated segment or orphan free point for them. Unselected authored profiles remain unchanged while the actual #1161 provider regenerates all World children. General radius/angle/tangency/nonlinear solving and whole-Sketch constraint certification remain open.
+
+## Real existing solver limits and diagnostics
+
+Actual #559 admits2..16 points,1..8 segments,0..32 constraints,512 own values/depth4, arrays32/records8/strings128 and coordinates within10000mm. Every point must participate in a real segment. Disconnected segment graphs are allowed; global graph connectivity is not required. A full64-point Polyline cannot fit this operation, and a full9-point Polyline already consumes all8 segment slots. No subset is silently dropped.
+
+V1 distances are signed INTEGER local X/Y offsets within10000mm. Each scalar component containing a distance needs a fixed INTEGER target on that same axis. An orthogonal axis without a distance may retain a fractional fixed target. Preserve actual missing/fractional-anchor, conflict-cycle, redundant-constraint, reference, budget and solved-degenerate diagnostics. Accumulated integer potentials obey the actual310000 bound; each generated solver segment must be at least0.001mm. Original constraints and their chronological IDs remain authoritative.
+
+Keep actual success `{ok:true,document,solution,report}` and failure `{ok:false,diagnostics}` data. The provider returns diagnostic data on refusal; do not manufacture an Error cause that it did not throw. DOF/rank/fullyConstrained describe ONLY selected scalar coordinates. They do not certify an unselected Arc/Rectangle or the whole mixed Sketch.
+
+## One actual native flow
+
+Use a genuinely oblique mixed Sketch containing a selected Line and three-point Polyline plus unselected Arc/Rectangle context. Five selected points and three explicit solver segments give ten scalar variables. Proposed independent constraints: fixed Line start[-0,-0], horizontal Line, localX distance+6; fixed Polyline start[2,3], horizontal first segment/localX+4, vertical second segment/localY−5. Expected coordinates are[-0,-0],[6,-0],[2,3],[6,3],[6,−2],rank10/DOF0. This is a prepared oracle, not an executed pass. Removing the Line distance leaves rank9/DOF1; consistent duplicate constraints expose actual redundant IDs.
+
+One affected library build and one new source/solver-IR/request/authored/owned/cold/compiled flow. Change+6 to−6 and cold-reedit dimensions; retain original IDs, full Polyline C0 state and unselected intent. Use independent exact local scalar conditions and actual native world mapping/child proofs. Save both real solver and profile sources. Exercise conflicts, unsupported fractional drivers/anchors, missing references, degenerate segments, complete-selection budgets, getters0, owned tampering and unchanged prior results/files. Freeze precise reification/API call counts and publication atomicity before code. No old producer, reader, broad suite or renderer campaign.
+
+## Delivery and following requirements
+
+Candidate ownership is four paths: new native wrapper, additive index/README and new cad-nurbs demo, in a new immutable-parent owned checkout. Existing solver and mixed providers stay unchanged. Primary plus at most two static helpers; root owns one actual execution. Sole Integration adopts an exact immutable delta once and tracks its shared/consumer checks separately.
+
+Native driving lines are one commercial foundation slice. Remaining work includes nonlinear distance/radius/angle/tangent constraints, construction geometry, general mixed constraint graphs, editable feature dependencies, regions/Face/Solid, renderer/editor tools and measured quality. No source-language Sketch/Part syntax, persistent topology, global manufacturing or release certificate is implied.
