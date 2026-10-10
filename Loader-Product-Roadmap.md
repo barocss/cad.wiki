@@ -28,7 +28,7 @@ flowchart LR
 | 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 공개 계약 고정, 작성 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. actual a002 부모·42→43·14경로·source/emitted12success18refusal 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
 
-| 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 계획됨, 상세 준비 계약 작성 중 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 16MiB/4M 별도 codec와 전체 입력 해시·호출·fresh-process 계약을 먼저 고정 |
+| 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 상세 준비 계획 완료, 아직 실행 전 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 원본8파일689136B·16MiB/4M·3+4 matching 준비 흐름 제안. literal edit branch0와 Loft D1 nested union 확인. actual fresh-process 완료 조건은 별도 유지 |
 | 7 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 사전 이슈 생성, 계획됨 | 전체 degree1..5 interval 결과4개와 proof·실제1134 자료 | CAD1378 실제 0f17e672 채택. 2MiB/1M·14경로·8파일203603B. private 검증 후 최종 계약과 작성 부모 고정 |
 | 8 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 이슈 생성, 계획됨 | 전체 degree1..4→2..5 결과4개와 proof·실제1134 자료 | CAD1385 실제 b946e045 채택. 2MiB/1M·14경로·8파일144846B. lower-multiplicity B-spline 확대 없음 |
 
