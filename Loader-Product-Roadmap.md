@@ -1,5 +1,17 @@
 # Loader product roadmap
 
+## Current #1131 local adoption — 2026-10-10
+
+**Merged; integration validation pending; Issue remains open.** Exact local merge `befc7d36f360639d83cd97e5244f8034d34af03f` has parents `3751c01ae6d71c5d4028479cca0ea20880a5399b` and native child `667bcac1a8b01e498c239e841c925f1ca5e429af`. Immutable native range remains `1b8707a887c29ca5bd007fe3e190f1f834aad78d` → `667bcac1a8b01e498c239e841c925f1ca5e429af`.
+
+[Loader exact-merge acknowledgment](https://github.com/barocss/barocss/issues/1131#issuecomment-6092847145), [native execution receipt](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342), [original sole #674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092559527), [complete contract](Loader-Solid-Mass-Principal-Three).
+
+Loader independently checked the actual Git objects: exactly 59 native-owned paths in the first-parent delta, 58 non-README blobs equal to the child, and the complete current README plus the exact native appended section preserved. Runtime, API, root, lock and dependency files were not changed by this adoption. Integration reports 59 allowlist byte/SHA checks and six Node22 syntax checks. These checks establish the adoption scope; they do not establish current integrated runtime or browser acceptance.
+
+Current Root has CAD/interop dist. The native source-only verifier's dist-absent precondition was not bypassed and shared dist was not deleted. Native source161/dist0, 51 pinned originals, six complete mass/principal outputs and actual headed Three/WebGL2 results remain historical author evidence. Current merged consumer, screen, Save/Open and recovery checks are still pending where required; no closure from the merge alone. #1114 is not a prerequisite and its separate original/query evidence is not included.
+
+#1089 remains native complete with its own adoption pending. Planned #1138 still waits the actual merged public option validator from #1089. Its input, 17-path scope and start/completion conditions remain fixed in [the Babylon contract](Loader-Section-Uniform-Curve-Babylon). #801 remains held. Loader owns its Wiki and next-card planning; Planner receives major results. No product push, PR, npm, deploy or release. Earlier status text below is preserved as history and superseded by this current #1131 adoption state.
+
 ## Current Loader result and next card — 2026-10-10
 
 ### #1089 native complete; local adoption pending
@@ -139,7 +151,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#1100 Curve conversion loss](https://github.com/barocss/barocss/issues/1100#issuecomment-6087261817) | Native complete `be147177`; three paths | Merged `4fffd5c22568f450a0822b70276273b36fa012f1`; integration validation pending | Exact native blobs retained; public source/Three CPU16 refusals/12 controls and builds remain author proof |
 | [#1106 stored trim UV / Three Support](https://github.com/barocss/barocss/issues/1106#issuecomment-6092117041) | Native-complete a018543f /44paths | Own merge/integration validation pending |36pins/9UVqueries+2controls/12refusals/4pairs/actualheadedThree/coldRGBA/caller0 |
 | [#1114 complete integer Boolean / Three](https://github.com/barocss/barocss/issues/1114#issuecomment-6092340921) | Native complete clean child `6ffe3127`;183 paths | Own merge and integration validation pending; Issue open |175pins/146panels/23queries/13refusals/208pairs/peak102; actual first Node+headed WebGL2 passed |
-| [#1131 native Solid mass / stored principal / Three](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342) | Native complete667bcac1;59paths/51originals | Own merge and integration validation pending | Six full outputs/nine readouts/four geometry-retained selections/17refusals/38pairs; 1089 native complete; 1138 next planned |
+| [#1131 native Solid mass / stored principal / Three](https://github.com/barocss/barocss/issues/1131#issuecomment-6092847145) | Native complete `667bcac1`; 59 paths, 51 originals | Merged `befc7d36f360639d83cd97e5244f8034d34af03f`; integration validation pending | Exact 58 child blobs and additive README preserved; current Root runtime/browser not rerun |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.
