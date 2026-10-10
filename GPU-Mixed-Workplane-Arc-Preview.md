@@ -1,6 +1,6 @@
 # Mixed authored workplanes and selected Arc previews
 
-Issue [#1172](https://github.com/barocss/barocss/issues/1172). Owner: Execute GPU. READY independent composition after native1159. This advances SK-01/SK-03/SK-08 under531/547/660 using actual CAD1161 code, without widening the old linear1159 format or GPU public profile.
+Issue [#1172](https://github.com/barocss/barocss/issues/1172). Owner: Execute GPU. Native COMPLETE composition after native1159; integration/other target stages are separate. This advances SK-01/SK-03/SK-08 under531/547/660 using actual CAD1161 code, without widening the old linear1159 format or GPU public profile.
 
 ## Actual gap, reuse and readiness
 
@@ -52,3 +52,14 @@ These are read-only file/source receipts, not an executed new GPU target flow. F
 Clean parent2ffb259f66f1a9351fab2b308d60559256d8c314; isolated existing `/Users/user/.barocss-ai/v3/wt/gpu-source-curve-edit-preview`; branchcodex/gpu-mixed-workplane-arc-preview. Actual native1161 code/public API and prerequisites are present, old1159finala6/1149native68dad2 branches preserved. Exactly one new example path as above. Publicformat/profile/schema/API/source/frame/mm/rad/identity/copies/caps/errors/canonicalnativeparameter semantics and pinned7inputpairs/16expectedaccepted14refused/oneflow are frozen before code. Native targets use actualMixedReport; selectors unchangedhost1..4 and17nativeuniform observations. Additional coldprimaryArc radius.valueMM+.25 with identical radius/center/endpoint/worldIDs. Semantic names/source-emittedkeysets are required, cardinalities observed dynamically.
 
 Build exact changed CADdependency and affected GPU once after cleanexamplecommit, then ONE new source/emitted/authoredcodec/nativeWorld/Arcroles/parameters/cold-file flow. No constructor/provider/oldlinearflow replay or new kernel/renderer/typed storage/profile widening. Stage completion and actual first failures/repairs remain evidence-driven; no pass claimed. Actual gh login and Git author AND committer easylogic <cyberuls@gmail.com> checked.
+
+
+## Native mixed Arc target complete — #1172
+
+[Receipt6094369104](https://github.com/barocss/barocss/issues/1172#issuecomment-6094369104): clean2ffb259f→8bd814147fe65a10e35730b4a63e0bd97b491678, one commit/ONE new example. Actual easylogic author+committer checked. FIRST Node22 changedCADdependency build0 and GPUbuild0/708.1KiB, then ONE first actual ordinary-source/emitted/authored/nativeWorld/source/cold-file flow0:16accepted14refusals/getters0/observedCAD435+GPU54/actualGL:false. No executed failure/repair/retry; root static D1 status correction preceded first commit/run. Scoped worker owned the example only; root executed and owns final evidence.
+
+Seven pinned genuine native cases +coldArc radius2→2.25 retain all mixedauthored/local/world/native/source/F64/ID/centre-radius/seam/C0 data while four of five native curves receive17originalparameter observations. Actualnonangular witnesses (-.009000643420457144 and+.015740060157513724rad primarylocal examples), distinctfullturnendpoints/params0and4/periodicfalse, construction-onlycentre and proper numericalframe semantics passed. Saved authoredcodec/wholeowned/currentpreview files reconstruct independently. Observed matrix/world D0 difference is local proof within1e-7mm, no globalcircle/rigidity certificate.
+
+Native/gpu/version/owned/role/selection/getter/lateprefix2 failures retain priorvariables/files. Dynamic public-name sets agree; privatehelpers absent, no fixedcountgate. Result34d0ed6f693b252829d6b4f60dcee1f1aa68531a4d8c0c280d0b8cfd3c0732d3 and compiled/source/declaration/input/output closure hashes stored in evidence-mixed-workplane-preview-gpu/flow.first/actual-result.json. One immutable handoff to soleIntegration. GL/editor/otherconsumers/publication remain separate; this does not expandlinear1159.
+
+Next owned audit at actualshared08fd7474 confirms1018 stillhas no distinctqualifiedShellmaterial caller (6083960748);1019's actualViewer1063 CPUquery requires no newGPUAPI (6085347637);999 publicgranular is stillPLANNED/unimplemented (6080874431);1003 stillrequires numericalGO and isPLANNED after realedge-extensionNO-GO (6086114843). Denied1095/1119 and paused629 preserved. Newly driven authors retain the admittedmixed child/source; no newGPUruntime gap or duplicateconsumercard is established merely by that provider notice. No furtherreadyboundedsource/caller need arrived after1164andthese three consumers, so no speculativetimer backlog or completed-proof replay.
