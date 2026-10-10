@@ -4,7 +4,7 @@ Owner: Execute GPU. This is useful specification preparation while the actual #1
 
 ## Existing capability and actual dependencies
 
-At native `27042b72ece1a85182a1e5df0e99f96d88e0f16e`, `EngineSceneMaterialV0` is exactly `{id, type: 'unlit', colorSpace: 'linear', color}`. Scene draws carry original material and geometry references, with original UV arrays distinct from execution Float32 arrays. These are real CPU capabilities. `MeshMaterialBinding` contains material IR and numeric uniforms, not an image texture expression. Current `createTexture` calls in the own renderers allocate internal frame targets; they do not admit public material images. The new general renderer has a specification, but no implementation or GL receipt.
+At native `27042b72ece1a85182a1e5df0e99f96d88e0f16e`, `EngineSceneMaterialV0` is exactly `{id, type: 'unlit', colorSpace: 'linear', color}`. Scene draws carry original material and geometry references, with original UV arrays distinct from execution Float32 arrays. These are real CPU capabilities. `MeshMaterialBinding` contains material IR and numeric uniforms, not an image texture expression. Current `createTexture` calls in the own renderers allocate internal frame targets; they do not admit public material images. The new general renderer now has isolated source at e8bdb209 with first build/import admission receipts; its required GL receipt and native completion remain pending.
 
 Required providers: actual #1181 UV geometry, #1182 scene/resource IDs, and the completed #1183 common-depth renderer with its resource transaction and real shader binding. The current same-target browser denial remains #1095 receipt6094863823. No alternate browser, origin, port or CLI is a verification substitute. Integration code adoption is separate from these native and graphics receipts.
 
@@ -14,7 +14,7 @@ Use an explicit versioned texture-binding companion to an unchanged original sce
 
 Proposed runtime surface: `prepareEngineTextureBindings(sceneInput: unknown, bindingsInput: unknown)`, `mountTexturedEngineScene(canvas, sceneInput, bindingsInput, options)`, and `TexturedEngineSceneRenderer`. Its renderer has `getScene()`, `getTextureBindings()`, `render()`, atomic `update(sceneInput, bindingsInput)`, `resize(width, height)`, `readPixels()` and idempotent `dispose()`. Options use the #1183 explicit width/height contract. Both getters return fresh frozen original copies. Update always supplies both originals; no hidden preservation, coercion or source mutation is inferred when material IDs change. The ordinary #1183 mount/update signatures remain valid.
 
-Do not duplicate scene or geometry preparation. Re-admit the scene through the actual `prepareEngineScene`; the textured renderer reuses the completed own renderer's resource/staging machinery where its concrete implementation permits it. Public handles, subclass promises and new renderer hooks are not frozen before that implementation exists.
+Do not duplicate scene or geometry preparation. Re-admit the scene through the actual `prepareEngineScene`; the textured renderer reuses the completed own renderer's resource/staging machinery where its concrete implementation permits it. Public handles, subclass promises and new renderer hooks are not frozen before that implementation completes its required actual graphics flow.
 
 ## Proposed exact companion source
 
