@@ -1,3 +1,13 @@
+## Parallel Loader roadmap: original multi-span UV inspection in three engines
+
+- **#1251 Three**:24paths implemented by3transienthelpers after frozen6097102317/Wikib31cc149. RootFIRSTsourcepublicCPU179src0dist and actualheadedChrome155/Three186/WebGL2 full9-queryflow/11source+5transport/cold28pins32originalHTTP/fourpairs/groupspeak2/doublecleanupcallback5/42GL0 pass. SourceUI/threephotos viewed. Affectedbuild/types/lint and actualemittedflow proceed; no nativecommit/adoption yet.
+- **#1288 Babylon** newlyplanned: independent16original1040567byte/ninequery24pathconsumer, existingpublicCAD/native/Babylon, realNullEngineplusheadedRHScene. Privatehelper selects actual3da163 parent/camera/staging/disposal/errors beforefinalfreeze. #1251example is not prerequisite.
+- **#1289 Pixi3D** newlyplanned: samewholeoriginal authority in existingpublicneutral/Pixiadapter; privateNodeCAD/neutral only and genuineheadedPixi target. Realcamera/globalLighting/geometrydestroy/fullRGBA/ownedcaller expectedprofile privatelyprovedbeforefreeze. #1251example not prerequisite.
+
+ALL-state duplicateaudit11narrowqueries found no equivalent Babylon/Pixioriginalmultispanclassification cards; existing1106single-span/1222and1238sections differ. Plannedcards specifyactualinput/scope/ownedpaths/startdependencies/finish; no runtime/provider/export/root/lock/policy changes. Four slots:Root1251functionalnativegates, twohelpers1288/1289privatepreconditions, onehelperindependentoriginalfixturecandidatesexternalonly. Productcodefor1288/1289 awaitsRootfinalIssue/Wiki contract; planning/privateevidence not acceptance. Root directly maintains roadmap/spec/cards; Plannernewcardsnoticeonly. #801held; unrunintegratedacceptance1254/674; no productpush/PR/npm/deploy/release.
+
+---
+
 # Current #1238 implementation delivery closed
 
 ## Implementation delivery complete; integrated acceptance retained separately
