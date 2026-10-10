@@ -1,3 +1,9 @@
+## Current Loader parallel execution
+
+#1340 final 16-path contract fixed before code. Root plus three workers own separate fixture/checkpoint, observer/verifier, and HTML/runtime/config/literal data scopes. Private native and actual headed Three readiness passed; full product/source/emitted/cold/14-refusal acceptance UNRUN. Exact API, frames, ownership and gates: [#1340 plan](Loader-Wide-Source-Surface-Three-Plan).
+
+#1345 CAD #1328 dependency now available at ed5084bcb443e4844524b21bb3ddd315366b2c97, exact parent 7e96b959746a3fee957644fd1b5ccaf79c992c6c. Dedicated 12MiB/4M codec and full Loader validation prerequisites still pending. [Detailed future reader plan](Loader-Translated-Strip-Interval-Boolean-Ingestion-Plan). #1342 provider available, private target preparation pending. #801 HELD; composed #1254/#674 UNRUN.
+
 ## Preplanned CPU complete interval Boolean reader — #1345
 
 [Issue1345](https://github.com/barocss/barocss/issues/1345)/[Detailed12MiBfamilyplan](Loader-Translated-Strip-Interval-Boolean-Ingestion-Plan). Actualnative1328d0f84deb exists, currentadoptionpending. Exact3completewrappersunion2/intersection1/difference0+3oracles/6pins17957399B/7fields/reportSchema-v0/320-240-160numeric-0. ActualResult12MiB/request6MiB/everyBody2MiB/own4Mvalues, largest7983259B;oldfixed2MiB/1Mcodec cannotadmiteven3982395Bemptywrapper. Dedicatedprivatefamilycodec+whole3validator/oracles/boundedcopymetrics/genuineerrors mustbemeasuredBEFORERootfinal12pathcontract/productimplementation. Preserveoldcodec/Body/Loft/World/maps/transport;no newrenderer/generalBoolean/filledBody. Active1340readinesspassed/1342provideradoptedreadyforprivatepreparation/1325realtrimmedprovidermissing/#801HELD/composed1254/674UNRUN.
