@@ -1,3 +1,19 @@
+## #1293 adapted Curve curvature adoption independently qualified
+
+SoleIntegration `773daccc430aa97d26579ab4f7cb17e12a714724` adopts native1281→1293. Independent read-only review verifies all FOUR native delta sets, exact13-line helper/curvature functions, native D2 error and regular-zero/null-radius semantics, explicit original TreeT and current full Source/FiveModel/Face guards. Current keyboard/length/area controls remain. App/HTML/README are guarded compositions, not whole native child equality. [Qualified receipt6100221283](https://github.com/barocss/barocss/issues/1293#issuecomment-6100221283); `evidence-1369-viewer/adopted-1293-semantic-qualification.json`. Scoped implementation CLOSED under1254/674 after native functions/author client compile/meaningful actual+adoption qualification.
+
+Original blank startup before queries/same permittedURL correction, FIRST13 controls22refusals/compiled physical/loss/unavailable receipts remain unchanged. No author replay/first-failure rewrite/currentRoot1217 numericUI/global curvature/release claim. CurrentRoot deferred checks and later1302–1318 adoption remain separate.
+
+---
+
+## #1281 adapted Surface-area adoption independently qualified
+
+SoleIntegration `14582c6e68fa3ac7d239b277d1e1cdb853250f15` adopted native1268→1281. Independent review verifies all FOUR native added/removed line sets, exact54-line helper and area lifecycle functions, full original-domain midpoint anchor even for partial helper regions, preserved #1268 length/#1343 keyboard and current scoped code. App/HTML/README whole native child blobs are adapted, not equal. [Independent receipt6100169374](https://github.com/barocss/barocss/issues/1281#issuecomment-6100169374); `evidence-1369-viewer/adopted-1281-semantic-qualification.json`.
+
+Issue was already scoped CLOSED by Integration; no reopen/reclose. Original FIRST8 source numeric controls/20 refusals and compiled physical/source+compiled loss/unavailable proof remain immutable. Native parameter-area multiplicity/heuristic error is not Solid union/global bound. Current Root numeric/UI/file/recovery/release remain separate and unrun1254/674. Incoming1293 actual773daccc code notice received only; independent adapted qualification not yet performed.
+
+---
+
 ## #1268 adapted adoption independently qualified
 
 SoleIntegration cdfdebdd2c0b00ca8e448ce788a944d7c3dbcf31 adopts all four native added/removed line sets, exact54-line helper and five Curve length functions, preserving current1343keyboard. Native whole app/HTML/README blobs differ because the delta composes onto Root host; all-four whole child equality is not claimed. `evidence-1365-viewer/adopted-1268-semantic-qualification.json`; [independent qualified receipt6100051137](https://github.com/barocss/barocss/issues/1268#issuecomment-6100051137). Issue was already scoped CLOSED by Integration by root's fresh read; no repeated close/reopen was performed.
