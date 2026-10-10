@@ -1,4 +1,12 @@
-## Current Loader execution checkpoint (2026-10-11)
+## Loader #1345 native author complete — scoped adoption pending
+
+[Native receipt6100478916](https://github.com/barocss/barocss/issues/1345#issuecomment-6100478916), exact `d9a4a6203b5c9f4f2114b7fb329a1a024083551a` → `b3943a9ae7a71307ec019f8d0305243092496dfb`, clean isolated branch/exact12paths. Public source and actual published JS FIRST passed; each9success/19refusals/getter0/36mutablepairs0. Five affected gates passed;178 strict emitted declarations with zero own-source fallback;188source/188emitted files;39 author maps/468 generated hashes. Full signed comparison1,575,970 visits/720 numeric -0; six pins17,957,399B exact;11,456 unowned tracked files unchanged. Whole restricted interval Boolean reader preserves full operands and outputs, including empty0 Bodies; independent actual report and fixed dedicated12MiB/4M limits. No renderer or general Boolean certificate.
+
+ONE owned6746100325176 updated in place. Exact native handoff sent to Integration; tool acceptance is recorded, read/ack/adoption are separate. Integration appends only one optional map and exact32line README suffix to its CURRENT full aggregates. Product author is complete; exact scoped adoption remains pending and composed1254/674 remains UNRUN. Initial lock setup, metadata EOF and pure audit envelope first errors remain preserved. Root proceeds with #1381 public Three contract; #1382/#1383 planned, #1374 available, #801 HELD/no publication.
+
+---
+
+## Preserved earlier execution checkpoint (2026-10-11)
 
 #1345 public source FIRST passed: nine complete admissions, nineteen expected refusals, getter0, 36 mutable-reference pairs with no shared references. Five affected CAD/interop build, type and lint gates passed. Actual published JS and strict emitted declarations are in progress; no native product commit or adoption is claimed yet. Final contract remains [6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816), author parent d9a4a620/current38→39 maps. Setup and metadata first failures are preserved.
 

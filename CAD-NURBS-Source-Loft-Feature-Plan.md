@@ -24,3 +24,13 @@ Affected `pnpm --filter @barocss/cad build:library` plus ONE new real source/API
 
 Native implemented, locally adopted, consumer/editor workflow and later numerical/robustness/performance validation remain distinct under #1254/#674 and parents. Current prototype does not complete general Extrude/Thicken/intersections/Boolean/assemblies/exchange goals. No product push/PR/npm/deploy/release.
 
+
+## Next structural refinement graph dependency checklist — existing #533 requirement
+
+The requirement is already tracked in #533 comments6100105597/6100473850; no new duplicate leaf is created. Actual1134 complete-source scalar edits,1353 Curve insertion and1139 Loft are ready for an initial common-basis graph. Constructor1373 is not a prerequisite and does not implement persisted recipes/revisions/suppression/graph codecs.
+
+Freeze a NEW version/discriminator for three source-edit nodes -> one shared original-parameter knot recipe -> dependent Loft, preserving old1316. Always regenerate refinement from current upstream scalar-edited originals, not the previous refined output. Stage all sections atomically with common exact degree/domain/knot bits and finalU<=16; retain full source/comment/representation refusals.
+
+Suppression bypasses refinement with unchanged upstream sources and zero insertion calls, not fake no-op1353 receipts. Five logical nodes can invoke seven direct producers: three writers, three insertions and one Loft. Measure actual retained complete receipts/file/copy/work envelopes before code. Save original sources and recipes; cold rebuild regenerates derived results with actual revision/ownership guards. Existing1330/1341 consumers remain old-profile only.
+
+One eventual flow changes a shared knot on weighted quintic sections, suppresses/resumes, Save/cold rebuilds and edits the original middle pole with only affected descendants regenerated. Generic reorder, smooth/G1G2 Loft and Solid remain separate. Owner selects when to split the executable leaf.
