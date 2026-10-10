@@ -1,6 +1,6 @@
 # Separated and face-contact integer-box CPU buffers — GPU1117
 
-Status: READY actual input-domain adoption. [Issue1117](https://github.com/barocss/barocss/issues/1117).
+Current status: native CPU input-domain adoption COMPLETE at716bbf08. Initial READY freeze remains below. [Issue1117](https://github.com/barocss/barocss/issues/1117).
 
 ## Immediate next GPU domain adoption
 
@@ -31,3 +31,20 @@ NativeCOMPLETE meansexpandedwhole CPU preparation only, actualGLfalse/no success
 One immutable3pathdelta tosoleIntegration after actualbase reconciliation; actualdependentconsumers onlywhen theirscope selects thisCPUAPI. Native/currentmerged/integrated/consumer/publication separate. Immediatelyprepare nextactualwhole-resultrenderer contract; its requiredGLflow remainsgated byactualpolicyrestoration rather thanfakedCPUproof. PlanneronlynewIssue notice/no assignmentordergate/newpermanentWork/model/cadence/release.
 
 [Whole buffers1111](GPU-Axis-Box-Boolean-Buffers) · [3D capability map](3D-Capability-Issue-Map) · [GPU roadmap](GPU-Product-Roadmap).
+
+
+## Native separated/contact CPU admission complete
+
+Clean composed parent `6249d7e77acfd9056372a0a7b8955bfc329cd752` → child `716bbf08266f39257dbaa3a5e131c63d550eb16f`, codex/gpu-axis-box-contact-buffers, isolated /Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss. Exactly3 changed paths: GPU axis-box-boolean-buffers.ts, README and new axis-box-contact-buffers-flow.mjs. Parent composition contains actualca22e770+only original1111GPU patches; original1111 range remains preserved. New delta does not repeat those4 base paths. Integration has now adopted1111 atd3c57e4109ce62c011a19053256b9d1ec0bdd590. Read-only module/README blob comparison against this composed parent matched exactly; no shared files were written. Git author/committer and gh easylogic verified.
+
+FIRST affected GPU build0 (698.1KiB), FIRST ONE new actual source/emitted-public API/cold-file flow0:24 accepted preparations across12 recorded1108 fixtures and2 GPU providers;10 actual refusals. No build/flow failure or repair. Helper wrote only the new flow and checked syntax; root ran first actual proof at clean committed child.
+
+Actual disjoint union/intersection/difference, full-face union, partial-face union/difference, edge intersection, corner difference, negative-overlap-with-coincident-axis union, far-unit union/intersection and ONE positive baseline control passed. Full-face shared internal plane was absent from10 output panels; partial-face difference retained22 tiles; disjoint union retained2 Bodies. Empty results returned zero arrays/null bounds/solid:false. Far fields retained unoccupied gap volume19998^3, distinct from occupied volume2 or0; .01 scale/zero scene translation kept actual derived coordinates withinGPUbounds.
+
+Every panel/source/Face/Surface/body/shell/lineage/native vertex order/outward normal/index/bounds/currentreport and copied original/generated source was checked. Original unused Curve and native/source/caller bits, cold public reprepare and independent typed-buffer mutation isolation passed. Source/basis/getter/F32-loss refusals retained real child causes where present, no invented direct-basis cause, getter0 and prior accepted files/native/output. Edge/corner UNION remains producer CONTACT evidence only: GPUAttempted:false; no forged valid parent or GPU refusal claim.
+
+No new API/output/profile/version/54runtime names/type/declaration hash, capacities, geometry/tessellation kernel, coordinate/identity/copy/resource policy. Only the old positive-overlap gate was removed after complete actual native validation. Arbitrary curved/rotated/floating/cylindrical/pinched compounds remain outside the native family. No producer demo, extraCADbuild, old1111flow or broad validation campaign ran.
+
+Hashes: ordinaryGPUsourcef2b08c702bce9b6177a24e5b39e6fd81b48458ad15b4dae70ce96cd20e327411; compiledroot9e4ea7084a411144dc8d452bbee41e6402416987014bcdacd07cbcdc3387f1bb; rootdeclarations1a053e26308500aada122107823add113842a9ab0e4ba28ada51c65bf1012944. Evidence `/Users/user/.barocss-ai/v3/evidence-axis-box-contact-buffers-gpu/{contract.md,discovery.json,build-first.log,build-first.exit,flow-first.log,flow-first.exit,checkpoint.json,flow-first/actual-result.json}` and actual original/generated/cold native/prepared files.
+
+Native COMPLETE is expanded whole CPU preparation only; actualGL:false/successfulRenderer:false. No Viewer/Loader/editor/renderer/pixels/device/GLB/manufacturing proof or publication. Native restricted Solid certification stays native, F32 data stays derived.1095 current policy denial and required actual picking flow remain preserved; no browser/tool/port/proxy workaround. Immutable three-path handoff once to sole Integration after exact base reconciliation. Next owned step is a bounded full-result renderer spec/card with actual GL acceptance and honest current policy gate; CPU proof is not substituted for that flow.
