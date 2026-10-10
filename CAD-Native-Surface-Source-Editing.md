@@ -77,3 +77,7 @@ const report = cad.validateSourceSurfaceControlNetWideEdit(edit);
 ```
 
 OriginalSurface degree/grid/knots/domain/identity are immutable. Onlycoordinate/weight fields change. D0arithmetic failure is atomic; actualD1refusal is labelled observation. Wholeoriginalsource preservation does not certify a stale higher-level recipe/currentconsumerreference. Existing1071lower-profileAPI remains distinct and unchanged.
+
+## Merge-first code availability — #1147
+
+The exact four-path native delta was adopted once at local develop `d090c20a32661d112f80b54182cbd81e2b2b1823`. CAD verified the four first-parent paths and all four native blob IDs. Status: **merged; integration validation pending**. Current shared build/runtime/file checks remain unrun according to Integration. Original native evidence stays separate; CAD did not rerun the producer. No consumer display, recovery or release acceptance is implied.

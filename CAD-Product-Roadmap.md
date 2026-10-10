@@ -606,3 +606,7 @@ Authored-only bit-faithful JSON/duplicate-key scanner/builtinparser/nativecold r
 ## Piecewise rational loft merge availability — #1139
 
 Exact native436f8d29→9e97d402 was adopted once at local develop17848126ca0ab8d39b60cd714031df56f2fd2b91. CAD independently verified the four first-parent paths and allfour native blobs without rerunning the producer. Status **merged; integration validation pending**; sharedbuild/CPU/file/consumer checks remain unrun according to Integration notice. Original native7cases54refusals and limitations remain separate. This supplies code availability for1147 and later native descendants, not a smooth/Solid/global/render/release certificate.
+
+## Current code availability after serial adoption
+
+Integration adopted native1147 at d090c20a,1148 at e27d8699,1158 at cb9a06c2 and1161 at2ffb259f. CAD independently verified each first-parent path set and every native blob (4/4/4/7 paths). All are **merged; integration validation pending**, with current shared build/runtime/file checks separately queued. This supplies code for actual consumer work without converting native proofs or merge facts into unrun display/recovery/release acceptance.
