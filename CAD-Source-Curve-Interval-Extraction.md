@@ -124,3 +124,10 @@ Genuine bounded controls: actual native64 freshtemp65 refusal vs acceptedexistin
 Native completion, serial Integration adoption and consumer/current-root acceptance are distinct. Exactdelta handoffIntegration/Planneronce, merge-first exactSHA notice immediate;1254/674screen/file/recovery later. Planner owns once-only qualified GPU/Loader availability. No old624/676/1353demo, Surface/loft/browser/renderer/Loader/packed/readers/gallery/fullrepo/Review/performance campaign or externalkernel/runtime/dependency/productpush/PR/npm/deploy/release/permanentWork/model/schedule.
 
 Planner candidate1373 full-source knot-aligned3-section Loft remains preserved for a later ready constructor. It does not preempt this fixed interval task. No featuregraph/editor automatic structural operation, two-authored-child split, degree elevation/removal, intersection/Face/wire/BRep/Body/Solid/manufacturing/globalerror/publication claim.
+
+
+#1378 pre-FIRST independent proof budget correction
+
+Read-only review found that the draft demo incremented work mainly at Fraction construction. GCD modulus and cross-product comparisons were not counted, and large intermediate sums/products could cancel before the bit guard. Its object-count limit also did not enforce the frozen5000-character Fraction integer strings. No build/API/runtime had run.
+
+The SAME demo owner applied a narrow correction: count primitive BigInt addition/multiplication/negation/division/modulus/comparison, check EVERY intermediate integer before cancellation against8192bits, and check emitted Fraction numerator/denominator strings against5000characters. The unchanged20M/8192/5000 frozen budget now measures the actual independent proof work. This changes no native API, data schema, root geometry, positive fixture or provider limit. Root rational work stays0. Reviewer will verify the repair statically; actual proof-budget fit remains for the primary FIRST gate. No preliminary execution or hidden failed native checkpoint.
