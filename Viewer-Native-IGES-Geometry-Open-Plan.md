@@ -1,0 +1,72 @@
+# Open original IGES geometry in the Viewer
+
+Status: planned consumer; no new implementation or runtime result. Owner: Execute Viewer, under #665 and CAD exchange #539. Viewer chooses when this ready candidate follows active #1418. This plan does not replace that claim or impose a sequence.
+
+## Product outcome and actual dependencies
+
+Choose a local IGES file, Open its complete admitted native Curve/Surface inventory, select generated native IDs, inspect import provenance and reopen the same original file. Reuse our own CAD importer and our own existing geometry-only Viewer presentation.
+
+CAD #1403 native `6d60a50894660ea16aa90e9e669219633e370027` → `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95`, actual local adoption `b63a851fb3aa3decb921ec6c80538d7c18d485d3`, provides `importIGES(text, options)` and report-only `validateIGESImport(result)`. Native affected build and actual source/edit/cold flow passed. This is available code, not this Viewer consumer's acceptance.
+
+Actual public Viewer operations are `replaceNativeScene(ViewerNativeSceneReplacementV0)` and `selectGeometry(ref)`. Retain `imported.request`, `source`, complete `model`, `metadata`, `entities` and `report`. Directory labels are truncated import hints; display identity uses actual `imported.model.name` and pointer-derived object IDs. Original full IDs, source spelling and authoring history are not recovered.
+
+Loader #1415 is a separate saved-import-result JSON reader. It is not a prerequisite and must not become another raw IGES parser.
+
+## Owned scope and before-code contract
+
+Add file controls and one host-owned helper to `examples/viewer-native-scene-replacement/{app.js,index.html,README.md}` plus one new local IGES controller module. Inspect existing filenames, pin the exact clean parent, four paths and served source before code. No SDK, CAD kernel, provider, package/root/lock/static/policy edits. If host registration is genuinely required, report the minimal proposal to sole Execute Integration.
+
+Reuse the existing file controller's staged choice/Open/Discard and intent invalidation behavior. File names/extensions are hints. Bound raw file bytes before read and decoded input before import. Freeze importer option values and fresh per-Open import namespace before code. Stage a complete owned result; qualify it using the public report operation. Build visible refs from every actual object, preserving inventory order. Never drop a fifth object or silently omit an unsupported Curve.
+
+Submit exactly one public request:
+
+```ts
+{
+  version: 0,
+  source: {
+    kind: 'native', source: imported.source,
+    basis: 'authored-xyz-matches-rhyup',
+    options: {
+      sourceVersion: 0, countU: 5, countV: 5,
+      curveDisplay: {
+        version: 1, chordToleranceMM: 0.02,
+        maxSegments: 512, maxDepth: 16
+      }
+    }
+  },
+  display: {
+    motion: null,
+    visibleGeometry: imported.model.objects.map(object =>
+      object.kind === 'surface'
+        ? {kind: 'surface', modelId: imported.model.name, surfaceId: object.id}
+        : {kind: 'curve', modelId: imported.model.name, curveId: object.id}),
+    camera: null
+  }
+}
+```
+
+The host must explicitly assert that authored XYZ matches right-handed Y-up; IGES does not establish an up axis. Do not auto rotate or normalize geometry. Preserve the current host's `.13` scene units/mm constructor scale exactly once. Refuse without replacement until the assertion and actual provider admission hold.
+
+Importer current writer profile: ASCII 126/128, mm/scale1, open/nonperiodic/untransformed geometry, raw input ≤1MiB, ≤16 entities. Display intersection: complete inventory 1..4 objects, generated Source0 ≤65536 UTF-8 bytes and code units, actual adaptive-v1 Curve degree1..3/poles2..64/knots≤70 and existing weight/span/chord/device budgets. Importer's degree5 support does not imply this mixed display support. Selected uniform degree1..5 is a different one-Curve route retaining the full Model; any future selected-preview UI needs its own explicit admission and label, not a mixed-display pass.
+
+Check the local intent after asynchronous read, import/qualification and immediately before presentation. Another choice/Open/Discard/source action/Clear/Dispose invalidates it. Stale/cancel/malformed/import/display refusals preserve accepted source, inventory, selection/camera and accepted provenance under existing recoverable behavior. Commit original File/text/name and complete result metadata only after successful Viewer return. Fatal/unavailable presentation keeps readable CPU authority according to existing lifecycle; no pixel rollback promise. Cleanup owns its listeners/controller only and respects Viewer Dispose.
+
+## One actual functional flow
+
+Use a genuine own CAD current-writer IGES file containing an admitted Curve and Surface. Open all objects, observe real Canvas pixels, select both generated IDs, inspect retained original bytes and directory mappings, reopen the original file and retain complete result. Exercise one malformed file, a stale held read and a degree5 or five-object display refusal; previous accepted state must remain intact. Preserve original inputs and report first failures honestly.
+
+With Node22, existing affected build and actual host commands are:
+
+```sh
+pnpm --filter @barocss/viewer build:library
+node examples/viewer-native-scene-replacement/server.mjs
+VIEWER_REPLACEMENT_COMPILED=1 node examples/viewer-native-scene-replacement/server.mjs
+```
+
+Ordinary mode resolves public names to source; compiled mode requires real transitive declared dist exports. Build only concretely required affected providers if outputs are missing. Record actual source/compiled input audit, exact native parent/head, one short physical File/Open/Canvas/lifetime flow and exits. Do not replay the host's entire prior qualification campaign.
+
+This is the independently established legacy geometry-only route. It does not execute or qualify denied #1375 complete-material first mounting and is not an alternative origin/tool for that denial. Full integrated-head #674/#1254 acceptance, broad suites/readers/archive/parity/performance and release stay separately pending/deferred. No product push, PR, npm publication or deployment.
+
+## Further commercial outcomes
+
+Keep exchange #539, native construction #534, intersections/trims #535, detail operations #536 and assembly constraints #538 open for their full scopes. IGES geometry display does not establish editable B-Rep/Solid exchange, general topology, document history or commercial CAD parity.
