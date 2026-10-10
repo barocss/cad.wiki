@@ -2155,3 +2155,24 @@ Actual clean parent eecc8583c61046e6dd60887f35a7a91d1f7a74b9,12047 hashes and43p
 #1397 actual private acceptance
 
 Beforecode6101291320/Wiki21a3619; RootFIRST0/no retry and built-inartifactauditFIRST0. Fourfullnative8/twoModel3/3AST/fullstagesmaps/D1/+0→-0/C0nulls, actual matching7=4+3/codec7/getter0/8decode19copy/fourbyteexactcold/0coldnative. Wholeoracle/edit filesDATA/no math. Old11827/41baselineunchanged/source189CAD/0Interop0DIST0peers. PublicSDK/source-emitted/DTS/freshprocessUNRUN. Existing1408 has measured fivecurrent/updatepins570875B; allcode/runtimeacceptanceplanned, authoredGPU1405separate.
+
+
+## Loader public Babylon native completion and next contracts
+
+## #1382 공개 Babylon 로더 native 완료
+
+정확한 작성 범위: eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → eff01fcdf2e396833eb45c8c5e462ef75136ebe6. 브랜치 codex/issue-1382-qualified-body-mesh-babylon-public. 작성자 easylogic <cyberuls@gmail.com>. 소유 14경로·606줄 추가. 기존 tracked 12045개 SHA 불변, 원본 6파일 11288189B 불변, 전체 43개 개발/배포 경로 보존 후 optional entry 1개 추가(44). README 전체 prefix와 suffix SHA c982929cbce209b6e8e2e2efad0ebc661e01177b0ebf13d2dd51a05a5a45d98c 확인.
+
+공개 entry: @barocss/cad-interop/qualified-body-boundary-mesh-babylon. Loader({unitsPerMillimeter:0.001}, actual live right-handed Scene)의 parse/read는 중립 로더를 한 번 호출한다. 결과 data/meshes/faceBindings/dispose. full native/report/profile/sourceText/projection 유지, 독립 Float32 position/normal 및 Uint32 index. captured original Mesh/Geometry/Material을 해제하며 차용한 호출자 Geometry/Material은 유지한다.
+
+실제 FIRST source Node0, build 전 headed WebGL2 0, 영향 gate5개0, emitted Node+strict published DTS0, 새 emitted headed WebGL2 0. 각 모드 SDK4·earlyguard7/getter0·late disposed Scene guard1, original24세트 각1회 해제/peak12/final0/callback5, through-proof caller0. Late host teardown은 별도 파일이며 Node Scene+Engine 해제와 browser Scene만 해제를 구분한다.
+
+실제 GPU 각 모드 18개 distinct Face 및 반복12개를 개별 관찰. actual Uint32 upload24, owned draw162 모두 GL type5125, GL checks116/error0. 원본 HTTP 요청8 status200/ContentLength/pins 검증. edited가 실제 바뀌며 cold=edited, caller-only cleanup251greenpixels. 6개 전체 RGBA가 source/emitted에서 모두 byte 동일. 모든 5장씩 사진을 직접 확인. Console errors0/warnings0. Purple unlit 화면은 native D1 normal/physical Solid 인증이 아니다.
+
+순수 파일 감사 FIRST0: 비교124개, 값 방문5453474, numeric -0 방문12232. full three native/report/profile/projection/sourceText 및 target arrays/UV와 실제 Node/GPU/모드 값 비교. CPU source194 own modules/0DIST, emitted194/0ownsrc; 다른 peer/oldexamples0. Strict NodeNext noEmit published declarations184/diagnostics0/sourcefallback0. 실제 public FIRST 실패·retry 없음. 기존 private resolver/inspector 실패와 새 checkout disk 실패를 원래 기록에 유지.
+
+영수증: /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/public-native-handoff.json, public-artifact-audit-first/audit.json, public-final-git-audit.json, source/emitted raw Node 및 실제 headed signed proof/console/photos. 완료된 own raw CLI source stdout만 gzip 압축했고 전체 gunzip SHA/byte 복구 확인. 서명 JSON 원본은 그대로 유지.
+
+현재 상태: native 소유 작업 완료, Integration의 정확한 로컬 채택은 대기. 채택은 최소 compatibility와 정확한 current-full maps/delta로 기록한다. 현재 통합본 #1254/#674 화면·Save/Open·복구는 UNRUN. 제품 push/PR/npm/릴리스 없음, #801 HELD. 다음 독립 구현 #1390; Surface 축 차수 reader #1411을 사전에 생성.
+
+#1390 public contract selected BEFORE writes at exacteecc cleanparent/current43maps/ownDISTabsent;14paths/byteexact16MiB4Mcodec/fullRead4/actualfreshchild3/12success16refusal16eligible proposed acceptance remainsUNRUN. Detailed contract: [complete Loft](Loader-Complete-Source-Knot-Aligned-Loft-Plan). #1411 planned complete Surface axis-degree receipt reader actualCAD1401adopt6ad37;4originalwhole+3oracleDATA+2editDATA/15paths/4MiB1M;UandVsupport selectedaxisone-step andoppositepreserved. [Surface plan](Loader-Complete-Source-Surface-Axis-Degree-Elevation-Plan). #801HELD/currentcomposed1254/674UNRUN.
