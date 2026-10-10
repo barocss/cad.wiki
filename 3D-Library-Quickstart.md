@@ -1,3 +1,11 @@
+## Complete original Source0 selection and source editing — #1151
+
+Native f988544f80a4391b6346f868ee711db1711937e9 supplies optional `@barocss/cad-interop/native-selected-uniform-curve` and `@barocss/cad-interop/three-selected-uniform-curve`. Import `BaroCADSelectedUniformCurveLoader`; construct with `{sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129},curveId:'target_curve'}`. Parse the complete original file or loadAsync its actual URL. Result retains full source/Model, selected ordinal/copied Curve/unrendered IDs and actual native samples plus detached Group/Line/dispose. Attach after validating the caller's whole source association. Captured geometry/material disposal preserves caller replacements and native CPU data.
+
+The example `source-curve-control-polygon-three.html` applies genuine whole-file source edits and exposes separate quarticcold/savedreeditcold/remainingfiles steps for inspection. Whole owned source edit validation remains separate from the display loader. Native source and compiled realWebGL2/type/HTTP/cold/lifetime scopes are recorded in [the full contract](Loader-Source-Curve-Control-Polygon-Three). Native complete; exact shared adoption/integrated acceptance pending; not an npm publication. Existing oneCurve uniform entry stays unchanged.
+
+---
+
 ## Current native Pixi uniform Curve entry — #1142
 
 Native branch codex/issue-1142-section-uniform-pixi3d at d505a134370769d03f98eba0a657d871fc83173e supplies optional `@barocss/cad-interop/pixi3d-uniform-curve`. Import `BaroCADUniformCurvePixi3DLoader`, construct with `{sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129}}`, parse original Source0 or loadAsync actual URL. Result retains native source/model/curve/uniform samples and adds detached Container3D root/oneMesh3D/dispose. Bind real caller material.camera/lightingEnvironment before renderer drawing; attach only after caller whole section/source association checks. Keep original Surface/Plane parents and dimensionless UVs in CPU context. Dispose captures originally owned fourobjects, preserves caller replacements/children (detached). Detailed [contract and actual source/compiled browser flow](Loader-Section-Uniform-Curve-Pixi3D).
