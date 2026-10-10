@@ -1,4 +1,22 @@
-# Physics character Viewer host — planned actual consumer
+# Physics character Viewer host — native actual 3D GO
+## Current native result — 2026-10-10
+
+[Author receipt6094492409](https://github.com/barocss/barocss/issues/1065#issuecomment-6094492409): exactactual b097ba52→**c9083c717d15643e2f2a989146cb54b50c4de465**, cleanmeasured **b65b6c750ec90d5c4aa8f4df35664f9890c20712**, supplemental rawreadback **a07a6692dc0ca1a0933fd67305ddcaa04ea651f9**. Sixcommits/955NEWpaths onlyexamples/physics-character-viewer/**. App/controller/clock/frame/geometry/camera/source unchanged throughfinal; supplementalTESTcapture/driver/decoder and finalsavedproof/docs only. Public1064exactec adoption is consumed. Stage **nativecomplete; exact Integration adoptionpending;1065OPEN**. Current Root/editor Save/Open/recovery and publication are separate.
+
+Actual7accepted240-step scenes plusoriginaloverlappingstartterrain-onlyrefusal. Honest386vertex/768triangle/1m capsule, thirteen actualauthoredCADfiles/sixfaces perbox, compiler/tessellator/perfaceledger retained beforederivedaggregate. Maximum458vertices/804triangles/2412indices. Fullbinding/acceptedmetres→mm once/.001mapping/fixedcamera and actualcallerclock. Genericpacket/picking isderived, notnativefaceauthority or exactCADcollision.
+
+Original4librarybuilds0. Node22source202/0dist/fullcompiled0src/165dist; Chrome155source260/0dist/fullcompiled0src/183dist/no fallback. ALL1687CPUstates/reference1064/rawLE/tworepeats/NodeChrome/sourcecompiledexact. Geometrytopology/CCW/normals/corners/sourcecoefficients/bounds pass; capsuleF32error1.33785849e-5mm<=.00005mm, terraincornererror0. Actual35frame/pose/F32U16readback checkpoints and all241statefrusta peracceptedscene/graph; independentPython LE reconstructionqualifiesfrozenidentityposes.106savedRGBAfiles pergraph sourcecompiledbyteexact; preservedpacketcolour/excludedgroupcontrols/minactorwitness1925>=16, progressingpixelschange. Actualfullcapsule/ceiling/stepcrossing/blocked15deg/wallslide/restored0screens inspected.
+
+NineactualUI/copy/canonicalgetter0/refusal/bindingpixels/lateallocation/Resetfailure+retry/resetresource/contextloss+restore+explicitreset/cap gates pass. CPUcommitsbeforeViewer; failure exposes earlierdisplay/newCPU/reset-required. PartialResetdisplayuncertain/readinessfalse/CPUretained, noatomicity. Samecanvas retained; allsevenresources+bytes0/ordinaryrestoredGL0/console0/ownedtestcleanup. Losterrorseparate. ExistingVieweracceptsearliertime; hostacceptsnoexternalposeframes, staleCPUcommandrefusesSTALE_SNAPSHOT.
+
+One warm+3actual2splays for EACH7scene/EACHgraph=42measuredtrials. Fullcallercommand/queries/copies/pose/Viewer/actualprogressUI included; readback/hash/screens/IOOFF, transparentcountersON. Sourceworstp95**6.299999997ms**,compiled**4.5ms**<=8.33; minimumsim/wall**.9897070467/.9900499975**>=.90. Fullsamples/RAF/debt/steps retained; noGPUcompletion/FPS claim. Bothsavedstdlibrereplayers executedPASS.
+
+Firstverifier omitted.001; firstactualHEADROOM0 clipped12/24ceilingvertices/occludeduppercapsule. [Pre-editrepair6094358829](https://github.com/barocss/barocss/issues/1065#issuecomment-6094358829) fixedallscenecamera eye[4.2,.9,6]/target[0,.55,0]/sameotherfields. First2dde wholeattempt invalidated afterrootchangedmandatoryUI/timingduringrun; preservedsuccessreportsareNOTexactcleanacceptance. Finalb65rerancompletegateswithoutedits. No targetlowering/modelrepair/packagechange.
+
+[Serialhandoff6746094502916](https://github.com/barocss/barocss/issues/674#issuecomment-6094502916). SoleIntegrationadoptsaggregateonce,thenlatercurrentchecksremain **merged; integrationvalidationpending** under674. Existing826independentcompressionworkbudgetquestionpreparednext; dependent plannedproductcardsstaygated. No productpush/PR/deploy/pack/publish/release.
+
+## Earlier preparation — retained contract history
+
 
 Updated2026-10-10. [Existing #1065 host preparation](https://github.com/barocss/barocss/issues/1065#issuecomment-6093332192). This page records planned contracts and actual source constraints. Screen, geometry and playback targets remain unmeasured.
 
