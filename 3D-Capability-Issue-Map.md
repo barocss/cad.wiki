@@ -259,3 +259,7 @@ Each row proves only its named native or display subset. These are existing exec
 ## Workplane Sketch native update — #1148
 
 [Executed receipt](https://github.com/barocss/barocss/issues/1148#issuecomment-6093783769) adds authored arbitrary proper plane and actual local583→world958 Curve regeneration to SK-01/SK-08. Native e9d03e79, FIRST build/new flow11cases69refusals/getters0/public12; original point IDs/closing C0, stable explicit world bindings, point/plane edits, authored signed-zero files/cold re-edit and atomic failures are verified. [Scope](CAD-Workplane-Sketch-Document). Native-only until sole Integration adoption/checks; no constraint/region/Face/Solid/UI/render completion. SK-03 circle/arc workplane intent and full general feature handoff remain open.
+
+## Directed angle arc next native child — #1158
+
+[#1158](https://github.com/barocss/barocss/issues/1158) is selected for SK-03 after native1148. Actual554/587 admit only quadrant quarter-arcs/fullcircles; the new bounded arbitrary-start/signed-sweep rational construction is a distinct gap. [Wiki-first plan](CAD-Angle-Arc-Construction). Before-code contract frozen, implementation starts; no native/merged/consumer pass claimed and broad548 remains open.
