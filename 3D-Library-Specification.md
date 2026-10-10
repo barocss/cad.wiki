@@ -2188,3 +2188,10 @@ Evidence /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/publi
 Next existing1390 public14path contractIssue6101674679/Wikiebd9c1f fixedbeforecode; threeimplementationagents SDK+codec/verifier/type+rawDATA workinparallel. Newplanned1411 detailedinput/15paths/startcondition/donecriteria recorded. #801HELD/nopushPRnpmrelease.
 
 Root exactclosure comment6103292032; currentcomposed1254/674UNRUN.
+
+
+## Loader #1415 planned complete saved IGES result
+
+Canonical [#1415](https://github.com/barocss/barocss/issues/1415), [detailed contract](Loader-Complete-IGES-Import-Result-Plan). Native CAD1403 is locally adopted at b63a851fb3aa3decb921ec6c80538d7c18d485d3, exact iges-import.ts blob bb4e519ae91f97e5716c3d9a768fa2ff5e20c5da. This records available code, not Loader acceptance. Optional renderer-free reader admits the complete SAVED six fields request/source/model/metadata/entities/report and returns independent native/validationReport/profile/sourceText. Existing Source0 consumers remain the geometry path. No raw-file parser or export is duplicated.
+
+Planned15owned paths/nine authentic originals80,368B/two full positives; raw3/editor3/coldModel1 are DATA. Strict dedicated4MiB/1M codec requires an exact request.iges-only1MiB string exception; all other string paths retain256KiB. Native80-column ASCII writer-profile open126/128/mm limits and irreversible author/history/zero-sign loss remain explicit. Actual chained edits and stored D/P/Hollerith mapping are retained. Author parent, measured cause/codec controls and final executable contract must be selected before code. Public source/emitted/strictDTS/fresh-process reader proof UNRUN; current composed1254/674 and release remain separate.
