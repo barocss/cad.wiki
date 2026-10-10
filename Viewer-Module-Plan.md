@@ -1,3 +1,19 @@
+## #1268 adapted adoption independently qualified
+
+SoleIntegration cdfdebdd2c0b00ca8e448ce788a944d7c3dbcf31 adopts all four native added/removed line sets, exact54-line helper and five Curve length functions, preserving current1343keyboard. Native whole app/HTML/README blobs differ because the delta composes onto Root host; all-four whole child equality is not claimed. `evidence-1365-viewer/adopted-1268-semantic-qualification.json`; [independent qualified receipt6100051137](https://github.com/barocss/barocss/issues/1268#issuecomment-6100051137). Issue was already scoped CLOSED by Integration by root's fresh read; no repeated close/reopen was performed.
+
+Original first7 numeric/9refusals then Proxy assumption failure, wrapper-only original structuredClone repair and remaining-only author actual remain immutable; no firstfailedcleanup0/currentRoot native arc/numericUI/release proof or newer1281–1318 adoption. Deferred currentRoot checks remain1254/674.
+
+---
+
+## Current #1369 real public first-frame dependency #1375
+
+Viewer preflight checked actual current SoleIntegration source/emitted public exports and known GPU author checkpoint. Complete updateFrame exists; complete-material first mount and pure binding/frame preflight public boundaries do not in these checked providers. [GPU proposed dependency #1375](https://github.com/barocss/barocss/issues/1375) records the missing capability, with exact API/profile/paths/first-flow owner freeze required before GPU code. No proposed export is imported or treated as ready; same-backend update or empty bootstrap plus update does not prove one complete first mount. This is an actual public-code gate for the full fresh-Open profile, not unrun Root UI or approval.
+
+1369 request families/full qualification, global budgets, explicit light/material/poses/visibility/selection, first mount/switch policy and accepted-light lifecycle remain contract preparation. Existing1061V0 behavior and closed scope are preserved. Private `evidence-1365-viewer/next-1369-api-preflight.md` and `next-1369-gpu-availability.json` bind current facts. Native1365 completed6099994926 independently; currentRoot release/numericUI-file-recovery separate.
+
+---
+
 ## Current #1365 native implementation complete; serial adoption separate
 
 [Qualified native receipt6099994926](https://github.com/barocss/barocss/issues/1365#issuecomment-6099994926). Immutable `32fcf36d6b282df44f7eb8e9e4c65ad9fdf3fd53`, direct parent1358 `a26559909fb767fafea7ebf9a7019222ef74346e`. Four example paths105 insertions/4 deletions. BEFORE-code6099815435/Wikif63d59e precede all product code.

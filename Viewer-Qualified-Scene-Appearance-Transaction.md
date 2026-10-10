@@ -1,3 +1,11 @@
+## Current #1369 real public first-frame dependency #1375
+
+Viewer preflight checked actual current SoleIntegration source/emitted public exports and known GPU author checkpoint. Complete updateFrame exists; complete-material first mount and pure binding/frame preflight public boundaries do not in these checked providers. [GPU proposed dependency #1375](https://github.com/barocss/barocss/issues/1375) records the missing capability, with exact API/profile/paths/first-flow owner freeze required before GPU code. No proposed export is imported or treated as ready; same-backend update or empty bootstrap plus update does not prove one complete first mount. This is an actual public-code gate for the full fresh-Open profile, not unrun Root UI or approval.
+
+1369 request families/full qualification, global budgets, explicit light/material/poses/visibility/selection, first mount/switch policy and accepted-light lifecycle remain contract preparation. Existing1061V0 behavior and closed scope are preserved. Private `evidence-1365-viewer/next-1369-api-preflight.md` and `next-1369-gpu-availability.json` bind current facts. Native1365 completed6099994926 independently; currentRoot release/numericUI-file-recovery separate.
+
+---
+
 # Viewer: one qualified native scene and appearance transaction
 
 ## Product requirement and missing provider
