@@ -182,6 +182,8 @@ This table is distinct from Verified local completion above. No current integrat
 | [#1127](https://github.com/barocss/barocss/issues/1127) | `235164d3e0200ada546b82e03cd33559346533d4` | 3 GPU paths; bounded scalar min/max into existing clamp IR, one use per argument | [receipt](https://github.com/barocss/barocss/issues/1127#issuecomment-6092302733) | Pending current build/CPU compiler flow; native actualGL:false |
 | [#1121](https://github.com/barocss/barocss/issues/1121) | `d22f62de08c12cf49dd2a7cb0f856098c09761c1` | 12 CAD Editor paths; qualified accepted IGES bytes/loss review and separate downloads | [receipt](https://github.com/barocss/barocss/issues/1121#issuecomment-6092303083) | Pending current builds/UI/files/focus/recovery; native CLOSED only |
 | [#1122](https://github.com/barocss/barocss/issues/1122) | `1b8707a887c29ca5bd007fe3e190f1f834aad78d` | 7 Render paths; raw Position XYZ in scene units, accepted history/file behavior | [receipt](https://github.com/barocss/barocss/issues/1122#issuecomment-6092303463) | Pending current builds/CUA raw fields/files/refusal/focus |
+| [#1062](https://github.com/barocss/barocss/issues/1062) | `49372f4885ebe95f381dfb8e039be76a356b1399` | 82 Physics paths; actual public upright/static-box capsule query, error bridge and source/compiled evidence | [receipt](https://github.com/barocss/barocss/issues/1062#issuecomment-6092375747) | Pending current build/public numeric/type/cost/browser checks; movement model separate |
+| [#1054](https://github.com/barocss/barocss/issues/1054) | `5783b0236c0e1d5f18d48d3db80749e3b7d12d36` | 40 Canvas paths; Scene26/two inherited masks, Application/game preserved | [receipt](https://github.com/barocss/barocss/issues/1054#issuecomment-6092376190) | Pending current build/types/CUA mask/files/recovery;1109code ready |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -207,7 +209,7 @@ These are open674followups, not unexecuted passes or code dependency blockers. N
 
 ### Current serial integration checkpoint — 2026-10-10
 
-Current local develop: `1b8707a887c29ca5bd007fe3e190f1f834aad78d`. The earlier 12 verified scopes remain separate from 48 merge-first code Issues with pending integrated checks.
+Current local develop: `5783b0236c0e1d5f18d48d3db80749e3b7d12d36`. The earlier 12 verified scopes remain separate from 50 merge-first code Issues with pending integrated checks.
 
 - [ ] #1093: current whole-source Surface edits, complete inventory and genuine native Save/Open/re-edit, refusal/history/draft/focus/recovery. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126).
 - [ ] #1092: current library build and pure mixed source/API/qualification/cold-file checks. Native `actualGL:false` and `appMixedMode:false` remain explicit. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499). Actual mixed app acceptance belongs to #1099.
@@ -301,7 +303,17 @@ Assigned CAD Editor/Loader and Planner received exact notices after both commits
 
 Assigned authors and Planner received exact notices after all seven code adoptions. Tools accepted recipient IDs; no new read acknowledgment/currentRootbuild/UI/file/recovery was inferred. Inherited render/kiosk hashes remain unchanged. Existing AI Render #1126 has an owner-authorized isolated implementation claim but no native handoff here; it is separate from render-editor, and inherited renderpackage WIP stays untouched. No productpush/release/monitor/newWork change was made by Integration.
 
-Next existing candidate: open #1078 bounded uniform Curve source for original degree4 sections. Audit its exact native delta and the existing1017additive-entry follow-up together. Current1062 can implement from actual merged dependencies. No new or duplicate Issue was created.
+### Actual public Physics query and Canvas code blocker release
+
+#1062 exact8a751f55→dd8ff339/three commits/82paths is now merged49372f48. Actual public wrapper was implemented and native-tested, not merely planned or relabelled830privateGO. Four nativeNode/Chrome/source/compiled graphs each31cases(20hit8clear3wholeinitialoverlap)/34refusals/type12targets/named28costtrials are retained. Fixeduprightcapsule radius.15m/halfline.35m/worldY/staticboxes0..32/displacement<=2m/cap64 remains. Localnamedp95<=2ms with wrapperadmission/scalar/copies is not arbitrary rotated32geometry/globalCPUlatency/GPUFPS/CCD. Originalprivatecostfailure/rawNO-GO and TS/canonicalconstructor/reflectivecatch/quaternion/toolstartup repairs remain. No actualpublicNUMERIC_LIMIT/cap64ITERATION_LIMIT was observed. #1064 can use actualpubliccode but needs separatemovementmodelGO. [Current integrated follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6092375902).
+
+#1054 exact343941b6→e63258e0/onecommit/40paths merged5783b023. Allbasecontents matched; Application/game/metadata unchanged. Scene26twoinheritedmasks/third-depthSCENE_LIMIT andScene25nestedrefusal remain separate. Native37refusals/actualWebGL2DPR2/6346bytefile/11162PNG/restoredInner+Outer/context/disposal evidence is preserved, not a newRootpass. Reported127fragment-cap injection is a real-context test, not physical127GPUproof. Initialprobe/fixture/CLI errors retained. [Current integrated follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6092376261).
+
+Canvas #1109's realScene26code dependency is now available. [Exact dependency notice](https://github.com/barocss/barocss/issues/1109#issuecomment-6092376445). Imagechannelmixing/Scene27 is its own implementation, not1054. Independent1115initialScene and1011fontconsumer were not adopted in this delta. No unidentified18770a source was used. IssueOPEN/CLOSED andunrunRootUI are not code-start gates.
+
+Assigned Physics/Canvas andPlanner received exact post-commit notices. Tools accepted IDs; no newreadack/Rootbuild/numericcost/UI/files/recoveryPASS is inferred. Rootrender/kiosk hashes remain unchanged. No broadcampaign/newWork/monitor/model/productpublication change.
+
+Next existing candidate: open #1078 bounded uniform Curve source for original degree4 sections. Audit its exact native delta and the existing1017additive-entry follow-up together. Other module owners continue from actually merged code; no new or duplicate Issue was created.
 
 ### Additional completed-copy cleanup — 2026-10-10
 
