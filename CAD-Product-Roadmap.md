@@ -558,3 +558,38 @@ Actualrectangle5poles/knots[0,0,1,2,3,4,4] yields9observations with3nativeC0refu
 Every requested field includingno-op binds exact originalbits. Only genuinely changedliterals useexistingdecimal/privatepatch/candidatewholeModelcompilation, preserving header/metadata/order/IDs/siblingCurve+Surface/degrees/knots/domains/grid/commentsUnicodeCRLF/unalteredsignedzero. ActualneweditedSurface validation1/originalcompile1/candidatecompile1/domainquery1/9originalUVpairs18D0hard/18D1attempts with realC0/arithmeticunion. Narrowduplicateparameters retainednotperturbed; nofakeDerivative/globalerror/Solid/display/recipebinding claim. Source262144UTF16UTF8/model16/copy1Mdepth64/1024patch andliteral512 caps andatomicpreviousfiles are frozen.
 
 Oneprimaryaffectedbuild/new actualmixedSource/API/request/fulloriginalcandidatefiles/cold/owned/compiled/declaration flow includesgenuineU/V5/16x16/1024changedfields/coords>10000butwithin1e6, validSourcegrowthbudget, UC0VC0/arithmetic/nativeD0failures andeditedpiecewiseloftSource withunchangedCurve siblings butinvalidoldLoftrecipe. HelpersSTATICONLYtwo disjointpaths; actualcommitidentitypinnedandverified. Implementationinprogress, no1147nativepass. #1148 remains queued.
+
+## Current Root whole-source Curve integration verified — 2026-10-10
+
+Exact adoption **6cb37048c08ee5c99266111d4fd710636b38e25f**, native dbd7d389→436f8d29/four exact CAD blobs/three canonical-identity commits. Current Root Node22 affected build and ONE frozen whole-source/API/request/file/cold/owned/published JS/declaration-presence flow passed first0:10cases/49refusals/getter0/source157/dist0/runtime4+type4 names. [Verified receipt](https://github.com/barocss/barocss/issues/1134#issuecomment-6093509596), [checked674 scope](https://github.com/barocss/barocss/issues/674#issuecomment-6093509576).1134 is CLOSED for this bounded local scope. Original native Node24 and conditional D1/C0/subnormal outcomes remain separate. No global accuracy/topology/live document/consumer/render/packed/release certification. GPU1144 writer code is available, with its own stricter profile and actual composition flow.
+
+
+## Native Surface whole-source editing: native complete — #1147
+
+[Receipt](https://github.com/barocss/barocss/issues/1147#issuecomment-6093591411) records clean `a37f02e33fee4902c36fff7a78ed25a47dcd366c`, exact four-path range from9e97d402517487c04c38cdda536ddaf83d9418f4/248added lines. FIRST affected Node24 build and FIRST new actualmixedSource/API/request/full-original-candidate-source/file/cold/owned/publishConfigcompiled/declaration flow passed8cases/51neweditorrefusals/getters0 plus1separate actualoldLoft OWNEDrefusal. Source159/runtimeJS160/public8. No repair/retry/oldproducer replay. All three actualauthor/committeremails verifiedcyberuls. Old619/1071/1134/1139/math/compiler/manifests/consumerprofiles unchanged.
+
+| Actual authoring family | Native degrees/grid | Patches | D1 evaluated/refused before+after |
+|---|---|---:|---:|
+| U5/V5 rational Bezier/nativecoordinates20000..30510 |5/5,6×6|4|18/0|
+| Complete256pole/1024field edit |5/5,16×16|1024|18/0|
+| Unusualspelling true no-op |5/5,6×6|0|18/0|
+| Genuinezero-sign edit/callerindex−0 |5/5,6×6|1|18/0|
+| Cold file re-edit |5/5,6×6|2|18/0|
+| U+V C0 originaldomain[2,4] |1/1,3×3|1|8/10|
+| TinypositiveU domain/duplicateparameter |1/1,2×2|1|0/18|
+| ActualpiecewiseLoftSurface source edit |5/1,6×4|2|18/0|
+
+All256poles/1024fields genuinely change in maximum case, with1024retained actualASTscalar patches/decimalemissions anduntouchedFieldCount0. New nativecoordinates exceed oldselected10000 butremain<=1e6, not a profilecast. Originalmetadata/name/order/IDs/unrelatedCurve+Surface/UnicodeCRLF/comments/degrees/knots/domains/grid/unrequestedbits survive. Every requestedfield evenno-op binds actualAST/IR/native coefficient/exclusiveUTF16lexeme; privatechangedpatches/untouchedsource/fullcandidateModel/9nativepoint-D1oracle/cold/re-edit/compiled APIs agree. Copies have no caller alias/repeated occurrences.
+
+ActualtinyfirstUspan/huge-domain D0 failure returnsNATIVE with positive-finite rational denominator Error. Compiler-valid original262142UTF8bytes grows by6bytes in a scalar edit and reaches privatecandidateUTF8BUDGET; previousacceptedsource/result/files remain. Actualnativeweights/coordinate and Source0 expression/duplicateSurface diagnostics remain real. Copy/index/source/ownedpatch/nativeobservations/refusal/count/recipeclaim failures preserve prior data. C0/arithmetic D1 refusal remains actualunion with no invented derivative/regularity claim.
+
+The newflow constructs genuine1139Loft and edits its Surface whileallCurve siblings remain unchanged. The OLDloftownedrecord withnewSurface/source/Model is ACTUALLY rejected OWNED in source andcompiled validators; newgeometry edit does not keepoldconstructionrecipe valid or rebind topology/session/consumer. No0axis/signedzero normalization is performed.
+
+PubliceditSourceSurfaceControlNetWide/validateSourceSurfaceControlNetWideEdit/Error/DiagnosticCode plus4types expose result8request/originalModel/model/source/surface/provenance/patches/report. NativeU/V1..5/axes2..16/256poles/22knotsaxis/coordinate1e6/weights1e-6..1e6,256edits1024fields/patches/source262144UTF16UTF8/model16/copy1Mdepth64/literal512 remain explicit. DirectoriginalCompile1/candidateCompile1/newEditedSurfaceValidate1/domainQuery1/D0calls18/D1attempts18/decimalchangedFields exclude inheritedvalidators. Three representedoriginalparametersperaxis form9U-major/V-majorpairs; duplicatesdisclosed. SourceAPI has no filesystem side effects; samplechanges are notglobalerror/topology/Solid/manufacturing/display proof.
+
+Nativecomplete, handedonce for Integration. No localadoption/sharedNode22/UI/recovery/GPU/Loader/recipe/session/persistenttopology/packed/release acceptance claimed here. Existinglower-profileeditor/consumerproofs remain separate. Next existing[#1148](https://github.com/barocss/barocss/issues/1148) arbitraryproperworkplaneSketch/worldCurve regeneration selected for contract preparation; no code/pass yet. Generalcurved/rotated/cylindricalBoolean/smoothLoft/Solid remain open.
+
+
+## Original Curve writer: integrated CPU/API/file scope complete — #1134
+
+[Integration receipt](https://github.com/barocss/barocss/issues/1134#issuecomment-6093509596) records exactadoption6cb37048c08ee5c99266111d4fd710636b38e25f/native dbd7d389→436f8d29/fourCADblobs. Integration executed currentRootNode22.22.0 FIRST affected CADbuild andONE frozen wholeSource/API/request/file/cold/owned/compiled declaration-presence flow, actual10cases49refusals/getter0/runtime4+type4, then completed that boundedIssue. NativeNode24 andCAD'sGit-onlychecks remain separate; CAD did notrerunRootflow. D0required/D1C0-arithmeticrefusal real; globalerror/regularity/topology/liveDoc/GPU/Loader/UI/recovery/packed/release remain outside this completion. GPU1144 retains its ownsource65536/object4/sample129profile and actualconsumer flow.

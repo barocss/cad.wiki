@@ -1,6 +1,6 @@
 # Native Degree-Five Surface Source Editing
 
-Status: selected #1147 exact native contract frozen; implementation in progress, no pass yet. Parent9e97d402/native1139; oldprofiles unchanged. #1148 workplane Sketch remains queued.
+Status: #1147 native complete at a37f02e3; [receipt](https://github.com/barocss/barocss/issues/1147#issuecomment-6093591411); Integration adoption/checks separate. Next existing#1148 selected for before-code contract preparation; oldprofiles unchanged.
 
 ## Actual current gap and duplicate audit
 
@@ -36,3 +36,44 @@ Native editing success does not update a live document revision, rebind qualifie
 Every requested field includingno-op binds exact originalbits. Only genuinely changedliterals useexistingdecimal/privatepatch/candidatewholeModelcompilation, preserving header/metadata/order/IDs/siblingCurve+Surface/degrees/knots/domains/grid/commentsUnicodeCRLF/unalteredsignedzero. ActualneweditedSurface validation1/originalcompile1/candidatecompile1/domainquery1/9originalUVpairs18D0hard/18D1attempts with realC0/arithmeticunion. Narrowduplicateparameters retainednotperturbed; nofakeDerivative/globalerror/Solid/display/recipebinding claim. Source262144UTF16UTF8/model16/copy1Mdepth64/1024patch andliteral512 caps andatomicpreviousfiles are frozen.
 
 Oneprimaryaffectedbuild/new actualmixedSource/API/request/fulloriginalcandidatefiles/cold/owned/compiled/declaration flow includesgenuineU/V5/16x16/1024changedfields/coords>10000butwithin1e6, validSourcegrowthbudget, UC0VC0/arithmetic/nativeD0failures andeditedpiecewiseloftSource withunchangedCurve siblings butinvalidoldLoftrecipe. HelpersSTATICONLYtwo disjointpaths; actualcommitidentitypinnedandverified. Implementationinprogress, no1147nativepass. #1148 remains queued.
+
+
+## Native Surface whole-source editing: native complete — #1147
+
+[Receipt](https://github.com/barocss/barocss/issues/1147#issuecomment-6093591411) records clean `a37f02e33fee4902c36fff7a78ed25a47dcd366c`, exact four-path range from9e97d402517487c04c38cdda536ddaf83d9418f4/248added lines. FIRST affected Node24 build and FIRST new actualmixedSource/API/request/full-original-candidate-source/file/cold/owned/publishConfigcompiled/declaration flow passed8cases/51neweditorrefusals/getters0 plus1separate actualoldLoft OWNEDrefusal. Source159/runtimeJS160/public8. No repair/retry/oldproducer replay. All three actualauthor/committeremails verifiedcyberuls. Old619/1071/1134/1139/math/compiler/manifests/consumerprofiles unchanged.
+
+| Actual authoring family | Native degrees/grid | Patches | D1 evaluated/refused before+after |
+|---|---|---:|---:|
+| U5/V5 rational Bezier/nativecoordinates20000..30510 |5/5,6×6|4|18/0|
+| Complete256pole/1024field edit |5/5,16×16|1024|18/0|
+| Unusualspelling true no-op |5/5,6×6|0|18/0|
+| Genuinezero-sign edit/callerindex−0 |5/5,6×6|1|18/0|
+| Cold file re-edit |5/5,6×6|2|18/0|
+| U+V C0 originaldomain[2,4] |1/1,3×3|1|8/10|
+| TinypositiveU domain/duplicateparameter |1/1,2×2|1|0/18|
+| ActualpiecewiseLoftSurface source edit |5/1,6×4|2|18/0|
+
+All256poles/1024fields genuinely change in maximum case, with1024retained actualASTscalar patches/decimalemissions anduntouchedFieldCount0. New nativecoordinates exceed oldselected10000 butremain<=1e6, not a profilecast. Originalmetadata/name/order/IDs/unrelatedCurve+Surface/UnicodeCRLF/comments/degrees/knots/domains/grid/unrequestedbits survive. Every requestedfield evenno-op binds actualAST/IR/native coefficient/exclusiveUTF16lexeme; privatechangedpatches/untouchedsource/fullcandidateModel/9nativepoint-D1oracle/cold/re-edit/compiled APIs agree. Copies have no caller alias/repeated occurrences.
+
+ActualtinyfirstUspan/huge-domain D0 failure returnsNATIVE with positive-finite rational denominator Error. Compiler-valid original262142UTF8bytes grows by6bytes in a scalar edit and reaches privatecandidateUTF8BUDGET; previousacceptedsource/result/files remain. Actualnativeweights/coordinate and Source0 expression/duplicateSurface diagnostics remain real. Copy/index/source/ownedpatch/nativeobservations/refusal/count/recipeclaim failures preserve prior data. C0/arithmetic D1 refusal remains actualunion with no invented derivative/regularity claim.
+
+The newflow constructs genuine1139Loft and edits its Surface whileallCurve siblings remain unchanged. The OLDloftownedrecord withnewSurface/source/Model is ACTUALLY rejected OWNED in source andcompiled validators; newgeometry edit does not keepoldconstructionrecipe valid or rebind topology/session/consumer. No0axis/signedzero normalization is performed.
+
+PubliceditSourceSurfaceControlNetWide/validateSourceSurfaceControlNetWideEdit/Error/DiagnosticCode plus4types expose result8request/originalModel/model/source/surface/provenance/patches/report. NativeU/V1..5/axes2..16/256poles/22knotsaxis/coordinate1e6/weights1e-6..1e6,256edits1024fields/patches/source262144UTF16UTF8/model16/copy1Mdepth64/literal512 remain explicit. DirectoriginalCompile1/candidateCompile1/newEditedSurfaceValidate1/domainQuery1/D0calls18/D1attempts18/decimalchangedFields exclude inheritedvalidators. Three representedoriginalparametersperaxis form9U-major/V-majorpairs; duplicatesdisclosed. SourceAPI has no filesystem side effects; samplechanges are notglobalerror/topology/Solid/manufacturing/display proof.
+
+Nativecomplete, handedonce for Integration. No localadoption/sharedNode22/UI/recovery/GPU/Loader/recipe/session/persistenttopology/packed/release acceptance claimed here. Existinglower-profileeditor/consumerproofs remain separate. Next existing[#1148](https://github.com/barocss/barocss/issues/1148) arbitraryproperworkplaneSketch/worldCurve regeneration selected for contract preparation; no code/pass yet. Generalcurved/rotated/cylindricalBoolean/smoothLoft/Solid remain open.
+
+
+## Current public API
+
+```js
+const edit = cad.editSourceSurfaceControlNetWide({
+  source: completeOriginalSource, sourceVersion: 0,
+  surfaceId: 'target_surface',
+  edits: {poleEdits: [{uIndex: 1, vIndex: 2, zMM: 12, weight: 2}]},
+});
+const report = cad.validateSourceSurfaceControlNetWideEdit(edit);
+// Save edit.source only after the call succeeds.
+```
+
+OriginalSurface degree/grid/knots/domain/identity are immutable. Onlycoordinate/weight fields change. D0arithmetic failure is atomic; actualD1refusal is labelled observation. Wholeoriginalsource preservation does not certify a stale higher-level recipe/currentconsumerreference. Existing1071lower-profileAPI remains distinct and unchanged.

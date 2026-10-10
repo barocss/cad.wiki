@@ -1,3 +1,21 @@
+## #1151 final before-code contract fixed — 2026-10-10
+
+Actual clean merged parent6cb37048c08ee5c99266111d4fd710636b38e25f, branchcodex/issue-1151-source-curve-selected-three. [Exact public selection API, full source/model copy, bounded profile, real camera,21sync+5transport,13accepted+onecontrolledpair,37paths/24original pins/source-and-compiled real browser contract](Loader-Source-Curve-Control-Polygon-Three) now fixed before product writes. CAD1134 requiredlocalCPU/API/file scope is complete. No newselectedAPI or targetacceptance yet.
+
+Private real source feasibility and renderer preparation remain separate evidence:6actualmixedModel3 edit families/24files116,232bytes; fixed900x640ThreeOrthoalloriginal+candidatehulls fit;12actualtracesvisible/4editfamilieschanged/noop+signedRGBAexact/12privatepairs cleanup/caller0/29GL0. Root inspected original/candidate/max64/cleanupscreenshots. FirstnativeJSON-comparator and17decl#fixture errors, corrected actualproofs, unsupportedCLIcommand remain saved. Existing-D0/D1andlegacyguard preparation is not anewSDKcertificate.
+
+Rootowns6paths; two boundedhelpersown4core/test and27fixture/host/data paths, disjoint. Product implementation starts after Issue+Wiki publication. Helpers stop writes before first gates. #1142/#1138stillnative/adoptionpending; CAD1139/1147native-only notices do not alter1151dependency. #801held. Integration sole sharedwriter; no productpush/PR/npm/deploy/release.
+
+---
+
+## CAD1134 dependency acceptance update
+
+Integration completed #1134 and the Issue is CLOSED. Exact actual local merge **6cb37048c08ee5c99266111d4fd710636b38e25f**, parents783f14493b9b42c042a9e807bac6adf7299e0bf2 and436f8d291d53abe538f3b51bf6b891a0d5253df5. Loader read current Git parents and [published receipt6093509596](https://github.com/barocss/barocss/issues/1134#issuecomment-6093509596): first RootNode22.22 affected CADbuild0/4.676s and one frozen whole-source/API/request/file/cold/owned/compiled declaration-presence flow0/.770s,10cases/49refusals/getter0/runtime4+type4 names. This is the provider's actual integrated CPU/API/file scope; Loader did not replay it. NativeNode24 and Loader's six-family pre-code158source feasibility remain separate records.
+
+Code and provider's required local scope are ready for #1151. No waiting on missingCAD implementation or Planner approval. Next step remains finalize actual selected-source API/options/copy/guards/error contract and genuine fixed Three camera/refusal/commands, then implement37ownedpaths. NewselectedCPU/Three target/browser/consumer acceptance is still unexecuted. Preserve actual native D1 evaluated/refused union; consumer sampling guards do not certify regularity or global error. #801held/no productpush/PR/npm/deploy/release.
+
+---
+
 # Current Loader result and next feature — 2026-10-10
 
 ## #1142 native complete; adoption and integration validation pending
