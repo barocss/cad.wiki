@@ -1,5 +1,7 @@
 # CAD Editor: driving dimensions and selected linear constraints
 
+Tracked candidate: [#1377](https://github.com/barocss/barocss/issues/1377). Owner-selected order; exact contract freeze before code.
+
 ## Product outcome and actual provider
 
 Create a planned child under #532/#1029, commercial editor CE-S03. The editor roadmap's older missing-solver description is superseded for the selected Line/Polyline profile by adopted #1168. All-state editor/sketch/constraint searches found no matching editor leaf; #549/#550 retain broader native requirements and #1364 owns assembly poses separately.

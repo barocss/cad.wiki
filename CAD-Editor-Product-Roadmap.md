@@ -1,3 +1,9 @@
+## Selected driving constraints — #1377 (2026-10-11 KST)
+
+[Detailed planned editor contract](CAD-Editor-Driving-Dimensions-and-Constraints) uses actual adopted #1168 evaluate/update/serialize/parse providers. The older missing-solver statement is superseded only for selected Line/Polyline driving dimensions and linear constraints. Native limits, integer anchors, selected-scope DOF and actual display admission remain explicit. Preserve active #1364 assembly poses and owner-selected order. General nonlinear constraints and broader sketch authoring remain tracked under #532/#549/#550; this candidate is not implemented yet.
+
+---
+
 # CAD Editor Product Roadmap
 
 ## Latest owner requirement — commercial product UX
