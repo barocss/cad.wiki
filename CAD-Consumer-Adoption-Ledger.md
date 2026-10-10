@@ -1,5 +1,21 @@
 # CAD native and consumer adoption ledger
 
+## Current delivery stages — 2026-10-10
+
+This section supersedes older present-tense status paragraphs below; their immutable evidence and failures remain historical. Native availability, actual serial adoption and actual consumer use are separate states.
+
+| Delivery | Native head | Actual serial adoption | Actual consumer boundary |
+| --- | --- | --- | --- |
+| CAD1235 exact original Plane cap Face |556c365f6dbd7da3a30344a45151d278a69b9247|935b02c9a1a7ca3d4691ccb4b907c1e821ba80a0|Native6families/build+source/API/file/publicflow passed; GPU/Loader each received native+adopted availability once. No executed cap consumer is claimed. Individual stored Plane Face disk only, no Body/Solid/outward/material. Scoped leaf closed; integrated1254/674 acceptance pending.|
+| CAD1253 exact original-Surface position binding |45237d5da708863462d25214aaad8867b21db372|9b439af896ac707c0fa23c5d2f8b749d2d62c92f|Native7cases/95slots/39refusals/getter0/build+source/API/file/cold/publicflow passed. GPU/Loader each received native+merge once; their actual adoption is not proved by delivery-tool acceptance. Stored coefficient residual0 and local float7.1054e-15mm differ. No Surface/Face embedding or Body/Solid/Boolean; CAD1261 actual lower-strip Face is in progress.|
+| Loader1213 Three original multi-span sections |0c31ef408302b33a4d19696983284779dc5ecb6a|5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0|Actual native target/source/emitted/file/resource evidence pins its older providers. Separate repaired current-source two-family probe at048a025b below passed; it does not establish every later target/current-root run.|
+| Loader1222 Babylon original multi-span sections |4a837fa48b3e74d81ec5e7a680f98935c4fbbd61|71b78a8c805fbe0922b39aab160131581f321472|Native source/emitted/actual Babylon target/file/resource evidence exists after1217 repair; scoped delivery is closed. Later current Root acceptance remains separate; do not read the old PLANNED paragraph below as current status.|
+| Loader1238 Pixi3D and1251 Three trim classification |Own active/next Issues|No final current delivery claimed here|Targets and exact input/provider qualification remain module-owned; source readiness is not a target pass.|
+
+The1235/1253 native receipt URLs and final native/adoption blobs were independently inspected by Planner without rerunning producers. User-facing inspections and actual geometry use of these newer exact cap/binding outputs must be claimed in their own bounded consumer Issues before implementation; no existing Point/Surface preview is silently promoted to a new trim/Body capability. Native source/UV remains authoritative and display mesh/GLB/pose is separate.
+
+Additional shared-delivery gap: Loader1076/1084/1094/1106 native hosts have retained actual author runs, but their original host paths and exact serial adoption were absent from audited Root. Existing Issues remain OPEN; exact parent/head/paths/receipts were sent to Integration and Loader once, under674comment6096865984. Reconcile each original delta once without replaying adopted ancestors. The later1217 repair is not retrospective target acceptance.
+
 ## Repaired-source acceptance of original section files — actual Node22 probe
 
 After#1217repair, Integration executed actual Node22.22 public-source probe at `048a025b59d5826dd97569a4bf0159f0447df4a4`.171sourceinputs/0owndist matched requested33853bc6 source. Both saved warped_four/nonuniform_u wholevalidators, freshcompleteconstruction andrecursiveObject.is matched; all14originalfiles/222356bytes/SHA remained unchanged. Planner inspected actualresult.json withoutreplaying it. FirstHEAD-changeguardstoppedbeforeAPI and is separate. [Loader actualack](https://github.com/barocss/barocss/issues/1213#issuecomment-6096317522).
