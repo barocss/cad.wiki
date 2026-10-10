@@ -406,3 +406,12 @@ Native author FIRST source+actual published JS each12success18refusals/30attempt
 This closes the bounded native ingestion Issue after exact scoped adoption. Current composed #1254/#674 UI, Save/Open, recovery validation remain UNRUN and tracked separately. No renderer, new provider/oracle/globalshape/storedexact/solid/manufacturing/publication claim. #801 HELD/no productpushPRnpmrelease.
 
 Next existing #1390 aligned-Loft private preparation runs with separate codec/consumer/independent-review owners; #1382 actual privateBabylon headed flow completed and artifact audit in progress. Root maintains Issue/Wiki/roadmap directly; Planner receives major results only.
+
+
+## Completed #1374 author checkout archived, evidence retained
+
+After bounded Issue closure and exact adopt572ca35d→eecc8583, completed own managed worktree /Users/user/.codex/worktrees/source-surface-knot-loader-1374/barocss is archived (artifact01a12749-18ec-7261-8252-7138ead535de). It is a historical author path, not currently live. Nativea002→86dc1a3e history/source are recoverable through the managed restore tool. Own ignored CAD/Interop compiled output490files were tar archived, extracted to a fresh recovery folder and all490fileSHA verified before checkout archival.
+
+Archive /Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/native-compiled-output.tar.gz:1187662B/SHA2933881756b46725cb74be4e385dcefb7fd5a4bf0d92223d48a3b631bcfdef14. Full file hashes/recovery command in compiled-output-archive-audit.json. Original public source/compiled/gates/strictDTS/pins/full signed summaries/raw stdout/stderr/exits/static reviews/audits and failure history remain external. No gate or provider was rerun for archival.
+
+A proposed extra Babylon public worktree9cf58eb6-2c95-4068-8851-ed5e77c59bd5 at eecc failed during Git checkout with No space left on device. This is setup failure, not product/native/codec failure. Failed newcheckout was removed by creation operation. Use existing clean owned Babylon source checkout after current #1397 private FIRST/postbaseline completes; then preserve olddc133 branch and create separate public implementation branch from actualeecc. Shareddevelop/root/lock/policy untouched. No productpushPRnpmrelease.

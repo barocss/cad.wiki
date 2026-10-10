@@ -111,3 +111,8 @@ Exact Integration572ca35d→eecc8583 matches nativea002→86dc1a3e,14paths/new12
 ## #1390 private first acceptance
 
 RootFIRST3wholepositives+4actualOWNEDcontrols+7codec/getter0+smallalias passed; source189/0interop0DIST0peers/old41maps11827baselineunchanged. Three byteexactnativecold/sameprocess0native; 6decode17copy. Rootpureartifactaudit passed. Fullsource/child chain/3AST/LoftD1/branch0pole2x/native -0/data pins retained. PublicSDK/emitted/freshprocess remainUNRUN. #1397 exactdc133privatecontract6101291320/Wiki21a3619, codec59bd2899ready/consumer+independentreview active. #1398 detailed privatedraft aa4e4fa1 ready, currentnew-parent needed. Newnative1395 actualadopt1614fdf9 iswhole recipegraph and cannotpass old1330reader/1390terminal; duplicate/API/input audit priorplannedissue continues.
+
+
+## Prepared future issue and owned checkout recovery
+
+Existing1398 has detailed fourwhole+threefixedmutants+sevencodec private readiness draft aa4e4fa1, actualadoptb946/leaf89b09d70/helper3756/8pins144846B. Executablecode-startparent isnotselected; no functionsran. #1374 completedauthor archived with exact490compiledfile recovery and allrawreceipts retained. ExtraBJSpubliccheckoutfailedNoSpace; reusecleanowned dc133 onlyafter1397FIRST/postbaseline, then separateeecc implementationbranch. Shareddevelop untouched.
