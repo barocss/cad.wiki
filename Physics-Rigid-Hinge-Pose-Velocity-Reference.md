@@ -1,5 +1,9 @@
 # Detached hinge pose and velocity momentum reference — planned #1349
 
+## 시작 조건 갱신 — 2026-10-11
+
+부모 #1309의 실제 통합과 원래 증거를 확인했고 범위 이슈는 CLOSED다. 기존 #1349는 OPEN이다. 화면·저장·복구 검증과 코드 준비 상태를 구분한다. 새 모델·API·수치·오류·입력·참조 계약 고정은 계속 필수이며, 아직 새 구현이나 실행 결과는 없다.
+
 ## 힌지 자세 보정의 실제 한계와 다음 계약 — 2026-10-11
 
 **#1309는 수치 기준 NO-GO다.** 기준 `63d20195` → 초기 `3e59cb9c` → 타입 선언 수정 `f4ea88a6` → 측정 `830a911d` → 네이티브 `1381164c5752671c7f1197f27d8a8894537b01d9`다. 새 파일 59개와 커밋 4개만 추가했다. 원래 파일 11,023개는 유지했다. [실제 결과](https://github.com/barocss/barocss/issues/1309#issuecomment-6098964295)와 [Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6098964743)에 증거·원시 비트·범위를 남겼다. 정확한 통합은 아직 확인하지 않았다.
