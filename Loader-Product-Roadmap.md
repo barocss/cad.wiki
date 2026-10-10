@@ -1,12 +1,10 @@
-## Current #1345 product implementation freeze
+## Current Loader execution checkpoint (2026-10-11)
 
-Private FIRST passed:3unchanged whole results+4native refusals+7codec guards/getter0, signed nativefiles exactlyoriginalSHA, wholecopiednative/report/oracles Object.is1571968visits/720numeric-0. Public [contract6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816) fixes clean compatible d9a4parent/current38maps/exact12paths/new12MiB4Mfamily, four-field reader, nine reads+19refusals/13eligible. Two disjoint product writers own codec+SDK and verifier+type+sixdata; Root serially owns metadata/FIRST/gates/commit. Public outcomes UNRUN. Third writer prepares1381actualpublicneutral+Three objects independently.
+#1345 public source FIRST passed: nine complete admissions, nineteen expected refusals, getter0, 36 mutable-reference pairs with no shared references. Five affected CAD/interop build, type and lint gates passed. Actual published JS and strict emitted declarations are in progress; no native product commit or adoption is claimed yet. Final contract remains [6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816), author parent d9a4a620/current38→39 maps. Setup and metadata first failures are preserved.
 
----
+#1381 private actual Three Node prerequisite passed. [Receipt6100454341](https://github.com/barocss/barocss/issues/1381#issuecomment-6100454341) records three public neutral parses, four early guards, 18 Mesh/resource pairs, peak12, each owned disposal once, caller resources unchanged, exact cold files and full signed values. Clean parent0f4ae421/current40 maps. Public target SDK and consumer contracts are prepared by two separate agents; the third agent performs independent review. New public adapter and browser acceptance are UNRUN.
 
-## Current independent Three preparation — #1381
-
-Root fixed [private contract6100268432](https://github.com/barocss/barocss/issues/1381#issuecomment-6100268432) before executable writes. Clean managed0f4ae421/11591tracked/current40maps/offlinefrozeninstall0/ownDISTabsent; actualneutral1325reader available. One helper prepares private actualpublicneutral+Three Node resource/copy/file flow. Two other helpers implement and inspect #1345 private codec/consumer. Root runs FIRST functions. Three Nodeobjects do not certify its later public adapter or shader/browser acceptance. Private1325 WebGL2 evidence remains separately recorded.
+Root uses all four available slots (Root plus three helpers). Product file ownership is disjoint. Root runs the first actual functions and serial affected gates. #1382 Babylon and #1383 Pixi3D remain independent planned target cards; their own API and runtime prerequisites must be measured. #1374 provider is available; its tensor exactness is a derived interpretation of stored residuals, not an invented stored flag. [Clarification6100439101](https://github.com/barocss/barocss/issues/1374#issuecomment-6100439101). #801 HELD, composed #1254/#674 UNRUN. Integration alone modifies shared develop/root/lock/policy. No product push, PR, npm or release.
 
 ---
 
