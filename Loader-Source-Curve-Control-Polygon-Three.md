@@ -1,3 +1,11 @@
+## Actual build-command correction and first compiled failure
+
+Root froze/called `pnpm --filter @barocss/cad build` and `pnpm --filter @barocss/cad-interop build`, but both actual manifests name the script **build:library**. Those first commands exited0 and explicitly printed “None of the selected packages has a build script”; they built nothing and are **not passed affected builds**. The queued first compiled checkpoint exited1 because genuine declared dist CAD/newselected/olduniform files were absent. No actual compiled runtime, declaration or browser acceptance occurred in that first attempt. Raw commands/stdout/stderr/status and code hashes remain under cad-build-first/interop-build-first/compiled-first.
+
+Correct only the command/contract to `pnpm --filter @barocss/cad build:library`, then `pnpm --filter @barocss/cad-interop build:library`; preserve dependent ordering and use a distinct corrected compiled checkpoint. Actual first build:library outcomes are recorded separately. No product source, SDK, fixture, data, host or browser change from this correction. Both complete successful source-before-dist flows remain their genuine source scope. Exact commands are available in the previous actual1142 receipts; this is Root's workflow mistake, not a provider or target runtime defect.
+
+---
+
 ## Example inspection checkpoints after the first complete source flow
 
 First source CPU/bundle0 and first full real source WebGL2 flow passed with exact37 stable hashes:161src/0dist,13admissions/21sync+5transport/32pins/37actualrequests/14pairs/peak2/dispose1/caller0/78GL0. Whole cold readout/buffers/RGBA were actually checked twice. Its single edit-flow button finished every family too quickly to capture a separate intermediate cold UI screenshot; original/finaledited/readout/cleanup evidence is saved, but no intermediate cold UI image is claimed for that first run.
