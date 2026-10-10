@@ -1,3 +1,9 @@
+## Receipt correction: exact options and historical map guard
+
+Static exact-blob follow-up at Babylon native1836ff47 confirms its map guard is **at least30**, not fixed30. The previous1142 receipt overstated the Babylon compatibility issue. Only Three1089 actual verifier has exact29 assertion; additive new entries require that existing expectation reconciled against current maps. Babylon already accepts additive count growth. No product runtime failure or extra native gate was executed. Current Pixi options exactly `{sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129}}`; direct count/sceneUnitsPerMM is not the public API. NativeSDK and all1142executed gates/17commit remain unchanged.
+
+---
+
 ## Native completion — #1142 Pixi3D uniform Curve with complete original section context
 
 **Native complete; local adoption and required integration validation pending; Issue remains open.** Immutable actual merged parent `783f14493b9b42c042a9e807bac6adf7299e0bf2` → clean native child **d505a134370769d03f98eba0a657d871fc83173e**, one local commit/17 owned paths/903 insertions. Managed `/Users/user/.codex/worktrees/section-uniform-pixi3d-1142/barocss`, branch `codex/issue-1142-section-uniform-pixi3d`, actual author/committer easylogic <cyberuls@gmail.com>. Final corrected-source-before-dist17 hashes equal after compiled browser and committed17; all other tracked original files/root/lock/workspace/policy unchanged and all five genuine original byte/SHA pins intact. Before-code Issue6093339072/Wiki15b8a09 plus observer/lighting amendments preceded first gates.

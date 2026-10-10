@@ -10,7 +10,7 @@ Final corrected source-before-dist gate0:157ownCPUsource/159browser source/0dist
 
 Firstsourcebrowser ResourceTiming count race failed before cold/cleanup; disabledclicktimeout and unsupportedCLIcommand remain recorded. Threeexamplepaths corrected toactualHTTPledger/asyncobserver; firstcorrectedbundle syntaxfailed await-in-nonasync callback, corrected2passed. NativeSDK/data/maps unchanged; allfinal17hashes stable from corrected2 through commit. No hidingfirstresults.
 
-Current additive-map compatibility: historicalThree1089 verifierfixed29/Babylon1138nativefixed30 need currentaggregate expectations reconciled during serialadoption. Pixi dynamicallycompares actualkeysets/files. Do not overwrite nativecounts or conflate anoldfixed-cardinality check withruntimefailure. Existing packagingreadiness#1017 is a separatecurrentfollow-up, not801activation or registryacceptance.
+Current additive-map compatibility: historicalThree1089 verifier has exact29 and needs its currentaggregate expectation reconciled during serialadoption; Babylon1138 already guards at least30 and accepts additive growth. Pixi dynamicallycompares actualkeysets/files. Do not overwrite nativecounts or conflate anoldfixed-cardinality check withruntimefailure. Existing packagingreadiness#1017 is a separatecurrentfollow-up, not801activation or registryacceptance.
 
 ## Next planned #1151: complete Source0 selected degree1..5 Curve and actual source edits
 
