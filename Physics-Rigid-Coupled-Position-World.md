@@ -104,3 +104,7 @@ No retry/tuning, refinement, cost, Chrome or Viewer campaign was run. The privat
 ### Immutable native delivery and handoff
 
 Measuredsourceecc4dccc → native **d2e6f59aaa30164db4eb8ae971c1d03b5c2c86be**,2commits/86onlynewownedpaths/clean. Native63artifact hashes plus decodedgzip hashes and all356sourcepins independently verified. Manifest327ab9e319b9d7e2e3d63309fef682216751fe8d88cc7208bb730e25606d473f. [Native receipt](https://github.com/barocss/barocss/issues/1264#issuecomment-6097532444); [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6097533169). IssueOPENuntilactualadoption. Candidate final accepted geometric NO-GO remains after any merge. Scopeddelivery and fullenginequality are separate.
+
+## Next tracked question
+
+[CONTACT-13 #1308](https://github.com/barocss/barocss/issues/1308) freezes nine archivedframes/324allpairs pergraph, exactpre/finaltranslation and rowcoverage diagnosis. [Fullcontract](Physics-Rigid-Coupled-Position-Diagnostic). Plannedstart requires exactparentadoption/fullfreeze; no newworldcampaign or solverchange follows automatically.

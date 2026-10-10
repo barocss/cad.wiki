@@ -1,0 +1,59 @@
+# PHYS-ENGINE-CONTACT-13: Diagnose new overlaps after coupled position correction
+
+Status: PLANNED. Measured1264nativeNO-GO supplies archive inputs. Exact1264adoption and full diagnostic source/input/error freeze are start conditions. No new solver law or world trial is authorized.
+
+## Measured gap
+
+#1264 native d2e6f59aaa30164db4eb8ae971c1d03b5c2c86be, measured source ecc4dccc7a50a5753c236647be3b491a4fafd3fa, base201681689d398f8b2a9e3472579076c8f4fa43af. Manifest327ab9e319b9d7e2e3d63309fef682216751fe8d88cc7208bb730e25606d473f. Original CAD/Physics build, strict types and one consumer exited0; all graphs/raw/counters/controls/references agree. Real physical2mmNO-GO: ALIGNED5/.0034315556403973985m, OFFSET3/.0021964824677117244m, YAW4/.0021317300099907652m. No refinement/cost/Chrome/tuning followed.
+
+All12reached coupled solves pergraph agree with the independent Fraction certificates. The coupled phase preserved orientation, linear/angular velocity, original mass/material and static floor. Thus a passing frozen linear row certificate did not establish accepted-world pair quality.
+
+Read-only existing archive observations at the first failure:
+- ALIGNED5: all36pairs tested,6rows (activeMask63). b4/b5 and b6/b7 were present in the previous8-row phase but absent from this phase problem. Recorded Y translations: b4 +.0034431533800781938m; b5 -.000019967280445796445m. The relative Y closing caused by these recorded translations is 0.00346312066052399m.
+- OFFSET3: all36pairs tested,6rows (activeMask63). b1/b2 and b6/b7 were present in the previous8-row phase but absent from this phase problem. Recorded Y translations: b1 +.001191774997754245m; b2 -.0010057491562320505m. Relative Y closing is 0.0021975241539862952m.
+- YAW4: all36pairs tested,7rows (activeMask127). b1/b2 was present in the previous8-row phase but absent here. Recorded Y translations: b1 +.000738932956072499m; b2 -.0014091792808358448m. Relative Y closing is 0.002148112236908344m.
+
+These are archive fields and arithmetic, not newly executed SAT measurements. The recorded independent observer reports aggregate maximum penetration and overlapWithoutContactCount2/2/1, but does not identify the maximum pair. Hypothesis: a simultaneous correction of present contact rows consumes the separation of absent rows and creates new overlap. Exact failing pair, signed gap and selected axis still need independent archived-pose diagnosis. Do not label an absent row a bug: the frozen1264profile deliberately included only non-null detects.
+
+## Smallest next question
+
+On the three first failed archived states, which of the36pairs changed from non-contact before the coupled phase to post-phase overlap? Does each failed post-pair already belong to the solved rows or was it absent? Can the exact recorded translations and fixed orientations explain its signed SAT gap change without any hidden velocity/cache/world replay?
+
+This is a diagnostic first. Do not increase the8-row cap, add a position sweep, retain stale contacts, inflate geometry or clamp motion before the archived relationship is measured.
+
+## Existing cards and ownership
+
+Duplicate search coupled+diagnostic and position+coverage found no separate current row-coverage diagnosis. CLOSED1252 diagnoses the old1234accepted-state failure archive, not this1264pre-phase/problem/final-state archive. CLOSED1263 qualifies detached linear solves; current1264is world qualification. Reuse their original helpers and proof within scope, do not repeat their campaigns. Root should repeat the duplicate check when adopting this draft.
+
+Proposed ONLY NEW `examples/physics-rigid-coupled-position-diagnostic/**`, in a fresh isolated Physics checkout after exact1264native adoption/blobs are verified. Keep original1264/source/archive, parent packages/examples/root/lock and Integration untouched. Root owns Issue/Wiki/serial handoff. Source-only contract preparation may start from immutable native interfaces after root adopts the draft; numerical archived-pose comparison requires full source/input/error/import freeze. Deferred current674/UI acceptance is not an extra code wait.
+
+## Inputs, units and archive contract
+
+Read only committed1264manifest/provenance, threegraphs/three scene reports and accepted/working13Float64LE archives. Verify every compressed and decompressed hash, exact file set, measured source/base/graph/scene IDs/layout and lengths before restoring bodies. Preserve signed zeros. Validate stable IDs and all original shape/mass/material/static-floor fields against frozen fixtures; do not infer inverse mass or poses from rounded prose.
+
+For eachscene restore exactly three frames around first failure: previous accepted state at step4/2/3, pre-coupled working state of attempted5/3/4 and final accepted first-failed state5/3/4. Three scenes×3frames=9frames,36pairs perframe=324observations pergraph. Compare all three original graphs; no new world/step, no replay of hidden cache/velocity phases or contact-force calibration. Retain copied original row problem, translations/multipliers/certificates and cursor. Orientation/velocity/material/static data must match across the pre/final coupled boundary exactly.
+
+Use SI metres/kg/s, original Y-up scene, original finitefloor/cubes. Pair order follows stable original IDs. Position multipliers kg*m, not N or Ns.
+
+## Independent and original read-only observations
+
+Reuse actual original collision.detect on detached restored original bodies as a named source/compiled helper control. Independently decode raw binary64 inputs with Decimal80/120 and compute all OBB SAT axes (six face axes and every nonzero edge cross-axis) with containment/escape depth, finitefloor geometry and fixed actual quaternions. No radius inflation, infinite-floor plane, unique-axis assumption or almost-parallel axis deletion. Record tied minimum axes explicitly. Do not use original detector depth as the independent answer.
+
+For eachpair/frame record independent signed SAT margin and nonnegative depth, original detect presence/normal/depth and tolerance comparison. For eachsolved row record its copied normal/depth, n·(u_b-u_a)-d, multipliers and original Fraction certificate. For every omitted pair record pre/final sign and signed-gap/depth change. A post-overlap candidate must be independently attributed by pair, not guessed from aggregate maxima.
+
+Where the same fixed axis is admissible, compare directional gap change with n·(u_b-u_a); record any minimizing-axis change and witness/tie ambiguity separately. No active-set reconstruction, alternate solve or hypothetical changed row set is needed in this diagnostic.
+
+## Gates and receipts to freeze
+
+Preserve original parent archive/hash/body/copy/error checks. Decimal80/120 gap/depth difference<=1e-25m; original detector versus independent normalized/raw comparison<=1e-12m for both conventions, following parent1252/1263policies. Expected physical postpenetration>2mm is retained as evidence, not rejected as diagnostic failure. Fraction recorded solution/certificate checks remain original1e-12 gates and exact reference certificate0. Reject corrupt/missing/extra archive files, ID/order/layout/nonfinite/raw mismatch, changed source hash, malformed copied row/certificate; preserve source and prior results. Unknown harness errors propagate separately.
+
+Diagnostic GO means the archive is authentic and per-pair/pre-post/linear relationships resolve and agree. It does not mean worldGO, a correct new solver or calibrated forces. If exact geometry/reference cannot resolve, retain INCONCLUSIVE/EXECUTION_FAILURE with the exact gap.
+
+After full freeze: original affected CAD/Physics build and strict adapter type check; one archived source/source-repeat/genuine compiled-original-helper comparison, all bytes/fields/results/error/copy receipts. Independent references remain separate. Save literal per-pair rows, extrema/ties, original/reference disagreements and exact archive provenance. No PhysicsWorld creation/step, browser, timing, coefficient/cap/tolerance tuning, new solver or public API. No product push, PR, deploy or release.
+
+## Decision rule
+
+If failures are absent-row overlaps caused by the recorded simultaneous translations, the next model contract must account for separation constraints and possible active-set/row-cap changes. The current8-rowGO does not justify quietly adding all36rows. If failures occur in solved rows despite certified residuals, diagnose normal/geometry/decode/reference correspondence first. Do not choose either repair before this archived diagnosis resolves. Keep1264physicalNO-GO,1263detachedGO and1179/660OPEN limits distinct.
+
+
+Issue [#1308](https://github.com/barocss/barocss/issues/1308). Exact parent adoption remainspending; source-only implementation split planning is allowed. No archived numeric trial hasrun for this successor.
