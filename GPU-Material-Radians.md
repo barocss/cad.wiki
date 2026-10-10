@@ -23,3 +23,18 @@ One affected GPU build and ONE new ordinary-source / explicit publishConfig emit
 ## Stages
 
 Before-code specification and source probe: complete. Native implementation/build/flow: next. Integrated code adoption, integrated validation, named consumer/editor adoption and publication: separate, not claimed.
+
+
+## Native implementation COMPLETE — #1152
+
+Clean immutable parent 774f5c18e6aae37474759f0080706a3ac4f0bdb5 -> 92c0907b729acd07201201c599929e26cdbee606. Implementation 23ad73f2abc37557d3fdc7487618b6054cd4ad41; example-only repair 92c0907b. Exactly three owned compiler/README/new material-radians-flow.mjs paths. Both actual author+committer easylogic <cyberuls@gmail.com>; gh easylogic verified. No product push, self merge or publication.
+
+FIRST Node22.22.0 affected GPU build exit0 (704.0KiB) at implementation SHA. FIRST new flow exit1: the balanced numerical node-budget fixture reached the independent parse-nesting16 limit first. This was a harness boundary error, not a compiler repair. Preserved flow.first.log. Repair replaces it with fourteen 17-node local definitions plus one bounded definition and a 9-node fragment: actual cumulative256 nodes accepted /258 refused, independent depth16 accepted /17 refused. Only example changed; compiled package remains exact same implementation, so no repeat build was needed. ONE repaired same source/emitted/cold-file flow exit0:26accepted/22refusals/getters0/54exports. Logs flow.repair-budget.log and flow.repair-budget/actual-result.json.
+
+Nine paired primary complete sources match existing explicit multiplication IR and trusted lowering exactly. Independent sin degree expectations, actual cos90 conversion, literal/signed/parenthesized/local/scalar-mix/nested input, +/-1000 bounds, bare radians identifiers, no implicit conversion, original Unicode/CRLF source, frozen IR, cold source/IR reconstruction and independent mutable saved data passed. TYPE/RANGE/BUDGET/forgedIR/accessor refusals preserve accepted IR and file bytes. Runtime calls remain sin/cos/mix/clamp; radians becomes existing float/multiply only, two generated nodes, no duplicate input. IR0/profile/exports/declarations unchanged. Source SHA256 ad26adbb8529ae7221def874e86bbcef0368958d062ed3e82a83bb36e308fd71; declarations 1a053e26308500aada122107823add113842a9ab0e4ba28ada51c65bf1012944 (matches1146). Ordinary-source SHA256 5d41deaa9b82580b9fda90bc92fe3ded486f7bd02cd8963e46ea0bc1af51e756; explicit emitted-public SHA256 652d3fc23e6e14316cac57fca44013655e103805d6c8d29947f912974c3f853a.
+
+CPU source/compiler/lowering/file evidence only. actualGL:false. No browser/pixels, integrated validation, editor/material-consumer adoption, implicit unit conversion, native geometry change, floating-point accuracy certificate or publication. This grammar accepts an explicit degree scalar in [-1000,1000]; it does not add dynamic division or new angle types.
+
+Next owned #1149 remains PLANNED. CAD #1147 now has a before-code frozen claim6093519732, but no native build/flow or shared adoption receipt yet. Reconcile its exact request/report/copy/limits in prepared1149; do not use the frozen claim as producer availability. Native1152 handoff goes directly to sole Integration once, with required native1146 parent included.
+
+Native receipt: https://github.com/barocss/barocss/issues/1152#issuecomment-6093542448 . Sole Integration delivery tool accepted the one immutable handoff; recipient read/adoption is not inferred.

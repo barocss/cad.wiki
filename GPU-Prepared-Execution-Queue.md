@@ -147,3 +147,8 @@ After native1144 Curveconsumer and1146smoothstep grammar, [1149](https://github.
 ## Independent ready material angle authoring
 
 [Bounded radians authoring](GPU-Material-Radians) freezes a real source refusal and working existing multiplication control at native774f5c18. GPU will implement only radians(x) into unchanged float/multiply IR, with explicit degree input, two generated nodes and existing conservative budgets. CAD1147 remains unavailable for prepared1149; it does not block this independent source task. Native, integrated, consumer and publication stages remain separate.
+
+
+## Native1152 completed; next1149 contract advanced
+
+[1152 radians authoring](GPU-Material-Radians) is native-complete at92c0907b from774f5c18: first build0, preserved first harness nesting failure, example-only repair and ONE CPU flow26accepted22refusals/getters0/54exports. Receipt6093542448 records exact hashes and unchanged declarations/IR. Sole Integration received immutable delta once; adoption/UI/publication remain separate. Next [1149 Surface composition](GPU-Native-Surface-Edit-Mesh) now incorporates actualCAD1147 frozen names/DTO/copy/work/quality limits from6093519732. It remains PLANNED until actual native1147 delivery, shared exports and genuine packet fixtures exist. No unavailable producer or whole-source edit recipe certificate is inferred.
