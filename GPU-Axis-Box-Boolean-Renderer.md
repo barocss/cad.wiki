@@ -37,3 +37,44 @@ GPU1095 first actual same-target Cua attempt was denied because admin-enforced p
 Before code finalize actual adopted1117baseline, resourcewitness/flowfixture/camera pixeloracles and current authorizedaccess. Further usefulownedcontract preparation is permitted while the gate remains; do not repeatunchangededits orcreate speculativebacklog. A genuinelyready independentGPU source/compiler need can be selected without Planner approval. Existing1018 caller/public999/dynamic1003 gates remain distinct, not blanketidle. No model/cadence/schedule/release/productpush authority changes.
 
 [CPU buffers1111](GPU-Axis-Box-Boolean-Buffers) · [contact domain1117](GPU-Axis-Box-Contact-Buffers) · [current denied flow1095](GPU-Rendered-Source-Object-Picking) · [GPU roadmap](GPU-Product-Roadmap).
+
+
+## Provider and acceptance preparation — 2026-10-10
+
+The CPU dependency is now available in Integration at `27288bad979d1d11b408a47e06f1fddc2972c0c5`, [receipt](https://github.com/barocss/barocss/issues/1117#issuecomment-6091998317). All three adopted GPU path contents match the native1117 child. Required integrated UI checks are pending, but do not block code availability. No renderer branch is claimed yet. Browser access still has no restoration receipt after1095's denial; no retry or alternate route was used.
+
+### Fixed fixture selection and future pixel oracles
+
+Use existing recorded whole native files, not newly reconstructed boxes or partial Faces. Four files come from `evidence-axis-box-boolean-cad/demo-output`: `union`, `cavity`, `sever`, `empty`. Two come from `evidence-axis-box-contacts-cad/demo-output`: `disjoint_union`, `full_face_union`. Each filename ends in `.owned-boolean.json`. These are read-only provider evidence. Copy them into the new owned proof output and record their input hashes when the actual flow starts.
+
+The following is a proposed test design, **not an executed rendering result**. Use a512x512 backing buffer. Explicit basis is `authored-xyz-matches-rhyup`, scale is0.25 scene units/mm, and translation is[0,0,0]. Camera triples below are authored millimeters for readability; multiply all eye/target components by0.25 before passing MeshCamera. Use up[0,1,0], FOV45degrees, near0.01 and far100 in scene units. Background is[0.02,0.04,0.06], global color[1,1,1].
+
+| Whole fixture | Actual native count | Proposed camera and observation | Evidence boundary |
+| --- | --- | --- | --- |
+| union |42panels,1Body,1Shell | Eye[3,3,12], target[3,3,3]. Interior pixel window about the projected[3,3,6] must show the exterior+Z panel. | Original and generated source bindings remain CPU/file assertions. RGB does not identify a source. |
+| cavity, exterior |60panels,1Body,2Shells | Eye[12,3,3], target[3,3,3]. Center ray meets outerX6 before cavityX4. Lighting below makes their opposite normals distinguishable. | This is a depth/normal witness in the complete result, not an exact native material query. |
+| cavity, interior |Same whole file | Eye[3,3,3], target[4,3,3]. Center ray meets innerX4. Both views use the same copied geometry and declared lighting. | Culling must be off; no camera-specific replacement mesh. |
+| sever |12panels,2Bodies,2Shells | Eye[3,2,12], target[3,2,2]. Project interior points[1,2,4] and[5,2,4] for two visible components, and[3,2,4] for the open gap. | Presence of two silhouettes does not alone prove mutual depth ordering. Verify the shared FBO/depth attachment and single complete indexed draw separately. |
+| disjoint_union |12panels,2Bodies,2Shells | Eye[5,5,24], target[5,5,5]. Project[2,2,4] and[9,9,10] to locate the two visible components. | This is the actual separated provider file, not overlapping display instances. |
+| full_face_union |10panels,1Body,1Shell | Eye[4,2,14], target[4,2,2]. Continuous front surface crossesX4. | Absence of the internalX4 plane is checked in the actual prepared panel list and draw buffers. Same-color exterior pixels cannot prove that an invisible plane is absent. |
+| empty |0panels,0Bodies,0Shells | Use the union camera. Every returned pixel must be background with alpha255. | No drawElements call and no dummy geometry; retain the actual empty native/source context. |
+
+For both cavity views, set lighting to ambient0.25, directional0.75, direction[-1,0,0]. The existing trusted shader maps white with normal+X to `255 * pow(0.25,1/2.2)` (about136 per RGB channel); normal-X maps to255. Require each component of a3x3 interior sample window to be within2 UNORM8 values of its declared prediction, alpha255, and far from the other prediction. Record actual measured values. This discriminates the outer wall from the brighter cavity wall behind it. It is not a global color-accuracy certificate. For silhouette/empty cases, use ambient1, directional0 and a nonzero direction[0,0,1].
+
+Use actual accepted camera matrices to project the listed point for window selection. Record projection and window coordinates before reading pixels. A window must be within the raster interior, away from clipping, silhouettes and projected tile boundaries. If this cannot be established on the actual accepted frame, retain the first harness failure and revise the witness explicitly; never choose a window only because it already has the expected color. readPixels uses bottom-left row order: byte offset is4*(y*width+x). No CSS or DPR coordinates enter these checks.
+
+### Resource and rollback witness
+
+Capture calls through a scoped wrapper that forwards to the actual WebGL2 context. Count unique owned handle creation and deletion, shader attach/detach, buffer bytes, target sizes, framebuffer attachment types, drawElements count/index count and depth state. Record live and peak handles at mount, accepted update, refused candidate, resize, empty transition and dispose. GL call capture is instrumentation; it does not replace actual compile/link/framebuffer/draw/readback evidence. Do not modify global browser prototypes or another lane's context.
+
+One late refusal is a **declared injected null return** for the candidate depth renderbuffer allocation, after candidate program/VAO/buffers/color target have been allocated through the real context. The wrapper injects once and then resumes forwarding, so rollback can present the accepted frame. Record this as injected fault-path evidence, not a physical driver allocation failure or device-capacity test. Successful allocations, framebuffer completeness, draws and before/after RGBA are actual GL calls. No forced OOM or alternate mock context is required.
+
+For live-context refusals, compare complete before/after default RGBA, accepted native/options/bounds, backing dimensions and live-handle sets. Test invalid source, invalid basis, singular camera and the injected late allocation in the same flow. A failed candidate must release its handles and retain the accepted frame. A failed rollback makes rendering unavailable and retains both the original and rollback error evidence; it must not claim prior pixels survived.
+
+External backing-size changes refuse render/read/update until explicit resize adopts a bounded requested size. They have already invalidated default pixels; no prior-default-pixel promise applies to this external mutation. Context loss is terminal for rendering: native/options/bounds getters remain copied CPU data until dispose, while render/update/read/resize refuse. Test loss through the actual context extension if available, record extension availability separately, and do not claim automatic restoration. After dispose, all getters and operational methods refuse; repeated dispose is harmless.
+
+The intended flow remains one new source/API/browser/cold-file acceptance run after current access restoration. The renderer/build/run/actual pixels/resource observations remain UNRUN. This preparation changes no public provider, product file, first receipt or native completion claim.
+
+### New native properties are an independent capability
+
+CAD1112 exact occupied-cell mass/centroid/inertia is native complete and locally merged at `3cf860756a1ef4a26fdf3d2f904e4deee2a43336`, [native receipt](https://github.com/barocss/barocss/issues/1112#issuecomment-6091937301). Caller-declared uniform density and stored/exact tensor witnesses belong to that provider.1119 requires geometry, not mass, and does not read, display or convert that DTO.1118 principal analysis is separately selected. Their availability does not establish a new GPU consumer requirement, physical material certification or readiness for an unrelated simulation. No speculative mass-render Issue is created.

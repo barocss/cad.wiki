@@ -443,3 +443,12 @@ After1103nativeproof/handoff, GPU actuallyreproduced originalcoordinate5e-324 mu
 ## Next owned rendered deliverable — prepared #1119
 
 [New1119](https://github.com/barocss/barocss/issues/1119) prepares complete native integer-box Boolean filled rendering after1117 native CPU completion. [Detailed spec](GPU-Axis-Box-Boolean-Renderer) names exact proposedpublicmethods/wholeframe/copy/frame/units/error rules, existingmeshshader/camera reuse, one combineddraw, genuineemptytargets, maximumsteady/peakhandles/bytes, latefailure retention/loss/disposal and ONEfutureactualsource/API/browser/file flow. No old4/6-entry profile is widened and no syntheticSurface/geometrykernel replacesnative authority. Current1095same-target administrator-policy denial remains a genuineGLaccess gate with no restoration evidence;1119 has not invented a new attempt/failure or declared renderedREADY. Beforecode choose the actual compatibleadoptedCPUbase and currentauthorizedaccess. Existingpendingproviders do not turn CPUcodeavailability into a screen/pixel/consumer/publication receipt.
+
+
+## Current whole-result delivery and next acceptance design — 2026-10-10
+
+GPU1117 is now **merged; integration validation pending** at `27288bad979d1d11b408a47e06f1fddc2972c0c5`, [receipt](https://github.com/barocss/barocss/issues/1117#issuecomment-6091998317). The exact adopted three-path contents match native716bbf08. No old CPU flow was rerun and no renderer/consumer/publication result is inferred.
+
+[Prepared renderer1119](GPU-Axis-Box-Boolean-Renderer#provider-and-acceptance-preparation--2026-10-10) now selects six existing whole native files, explicit camera/unit/lighting cases, opposite-normal cavity depth pixels, honest silhouette/contact evidence limits, one actual GL handle witness, injected late-allocation refusal labelling, external-size/loss semantics and cold-file acceptance. This is useful specification preparation; all new GL observations remain UNRUN behind the preserved1095 policy gate. No new browser attempt or renderer branch claim was made.
+
+CAD1112 mass properties are available as a separate native provider. The renderer does not require mass or principal axes, and no actual GPU mass consumer was selected. Existing Shell1018 caller, public999 grain and dynamic1003/826 numerical gates remain separate. No new ready owned implementation or additional concrete backlog need was found in this bounded receipt/capability audit. Continue1119 or1095 when actual access restoration arrives; deepen other prepared cards only when their requirements change.
