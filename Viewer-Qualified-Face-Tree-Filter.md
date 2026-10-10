@@ -1,3 +1,40 @@
+## CURRENT #1257 native complete
+
+Native https://github.com/barocss/barocss/issues/1257#issuecomment-6096895919 . Native cde5f9e341736f8adb7f2e0befca97d7d1bba13d; parent358e75b5. FOURexamplepaths121/4. Own actual complete; exact serial adoption pending. Scoped closure1254/674 follows verified adoption; deferred currentRoot acceptance notwaitgate/notrelease. NEXT existing-new1268 [[Viewer-Qualified-Face-Tree-Length]] PLANNED/preparation/no finalfreeze-code-proof. Plannercreationnotice only sent.
+
+# #1257 native completion — qualified immutable handoff
+
+NATIVE COMPLETE / own bounded actual passed / exact serial adoption pending. Clean branch codex/issue-1257-qualified-face-tree-filter, native cde5f9e341736f8adb7f2e0befca97d7d1bba13d directly from immutable1244 358e75b5a82ca92010e160399bf6bf8fd8d89f62. Exactly FOUR example paths121insertions/4deletions: new qualified-face-tree-filter.js49lines plus additive app/indexHTML/README. No SDK/provider/root/config/manifest/fixture edits, product push/PR/package publication. Git author/committer/GH easylogic/cyberuls@gmail.com verified. BEFORECODE6096838727/Wikiacd6ba55 preceded all code.
+
+## Delivered
+
+filterQualifiedFaceTree(viewer,input) exact plain own enumerable3datafields query/sourceId/kind, query≤256UTF16units AND256UTF8bytes, null or uppercase A..F, all/surface/curve. Getter0/Proxy/nonplain/missing-extra-symbol-null refusals. Original whole current Source0/full5Model/Face validation via unchanged1244builder BEFORE copied filtered output. ASCII casefold/edge ASCII trim/ONE literal displayed Source-Face-Model-kind-ID substring/source-kind intersections/no regex-wildcards-Unicode normalization or Source program search. Raw validated filter retained. Absent current source yields empty; absent Scene null. Copied remaining fullrefs/completeFace/geometry/properties/nativeIDs/sourcebytes; omit empty displaygroups; total/visible source-geometry counts. Output never a native Scene/Model. No Viewer/GPU/cache/request/selection/nativepoint writes from filtering.
+
+Caller text/source/kind controls/Clear/live counts/empty-result and hidden-selection disclosure. Current hidden node/properties/drafts/native report retain; tree point label hides; explicit CPU point inspection remains available. Clear filters restores row; ready-only Frame still WHOLEparentFace evenCurve. Full cached base authority separate from filtered DOM. Current Source/completeFace cache preserves connectedDOM/focus on view-CSS/grid/order/color/translate; affected content invalidates, unrelated retains. Generation/isConnected/current visibility/freshfullref guards on row callbacks. Screen Face sync selects ONLY original Surface, may disclose hidden node, preserves filters/defaultnativeparameters; no Curve-clickUV inference. Clear/mode/Dispose reset filters/authority. RetainedCPUfilter-properties-query afterloss/unavailable; Frame/projection block. Eightmanual/fourpicked reports independent. No GPU highlight/hide/delete/min2bypass/globalalias/history certificate.
+
+## Own FIRST actual and chronology
+
+Node22 helper/appsyntax and scoped diff0; initial/final source and ALL actual transitive publishConfig compiled client bundles0/originalconfigs/publicnames. Actual source216ownsrc/0owndist; compiled0ownsrc/177owndist. INITIAL client/audit/fixturebytes captured before flows; final clients also captured before final physical/authority flows. Already built emitted publicentries/types unchanged; NO new package build claim. Original nine fixtures unchanged. Retained fc0/249+CAD984 baseline, NOT RootCAD1217/laterGPUguards/currentRoot consumer acceptance.
+
+FIRST source main18 matching captures/15refusals all passed, no test repair. Six30geometry/Curve24/Surface6/sourceF5/Fcurve4/Fsurface1/case-trim/Face-Model-Source-kind-labels/repeatedc0six/literalstar-bracket-dot-empty/sourceprogramexcluded/nonUnicode/budgetboundary. All returned fullproperties/refFace Object.is copies vs fullbase/readonlyViewerstate-camera-pixels-draw-upload-resources. Malformed13filtercases/getter0/Proxy/UTF8+codeunit; stale Source and forgedcompleteFace refusal. HiddenF/c2t.25 pointMM[7.5,10,12.25] retained/no label/CPUaction; clear restores; viewCSS/order-grid-translate same original MM; realFedit invalidatesF, unrelatedFedit retains hiddenA. Two-assets10objects/absentAempty. SAMEcanvasafterfirstDispose .03ScaleTranslate FIXEDnativeT MMbits same/filterFcurve4; Clear/Dispose null; normalGL0/seven0.
+
+After INITIAL client capture and firstsource main, host review finalized accepted-filter adoption BEFORErefresh, preventing transient oldquery restoration while typing; helper unchanged. Timestamp11:09:08.627804Z, explicit host-finalization-after-initial-clients.json. No browser failure triggered this adjustment. Initial clients/firstmain kept. Both final servers rebuilt; final physical and source+compiled authority flows use final clients. No oldmain campaign replay and no test repair. Do not present initialmain as finalhost-client byte identity.
+
+FIRST finalcompiled physical passed: kind24/sourceFcurve4/nativekeyboardEnter/Fc2t.25actualMM12.25z/hiddenreport-disclosure-labelhide/clearrestore/literalempty/queryfocus/readonlyViewerstate-pixels-draw-upload-resources; detached filtered callback stale refusal retains all separately. Orbit SAMEconnectedfocusedbutton/CSS320x240observerdrawunchanged/FrameWHOLEparentkeepspoint/failedPREadmissionloadretainsfilter-report/manual8+picked4JSONsame. Real FaceInspect Acanvasclick withCurvefilter selects ONLY hiddenASurface/defaultparams/filtersstayCurve. Help/screenshot visually checked. Fedit invalidates selection butkeepsfilter; Clear resets/Dispose0.
+
+FIRST finalsource AND finalcompiled actual WEBGLloss→callerRestore fullCPUScene-camera-currenttree-properties-query retained, hiddenreport/Frameblocked/labels hide. CPUfilter change and freshcurrentCurvepoint query still available. Dispose clears. Lost explicitdelete0 NOTclaimed.
+
+Separate TWO actualviewblit faults: structuredCONTEXT/Aggregate originalGPUfault1 + recoveryfault2; unavailable with actualContextLostfalse. RetainedCPUfilter/properties/native query; Frameblocked; unavailableDispose7zero/GL0. No pixelrollback claim. NormalONEcontext GL0/sevenresources0; TWO actual CLI consoles messages/errors/warnings0. ALL2 own browser sessions and FOUR server executions closed (two initial +two final). No firstfailedflows/testrepair/FPS-GPUtime/globalaccuracy/editorSaveOpen/history/release. Prior1080 Mixed→Face Buffer3 anomaly remains independent/unconfirmed.
+
+Evidence: /Users/user/.barocss-ai/v3/evidence-1257-viewer/native/ helper-hostfirstsyntax/main-first-passed/physical-first-passed/source-loss-passed/compiled-loss-passed/unavailable-passed/drivers-cli-logs/initial-and-final-clients-audits-fixtures/unchangedproviderfingerprints/host-finalization-chronology/actualconsoles/screenshot/finalaudit/cli-artifacts.
+
+## Serial adoption and lifecycle
+
+Reconcile ONLY immutable358e75b5→cde5f9e3 FOURpathdelta once, preserving all parent/provider changes and shared WIP. One qualified handoff here; no Root assignment/task reply/approval wait. Exact serial adoption not yet verified, so implementation leaf stays OPEN. After independently verified exact adoption, close scoped leaf under1254/674; current integrated-head provider/numeric/UI/file/recovery acceptance remains deferred1254/674. Native own actual, adoption, deferred validation and release distinct. #1244 exact adoption also unverified at last compact check; retained author downstream allowed, not external publication.
+
+
+HISTORICAL BEFORE-CODE PLAN AND FREEZE:
+
 # [#1257](https://github.com/barocss/barocss/issues/1257)
 
 # Viewer roadmap — filter the original source-qualified Face geometry tree
