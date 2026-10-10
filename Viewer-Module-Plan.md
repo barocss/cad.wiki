@@ -332,3 +332,8 @@ Exact query-only qualified native point/chord contract frozen before code in Vie
 Next real CAD540 ENG-01/08 display gap is [1123](https://github.com/barocss/barocss/issues/1123), [qualified Face point label plan](Viewer-Qualified-Face-Point-Labels). Existing807 primitive projection refuses Face mode and1120 exposes original points but no checked qualified CSS projection. Reuse source-pinned validation/current public camera and original CAD math, no new provider API. Detailed plan specifies current-source identity, camera/CSS/clip/copied query, caller-owned labels and explicit no-occlusion certainty. PLANNED/CONTRACT PREPARATION: exact API/precision/CSS/lifecycle must freeze before code. Preserve1120native. Required externalGPU1072 alreadymerged; own author child chain differs from external SDK adoption. Planner received only1123creation title/number/link.
 
 Latest readonly shareddevelop1713840d retains other-owner render manifest and kiosk recordings. Viewer998/1090/1075/1080 are not ancestors; no new exact Viewer merge receipt. Sole Integration writer preserved. Existing1063 waits actual998code,1001/1005/1041 real provider/dynamicGO gates unchanged.
+
+
+### #1123 execution entry
+
+Exact source-pinned projection DTO0, CSS bounding-box logical coordinates/backing aspect, analytic binary64 approximation, inclusive clip/view bounds and not-tested occlusion froze in6092290073 before code. Missing/zeroCSS rejects; behind/outside returnsnull after source validation. Projection refuses unavailable/loss while1120CPU measurement survives. Caller-owned borderless axis-aligned overlay and concise labels/contextualHelp follow Viewer-Qualified-Face-Point-Labels. Immutable1120parent44f48ff5 preserved; no provider change.
