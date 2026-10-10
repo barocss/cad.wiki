@@ -1,3 +1,17 @@
+## Next prepared Loader card — #1160 Babylon selected full-file uniform Curve/edit
+
+Created [#1160](https://github.com/barocss/barocss/issues/1160) after bounded all-state duplicate/code audit. [Detailed realinput/36paths/24byteSHA pins/API/lifetime/Scene/camera proposal/start/completion](Loader-Source-Curve-Control-Polygon-Babylon). Existing Babylon adaptive/document routes inherit degree1..3; uniform1138 is oneCurve. They do not admit actual mixed Model3degree4/5 original scalar-source edits. New optional Babylon selected wrapper will reuse the actualmerged1151neutral selector, preserve fullsource/Model3/unrendered siblings/originalindex1 and whole sourceedit authority. No extractedoneCurve cast/oldUV proof.
+
+Current inspected shareddevelopf9556238a0a6a40c0fa78edf33ca7d5a03a9aaf7 lacks the selectedCPUentry. **Planned; waits actual1151code adoption**, not Planner approval. Native1151f988544f completion and source/compiledWebGL2 evidence are complete; native1138/1142remain separatependingadoptions. Onceactual1151mergeexists, fixcleanexactconsumerparent and finalnewAPI/RHScene/error/copy/index/lifetime/camera/firstscopecontract beforecode. Pendingintegratedchecks remainseparatefromcodeavailability.
+
+Exact24originals116,232bytes/6families:quartic/quintic/noop/signedzero/savedcoldreedit/max64all256fields.36interoppaths only:README/package/newBabylonmodule/runtime+typeconsumer/sevennewexamplemodules/24unchangeddata. Planned13admissions+onecontrolled14mesh/geometry/materialtriples/peak2/callback14; requireactualtargetdata andbothcoldUIcheckpoints/fullRGBA/context/lifetime/realHTTPpins/newsourceandcompiledgraphs/types/GLconsole. ExtraLHSceneguardcount/errorrecipes andactualBabyloncamera mustbevalidated/frozen, notborrowThreepixel/quaternion outcomes. Actualbuildscriptsbuild:library checked, not no-op aliases.
+
+Future product dependencies (separate, not1160requirements): CAD1139 independentweighted piecewise loft/source grid; CAD1147degree1..5wideSurface source edit/256poles/1024patches beyondlegacy1071; CAD1148properworkplane/localintent→explicitworldCurveIDs/bitcodec. Currentreceivednative-onlynotices/providerproofs do not certify Loaderdisplay, smoothnormals, recipeupdates or targetframes. Keep actualcodeadoption/input/capacity/D1/F32andconsumercontracts distinct before creating a laterboundedcard. This turn adds one preparedcard, not three provider campaigns.
+
+Loader directly owns Issue/Wiki/spec/order. Planner gets newlycreatednumber/title andmajorresult only. Integration sole shareddevelop/root/lock/policywriter; #801held; no productpush/PR/npm/deploy/release.
+
+---
+
 # Current Loader result — #1151 native complete (2026-10-10)
 
 **Native complete; exact local adoption and required integrated validation pending; Issue1151 stays open.** Actual parent6cb37048c08ee5c99266111d4fd710636b38e25f → clean native **f988544f80a4391b6346f868ee711db1711937e9**. One easylogic commit/37ownedinterop paths/1159insertions+5deletions. [Native receipt6093854071](https://github.com/barocss/barocss/issues/1151#issuecomment-6093854071), [sole674handoff6093854220](https://github.com/barocss/barocss/issues/674#issuecomment-6093854220), [complete contract/first failures/actual scope](Loader-Source-Curve-Control-Polygon-Three).

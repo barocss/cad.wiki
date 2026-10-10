@@ -1,3 +1,9 @@
+## Next planned consumer
+
+[#1160 Babylon selected complete Source0/edit](https://github.com/barocss/barocss/issues/1160), [detailed contract](Loader-Source-Curve-Control-Polygon-Babylon). Implementation waits actual merged1151selectedCPUentry; no native-only composition or Planner gate.
+
+---
+
 ## Native completion — complete Source0 selected uniform Curve and source editing in Three
 
 **Native complete; local adoption and required integration validation pending; Issue stays open.** Actual clean merged parent `6cb37048c08ee5c99266111d4fd710636b38e25f` → clean immutable child **f988544f80a4391b6346f868ee711db1711937e9**, one local commit/37 owned interop paths/1159 insertions and5 deletions. Managed `/Users/user/.codex/worktrees/source-curve-selected-three-1151/barocss`, branch `codex/issue-1151-source-curve-selected-three`, all actual author/committer easylogic <cyberuls@gmail.com>. All other tracked baseline files/root/lock/policy unchanged;24 genuine source files/116,232bytes match their exact original pins. Helpers stopped writes before first source snapshot; final37hashes are equal from revised source-before-dist through actual compiled browser and commit. Before-code contract6093622248/Wikia1f7da69 and saved original reedit-input amendment6093670218/Wiki4e399114 preceded their implementation/first gates.
