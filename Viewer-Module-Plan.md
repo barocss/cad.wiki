@@ -442,3 +442,23 @@ Actual998native81a1414c merged06106f028b08fdb8141c10a96b729d58f311b3e2 (656bb587
 ## Current1063 executable freeze —2026-10-10
 
 Existing1063 Shell inspection is code-ready and frozen BEFOREcode at6094153964/Viewer-Shell-Leaf-Inspection. Base immutable1157native20b3; public buffers/camera and actual998merge06106 verified. Exact strict input, binary64 inverse and clipped two-sided F32 triangle query, global-min leaf ties, host inspection lifecycle and actual source/compiled gates are defined. Implementation not yet started. Root998 Viewer build first0/4.173s at6094069809; integrated runtime/pixels/lifecycle pending, not code gate.1166 stays planned after1063; no new Planner message.
+
+
+## Current1063 native result and next1166 —2026-10-10
+
+#1063 NATIVE COMPLETE/own bounded actual verified at483c39a6b65f7f67eb59d8c97f65e215159dc492, immutable1157parent20b3, sixpaths243/11. Beforecode6094153964/Wiki8fddafa; native6094257603/Viewer-Shell-Leaf-Inspection. First affected Node22 Viewer build0; actualsource212/0 and all-transitivecompiled0/173; qualified nearest/shared-depth/original hole/two components/trueempty-zero/two-sidedclip/global-min tie/no chaining/physical currentrow/copies-getter0-query-readonly/currentepoch/loss-unavailable/normalonecontextGL0sevenresources0actualconsole0 passed. No product repair; first physical duplicated receipt9,773,021bytes exceeded existing4MiB recording limit, compact test recording passed with originalscripts/logs/visual observation retained. Lostdelete0/pixel-nativeprecision/latency/editor/release notclaimed. Alltwoownbrowsers/twoserversclosed. Exact20b3→483 feature awaits separate serialadoption/OPEN, not shared code availability.
+
+NEXT existing1166 Surface-normal angle CONTRACT PREPARATION ACTIVE: alreadyadopted publicSurfaceD1/full original current qualified assets; CPUreadiness6094045963 retained, final names/pins/nativeU/V math/representability/nearparallel/copies/lifecycle/paths/actual acceptance must freeze BEFOREcode. Own immutable483c child can proceed; no new Issue/Planner notice. Native parameter normals are not outward Face/Solid or dihedral; midpointFedit D1 unchanged, nonmidpointFedit changes normal. No implementation/browser claim yet.
+
+Readonly shared code reconciliation also confirms following exact immutable children at their actual local commits. Incoming immediate code notices and actual merge objects are retained. Integrated runtime/pixels/context checks remain pending; under674/6085589830 this is code availability, not a new UI wait or closure.998 actual06106 has RootfirstViewerbuild0/4.173s6094069809; earlier980f97db3d8/9974fe22248 code availability stays recorded. Provider/alignment history was not replayed. Inherited render/kiosk/sharedWIP preserved. Prior1080 Mixed→Face Buffer3 anomaly remainsUNCONFIRMED and needs its exact separate integrated component/errors follow-up.
+
+
+|Issue|Actual local code merge|Exact child blobs|Later integrated checks|
+|---|---|---|---|
+|#1056|`3a8e64185f889bde3a5401064347b8de9c86f2c9`|9/9 verified|Pending; no passed/publication claim|
+|#1061|`dec6d1c241be5db4ec291b7cb0934dcf0578f096`|6/6 verified|Pending; no passed/publication claim|
+|#1090|`c40546a6d79fa3551783512fdfcdc1f3d951a99e`|9/9 verified|Pending; no passed/publication claim|
+|#1075|`5f4cf40e79c37a0fc816d251899f3457d8f34c48`|7/7 verified|Pending; no passed/publication claim|
+|#1080|`bf1f6c8e5f5c16e70ff4c3ce3bfc9576264034c5`|16/16 verified|Pending; no passed/publication claim|
+|#1120|`1488171494435061f766ec428e1c8fa02260681b`|6/6 verified|Pending; no passed/publication claim|
+|#1123|`94f8aecdfd761c4b8f6777c6748e5590a86520a9`|7/7 verified|Pending; no passed/publication claim|
