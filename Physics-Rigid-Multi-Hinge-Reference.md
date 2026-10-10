@@ -53,3 +53,18 @@ Reuse original canonical PhysicsError class and original limits/messages for exi
 One root-owned native consumer uses source, a distinct source-repeat module file and genuine compiled original helpers. Private world/group adapter and observer remain source. Record dependency graphs and hashes, original build/type proof, fixture hash, 1201 raw states per completed case, both public comparator traces, every independent metric, all refusal controls and first failure. Require exact source-repeat-compiled equality of accepted raw state, errors and per-joint outputs under the frozen comparison conventions.
 
 Stop each case on its first physical or typed-step failure; persist it as NO-GO. No tuning, new sweeps, topology expansion, cost/refinement/Chrome/Viewer or additional model campaign follows. GO is only the two-group 10-second private reference plus bounded controls. General networks, shared bodies, mixed contact/joint scenes, public API/cap expansion, release and Integration acceptance remain separate. Keep #1179/#660 OPEN. No product push, GH PR, deploy or package publication.
+
+
+## #1279 immutable native completion — physical NO-GO
+
+Base6bd3376d6943a8d84b83ca62b0031a9ec8927bea → measured82c24a21e63e7e246c91e013f5be38f763c373ee → native0de27c51574e2da6b09966c7ef0c28435d9c9592. Branchcodex/physics-multi-hinge-1279, clean managed checkout `/Users/user/.codex/worktrees/physics-multi-hinge/barocss`. Two local commits /41 ONLY NEW `examples/physics-rigid-multi-hinge-reference/**` paths. No original package/API/fixture/helper edit.
+
+Actual original CAD/Physics build0; strict adapter types0; ONE source/repeat/genuinecompiled consumer0 at Node22.22.0. All three graphs stop at accepted197 /1.6416666666666666s with198snapshots each. Both independent true angles0.8000000413549193rad versus reported0.8rad: difference4.135491926237744e-8rad exceeds original1e-9 gate. Source/repeat/compiled raw/state/reference/error equality passes. Two actual public single-pair worlds match through first failure; this is same-algorithm isolation parity, not an independent physics oracle. Physical10s qualification is NO-GO, not1200steps complete.
+
+Through measured interval maxanchor gap4.590312944188769e-17m; axis/COM/P/L/Zdrift0; driven energy max0.0003423982280356209J (no conservation claim). Everygraph13 independent oraclecontrols,7constructorrefusals,8typedsteprefusals pluscopy/query/disposal pass. Transactioncontrols use realcursor1 andcounter32. Source21src0dist;compiled0src21dist.
+
+Evidence27files/26manifesthashes; manifest45175603c18bd1417f2bcd58a6af49b201c4c2da02dc8b9cedf19e0ab9bf9e2f. All275sourcepins/26artifacthashes and private/raw/publictracecomparison independentlyverified. Privatebytes198×416=82368, SHA847ac635dbf170dc421e7acfaceb700b1df7dbc4fba67122caef003decfe6f6b; eachpublictrace198×208=41184. Freeze6097200888 preserved. No tuning/additional model/world/refinement/cost/Chrome/Viewer campaign.
+
+Native complete; exact sole Integration adoption pending. Keep #1179/#660 OPEN. After exact adoption scoped discovery may close with physicalNO-GO retained; unrun current integrated screen/file/recovery stays `merged; integration validation pending` under#674. No public cap/joint-network/full-engine/release claim.
+
+Next [#1294 archived angle/anchor residual diagnostic](Physics-Rigid-Hinge-Limit-Diagnostic).
