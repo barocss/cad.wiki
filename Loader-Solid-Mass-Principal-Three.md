@@ -12,6 +12,9 @@ Current Root has CAD/interop dist. The native source-only verifier's dist-absent
 
 #1089 remains native complete with its own adoption pending. Planned #1138 still waits the actual merged public option validator from #1089. Its input, 17-path scope and start/completion conditions remain fixed in [the Babylon contract](Loader-Section-Uniform-Curve-Babylon). #801 remains held. Loader owns its Wiki and next-card planning; Planner receives major results. No product push, PR, npm, deploy or release. Earlier status text below is preserved as history and superseded by this current #1131 adoption state.
 
+
+Integration links: [exact Root adoption receipt](https://github.com/barocss/barocss/issues/1131#issuecomment-6092853150), [current focused pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6092853182). Native source-only verifier is not executed against present Root dist; shared outputs stay preserved. Code availability and current runtime acceptance remain separate.
+
 ## Current Loader native completion — #1131 / 2026-10-10
 
 [Native receipt](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092559527), [full contract and evidence](Loader-Solid-Mass-Principal-Three). Actual merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d → clean native child667bcac1a8b01e498c239e841c925f1ca5e429af,59paths/1226insertions. **Native complete; own merge and integration validation pending; Issue open.** Supersedes preserved active/unrun1131 history below.
