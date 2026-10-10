@@ -28,3 +28,7 @@ FIRST Node22 compiled-public CPU command consumed complete original A/C/D/E/F/ed
 Genuine F middle pole+2mm edit at original(.25,.75) changes D1/normal; independently expected edited unit normal is normalize([−.225,.05,1])=[−.21925149171034317,.0487225537134096,.9744510742681918]. At literal midpoint(.5,.5), original first derivatives/normal stay unchanged despite1154 changed local curvature. Source pin still changes. Do not claim every field changes or use midpoint for a changed-normal oracle.
 
 Evidence `/Users/user/.barocss-ai/v3/evidence-1157-viewer/next-1166-readiness.mjs`/`.json`. CPU public-provider readiness ONLY, not finalhelper/API or Viewer/browser proof. Exact twoSurface pins/math/representability/native D1 gates/copies/query-only/UI/refusal/lifecycle/ownedpaths/actualcriteria still freeze BEFOREcode from immutable1157 `20b3a8dca91a672ba3240f5847319304860bd904`. PublicD1 sufficient/noD2gate, no provider/renderer API or campaign replay. Current native1157 and unresolved1080 follow-up stay independent.
+
+
+CPU preparation receipt: https://github.com/barocss/barocss/issues/1166#issuecomment-6094045963
+Queue update: actual998 merge now satisfies existing1063 entry; Viewer selects1063 next. This card remains PLANNED/CPUreadiness/noAPIcode after1063, not abandoned or duplicated.
