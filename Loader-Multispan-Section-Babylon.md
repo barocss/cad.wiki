@@ -1,3 +1,60 @@
+## #1222 native completion — original multi-span section in Babylon
+
+**Native implementation and bounded source/emitted verification are complete.** Current Integration adoption and required integrated screen/file/recovery checks are pending. This Issue stays OPEN. No npm publication, product remote push, PR, deploy or release.
+
+### Immutable range and ownership
+
+- Parent: `9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e`.
+- Child: `4a837fa48b3e74d81ec5e7a680f98935c4fbbd61`.
+- One commit, branch `codex/issue-1222-multispan-section-babylon`, clean managed `/Users/user/.codex/worktrees/multispan-section-babylon-1222/barocss`.
+- Author and committer: `easylogic <cyberuls@gmail.com>`; authenticated GitHub login `easylogic`.
+- Exactly22 interop paths,683 additions: README31-line append, seven independent modules and fourteen unchanged original files. No source/package/lock/root/policy edits. All9983 unowned baseline files and entire35 development/published maps remain unchanged.
+- Final contract6096365348 and Wiki c72cd684 were published before first product edit. Two helpers owned disjoint2/19 paths; root owned README and all actual functional gates. No prior Three/Babylon example imports or provider repair.
+
+### Whole original and actual public target
+
+All14 original files/222356bytes retain original SHA256 and raw UTF8. Both saved validators and fresh whole recursive Object.is reconstruction match at this fixed parent, including six/three negative-zero paths. Complete Models retain3+2 and2+1 objects, unused Curve siblings and the extra Support Surface. World degree4/17 poles, SurfaceUV degree3/13, PlaneUV degree4/17, four spans, original domains, proof/bounds/observations and dimensionless dualUV remain native CPU data.
+
+The example independently executes all17 native D0/D1 observations. World/dualUV/Support have14 evaluated and3 exact C0 refusals; Plane has17 evaluated. Native quality remains separate from display approximations. The actual DOM contains17 observation rows, complete native readout and unchanged World and whole parent Source0 texts; parsed DOM readout/source texts match retained native data, including signed-zero values.
+
+Existing public Babylon APIs only: World uniform options sourceVersion0/.001/count129, snapshot policy unchanged. Parent options sourceVersion0/.001/countU17/countV9, curveDisplay/nativeCapacity omitted, reference policy unchanged. World129 vertices/387 F32 positions/256 paired Array line indices/position-only ShaderMaterial; its positions are copied from native output and it starts registered disabled. Each Surface153 vertices/256 triangles/768 indices/position+normal only, copied native UV grid in metadata, no uploaded UV/_CAD_UV. Parent parse returns enabled registered meshes; host immediately disables before qualification/await/render. Cold parent URL admission calls the actual parse method through an INSTANCE-only wrapper, immediately stages disabled in that same stack before the public method's post-parse await, then restores the instance method. No global/prototype patch or fake parse.
+
+### Actual bounded flows
+
+FIRST product source CPU passed0/1.335s with genuine Babylon9.29 NullEngine and local HTTP. FIRST compiled public CPU passed0/4.006s. Each executes warped →18 actual synchronous refusals →5 shared transport refusals →nonuniform →fresh7 final-family files →public World loadAsync plus2 whole-parent loadAbortable →double cleanup. CPU HTTP ledger has6 successful source requests:3 transport and3 cold; fresh7 CPU files are local SHA-checked reads. These CPU checks prove objects/data/lifetime, not rendering.
+
+Separate fresh headed Chrome155/Babylon9.29/WebGL2 source and actual published-bundle browser flows both passed. Source full flow ran BEFORE own CAD/interop builds. Each controlled browser proves:
+
+-21 exact HTTP file pins,27 actual original-file requests and7 ledger reads. All pin status/type/ContentLength/bytes/SHA match. Transport request deltas are0,1,1,1,0; progress3/getter0; caller Error identity preserved.
+-18 real refusals cover provider/SOURCE, original source binding, owned proof/Models/C0/getters, genuine World source guard, uniform mixed/count130/unsafeF32, Surface World-only and both wrong-handed APIs. Real names/codes/messages/full compiler-result cause are retained. Accepted originals, Scene order, target/camera/native UV/attribute/index references, callbacks and complete RGBA stay unchanged; getters0/no allocations.
+-Three admissions create10 distinct meshes/10 geometries/**9 unique materials**. Warped two Support meshes share one material. Peak7 meshes/7 geometries/6 unique materials; final0; callback4. Every captured mesh/geometry and each deduplicated material disposes exactly1 after double calls. Native CPU stays readable. Caller Engine/Scene/camera/light/Sphere/geometry/material/canvas disposal counters remain0.
+-Actual ready shaders and one fixed caller camera use the privately observed bounds/style. Both families have396 visible World-on/off pixels and60 green caller pixels. Frame hashes warped4197583544 and nonuniform2548745345 differ; cold full RGBA/readout/all actual attributes/native metadata are exact. All37 GL observations are0; runtime errors0. Console has only one favicon404 and0 warnings.
+-Six actual screenshots per browser saved and viewed: warped, nonuniform, cold, cleanup, native context and original Source0 text. Source browser observes179 own source URLs/0 own dist; emitted browser loads the actual published bundle with0 own source fallback. Browser sessions50692/89004 closed, process absence checked; own Vite processes stopped intentionally. No other lane process was stopped.
+
+The source and emitted six phase snapshots, whole original/readout, signed zero, target values, native DOM, camera, histories/refusals/lifetime and cold proofs match. HTTP pin records match by file/value; asynchronous completion order is retained separately and is not a contract.
+
+### Build and declarations
+
+All first affected commands passed with Node22.22.0/pnpm10.11: CAD build:library4.415s/type-check3.519s; interop build:library5.453s/type-check5.541s/lint2.733s. CAD lint and broad suites were not run for these interop example-only edits. Source CPU/browser bundle graphs179 own src/0dist; actual emitted public graphs179 ownJS/0src. Selected emitted declaration consumer TS5.9.3 strictNodeNext/noEmit/skipLibCheck:169 own declarations,2830 normal peer declarations,0 diagnostics,0 own source fallback. All35 maps retained;424 emitted artifact hashes captured. This is the selected native/Babylon contract, not an all-entry/peer or GPU cache certificate.
+
+### First failures and repairs retained
+
+-Private prerequisite's first Vite launch used system Node18.10 and failed before server/API; the initial browser connection failed. PATH-only Node22 correction passed. Earlier private ledger28 has an unresolved extra14-read origin; it was not reused as the controlled product27-request proof.
+-Helper first STATIC extracted consumer had a literal-newline syntax error. Original failed script and static repair retained. Root static review corrected caller Scene baseline collection assumptions, added consumer timeout30000/error/signal/status evidence and fixed extracted typeSource newline before any functional run.
+-Root browser CLI runner used wrong run-code syntax and obsolete `network`; both actual failed stdout/exit1 retained. Read-only snapshot and supported `requests --static` supplied actual proof; no product repair/restart was needed.
+-Root supplemental aggregate first failed because it compared Promise.all HTTP completion order across browsers. First script/assertion record retained; only external aggregate compares exact pinned record multisets by filename now. Raw orders and all whole native/camera/frame assertions stay intact. No product edit or functional/browser replay followed.
+-Root's earlier Wiki #1238 script partially stopped because a presumed3D table row was absent. Actual partial publish and subsequent explicit3D paragraph repair were recorded separately.
+
+### Evidence and next work
+
+`/Users/user/.barocss-ai/v3/evidence-1222-loader/`: first raw command logs/metafiles, actual CPU summaries, emitted declarations/maps/hash inventory, both browser raw/canonical native snapshots, console/network, actual12 viewed PNGs, aggregate/native receipt and exact final22 path hashes. Private prerequisites/frozen contract/helper static failures live under `/Users/user/.barocss-ai/v3/evidence-multispan-section-babylon-loader-plan/`.
+
+[ONE #674 immutable handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6096562629) is recorded. Only Integration may adopt this native delta and update shared develop/root/lock/policy. Keep integrated verification and publication separate. Next existing planned card is **#1238 original multi-span Pixi3D**; select an actual latest merged immutable parent, verify same originals/current CAD authority and real pinned Pixi camera/context/lifetime privately before its final contract or implementation. No duplicate card, dependency on these examples or trim/classification/Solid expansion. #801 stays held. Root owns detailed Loader Wiki roadmap/spec updates; Planner receives this major result only, with no approval request.
+
+[Issue native receipt](https://github.com/barocss/barocss/issues/1222#issuecomment-6096558900).
+
+---
+
 ## #1222 private headed prerequisite and final before-code contract — 2026-10-10
 
 Fixed immutable actual merged parent **9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e**, managed clean `codex/issue-1222-multispan-section-babylon`,9984 protected baseline files/all35 source+published maps unchanged/both own CAD/interop dist absent/no product writes. Existing1201+1217 provider availability; same14 unchanged original222356byte pins. Public source Node22 BOTH saved whole validators/fresh whole recursive Object.is construction exact; separate actual public Babylon9.29 NullEngine whole2family sourceCPU179src0dist/7Meshes7Geometry6uniqueMaterials/doublecleanup/caller0 firstpassed. Eighteen genuine current CPU refusal recipes include original example World source guard and two wrong-handed API guards, getter0/empty actual Scene allocations0; actual SOURCE preserves entire failed compiler result cause.
