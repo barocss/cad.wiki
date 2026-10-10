@@ -160,3 +160,10 @@ The actual consumer `pickShell({xCss,yCss})` returns independent full qualified 
 Decision: **preparation complete; existing composition suffices; no GPU pick/unprojection/readback API or runtime delta**. This is the completion outcome explicitly permitted by #1019. No new assignment, duplicate card or blanket gate for Viewer #998 follows. #1018 still needs a real distinct Shell-leaf authored material caller.
 
 Limits remain F32 triangles/camera plus CPU binary64 inversion, approximate displayed triangles rather than certified native UV/topology/raster/Depth24/precision equivalence. Identical external SDK reload has no observable generation token. Sticky-loss/unavailable queries refuse; explicit lost-context deletion0 is unclaimed. CurrentRoot #674/#1254, editor files/history and publication remain separate. The historical proposal stays preserved below; its pending wording is superseded by this dated reconciliation.
+
+
+## Actual Viewer appearance requirement reconciled — #1018
+
+Viewer #1369 CPU provider is adopted at880e2373 (receipt6100956533). Its actual appearance materials target visible candidate Surface refs `{modelId,surfaceId}` and carry existing MeshMaterialBinding source/uniforms. It returns an ordinary complete Surface/Curve frame through GPU preflight; this is a concrete authored Surface material caller. No Shell-leaf material DTO or distinct per-leaf Shell shader requirement follows from this API.
+
+[GPU complete-frame boundary preparation](https://github.com/barocss/barocss/wiki/GPU-Viewer-Appearance-Complete-Mount-Boundary) now records visible-only material eligibility, empty visibility/materials[], proposed coherent Viewport selection and accepted-state ownership under existing #1375. #1018 retains its exact missing requirement: an actual caller selecting qualified Shell output with distinct per-leaf materials, qualified identity and agreed resource/error/complete-frame semantics. No producer availability, GPU runtime delta or publication is inferred. #1019's completed existing-composition outcome is preserved; it is not reopened by this Surface requirement. No completed provider/browser flow replay or new Issue.
