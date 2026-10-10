@@ -2,7 +2,7 @@
 
 Issue [#1226](https://github.com/barocss/barocss/issues/1226).
 
-## Status: NATIVE COMPLETE — diagnostic evidence; exact adoption pending
+## Status: SCOPED COMPLETE — diagnostic adopted; integration validation pending
 
 Parents #1219 [native refusal proof6096160981](https://github.com/barocss/barocss/issues/1219#issuecomment-6096160981), reusable rigid target#1179/family#660. Duplicate search across all Issues with manifold/contact titles found no owner for these three first assembly refusals.
 
@@ -55,3 +55,10 @@ Completion is diagnostic evidence after exact sole adoption, with pending integr
 Each chooses A.axis1+ reference/B.axis1− incident; all candidate separations exceed unchanged1e-6m. Independent overlap0.0210876863/0.1122105732/0.00021488645mm remains positive and agrees with original SAT. This is not a missing-face branch. The poses are reconstructed command-free/unaccepted, not recorded failed world states. No world is created or stepped, no contact law/threshold/model repair, no unique physical-feature/force/stability/publicAPI/cap GO. Full27file diagnostic archive/26 checked hashes retained; gzip reports verified byte-exact. Sole adoption pending6096283347; later current integrated checks stay674. Full1179/family660 OPEN.
 
 Next [#1233 SAT feature-aware box geometry](Physics-Rigid-Feature-Geometry) is READY: carry actual selected face/edge metadata, independently validate surface witnesses and reference selection on these contacts and analytical cases, before any new world campaign. Proposed geometry quality is UNMEASURED. [#1234 feature-aware global-world qualification](Physics-Rigid-Feature-Contact-Reference) is pre-created PLANNED, strictly gated on1233 geometry GO and exact adopted interface. It preserves original three scenes/full10s/2mm/finitefloor/settling/refinement/cost/actualChrome gates and64+8+32schedule; no code or world rerun until start gates hold. Planner received only new numbers/titles.
+
+
+## Exact first-refusal diagnostic adoption
+
+1226 is scoped CLOSED after actual merge **fc949bd2dfec1ed85413683fcb59ec59005e3e45**, first parent5a4d02f6, second nativee35c9d76. Physics verified all38 current-base entries absent, exact native/merge/current modes/blobs and native/merge ancestry atcurrente9d9c017. [Closure6096341903](https://github.com/barocss/barocss/issues/1226#issuecomment-6096341903). Native6096283170/66independent encounters/11Python+10Node-pergraph controls and original1219physicalNO-GO remain. **Merged; integration validation pending** under674; no current composed analyzer/UI/file/recovery or physical engineGO claim.
+
+1233 continues from available original APIs and adopted input archive. Exactbase5a4d02f6 → private contract checkpointe1f5c6cc; isolatedcodex/physics-rigid-feature-geometry-1233. SAT selector source drafting is separate from face/finite-edge witnesses. Complete source/degeneracy freeze, newprivate types/build and independent archive geometry trial remain next. No geometryGO.1234 is PLANNED until parent geometryGO and exact adopted interface. No integratedUI/Plannerresponse wait.

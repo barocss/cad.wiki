@@ -2,7 +2,7 @@
 
 Issue [#1233](https://github.com/barocss/barocss/issues/1233).
 
-## Status: READY — private geometry discovery; result UNMEASURED
+## Status: IN PROGRESS — private contract/SAT source drafting; result UNMEASURED
 
 Parents [#1226 native diagnostic6096283170](https://github.com/barocss/barocss/issues/1226#issuecomment-6096283170), #1219 retained physical NO-GO, engine#1179/family#660. Duplicate search over all SAT/contact-geometry/manifold title Issues found no existing owner for this measured gap.
 
@@ -35,3 +35,19 @@ Analytic controls: axis-aligned/touch/separated/rotated face cases including ref
 ### Disposition
 
 Diagnostic geometryGO requires all frozen data/controls/bit/reference/copy/error gates. It can unblock a separately planned PRIVATE global-world qualification using those exact points; it does not authorize public solver/cap/API delivery. Any failure is retained and selects one measured next question. Exact sole adoption before scoped closure; later current integrated flows remain674. No refinement/cost/Chrome/Viewer/fullengineGO/product push/PR/release.
+
+
+## Private geometry contract checkpoint; source draft next
+
+Exactbase5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0 → spec checkpoint **e1f5c6cc9a1f6c3ffa87fd9c9b07930a13e694cf**, isolated `codex/physics-rigid-feature-geometry-1233` in managed physics-rigid-cache-1204 checkout. Two NEW owned docs, no numeric implementation/handoff. CONTRACT.md freezes proposed module boundaries and detached selection/witness fields; raw1226 input manifest **43d4a40b8c168e79047aa8d7d7805771aae15a361955228454afca474ee83967**. Original APIs are adopted; immutable1226 native input may be read before its adoption, with full hash validation.
+
+ActualFloat64 winner is face-a/face-b/edge-cross; no reordered SAT/tie preference. Paired witnesses expose signed point gap/depth, distinct from original whole SAT depth. Keys are deterministic local labels, not temporal feature certification; edge warm starts stay cold in planned1234. Exact INVALID_CONFIG / 'private feature geometry requires two admitted boxes'; NUMERIC_LIMIT / 'private feature contact requires valid box witnesses'. No callback/mutable body/force escapes. Complete numeric degeneracy guards and source hash freeze are still required before implementation/trials.
+
+SAT feature selector draft is being prepared separately from face and edge construction. New1233 privatebuild/independent witness controls/archive geometry consumer have NOT run; no geometry/model/publicAPI/cap GO.1234 stays PLANNED. Native1226 diagnostic and1219physicalNO-GO preserved. No integration UI/Planner response wait or productpush/PR/release.
+
+
+## Exact first-refusal diagnostic adoption
+
+1226 is scoped CLOSED after actual merge **fc949bd2dfec1ed85413683fcb59ec59005e3e45**, first parent5a4d02f6, second nativee35c9d76. Physics verified all38 current-base entries absent, exact native/merge/current modes/blobs and native/merge ancestry atcurrente9d9c017. [Closure6096341903](https://github.com/barocss/barocss/issues/1226#issuecomment-6096341903). Native6096283170/66independent encounters/11Python+10Node-pergraph controls and original1219physicalNO-GO remain. **Merged; integration validation pending** under674; no current composed analyzer/UI/file/recovery or physical engineGO claim.
+
+1233 continues from available original APIs and adopted input archive. Exactbase5a4d02f6 → private contract checkpointe1f5c6cc; isolatedcodex/physics-rigid-feature-geometry-1233. SAT selector source drafting is separate from face/finite-edge witnesses. Complete source/degeneracy freeze, newprivate types/build and independent archive geometry trial remain next. No geometryGO.1234 is PLANNED until parent geometryGO and exact adopted interface. No integratedUI/Plannerresponse wait.

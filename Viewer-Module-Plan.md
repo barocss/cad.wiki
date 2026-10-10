@@ -1,3 +1,7 @@
+## #1229 BEFORECODE frozen contract
+
+[[Viewer-Qualified-Face-Picked-Curvature]] freezes example-only helper/current-sample action/native D2 reuse/pinned report lifetime/FOUR owned paths/FIRST actual acceptance. No code or proof yet; retained providers unchanged, no Root1217 acceptance.
+
 ## Current1218 native proof / next1229 preparation
 
 1218 nativeb3a468277e98665f4edb3de470974e3e9b441887 fromimmutable1211, FOURexamplepaths90/9, ownFIRSTactualpassed/no test-productrepair; OPEN separateadoptionpending. [[Viewer-Qualified-Face-Picked-Angle]] records exactnativeangleMathreuse/currentsource-viewscope/zeroLEGstate/physical3click-coexistingcallcounts/sourcecompiledloss-unavailable/normalGLresourcesconsole0. Native https://github.com/barocss/barocss/issues/1218#issuecomment-6096245236. No newpackagebuildclaim/nativeRaycertificate/publication; twoownbrowsers/twoserversclosed.
