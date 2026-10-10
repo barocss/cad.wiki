@@ -1,6 +1,6 @@
 # Original Plane Cap from Paired Multi-Span Sections
 
-Status: source-backed exact-admission gap and frozen before-code contract. No cap build or native pass claimed.
+Status: native complete at `556c365f`; locally merged at `935b02c9`; integration validation pending. Frozen before-code contract retained below.
 
 ## Original Plane cap from paired native multi-span sections
 
@@ -64,3 +64,12 @@ Main actual independent originals: warped4span S=(10u,2u²+v(1+u²),8v) and a se
 Genuine admitted one-span PlaneY70 stored mapping residual refusal (a small parent bound is not exact), valid-parent unequal U maps (shift upper X within X64 chart), reversed U Plane, reversed/touching V separation, mismatched common Plane/full source/domain/degrees/IDs, budgets/getters0/sparse/owned graph/connector/source/loop/proof/counter tamper. Accepted results/files immutable on failure. Cold source/request/full result/Model5/dimensionlessUV/signedzero files <=1048576UTF16/UTF8; actual compiled public entry/eight public runtime/type names and owned reconstruction. No false claim for an unreached guard. All original first logs and exact native snapshots preserved.
 
 Native completion means this ORIGINAL affine Plane trim cap Face, with simple storedUV strip, exact coefficient-model Plane agreement and individual Face embedding. It is not an outward Solid cap or completed body operation. Generic caps/body sewing/manifold/general Surface embedding/occupied material/Solid Boolean/STEP/renderer/Loader/manufacturing/Plasticity parity remain open. Sole Integration adopts exact immutable child once and notifies code availability first; current-root/consumer/UI/file/recovery/publication remain separate. Keep all129 requirements/eight stages and next actual geometry/material work. No approval wait, new permanent Work/model/schedule/product push/PR/npm/deploy/release.
+
+
+## Native completion and exact local adoption — #1235
+
+[Native receipt](https://github.com/barocss/barocss/issues/1235#issuecomment-6096615516): immutable `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4` → `556c365f6dbd7da3a30344a45151d278a69b9247`, two commits/four owned paths. First `282a0f84` build0/flow1 failed an incorrect source-whitespace negative assertion; 249 partial outputs, emitted runtime and logs remain preserved. Valid whitespace was correctly accepted. Demo-only concrete repair uses actual +0/-0 selected source/DTO mismatch. Final clean Node24.19 build and same flow in a distinct retry directory passed6 cases/216 observations/43 refusals/getters0. New root maximum59986 operations/1026 bits; 254 outputs and344 emitted JS/declaration hashes. Actual coefficient World–Plane and connector residuals are exactly zero; inherited parent bounds are retained unchanged. Independently expanded coefficient oracles and source/cold/owned/public-emitted consumers passed. No general nonshared-weight admission promise.
+
+Integration adopted this exact aggregate once at `935b02c9a1a7ca3d4691ccb4b907c1e821ba80a0`; all four final file blobs match native. Status **merged; integration validation pending**. Root Node22/consumer/UI/Save/Open/recovery remain unrun. This individual original-Plane Face disk does not certify operand Surface embedding, Body/Shell/Solid/manifold/outward material/Boolean/manufacturing.
+
+Next scoped geometry gap: a new degree2 SurfaceUV pcurve with exact stored World↔original Surface coefficient agreement. Existing degree3 SurfaceUV, World Curve and all source/parent proof bits must stay unchanged. Exact new pcurve coefficients alone are insufficient; independently composed original Surface coefficients must match every stored World coefficient exactly.
