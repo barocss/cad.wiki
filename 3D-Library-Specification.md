@@ -1,3 +1,11 @@
+## Selected #1321 measured implementation contract
+
+Actualcleanintegrated2cb2f890d19cfb628c899be10b5b77eec0e25bd4 containsadoptedCAD1301ded1ef68. Three completeoriginals6057119B/main2001336/edited2011758/nonuni2044025, rawUTF8=UTF16=canonical-0+newline/60numeric-0each/Models16+2/13fields retained. Privateactual3wholepublicvalidatorsFIRST0/178CADsource0dist/independentREPORT passed. SeparateprivatecodecFIRST0/1.459s/174033,174033,174145occurrencesperPASS/depth15/record42/array40/copystate+3actualrefusals/aliascopy passed. ExternalpreNodePythonlaunchSyntaxError preserved/launcheronlyrepair. Other16namedPRODUCTrefusals and productsource/emitted/file/typeflow remainUNRUN atfreeze.
+
+Final9paths/additiveoptionalqualified-bodymap36/allold35 preserved, two longpublicparse/read functions/resultnative+independentvalidationReport+deepfrozenprofile+sourceText, no byteURLload/renderer/serializerAPI; actualreportdiscriminator-v0/fullwholevalidator/-0/2MiB/perpasswork/canonicalcopy/aliaspolicy/observederrors/nativecause/53lineREADME and ONEboundedfileflow frozen in [Issue6098244373](https://github.com/barocss/barocss/issues/1321#issuecomment-6098244373) / [detailedbefore-codecontract](Loader-Qualified-Body-Ingestion-Plan). Helpersownwrapper1/codec1/CPUfileexample+typedconsumer+3literaldata5paths, Rootownmanifest+README/FIRSTsource-beforebuild/emittedgates/commit/handoff. Allfouractive slots may implement afterthispublication, notprivateproofasacceptance. Currentcomposed1254/674UNRUN/#801held/no productpushPRnpmpublishrelease. Planned1325trimmedboundaryprofile staysrealprovider-dependent.
+
+---
+
 ## Planned ahead of missing dependency — #1325 trimmed Body boundary display
 
 [Issue1325](https://github.com/barocss/barocss/issues/1325) / [detailed contract](Loader-Qualified-Body-Boundary-Mesh-Plan). Root created this card after ALL-state LoaderBody/trimmedmesh/qualifiedboundary duplicate checks. Actual native1301 complete Body inputs are pinned; active1321 synchronousCPU admission is separate. External engines need the actual six trimmed boundary Faces. Current rectangular Support meshes cannot be named the Body boundary.
