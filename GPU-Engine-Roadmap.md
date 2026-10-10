@@ -13,7 +13,7 @@ Existing own CAD/GPU/Physics kernels remain the foundation. Three.js documentati
 | Hierarchical shared-resource scene #1182 | 44fc758b; build0; final same flow12/86/getters0; both actual failures and repairs retained | 3a9627b, exact four blobs/current ancestry checked | Actual GL, integrated functional/consumer/publication separate |
 | Original-world ray selection #1187 | 27042b72; first build0;28/46/getters0; no executed failure | 6625eafc, exact four blobs/current ancestry checked | CPU source-space selection; integrated/consumer/pixel/publication separate |
 | General own WebGL2 renderer #1183 | Isolated code e8bdb209; first build0; ONE source/emitted import/admission check0, refusals10/getters0; future actual browser fixture9f08b4e6 prepared, native completion pending | Not adopted; no qualified handoff | Actual GL/pixel/resource/lifecycle flow BLOCKED by SAME original browser3/iab/127.0.0.1:52215 administrator-policy refusal6094863823 |
-| UV material texture #1184 | CPU1cde4b44 complete; shared renderer source61d68692, first build0, ONE import/admission/file flow0/28refusals/getters0 | CPU adoptedb09ed33b; renderer isolated | Actual shader/sample-pixel/GLresource/lifecycle pending; new fixture preparation next |
+| UV material texture #1184 | CPU1cde4b44 complete; shared renderer source61d68692, first build0, ONE import/admission/file flow0/28refusals/getters0 | CPU adoptedb09ed33b; renderer isolated | Actual shader/sample-pixel/GLresource/lifecycle UNRUN; new mixed fixturef03f9502 PREPARED, independent9frame/676pixel-centre arithmetic passed |
 
 Current core receipts are CPU/source/API/file proof. A coherent rendered general engine and Three.js-level feature/quality acceptance remain product targets. No publication/release is implied.
 
