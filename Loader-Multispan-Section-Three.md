@@ -1,5 +1,40 @@
 # Original multi-span Surface Plane sections in Three
 
+## Final before-code contract — #1213, 2026-10-10
+
+Fixed local parent **29bef5c458d036e8dbbd0d49d02b8b47aefb2b94**, managed clean branch `codex/issue-1213-multispan-section-three`. Actual1201 merge0f404ec671d120384200d47eb340af770b35e022 is an ancestor; current public section module is exact native03d28 blob. 9839 tracked baseline files and all35 source/published interop export maps are captured. No own CAD/interop dist exists. Offline frozen Node22/pnpm installation changed no tracked file. This example is ready from merged provider availability; current integrated UI/file/recovery acceptance remains separate.
+
+### Actual input and scope
+
+Retain14 original files/222356 bytes with the exact pins in preparation6095948463 and planned-original-pins.json: warped_four and nonuniform_u full-original-request, owned-result, actual-world Source0, dimensionless SurfaceUV and PlaneUV; four complete parent Source0 files warped_source, plane_source, shifted_source and shift_plane_source. Copy original bytes. No regeneration, sibling removal, source normalization, UV-to-World conversion or provider repair.
+
+Whole saved section validator and fresh same-runtime reconstruction passed in actual Node22 and headed Chrome155/Three186/WebGL2. World degree4/17 poles, dualUV and whole Models, nonunit U/V domains, four span lineage, stored proof/bounds and17 observations remain native CPU authority. Each World/dualUV/Support has14 evaluated D1 +3 exact C0 refusals; Plane17 evaluated. No Arc portable validator, adaptive certificate, topology, trim/classification, manufacturing or general Surface intersection claim.
+
+Use public `@barocss/cad`, neutral `native`/`native-uniform-curve`, `three`, `three-uniform-curve` entries. World options sourceVersion0, unitsPerMillimeter.001, uniformCurveDisplay{version:1,count:129}. Parent options sourceVersion0/.001/countU17/countV9; omit curveDisplay/nativeCapacity. Whole parent Surface-only preview retains unrenderedCurveIds and every sibling in original model. Each Surface153 vertices/256 triangles with actual position/normal/_CAD_UV/index attributes. Triangle normals are approximate D0 display data. World position387 F32 entries/129 native parameters, original mm values preserved.
+
+### Owned paths and implementation responsibilities
+
+Exactly22 paths: packages/barocss-cad-interop/README.md; examples/multispan-section-three.html, .mjs, .config.mjs, -fixture.mjs, -checkpoint.mjs, -observer.mjs, -verify.mjs;14 original files under examples/multispan-section-three-data/. SDK/provider/runtime/exports/root/lock/policy paths remain untouched. No imports from prior example modules. Root owns README/contracts/gates/evidence; helper core owns fixture+verify; helper target owns HTML/entry/config/checkpoint/observer+14data. Helpers stop after syntax/static checks and final hashes; root runs the first functional gates.
+
+### One actual user flow
+
+Original warped_four →16 genuine synchronous refusals →5 existing shared transport refusals →original nonuniform_u →fresh seven original final-family files →public cold reopen →double cleanup. CPU uses actual public Three CPU objects and actual local HTTP without fake DOM/renderer; browser uses actual headed Three/WebGL2. Successful cold uses World `loadAsync` and each complete parent `loadAbortable`; validate all original files and native proof before allocation. Match the accepted complete source/request/Models/World/dualUV/proof/observations/report/native parameters/positions/target attributes/poses/readout; browser also matches fixed caller camera and whole RGBA.
+
+16 observed recipes: provider maximumObservations18/BUDGET; malformed original parent/SOURCE; selected source binding mutation/SOURCE; provider source getter/INPUT; owned span count, World pole, SurfaceUV pole, bound, removed parent sibling, C0 reason, proof getter all/OWNED; external World source suffix/TypeError; uniform mixed parent/PROFILE; uniform count130/OPTIONS; unsafe F32 scale1e300/POSITIONS; Surface World-only/RangeError. Preserve actual names/codes/messages/diagnostic causes and getter0. Refusals must keep accepted original references, native/readout/target attributes, resources, callback counts and browser camera/RGBA unchanged; no artificial partial allocation failure.
+
+Five shared transport refusals use original World public loadAsync: preabort, progressfalse, callbackabort, standingcallerError identity, onProgressgetter. Actual request deltas0,1,1,1,0; three real progress callbacks/getter0; no target allocation. Browser original file request ledger is read before and after each transport recipe and after cleanup (7 reads). Initial14 +fresh7 =21 HTTP byte/SHA/contentLength pins; expected27 original-file HTTP requests including3 refusal requests and3 successful cold source URLs. Save actual traffic and discrepancies.
+
+Warped admission captures4 independent geometry/material pairs +3 adapter Groups; nonuniform and cold each3 pairs+3 Groups. Exact actual cumulative10 pairs/9 Groups, peak7 live pairs, final0; accepted3+cleanup callback1=4. Capture actual refs and dispose events; each captured geometry/material dispose exactly1 after double cleanup. Keep each original CPU record and caller Scene/camera/canvas/renderer/green Sphere resources usable and unchanged. No caller teardown within product flow.
+
+### Privately proven display and gates
+
+Fixed900x640/pixelRatio1/antialiasfalse/preserveDrawingBuffer/background0x101b2c. Orthographic halfY.042/aspect900:640/near.0001/far1; position(.08,-.07,.09), lookAt(.02,.03,.004). Original Surface/Plane MeshNormalMaterial display-only opacity.32/transparent/depthWritefalse. World existing cyan/depthTestfalse/renderOrder10. Caller green Sphere radius.0007/8x6 at(0,.055,.018). Actual private World on/off372 pixels each/caller83 green pixels; two frames differ, final cold must equal final original frame. Private7 pairs are prerequisite evidence only; product10-pair flow is unrun.
+
+Freeze all22 final file hashes after helpers stop. Root first source CPU/local HTTP and actual headed whole browser flow BEFORE own builds; then affected CAD+interop build:library, interop type-check/lint, emitted CPU/browser bundle using actual publishConfig exports and strict NodeNext declaration consumer with no own source fallback. All35 maps and9838 unowned baseline files must remain exact. Save first failures and any owned corrections; do not repair inherited provider files. Record actual files/browser screenshots/network/console/GL errors, complete CPU data and precise parent→one native child in1213 and ONE674 handoff. Wiki contract/3D specification/Loader roadmap updated directly; Planner major results only. Integration is sole shared writer. Native, adopted, integrated acceptance and unpublished states remain separate; #801 held. No product push/PR/npm/release/broad validation.
+
+[Final before-code receipt6096017151](https://github.com/barocss/barocss/issues/1213#issuecomment-6096017151). Product implementation starts after this contract publication.
+
+
 ## #1213 private original admission passed — 2026-10-10
 
 [Preparation6095948463](https://github.com/barocss/barocss/issues/1213#issuecomment-6095948463), [fullcontract/input/start](Loader-Multispan-Section-Three). Actualfixed29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 managedcodex/issue-1213-multispan-section-three/9839baselinefiles35maps unchanged/bothowndistabsent/no productwrites. Actual1201merge0f404ec6ancestor/currentpublicproviderexact03d28blob.14unchangedoriginalfiles222356bytes matchpins. Node22andactualChrome155/Three186/WebGL2 bothwholeoriginalvalidators accept2savedresults;freshwhole source/request/Models/World/dualUV/proof/observations/report exact. Existinguniform129Worlddegree4/17poles/domains[0,4],[-3,9] and publicSurface-onlycompleteMixedparent admission pass without siblingstrip/newportablecontract.

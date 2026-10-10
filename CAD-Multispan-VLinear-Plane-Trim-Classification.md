@@ -1,6 +1,6 @@
 # Original Multi-Span Stored-UV Material Classification
 
-Status: before-code gap and frozen contract; no implementation or query run claimed.
+Status: [#1215](https://github.com/barocss/barocss/issues/1215) native complete at `662e8486154667fe98bb796839bb8bb331c990ea`. One qualified immutable handoff submitted to sole Integration. Current-root and consumer validation and publication remain separate. The frozen before-code contract below is retained.
 
 ## Original multi-span stored-UV material classification
 
@@ -48,3 +48,14 @@ ONEgenuine complete Source0/models→actual1201section→actual1212trim→newque
 Savecomplete original sources/section/trim/edit/query/results/World+UV, signedzero-preserving JSON, eachfile<=1048576UTF16/UTF8. Reopenactualoriginal sources and real compiled publishConfigexports entry,8public runtime/type names/declarations checked. Genuine budget/identity/getter0/sparse/sourcebits/ownedspan/domain/bracket/steps/witness/material/counttamper andatomic accepteddata/files preservation. Original1212 Vmax6nativeDomain refusalandreflectionrounding remain preserved as inherited evidence; newleafdoesnotchangeitsadmission. Resource limits mayfail validnearcurvequeries; report actualuncertain/refusals honestly.
 
 Nativecomplete means storedUV material only; no general/holedtrim/worldprojection/idealPlanehalfspace/embeddedSurface/occupiedvolume/SolidBoolean/manufacturing/STEP/parity claim. SoleIntegrationadoptsimmutable childonce andnotifyavailabilityfirst; currentRoot/UI/file/recovery/consumer/publication separate. Keepall129requirements/eightstagesandoriginalgoal under503/535. NextownBoolean foundation remains actualorientedcaps/embedding/material/operandfamily operations. English Issues/Wiki/interWork, conciseKoreanuserupdates; no publication/model/schedules.
+
+
+## Executed native receipt
+
+[Exact native completion receipt](https://github.com/barocss/barocss/issues/1215#issuecomment-6095961744). Parent `75dfdd49` → native `662e8486`, one local commit and four owned paths. FIRST affected CAD build and FIRST genuine source/API/file/cold/owned/public-emitted flow both exited 0 at the clean native head. There was no first native failure for this child. Original #1212 V6 domain failure remains preserved and is tracked separately in #1217.
+
+Seven actual original-source parent families, 19 query groups and 62 queries passed. The flow checked 47 real typed refusals and zero getter calls. It reconstructed exact selected local span hulls, root half transcripts, normalized and original-domain brackets, witnesses and qualified material labels. Internal joins use the preceding span endpoint and remain chart-interior. Adjacent binary64 values select their proper neighboring spans. Actual single-span classifications match #1098 through its genuine #1069/#1083 parents.
+
+Successful uncertainty was observed at subdivision caps 0 and 16; the near-ideal warped query `(0.5,0.28906250000000006)` retained an exact unresolved bracket after 16 halves. A query U value was not substituted for the native curve parameter. Across the flow there were 19 actual subdivision steps. Maximum new root work was 25708 of 200000 operations and 105 of 8192 bits, with zero float conversions/searches. Four queries times 16 halves is a ceiling, not a promise that every request fits the arithmetic caps.
+
+Evidence is saved under `/Users/user/.barocss-ai/v3/evidence-multispan-vlinear-uv-cad2`: first logs/exits/checkpoint, 151 output files, full native handoff and 342 emitted file hashes (171 JS and 171 declarations). Largest file: 227649 bytes. Actual public compiled entry and eight public runtime/type names passed. Native material authority is the unchanged stored UV graph; no physical embedding, ideal Plane side, occupied volume, Solid/general Boolean, rendering or manufacturing certificate follows.

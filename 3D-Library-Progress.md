@@ -1,4 +1,23 @@
-## Current Issue and direction checkpoint — CAD2 takeover / 2026-10-10
+## Completed functional prototype checkpoints — 2026-10-10
+
+This evidence snapshot supersedes earlier current-stage rows. Product target remains own reusable 3D libraries and commercial CAD/render editors; Motion retirement, sole Integration ownership, private local delivery, ten-minute monitor and author-selected Issue order remain unchanged. Broad CAD/renderer/physical quality and registry release remain incomplete.
+
+| Functional checkpoint | Actual native proof | Local availability / remaining scope |
+|---|---|---|
+| Render Editor #1210 structured objects | dcdf665f; final module/app builds0, compiler-backed six kinds, actual desktop Apply/Undo/Torus Add/Cylinder Remove/Save→fresh Open→reedit and genuine empty scene passed | Adoptedd70038282aafa05c55599302a3155bd4103e97e7; Planner checked both parents and14nativeblobs. Current Root build/UI/file/recovery unrun. Documentversion0/sourceVersion1 SDF route, not generic EngineSceneV0 mesh hierarchy. |
+| Canvas2D #1207 RGB-derived alpha mask |61c917be; affectedbuild, source/compiled type/API proof, actual29interiorpixel oracles/onephysicalScene29Open/PNG/lossrestore/resource flow passed; first harness errors retained | Exact merge/current Root validation separate. Original44RGBAbytes and old0..28 refusal rules retained; mask-after-sampling witness recorded6095999191, analytical counterfactual is not an executed wrong shader. |
+| CAD2 #1215 original multi-span storedUV classification |662e8486; FIRST affectedbuild and source/API/file/cold/emitted flow0; sevenparentfamilies/19groups/62queries/47refusals/getter0 | Native notice delivered once BOTH GPU/Loader; exact merge/current consumer acceptance separate. Successfuluncertainty stays explicit, no embeddedSupport/Solid/Boolean/manufacturing claim. |
+| GPU #1216 original-camera pixel-centre ray |687273f3; FIRST affectedbuild and source/emitted/file flow0,32accepted/68refusals/getters0 | CPU source-to-existing-ray0 only, actualGLfalse; current adoption/runtime separate. General renderer1183/1184 still has its preserved same-target browser policy gate. |
+| Viewer #1211 original selected chord |bc030779; actualsource/compiled physicalscreen selections and originalMM revalidation, retainedfirstcleanupfailure/remaining-onlyrepair/loss-unavailable proof | SelectedUV is approximate; nativeMM chord at those parameters is distinct. Exact merge/currentRootchecks separate. |
+| Loader #1200 original Arc Pixi |dd6e0cbd; actualsource and emittedChrome155/Pixi3Dflows complete | Adopted2abb1e7e,47newblobs+nativeREADME suffix checked; current integratedtargetchecks unrun. InheritedCADlint20errors/14unchangedfiles retained. |
+
+New author-frozen work: CAD2 selected existing#1217 exactconstant-coordinate repair after#1215; CADeditor#1214 whole original object translation; GPU#1221 explicit caller-time translation clips; Viewer#1218 threeapproximateFace selections→nativeMMangle; Canvas#1220 accepted renderer capture→ownedimage; Physics#1219 fixedglobalcontact-island trial following#1209 held-row diagnosis. These are independent bounded module requirements, not a Planner FIFO. All tasks and later validation stay in existing/linked Issues.
+
+The concrete original V6→6.000000000000001 evaluator failure is now tracked by#1217 rather than treated as solved by changing a positive fixture domain. Shader/resource/pixel acceptance, generic curved Boolean, topology, assemblies, exchange and measured numerical/physical quality retain their actual unfinished status. No old receipts are rewritten or broad tests replayed by this checkpoint.
+
+---
+
+## Earlier Issue checkpoint — CAD2 takeover / 2026-10-10
 
 Own reusable GPU/CAD/Loader/Canvas2D/Viewer/Physics libraries and commercial CAD/render editors remain the target. Execute CAD2 accepted the original CAD code/evidence and continues the native engine. The former CAD chat is archived; its checkout, immutable refs and first build/run records remain. The existing single ten-minute monitor now targets CAD2. Integration alone serially adopts product changes; modules choose ready work and report through Issues. This snapshot supersedes older current-work rows below.
 

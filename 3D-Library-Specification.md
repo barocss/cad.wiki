@@ -1,5 +1,10 @@
 ## Current Arc consumers and next section roadmap - 2026-10-10
 
+## #1213 ready and frozen before code — 2026-10-10
+
+[Final contract6096017151](https://github.com/barocss/barocss/issues/1213#issuecomment-6096017151), [full22path/input/error/resource/flow/gate contract](Loader-Multispan-Section-Three). Fixed actual29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 with1201 merged provider.14 original222356byte pins and actual public saved/fresh section admission, complete parent Surface preview, real Three/WebGL2 camera/trace/caller prerequisite passed.16 real public CPU refusal recipes passed with getter0. Next isolated source-first product flow, affected builds and emitted/type/headed proofs. Expected3admissions/10geometrymaterialpairs/9Groups/peak7/live0/callback4;16sync+5transport,21HTTPpins/27fileHTTPrequests. These product gates remain unrun.1200 merged2abb1e7e/current integration screen/file/recovery pending;801held/unpublished. Root owns Loader roadmap directly; Planner receives major results.
+
+
 ## #1200 exact local adoption — 2026-10-10
 
 Actual merge **2abb1e7e1da29e52501ae6a1cd5997c102a0a936**, parents29bef5c458d036e8dbbd0d49d02b8b47aefb2b94/native dd6e0cbd6311c94795e1cbbde032c1119492fbcd. Root independently verified47exact newnativeblobs, complete previousREADME plus exact33-line nativeappend, unchanged manifests/35maps and actualArc artifact/strict/Pixiuniform/neutraluniform/transport provider blobs. [Adoptionack6095899514](https://github.com/barocss/barocss/issues/1200#issuecomment-6095899514); ONE674handoff6095852505 now includes adoption. Native actualsource+emitted evidence/firstfailures and inheritedCADlint20errors14unchangedfiles remain preserved.
