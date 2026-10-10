@@ -250,3 +250,8 @@ Each row proves only its named native or display subset. These are existing exec
 
 
 [#1105 native receipt](https://github.com/barocss/barocss/issues/1105#issuecomment-6087260407) atf83a80fb: firstbuild/flow0,23points38refusals/getter0, exact integer cell-material and native boundary references. Merged9ab76c4f; integrated validation pending. [#1108](https://github.com/barocss/barocss/issues/1108) is the frozen active disjoint/face-contact Boolean extension; no new native pass yet.
+
+
+### ENG-02 current signed-axis frame subset — #1125
+
+[Native receipt](https://github.com/barocss/barocss/issues/1125#issuecomment-6092429679): first build/new actual flow passed33cases/61refusals/all24proper rotations/getters0 atd8a49733. Exact owned integer-cell mass fractions transform centroid/centroidal and origin tensors with exactSI/nearest-error/upward and both exact/stored Sylvester proofs; complete parent unchanged. Explicit frame labels and bounded integer translations only. Native complete, Integration handoff once; no whole-Solid assembly binding, arbitrary-angle, general curved properties or whole-group completion.

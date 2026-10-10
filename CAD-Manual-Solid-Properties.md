@@ -96,3 +96,28 @@ Native `bff08ca1c3cbf95243997f834db41c082ca872b8` is adopted at local develop `1
 The native first build passed; the first flow's overlong fixture prefix and label-only repair remain preserved. The same build/flow retry passed10cases/46refusals/getters0. Stored-tensor Jacobi observations, full parent exact/conversion/PD proof, empty null state and cluster/nonunique-axis semantics remain separate. Two observed rotations and residual checks are not rigorous global eigenanalysis, physical pose, manufacturing or renderer certification.
 
 This update checks Git/source adoption only. No new integrated build, screen, Save/Open or recovery run is claimed. Dependent native code may use the actual merged provider. [#1125](https://github.com/barocss/barocss/issues/1125) remains selected for explicit rigid-frame mass transformation; no implementation or native pass is claimed.
+
+
+## Explicit signed-axis frame API — #1125
+
+```js
+const result = cad.transformAxisBoxSolidMassFrame(mass, {
+  selection: {kind: 'total'}, // or {kind: 'body', bodyId}
+  pose: {frameId: 'target', matrix: [
+    0, -1, 0, 100,
+    1,  0, 0, -200,
+    0,  0, 1, 300,
+    0,  0, 0, 1,
+  ]},
+  maximumConversions: 32,
+});
+const report = cad.validateAxisBoxSolidMassFrame(result);
+```
+
+The complete owned mass is validated once. Options retain the original pose bits and independent named target frame. Row-major4x4 matrices multiply column vectors; rotation admits exactly24proper signed-axis permutations and translations admit safe integer mm with absolute<=1e6. Numeric last row is[0,0,0,1]. Frame labels are ASCII1..48, not inferred assembly identities. Reflection, scale, shear, arbitrary angles, invalid translation/selection/options and malformed parent refuse.
+
+Results retain mass/options/measure/posed/proof/report in independent copies. Parent exact canonical fractions are numeric authority. C'=R*C+t, Ic'=R*Ic*R^T, and Io'=Ic'+M*(norm(C')^2 identity-C'*C'^T)/1000000 use exact SI conversion. Volume/mass stay unchanged. Final nearest-even values retain exact absolute errors and least upward binary64 bounds. Symmetric upper-triangle entries mirror to lower; generated exact zero is+0. BOTH exact and stored centroidal/origin tensors must have three positive leading minors. Nonzero underflow or lost stored positive definiteness refuses REPRESENTABILITY, without repair/fudging. Empty total has mass0/null centre/tensors/PD; an empty Body cannot be selected.
+
+Frozen limits32logical final/error conversions,2048search steps, centroid components<=1e7mm and unchanged private rational200koperations/200kGCD/8192bits/fraction5000characters. Nonempty counts16+16, empty1+1; exact zero performs no float search. Direct new native D0/D1/source-compilation calls0 apart from inherited parent owned validation work.
+
+[Native receipt](https://github.com/barocss/barocss/issues/1125#issuecomment-6092429679) records clean `d8a49733bf96382b4724b198ce06469e53c20f3a`, FIRST build/newflow0,33cases/61refusals/all24proper rotations/getters0/source155/JS156/public8. Independent exact dense matrix/parallel-axis/nearest/upward/PD audit, signed-zero JSON/cold/compiled and atomic prior-file retention passed. Native implementation is complete and handed to Integration; local merge and integrated checks remain separate. This API does not bake posed geometry, bind a whole-Solid assembly instance or certify arbitrary-angle/general curved Boolean, physical dynamics, material/manufacturing/rendering.
