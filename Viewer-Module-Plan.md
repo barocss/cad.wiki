@@ -616,3 +616,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 - [#1211](https://github.com/barocss/barocss/issues/1211#issuecomment-6096070646): `9c4d6ff8819409e316e1df4a4813a26751fdbb57`, exact `6cd399371a080fed4451a584a70c1658b87af8eb` → `bc030779cd36b690aa51dd47d2ee1796131e28e5`, 1 commits/4 owned paths. Example-only source-pinned original-MM chord from approximate selections. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
 
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+## Integration adoption checkpoint — 2026-10-10
+
+[#1218](https://github.com/barocss/barocss/issues/1218) adopted once at `e9d9c017851cd02498467be3cf6b777f5594dffd`, native `bc030779cd36b690aa51dd47d2ee1796131e28e5` → `b3a468277e98665f4edb3de470974e3e9b441887`. Source-pinned three-point unsigned angle; current numeric/UI checks pending. [Adoption receipt](https://github.com/barocss/barocss/issues/1218#issuecomment-6096382447). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.

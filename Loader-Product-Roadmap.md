@@ -2567,3 +2567,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 - [#1200](https://github.com/barocss/barocss/issues/1200#issuecomment-6095902450): `2abb1e7e1da29e52501ae6a1cd5997c102a0a936`, exact `4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4` → `dd6e0cbd6311c94795e1cbbde032c1119492fbcd`, 1 commits/48 owned paths. Original Arc Pixi3D consumer; inherited CAD lint failure retained. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
 
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+## Integration adoption checkpoint — 2026-10-10
+
+[#1213](https://github.com/barocss/barocss/issues/1213) adopted once at `5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0`, native `29bef5c458d036e8dbbd0d49d02b8b47aefb2b94` → `0c31ef408302b33a4d19696983284779dc5ecb6a`. Original multispan section Three artifacts; two current-source families passed bounded probe. [Adoption receipt](https://github.com/barocss/barocss/issues/1213#issuecomment-6096314558). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.
