@@ -1,3 +1,7 @@
+## Current1211 actual code adoption — later integrated checks pending
+
+Exact example-only delta adopted at `9c4d6ff8819409e316e1df4a4813a26751fdbb57`. Read-only verified ALL FOUR native child blobs/current existing bases; picked-chord.js is new. No parent/provider replay, conflict or protected WIP overlap. Ownnative/adopted-1211.json andRootmerge-first-20261010/1211/merge.json preserve exact audit. CurrentRootUI/query checks UNRUN/pending in674; IssueOPEN/notfullvalidation-publication. Native6095924025 and firstpartial4+12/disposed-snapshotTESTfailure/remaining-onlycleanup proof unchanged. Firstfailedcleanup neverclaimedresourceszero. SDK/providers unchanged, prior1080anomalyseparate/unconfirmed. NEXT1218 contractpreparation can continue with actuallyavailablecode and nativeproof; unrunintegratedUI alone is not a codegate674/6085589830. No taskreply/newPlannernotice/authorcampaignreplay.
+
 ## #1211 NATIVE COMPLETE — two approximate selections, original source-pinned chord
 
 Clean nativebc030779cd36b690aa51dd47d2ee1796131e28e5 fromimmutable1203 6cd399371a080fed4451a584a70c1658b87af8eb, branchcodex/issue-1211-qualified-face-picked-chord, owncheckout /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. FOURexamplepaths208insertions/11deletions ONLY: newpicked-chord.js/additiveappHTMLREADME. BEFORECODE6095765566/Wikib0b1cad precededcode. Git/GitHub easylogic/cyberuls@gmail.com verified. NoSDK/provider/root/config/manifest/fixture edits/nativepush/PR/publication. OPEN separateexactserialadoptionpending; Rootintegratedchecks separate.
