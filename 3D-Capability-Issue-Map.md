@@ -275,3 +275,7 @@ Each row proves only its named native or display subset. These are existing exec
 ## Mixed workplane native update — #1161
 
 [Executed receipt](https://github.com/barocss/barocss/issues/1161#issuecomment-6094104060) proves native88a37ea3: FIRSTbuild/newflow12cases79mixedrefusals/getters0/public12. Actual583/1158/958 interleaved5 with29affine+22Arc observations, guardedconstructioncentre/no fakeparameters, stableendIDs/closure/edits/lifecycle/source/cold/owned/atomic andglobal128cap. Focused1148 wholeoldnativehash+reflectionerror remains identical. [Scope](CAD-Mixed-Workplane-Sketch). Native-only; shared/renderer/host547/548/generalconstraints/partfeaturehandoff/region/Solid remain open.
+
+## Driving selected linear intent prepared — #1168
+
+[#1168](https://github.com/barocss/barocss/issues/1168) connects existing559 V1 constraint solving with actual1161 authored mixed-workplane reconstruction under CON/SK/PAR. [Wiki-first scope](CAD-Driven-Mixed-Sketch-Lines). Complete selected Line/Polyline points/segments only, unchanged real16point/8segment/32constraint/anchored-integer-distance limits, original seed+constraints and explicit solver-versus-profile IDs retained. DOF/rank applies to selected scalar coordinates; nonlinear/whole-Sketch/region/Solid/renderer scope remains open. Owner contract preparation active, no code or executed pass.

@@ -1,6 +1,6 @@
 # Driving Linear Constraints on Authored Mixed Workplane Sketches
 
-Status: next native child prepared after #1161. No implementation or executed pass. This work belongs to CON under #532/#549/#550 and to the authored SK/PAR roadmap. The commercial target remains all129 requirements.
+Status: #1168 selected after #1161. Exact owner contract preparation is active. No implementation or executed pass. This work belongs to CON under #532/#549/#550 and to the authored SK/PAR roadmap. The commercial target remains all129 requirements.
 
 ## User outcome and actual gap
 
@@ -35,3 +35,7 @@ One affected library build and one new source/solver-IR/request/authored/owned/c
 Candidate ownership is four paths: new native wrapper, additive index/README and new cad-nurbs demo, in a new immutable-parent owned checkout. Existing solver and mixed providers stay unchanged. Primary plus at most two static helpers; root owns one actual execution. Sole Integration adopts an exact immutable delta once and tracks its shared/consumer checks separately.
 
 Native driving lines are one commercial foundation slice. Remaining work includes nonlinear distance/radius/angle/tangent constraints, construction geometry, general mixed constraint graphs, editable feature dependencies, regions/Face/Solid, renderer/editor tools and measured quality. No source-language Sketch/Part syntax, persistent topology, global manufacturing or release certificate is implied.
+
+## Selected next child — #1168
+
+[#1168](https://github.com/barocss/barocss/issues/1168) was created after Wiki2f337e8 and source-backed solver/mixed-document checks. Native parent88a37ea3 is available; shared adoption2ffb259f is verified but integration checks remain pending. The chosen scope is complete selected Line/Polyline profiles and real explicit solver segments. Original seed/constraints remain authored authority; original full-profile/world identities and unselected Arc/Rectangle intent stay intact. Exact schema/API/selection/codec/errors/budgets/reification/counters/paths will be frozen before code. Existing559 and1161 providers need no mutation. No test pass is claimed for this prepared child.
