@@ -1,3 +1,107 @@
+## Pre-code preparation — actual clean base and complete original feasibility
+
+Actual clean merged parent **6cb37048c08ee5c99266111d4fd710636b38e25f**, managed `/Users/user/.codex/worktrees/source-curve-selected-three-1151/barocss`, branch `codex/issue-1151-source-curve-selected-three`; easylogic identity/current policy checked, every tracked original SHA preserved, **zero product paths changed**. Node22offline/frozen/ignore-scripts install0/5.281s/stderr0; own CAD/interop outputs absent.
+
+Private ordinary existing-public-API source probe confirmed all24 unchanged pin-table files/116232bytes. Genuine full editSourceCurveControlPolygon and whole validator (both actual result and parsed original owned JSON), original/candidate whole compile/cold Models3, selected target_curve/index1, unchanged context_curve+context_plane, original domains, sampleCurve129 all six families passed corrected exit0. Own graph158source/0dist. No new selected module, Three adapter/browser/camera/build/declaration acceptance is implied.
+
+Actual quartic/quintic/noop/+0→-0/coldreedit/max64 patch counts4/3/0/1/2/256; changed129sample Float32 scalar values381/382/0/0/380/387. Real signedzero edit retains native firstpole X=-0 while display samples remain equal. Each complete original actually reached existing uniform **PROFILE** refusal. This is the real next-loader admission gap, not only a static assumption.
+
+First private probe exit1 was root's comparator mistake: JSON.stringify→parse erased -0 before comparison. Original unchanged owned JSON spells -0 and JSON.parse preserves it. Correct actual native deepStrictEqual/Object.is comparison and whole validators; save first script/bundle/command/metafile/rawstderr and a distinct corrected run. Corrected stderr1byte is the runner's empty console.error newline, not a provider diagnostic; do not call it empty. Provider originals/product source unchanged. Implementation must never use JSON round-trip as native-bit copy/comparison.
+
+Static helper proposal documents exact new optional `native-selected-uniform-curve`/`three-selected-uniform-curve`, existing seven native diagnostic codes, four-own-key option snapshot, curveId selection/fullmodel+ordinal/unrenderedIDs, copied selected Curve, captured Group/Line lifetime, unchanged legacyoneCurve APIs. It is a design proposal; the final Issue/Wiki contract still requires actual fixed renderer-bound original-hull camera/refusal/commands before any product code. Detailed Wiki: Loader-Source-Curve-Control-Polygon-Three. No Planner assignment/approval wait. Evidence `/Users/user/.barocss-ai/v3/evidence-1151-loader-plan/`, exactprivate commands original-preflight-runner.mjs(first1)/original-preflight-corrected-runner.mjs(corrected0). #801held; no productpush/PR/npm/deploy/release.
+
+
+## Public API design — final camera/refusal/command freeze still required
+
+The following exact proposal is the current design for before-code preparation. It is not an existing implemented/exported module. Primary still fixes the genuine original-hull camera and exact first flow/refusal/commands in both Issue and Wiki before product writes.
+
+## Exact proposed optional public API (minimal)
+
+Two new optionalentries:
+- @barocss/cad-interop/native-selected-uniform-curve
+- @barocss/cad-interop/three-selected-uniform-curve
+
+CPU entry runtime exports exactly parseBaroCadSelectedUniformCurveSource, validateBaroCadSelectedUniformCurveSourceOptions and re-export of the EXISTING BaroCadUniformCurveSourceError. Reuse existing seven code union/options display/quality types; no second error taxonomy or optional rootbarrel engine import. New public types BaroCadSelectedUniformCurveSourceOptions and BaroCadSelectedUniformCurveSourceResult. Existing CPU entry keeps exact threeexports/strict oneCurve/defaults/type/result/error behavior unchanged.
+
+```ts
+interface BaroCadSelectedUniformCurveSourceOptions extends BaroCadUniformCurveSourceOptions {
+  curveId: string;
+}
+// EXACT own keys: sourceVersion, unitsPerMillimeter, uniformCurveDisplay, curveId.
+// EXACT nested keys: version,count. No optional extras/nativeCapacity/grid/legacyadaptive fields.
+validateBaroCadSelectedUniformCurveSourceOptions(input:unknown):BaroCadSelectedUniformCurveSourceOptions;
+parseBaroCadSelectedUniformCurveSource(source:string,options:BaroCadSelectedUniformCurveSourceOptions):BaroCadSelectedUniformCurveSourceResult;
+
+interface BaroCadSelectedUniformCurveSourceResult extends Omit<BaroCadUniformCurveSourceResult,'format'|'options'> {
+  format:'barocad-selected-uniform-curve-preview';
+  options:BaroCadSelectedUniformCurveSourceOptions;
+  selectedObjectIndex:number;
+  curve:Curve;
+  unrenderedObjectIds:string[];
+}
+// inherited mode:'uniform-original-parameter',version1,fullsource/fullModel,
+// curveId/domain/parameters/pointsMM/intervals/positions/quality.
+```
+
+curveId ASCII /^[A-Za-z_][A-Za-z0-9_-]*$/ length1..48, matching actual1134 writer. Nonempty string literal only, no coercion. sourceVersion0/displayversion1/countinteger2..129/units finitepositive. Newselectedprofile explicitly admits actual source0/mm wholeModel1..16objects (counts every unrendered Curve/Surface), selectednativeCurve degree1..5/2..64poles through actualcompiler/math. Fixed16 is not another optional configurablebudget. Names/fields/codes above are suggested exact freeze choices; primary may refine before Issue/Wiki publishes.
+
+One selected Line only; selectedObjectIndex is originalordinal (actual producer index1), not0. unrenderedObjectIds contains all other originalobject IDs inoriginalorder, including bothCurve andSurface. Preserve model.name/version/mm/allobjects/order/IDs/native coefficients and whole source exactly; never emit/extract a profile Source0. Curve field is an independent copied occurrence of the genuine selectedModelCurve (same numeric bits, different arrays/objects). All originalobjects remain model authority; unrendered does not imply invalid or edited. No AST/proof/native edit validator in targetparse itself; whole1134 operation acceptance is the examplehost's separate authority.
+
+Three entry sole runtime class BaroCADSelectedUniformCurveLoader, source/transport/result/options types re-exported TYPEONLY as appropriate. constructor(options), parse(source):BaroCadSelectedUniformCurveThreeResult, loadAsync(url,transport={}):Promise<...>. Result extends selectedCPUresult plus readonly group:Group,line:Line<BufferGeometry,LineBasicMaterial>,dispose():void. No prepared-DTOfactory/revision/originclaim API. Constructor snapshots independentvalidoptions; subsequent inputmutations cannot alter selection/sampling duringURLload.
+
+DetachedoneGroup/oneunindexedLine/129positionvertices/cyan0x28c9eb/.001once/identity originalXYZ. Metadata explicitly {role:'selected-uniform-curve-display-line',sourceVersion:0,lengthUnit:'mm',modelName,curveId,selectedObjectIndex,unrenderedObjectIds:[...],mode,nativeParameters:[...],nativeIntervals:copied,quality:copied}; no adaptive report/pick/topology ID rebinding. Group.name originalmodelname,Line.name originalselectedID (names notglobalidentity). SameID different original/candidate source is disambiguated by result.fullsource/model +host assetqualification, not rewrittenIDs. Sharedtransport asoldclass: validate beforefetch, boundedsource read, actualabortchecks afterread andmicrotask, disposeobtainedresult on subsequentabort/error.
+
+## Getter/copy/result contract
+
+Options: descriptor-safe plain or nullprototype root/nested, exact ownenumerable dataonly; reject symbols/hidden/missing/extra/inherited/class/array/accessors/coercions. Snapshot allfour fields beforecompiler work. Implement strict4-key root admission then pass an independent three-key plain data snapshot into existing public validateBaroCadUniformCurveSourceOptions, retain its genuine OPTIONS errors unchanged; validate owncurveId separately. Don't spread/read unadmitted unknownoptions or structuredClone accessor candidates. Exception during reflectiveinspection is OPTIONS with actualcause like existing80..98. Existing basevalidator always validates3exactkeys, so passing4keys directly is wrong.
+
+Source is an immutable primitive; compileCadModel(source,{sourceVersion:0}) returns independent compiler-owned plain Model. No arbitraryModel/Curve/request DTO accepted by this parser, so no new genericgetter/copy budget forcaller-supplied nativegraphs needed. Actualcompiler sourceUTF16/UTF8 each<=262144, ASTdeclarations16/nodes-values65536/tokens131072/depth3 remain authority. Current oldcore has no32768stringguard. Existingcompiler clone is copyeachoccurrence (data-copy.ts1..6), not a32768limit. Do not add an undocumented tighterbytecap orpromise everylargefile is rendered; actualcompiler diagnostics and numerical sampling guards can stillrefuse.
+
+Retain returned model independently percompile; separately copy selectedcurve knot/weight/pole arrays/points (<=70knots,64weights,64*3coordinates), no JSONserialization. options nestedprofile copied perparse, parameters array own, domain a freshtuple, pointsMMeachfresh3tuple, intervalseachfresh2tuple, Float32positionsown. Noaliases among domain/intervals/points or between curve/model selected occurrence. Changingone return ororiginalconstructoroptions cannot changelaterparse results/otherCPUfields. RendererpositionBuffer may reference thisparse's nativepositions exactly, as existingThree33; disposal doesn't mutate underlyingCPUdata. Quality object copied; existing approximate/adaptivefalse/geometricnot-certified/topologyfalse/Solidfalse semantics stay.
+
+Errorcontract: existing BaroCadUniformCurveSourceError name/code/diagnostics/cause fields and actualseven codes. OPTIONS forstrictoptions/IDsyntax; SOURCE forrealcompilerfailures, diagnostics array fromactualcompile result, causeonlygenuineexception (don't invent failedCadCompileResult cause unlike1134editor); PROFILE foractual validcompiledSource0/mm model/selection/profile mismatch (unknownID, selectedSurface, unsupportedselectedprofile aftercompile); SAMPLING foractualcurveDomain/sampleCurve exception withrealcause; PARAMETERS forinvalid/increasingdomain/strictnativeparameter/endpoints; POSITIONS fororiginal/nonfinite/scaled/F32/nonzero-underflow guards; SEGMENTS forcollapsedconsecutive F32coordinates. DuplicateID/declaration17/malformed/sourcebyteoverflow are actualcompilerSOURCE with DUPLICATE/LIMIT/SYNTAX diagnostics, not syntheticPROFILE. Neverpromise code ofunexecuted sourcefixturenegative beforefirstgenuineprobe.
+
+## Source-pinned implementation / sharing strategy
+
+Actual6cb symbols:
+- native-uniform-curve.ts56..77 private readOptionData;80..98 publicvalidate optionsemantics;102..118 compile+legacy exactlyoneCurve;120..168 real domain/sample/orderedparameter/F64→F32/collapse logic;169..172 retainedfields/quality.
+- three-uniform-curve.ts18..26 constructorsnapshot+publicparse;31..45 realresources/metadata;46..65 capturecompletedownedresources/idempotentcleanup;69..82 boundedsharedtransport andactualabortcleanup.
+- CAD math.ts99..102 curveDomain;203..221 genuine sampleCurve countbounds/endpointparameterAt. Native degree/poles/knots validation math.ts20..52. No new evaluator or interpolator required.
+- source-curve-control-polygon.ts62..68 realwhole request/compile/selection AST/IR/native binding, source48..49 limits/compilererrors;75..104 coefficientedit/candidate/preservation/nativeobservations;107..109 wholevalidator reconstructs all8fields.
+- compiler model-compiler.ts30..42, source-ast.ts34..56 actualSource limits, source-ast.ts158..168 actual16declaration+uniqueID authority; data-copy.ts compiler-onlycopy.
+
+Within the37pathscope, **do not extract/change oldcore**. Share actualpublic CAD compile/domain/sampler and publicoldoptionvalidator/types/errorclass. The newCPUmodule can directly reuse the inspected bounded54-line sampling/admission guard sequence as a local implementation with new wholeModel/selector admission; no fake sampler or source regeneration. Meaningful legacycompatibility tests compare old/new for a genuine singleCurve source and requireoldoneCurve PROFILE for genuineModel3, not mirrorinternalcodeassertions. This duplication is a conservative scope choice; later commonprivatehelper extraction would require addingoldcore+helperpaths and an explicit39path freeze, not a silent37path refactor/public samplerexport. NewThreewrapper copies the already actual resourceconstruction/capture/transport pattern independently, without importing anotherexample ortheoldclass's privatefields.
+
+Owned disposalcaptures originallycompletedGeometry/Material/Group/Line, detachesonlyownedLine/Group, clearsGroupwithoutdestroyingcallerchildren, disposesownedgeometry/materialonce. Caller replacementGeometry/Material staysalive; callerchilddetachesalive. Constructor/runtimeallocationfailure cleanup onlyactuallycompletedobjects; host controlledpartial isnotproof ofGLconstructorfault. ThreeScene/renderer/camera/canvas/marker remaincaller'sresources. CPUfullModel/curve/source/proof readable afterdisposal; noGroup.dispose exists.
+
+## Meaningful genuine controls to freeze / execute later
+
+Positiveonly24 genuineproducerfiles below: entire1134result.reconstructed==saved/wholevalidator/coldalloriginal-candidateModels, alluntouchedASTspan/provenance/patchliteral/nativebit/3originalparameterD0+D1union checks. Six actualfamilies quartic/quintic/noop/signed/coldreedit/64pole256patch. Their sources are Model3; olduniformmuststillPROFILE. Newselectedtarget_curve index1accepts; unrenderedIDs exactlycontext_curve/context_plane; noSurface/otherCurve GPUallocation. Whole original/candidate model/source intact;0..1 resampling notallowed fornonzero domains[-3,7]/[2,12]/[2,4]. Newselectedcount2/129 genuinepublicsampleCurve points/parameters/intervals andF32bitsexact. Zero-sign pole/input/domain retain actualnativebits; evaluatedsamplezeros followrealmath, not fabricated authoredsignsurvival.
+
+Focusedcaller/compatibilitycontrols: strictnullprototypeoptionsaccepted; originaloption+curveId mutationafterconstructor doesn't changepreviouslysnapshotted load/parse; allresults/curveModeloccurrences independent; callergeometry/materialreplacement preservation and callerchildsurvival; one genuine ownsource singledCurve fixture forold/newparity may come from accepted1069world253bytes used onlyasruntimecontrol(not newpositiveproducerdatafiles/sectionclaim). Runtimecontrol source literal pinnedexistingfile or providedmemory fromacceptedtext, freeze provenance andavoid18thadditionaldatafile.
+
+Negative selection/core recipes: missingcurveId/empty-invalidID/selectedIDgetter0/rootunitgetter0/countgetter0/unknownorhiddenfield/symbol/foreignprototype/count1/count130/scale0 =>OPTIONS; validModel3 withmissing_curve orcontext_plane =>PROFILE; originalmixedsource malformed/numericexpression/actualduplicatecurveID =>SOURCE withrealcompiler diagnostics; actual17decl/compilerbytes overflow =>SOURCE actualLIMIT (preciserecipe recheckedbeforecode); F32underflow1e-50/originalnonzero*positiveMINVALUE→0/overflowNumber.MAX_VALUE =>POSITIONS usinggenuineoriginalselected samples; no sourceclamp. Native domain1..1+EPSILON in a permittednegative source mutation with129 samples =>PARAMETERS strictduplicates; entireselectedCurve polesmadeconstant through genuine1134in-memorynegativeedit =>SEGMENTS; distinctnative1..1.00000001 X withallY/Z0 throughactualeditor canproveF32collapse =>SEGMENTS. These last numericalrecipes requireactualprobe beforeerrorfreeze; don'tclaim executedreceipts here. Sameinputrequest/currentaccepted data/files/Scene/frame unchanged.
+
+Editor/wholeproof recipes: validactual1134selectedrequestinvalidweight0/coordinate1000001 =>SourceCurveControlPolygonError/NATIVE realcause; unknownindex/duplicatepole/mixedinvalidbatch/degreeeditextra/getter =>INPUT; actualmissingcurve/wrongkind =>TARGET; ownedsource/model/unselectedSurface/curve/patchrange/originallexeme/replacement/provenance/nativeD1/reportcounter tamper =>OWNED. Preserveactualprovidererrors distinct fromselectedloadererror. Host stale request.source vsaccepted fullsource /validdifferentfileboundwrongmodel =>example SOURCE_BINDING beforetargetallocation, no fakeprovideridentity; controlledafteroneactualdetachedselectedLine=>STAGED_PREPARATION_REFUSAL plusoncecleanup/oldacceptedrefs. No oldsectionUV/proofreusedafterCurveedit, noSolid/globalerror badge.
+
+Actualsharedtransport5cases: preaborted controller nofetch, onProgressfalse, callbackcontrollerabort, throwstandingcallerError identity, onProgressgetter0/TypeError nofetch. PositivecoldURL targetloadfullcandidate (not selectedCurvechild/profile). Recordper-case realHTTP/progress/frames with a settled observation boundary (prior1142ResourceTiming timinggapretained inrootreceipts); do notborrow first1142source/compiledpixels.
+
+## Exactly37 proposedpaths
+
+1 packages/barocss-cad-interop/README.md
+2 packages/barocss-cad-interop/package.json
+3 packages/barocss-cad-interop/src/native-selected-uniform-curve.ts
+4 packages/barocss-cad-interop/src/three-selected-uniform-curve.ts
+5 packages/barocss-cad-interop/test/selected-uniform-curve.test.mjs
+6 packages/barocss-cad-interop/test/selected-uniform-curve.types.ts
+7..13 packages/barocss-cad-interop/examples/source-curve-control-polygon-three-{fixture,checkpoint,observer,verify}.mjs plus source-curve-control-polygon-three.config.mjs/.html/.mjs
+14..37 twentyfour exactfiles below underexamples/source-curve-control-polygon-three-data/.
+
+No oldnative/Three/helper/runtime/rootbarrel/CAD/root/lock/policy/transport/pick/Surface/GLB/doc/otherengines changes. Optionalnewmatchingdev/publishJS/d.ts maps; currentpublickeys retained dynamically ratherthaninherited29hardcode. Newprivatecopyhelper islocalinsideoneownednewCPUmodule, notnewproductpath. Existing1134 resultshape/proof andallnativeauthorreceipts unchanged.
+
+
+---
+
 # #1151 — whole original Source0 selected Curve and source editing
 
 [Issue1151](https://github.com/barocss/barocss/issues/1151). Planned after clean native1142; final before-code API/camera/refusal freeze is preparation work, not implementation acceptance.

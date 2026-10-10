@@ -1,3 +1,11 @@
+## Current #1151 preparation — genuine complete-source feasibility
+
+Actual clean isolated merged parent6cb37048c08ee5c99266111d4fd710636b38e25f/branchcodex/issue-1151-source-curve-selected-three. OfflineNode22install0/stderr0; alltrackedSHAintact/zero productwrites/ownoutputsabsent. Private genuine existing CADeditor+wholeownedvalidators/coldModels+sampler confirmed24 unchanged originalpins/116,232bytes/6families, wholeModels3/selectedindex1/unselectedsiblings exact; graph158source/0dist. Actualolduniformparse refusedeachModel3 with PROFILE. NewselectedpublicAPI andThree/browser/camera are notyetexecuted.
+
+Actualpatches4/3/0/1/2/256 and changedFloat32scalars381/382/0/0/380/387 acrossquartic/quintic/noop/signedzero/reedit/max64. Native+0→-0 differswhile actualsampledisplayremains equal. Firstprivatecomparator incorrectlyJSONround-trippednative−0 andfailed1; directactualnativecomparison+wholevalidators corrected0. Firstfailure/rawstderr/codepreserved. Do notcopy native bits viaJSONroundtrip. Detailed proposedfour-own-keyselectionAPI/copy/error/resourcecontract now in [#1151 Wiki](Loader-Source-Curve-Control-Polygon-Three); finalrealoriginal-hullcamera/refusal/commandsbeforecodefreeze pending, then implementation. No dependency on1142/1138adoption; noProvider/Threeacceptanceinferred.
+
+---
+
 # Current Loader result and next feature — 2026-10-10
 
 ## #1142 native complete; adoption and integration validation pending
