@@ -1,6 +1,46 @@
 # Native Solid mass and stored principal moments in Three
 
-Current: final before-code contract frozen inIssue1131; product firstgate/browserunrun.
+## Current Loader native completion — #1131 / 2026-10-10
+
+[Native receipt](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092559527), [full contract and evidence](Loader-Solid-Mass-Principal-Three). Actual merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d → clean native child667bcac1a8b01e498c239e841c925f1ca5e429af,59paths/1226insertions. **Native complete; own merge and integration validation pending; Issue open.** Supersedes preserved active/unrun1131 history below.
+
+First Node22 gate1/TypeError from verifier panelSources versus agreed panelSourcesMap preserved; one verifier-field correction, distinct correctedgate0/empty stderr. Actual public source/write:false consumer/browser/config161src=154CAD+7interop/0dist;51originals2243273bytes/31CSS/fullsix mass-principal results/wholevalidators. One actual headedChrome155/Three0.186.1/WebGL2 flow passed51HTTP200SHApins/31CSS headers;five geometrycollections/nine native readouts/four selection updates retain full geometry/qualified Models/buffers/Scene/fullRGBA withzero allocation/disposal onselection.17 actual native/target/example refusals/getters0 retain acceptednative/readout/fullRGBA. Cold disjoint total/Body0/Body1 native/Models/buffers/fullRGBAexact; cube numericalnonunique andempty null preserved. All genuine panels independently visible (minimum131pixels), complete visibility restored.36accepted+2controlledpartial=38distinctpairs/actualpeak18/41attemptedparsecalls; geometry/materialeachdispose1/caller0/100greenpixels/CPUreadable/acceptednull.68GLchecks0; productruntimeerrors0/warnings0, actualsolefavicon404 preserved. Screenshots visuallyinspected, ownbrowser/serverclosed. This is native source/Three/file/browser evidence, not fullcompiled/allengine/editor/generalSolid/physicalaxes/registry acceptance.801held; no productpush/PR/npm/deploy/release.
+
+**Next prepared Loader #1089 selected**: actual1069 and1078mergedcode ready. Refine full original section-parent/dualUV context and newpublicThreeuniform entry on its ownactual clean mergedparent beforeIssue/Wikifreeze and code.1078opaquecontextpins are insufficient whole1069proof. Loader owns order/spec/Wiki; Planner gets majorresult only. Integration remains sole shareddevelop/root/lock/policy writer. Optional1125pose-frame code is separate, not a1131prerequisite; no inventedconsumercard withoutrealcaller.
+
+## Native completion — #1131
+
+Actual merged parent **1b8707a887c29ca5bd007fe3e190f1f834aad78d → clean native child667bcac1a8b01e498c239e841c925f1ca5e429af**, one local commit,59ownedpaths/1226insertions. Worktree `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, branch `codex/issue-1131-solid-mass-principal-three`, easylogic <cyberuls@gmail.com>. All59path hashes fixed in private native-committed-paths.json; root/lock/policy unchanged, ownCAD+interopdist absent. Runtime/API/export/adapter/dependency/kernel files unchanged. **Native complete; own merge and integration validation pending; Issue remains open.**
+
+Before code: final Issuecontract6092450954 and Wiki2cf5cc4f3732de8c5a6bfd850c0df70d1b4b0cfb were published on the fixed clean parent. Two transient helpers owned disjoint53/3paths; Primary owned3paths and all actual firstgates/review/repair.51 original coherent1118 files/2243273bytes/31CSS copied without modification; all byte/SHA pins passed. Actual1108/1112/1118 ancestors; no unmerged1114 dependency. Original full Boolean, mass/exact/conversion/PD and selected stored-principal output remain authoritative.
+
+### First failure and bounded correction
+
+First actual Node22 source checkpoint exited1: verifier used `asset.panelSources` instead of agreed `asset.panelSourcesMap`, yielding TypeError at first actual target inspection. First stdout/stderr/sourcegraph/code hashes preserved in node-first and before-first-paths.json. Primary changed only that verifier field. Distinct node-corrected execution exited0/empty stderr. No producer or runtime repair, no hidden overwrite/replay. Private pre-code wrong constructor usage and metadata/observer errors remain separately documented in the frozen contract; they are not accepted product refusals.
+
+### Executed native evidence
+
+- Node22 ordinary public source/write:false preparation of actualconsumer/browser/config, **161ownsrc=154CAD+7interop,0own dist/foreignengines**. Actual independent full native mass/principal reconstruction and whole validators match all six original authored/owned cases, stored selected tensor/measure, exact data/quality/observed clusters and empty nulls. Full operandModel0/sevenobjects and all panelModel0/fiveobjects remain source-qualified. Each genuine panel is oneSurface/fourCurves retained unrendered, default DoubleSide MeshNormalMaterial,2x2grid/4vertices/2triangles/original XYZ/identityposes/.001once/native capacity16.
+- One actual headed **Chrome155/Three0.186.1/WebGL2** flow on own strict Vite5231 at `/packages/barocss-cad-interop/examples/solid-mass-principal-three.html`. **51HTTP200pins/31CSS text/plain+Content-Length**, actual streamed2MiB per-filebound/fullSHA. Browser ResourceTiming observed161sourceURLs/0dist, separately from write:false graph. Fixed900x640camera and caller green marker unchanged.
+- Actual observed button order: rectangular total;17refusals;disjointtotal;Body0;Body1;cube nonunique;empty null;cold disjointtotal;Body0;Body1;dispose twice. **Five geometrycollections/nine full native readouts/four selections/ten callbacks**. Selection changes only validated principal/readout and retains same collection/root/proof/Scene/target references and CPU position-normal-UV-index arrays/data, complete12panels/twoBodies and exact fullRGBA. No target allocation/disposal on selection.
+- **17actual refusals**, correct public error/cause/diagnostic fields and gettercalls0. Twelve native mass/principal,three public Three, two labelled example guards. Accepted rectangular fullnative/readout/Scene/buffers/fullRGBA retained. Controlled staged candidate refusal releases exactlytwo genuine detached pairs; no actual GL allocation-failure claim.
+- Every genuine panel independently contributes actualpixels (minimum131); complete visibility restored after isolated observations. Cold disjoint complete Models/neutral+Three buffers/fullproof/principal/readout/individualcontributions/fullRGBA exact; repeated total/Body views retained. Empty centroid/tensor/principal/axes/uniqueness remainnull; cube/disjoint observed axesUnique=false, no physical/persistent-axis certificate or geometry reorientation.
+- **36accepted results+2controlledpartial=38distinct geometry/material pairs**, actualpeak18,41attempted targetparsecalls counted separately. Repeated owned dispose calls release each38geometry/material exactlyonce; acceptednull/live0. Original whole native/CPU data andnine historical readouts remain readable. Caller Scene/camera/renderer/canvas/green marker survive; allcallerdisposals0/**100actualgreenpixels**. **68actual GL checks all0**. Productruntime errors0/warnings0; the actual sole favicon.ico404 is preserved in console evidence and does not claim an error-free browser console.
+- Actual screenshots visually inspected for rectangle, two disjointBodies and both selections, cube,empty,cold,total/readout andcleanup. Cold Body1 table shows mass.000008kg/centroid[9,9,9]/native stored moments andnonunique report. OwnChrome session closed; only ownVite stopped deliberately (exit130).
+
+Commands: Node22 `node packages/barocss-cad-interop/examples/solid-mass-principal-three-verify.mjs --output EVIDENCE_DIR`; own `pnpm exec vite --config packages/barocss-cad-interop/examples/solid-mass-principal-three.config.mjs`; actual Playwright CLI sessionloader1131 clicks/read-onlysnapshot/screenshots/console/requests. Evidence `/Users/user/.barocss-ai/v3/evidence-1131-loader/` preserves first/corrected execution, exact hashes, all nine native/browser observations, final cleanup and screenshots.
+
+### Handoff and next scope
+
+Integration alone adopts this immutable59-path delta once and records exactmerge plus actual later integratedchecks. No closure from native completion alone. Full library/compiled/allpeertype/otherengine/editorSaveOpen/recovery/generalSolid/manufacturing/physicalaxes/packed801/registry proof unrun. No productpush/PR/npm/deploy/release.801held.
+
+Next existing Loader **#1089**: actual1069merge1f4ba97f95dd0ae009d5e52398149b5127df2faf and1078merge2b5a4d3b04882b04013dfeb4efa1445ed6f3395d are codeavailable. Loader directly refines whole genuine section-parent/dualUV/publicThreeuniform contract and exact clean parent before code.1078opaquecontextpins are insufficient full1069proof. No duplicate Issue, no Planner order/approval request. Optional1125frame-transform availability is separate and not a1131 prerequisite; no consumer card without an actual caller requirement.
+
+
+---
+
+
+Current: native complete667bcac1; actual Node and headed Three browser checks passed after one preserved verifier correction. Own merge and integration validation pending; Issue open.
 
 ## Final before-code contract — #1131 complete Solid property / Three host
 
