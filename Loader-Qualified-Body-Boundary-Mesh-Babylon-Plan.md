@@ -188,3 +188,120 @@ Remaining actual uncertainties: new installed sourcegraph/default Scene material
 Done for this private prerequisite is genuine Node object/copy/cold/context/lifetime evidence ONLY. Public fourteen paths/API/errors/scene guard/ownership/material policy/source-emitted/DTS/headed/cold behavior are frozen later by Root; no SDK implementation before that signal. #801 held/current1254/674/release separate/no productpushPRnpmdeployrelease.
 
 STOP: only this external draft was written; all prerequisites requiring functions remain UNRUN by this writer.
+
+---
+
+## Loader #1382 live owned-work receipt — private Node preparation passed; public/GPU UNRUN
+
+Fixed isolated parent dc133251f835bd4e432586cc580971b440331afd, clean branch codex/issue-1382-qualified-body-mesh-babylon. Before-code contract6100669167/Wiki38ce0f5. Root actual private FIRST runner/child exit0/empty stderr/no functional retry. Actual three unchanged public neutral parses(main/edited/single)+four early guards(JSON/INPUT/INPUT/OWNED),getter0. Complete signed native cold files3 byte/SHA exact, zero reader cold replay. Actual18 independent Mesh/Geometry/StandardMaterial sets; new disabled Scene-registered candidates complete before previous6release, peak12/final0/doublecleanup/all18 originals eachonce. Caller Camera/Sphere/material/geometry/Scene/Engine/canvas0throughproof, separate host teardown.
+
+Observed actual CPU Float32 position+normal/Uint32 indices. **NullEngine actual index DataBuffer is32Bits=false/capacity0**; CPU U32 is not GPU width/readiness evidence. No Scene.render/shader/GL calls. Actual RHFreeCamera and unlit opaque purple material/raw Babylon matrices observed; not borrowed Three target results. Ordinary source graph189CAD+2Interop+498Babylon9.29,0DIST/0otherpeer/noalias. All11827 tracked baseline/current41maps unchanged/clean. Pure complete native/read/report/projection/target/rawfiles Object.is1327922visits/3106 numeric -0 comparisons. Evidence /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/private-first and private-artifact-audit.json. **Public SDK, actual headed WebGL2, emitted, DTS/build UNRUN.** Current1254/674UNRUN/#801HELD/no publication.
+
+Issue receipt: https://github.com/barocss/barocss/issues/1382#issuecomment-6100984516; ONE live #674: https://github.com/barocss/barocss/issues/674#issuecomment-6100984667
+
+---
+
+# #1382 FINAL selected private headed source contract — before executable code
+
+Root selects the exact four external files target-private/index.html, browser.mjs, checkpoint.mjs, vite.config.mjs under /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan. Fixed installed clean author dc133251f835bd4e432586cc580971b440331afd/current41maps/11827tracked/0ownDIST. Actual private Node result above is passed. Actual headed execution remains UNRUN. The following supporting draft is now selected except its historical DRAFT/UNRUN preparation label. No public product/adapter/types/build/emitted changes follow. Use existing ordinary development TS package exports without any source alias; actual peer @babylonjs/core9.29 deep entry excludes prebundle duplicates. HTML must include data:, favicon. Root alone starts FIRST flow after grammar-only writers STOP and independent static review.
+
+Two disjoint writers: checkpoint.mjs owns neutral admission, CPU snapshots/captured target disposal/events; browser.mjs+index.html+vite.config.mjs owns actual engine/camera/RTT/compilation/indexdraw/GL/UI/server. Full four public neutral admissions main/edited/single/freshcold and four early guards only; actual drawElements UNSIGNED_INT required separately from U32CPU. OneRTT stage always attempts state restore in finally with primary error retained. Only genuinely measured pixels/Face visibility/GL/draw/resource/caller/HTTP values can pass. All original six pins/data/source/signs stay exact. No shader/light/normal repair to manufacture visibility. Raw firstfailure then bounded Root repair must be retained. Namedsession/ownport/server only; never otherowner cleanup. Actual graph0ownDIST/0otherpeers; no provider campaign. Source-only private prerequisite;1254/674UNRUN/#801HELD/no product pushPRnpmrelease.
+
+## Selected detailed supporting contract
+
+# #1382 private headed source prerequisite — FINAL DRAFT, UNRUN
+
+Root must publish the private before-code contract before executable writes. This draft reads actual Node receipts and installed Babylon9.29 source only. No import, neutral/provider/codec/engine function, renderer, bundle, browser or test was invoked. Only this draft and headed-static-api-audit.json were written. Public adapter1382 remains proposed. Do not claim actual WebGL2 readiness from NullEngine.
+
+## Fixed available baseline and actual private Node result
+
+Managed qualified-body-babylon-1382/barocss at dc133251f835bd4e432586cc580971b440331afd. Actual private-first Node22 exit0/empty stderr, ordinary source189CAD+2interop+498Babylon/0ownDIST/0otherpeer; graph maps41. Three unchanged public neutral parses, four guards/getter0,18distinctMesh/Geometry/StandardMaterial sets,peak12/final0/doublecleanup each once/caller0. Actual CPU accessors Float32 position+normal and Uint32 index were observed. No shader, material readiness, GPU index width or frame was certified. Keep these counts as Node history, not new headed results.
+
+Original six request/result pins11288189B below are the only data allowlist. Full neutral Read/native8fields/Models16+2/Face6/original sources/qualification/material/D1 C0 unions/F64dimensionlessUV/remaps/gaps/signs stay exact. Actual public parse/read and matching whole validator are used once per eligible admission; no direct Body mesher/evaluator/native campaign or old product example import.
+
+## Smallest external implementation partition after Root freeze
+
+Own exactly four self-contained external files under evidence-body-mesh-babylon-loader-plan/target-private/:index.html/browser.mjs/checkpoint.mjs/vite.config.mjs. Do not copy original data into another private tree; exact six HTTP routes read the immutable donor bytes.
+
+- checkpoint.mjs:explicit ordinary public neutral reader and genuine Babylon Mesh/VertexData/StandardMaterial construction, immediate disabled scene registration, CPU qualification/captured disposal/readout/ledger. Private target creation is not a new public unchecked-token API.
+- browser.mjs:real Engine/RHScene/camera/Sphere/RTT/material compilation/offscreen+visible frame/actualGPU index observation, controls and read-only evidence.
+- index.html:small source UI, ResourceTiming buffer before modules, ready/busy/error guards; only current compact proof displayed by default.
+- vite.config.mjs:configFilefalse, strict loopback original allowlist/ledger, single HTML entry, noDiscovery, exclude @babylonjs/core to avoid duplicate peer identity; use development public exports and no dist alias. If standard public TS resolution needs an explicit source alias, Root freezes exact mappings before execution and records them, not a later silent fallback.
+
+Root alone starts FIRST Vite/headedChrome155 and owns raw failures, clicks, photos saved AND viewed, cleanup and before/after source bytes. Helpers may static syntax only before STOP. No product code/build/public types/compiled mode in this private slice.
+
+## Exact actual material policy and one fixed RH camera
+
+Match Node profile:distinct StandardMaterial perFace,alpha1/transparencyMode MATERIAL_OPAQUE/backFaceCullingfalse/disableLightingtrue/emissiveColor Color3(.48,.36,.96),default depth settings. Caller Sphere own StandardMaterial green emissive[0,1,0],sameopaque policy. No light is needed; adding HemisphericLight now would be an unmeasured policy change. Purple unlit rendering does not visualize/certify native D1 normals; F32 facet-normal buffers are separately checked. No source/pose/style/normal reinterpretation to obtain pixels.
+
+Engine actual WebGL2 only,canvas900×640,noAA,preserveDrawingBuffertrue,hardwareScalingLevel1; record physical deviceDPR separately. No render loop:manual render at actions only. scene.useRightHandedSystem=true,clearColor Color4(16/255,24/255,32/255,1). One real FreeCamera eye[.095,.070,.085],target[.020,.02328125,.00225],upY,ORTHOGRAPHIC,boundsx±.05,y±(.05×640/900),minZ.001/maxZ.5. Actual Node rotation[-.3962029487199344,.7363092597887497,0],rotationQuaternionnull/view+projectionF32 are preserved raw receipt data; actual headed matrices must be recorded anew. No Three quaternion/rounding/pixels or percase fit.
+
+One caller MeshBuilder.CreateSphere diameter.002/segments16 at[-.008,-.005,.005]. Real sphere geometry/material/Camera/Scene/Engine/canvas identities/events remain caller-owned. Observe actual Sphere pixels initially and aftercleanup; never assume prior marker counts. Project all actual candidate positions and actual sphere vertices using this camera, record extents/clipping/facing; a genuine FIRST clipping failure is preserved before Root chooses one bounded harness repair.
+
+## Candidate construction and manual offscreen staging
+
+After actual public neutral admission, construct each new Mesh in caller Scene and disable it immediately in the same synchronous stack, before any await/draw. It is Scene-registered, not a detached Three Group. Assign NEWcopiedF32position/normal and U32index via VertexData without recalculation; retain original F64UV/remaps/nativeD1 in CPU data. Actual geometry/material pointers and arrays must be captured before any release. Each material is separate; no default automatic material substitution or claim of uploaded UV.
+
+Keep prior accepted six enabled and scene/canvas frame intact. Beforevisible admission,await material.forceCompilationAsync(mesh,{useInstances:false}) for all disabled candidate meshes and actual caller marker before its first frame. Record actual completion/error and isReadyForSubMesh for the real submeshes; do not use disabled RTT.isReadyForRendering alone as shaderproof, because ObjectRenderer skips disabled meshes. Material may reject a shader reason string; preserve it.
+
+Own exactly ONE RenderTargetTexture900×640 in caller Scene with options generateMipMapsfalse/doNotChangeAspectRatiotrue/generateDepthBuffertrue/samples1;activeCamera=callerCamera,renderList=candidate six,particles/spritesfalse,useCameraPostProcessesfalse. Do not register automatic customRenderTargets. RTT is a separate host texture/framebuffer, not counted as one of24target geometry/material sets.
+
+Capture caller activeCamera, cloned view/projection matrices, original Scene UBO, viewport/default framebuffer and candidate enabled flags before stage. Public Scene.getViewMatrix/setTransformMatrix/getSceneUniformBuffer/setSceneUniformBuffer and Engine.setViewport/restoreDefaultFramebuffer exist in the pinned declarations; do not restore from private ObjectRenderer fields. Render one actual empty RTT to measure background. Temporarily enable only candidate six for its manual RTT.render(false,false), require actual GPU buffer/draw records, then disable them synchronously immediately afterrender before awaiting RTT.readPixels. ReadPixels must return a real non-null promise/result of expected900×640×4byte shape; compute nonbackground contribution. Never keep candidate enabled across an asynchronous wait on a host with an automatic loop. This host has no loop.
+
+Always attempt list-clear/disabled-flags restore/Scene UBO+activeCamera+view-projection/engine.restoreDefaultFramebuffer/viewportrestore and GL checks in host finally. Normal RTT automatically finishes, but failed RTT source has no internalfinally; explicit host restoration is needed. Keep original stage error/reason object first and append all cleanup errors separately. Onfailure release captured candidate, preserve prior accepted/native/buffers/frame; no artificial shader/fault injection.
+
+Only aftersuccessful offscreen stage+whole CPU qualification recheck, enable allsixnew, dispose captured old Mesh/Geometry/material once, assign accepted/callback and perform actual visible scene.render. Caller camera/scene resource references and matrices must equalbaseline. Priorcanvas is never overwritten by offscreen stage. Measure new6+old6 peak from real constructor/disposal ledger; expected12 is conditional, not transplanted from Node proof.
+
+## Real GPU index and normal/UV observations
+
+Installed ThinEngine.createIndexBuffer normalizes supplied Uint32Array unchanged when caps.uintIndices is true, bufferData uses that array,DataBuffer.is32Bits=true. drawElementsType chooses UNSIGNED_INT when that actualboundbuffer state is32bits. Beforefreeze/publicclaims require real engine WebGL2+uintIndicescap, each target geometry.getIndexBuffer().is32Bits, actual WebGL buffer/isBuffer and perqualifiedFace actual draw type5125. No silent U16 narrowing or getIndices constructor inference.
+
+Observe genuine caller GL instance drawElements/drawElementsInstanced calls by chaining originalmethods and restoring them in finally; use Mesh actual beforeDraw/afterRender observables to qualifycurrentFace, record actual GLenum/count/offset. No globalprototype hook/no manufactured draw/no assumed onecallperFace. Keep callerSphere drawtypes separate. Host observers/delegates must be removed even onfailure. Verify same provided/currentF32positionnormal/U32CPU index values, actual independent buffers and targetposition/normal attributes only. NativeUV remainsCPU Float64 and no uploaded uv vertexbuffer. A shader may optimize unused normals in unlit material; do not assert native normal lighting solely from provided vertexdata.
+
+## One four-admission private headed flow
+
+Read all6HTTPpins once and original request/result associations. InitialMAIN genuinepublicneutralparse→sixdisabledtarget→offscreenqualification→visible. This uses the existing core, not proposed publicBabylonSDK. Caller-only background and greenSphere frame is measured beforeMAIN.
+
+Controls/manualbuttons:#guards→#edited→#single→#cold→#cleanup. Guardbutton may repeat only the four measuredearly neutral roles(JSON malformed}/scale.01/non-stringgetter/cycle) to prove realaccepted Scene/frame retention; no extra eligible whole call. Do not add right-handed/disposed-scene/publicSDKguard outcomes that have not been measured in this preparation.
+
+EDITED thenSINGLE use samecompletepublicparse/staging/nativequalification/camera/style. Cold freshly fetches exactedited request+result2files and publiclyparses it as fourthcompleteadmission; fullRead/sourceText/projection/targetarrays and fullRGBA equalpreviousEDITED, with independent actual newresources. Privatecopy cold from priorNode waszero-reader replay; this headedcold IS a neweligibleparse. Keep scopes/counters distinct.
+
+Dispose targettwice. Capture actual24Mesh/Geometry/StandardMaterial distinctevents/delegatecalls each1/final0,expected4admissions/5callbacks/peak12 conditional. CallerSphere/Camera/Scene/Engine/material/geometry/canvas all0throughproof; caller-onlyRGBA exactlybaseline+actualgreenpixels. RTT texture dispose separately1, notSDKownership. AfterRoot savesproof, actualbrowser/server shutdown is separately namedteardown; callerEngine.disposalafterproof must not falsifythrough-proof0.
+
+No caller material/geometry replacement campaign in this minimal private profile. Ifpublic1382 promises replacement,freeze one boundedpublic-APIafter-frameborrowedcontrol later:Geometry.applyToMesh is supported; direct Mesh.geometry assignment is not. Captured originals muststillrelease once, borrowedcaller resourcesmustsurvive. Geometry.applyToMesh releasesoldassociation without shouldDispose; do not assume automaticold disposal. AdditionalResource/ref countcontracts requireactualmeasurement beforecode.
+
+## Frame/isolation/native evidence and output size
+
+Combined MAIN/guards/EDITED/SINGLE/cold/cleanup frames (six) are retained completeRGBA/base64+FNV32hash and actual dimensions. Measure each6Face in acceptedcontext by temporarilydisabling otherownedMesh whilekeepingcallerSphere; count actual pixel difference againstcaller-only,recordprojectedtriangleareas/facing,restoreflags and requirecombinedRGBAexact. Zero is honesty withprojectionreason,notvisibilityPASS. Do notexport24fullisolatedRGBAcopies. No allfacesvisibleinopaquecombinedclaim; a uniformemissivecolor can make inner-removal colorssame.
+
+Require actualnonzero completeBody/Sphere pixels, main→edited typedpositiondifferences+actualcombinedframechange, coldEDITED byteequal and cleanupcalleronly byteequal. No oldThree orNodepixelborrow. Native approximatefacetnormal/staticC0refusals remainseparate,originalX/Z and18Y+1 nativeedits retainedfullinput.
+
+Readonly window.__loader1382Private.snapshot(includeRGBA=false)/stringifySnapshot(includeRGBA) with ready/busy/error/datasetloader1382Ready,phases/nativeCases3/fullRead+targets/signs,actualresources/eventledger/cold/guards/caller/camera/GL/realindexdraws/sourceURLs/network. Fullnative/rawsource/projectedtypedvalues preservedoutsideDOM; defaultreadoutcompact andfullprooflazy. OriginalthreecompleteReads storedoncepercase pluscoldexactequality witnesses,UUID/time/process/sourceURLs separateoperational observations. Native4MiBcap is not a cap for trusted expanded privateevidence.
+
+## Exact routes, proposed unused port and Root commands
+
+ConfigFilefalse,loopback127.0.0.1,strictport58183 preferred/58184 reserve. Read-only lsof observed no listeners on both ports; notreserved,Rootrechecksbeforelaunch. NamedCLI sessionloader1382-private-body; no globalcloseall/reset/killall or reuse1381session. Rawallowlist /loader1382-data/FILENAME6 returnsoriginaldiskbytes/application-json+UTF8/Content-Length/no-store,GET/HEADonly; /loader1382-ledger metadataonly. Initial6+freshcold2pinnedfileHTTP=8 planned; Rootmeasuresactualmodule/file/ledgertraffic separately. Publicsourceloader graphmust0ownDIST,actualpinnedBabylonWebGLpeer; configexclude@babylonjs/core keepsoneidentity, nofakeDOM.
+
+AfterRootbeforecodepublish andallprivatewriterssyntaxSTOP:
+
+1. Rootchecksbaseline/pins/ports/space/candidatehashes/ownDISTabsent; noownbuild.
+2. Node22PATH `pnpm exec vite --config /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/target-private/vite.config.mjs --host 127.0.0.1 --port 58183 --strictPort` fromfixedmanagedtree;Rootcapturesrawcommand/stdout/stderr/PID.
+3. Existingplaywright-cli namedheadedChrome155 sessionloader1382-private-body opensaboutblank,attachactualnetwork/errorobserverbeforeFIRSTgoto,indexURLloopback58183. Rootwaitsactualready/busyfalse,readsinitialsnapshot,clicksUIguards/edited/single/cold/cleanup once,recordsfullsignedsnapshots/actualrequests--static/statusheaders/bodyhashes/GL/indexdraws. NoPlaywrightdependency/API added.
+4. SaveANDviewMAIN/EDITED/SINGLE/cleanupPNG; retainfirstfailures/rawsource/metafile/commands/results andalloriginal6pins. Disposehostobservers/RTT and prove through-proofcaller0; stoponlyownbrowser/PIDserver,recordseparateteardown.
+
+Completion is measured source-only privateGpu/material/index/camera/ownership readiness, notnewpublicSDK/source-emitted/DTS/build/release acceptance. Rootlaterfreezes1382publicAPI/result/material/liveScene/index/context/ownership/14paths fromactualevidence. No providercampaign/productwrite/GHWiki/Rootmetadatachange here. #801HELD/current1254/674UNRUN.
+
+## Six unchanged pins
+
+- main.mesh-request.json: 1997510 bytes; SHA256 6777a43586cfb0ef6df0f4979f83ec610e37223b98b6294f02cdb8372cb2ae09.
+- main.mesh-result.json: 2783390 bytes; SHA256 30013ca3ff2e04b77388a5c7d5ea2fe1f3ea97c6054089f7491e54ef7ffb2165.
+- edited.mesh-request.json: 2011904 bytes; SHA256 af325a5efddf789fae2c7021db94eb6220fc0a05bf632afeef50dbe96eeb5d65.
+- edited.mesh-result.json: 2806407 bytes; SHA256 241b8ebe23c844f3717110b3d856499ec6e1b6e9cfc5a9aa6a2eda1e40e9bfa0.
+- single.mesh-request.json: 702431 bytes; SHA256 a7cd5e9628940555f6c5c9555491292429536788c4d2dc4af85a3f67dbc3f06c.
+- single.mesh-result.json: 986547 bytes; SHA256 935c30ad1693d27765c6aad0a66613edda9a2904258f3a0bb469b41eaefa627a.
+
+Originaldirectory:/Users/user/.barocss-ai/v3/evidence-qualified-strip-body-mesh-cad2/demo-output/.
+
+STOP: draft/static source audit only; actualheadedworkflow UNRUN.
+
+Frozen before-code Issue: https://github.com/barocss/barocss/issues/1382#issuecomment-6100985223

@@ -205,3 +205,17 @@ Preserve raw FIRSTargv/stdout/stderr/exit/signal/error/metafile/actualsourceclos
 Private measurement readiness only follows actualRoot4+3+7/fulloriginal/cold/ref/error pass. Public14pathreader/source-emitted/DTS/build/nativecommit/scopedadoption/current1254/674/release is later independent contract. #801held/no productpushPRnpmrelease.
 
 STOP: only two external static design/audit files written. All codec/provider/reader/gate outcomes UNRUN.
+
+---
+
+## Loader #1374 live owned-work receipt — private whole Surface knot prerequisite passed; public reader UNRUN
+
+Before-code6100853931/Wikifa1c97b, fixed available isolated dc133251f835bd4e432586cc580971b440331afd reused. Root actual FIRST runner/child exit0/empty stderr/no function failure/retry. Four unchanged full8field results main/secondary/c0/capacity admitted by actual public REPORTONLY validateSourceSurfaceKnotInsertion once each. Three pre-frozen independent mutations(candidateSource/controlPointPatch/C0reason) actually refused SourceSurfaceKnotInsertionError OWNED. Seven dedicated4MiB/1M codec controls actually refused budgets/decodedduplicate/getter/cycle; getter0. Exact seven direct matching whole attempts,8successful decodes/19owncopies, four native-only signed cold files byteexact/zero nativecoldreplay. New matching reader still UNRUN.
+
+Whole Source0/request/three Model objects/selectedfullcontrolnets/unselectedsiblings/domain/knotbits/three exclusive UTF16 AST patches/source reconstruction/native D0/D1/tagged C0 reason/null/numeric -0 retained. C0 observation6 u=-0/v=+0/refused-c0/value null/du,dv difference null. Four original independent tensor DATA unchanged, storedNonzero820/936/21/0, all idealIdentitytrue; no invented storedExact field or new coefficient/oracle campaign. Stored author totals1108observations/2216D0/2216D1attempts/858evaluated/1358refused/32stripcalls remain DATA and not zero actual kernel-work claim.
+
+Independent STATIC review before any function found nonexistent SurfaceD1.normal in consumer; writer removed exact9bytes to match actual point/du/dv, preserved full comparisons. Finalconsumer SHA c387d3e070322b562b7222df8d459d61846fadeeebe43702933d10e3804f9f2e; dedicatedcodec SHA d38734339a0d11a43a688683c6376b2df8b08dc60824ae155750e723e1ead5c5 mechanically exact old451ea4+selectednames/context+2→4MiBcaps ONLY. Old algorithm/depth/perpass1M unchanged. No runtime failure hidden as static failure.
+
+Pure Root artifact Object.is153023visits/11524 numeric -0 comparisons. Eight input pins810965B unchanged; graph189CAD/0interop/0DIST/0peers/noaliases; all11827baseline/current41maps/clean/0DIST unchanged. Evidence /Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/private-first, private-artifact-audit.json and private-independent-static-review.json. Next public contract must be fixed in Issue+Wiki before any product writes. Public API/sourceText/source-emitted/types/build/engine **UNRUN**;1254/674UNRUN/#801HELD/no productpushPRnpmrelease.
+
+Issue receipt: https://github.com/barocss/barocss/issues/1374#issuecomment-6100984875; ONE live #674: https://github.com/barocss/barocss/issues/674#issuecomment-6100985032

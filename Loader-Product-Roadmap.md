@@ -2,7 +2,7 @@
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **12개**다. 기능 Issue 5개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
 최근 완료: #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
@@ -23,11 +23,15 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1381 Three](https://github.com/barocss/barocss/issues/1381) | 구현 중 | #1325의 전체 Body mesh 결과 → 6개 Face Mesh와 독립 CPU 데이터 | Node 준비 검증 통과. 공개 SDK, source/emitted, 파일, 실제 WebGL2, 타입, 자원 해제 검증 후 정확한 로컬 반영 |
-| 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private 계약 고정, 작성 중 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
+| 1 | [#1381 Three](https://github.com/barocss/barocss/issues/1381) | 작성자 검증 완료, 반영 대기 | #1325의 전체 Body mesh 결과 → 6개 Face Mesh와 독립 CPU 데이터 | 공개 SDK source/emitted·파일·WebGL2·180DTS·5 gates 통과. native b257126c. 정확한 로컬 반영 대기 |
+| 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node 통과, WebGL2 계약 고정 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
-| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 의존 코드 사용 가능, reader UNRUN | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 전용 4MiB/1M codec와 실제 whole validator를 준비 검증한 뒤 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
+| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | private whole 검증 통과, 공개 reader 계약 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. 공개 계약을 먼저 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
+
+| 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 계획됨, 상세 준비 계약 작성 중 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 16MiB/4M 별도 codec와 전체 입력 해시·호출·fresh-process 계약을 먼저 고정 |
+| 7 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 사전 이슈 생성, 계획됨 | 전체 degree1..5 interval 결과4개와 proof·실제1134 자료 | CAD1378 실제 0f17e672 채택. 2MiB/1M·14경로·8파일203603B. private 검증 후 최종 계약과 작성 부모 고정 |
+| 8 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 이슈 생성, 계획됨 | 전체 degree1..4→2..5 결과4개와 proof·실제1134 자료 | CAD1385 실제 b946e045 채택. 2MiB/1M·14경로·8파일144846B. lower-multiplicity B-spline 확대 없음 |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 
@@ -39,7 +43,15 @@ Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다
 
 전체 흐름: main owned-read → 입력 거부 4개 → edited text → single text → fresh edited text → 호출자 자원 포인터 차용 검사 → cleanup 두 번. 실제 생성·해제 수와 peak를 기록한다. shader·buffer 준비는 같은 카메라의 offscreen target에서 확인한 뒤 표시 결과를 교체한다. 실패하면 기존 결과와 프레임을 유지한다. source CPU와 headed WebGL2를 build 전에 실행하고, 배포용 JS·타입과 새 headed session을 build 후 실행한다.
 
-SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 예제·observer·config와 원본 데이터10파일을 맡고, 다른 작성자는 검증기1파일만 맡는다. Root가 전체 정적 검토를 한다. Root까지 **가능한 4개 슬롯**을 사용한다. 완료된 SDK 에이전트는 다음 Babylon 준비로 이동했다. 함수·타입·build·브라우저 첫 실행과 최종 Git 기록은 Root가 맡는다.
+SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 예제·observer·config와 원본 데이터10파일을 맡고, 다른 작성자는 검증기1파일만 맡는다. Root가 전체 정적 검토를 한다. Root까지 **가능한 4개 슬롯**을 사용한다. 완료된 에이전트는 다음 Babylon·Surface·Loft·Curve 계약으로 이동한다. 함수·타입·build·브라우저 첫 실행과 최종 Git 기록은 Root가 맡는다.
+
+## 현재 측정 결과
+
+#1381 native 0f4ae421→b257126c. 실제 source와 emitted WebGL2 각각18/18 Face가 관찰됐고 edited2575pixels, cleanup246green pixels, 여섯 전체RGBA가 두 모드에서 같았다. 자원24세트 각1회 해제, caller0. 소스 첫 favicon404는 보존하고 HTML만 수정한 뒤 새 session으로 통과했다. scoped 반영과 current composed acceptance는 별도다.
+
+#1382 Node 준비는 원본3·거부4·자원18세트 통과했다. NullEngine is32Bits=false는 실제 관찰값이다. GPU index 지원을 뜻하지 않는다. 실제 WebGL2 준비 계약을 Issue6100985223에 먼저 고정했다.
+
+#1374 준비는 원본4·whole 변조3·codec7·getter0·signed cold4 통과했다. 실제 일곱 matching validator 시도다. 공개 reader 구현은 최종 Issue/Wiki 계약 후 시작한다.
 
 ## 최근 완료 영수증
 
@@ -67,7 +79,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 ## 다음 요구와 배포 단계
 
-CAD #1378 complete-source interval extraction과 #1373 knot-aligned Loft의 실제 반영 소식이 있다. 이 기능의 전체 결과를 기존 reader가 자동 지원한다고 주장하지 않는다. 엔진 모듈의 현재 작업을 유지하고, 실제 결과 파일·제한·whole validator를 확인한 뒤 중복 없는 후속 계약을 만든다. 공급자 데모를 다시 실행해 새 소비자 결과로 쓰지 않는다.
+CAD1373·1378·1385의 실제 반영을 확인했다. 기존 #1390을 유지하고, canonical ALL-state 중복 검사 후 #1397·#1398을 만들었다. 각 상세 Wiki는 원본 파일·해시·실제 입력·14경로·선행 조건·시작 조건·완료 기준을 갖는다. 모든 새 reader는 아직 공개 실행 전이다. 기존 엔진과 Surface 작업을 유지하며 독립 준비를 병렬로 진행한다.
 
 전체 기능은 입력 계약 → 실제 준비 검증 → Issue/Wiki 계약 → 격리 작성 → source/file/engine/타입 검증 → 로컬 반영의 순서로 완료한다. 의존성이 없으면 다른 독립 작업을 선택한다. 예정 Issue에는 실제 입력, 소유 경로, 시작 조건과 완료 기준을 고정한다.
 
