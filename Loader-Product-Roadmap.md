@@ -1,3 +1,9 @@
+## Current independent Three preparation — #1381
+
+Root fixed [private contract6100268432](https://github.com/barocss/barocss/issues/1381#issuecomment-6100268432) before executable writes. Clean managed0f4ae421/11591tracked/current40maps/offlinefrozeninstall0/ownDISTabsent; actualneutral1325reader available. One helper prepares private actualpublicneutral+Three Node resource/copy/file flow. Two other helpers implement and inspect #1345 private codec/consumer. Root runs FIRST functions. Three Nodeobjects do not certify its later public adapter or shader/browser acceptance. Private1325 WebGL2 evidence remains separately recorded.
+
+---
+
 ## External engine roadmap — three independent target modules
 
 The neutral Body mesh reader is complete in #1325. The next product result is a public API that creates actual engine objects from its six qualified Face chunks. Each engine uses its own optional entry. Existing Source0 loaders remain separate.
