@@ -259,3 +259,10 @@ Three real1134 whole-source Curve edit nodes feed actual1139 independent-weight 
 Deterministic Graph reports retained receipts. Separately validated update transactions retain nonrecursive prior authored document and actual affected/reused/direct calls. Nine active Loft witnesses have135point slots/27 actual V4 C0 D1 refusals. Authored-only cold codec/full Graph+update owned/public8runtime+8types pass. Largest Graph52962/update56892/authored4707 UTF8; actual UTF16 also fits frozen2MiB/1MiB.146 final files/179 sourceinputs/360 hashes and runtime copies retained. [Full frozen contract](CAD-NURBS-Source-Loft-Feature-Graph).
 
 Native handoff sent once; adoption/current-root1254/674consumer/UI/file checks remain separate. G1/G2/smoothLoft/topology/Solid/global numeric/manufacturing/editor/publication remain open. Independent next work is a common-map translated-strip interval Boolean before-code draft, not yet implementation. All129 requirements/eight stages remain.
+
+
+## Exact local adoption — #1316
+
+Integration adopted native `ded1ef68b9877de2b487721bc7228e37daed2865 → 2890765ad18b871f9aa69a3f6106ac6e2617bb91` once at local develop `7b4341ea6cc9d7959121dcd42bff99102141f9f1`. New leaf/demo blobs exactly match native; current index/README retain the exact1316 additions and existing1319/Body/base/end groups. Status: **merged; integration validation pending**. This receipt verifies local Git/source only. Initial demo failure and final qualified native source/update/cold/public flow remain preserved. Current-root Node22/consumer/editor/display/file checks remain pending#1254/#674 and do not gate independent author work.
+
+The own independent-weight piecewise Loft feature and affected-only lifecycle are available from actual merged code. G1/G2/smoothLoft/topology/Solid/global numeric/manufacturing/publication remain open. Next native scope is a restricted common-source-map Y-interval Body Boolean; its contract is being corrected for source-qualified producer-fixed model names before Issue/code freeze. No new Boolean implementation pass is claimed.
