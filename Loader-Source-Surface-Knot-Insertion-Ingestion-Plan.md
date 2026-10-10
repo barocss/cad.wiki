@@ -219,3 +219,160 @@ Independent STATIC review before any function found nonexistent SurfaceD1.normal
 Pure Root artifact Object.is153023visits/11524 numeric -0 comparisons. Eight input pins810965B unchanged; graph189CAD/0interop/0DIST/0peers/noaliases; all11827baseline/current41maps/clean/0DIST unchanged. Evidence /Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/private-first, private-artifact-audit.json and private-independent-static-review.json. Next public contract must be fixed in Issue+Wiki before any product writes. Public API/sourceText/source-emitted/types/build/engine **UNRUN**;1254/674UNRUN/#801HELD/no productpushPRnpmrelease.
 
 Issue receipt: https://github.com/barocss/barocss/issues/1374#issuecomment-6100984875; ONE live #674: https://github.com/barocss/barocss/issues/674#issuecomment-6100985032
+
+---
+
+# #1374 FINAL selected public Surface knot reader contract — before product code
+
+Root selects exact immutable integrated parent a00224258c15e00d0dee04ba82312db207648a92; managed /Users/user/.codex/worktrees/source-surface-knot-loader-1374/barocss, branch codex/issue-1374-source-surface-knot-reader, clean11916tracked/current42development+publishedmaps/ownCAD+InteropDISTabsent. Node22frozenofflineinstallFIRST0/easylogic identity. Actualprivate prereq6100984875/SAME6746100985032:4positive+3OWNED+7codec FIRST0/getter0/8decode19copy/7whole attempts/cold4zero native; full original8pins810965B/153023Object.isvisits/11524numeric-0 retained. PUBLIC product acceptance remains UNRUN.
+
+The following support draft is selected except historical privateUNRUN/proposed labels. Exact API two parse/read functions and Read4fields. Dedicated codec is BYTEEXACT measured d38734339a0d11a43a688683c6376b2df8b08dc60824ae155750e723e1ead5c5 unchanged names/context and4MiB1M caps; copied into ONLY new source-surface-knot-insertion-json.ts. Expose ONLY two readerfunctions/Read/Error/DiagnosticCode by optional source-surface-knot-insertion.ts; internal metrics/codec functions not re-exported. The dedicated Error/DiagnosticCode class is re-exported explicitly unchanged; codec errors retain actual dedicated class/code/message directly without rewrapping themselves. Native refusal wraps NATIVE with original actual SourceSurfaceKnotInsertionError cause object and source-derived OWNED message observed private. Exact ordered profile in support is selected; native/report remain independently mutable, profile/limits/capabilities deeply frozen.
+
+Exact reader order INPUTwrongAPIkind→strictJSON/descriptorcopy quotas→EXACTroot8/report-schema-v0→ONE actual public report-only whole validator→independentactualreport copy→Read4. Input/order/schema refusal has zeroeligible calls; internal kernel/source/D0D1 work is not zero. Do not add D1normal or storedExact tensor flags.
+
+Exact14paths=SDK+codec2/Rootmetadata2/verifier+type2/original8data. SDK writer owns two new srcleaves; consumer writer owns examples verifier/type+8literaldata10; Root only fullparent package.json42→43dev/publishedmap and FULLparentREADME+exactexternal product-readme-suffix.txt 1252B/SHA0b63cadd87d2e86d69fc3a8934140c6b861672d54911245fa8c6b79c10f6751b/27lines. No oldreader/CAD/root/lock/policy/peer/version writes. Integrationsole sharedadopter. Helpers grammar/transforms ONLY thenSTOP; Root FIRSTfunctions/build/type/commit alone.
+
+Public per-mode fixed12positive parse→ownedread→freshsavednativeparse for4roles;3native controls carried exactly from passedprivate;7codec controls plus8early controls in supporting draft =18refusals/30publicattempts/15eligible matchingcalls. Canonical/work publicRECORD envelopes before SCHEMA: {padding:Array(1024).fill(Array(1024).fill(0))} and {padding:Array(16).fill('x'.repeat(262144))}, never rootarrays. Their exactBUDGET phase is UNRUN until Root actualflow; unexpected outcomes preserveFIRST andSTOP. Workperoccurrence1049602 vs1M/owncanonicalunder4MiB; canonicalover4MiB slightheader overhead. Codecerrorcodes inherited as measured private; publicschema/message checks measured actual. Freshsavedparse IS extraeligible call; privatecoldzero replay not transplanted. Genuine source-sourceText/wholeReport/Read/profile/-0/66crossmutablepairs/refusalacceptedretention and allraw/saved8pinSHA exact. Tensor files comparisonDATA only/noindependentoracle replay.
+
+Root first ordinarypublicsource beforeownCAD+Interopbuild (noalias/oldexample/enginepeer; actualgraph), fiveaffectedCADbuild/types+Interopbuild/types/lint, genuinepublishedJS/DTSstrictselectedNodeNext/noEmit/skipLibCheck/0ownsrcfallback/all43maps and samecompiled12+18flow. Native author/publicemitted/declaration/currentcomposed1254/674/publication distinct; rawfirst failures preserved. No productpushPRnpmrelease/#801unhold. Native commit exactparent→child14paths, scopedcurrentadoption separate.
+
+## Selected detailed supporting contract
+
+# #1374 public complete-source Surface knot reader contract DRAFT
+
+Root publishes the final measured contract before product writes. Current Root private FIRST result is UNRUN at drafting; no new codec/provider/private/public outcome is presumed. Only this external design document is owned. No executable, product, build/type/browser/test/Issue/Wiki/commit edits or functions occurred by this writer.
+
+## Actual available input family and measured-result boundary
+
+Private contract pins installed immutable dc133251f835bd4e432586cc580971b440331afd in qualified-body-babylon-1382/barocss;41maps/11827tracked/source distabsent. CAD1363 actual adoptionb8fe1a11 follows618d9dca and contains exact source8927cc43/demo85504c72. This is available provider code, not a Loader pass. Product author parent/maps are selected by Root before final code freeze; do not silently compose a different provider or reuse a stale41→42 count if Root selects another parent.
+
+Four unchanged source result files plus four matching independent tensor files total810965B; pins.json/static-provider-audit.json retain exact original byte/SHA. Result files737716B, tensors73249B. Native full result EXACT8fields request/source/originalModel/model/originalSurface/surface/provenance/report. Oracles are comparison DATA, not inputs to the public reader and not extra matching-validator calls.
+
+## Minimal optional public API
+
+ONE optional entry **@barocss/cad-interop/source-surface-knot-insertion**:
+
+- `parseBaroCadSourceSurfaceKnotInsertion(text:string):BaroCadSourceSurfaceKnotInsertionRead`
+- `readBaroCadSourceSurfaceKnotInsertion(input:unknown):BaroCadSourceSurfaceKnotInsertionRead`
+
+No options, insertion operation, axis inference, default/noop/count, URL/byte overload, renderer, evaluator, tessellation, coefficient/tensor constructor, dispose or public serializer. Existing Curve reader1362 is unchanged and cannot be passed an altered Surface wrapper.
+
+Read EXACT `{native,validationReport,profile,sourceText}`:
+
+- native is an independently copied complete mutable actual `SourceSurfaceKnotInsertionResult`, preserving all8fields, entire original/refined Model3/order/IDs/siblings and selectedSurface/net/weights/bothaxes/strips/provenance/source/fullreport.
+- validationReport is the actual `validateSourceSurfaceKnotInsertion(native)` REPORT-only return, recopied independently. It must equal native.report without mutable reference intersection. Keep incoming full native separately; do not substitute rebuilt report/DTO for it.
+- sourceText is EXACT admitted JSON text for parse, including whitespace/Unicode/newline/formatting; null for owned read. Private saved native text is not assigned to owned read. No invented serialization/token.
+- profile is deeply readonly/frozen role+limits/capabilities only. It is outside native/report and may share only when immutable.
+
+Native types `SourceSurfaceKnotInsertionRequest`, `SourceSurfaceKnotInsertionPatch`, `SourceSurfaceKnotInsertionReport`, `SourceSurfaceKnotInsertionResult` and actual `SourceSurfaceKnotInsertionError` remain CAD authority. Native full3field evaluated D1 values are **point/du/dv**. There is NO normal field in actual SurfaceD1Result. Never add/compute a normal or derivative by inference to fill a refusal.
+
+## Exact guard/code path and error policy
+
+Follow established complete-result reader ordering:
+
+1. Wrong API kind (parse nonstring/read primitive or Array) INPUT, before codec/native work. read accepts an unknown record candidate; no trusted mutable Read token.
+2. Parse rawUTF16→scalarUTF8→strict grammar; finite represented Number/numeric-0/decodedduplicates/scalarUnicode/no BOM/comments/trailing data. Rawovercap cannot be compacted into admission. Descriptor-safe own copy/canonical-0+newline/perpassquota before schema; getters/toJSON/coercions0, plain/null records/densearrays only, no hidden/symbol/foreign/unsupported/cycle. Do not claim universal Proxy safety.
+3. After safe copy require EXACT8root fields and report record with schema=`barocss-source-surface-knot-insertion-report`,version0. Missing/extra root or wrong report schema/version SCHEMA; there is no outer schema/version. Do not duplicate the provider's net/strip/AST/schedule validator in the reader.
+4. ONE matching actual public `validateSourceSurfaceKnotInsertion(native)` call per eligible admission. It internally does real source/compiler/coefficient/D0/D1 reconstruction; the caller makes no extra direct builder/evaluator calls. Static one-callsite evidence plus public attempt ledger is not dynamic kernel telemetry.
+5. Independently copy returned report and return native/report/profile/sourceText. Public parse/read always admit afresh; `read(previous.native)` is a new eligible whole call, not cache lookup. Shape/prototype/getter/quota/schema errors happen before the matching call.
+
+Proposed primary class **BaroCadSourceSurfaceKnotInsertionReadError**, same-name const/type **BaroCadSourceSurfaceKnotInsertionDiagnosticCode**, exactly INPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE,message≤1024. Dedicated codec class already uses this family name; retain actual codeccode/message and original codec error as cause if wrapped in the public layer, consistently with other dedicated readers. Do not leak old Body/Curve/Mesh-family primary names or discard deeper native/plain diagnostic causes.
+Native failure NATIVE with ORIGINAL actual SourceSurfaceKnotInsertionError object as cause. Exact private classes/codes/chains must come from Root FIRST, not forced from source-derived OWNED expectations. Projection/renderer error types are not added because there is no projection or target here.
+
+## Dedicated fixed4MiB/1M family
+
+Use new source-surface-knot-insertion-json.ts copied from Root's measured private-json.ts algorithm once private passes. Internal identifiers proposed to retain frozen private family names:
+
+- SOURCE_SURFACE_KNOT_LIMITS
+- BaroCadSourceSurfaceKnotInsertionReadError/DiagnosticCode const+union
+- parseSourceSurfaceKnotJson/copySourceSurfaceKnotOwnData/sourceSurfaceKnotUtf8Bytes
+- SourceSurfaceKnotJsonMetrics/SourceSurfaceKnotOwnCopyMetrics/SourceSurfaceKnotJsonDecoded/SourceSurfaceKnotOwnDataCopy
+
+These internal codec helpers/metrics are not new public root or optional reader helper APIs. Only readerfunctions/Read/Error/code are exposed by the optional entry. No generic parameterizedcodec framework is introduced.
+
+Fixed limits:{utf8Bytes:4194304,utf16Units:4194304,values:1048576,depth:64,recordFields:64,arrayElements:8192,stringUnits:262144,keyUnits:128}. Raw and canonical native plusLF are distinct constraints; perpass1M occurrencework remains independent of native reconstruction. Old2MiB1MBody/Curve,4MiB4MMesh and12MiB4Minterval families staybyte-identical/currentmaps intact. Do not borrow a compatible small-donor cap as a full-family4MiB claim or widen all existing readers.
+
+Native source strings≤262144/modelobjects≤16/selecteddegree1..5/original selectedpoles≤15→≤16/otheraxis≤16,total≤256/knots≤22/strips≤16/maximumObservations1024/profile≤992 are retained provider limits, not new options. Expanded trusted private audit/typeddeclaration output is not charged against the nativeJSONcap.
+
+## Proposed exact immutable profile
+
+Freeze field spelling/order/labels after Root private facts:
+
+```text
+schema: 'barocss-source-surface-knot-insertion-ingestion'
+version: 0
+nativeSchema: 'barocss-source-surface-knot-insertion-report'
+nativeVersion: 0
+sourceFrame: 'authored-xyz-no-axis-conversion'
+lengthUnit: 'mm'
+parameterFrame: 'original-native-surface-uv'
+ownership: 'independent-copied-cpu-data-gc'
+limits: {utf8Bytes:4194304,utf16Units:4194304,values:1048576,depth:64,recordFields:64,arrayElements:8192,stringUnits:262144,keyUnits:128}
+capabilities: {nativeSourceInsertion:true,copiedWholeReceipt:true,renderer:false,url:false,byteInput:false,publicSerializer:false,dispose:false,genericRefinement:false,globalShape:false,globalBinary64:false,g1g2:false,topology:false,solid:false,manufacturing:false,editorDisplay:false,persistentTopology:false,publication:false}
+```
+
+Profile/deepnestedlimits/capabilities readonly+Object.freeze; native/validationReport independently mutable copied CPU data. Strings may share immutable values; no mutable input/native/report/cross-read/profile aliases. No field is inserted into native or tensor. Preserve native geometricValidity/not-certified/localShapeObservations true and all original falseglobalShape/globalBinary64/topology/Solid/G1G2/manufacturing/editor/persistence/publication flags.
+
+## Full source, AST and tensor role
+
+Original request.source and separatecandidate source are whole literal Source0. Exactlythree exclusive UTF16 AST array-value replacements:weights/control-points/selectedknots-u ORknots-v. Retain start/end/originalText/replacementText/comments/Unicode/CRLF/headers/siblings/nonselected-axis knots. Public reader delegates whole correctness; verifier may reconstruct candidate by applying STORED ranges and compare exact text without compiler/writer calls or regex selection. Native strips already contain original Curve and actual coefficient/homogeneous receipts; do not rebuild strips or Surface from ideal tensor.
+
+All1108stored row-major stations u×v (45/56/15/992), original+refined selectedaxis union and unchanged otheraxis remain unchanged. No Set/refined-only/uniform schedules or parameter normalization. Preserve u=s;v=t and both derivativefactors1. Native author2216D0/2216D1attempts/858evaluated/1358refused/32strip calls are data; they are not a reader directcall counter. Whole native internal work occurs on each eligible admission.
+
+C0 exact witness index6 has u=-0/v=+0/refinedD1 refused-c0/nameError/reasonexactnative/value:null, bothrelativeDu/Dv differencesnull. No normal/isolated-axis derivative/G1/G2 inference or null→0 repair. Full before/refined D1 unions remain exactly original; default native maxima0 do not erase individual refusal slots.
+
+All4tensor artifacts have stored wholeIdealTensorIdentity true and storedNonzero820/936/21/0. They contain cell summaries/witnesses/actualResidualSHA256, not complete residual matrices. Original artifacts have NO actualStoredExact/storedExact flag. Retain fulloriginalcells/hashes/counts/rationalwitnesses as separate comparisondata. If a readout classifies allstoredresidualszero, label it externalDERIVED metadata only; do not addthatboolean/nativecert or falsely mark SurfaceC0 exact because CurveC0 wasexact. No16,692,436oracle-operation or hash recomputation. No extra validator call for tensors.
+
+## Exactly fourteen owned paths
+
+Under packages/barocss-cad-interop:
+
+1.src/source-surface-knot-insertion-json.ts
+2.src/source-surface-knot-insertion.ts
+3.package.json — Root ONLY one optional ./source-surface-knot-insertion development/publishedmap
+4.README.md — Root ONLY full current selectedparentprefix +exactmeasuredsuffixonce
+5.examples/source-surface-knot-insertion-native-verify.mjs
+6.examples/source-surface-knot-insertion-native-contract.ts
+7–14.examples/source-surface-knot-insertion-native-data/{main,secondary,c0,capacity}.{result,independent-tensor-identity}.json
+
+Arithmetic:2newSDK/codec +2sharedmetadata +2verifier/type +8literaldata =14. Filename patterns resolve exactly8originalfiles; no request/source duplicate data copies. Development src/source-surface-knot-insertion.ts; published dist/source-surface-knot-insertion.js/.d.ts. All selectedparent maps+oneleaf preserved; no CAD/kernel/rootbarrel/GPU/Viewer/peer/dependency/version/root-lock-policy/oldreader changes or oldexample runtime imports.
+
+## Bounded source/emitted public flow and call ledger
+
+For main→secondary→c0→capacity, each exact originalresultJSON does:
+1.publictextparse;
+2.publicownedread on fresh originaldata;
+3.private admittednative-only numeric-0+ONE LF save and publictextparse of reopened exactsamebytes.
+
+This is **12successful public reader admissions/12eligible matchingwholecalls** per mode. Public cold is a new eligible admission; private prerequisite cold had0native replay. Fourtensorfiles are data, never fourmoreadmissions. NativeonlysavedfourSHA/bytes equaloriginals. Every admission preservesfull8/independentactualreport/sourceTextrole/profile/stations/AST/net/strips/quality/signs. Across66readpairs/input-native-report mutableintersections0 and localcaller/copy mutationisolation; only frozenprofile sharing.
+
+Retain fullnative/report/profile/sourceText once peroriginalcase in normative signedsummary, plus directwhole value/role/sign equality witnesses for all12admissions insteadofredundant12fulldumps. Exacterror/cause/filedata has no timing,physicalID or normalization. Actualdurations/RSS/work/sourcegraph/generated/DTS counts are separatetelemetry and derived honestly.
+
+### Three native controls carried from selected private recipe, PUBLIC UNRUN
+
+Fresh main source+=' '; main provenance.patches[1].replacementText+=' ' with actual control-points field; C0 observations[6].refinedD1.reason+=' changed' with originalsign/nullpreconditions. Public phaseNATIVE; Root fixes actual nativeerrorname/code/cause/message after private FIRST. Matchingeligibleattemptarithmetic12success+3native=15, not instrumentedkernelcall count. Stop unexpectedacceptance; no source/evaluator/32+16campaign or alternate mutations.
+
+### Seven codec controls with explicit public envelopes
+
+RawUTF16 spaces4194305; rawscalarUTF8 é×2097153; decodedduplicatereportkey; smallplaingetter0; smallancestorcycle; peroccurrencework andcanonicalbytecaps. Private work/canonical root Arrays would hit publicread top-kind INPUT. Freeze these publicrecords BEFOREproductexecution:
+
+- work `{padding:Array(1024).fill(Array(1024).fill(0))}`;
+- canonical `{padding:Array(16).fill('x'.repeat(262144))}`.
+
+Owncopyquotalimit must run before8fieldSCHEMA dispatch, yielding the actualBUDGETcategory if measured. No extra-large-validdonor/aliaspositive native operation is added. Smallgetter/cycle plainrecords also hit the ownedguard before schema. RetainactualdedicatedErrorcodes/causes; do not relabel an INPUT/SCHEMAfail as quota proof.
+
+### Eight proposed early public controls
+
+parse0 INPUT/read0 INPUT/malformedJSON/escapedlonesurrogate/nonfinite1e400/wrong8fieldrootshapeSCHEMA/reportunknownschemaSCHEMA/reportversion1SCHEMA. Combined with3native+7codec proposes **18refusals/30publicattempts/15eligible matchingcalls** per mode. These counts/publicclasses/messages/envelopes are proposalsuntil Rootfinalfreeze; no upcoming private error is assumed. This is bounded coverage, not genericgrammar/nativefailure matrix.
+
+After EACH refusal compare allaccepted completevalues/refsets/signpaths/fullsource/native+report/profile,originalfourwrittenfiles andeightliteralpins. Catchactualerrorbeforeassertions,keepFIRSTraw/partialsignedreceipt; no weakenedassertion/donorrepair/search. Guardphase/callsite/sourceorder determines eligiblework labels,notfake dynamictelemetry.
+
+## Root acceptance and lifecycle
+
+After private4positive3native7codec actuallypass, Root publishes exactproductparent/API/names/errors/cause/profile/optionsnone/14paths/pins/README/currentmapcount/oneflow beforecode. Three disjoint writers can thenwritecode/staticSTOP only; Root ownsFIRSTordinarypublicsourcebeforeownCADinteropDIST/actualcorefunctionflow, affectedfivebuild/type/lintgates, actualpublishedJS+strictselectedNodeNext/noEmit/skipLibCheckDTS/newleaf/allcurrentmaps/0ownsourcefallback and SAME12+18proposedflow. Absolutevirtualconsumer selfguard; no aliases/oldexampleimports/enginepeers/transpilefallback.
+
+Normative rawsource/emitted fullnative/report/profile/sourceText/errorcauses/signedfileSHA/-0 comparison usesObject.is with0mismatch; nevernormalize nativeIDs/numbers/source/flags. Actualcodecwork/nativeinternalwork/processlimits areseparate and notperformanceguarantees. Productnativecommit/exactscopedadoption/current1254/674/SaveOpen/recovery/release remainseparate. #801held/no productpushPRnpmdeployrelease.
+
+STOP: one external design document only. Root private/public outcomes remain UNRUN here until actual receipt is supplied.
+
+Final before-code Issue: https://github.com/barocss/barocss/issues/1374#issuecomment-6101044702

@@ -25,7 +25,7 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node 통과, WebGL2 계약 고정 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
-| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | private whole 검증 통과, 공개 reader 계약 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. 공개 계약을 먼저 고정. 저장 잔차와 이상적 항등식을 구분 |
+| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 공개 계약 고정, 작성 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. actual a002 부모·42→43·14경로·source/emitted12success18refusal 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
 
 | 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 계획됨, 상세 준비 계약 작성 중 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 16MiB/4M 별도 codec와 전체 입력 해시·호출·fresh-process 계약을 먼저 고정 |
@@ -50,7 +50,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 #1382 Node 준비는 원본3·거부4·자원18세트 통과했다. NullEngine is32Bits=false는 실제 관찰값이다. GPU index 지원을 뜻하지 않는다. 실제 WebGL2 준비 계약을 Issue6100985223에 먼저 고정했다.
 
-#1374 준비는 원본4·whole 변조3·codec7·getter0·signed cold4 통과했다. 실제 일곱 matching validator 시도다. 공개 reader 구현은 최종 Issue/Wiki 계약 후 시작한다.
+#1374 준비는 원본4·whole 변조3·codec7·getter0·signed cold4 통과했다. 실제 일곱 matching validator 시도다. 공개 reader 계약을 고정했다. actual a002 부모/current42·14경로·원본8파일·새 codec 4MiB/1M을 사용한다. 공개 실행은 아직 전이다.
 
 ## 최근 완료 영수증
 
