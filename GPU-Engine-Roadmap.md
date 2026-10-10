@@ -205,3 +205,10 @@ Next independent E5 assessment: original caller-time quaternion rotation tracks.
 ## Exact local code adoption — integration validation pending
 
 Sole Integration delivered merge5964c276c90c8537df246def5d6346ce55006c05 for exactnativeb1085b34->6f242adf. GPU independently checked native ancestry and all FOUR final module/index/manual/example blobs equal. Stage **merged; integration validation pending** under674. No native receipt replay; actual currentRoot/consumer/GL/publication remain UNRUN. Rotation1227 proceeds from its own fixed clean parent.
+
+
+## Quaternion rotation native complete; positive local scale next — 2026-10-10
+
+#1227 clean6f242adf->3a056c0f, ONEcommit/FOURownedpaths; FIRST build0/778.8KiB/syntax0/ONE source-public-fileflow0,44accepted/94refused/getters0/proxyreflections2/78exports/GLfalse. [Exact native receipt6096259985](https://github.com/barocss/barocss/issues/1227#issuecomment-6096259985), [contract](GPU-Engine-Rotation-Clips). Original coefficients/keys/-0/nearunit vs derived nlerp/signpolicy/worldbounds/actualrayUV/coldfiles and explicit translation composition provenance pass; validoriginal900/-800 selectedhalfturn FRAMErealTRANSFORMworld1700 retained. Unsampledworldinvalid key notcertified/pre-rejected. Sole Integration handoff delivered once; merged/currentRoot/consumer/GL/publication separate.
+
+Immediate next E5 authoring need: positive local-scale keys. Actual clean3a056c0f manualnonuniformparent[2,3,4] yieldschildX4 fromoriginalX2, originalsource retained/publicsamplerabsent. ValidchildX11 ->parentscale100 actuallyrefusesTRANSFORMworldX1100. All-state995card check:1107nativeacceptedposeunderflow repair appliesoldnative0.001mm displaypath,957Vieweruniform nativebodypose/643nativeeditor/917signedCanvas2D/retiredMotion distinct. Engine scene0 has0.01..100 positive dimensionless locals, no key sampler. Prepare bounded own clip0 plus unchanged complete-scene matrix/normal/Float32 guards, one nonuniformnormal/rayUV/coldfile flow; source geometry never baked/scaled. No unrelatedconsumer/GLwait.
