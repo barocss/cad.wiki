@@ -1,3 +1,21 @@
+## #1238 selected: actual adopted parent and original/native prerequisites
+
+#1222 owned native work is complete and locally adopted at **71b78a8c805fbe0922b39aab160131581f321472**. Existing #1238 is selected directly; no duplicate or Planner assignment gate. Managed `/Users/user/.codex/worktrees/multispan-section-pixi3d-1238/barocss`, clean branch `codex/issue-1238-multispan-section-pixi3d`.
+
+Initial private baseline4885bd13 and first whole-original/native source receipts are preserved under `at-4885-prerequisite`. On receipt of1222 adoption, this still-clean own branch was fast-forwarded to exact71b BEFORE final code contract or product edits. CAD/interop source trees/manifests and whole35 maps remain identical; captured new baseline10158 tracked files. All10158 files remain unchanged and both own dist directories are absent. No inherited/shared dirty work was touched. Offline frozen Node22/pnpm10.11 install succeeded without tracked changes.
+
+At exact71b, first separate Node22 source bundle170ownsrc/0dist and actual original CPU0/.152s accept BOTH saved whole sections and reconstruct fresh complete Object.is-exact results with zero differences. All14 unchanged original222356byte pins and negative zeros remain intact. Fresh JSON files are private analysis only, not replacements or portable authority. Separate actual public neutral profile bundle176ownsrc/0dist and CPU0/.080s pass: World129 samples/128 intervals/387 positions, complete parent Models3+2 and2+1 objects, Surface counts2+1 and1+1, unused Curve siblings retained, eachSurface153vertices/459positions/459normals/768indices/306 F32 nativeUV values. Parent sourceVersion0/.001/countU17/countV9 and omittedcurveDisplay/nativeCapacity; World uniform sourceVersion0/.001/count129. No fake DOM/Pixi engine or product import.
+
+**These are original authority and neutral CPU prerequisites only. Real Pixi target allocation, camera/global camera+lighting context, shader, roots/meshes/material destruction, actual WebGL/World visibility/caller pixels, native17 independent evaluations, refusal/transport/whole product/source-emitted/cold flows remain UNRUN.** Target static plan still has129 sequential Uint16 LINE_STRIP indices/derived shader+Z normals, distinct material per Surface and detached roots; do not borrow Babylon256 line indices, shared materials or frames.
+
+Next prepare actual pinned PixiJS7.2.4/Pixi3D2.5 renderer/Stage/WebGL2 with explicit same caller material.camera/material.lightingEnvironment and preserved Camera.main/LightingEnvironment.main. Prove both whole parents/World actual refs/lifetime, camera/shader/World-onoff/caller frames and real refusal recipes privately, then freeze final exact22-path Issue/Wiki contract BEFORE product code. Product code is unwritten; no example imports/provider repair/new trim/classification/Solid/portable contract. #801held; Integration alone owns shared develop/root/lock/policy. No productpush/PR/npm/deploy/release/broadsuite.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-multispan-section-pixi3d-loader-plan/` retains old/new immutable baselines, actual raw first source commands/metafiles/whole result/native profiles and clean scope. Loader Wiki roadmap/spec are managed directly.1222 merged code availability is separate from its still-pending integrated screen/file/recovery execution. Planner receives major completed/new-card results only.
+
+[Exact-parent prerequisite6096615885](https://github.com/barocss/barocss/issues/1238#issuecomment-6096615885).
+
+---
+
 # Original multi-span sections in Pixi3D
 
 Planned [Issue1238](https://github.com/barocss/barocss/issues/1238). No implementation/targetpreparation/finalcodecontract yet.
