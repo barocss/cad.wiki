@@ -1,0 +1,35 @@
+# First global-island manifold refusal discovery
+
+Issue [#1226](https://github.com/barocss/barocss/issues/1226).
+
+## Status: READY — bounded archive geometry discovery; result UNMEASURED
+
+Parents #1219 [native refusal proof6096160981](https://github.com/barocss/barocss/issues/1219#issuecomment-6096160981), reusable rigid target#1179/family#660. Duplicate search across all Issues with manifold/contact titles found no owner for these three first assembly refusals.
+
+### Question and first consumer
+
+#1219 fixed global face-only model refuses ALIGNED attempted5/accepted4, OFFSET16/15, YAW3/2. All72 archived accepted states have exact three-graph raw parity; failed working bodies were not committed. Which actual sorted pair and manifold branch returns null after unchanged command-free freeintegration? Is the selected normal a box-face direction, an edge axis, or does face clipping produce no retained point?
+
+First consumer: an independently runnable offline archive inspector for the exact three9-body scenes, SI/Y-up, dt1/120, zero restitution, no commands. It reads the immutable1219 archive as caller-supplied data. No world stepping or duplicate candidate campaign. No public contact implementation yet.
+
+### Start and ownership
+
+Original collision/manifold/math/validation APIs are already adopted and unchanged under the21 critical dependency ledger. Exact1219 native archive a37f0c17 and measured580395fc are available. Only this read-only discovery may proceed before its adoption: original code dependencies are adopted; archive is external input validated by hashes, not a runtime API. No physical1219GO is assumed. Public model/CPU/cap/Viewer follow-ups require a separate measured design and interface GO. Current integrated UI is unrelated.
+
+ONLY NEW examples/physics-rigid-manifold-refusal/** in an isolated Physics checkout. Split archive validation, command-free working-pose reconstruction, actual helper inspection, independent geometry reference, controls and evidence. Preserve pending immutable1219 branch and all prior experiments. No package/root/lock/oldexample/shared Integration writes.
+
+### Inputs, output and errors
+
+Verify full27file native manifest, original input/provenance, all three scene reports/raw bytes, exact13LEFloat64 signbits, stable IDs, public state/counters/reference/failure parity and unchanged21 helper hashes. Wrong hashes/layout/nonfinite/missing or mismatched scene/cursor/failure is an explicit consumer error with no result. Label all reconstructed poses as unaccepted working geometry.
+
+Reconstruct only the first refused command-free phase: copy archived last accepted body input; reproduce the exact original no-command angular impulse addition, advanceOrientation, impulse-zero addition, gravity velocity addition and position addition order. Preserve normalized caller floats and static geometry. Do not integrate contacts, warm start, project, mutate archive, run FrozenContactIsland.solve or call world.step. Use original body parser for internal geometry admission/inertia, not bespoke mass assumptions.
+
+Inspect original sorted eligible pairs through the first original non-null detect with original boxFaceManifold returning null. Record pair IDs/order, hit normal/depth/support point, both rotated bases and all normal alignment values, face selection, clipping stage counts/separations and actual null branch. Record earlier successful assembly patches too. A copied read-only clipping observer must return exactly the same null/point metadata as the unchanged helper. Geometry work uses no callbacks into model.
+
+Independent Decimal80/120 OBB SAT and face-alignment reference on the emitted working bodies, all15 axes including every nonzero near-parallel cross product. Compare separation/depth within1e-12m and alignment within1e-12; report original float axis skipping/ties separately. A tied/ill-conditioned closest axis is not silently declared a unique physical feature. Preserve original normal; no renormalizing thresholds or widening face tolerance. Original helper depth is not physical penetration beyond independent reference.
+
+### Validation and disposition
+
+One root-owned source/repeat/genuinecompiled-helper archive consumer; no worlds. Full reconstruction raw bytes and actual null pair/branch must agree. Preserve failed1219 horizon, no stiffness/material/sweep/threshold tuning. Analytical controls cover identity/zero-spin integration, finite gravity/order, rotated-box face and edge axes, clipping empty versus missing-face, archive corruption and input immutability. Freeze observer source and original helper hashes before actual archive analysis. Private observer builds/types and actual own consumer0 required; no new world/product build claim unless actually run.
+
+Completion is diagnostic evidence after exact sole adoption, with pending integrated checks tracked674. If all controls/parity/independent geometry pass, specify one bounded next contact-model contract from observed null branch, without claiming a new engineGO or face-only stability. No refinement/cost/Chrome/Viewer/force certificate/publication/product push/PR/release. Full1179/family660 stayOPEN.
