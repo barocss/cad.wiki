@@ -738,3 +738,18 @@ Later pair correction reopening a solved contact is a direct bounded causal obse
 [Scoped1188closure6095156051](https://github.com/barocss/barocss/issues/1188#issuecomment-6095156051): actual merge **8df9b338c9f18e1bb295ef8bf80e5fa7dfcb787a**, firstparent8edacc93/secondnativea43b0a4a; all50owned modes/blobs and current ancestry verified. Original build/phase/raw/reference proof6095072079 retained. Diagnosticvalid=true, physicalModelGO=false. **Merged; integration validation pending** underOPEN674; current integrated reference/source+compiled/screen/file/recovery not run. No public solver/cap/engineGO or publication.
 
 Existing1191private position stage starts from exact8df9 in isolatedcodex/physics-rigid-position-reference-1191. [Freeze6095156451](https://github.com/barocss/barocss/issues/1191#issuecomment-6095156451) records exact orchestration3ac5de63 and module484abee2 hashes,32fixed sorted-pair sweeps after unchanged response, box-only admission/refusal/copy/stat semantics and original quality/refinement/cost/Chrome gates. Onlynewexamples/physics-rigid-position-reference paths; original21helper hashes unchanged. Private model result is UNMEASURED, notGO; full1179/family660stayOPEN.
+
+
+## Actual position-stage result and next diagnostic
+
+[1191 native NO-GO6095243303](https://github.com/barocss/barocss/issues/1191#issuecomment-6095243303): exact8df9b338 -> clean **768042e2**,2commits/37NEWownedexamplepaths. Measured26a4966a/frozenworld3ac5de63/module484abee2; actual CAD/Physicsbuilds/private strict types0. ONErootcampaign0:9source/repeat/compiled-helpercases and6,087acceptedstates match raw13LEFloat64/signbits/publicmetadata/projectionstats/independentgeometry/firstfailure. Source39src/0dist; compiled0src/21dist, privateworld/module sourceboth. Original65geometry and6two-boxanalyticcontrols plus actualcopy/refusal/disposal/two-boxownflowsPASS.
+
+| Scene | First failed acceptedstep / time | Largest observed pair depth throughfailure | Decision |
+| --- | --- | --- | --- |
+| ALIGNED | 913 /7.608333333s | 1.711412096mm | finitefloorfootprintNO-GO |
+| OFFSET | 495 /4.125s | .710090310mm | finitefloorfootprintNO-GO |
+| YAW | 618 /5.15s | 1.064816062mm | finitefloorfootprintNO-GO |
+
+Positioncorrection meets the observed2mmceiling but does notqualify stable10sstacks. Noexact8sbaseline/last2ssettling/refinement/cost/Chrome/Viewer executed; no tuning. Allraw/fullreports/hashes/graphs/logs/controls/manifest retained atnativeevidence/native-26a4966a. 1191isOPEN/nativecomplete; exactsoleadoptionpending, then **merged; integration validation pending** under674. No publicsolver/cap/API/modelGO or publication.
+
+[Next1197 responsevelocitydiagnostic](https://github.com/barocss/barocss/issues/1197), [detailedplan](Physics-Rigid-Velocity-Diagnostic), isPLANNED from savedOFFSETsteps14/15/16: b3angularspeed.017613/.187241/.002257rad/s with Zsignreversal, b3/b4tangentimpulsenorm.002011/.034402/.000703Ns. Independentacceptedstate maximum pairdepth<=.366mm; producerencounteredcontactdepth~1mm has a differentmeaning. These are descriptive pre8sevents, notsettledfailures or proof ofwarmstartdefect/escapeorigin. Trace onlyunchangedcopied warmstart/pointresponse/positionphases, all36pairs/8passes at3selectedsteps and exactoriginal496acceptedOFFSETsnapshot/rawparity; no solverchange. Exact1191adoption/retainedproof and precisehook/hash/count/refusal/precisionfreeze requiredbeforecode. PublicCPU/GPU/Viewer remainconditional on futurephysicalmodelGO/interfaceadoption. Full1179/family660OPEN. Planner sent only1197number/title.
