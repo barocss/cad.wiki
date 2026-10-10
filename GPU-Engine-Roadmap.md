@@ -159,3 +159,8 @@ Immutable CPU delta delivered once to sole Integration; tool accepted delivery, 
 ## Immediate READY explicit-time dynamic scene source — #1221
 
 [#1221](https://github.com/barocss/barocss/issues/1221), [frozen translation clip contract](GPU-Engine-Translation-Clips), advances E5 from actual generic scene0 without an unrun graphics dependency. Existing manual full-scene parent translation yields expected childworld3->5, but there is no general scene0 admitted authored clip/time/keys/reference sampler. Retired Motion and Viewer qualified native poses remain distinct. CPU source-only localtranslations at callerseconds, original scene/keys/requests and derived complete independently validated scene, exact32tracks/32keys-pertrack/512aggregate caps and real provider causes are frozen before implementation. Root owns core; scoped helper only new flow. No timer, renderer/native edit, new Motion, browser bypass or publication. Start clean687273f3 and proceed immediately after1216 native handoff.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration delivered merge `d7f36e43620467c06005bb56db1d12b5902cb074` for exact native1cde4b44 ->687273f3. GPU independently inspected native ancestry and all FOUR final committed blobs at that merge: equal, including module/index/manual/example. No source/current-root flow was replayed. Native receipt6095962220 remains immutable. Stage **merged; integration validation pending** under674. This supplies1216 code availability to the currently active1221 source task; renderer/pixels/native CAD picking/consumer/publication remain separate.
