@@ -1,0 +1,69 @@
+# Physics 3D engine target
+
+Updated: 2026-10-10. Owner steering: compare our Physics direction with [Box3D](https://box2d.org/posts/2026/06/announcing-box3d/) and make the goal explicit. Parent [#660](https://github.com/barocss/barocss/issues/660); first core qualification [PHYS-ENGINE-00 #1179](https://github.com/barocss/barocss/issues/1179). This page refines the [canonical roadmap](Physics-Product-Roadmap). It does not declare feature parity, a tested performance result or release acceptance.
+
+## Product goal
+
+Build our own, independently usable, renderer-neutral **3D rigid-body engine** for interactive scenes and assembly simulation. A developer must be able to configure different admitted scenes through one coherent public world API. Reliable contacts, joints and fast-body handling must work together in the supported combinations. The engine must handle declared limits and failures predictably, without scene-specific hidden rules.
+
+The first consumer is a developer who loads original CAD display parts or derived render meshes, assigns explicit collision geometry, mass and material, and sees accepted poses and contacts in a real Viewer. The same numerical core must run without Viewer. CAD source and authored constraints remain authoritative; collision proxies and simulation joints/poses are derived. SI metres/kg/s, right-handed XYZ/Y-up, explicit display-mm conversion and caller-controlled time remain the boundary contract.
+
+**Box3D is a capability and quality reference.** Its announcement lists mesh/heightfield/compound collision, CCD, substepping, island graph colouring, wide SIMD, threading hooks, double-precision positions, cross-platform determinism and recording/replay. It also describes the release as alpha. This list is not a published benchmark we have matched. Our CPU/backend choice must follow our measured workload; the goal does not require copying C17 or assuming a browser implementation has identical native throughput.
+
+Engineering CFD/FEM accuracy, material calibration and exact NURBS contact require independent validation. They are separate product tracks, not implied by this rigid-engine target.
+
+## Actual starting point — source audit, no new campaign
+
+Observed Physics native `c9083c717d15643e2f2a989146cb54b50c4de465`; local Integration `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Existing native receipts remain valid only for their stated fixtures. This comparison reads current source; it does not add executed build, numeric, screen or performance evidence.
+
+| Capability | Current source boundary | Core development target |
+| --- | --- | --- |
+| Rigid bodies | Static/dynamic/kinematic kinds; sphere, oriented box and capsule primitives | Configurable admitted scenes, coherent shape/body lifecycle and stable mass/inertia contracts |
+| Contacts | Basic single point; warm-started up-to-four-point box-face manifold in `persistent-box-v1`, at most four bodies | Persistent contact manifolds and stable stacks across declared primitive pairs and orientations |
+| Joints | Bounded fixed/hinge and motor profiles; two-dynamic-body cases restricted to a single sphere pair | Multi-body dynamic joint networks with simultaneous contact and declared reaction/energy limits |
+| Feature composition | Default 32 bodies; `large-v1` 64, excludes joints, CCD and persistent-box contact | Supported combinations tested in one world; limits based on coherent cost/quality bounds |
+| CCD | Selected sphere/static-box, sphere-pair and axis-aligned box/static-box profiles | Fast capsule and rotating/translated primitive coverage; explicit remaining-time, overlap and fallback behavior |
+| Collision geometry | Public shape union has no convex hull, compound, triangle mesh or heightfield | Named consumer -> proxy-loss evidence -> selected convex/compound/static mesh/heightfield admission |
+| Broad phase / sleep | AABB filter over a prebuilt eligible all-pairs list; island sleep in `large-v1` | Spatial candidate generation, islands, sleep/wake and filtering under representative dense/sparse scenes |
+| Runtime | Sequential synchronous CPU; 3,600 accepted steps then refusal; no body add/remove API | Long-lived worlds, explicit body/shape/joint lifecycle, bounded resources and streaming where needed |
+| Replay / precision | Selected bounded command replay, 512 steps /4,096 commands; numeric tolerance comparison; admitted positions have bounds | Defined same-runtime replay guarantee first; portable determinism, large-world precision and restore contracts separately qualified |
+| Parallelism | No public SIMD/worker scheduler | Profile first; only measured bottlenecks justify SoA, WASM/SIMD, workers or GPU solver development |
+
+Primary local audit paths: `packages/barocss-physics/README.md`, `src/types.ts`, `src/limits.ts`, `src/world.ts`, `src/contact-manifold.ts`, `src/joints.ts`, `src/dynamic-hinge-joint.ts`, `src/ccd.ts`, `src/sleep.ts`, `src/replay-session.ts`, `src/replay-compare.ts`. A numerical reference, a public API, exact integration and an actual consumer are distinct stages.
+
+## Ordered delivery checkpoints
+
+| Order | Outcome | Completion condition | Current status |
+| --- | --- | --- | --- |
+| ENGINE-00 | Freeze first reusable-world consumer and compatibility matrix | Exact scenes/units/inputs/errors/thresholds/runtime; supported/refused/unmeasured matrix; next smallest measured gap | [#1179](https://github.com/barocss/barocss/issues/1179), READY for contract discovery; qualification unrun |
+| ENGINE-01 | Reliable primitive rigid world | Different admitted drop/stack/rotation/joint/fast-body scenes use one contract; contact quality, state retention and actual Viewer controls pass | Planned; narrow child Issues follow ENGINE-00, reuse existing #769/#820/#821/#823/#824/#864/#939 evidence |
+| ENGINE-02 | Useful collision geometry | Selected convex/compound/static triangle mesh/heightfield inputs, complete pair matrix, bounds/cooking/invalid-input/refusal tests and observed proxy improvement | Planned after concrete consumer and gap; old #822 no-go remains valid for its original case |
+| ENGINE-03 | Robust articulated and fast scenes | Declared multi-joint network and simultaneous collision/CCD scenes pass anchor/axis/contact/energy and independent sweep checks | Planned; one bounded hinge is not this milestone |
+| ENGINE-04 | Measured scale and long-lived state | Named 256 then 1,024-body dense/sparse fixtures; candidate count, step cost, memory, sleep/wake and long-run lifecycle accepted | Proposed scale targets, UNMEASURED; no claim about arbitrary scene sizes |
+| ENGINE-05 | Reusable library quality | Reproducible replay/restore, copied ownership, source/compiled consumers, documented support matrix, disposal, representative external consumer and versioned API | Planned; exact integration and release acceptance separate |
+| EXTENSIONS | Water/cloth/granular/soft/gas/vehicle/robotics | Independent model GO, consumer contract and quality/cost/screen gates for each family | Existing proofs retained; not substitutes for ENGINE-01 through ENGINE-05 |
+
+The next new numerical implementation question is the rigid-core gap in ENGINE-00. Keep pending native #981/#1065 integration tracking moving. The proposed soft 8x16 budget experiment #826 remains planned until the core first-consumer decision; do not discard its original failures or existing research. Further extension work needs an explicit consumer priority and model gate.
+
+## First qualification contract to freeze under #1179
+
+First fixtures: 16 primitive drops, aligned and offset/rotated eight-box stacks, two separated dynamic hinge pairs in one world, and a fast capsule/thin oriented obstacle. Each fixture must freeze exact body poses, dimensions, mass/inertia, material, command schedule, duration, solver setting, seed, source identity, camera and independent reference. A rejected feature combination is a gap, not a passing simulation.
+
+Proposed gates below are **UNMEASURED targets**. Record them as frozen before tests; preserve failures and do not weaken a gate after observing a result.
+
+- Duration: ten seconds at 1/120 s, unchanged repeat, matched-time 1/240 s refinement where applicable.
+- State: finite accepted values, valid admitted mass/inertia/quaternions, exact step ordering, independent copied state and unchanged prior state on refusal.
+- Stack: peak penetration <=2 mm; vertical drift <=5 mm during final two seconds. Orientation and settling-speed criteria still require exact fixture freeze.
+- Joint: anchor gap <=2 mm and axis error <=1 degree. Independent free-body momentum/energy and dissipative cases require separate declared references.
+- Fast body: no complete obstacle crossing; exact swept/TOI tolerance, initial overlap and remaining-time rules require freeze.
+- Replay: identical accepted fields in the declared identical runtime is a proposed gate. Existing replay uses tolerance; cross-platform bitwise determinism remains separate, unproven work.
+- CPU: first 16-body p95 <=4 ms on a named device/runtime; host main-thread submission <=16.67 ms measured separately. Freeze warmup/trials/timer boundaries/overhead before timing. These are not actual current measurements, GPU completion or FPS.
+- Consumer: affected source and compiled builds plus actual Viewer play/pause/reset, complete ID-to-pose mapping, visible contacts, context recovery and zero leaked owned resources. Screen observation does not replace numerical checks.
+
+Only qualification relevant to the frozen consumer runs. Do not rerun broad campaigns without a concrete remaining risk. Downstream solver changes need measured failure, minimum gap, module ownership and a narrow child contract. Integration owns develop; pending integrated current screen/file/recovery checks stay under #674 and do not erase retained native proof.
+
+## What earns an engine-level claim
+
+A count of closed Issues or passing fixed demonstrations cannot establish this result. Report the tested shape-pair matrix, supported feature combinations, representative scenes, quality limits, exact runtime/hardware and costs. Reproduce the accepted results through public source and compiled APIs. State native, adopted, current-flow validated and published status separately.
+
+“Box3D-equivalent” needs matched workloads and stated coverage, quality and cost comparisons. Until that work is executed, describe our product as an experimental 3D Physics library with the current explicit support matrix, and this page as its development target.

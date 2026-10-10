@@ -558,3 +558,22 @@ Clean parent1063 `483c39a6b65f7f67eb59d8c97f65e215159dc492` → author `4610e0fc
 ## Next Viewer #1174 qualified Face screen inspection — contract preparation
 
 Created after focused all-state duplicate search: [#1174](https://github.com/barocss/barocss/issues/1174). Current1080 six independent Face originals lack a screen-to-source row query;1120/1123 pinned native parameters and1063Shell leaf query are distinct. Reuse actuallyadoptedGPU1072/currentpublic Source-ownedScene/tessellateSurface/prepareMesh/prepareCamera, no phantomprovider/UI gate. Full Source0/sourceId/Face/Model/Surface authority, once-converted derivedtriangles/read-only approximate query/no nativeUV-selection-highlight-raster certificate. Exact API/math/refusals/lifetime/paths/actual criteria must freeze BEFOREcode from immutable1166native4610e0fc. [Detailed planned contract](Viewer-Qualified-Face-Screen-Inspection). PLANNED/CONTRACT PREPARATION only/no code or Viewer screen-query proof. Planner received ONLY new1174title-number-link; no completion/task reply.1001/1005/1041 true provider/model gates unchanged. Prior1080 anomaly stays unconfirmed.
+
+
+## Current Viewer code adoptions and #1174 freeze
+
+New exactlocaladoptions independently checked from actualGitobjects/allnativechildblobs, not incomingintention or ancestor-only assumptions. AppliedfeatureONLY/noShell1063/alignment/provider replay. Currentruntime-browser-sourcecompiled-measurement-fileUI-recovery UNRUN/pending, nofullvalidation/Issueclosure/publication. #1166 now CODEAVAILABLE at9616, historicalownnativeactual unchanged.
+
+|Issue|Actual code adoption|Exact child blobs|Current integrated runtime|
+|---|---|---|---|
+|#1132|`8a45aced744839e47fcfe1390eae303c3001757c`|4/4 verified|UNRUN/pending|
+|#1137|`455d222b513fecdc35b41a7d85a156f7f36e9517`|4/4 verified|UNRUN/pending|
+|#1141|`304198f894f0ece41d40e9d84911ae5b131ab781`|4/4 verified|UNRUN/pending|
+|#1145|`40a888dc982e495dae9cd30738dfb9f87d0e3920`|4/4 verified|UNRUN/pending|
+|#1154|`e3151fd7d6870ee4807919259e08dc424b78a4eb`|4/4 verified|UNRUN/pending|
+|#1157|`7e813349d016911682b355767244cb5fbecb9e0a`|4/4 verified|UNRUN/pending|
+|#1166|`9616f178fdf3fbc4d78d02a8e4c313fa5769e53f`|4/4 verified|UNRUN/pending|
+
+#1174 frozen BEFOREcode fromimmutable1166native4610: namedpickQualifiedFace/copiedfullSourcepins/derivedtriangle-depth-approxambiguity; publicwholeScenevalidate/tessellateSurface/prepareMesh/prepareCamera, once-scale+translate, exact1063numericpolicysharedinternalextraction, strictcurrentCSS/lifecycle. Eightownedpaths/disjointcore-host/rootbuildactual; no provider/root/config changes. [Exactcontract](Viewer-Qualified-Face-Screen-Inspection). No implementation/actual proof yet. Prior1080 anomaly remains unconfirmed and separate.
+
+Before-code1174 receipt: https://github.com/barocss/barocss/issues/1174#issuecomment-6094610216
