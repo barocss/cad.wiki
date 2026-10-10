@@ -605,3 +605,10 @@ See [the detailed contract](Physics-Upright-Capsule-Query#executed-native-public
 [1062actualclosure6092454328](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328): exact49372f48adopts8a→dd8once,82native blobs preserved. Code is actually available and IssueCLOSED, with retained native31/34/28/source+compiled/browser proof. Current merged-head validation is separately pending in674; closure is not a current integrated/full product/publication claim.
 
 Existing1064can consume actual query fields, but movement/ground/slope/step policy needs its own parent830pre-code model and independent behavioral/numeric proof. No public controller begins on query GO alone. No new Issue is needed;1064/1065already describe delivery/actual host. Viewer980stillabsent at49372f48. Shared render/kiosk WIP unchanged.
+
+
+## Next first movement model — draft, no GO
+
+The [private first movement model](Physics-Character-Movement-Model) details the next existing parent830question before public1064code: reuse all four original rest/flat/step/slope scenes, plus blocked headroom/0.15mstep/wallslide/spawnoverlap. Actual adopted query49372f48 is available; motion policy is still **UNMEASURED**. All7accepted scenes must complete240steps and independent geometry/copy/repeat/CPU gates; passing a subset cannot authorize publiccontrollerGO.
+
+The candidate uses explicit gameplay skin/snap/normal-based walkability and a bounded up-forward-down preview. Previewforward distance is inspected only; committed horizontal travel remains within requested velocity×dt. Temporary assist is explicit, bounded and stops only on actual current-pose walkable support. Invalid or expired assist refuses the whole candidate and retains state. No hidden rigid actor, authored-plane projection, untested teleport or rigid-force accuracy is implied. Exact profile/fixtures/policy/refusal/state/hash/metric/helper ownership require a pre-code parent freeze before any example implementation. No package/public controller change or new Issue/Planner message occurred in this planning step.

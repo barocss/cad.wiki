@@ -1,0 +1,63 @@
+# Physics character movement model
+
+Updated2026-10-10. Physics-owned private discovery in existing [#830](https://github.com/barocss/barocss/issues/830), before public [#1064](https://github.com/barocss/barocss/issues/1064). **Stage: selected first question drafted; UNMEASURED; no controller GO.** Actual query code is available at Integration49372f48; [query adoption](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328) is a code dependency, not movement evidence.
+
+## Question and ownership
+
+Can a bounded upright gameplay controller use only the adopted public static-box sweep to walk, reject a steep slope, clear one0.10m step and refuse insufficient headroom while preserving requested horizontal displacement? It has copied controller state and fixed steps. It is not a force-driven rigid actor, a fake dynamic sentinel or a native CAD edit. A step assist is an explicit gameplay rule; its vertical movement is not an engineering force result.
+
+After a pre-code freeze in830, write only NEW examples/physics-character-controller-reference/** on an isolated Physics branch from an exact current adopted parent. Public Physics/controller exports, kernel, old references, manifests, providers and shared Integration stay untouched. The candidate calls actual @barocss/physics createUprightCapsuleQuery; independent geometry references are verifier-only. No new Issue is needed because830/1064/1065already cover discovery/public delivery/actual host.
+
+## Fixed first profile
+
+| Parameter | Proposed first value, UNMEASURED |
+|---|---|
+| Capsule/basis | r0.15m, centreline half-length0.35m, totalheight1m, uprightworldY/XYZ; quaternionidentity |
+| Time | Exactlydt1/120s,240acceptedsteps; no automaticwallclock |
+| Request | Original+X1m/s, RESTzerohorizontal; WALL_SLIDE[sqrt(0.75),0,0.5]m/s; horizontalnorm<=1 |
+| Gravity | [0,-9.81,0]m/s², privatefallvelocity; no mass/inertialforce claim |
+| Skin/snap | Skin0.002m, downwardgroundprobe0.02m |
+| Walkability | NormalY>=cos(10degrees); classifyfromquerynormal, not authoredplane metadata |
+| Step | Maxrise0.10m, previewforward0.152m, previewdown0.12m, temporaryassistmax20frames |
+| Work caps |4slideiterations,32actualpublicqueries/step, no scalarcapoverride |
+| State bounds | Positioncomponentswithin±5m, finitevelocity; actualverticalstepmovement<=0.10m/step; quaternionupright |
+
+Original REST/FLAT/STEP10/SLOPE15 fixtures, starting positions, gravity and requests are reused numerically from raw830. Box DTO conversion preserves each original position/half/XYZW/ID bit. The controller replaces raw dynamics only as a separately labelled candidate; raw model/hash/failures are immutable. No fixture, tolerance, target or warmup search after failure.
+
+## Candidate policy to freeze before code
+
+1. Validate the copied scene and starting pose with the actual public query. Zero-displacement spawn overlap refuses through INITIAL_OVERLAP; do not silently depenetrate or move a rejected start.
+2. Each fixed step clones the full accepted private state, uses the fixed request/gravity, and collects all actual query inputs/results/errors in a local trace. Commit only after all probes and state gates pass. Invalid dt/request/stale/step-cap/query/numeric failure retains position/velocity/support/assist/revision/cursor/trace exactly. Dispose is idempotent.
+3. A movement hit uses normalclosing=-dot(normal,delta). Safe fraction=max(0,toiFraction-skin/normalclosing) whenclosing>0. Do not turn a distance alongtravel into normalclearance. Apply only tested movement; residual motion removes components entering an allowed contact.
+4. For an unwalkable surface, reject incoming horizontal motion using its horizontal normal. Downward gravity into an observed positive-Y unwalkable contact stops in this first policy rather than generating an untested downhill rollout. Mark blocked and not walkable-grounded. This explicit kinematic rule needs independent outcome proof; it is not a claim of rigid slope friction.
+5. Touch0evenaway/parallel is intentional in the adopted query. Replay a departure with one known contact exclusion only when its normaldotmovement>=-1e-12. Re-evaluate every other box. Additional unresolved contact cannot be hidden through scene removal or multiple invented exclusions; refuse the whole candidate when the bounded policy cannot resolve it.
+6. A grounded horizontal block may attempt a step: query up<=0.10m, require full previewforward0.152m clear, then probe down0.12m at the preview point. Require a walkable result and a query-derived target height no more than0.10m above the accepted support height. No authored step height/plane projection substitutes for the query.
+7. If all step probes pass, commit only verified up movement plus the remaining requested horizontal displacement. The forward preview is a probe, never a committed horizontal teleport. Store upcoming support/targetheight and allow temporary assist only while current forward request and fresh preview remain valid, at most20frames. A walkable down hit at the current pose ends assist and supplies real grounded support. Before that hit, changed/reversed/zero request, invalid preview, a blocking headroom/forward probe or expired20frameassist refuses the entire candidate with a private UNRESOLVED_ASSIST/STEP_ASSIST_LIMIT code and retains the previous pose/assist/cursor. No guessed drop or forced support is committed. A candidate cannot cross an untested segment.
+8. Ground snap uses the actual down query and normal; only walkable surfaces may supply grounded/support. Copy returned normals/IDs/revision. Requested horizontal distance remains bounded by speed×dt, including during assist. Report derived actual velocity and separate private fallvelocity so a step lift is not mislabeled continuous gravity integration.
+
+Partial step probes that resolve to blocked or unwalkable simply reject the step attempt and enter the bounded slide rule, without committing any preview pose. Query failures or exhausted work budgets refuse the whole step. Assist cancellation is explicitly a full-candidate refusal; further user input can repair it without changing accepted state. The selected rule is not generic stair/ledge/terrain support. No public controller contract is inferred from it until all frozen discovery gates qualify.
+
+## First scenes and independent gates
+
+| Scene | Fixed source/intent | Proposed acceptance |
+|---|---|---|
+| REST | OriginalrawREST,zerohorizontal, actorY0.505 | X/Zunchanged,upright,aftergroundsettlesYabout0.502;no unexplained drift |
+| FLAT | OriginalrawFLAT |240stepsprogress1.9..2.1m; finite/upright/independentnooverlap |
+| STEP10 | Originalraw0.10mstep | Clear/cross authored step, progress1.9..2.1m, upright; all actual segments probed; no extra requested X |
+| SLOPE15 | Originalraw15degreefloor/start | PeakpositiveXadvance<=0.02m; query-normal rejection, no authoredplane lock |
+| HEADROOM | OriginalSTEP10 plus full ceiling box with bottomY1.055m | No step through ceiling; independent capsule-ceiling separation, blockedinstead ofteleport |
+| TOO_HIGH15 | Originalstep footprint, top0.15m/centreY0.075/halfY0.075 | No successful stepassist or clearance through the0.15mblock; independentseparation |
+| WALL_SLIDE | Originalflatfloor plus wallcentre[0.5,0.6,0]/half[0.05,1,1] | Xwalllimitabout0.298m, Zprogressabout1m; preserve tangentialrequest and no overlap |
+| SPAWN_OVERLAP | Flatfloor actorY0.495m | Exact genuine INITIAL_OVERLAP before any accepted replacement; no outputpose |
+
+Every accepted step must be finite, in public-query bounds, upright<=5degrees and independent capsule-OBB residual overlap<=0.005m, with a recorded stricter1e-6reference check where resolved. Independent Hamilton/piecewise segment-box reference checks all accepted poses outside the solver. Flat/wall planar analytic limits, original surface/corner/quaternion controls and requested displacement constraints provide separate evidence. Do not claim an exact MTD/global CCD theorem from these checks. All7accepted scenes must complete240steps for first-model GO; spawnrefusal is expected. First failure stays visible; no selective passing subset permits public1064GO.
+
+## Evidence and execution gates
+
+- Freeze exact current parent, policy choices, helper fileownership, profile/fixture formulas, inputs, errors, statefields and gates in830beforecode.
+- Own source dependencies resolve actual public query; no source alias/custom condition, candidate-example query import or dummy world. Any new public package change requires separately scoped1064delivery after GO.
+- Save state0/60/120/180/240 plus all first violations and actual query/error traces. Include originalinputs/positions/velocities/supportnormals/assist/revision/cursor in portableLE/hash+sidecars; independent decoder verifies complete buffers, IDs/errors/reference gates and exact repeat.
+- Actual malformed/nonfinite/dt/stale/cap/query-error/afterdispose/caller-copy/step241 controls retain the whole accepted private state. Fault/internal small-cap probes are labelled internal, not genuine publiccap64failures.
+- Two complete runs/scene are exact. Canonical Node after helpers stop numericalwork: one full untimed240step run, then3serial240steptrials, combinedcandidate+allpublicqueries/copiedoutputs p95<=8.33ms. Construction/oracle/hash/IO excluded; save median/spread, counts and every first failure.
+- Conditional actual Chromium public-query/private-controller numerical table/cost/repeat/raw/console/ownedcleanup only after allNodebehavior/numeric gates pass. This is not a rendered Viewer scene.
+- Preserve exact parent→clean measured source→native/first failure relationships. GOqualifies only this first profile; actual public1064implementation/source+compiled/build remains its own gate. Actual Viewer1065poses/pixels/lifecycle/playback is later.
