@@ -1,6 +1,6 @@
 # Original Multi-Span V-Linear Surface–Plane Sections
 
-Status: next source-backed child after native-complete1190. No implementation or executed section yet. Roadmap BREP-03/04/09 under535 and product503. The goal is an actual curved intersection provider with whole coefficient-model dual-UV gap proof.
+Status: [#1201](https://github.com/barocss/barocss/issues/1201) created after native-complete #1190. Before-code contract preparation; no implementation or executed section yet. Roadmap BREP-03/04/09 under535 and product503. The goal is an actual curved intersection provider with whole coefficient-model dual-UV gap proof.
 
 ## Existing providers and unique gap
 
@@ -39,3 +39,8 @@ One new native leaf, additive public index/README and one cad-nurbs source/reque
 Before code, fix every public field, identity, unit, error, copy, work, coefficient conversion, endpoint, observation, file and ownership rule. Then execute one affected CAD build and one real new flow. Compare the complete original source/Model/Surface and World/UV result with independent exact and polynomial controls; preserve first failures and previous files. Output curves above degree3 have separate consumer limits; no display or adapter support is assumed.
 
 After this section provider, proceed to actual original UV trims, split Faces, oriented caps and material Boolean. This child is a useful curved intersection step toward Plasticity-level modeling, not general Surface–Surface intersection, generic Boolean, fillet, STEP Solid exchange or parity completion.
+
+
+## Selected child
+
+#1201 was created after Wiki-first99a5b7e and the fresh961-Issue audit. The owned checkout starts at adopted96e9c260de6687cce587b3b6a57f04de53a26e8c on codex/multispan-vlinear-section-1201. Next: freeze the precise public API, original piecewise basis, shared endpoint/weight policy and actual flow before product code. Integration validation is tracked separately and is not a wait gate.

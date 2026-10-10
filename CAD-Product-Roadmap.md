@@ -657,3 +657,10 @@ Exact `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` → `9030c619884c14788dcd5f3e24
 The existing ten-minute Execute monitor now checks the CAD Issue queue and actual source/build/file/consumer receipts against this roadmap and CAD-Plasticity-Engine-Target. Its cadence, target, name, status and prior prompt are preserved. No duplicate monitor was created. It remains quiet for unchanged progress and reports meaningful completions, failures, direction changes or required actions.
 
 #1190 is adopted at96e9c260 with all native paths/blobs checked. Shared execution remains pending. Before creating its next child, CAD checks existing637/638 circle-wall sections and1069 exact single-Bezier sections so the next task fills a real curved-intersection/UV-trim gap. A roadmap requirement stays open until its complete declared outcome is verified.
+
+
+## Next actual curved-intersection child — #1201
+
+[#1201](https://github.com/barocss/barocss/issues/1201), [original multi-span V-linear Surface–Plane section](CAD-Multispan-VLinear-Plane-Section), was created after source and duplicate checks. It extends the single-Bezier whole-model-gap provider to original piecewise Surfaces and global World/dual-UV curves. Existing637/638 circle-wall sections are preserved and are not counted as missing. A noncircular warped Surface is the independent construction control. Exact derived-weight representation and global work limits remain explicit admission constraints.
+
+This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. General Boolean remains open. #1201 is in contract preparation; no intersection result or consumer support is claimed yet.
