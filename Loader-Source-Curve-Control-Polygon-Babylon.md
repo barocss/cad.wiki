@@ -1,3 +1,15 @@
+## Loader exact #1160 code-adoption acknowledgement
+
+Actual local merge **ba0f26cefdf795bf37ba11533edde10971ea1001**, parents04f68a5c48c2b826f811ae93e5ec7de806dc08df/nativea57f63f80d286c4402797671bf6ea6ee9a5d76f2; originalnative656bb587→a57f63f8/onecommit36paths. Independently verified34newnativeblobs equal, separatelyreconciled README/package preservewholepriorREADME+exactnativesuffix/all33source-publishkeys+otherfields unchanged/addONLYbabylon-selected-uniform-curvenativepair→34. Do not claim conflictingsharedfiles were entire-nativeblob equality. Selected-neutral/transport/CAD1134 Curve-source-editor bodies remain exact unchanged.
+
+**Merged; required current integration validation pending; IssueOPEN.** ImmediateIntegratornotice explicitly precedes currentbuild/CPU/types/source-compiled/browser/coldfile/lifetime checks. Native6094261262/sole6746094261514 retain actualNode22/source-before-dist/publiccompiledtypes/independentsource+correctedcompiledWebGL2 scope/firsttabinterruption/raw48partialledger/12screenshots/13+1/14triples/caller0/32green/81GL0 andCRLFdiff warnings. No gate replay or newcurrentpass/closure from codeadoption.
+
+#1162 stays incomplete dueactualChrome originalArc OWNED64fieldcoefficient/source mismatch, newportableprovider1176 dependency; no completedhandoff/no originalsource regeneration/toleranceworkaround. Next independent1178 PixiselectedfullSource0 planned/readypreparation inactual9e76d317 isolatedparent; its primitiveNode neutral/provider166src0distfirst0, realPixi peerResourceimportfailure1beforeclasses preserved/nofakeDOM, browser target/camera preparation needed. NewTargetkey differs fromthisBabylonentry; finalcleanactualparent/36paths/24pins/SDK/resource/camera/contracts fixedbeforecode. #801held/soleIntegrationsharedwriter/no productpush/PR/npm/release. Static exactaudit evidence-1178-loader-plan/1160-exact-adoption.json; directWiki/spec/roadmap update,no repeat674handoff.
+
+[Exact acknowledgement6094647189](https://github.com/barocss/barocss/issues/1160#issuecomment-6094647189).
+
+---
+
 ## Native complete — complete original Source0 selected Curve/edit in Babylon
 
 **Native complete; local adoption and required integration validation pending; Issue OPEN.** Exact actual merged parent **656bb5873b853c851c1fb4a2a063c0e71d7f842f → a57f63f80d286c4402797671bf6ea6ee9a5d76f2**, one clean easylogic commit/36interoppaths/1169insertions. Managed /Users/user/.codex/worktrees/source-curve-selected-babylon-1160/barocss, branchcodex/issue-1160-source-curve-selected-babylon. All36hashes stable from source-before-dist through sourcebrowser/build/compiled/correctedbrowser/commit; all protected baseline files/root/lock/policy unchanged. Actual24CAD1134originals116232bytes/SHA/CRLF retained. Default stageddiffcheck2/96expectedCRLFwarnings(192rawlines); per-command core.whitespace=cr-at-eol check0, no normalization. No productpush/PR/npm/release.
