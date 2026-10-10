@@ -1,3 +1,11 @@
+## GPU1375 producer contract now frozen; implementation availability still separate
+
+[[GPU-Primitive-Frame-Preflight]] freezes proposed runtime `preparePrimitiveSceneFrame(input, profile='qualified-v2')` and copied/frozen seven-field CPU DTO with `.frame` and independently mutable execution views. It admits existing complete frame0/scene2/options/particles:null/materials and qualified1..4 or viewport-empty profile. Native packet/UV/ID/pose/original data remains distinct from derived F32 positions/normals/U16/bounds; canonical binder fills/defaults/normalizes shader values. DTO is not a trusted token: future mounts/updates re-admit `.frame`.
+
+This exact BEFORE-code producer contract is not an actual new public export/build/API receipt yet. Viewer does not import it until source+emitted code and native qualification exist. Pure preflight will not prove first complete rendered Open; actual first mount/allocation/presentation remains a separate required1375 subclaim with no previous-frame pixel rollback promise. Existing1334 update recovery remains distinct. Viewer1369 four-field request/candidate/budget/light-lifetime preparation and Render-owned authored file CPU work continue independently; no complete V1 transaction or file/render proof is claimed.
+
+---
+
 ## Independent CPU request-family preparation (not implementation)
 
 Root+three bounded helpers prepared one real canonical direct-geometry document transaction fixture: complete2 original assets/all3 native objects each/all6 authored bodies/revisions retained; exactly2 Surfaces+Curve selected by actual interopV2/TEN pins, repeated nativeModel/Surface IDs resolved by asset.a versusasset_b candidate namespace. Two existing authored shader examples pass public compile/IR/lower; explicit camera/light pass public validateMeshOptions. Source190/0dist and ALLpublish0source/151dist CPU outputs match, provider hashes unchanged. This is no MeshMaterialBinding validation, firstMount/atomic/Open or ViewerV1 proof.
