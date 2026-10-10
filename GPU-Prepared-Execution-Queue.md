@@ -518,3 +518,8 @@ Current own native bounds and renderer/picking checkouts are clean. No new READY
 [Actual Source1 Frame delivery](GPU-Source-Scene-Bounds-Plan#actual-source1-frame-consumer-delivered--1323) now records Render native `7e963ddd` / adoption `40da4fe2`, eight exact compared blobs and separate native CPU/default desktop/file evidence. This is actual #1320 consumer delivery; Source2/general/CAD Frame and protected GPU graphics gates are unchanged.
 
 [Body ingestion native delivery](GPU-Source-Qualified-Face-Scene#complete-body-ingestion-native-delivered--1321) now records Loader `57dec186` and preserved full native/copy/source/-0/file authority; exact adoption is pending. #1325 still requires real trimmed-six-Face packet availability. New CAD #1327/#1328 plans have no qualified output receipt and do not establish a GPU producer. No new READY owned grammar/source/backend requirement is identified; preserve actual gates and avoid repeating completed receipts or unchanged Wiki edits.
+
+
+## READY code-only shared-backend picking continuation — #1095
+
+Actual Render click request in #1029 now establishes a concrete need beyond the earlier no-new-requirement snapshot. [Before-code freeze6098449752](https://github.com/barocss/barocss/issues/1095#issuecomment-6098449752) owns six isolated paths from unqualified1297 parent `e8f0fb3b`, preserving1095 donor `93849abd`. Common-backend identity cache/compiler/facade reconciliation is code-ready; it does not imply any renderer qualification or adoption. Root continues backend/public/manual; helpers own compiler and focused source qualifier separately. No new Issue, kernel, callback/strategy or fake geometry route. Original required graphics proof remains genuinely denied and user-owned52215 is preserved.
