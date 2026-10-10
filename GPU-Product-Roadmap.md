@@ -438,3 +438,8 @@ After1103nativeproof/handoff, GPU actuallyreproduced originalcoordinate5e-324 mu
 
 
 1117 native CPU domain adoption COMPLETE clean6249d7e7→716bbf08,3 paths. FIRST affected build/ONE new source-emittedAPI-coldfile flow0:24 accepted/10 refusals, full/partial contact/disjoint/far/empty data and one baseline control. [Exact proof/limits](GPU-Axis-Box-Contact-Buffers#native-separatedcontact-cpu-admission-complete) retains all source/body/shell/lineage/copies and54 exports, actual nativeCONTACT bound for edge/corner union without forged GPU execution.1111 is actually merged d3c57e41; native1117 base blobs matched before handoff. Full rendered presentation is next owned preparation and needs its real GL flow; current policy denial is not bypassed.
+
+
+## Next owned rendered deliverable — prepared #1119
+
+[New1119](https://github.com/barocss/barocss/issues/1119) prepares complete native integer-box Boolean filled rendering after1117 native CPU completion. [Detailed spec](GPU-Axis-Box-Boolean-Renderer) names exact proposedpublicmethods/wholeframe/copy/frame/units/error rules, existingmeshshader/camera reuse, one combineddraw, genuineemptytargets, maximumsteady/peakhandles/bytes, latefailure retention/loss/disposal and ONEfutureactualsource/API/browser/file flow. No old4/6-entry profile is widened and no syntheticSurface/geometrykernel replacesnative authority. Current1095same-target administrator-policy denial remains a genuineGLaccess gate with no restoration evidence;1119 has not invented a new attempt/failure or declared renderedREADY. Beforecode choose the actual compatibleadoptedCPUbase and currentauthorizedaccess. Existingpendingproviders do not turn CPUcodeavailability into a screen/pixel/consumer/publication receipt.
