@@ -1870,3 +1870,191 @@ Reused unchanged navigator/VIEW_SIDES/styles for actual generated Loft and compl
 Node22 builds001 type-check/library/app PASS3. First actual headed source001 and first full public compiled headless001 each PASS five stages on same clean child, pageErrors empty. Seven world directions and keyboard/Custom, full original65 focus, real XYZ Canvas drag/native rebuild, guards/actual empty0/section while suppressed,1440+1000 physical Canvas and native invalid Weight refusal, authored Download/cold picker/native Weight re-edit verified. Compiled12 runtime/11 declarations/public consumer zero diagnostics checked; all21 protected identities and old flows untouched. New-parent public native CPU parse/fullvalidation/authorcodec/factory readiness and static review separate. No1361 test failure;1341 earlier genuine firstfailures/refusals/provider cut differences preserved. No Solid/orthographic/G1G2/manufacturing, OSIME/file-read-fault, recovery/resources/performance/currentRoot/release upgrade.
 
 Next existing Planner-prepared [#1364](https://github.com/barocss/barocss/issues/1364) assembly authoring readiness is being inspected independently: native evaluation/update/serde and actual Viewer assembly route/profile/file/history budgets must be frozen before code. Shared parts/local hierarchical poses and Canvas manipulation need qualified complete source/instance authority. Do not cast native16MiB assembly files to old canonical2MiB files or infer1129 CPU box proofs provide missing1119 Solid GPU renderer.
+
+
+### 2026-10-11 — actual1361 adoption and final1364 pre-code freeze
+
+#1361 actual local adoption `be10f2ecca04800b0d344dc93a855e74d04fc305` verified: all three native0d8a7ec7 blobs exact; all21 protected identities unchanged across adoption relativepremerge b976. Leaf CLOSED. Evidence `/Users/user/.barocss-ai/v3/evidence-cad-editor-loft-views/adoption-locally-verified.json`, SHA2561750f54760bbc49eacc103f661d189811b5fde3fb9ae384db2c511ce3f98a646. Native cut provider tree differences remain separate from currentRoot acceptance. Shared render/recordings WIP preserved.
+
+Existing [#1364](https://github.com/barocss/barocss/issues/1364) now selected on actualcleanbe10 after source/native CPU and one actual HEADLESS publicViewer prototype. Exactfourteen paths/publicRoot+React seams/physicalread verification-only/CanvasLOCALparent axes/history/file limits frozen below before product code. Existing Planner proposal retained in Issue; no newIssue/ACK/approval.
+
+# FINAL PRE-CODE FREEZE for existing #1364: native Assembly local pose, hierarchy and Canvas axes
+
+Owner selected after actual1361 adoption; immutable clean parent be10f2ecca04800b0d344dc93a855e74d04fc305, reused attached cad-editor-inspector-compact/barocss. No product edits yet. Existing native863/876/1015/Viewer997 differ from this editor leaf; no new Issue or ownership transfer.
+
+## Exact fourteen owned paths
+- packages/barocss-cad-editor/src/assembly-types.ts
+- packages/barocss-cad-editor/src/assembly-session.ts
+- packages/barocss-cad-editor/src/index.ts
+- packages/barocss-cad-editor/README.md
+- packages/barocss-cad-editor/src/react/assembly-editor.tsx
+- packages/barocss-cad-editor/src/react/assembly-translation-handles.tsx
+- packages/barocss-cad-editor/src/react/index.tsx
+- packages/barocss-cad-editor/src/styles.css
+- apps/cad-editor/src/app.tsx
+- apps/cad-editor/src/assembly-app.tsx
+- apps/cad-editor/src/assembly-file-actions.ts
+- apps/cad-editor/src/file-actions.ts
+- apps/cad-editor/fixtures/assembly-authored.cad-assembly.json
+- apps/cad-editor/flows/assembly-authoring-flow.mjs
+
+No changes to protected23 paths/trees, old sessions/types/handles/nav/projection/flows/checkpoint, providers, manifests/lock/AGENTS or shared root. Primary owns barrels/README/styles/app/Assembly host/files. Session helper owns two new Root files; Bridge two new React files; Inspector exact new fixture+flow. No concurrent same-file edits, helper commit/browser/package build/remote. Max3 helpers+primary. Existing native branches/first failures retained.
+
+## Actual readiness
+
+Exact complete original examples/gpu-scene/fixtures/assembly-revision0.json copied externally,4207bytes/SHA2564657ece41355db1870447efa0120f30c497ffa1b5b38dbe94de765d53176819b. One complete part document, two assets, three bodies, six instances; display explicit child/surface_grandchild/shared_root/asset_b_instance; hidden parent/xyz_order_root remain tree/file/native authority. Native part codec1827bytes, originalSource354+167bytes; four native authored snapshots16821bytes total/max4208. Native CPU readiness PASS5 atb976, all relevant/current nativeCAD/Viewer/Interop/GPU trees equal selectedbe10. Preserve first CPU harness wrong validatePoint signature and corrected native complete validation.
+
+Actual HEADLESS publicViewer prototype PASS6 atcleanbe10: whole6/nativeparts kept; four distinct qualified namespaces; child localX3→5 with parentZ90 makes worldY4→6 and descendant follows; other shared source/placement unchanged; actualRGBA3862→4377; coldnativecodec reload exactframe; native-valid world10005 candidate genuinely refused actualViewer10000 cap; priorRGBA/state retained then explicitfullAssembly/camera/selection compensation exact. Browser/context/server52118 closed. Readiness receipt browser-probe-002.json SHA2564fdfa8f2acbcf056d7c83854efa91c9b2497f277f19c5489eef27ec34e07e93f. First browser001 external wrongpackage path stoppedbeforeGPU and remains. No session/UI/history/gesture/compiled acceptance yet.
+
+## Exact public Root seam
+
+Export factory plus TEN types: CadEditorAssemblyPoseField, Display, SessionOptions, OpenOptions, Selection, SelectedInstance, Pending, Candidate, Snapshot, Session (all CadEditorAssembly prefixes). Use actual native aliases internally; do not export redundant editor copies of nativeDocument/Result/Matrix/Report. Existing CadEditorDownload is actual shared token/text/filename type. No invented native options or updater transaction/report.
+
+```ts
+import type {
+  CadAssemblyV0, CadAssemblyResult, CadAssemblyPlacement,
+  CadAssemblyEvaluatedInstance, CadAssemblyInstancePointQuery,
+} from '@barocss/cad';
+import type { CadEditorDownload } from './types.js';
+
+// A qualified identity tuple from an existing public native query schema.
+export type CadEditorAssemblySelection = Pick<CadAssemblyInstancePointQuery,
+  'assemblyId' | 'assemblyRevision' | 'instanceId' | 'reference'>;
+export type CadEditorAssemblyPoseField =
+  'xMM' | 'yMM' | 'zMM' | 'rxDeg' | 'ryDeg' | 'rzDeg' | 'parentId';
+export interface CadEditorAssemblyDisplay { instanceIds: string[] }
+export interface CadEditorAssemblySessionOptions {
+  // Required at construction. No fabricated native options object.
+  displayInstanceIds: string[];
+}
+export interface CadEditorAssemblyOpenOptions {
+  displayInstanceIds: string[];
+}
+export interface CadEditorAssemblySelectedInstance {
+  binding: CadEditorAssemblySelection;
+  instance: CadAssemblyEvaluatedInstance;
+}
+export interface CadEditorAssemblyPending {
+  target: CadEditorAssemblySelection | null;
+  fields: Partial<Record<CadEditorAssemblyPoseField, string>>;
+}
+export interface CadEditorAssemblyCandidate {
+  token: string;
+  baseGeneration: number;
+  baseDisplayGeneration: number;
+  kind: 'apply' | 'open' | 'undo' | 'redo' | 'display';
+  result: CadAssemblyResult;
+  display: CadEditorAssemblyDisplay;
+  selectionTarget: CadEditorAssemblySelection | null;
+  // Deliberately no fabricated transaction or updater report property.
+}
+export interface CadEditorAssemblySnapshot {
+  mode: 'assembly';
+  accepted: CadAssemblyResult;
+  generation: number;
+  displayGeneration: number;
+  display: CadEditorAssemblyDisplay;
+  selection: CadEditorAssemblySelectedInstance | null;
+  pending: CadEditorAssemblyPending;
+  candidate: CadEditorAssemblyCandidate | null;
+  history: { index: number; count: number; bytes: number;
+    canUndo: boolean; canRedo: boolean };
+  dirty: boolean;
+  downloadStatus: 'Not downloaded' | 'Download started';
+  disposed: boolean;
+}
+export interface CadEditorAssemblySession {
+  getSnapshot(): CadEditorAssemblySnapshot;
+  subscribe(listener: (snapshot: CadEditorAssemblySnapshot) => void): () => void;
+  selectInstance(instanceId: string,
+    binding?: CadEditorAssemblySelection): CadEditorAssemblySnapshot;
+  stagePoseField(field: CadEditorAssemblyPoseField,
+    raw: string): CadEditorAssemblySnapshot;
+  discardPending(): CadEditorAssemblySnapshot;
+  prepareApply(): CadEditorAssemblyCandidate | null;
+  prepareDisplayInstances(instanceIds: string[]): CadEditorAssemblyCandidate | null;
+  prepareOpen(authoredText: string,
+    options?: CadEditorAssemblyOpenOptions): CadEditorAssemblyCandidate;
+  prepareUndo(): CadEditorAssemblyCandidate;
+  prepareRedo(): CadEditorAssemblyCandidate;
+  acceptCandidate(token: string): CadEditorAssemblySnapshot;
+  cancelCandidate(token: string): void;
+  serializeAccepted(): CadEditorDownload;
+  markDownloaded(token: string): void;
+  dispose(): void;
+}
+export function createCadEditorAssemblySession(
+  document: CadAssemblyV0,
+  options: CadEditorAssemblySessionOptions,
+): CadEditorAssemblySession;
+```
+
+Factory explicit0..4 own unique known IDs, normalized authored instance order; all native0..32/parts1..4 retained. Factory initialselectionnull, generation/displayGeneration0, history1, dirtytrue. Source/canonical embedded standalone serializeCadDocument must actually enforce2MiB perpart; native serialize/parseAssembly16MiB UTF8 AND UTF16 exact. No old canonical2MiB wholefile or invented2MiB runtime-result cap.
+
+Open native parse/validate first. With explicit options use declared0..4 IDs. Omitted options autoall only incoming0..4;5..32 requires explicit subset, never silentfirst4/fallback. Host incoming5+ presents display choice unless current explicit four all exist and user confirms that same declared subset; exactfresh parser/source checks before accepted-unsaved decision. All instances retained. Open resets selectionnull/history1/dirtyfalse/captures, increments both epochs. Zero display is legal actualViewer.clear/empty; nativezeroinstances still retains part docs.
+
+Selection binding exactnativefour fields/all qualifiedref fields; optional supplied stale binding refuses. Hidden logical selection editable, no fake displayed overlay/query. Selection changes refuse pending/candidate. Stage raw≤128; existing bounded decimal/exponent numeric trim policy (raw retained, no clamp/round/parseFloat, signedzeroObject.is). Parent raw empty meansnull; otherwise exactunchanged ASCII ID, no trim. Equal own field clears only itself. Staging/discard invalidate privatecandidates. Apply copies FULL localtranslation/Euler/parent, merges only selectedraw; one real updateCadAssembly expectedRevision/current+1, whole validate. No-op Object.is allpose + exactparent BEFORE updater; authored0vs360 differ. Native maxrevision2147483647 respected. No creation/delete/part/ref/source edits.
+
+Candidates copied/private, bind both epochs/nativeidentity; mutated returned results/listeners cannot change authority. Nativeapply/history increments nativegeneration only, keepsdisplayIDs/displayepoch and rebinds selectedfreshassemblyrevision/refs; originalpart/doc/asset/source revisions unchanged. Display-only candidate incrementsdisplayepoch, retains pending/raw/nativegen/history/selection/dirty/downloadcapture; same normalizedIDs nullno-op. UI displaycommands disabled with unresolvedraw, Root allows explicitdisplay transaction retainingraw. All field/source/view/epoch changes invalidate gestureownership appropriately.
+
+History stores actual authored serialized states≤20/64MiB UTF8payload; acceptance truncatesredo, appendsone, evictsoldest until BOTHcaps; currentstatecounts. This is not runtime/processpeak/copy certification. UndoRedo parse savedauthorstate, advanceONLY Assembly revision, evaluate/wholevalidate/embedded+filechecks, originalparts compareexact; preservecurrentlogicalselection/displayIDs, moveindex notappend. Allrefusalskeepoldauthority/raw/history. Actual native service caps report owns4parts/0..32instances/depth16/local±10000mm/Euler±360deg/world±1000000mm; reparentkeepLOCALpose, world=parentWorld*local/RzRyRx, matrixrowmajor/columnvector. Wrap CadEditorError with actualcause, nativeSTALE→STALE/BUDGET→BUDGET/REVISION→REVISION/othersNATIVE; contextfield only, do not pretendassemblyIdiscadDocumentId.
+
+## Exact reusable React seam and presentation
+
+Export CadEditorAssemblyEditor plus CadEditorAssemblyEditorProps, CadEditorAssemblyDisplayOptions, CadEditorAssemblyDisplayReceipt, CadEditorAssemblyFrameReceipt. Actual Viewer/native aliases only; ViewerAssemblyPoint is native original/world result.
+
+```ts
+interface CadEditorAssemblyDisplayOptions {
+  viewer: ViewerOptions;
+  native: ViewerAssemblyLoadOptions['native'];
+}
+interface CadEditorAssemblyEditorProps {
+  session: CadEditorAssemblySession;
+  displayOptions?: CadEditorAssemblyDisplayOptions;
+  onError?: (error: CadEditorError) => void;
+  onAccepted?: (
+    snapshot: CadEditorAssemblySnapshot,
+    candidate: CadEditorAssemblyCandidate,
+  ) => void;
+  onDisplay?: (receipt: CadEditorAssemblyDisplayReceipt | null) => void;
+  /** Explicit verification request only; not called by candidate Apply. */
+  readRequest?: number;
+  onFrame?: (receipt: CadEditorAssemblyFrameReceipt | null) => void;
+  fitRequest?: number;
+}
+interface CadEditorAssemblyDisplayReceipt {
+  state: ViewerState;                     // copied actual state
+  assemblyId: string;
+  assemblyRevision: number;
+  generation: number;                     // accepted native editor epoch
+  displayGeneration: number;              // accepted display-set epoch
+  instanceIds: string[];                  // accepted requested display set
+  bindings: ViewerAssemblyInstanceBinding[]; // copied actual admitted bindings
+  selectedInstanceId: string | null;      // Root logical selection
+  selectedBinding: ViewerAssemblyInstanceBinding | null;
+  point: ViewerAssemblyPoint | null; // actual current Viewer query
+  lifecycle: { mounts: number; disposals: number };
+}
+interface CadEditorAssemblyFrameReceipt extends CadEditorAssemblyDisplayReceipt {
+  readIndex: number;
+  width: number;
+  height: number;
+  pixelBytes: number;
+  pixelHash: string;
+  nonBackgroundPixels: number;
+  backgroundRGB: [number, number, number];
+}
+```
+
+Optional displayoptions defaults viewer .01/backgroundsameapp, native sourceVersion0/countU17/countV17/boundedcurveDisplay as readiness. ControlledIDs onlyfromsession, basisfixedauthored-xyz-matches-rhyup. One Viewer/Canvas. Product candidate Apply/Open/history/display: real loadAssembly(fullresult,explicitIDs) or clear0, restoreactualcamera policy(samefamilyretain;Openfitreset), selectqualified displayedbinding.ref ornull, actual ready/emptystate+fullnativeassembly/bindings/IDs/ref/world matrices verify, actual visible selected native query midpoint original domain succeeds, then privatetoken/epochrecheck and Rootaccept. No readPixels in productadmission. ReadRequest/onFrame alone obtainsphysicalRGBA forverification; failuredoesnotundoacceptedtransaction. Callbacks copied, unmountnull, disposalcounts notresources0. Camera source/options mutation errors preservebothcauses/unavailable; rollback realpriorcompleteAssembly/display/camera/selection. No mixed-backend atomic guarantee.
+
+Query original Curve/Surface midpoint fromactual native original domains via fullpart/reference resolve, not normalizedUV/controlpole/meshcentroid; hidden/null haspointnull/overlaynone. Native query identities/lineage exact. Three localX/Y/Z handles use actualassemblyPointMM anchor and immediate PARENT world rotation columns (rowmajor indices[0,4,8],[1,5,9],[2,6,10]), rootsworldunitaxes. Preserve rawcolumn unitprofile, no failednormalization/Euleraddition/directworlddelta into local. Existing pure extrusion-height-projection functions reuse arbitraryunitdirection math ONLY with translate[0,0,0], no fakeHeight/Curve/Canonicalsession. Drag oneLOCALscalar start+delta, preservesotherXYZ/Euler/parent/ref/source; threshold3CSS, frozenbinding/native+displayepochs/currentpose/parentmatrix/camera/rect/physicalsize/options/exactownraw/capture. Acceptedgeometryunchanged whileheld, ghostguide, release oneprepareApply. Equalzeromovement/signedzero true no-op. Escape/pointercancel/captureloss restoreonlyownedraw+priorselection; stale/foreign/camera/resize/display retainscorrectiveraw. Actual allDocancestor/livecapture checks before cacheddisabled UI. No screenshotwhileheld.
+
+Compact pose inspector localXYZ/Euler/Parent/root, Apply/Discard/Help. ExistingsevenperspectiveNavigator/Fit; ready-onlyguards/raw/candidate/epoch/DOMfile/menu/dialog/unavailable/empty; actualcameraCurrent/Custom. Overlayonlyqualifieddisplayedselection. No permanentdebug/source/budgetprose. App tree allinstances/hierarchy, explicitdisplay0..4/perinst toggle, hiddenselectionfieldediting; no silenteviction/fifthinstanceadmission. Existing4familyvisited hosts remainmounted, asyncfileintentepoch/visibleconnected/livecapture/assemblyanchor rechecked. Separate16MiB fatalUTF8 filehelper; old2MiB reader unchanged. Download union addAssemblytype only; nativefiletoken/markDownloaded startsdownloadnotdiskcertificate. Accepted-unsaved Open/New Download/Continue/Cancel; cancelkeepoldsource/frame, downloadnotautocontinue, freshanchors. Newroute #/assemblies/assembly_editor_fixture and exactfixturecopy; DirectFileentry only/otherfamiliesnavigate retained. No recovery/autosave/parentkeep-world/rename/creation/partreplacement/mates/Solid.
+
+## One bounded actual completion flow
+
+After ALLwriters STOP andcleanaggregate, Node22 type-check/build:library/app build; ONEheadedsourceport52120 and ONEfullpubliccompiledheadlessport52122 SAME finalchild/publicSDKruntime+declarations/newRootReactconsumer0diagnostics/no sourcefallback. Existingcheckpoint/oldflows untouched. PreserveEVERYfirstfailure.
+
+Five stages: (1) genuine nativecompletefixtureOpen/6tree+fourdisplay/hiddenparents/duplicategeometryIDs distinctnamespaces/actualnativequalified localworldpoint/source andphysicalRGBA; (2) real localX Canvasdrag underparentZ90, ownrawghost/oldnativeframewhileheld, releaseONE nativehistory/childworldY+delta+descendantmotion, other sharedroot/assetB/source exact, thenEulerfield &reparentlocalpose/nativeworldorder; (3) UndoRedo freshglobalrevision/partrefunchanged/no-op0vs360 distinction, cycle/unknownparent/stale binding/nativecandidate and actualnative-validViewer world10005 refusal/completecompensation/correctiveraw, actualcapturebeforeRaw/Escape/cancel/resize guards; (4) displaychosen0→actualclear/background0→restorefour, logicalhiddenparentfieldediting/wholeinstanceinventory, stableCanvas/session/camera/nativebindings, compact1440+1000field/handle/tree/nav bounds; (5) authorednativeAssembly Download>oldcanonicalsemanticfamily, freshFilepickerOpen/declaredsubset/localhandleoredit/reparent reedit/secondDownload wholeparts/sources/IDs/refs. Native16MiB/embedded2MiB scalar/filecaps andhistory20/64MiB measured/RootCPUrefusals separate from actualUI. Keyboard syntheticcomposition/capturecallbacks qualified, no OSIME/driver/resource/crash/recovery campaign. This is nativeposehierarchy overoriginalgeometries, not closedSolid/G1/G2/manufacturing or currentRoot1254/674/release acceptance. Existing1119missingfullSolidrenderer notbypassed. Nativecompletion/exactserialadoption/publication separate; no new Work/automation/ownership/model/productpush/PR/deploy/release.
+
