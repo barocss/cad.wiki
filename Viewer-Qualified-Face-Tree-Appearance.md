@@ -1,3 +1,11 @@
+## #1358 adapted parent-color SOURCE adoption independently qualified
+
+SoleIntegration9edf25490fa8e43579a07430e5daf0d9db38b0a6 adopts exact40-line helper and all FOUR native added/removed delta sets fromeb00c34c→a2655990. Zeroargs source/currentSurface-or-Curve parent actions, fullFace summary scope, changed-only ephemerals/Object.is+signed-zero no-op/tree control refresh/report-filter-draft-focus retention and existing pointer/keyboard measurements are preserved. All current four files present; guarded app/HTML/README composition is not whole child equality. [Independent receipt6100290159](https://github.com/barocss/barocss/issues/1358#issuecomment-6100290159); `evidence-1369-viewer/adopted-1358-semantic-qualification.json`.
+
+Issue already scoped CLOSED by Integration; no reopen/reclose. Native original413 recording failure+compact retry/FIRST physical/loss/exact cause flows remain immutable, not replayed. Current Root1334 source guards/export exist; ignored Root dist entries/declarations lack the recovery class marker at this check. SOURCE availability only is qualified, while current composed compiled build/numericUI-file-recovery remain UNRUN1254/674. Author emitted proof stays bound to own actual built provider hashes; no fullcurrent-head/release/1080fix claim.
+
+---
+
 ## Current #1358 native implementation complete; exact adoption separate
 
 [Qualified native receipt6099748336](https://github.com/barocss/barocss/issues/1358#issuecomment-6099748336). Immutable `a26559909fb767fafea7ebf9a7019222ef74346e`, direct parent `eb00c34c`. Four example paths105 insertions/9 deletions. Exact BEFORE-code6099516981/Wikibb5763f and actual old-host repro precede implementation.

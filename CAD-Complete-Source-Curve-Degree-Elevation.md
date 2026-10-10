@@ -1,5 +1,7 @@
 # CAD: complete-source rational Curve degree elevation
 
+Tracked candidate: [#1385](https://github.com/barocss/barocss/issues/1385). Planned; owner freezes exact contract before code and selects ready order.
+
 ## Product requirement and duplicate audit
 
 Planned leaf under #537 SURF-02/#503/#660. Actual #627 is CLOSED for single-span degree1->2 or2->3 selected-only Bezier construction. #631 covers unlike-degree single-span ruled sections only through degree3. #1134/#1353/#1363 preserve degree. All-state degree/elevation/elevate searches found no wider complete-source leaf. Preserve all closed receipts and current #1378/#1373 claims; this is a new capability, not a reinterpretation of their completion.

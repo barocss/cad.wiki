@@ -1,3 +1,11 @@
+## GPU1375 producer contract now frozen; implementation availability still separate
+
+[[GPU-Primitive-Frame-Preflight]] freezes proposed runtime `preparePrimitiveSceneFrame(input, profile='qualified-v2')` and copied/frozen seven-field CPU DTO with `.frame` and independently mutable execution views. It admits existing complete frame0/scene2/options/particles:null/materials and qualified1..4 or viewport-empty profile. Native packet/UV/ID/pose/original data remains distinct from derived F32 positions/normals/U16/bounds; canonical binder fills/defaults/normalizes shader values. DTO is not a trusted token: future mounts/updates re-admit `.frame`.
+
+This exact BEFORE-code producer contract is not an actual new public export/build/API receipt yet. Viewer does not import it until source+emitted code and native qualification exist. Pure preflight will not prove first complete rendered Open; actual first mount/allocation/presentation remains a separate required1375 subclaim with no previous-frame pixel rollback promise. Existing1334 update recovery remains distinct. Viewer1369 four-field request/candidate/budget/light-lifetime preparation and Render-owned authored file CPU work continue independently; no complete V1 transaction or file/render proof is claimed.
+
+---
+
 ## Independent CPU request-family preparation (not implementation)
 
 Root+three bounded helpers prepared one real canonical direct-geometry document transaction fixture: complete2 original assets/all3 native objects each/all6 authored bodies/revisions retained; exactly2 Surfaces+Curve selected by actual interopV2/TEN pins, repeated nativeModel/Surface IDs resolved by asset.a versusasset_b candidate namespace. Two existing authored shader examples pass public compile/IR/lower; explicit camera/light pass public validateMeshOptions. Source190/0dist and ALLpublish0source/151dist CPU outputs match, provider hashes unchanged. This is no MeshMaterialBinding validation, firstMount/atomic/Open or ViewerV1 proof.
@@ -59,3 +67,9 @@ Save original native sources and authored shader/uniform/reference/pose/camera/l
 ## First presentation dependency — #1375
 
 The original proposal identified a real existing updateFrame provider, but this does not prove one-shot first mount. Viewer’s actual source/API audit identified the separate missing initial complete-frame mount and public pure preflight boundary. [GPU #1375](https://github.com/barocss/barocss/issues/1375) now tracks that provider. Existing V2 scene/options mounts and Viewport empty bootstrap plus update must not be claimed as one complete first presentation. Viewer #1369 needs actual qualified provider availability for that profile; preserve its existing active claims and choose independent ready work.
+
+## Pure preparation versus first mount — #1375 readiness
+
+Actual private GPU prepareCompleteFrame still invokes live-backend prepareSceneParticles; it is not an available public pure validator. Existing #1375 now tracks an independent no-canvas/preflight subclaim proposal: complete admitted geometry/poses/camera/light/candidate-qualified materials, particles:null and explicit copied/canonical data. Names, owned DTO, profile/limits and mount consumption are GPU-frozen before code. No new export is available from that proposal.
+
+A CPU source/emitted/API/file flow may qualify this boundary independently. The complete first mount still requires a genuine first presentation, allocation/listener/resource failure cleanup and actual lifecycle proof. A failed FIRST mount has no accepted frame to restore; no prior-pixel/cross-backend guarantee follows. Viewer1369 remains incomplete until the required real provider is available and consumed. Render1380 is independent original-document/file preparation, not rendered Open.
