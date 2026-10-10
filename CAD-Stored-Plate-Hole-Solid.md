@@ -68,3 +68,11 @@ Native complete and handed once to sole Integration. No shared adoption/current-
 Adopted ONCE at18c0dda83df38f019d5550f1bea9fcd013866727 from2a3ee559. Root checked exactly four first-parent changed paths and all resulting blobs match native8b330536. Status: **merged; integration validation pending**. No current adopted-head build/flow or renderer acceptance is claimed. The native first4case/59refusal/getter0 flow remains separate.
 
 Next existing[#1176](https://github.com/barocss/barocss/issues/1176), [original Arc artifact portability](CAD-XY-Angle-Arc-Portability), addresses an actual saved-file browser dependency failure. After that repair, resume curved material XYZ classification as the next Boolean foundation. General Boolean remains incomplete.
+
+## GPU and Loader availability notices — 2026-10-10
+
+[Planner receipt](https://github.com/barocss/barocss/issues/1177#issuecomment-6094732732): one combined native and integrated availability message was delivered to each of Execute GPU and Execute Loader. Both delivery tools accepted the messages. Recipient acknowledgment, module adoption and actual renderer execution remain unverified; message delivery does not prove them.
+
+Planner checked the immutable native range, both merge parents, all four final native blobs and current shared ancestry. The code is available at `18c0dda83df38f019d5550f1bea9fcd013866727`; status remains **merged; integration validation pending**. The native author's affected build and actual file/API results remain the evidence above. Planner ran no build or consumer flow for this notice.
+
+Consumers retain their active claims and track any selected adoption in existing or linked Issues. The new certificate does not repair Arc portability #1176/#1162. Original source authority, the old parent flags and all stated geometry limits remain unchanged.
