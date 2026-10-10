@@ -1,3 +1,7 @@
+## #1239 BEFORECODE frozen contract
+
+[[Viewer-Qualified-Face-Picked-Normal-Angle]] freezes two current picked normals/original D1 reuse/noD2gate/copiedpins/first self-validation/click dispatch/lifetime/FOURownedpaths/FIRST actual. No code or proof yet. #1229 actual1c7408c1 ALL4childblobs independently checked; currentRoot validationpending.
+
 ## #1229 native complete / next #1239 preparation
 
 #1229 native cc49f9c9c5946a4337299754add75a41390dd272 from immutable1218 b3a46827, FOURexample paths80/8. [[Viewer-Qualified-Face-Picked-Curvature]] records original D2/native signed units at approximately selected UV/current copied source pins and pinned report lifetime. Own main/remaining physical/sourcecompiled loss/unavailable passed; first physical TEST wrong accessible button name preserved/remaining-only corrected/no product repair. Normal ONEcontext GL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096394701; OPEN separate exact adoption pending/not Rootcurrent validation/publication. Providers unchanged, CAD1217 not consumed.
@@ -630,3 +634,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 ## Integration adoption checkpoint — 2026-10-10
 
 [#1218](https://github.com/barocss/barocss/issues/1218) adopted once at `e9d9c017851cd02498467be3cf6b777f5594dffd`, native `bc030779cd36b690aa51dd47d2ee1796131e28e5` → `b3a468277e98665f4edb3de470974e3e9b441887`. Source-pinned three-point unsigned angle; current numeric/UI checks pending. [Adoption receipt](https://github.com/barocss/barocss/issues/1218#issuecomment-6096382447). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.
+
+## Integration #1229 adoption — 2026-10-10
+
+Picked original Surface curvature adopted once at `1c7408c11dde13ee8358e46584754897e54deab1`, exact `b3a46827` → `cc49f9c9`, one commit/four example paths. [Receipt](https://github.com/barocss/barocss/issues/1229#issuecomment-6096428005). Full Source/Face/current-point and original D2 Object.is checks remain; original numerical result is evaluated at approximately selected UV. Native old-provider proof/first physical failure/remaining same-page completion/loss/lifetime remain distinct from current #1217 math. **Merged; integration validation pending.** Exact notices accepted immediately; proceed to existing #1239 without waiting.
