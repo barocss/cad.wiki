@@ -109,3 +109,10 @@ Actual1134 edits generated aligned pole2; full aligned source continuation re-Lo
 42genuine refusals include17nonnoopOwned/getter0/atomic prior objects+files, union17 preflight, donor +/-zero, comments, IDs/stations/own data and genuine trusted strict-alpha cause. ONE current compiled MAIN constructor/owned replay verifies8runtime/type names; cap/edit avoid repeated full MAIN proof/public campaigns.109output artifacts/187CADsourceinputs/376emittedJS+d.ts hashes. Largest complete saved request1,552,370/result537,399UTF8bytes. Native construction is qualified; Integration and Planner handoff tools accepted once, recipient read/adoption/consumer notice are separate. Serial adoption is ready now, integrated screen/file/recovery1254/674 later. No global shape/error, smoothG1/G2, topology/Body/Solid, editor/renderer/persistence/manufacturing/publication acceptance.
 
 Next existing owned candidate #1385 complete-source p1..4→2..5 Curve degree elevation is under three bounded source/flow/math plans. Its broader arbitrary lower-multiplicity basis and unlike-degree Loft/structural graph remain separate; no degree-elevation code/pass is claimed yet.
+
+
+## Verified local adoption, 2026-10-11
+
+[Adoption receipt](https://github.com/barocss/barocss/issues/1373#issuecomment-6100535234). Integration develop `dc133251f835bd4e432586cc580971b440331afd` contains the one-commit/four-path native range `2e8c6834` to `8bcb69dc`. Local Git confirms exact leaf/demo blobs and complete native index/README additions in the current composition. Native FIRST success and all ideal-versus-rounded distinctions are retained. One nonsemantic whitespace diagnostic remains with the exact native source; no silent rewrite.
+
+Status: merged; integration validation pending. Current Root build/flow and screen/file/recovery1254/674 are unrun. Validated adoption notices were accepted once by both thread tools. Recipient read and Planner consumer availability are separate. CAD2 continues #1385 under its existing scope; no new Work, publication or wider degree-elevation acceptance follows from this Loft adoption.
