@@ -1,3 +1,18 @@
+## Root exact scoped adoption closure — #1362 CLOSED
+
+Native **d9a4a6203b5c9f4f2114b7fb329a1a024083551a → 2db81da888fa86ec5eb5546ae643d922fe779484**. Exact adoption **c7e7a5960d0e6f82888d647963a52856626a7398 → 0f4ae42186fd6f5c12fe9a69a9c00b35de6ab734**. Root read-only commit audit passed: exact13paths, all11new file blobIDs/SHA equal, fullCURRENTmanifest39→40 additive maps, fullCURRENTREADME+40line suffix once, all8literalpins259171B unchanged. Native source graph188:187modules identical; CAD barrel retains its whole old prefix and appends only Surface1363 exports. Native child is not an ancestor; exact scoped blobs prove adoption.
+
+Integration closed this bounded native implementation leaf. Author FIRST source/emitted/five affected build-type-lint/strict177DTS/file/copy gates passed without product failure; 12successes+16refusals/16eligiblewholeattempts per mode, 66mutablealias pairs0, complete signed Object.is71729visits/4619numeric-0. Root adoption audit invokes no provider, build or browser and does not certify current composed #1254/#674, which remains UNRUN. Four signed native files exactly reproduce original bytes/SHA. Original/private/contract/native handoff and quality limitations remain unchanged.
+
+Actual1374 Surface provider is available at618d9dca→b8fe1a11; its private/public reader is not executed. Next1345 restricted interval Boolean private prerequisite uses a clean compatible d9a4parent after preserved firstbb6f install lock mismatch. #801HELD. No product remote push, PR, npm or release.
+
+Artifacts: `/Users/user/.barocss-ai/v3/evidence-loader-knot-plan/adoption-audit.json`, `native-audit.json`, `native-handoff.json`, source/emitted signed summaries and raw FIRST logs.
+
+
+---
+
+Historical plans and receipts follow. Earlier UNRUN or pending entries describe their recorded time.
+
 # #1362 FINAL public product before-code contract
 
 **FINAL before-code contract. Public SDK/source/emitted/file/type/build acceptance UNRUN at publication.** Root authorizes exactly thirteen isolated product paths after this contract is published in Issue and Wiki. Root owns first gates and native handoff. #1325 native314de8f3 is handed to Integration; its exact adoption is pending. Three disjoint writers may implement #1362 after publication.

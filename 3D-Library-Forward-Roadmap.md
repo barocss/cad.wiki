@@ -1,3 +1,18 @@
+# Current Loader execution status — exact local scoped availability
+
+| Issue | Current owned status | Evidence and next condition |
+| --- | --- | --- |
+| [#1325](https://github.com/barocss/barocss/issues/1325) | CLOSED, native and scoped adoption complete | aa25a365→314de8f3;256714a2→bb6f234b; exact12paths, neutral source/emitted/files/5gates/177DTS and privateThree passed. Public engine adapters are the next distinct gaps. |
+| [#1362](https://github.com/barocss/barocss/issues/1362) | CLOSED, native and scoped adoption complete | d9a4a620→2db81da8;c7e7a596→0f4ae421; exact13paths/current39→40maps, 12success16refusals/5FIRSTgates/177DTS and signed native files passed. |
+| [#1345](https://github.com/barocss/barocss/issues/1345) | ACTIVE, private prerequisite fixed before code | Clean compatible d9a4parent11458tracked/38maps/frozeninstall0, dedicated12MiB4Mcodec +3whole positives4mutants7codecguards. FIRSTfunctions UNRUN. Initialbb6install lock failure retained; shared lock later registered byIntegration. |
+| [#1374](https://github.com/barocss/barocss/issues/1374) | PLANNED, provider dependency now available | Surface1363 exactadopt618d9dca→b8fe1a11; private4MiB1Mcodec and complete tensor8fields remainUNRUN. |
+| [#1342](https://github.com/barocss/barocss/issues/1342) | PLANNED, existing selected-uniform Curve routes specified | NativeBand provider available; degree4cuts use existinguniform129selectedCurve API. WholeSupport+4Curves/camera private flow UNRUN. |
+
+Root owns Loader Issue/spec/roadmap selection and implementation. Root+three scoped agents is the current runtime maximum. Product shareddevelop/root/lock/policy are Integration-owned. Native author completion and exact scoped adoption are confirmed above; current composed#1254/#674 remainsUNRUN. #801HELD, no productpushPRnpmrelease.
+
+
+---
+
 # Current forward roadmap — 2026-10-11 KST
 
 This current section supersedes older status snapshots below. Keep those receipts as history. Three independent Planner auditors inspected CAD/editor, GPU/Viewer/Loader/render and Canvas/Physics/manual branches. The roadmap maps product outcomes and real dependencies; each Execute chooses its own ready work. No Planner FIFO or approval gate is added.
