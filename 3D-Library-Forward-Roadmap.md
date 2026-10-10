@@ -138,6 +138,14 @@ These are capability branches, not a mandatory execution order. Each module keep
 
 For every completion: reconcile the Issue against actual native/adopted/consumer evidence, update the function manual, recheck matching Issues, and replenish only missing functional children. Each child records owner, touched paths, real dependencies, supported input/output, one observable flow and completion limits. Bugs and validation debt stay linked. A module may create its own cards and report them; Planner is not a selection gate.
 
+
+## Current interface and numerical outcome checkpoint — 2026-10-11
+
+- Physics #1384 now has a sealed native receipt:527a4407→a7bf69e2,98 new paths. ONE completed diagnostic records NUMERICAL_NO_GO_ROW_CAP:ALIGNED153/152 accepted,OFFSET177/176,YAW180/179. Each needs a ninth signed pair and retains its last accepted state. Exit0 is not a physical GO. Exact adoption precedes owner-created #1399 solver code; no repeated cap tuning or public World certification follows.
+- Canvas #1386 exportSceneLinearSVG is native complete at8869c4fb but absent from inspected sharedccc7eba0. Its actual SVG/JSON/file flows are native proof; Manual's SVG guide waits for exact adoption. Current #1247 path editing continues independently.
+- Render #1049/#1048 mounted native scene adapter must compare saved mmToSceneUnit/background with the actual Viewer's constructor context before presentation or session commit. Pure preparation with file context alone cannot certify a different mounted context. The rule is source-derived; no mismatch runtime failure was observed.
+- New #1395 whole graph/current-update ingestion is a named #660 follow-up after native qualification. Old #1330 discriminator/2MiB and #1341 old APIs remain unchanged. Nested #1373 consumption through #1390/#1391 does not preserve all new graph authority. Retain actual current16MiB/update32MiB/own4M8M semantics and original assets/recipes/suppression/bindings/revision before any reader claim.
+
 ## Five named forward branches
 
 1. **Freeform construction and persistent features:** adopted #1373 plus active #1395 structural recipes under #533/#537; progress toward broader CAD without shrinking #503 to fixtures.
