@@ -1,3 +1,38 @@
+## Native handoff #1300 — complete native Babylon URL result replacement
+
+Native implementation and author gates complete after a bounded actual close-event observation repair. Exact local serial adoption pending; Issue remains OPEN. Current composed Root/browser/file/recovery acceptance stays #1254/#674.
+
+- Actual immutable parent `670bb7448209fe785a78af13562cf4d515178a19` → native child `c4030bc8f0803d09b25343e538c12cb65d63cee9`.
+- Clean managed `/Users/user/.codex/worktrees/host-replacement-babylon-1300/barocss`, branch `codex/issue-1300-host-replacement-babylon`, easylogic identity. EXACT8paths/435additions:7newfiles +26lineREADME suffix, original prefix retained. All10,656unowned tracked hashes/all35maps unchanged;430actual emitted files unchanged across repair regeneration. No product push/PR/npm/deploy/release.
+- Before-code freeze6097501458/Wiki68b71f6 preceded allwrites. Twohelpers splitflow/server/verifier/data versusbrowser/HTML; RootREADME/first productgates/commit; separate1299helper ran concurrently, all4active slots used.
+
+### Whole source and actual host scope
+
+Unchanged original A819bytes SHA f40feb68dab3f96e30922c82ab4e872d585154fad33f559bb561bdc223a5b8e2 and B822bytes SHA e7937871215c3ee5724fef1e8f9b5707d62151389fe22a167d418d0bcb1c2f0d. Complete original quarter_pattern Model.version0/mm, five same-ID degree2rationalCurves/native[-3,7]/originalsignedzero/spacing2→3mm. Actual eachLinesMesh5vertices/15positionvalues/8linelistindices, actualordinaryArraytargetgetters containingexactneutralF32values/one.001scale. Metadata parameters ordinaryArray[-3,-.5,2,4.5,7] and four nativeintervals. ExistingcurveDisplay/nativeCapacity options only; no newSDK/export/providerAPI orSurface/Solid claim.
+
+Host owns request generations and manual render boundary. Successful returned candidates synchronously disable before qualifier await/frame; whole source/native/buffers qualify while disabled. Current generation enables winner and releases previous result before callback; stale successful wholeA qualifies and immediately releases without enable/callback. Shader readiness runs while accepted candidate is disabled; late staleA is never warmed/rendered. No general arbitrary external render-loop atomicity or synchronousCADinterruption claim.
+
+### Root executed author gates and first failure
+
+1. FIRST source publicCPU/fullgenuineHTTP arbitration and FIRST fullheaded source beforeowndist PASS:180ownsource/0dist. ActualrealA→128byteBabortretainsA→currentB→olderAheld/newerBcompletes→explicitoldrelease→lateAsuccessstagedqualifieddisposed→real404retainsB→doublecleanup. Fourwhole successfulrecords/20actualLinesMeshGeometryautomaticShaderMaterialtriplespeak10/final0/callback4/eachdispose1/caller0. CPU sixactualsourcerequests; browseractualsixsourceHTTP and completeoriginalnative/readout/reference/buffer/camera/fullRGBA preservation.
+2. FIRSTCADbuild/type andinteropbuild/type/lint each0/empty stderr. FIRSTcompiledpublicCPU/strictselected TypeScript5.9.3 NodeNext/noEmit/skipLibCheck170ownDts/2830peer/noDiag/noSourceFallback/maps35unchanged PASS;180actualemittedJS CPU/browsergraphs0ownsource. Selected declarations only.
+3. FIRSTcompiledheaded acceptedA but failed genuinecancel assertion `Actual aborted server body must close before end`. SDKabort can settle before asynchronous serverresponseclose, and immediateledgerfetch raced that actualevent. RawfirstcompiledCLI/error/snapshot/requests/photo preserved; failure6097619060 plus Planner audit6097644071. This observedhostledgerbarrier defect is NOT an inferredSDKdefect.
+4. RepairONLY existingflow/server/browser3paths: `/ledger?closedGate=...` waits the heldresponse actualclosePromise resolved only byrealresponse.on(close), then returns actualledger; canceledUI waits thatbarrier. No timer/forcedclose/fakeevent/weakenedassertion/SDK/native/input/camera/material/root/lock/mapchanges. Helperssyntaxonly, Rootrepairedgates.
+5. Repaired sourcepublicCPU and fullheadedflow beforeowndist PASS; regeneratedCAD/interopbuild PASS with all430emittedfiles exactkey/SHAunchanged. RepairedcompiledpublicCPU/strictselecteddeclarations and fullheadedflow PASS. Nooptionalbroadsuite/providerreplay.
+6. RawNode double-decodedCLI source/emitted sixphase comparison PASS: every completeoriginalsource/Model/native/readout/actualposition/index/nativeparameter/interval/currentstoredvalue/fixedcamera/full2,304,000RGBAbytes perphase exact,13,824,000bytes comparedtotal, signedzero retained. Only transportorigin/gatequery andnon-nullhostrequestgates normalized; no nativeID/number/tolerance normalization. Per-runservernewer-end→older-release→older-end required independently; asynchronousclose-eventsequence is not falsely relabeled identicaltiming.
+
+Both repairedpages24GLchecks0/runtime0/soleexpectedrealHTTP404consoleerror/warnings0. AisolatedCurvepixels[149,147,149,148,147], B[149,148,148,147,147], caller133. Frames472069381→1466752377; abortsameA, latesuccess/404sameB, cleanup1237050133. Actual20distinctownedMeshGeometryautomaticMaterialtripleseachdispose1/peak10/live0/callback4/callerEngineSceneCameraLightMarkerGeoMatCanvas0/nativeCPUretained. SourceactualCLI180ownsource/0dist; emittedpageonepublishedbundle/0ownsource, bundleclosure180actualemittedJS. SixfinalrepairedphotosSAVEDANDVIEWEDbyRoot; initialsource/firstfailedcompiledphotos andrawfailurealso preserved. Ownsessionsclosed/serverintentionalSIGINT130.
+
+ReadonlyPlaywrightactualSDKresponseobserver capturedall6actualstatuses/headers: successful4responses200 withlengths819/822; canceledB200declared822, real404status404/length0. ActualAandtwoBresponsebodybytes/SHAmatch. AbortedB/lateA/404response.body protocolreads unavailable; rawerrors preserved, no inventedlatebodyreadSHA/navigationcause. GenuineSDKsuccessful lateAcomplete source SHA/nativeproof remain independentlyverified inrecord andserveractual819end. No duplicatefetches/mockHTTP.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1300-loader`: source-first/source-repaired/compiled-first/compiled-repairedCPUgraphs/whole summaries/types; originalsource/source-browser-repaired/failedcompiled-browser-first/compiled-browser-repairedrawCLI/request/console/headers/photos; close-event-repair/emitted-repair-equality/source-emitted-comparison/before-native-commit/native-handoffhashes. Privatepreparationevidence-1300-loader-plan separate; privatepeeridentityassertionfailedfirstandonlyexternalViteexcludedcorefixed.
+
+Integration alone adopts exactparent→child once; preserve fullcurrentREADME andappendONLY26linesuffixwithotherauthors intact. RecordactualadoptionSHA/compatibilityscope; exactadoption mayclose nativecompleteleaf, UNRUNcurrentcomposedRoot/browser/file/recovery stays1254/674. #801held. RootdirectWiki/3Dspec/roadmap; Plannermajorresults only/noapprovalwait.
+
+[Durable native receipt](https://github.com/barocss/barocss/issues/1300#issuecomment-6097672379).
+
+---
+
 ## Final before-code contract #1300 — Babylon whole native source URL replacement
 
 Actual immutable integrated parent **670bb7448209fe785a78af13562cf4d515178a19**, clean managed `/Users/user/.codex/worktrees/host-replacement-babylon-1300/barocss`, branch `codex/issue-1300-host-replacement-babylon`. All10,657 tracked baseline hashes/all35 maps/current policies/easylogic identity checked. Node22 frozen offline install0/empty stderr, own CAD/interop dist absent. Exactly8 planned owned paths and unchanged original A819bytes/f40feb68… and B822bytes/e793787… pins are frozen. Whole five rational degree2 Curves remain authored `quarter_pattern` Model.version0/mm, same IDs/order/native [-3,7] domain and signed zeros; B changes spacing2→3mm. No dependency on1299/other example or unmerged CAD provider.

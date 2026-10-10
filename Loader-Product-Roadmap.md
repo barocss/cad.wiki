@@ -1,13 +1,17 @@
-## Current Loader state — exact local adoption complete, next parallel code contracts frozen
+## Current Loader state — two parallel native implementations complete
 
-- #1251 completed native implementation and exact23newblobs/26line README adoption at `9264956c06b0d5d5f3a2433ac753853517424a67`; implementation Issue CLOSED.
-- #1288 completed Babylon native implementation and exact adoption at `5334d108f3508fa92a8a15bce34e5941303e74a9`; implementation Issue CLOSED.
-- #1289 completed Pixi3D native implementation and exact adoption at `0016425c85db1429ce339a878899557f8e103bbe`; implementation Issue CLOSED.
-- These are actual one-parent scoped adoption commits; native SHAs are preserved but are not ancestors. Whole actual current READMEs plus exact native suffixes and all35maps were checked. Current composed Root build/browser/file/recovery remains UNRUN; [tracking1254](https://github.com/barocss/barocss/issues/1254#issuecomment-6097483444) and each ONE674 live receipt preserve pending acceptance. No merge-only passed claim.
-- #1299 and #1300 are independent ready implementations after actual private prerequisites. Final before-code contracts were published in each Issue. Both use immutable integrated parent670bb7448209fe785a78af13562cf4d515178a19, separate managed branches, no product code yet at this publication. Root+three transient helpers use allfouractive slots; helpers get disjoint new-file ownership, Root packageREADME/first product gates/commit, Integration shared serial adoption. No Planner approval wait.
-- 1299 actualNode22+headed original Face/Support prerequisites pass, preserving13 genuine refusals/privatefirstGroupreferencefailure and later browser-context interruption. Product full13+5/cold/emitted checks are still UNRUN. 1300 actualNode22+headed fiveCurve/staging/ownership/progressabort/404 prerequisites pass, preserving externalpeeridentityfailure. Product overlapping late-success and emitted acceptance are still UNRUN.
-- Newly available CAD1277/1278/1287 code is a later dependency option: individual translated base/end Faces and source-defined translated region volume. These are not sewn Body/Solid. Existing1299/1300 keep their frozen actual inputs/providers/order and do not implicitly claim those new consumer scopes.
-- #801 remains explicitly held. Product push/PR/npm/deployment/release is unperformed and unauthorized by this native cycle.
+Root and three transient helpers used all four active slots. #1299 Three exact lower-strip Face and #1300 Babylon complete-source asynchronous replacement were implemented on separate immutable-parent branches with disjoint file ownership. Root executed the first actual product CPU/build/type/lint/headed-browser gates and committed both clean native results.
+
+| Issue | Parent → native child | Actual completed author scope | Integration state |
+| --- | --- | --- | --- |
+| [1299](https://github.com/barocss/barocss/issues/1299#issuecomment-6097655956) | `670bb7448209fe785a78af13562cf4d515178a19` → `255f1a139b0b3c4449eca6407c3e372b3f33fbb6` | 30paths/590additions; whole original Face/native/UV,13+5refusals,11-file cold,source/emitted sixphase native/buffer/camera/fullRGBA exact;41GL0 each | Native complete, exact scoped local adoption pending. ONE6746097656252. |
+| [1300](https://github.com/barocss/barocss/issues/1300#issuecomment-6097672379) | `670bb7448209fe785a78af13562cf4d515178a19` → `c4030bc8f0803d09b25343e538c12cb65d63cee9` | 8paths/435additions; genuine128-byteabort,latest success,heldold successfulstale,404,doublecleanup;20actualtriples;source/emitted sixphase native/buffer/camera/fullRGBA exact;24GL0 each | Native complete after bounded close-event observation repair, exact local adoption pending. ONE6746097672538. |
+
+Both actual sourceCPU/HTTPgraphs180ownsource0dist, emittedCPU/browserbundleclosure180actualJS0ownsource, selectedstrictDTS170own(each) with472Three/2830Babylon peer declarations/noDiag0sourcefallback/all35mapsunchanged;10,656unowned tracked hashes unchanged in each lane/430emitted hashes. Exact unchanged originals684264bytes(Three22files),819/822bytes(Babylon2files). All six final photos per lane saved and viewed, actual caller resources retained and owned resources disposed exactly once. Native product code is local only.
+
+1300 FIRSTcompiledheaded failed realcancel server-close ledger assertion. The abort settled before asynchronous close observation. Repair waits the actual held response close event before ledger retrieval; no timer/forcedclose/fakeevent/assertionweakening/SDK/native/input/camera/materialchange. Original first failure6097619060 and all raw traces remain. Repaired full source+emitted flows and exactcomparison passed. This host observation race does not prove an SDK defect.
+
+1251/1288/1289 remain CLOSED after exact one-parent scopedadoptions9264956c/5334d108/0016425c. Current composed Root/build/browser/fileSaveOpen/recovery is UNRUN in1254/674, including1299/1300 until actually adopted and exercised. Native author acceptance is distinct from serial code adoption and current composed acceptance. #801 explicitlyheld; no productremote push/PR/npm/deployment/release. Root owns Issue/Wiki/roadmap; Planner receives newcard/majorresults only.
 
 ## Completed implementation leaf — #1251
 
