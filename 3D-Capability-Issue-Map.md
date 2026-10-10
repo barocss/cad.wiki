@@ -263,3 +263,7 @@ Each row proves only its named native or display subset. These are existing exec
 ## Directed angle arc next native child — #1158
 
 [#1158](https://github.com/barocss/barocss/issues/1158) is selected for SK-03 after native1148. Actual554/587 admit only quadrant quarter-arcs/fullcircles; the new bounded arbitrary-start/signed-sweep rational construction is a distinct gap. [Wiki-first plan](CAD-Angle-Arc-Construction). Before-code contract frozen, implementation starts; no native/merged/consumer pass claimed and broad548 remains open.
+
+## Directed arc native update — #1158
+
+[Executed receipt](https://github.com/barocss/barocss/issues/1158#issuecomment-6093882265) proves native4dde61ac under SK-03: FIRST build/newflow10cases45refusals/getters0/public7. Arbitrary start/signed sweep, positive/negative multispans/fullturn seam, actualC0, independent Bernstein/analytic witnesses, source/request/result/cold/owned/atomic behavior. [Limits](CAD-Angle-Arc-Construction). Nativeparameter≠angle; globalexactcircle/periodiccontinuity/constraints/region/Face/Solid/host548/renderer remain open. Native workplane arc intent is the next prepared source gap; no target parity implied.

@@ -1,6 +1,6 @@
 # Native Arbitrary-Start and Directed-Sweep Arcs
 
-Status: #1158 selected; native contract frozen before code; implementation starts. No executed pass. Requirement SK-03 under #531/#548. Native workplane #1148 is complete separately.
+Status: #1158 native CPU/API/file complete at4dde61ac. Shared integration and consumer rendering remain separate. Requirement SK-03 under #531/#548. Native workplane #1148 is complete separately.
 
 ## User outcome and fixed source gap
 
@@ -33,3 +33,11 @@ After this foundation, author explicit arc intent in a named workplane and conne
 [#1158](https://github.com/barocss/barocss/issues/1158) starts from clean native1148 e9d03e79 in a new owned checkout. Runtime4/type3 builder/owned API; request explicitly retains mm/rad/centre/radius/start/signed sweep. ID48, coordinates10000mm, radius0.001..10000, startabs<=2π and sweepabs1e-6..2π, spans1..4/poles<=9/observations<=17. Owner contract in the Issue freezes every result/report/binding/tolerance/count/own-data field before code. Exact cardinal-quarter lookup is disclosed; nearcardinal angles are not snapped. Exactfullturn copies first endpoint bits; periodicfalse remains.
 
 Actual source compilation and native D0/D1 run once per defined operation; unique quarter-span observations use an independent rational angular map rather than linear angle interpolation. Native interior C0 refusals remain exact. Sample point/radius/derivative limits1e-7 and tangentorthogonality1e-7 do not establish global exact-circle/manufacturing quality. Atomic inputs/arithmetic/source/native/owned failures and first source/file/compiled flow are required; existing quarter/circle/document/math providers stay unchanged. Native/merge/consumer/UI/release acceptance remains separate.
+
+## Executed native receipt — #1158
+
+[Native receipt](https://github.com/barocss/barocss/issues/1158#issuecomment-6093882265): immutable e9d03e79→clean4dde61ac74b0a76cea81b0297956438a14e4ccd6, fourpaths203addedlines, allthree commits verified author AND committer easylogic <cyberuls@gmail.com>. FIRST affected library build and FIRST actual new source/request/result/cold/owned/compiled flow bothexit0: **10 accepted cases,45refusals,getters0,161sourceinputs,162compiledJSfiles,4runtime+3types**.
+
+Positive/negative noncardinal arcs, multispans with exact actual C0 D1 refusals, arbitrary-start fullturns, exact cardinal quarter, signedzero and changed centre/radius/angle requests passed. Fullturn has9poles/17observations/3C0refusals and bit-identical first/lastendpoint; periodicfalse. Independent homogeneous Bernstein D0/D1 and analytic angular witnesses agree with actual native math. At quartert the rational angle differs from linearangle by±0.009000643420457255rad; native parameter is not angle. Maximum observed pointgap1.4217791915866692e-15mm/radiusresidual1.3322676295501878e-15mm/derivativegap2.7012892057857034e-15mm pernativeunit/tangentradialresidual6.280369834735099e-16. Samples are not global error bounds.
+
+Wrong units/ranges/IDs/data/budgets, generated middle-pole bounds and actual nearcardinal offset absorption refuse; no nearcardinal snapping. Full owned replay detects changes to intent/Curve/Model/source/span/point/tangent/C0reason/seamzero/count/closure/periodic bits. Previous accepted results/filebytes stay intact. Saved requests/results and actual source cold-rebuild using both source and compiled public APIs. Existing quadrant/circle/Sketch/math/compiler/manifests unchanged. Evidence `/Users/user/.barocss-ai/v3/evidence-angle-arc-cad`, exact Integration handoffonce. No sharedmerge/consumerUI/render/region/Face/Solid/globalexactcircle/manufacturing/release acceptance.
