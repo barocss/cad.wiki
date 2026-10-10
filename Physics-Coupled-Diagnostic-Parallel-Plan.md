@@ -1,5 +1,14 @@
 # Read-only implementation split plan — proposed CONTACT-13
 
+## 병행 구현: 캡슐 월드와 접촉 진단 — 2026-10-10
+
+- **#1298 캡슐 월드:** 캡슐 입력 처리, CCD 연결, 월드 상태 커밋과 독립 비교기 소스를 작성했다. 소스 비교에서 원래 8회 접촉 처리, 이벤트와 쿼리가 유지됨을 확인했다. 실행 도구를 완성한 뒤 전체 소스를 고정하고 빌드와 실제 수치 흐름을 실행한다. 아직 실행 결과는 없다.
+- **#1308 접촉 진단:** 별도 작업 공간 `physics-coupled-diagnostic-1308`에서 구현을 시작했다. 기준 커밋은 `63d20195a9d980a31930c682ed56e8be87d5a11f`다. [구현 전 계약](https://github.com/barocss/barocss/issues/1308#issuecomment-6098086649)에 파일 소유권과 검증 조건을 고정했다. 원래 실패 상태 9개를 복원하고, 각 상태의 36개 쌍을 비교한다. 월드나 솔버를 다시 실행하지 않는다.
+- **#1308 입력 증거:** 원래 #1264 파일 86개가 통합 커밋과 일치한다. 증거 파일 63개의 바이트·해시와 압축 해제 해시, 당시 소스 해시 356개를 확인했다. 현재 CAD 진입 파일에 새 export가 추가된 차이는 기록했다. 기존 해시를 바꾸지 않았다.
+- **에이전트 소유권:** 한 에이전트는 #1298 실행 도구를 완성한다. 다른 두 에이전트는 #1308 상태 복원·비교 흐름과 독립 수치 참조를 나눠 작성한다. 주 에이전트는 전체 소스 고정, 실제 빌드·실행, 증거와 위키를 맡는다. 서로의 파일을 수정하지 않는다.
+
+#1264의 2 mm 침투 실패와 #1294의 진단 전용 GO는 유지한다. 각 후속 이슈의 전체 소스·입력·오류·참조를 고정하기 전에는 수치 검증을 실행하지 않는다. 통합 화면·저장·복구 검증은 #674/#1254에서 별도로 추적한다. 현재 상태는 **merged; integration validation pending**이며 발행 결과가 아니다.
+
 Planning only. Root adopted the diagnostic direction. Issue #1308 exists; actual #1264 adoption and full source freeze remain prerequisites. This file contains no implementation. Do not create/copy source or run a world, oracle or trial before root freezes the successor Issue and verifies actual adopted native paths.
 
 ## Immutable input and first question
