@@ -57,3 +57,7 @@ If failures are absent-row overlaps caused by the recorded simultaneous translat
 
 
 Issue [#1308](https://github.com/barocss/barocss/issues/1308). Exact parent adoption remainspending; source-only implementation split planning is allowed. No archived numeric trial hasrun for this successor.
+
+## Parallel implementation ownership
+
+[Detailed split plan](Physics-Coupled-Diagnostic-Parallel-Plan) pins reusable unchanged adapters/references, newmanifest/framevalidator boundaries,324observationspergraph and independentworkerprotocol. Lead ownsarchive/frame/coverage/bundle/consumer modules; separateworkerowns coverage-reference.py/reference-controls.mjs. Root ownsfreeze/evidence/Issue/Wiki; a separate reviewer checksoriginal/reference/copy rules. This is source-only planning, no newtrial.
