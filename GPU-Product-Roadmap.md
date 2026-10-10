@@ -542,3 +542,7 @@ At inspected shared ec20329c, CAD e9d03e79 is not adopted. The new consumer rema
 
 
 [Issue #1164](https://github.com/barocss/barocss/issues/1164) now tracks the prepared integer-power candidate. Wiki preparation preceded creation; owner easylogic/Execute GPU, compiler+README+one new CPU flow only. Native/merged radians1152 remains separate (actual merge1d66ae0a); no pow support, GL result or owner selection is yet inferred.
+
+## Radians1152 exact code availability
+
+[Exact1152 adoption](GPU-Material-Radians#exact-local-code-adoption--integration-validation-pending) is confirmed at1d66ae0 with three matching native blobs and parent1146 available. Status merged; integration validation pending. Existing native CPU first failure/repair/26accepted22refusals is preserved without replay. The independently prepared integer-power candidate can reuse this actual unchanged IR/parser baseline; Surface1149/workplane1159 code availability remains separate.
