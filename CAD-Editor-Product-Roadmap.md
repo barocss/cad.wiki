@@ -1548,3 +1548,111 @@ Verification SHA256 3da1308733b66d185799924629452aeedafb4f4888199e0f9925f6862221
 Apply this exact delta once. Preserve adopted1311 viewport candidate semantics. Insert only the one Inspector Help paragraph into current1282closedAnalysis+1292/1303Help; native whole-file replacement is forbidden. Native providers, Root API/session, app, styles and old flows/checkpoint remain unchanged. Implementation leaf stays open until actual serial adoption; currentRoot acceptance1254/674 remains unrun. No Solid/BRep, all-visible, OSIME/GPUallocation, publication or release claim. Next user-prioritized slice is real Feature-mode extrusion height drag with native construction volume/centroid, whose ready seam has been read but not executed.
 
 1311 adoption locally verified: actual shared ed78071a49852f7da928ecc5cccc049dbfca7750 retains8 exact native child blobs plus guarded app1f43993ff8a997706a1280f7a944b25489971d59 preserving1265 widths/dividers/inert and1291 command palette. Inspector4109e85 unchanged. Root closed implementation leaf; currentRoot1254/674 validation remains pending. Author verified immutable Git objects and stored merge-first1311/adoption-locally-verified.json; no ACK/resend or new integrated runtime pass.
+# Native shared extrusion height drag in Feature mode
+
+Status: selected bounded next task after1326 clean native completion; final pre-code freeze. Human prioritized 3D extrusion editing/testing. Parent00f222b1f39324256a9624b4e320e12f2ae459c4, branchcodex/cad-editor-extrusion-height. No shared/integrated validation wait.
+
+## Parent and dependency
+
+Consumer parent: **00f222b1f39324256a9624b4e320e12f2ae459c4**, in `/Users/user/.codex/worktrees/cad-editor-curve-poles-1173/barocss`. Preserve #1326 files and receipts while its writers finish. Record the exact branch, parent, provider trees and six-path baseline when this task is selected. Serial shared adoption or pending integrated checks are not a prerequisite to using actual available native code. Do not claim this draft verifies current Integration or shared Root.
+
+The local source already provides the required graph parameter update, full evaluation, qualified output mesh derivation, camera and complete GPU scene acceptance. No native provider, Root/session API, manifest, lockfile or renderer capability change is proposed.
+
+## User outcome and truthful profile
+
+Add one Canvas height handle to the existing selected extrusion in Feature mode. A real pointer drag changes the existing shared length that drives that extrusion. Release prepares one actual native update. Accepted geometry changes only after the existing complete scene update and physical RGBA read succeed.
+
+This edits a real three-dimensional normal extrusion with bottom/top vertices, caps and walls. It is not a general Solid/BRep editor or a solid, manifold, sewing, manufacturing or volume certificate. Native reports keep `solid:false`, `topologyCertified:false` and `quality.constructionEstimateOnly:true` for construction properties. Four overlapping outputs are four separate native extrusions, not their spatial union or a summed solid volume.
+
+Eligibility is narrow: an existing selected, currently displayed, nonempty `normal-extrusion` whose authored `distance.kind` is `offset` and whose direct `distance.parameterId` names an existing length parameter. The selected output must match the current graph ID/revision, feature ID/output slot, actual qualified mesh binding and GPU receipt. Empty or hidden outputs have no handle. A leaf with literal distance keeps the existing **Edit extrusion** dialog; do not create a parameter or silently change its authored definition to enable drag.
+
+## Existing authoring and selection bindings
+
+Use `CadEditorFeatureSession.stageLengthParameter(parameterId,draft)` and `prepareApply()` without changing their signatures. Update the **direct referenced parameter**, not a guessed root of its dependency chain:
+
+- For an authored literal parameter, stage `{kind:'literal',rawValueMM:String(originalValueMM+deltaMM)}`.
+- For an authored offset parameter, stage `{kind:'offset',parameterId:originalDefinition.parameterId,rawOffsetMM:String(originalOffsetMM+deltaMM)}`.
+
+Preserve the definition kind and dependency parameter ID. Preserve the selected leaf's own distance offset and all other authored definitions. Never replace an authored offset with the evaluated height. Native graph evaluation owns dependency resolution, cycles, representability, positivity, complete fanout and budgets.
+
+Existing inspector field IDs are `parameter-kind-${parameterId}`, `parameter-reference-${parameterId}` and **`parameter-value-${parameterId}`**. For the fixture, `parameter-value-design_height` is an **Offset (mm)** field; it is not the selected leaf's resolved height. Existing lifecycle `extrusion-value` is a separate host dialog field and is not the drag's draft. Reuse existing `feature-apply` and `feature-discard` controls for corrective pending values.
+
+Select native features through existing `feature-select-${featureId}` buttons and `session.selectFeature(featureId)`. The shared fixture's selected logical leaf can be `leaf_top`; its selected output slot is `leaf_slot_3`. Do not infer feature identity from native geometry IDs or the first displayed leaf. The reusable editor stores `selectedFeatureId`, not canonical-body selections or selection transitions.
+
+The fixture `apps/cad-editor/fixtures/shared-extrusions.authored-graph.json` has `base_height=literal(2)`, `design_height=offset(base_height,0)`, and leaf distance offsets `0/1/2/3` from `design_height`. A +1 mm height drag stages design-height authored offset `1` and changes the actual four resolved heights `2/3/4/5` to `3/4/5/6`. Keep the UI sentence “Changes this shared length and its dependent extrusions.” visible by the handle/inspector. Do not suggest that only the selected mesh changes.
+
+## Native anchor and display-only projection
+
+Read the selected row from `snapshot.accepted.features`, require `kind==='normal-extrusion'`, and use its **actual native evaluation**. `evaluation.normal` is the actual native support D1 unit normal, or null for empty geometry. Use the first stable `evaluation.vertices` row with `layer==='top'` as the native anchor, retaining its native vertex ID and full `pointMM`/`originalPointMM`. The handle identifies this construction endpoint; it does not promise a visible face interior or certified topology pick. Do not derive an anchor or normal from triangle meshes, bounds or a assumed global Z axis. The fixture support is tilted, so world-axis-only drag math is insufficient.
+
+Add a small pure **arbitrary-normal** display projection helper. Use actual public GPU `prepareCamera` F32 matrices, the displayed camera, CSS dimensions, physical pixel dimensions, positive `mmToSceneUnit` and scene translation. GPU mapping is `pScene=pMM*mmToSceneUnit+translate`. Account for this translation and the same F32 display frame. The helper maps pointer displacement to scalar displacement along the frozen native normal. Validate finite coordinates/positive dimensions and refuse near end-on, nonpositive-depth, horizon or out-of-frustum mappings; preserve the existing numeric editor as the fallback. Do not claim a screen-linear displacement is a native height when perspective changes its mapping.
+
+Proposed new IDs (owner to freeze before code): `feature-height-handle` (role button, focusable, accessible name “Extrusion height”), `feature-height-ghost`, `feature-height-status`. No new toolbar or sidebar control is needed. The ghost is a display-only marker/guide for the proposed native endpoint, clearly marked pending. The accepted extrusion shells and their GPU scene stay unchanged while the pointer is held. Do not display a fabricated live deformed cap or new mesh.
+
+## Ownership, capture and candidate lifecycle
+
+At start require the current visible connected positive-size Feature canvas, real ready renderer/frame and matching graph/output binding; no disposed/unavailable/admitting/options-refused state; no native pending parameter or Boolean draft; no candidate; no active dialog/menu/host file operation; and no other actual capture for observed pointer IDs. Require one primary, unmodified pointer and retain the captured element throughout the gesture. A 3 CSS px threshold avoids history for a mere click.
+
+Freeze session identity, graph ID/revision, native generation, display generation, selected feature/slot, all currently selected qualified outputs, the direct parameter's authored definition and evaluated value, selected leaf distance definition, native vertex/normal/anchor, complete camera/scale/translation, CSS bounds and physical canvas dimensions. Recheck before every stage and release. Stage only the one owned raw parameter definition, at full numeric precision with at most the existing 128 characters. Preserve signed zero on no movement. No automatic clamp or rounding of authored values.
+
+Use one private synchronous gesture ref within `CadEditorFeature` for its own handlers. For the host, prefer **private actual DOM capture guards**: `FeatureApp` tracks pointer IDs at window capture-phase pointerdown and scans connected elements in its own subtree for `hasPointerCapture(id)` at action time. This covers capture before raw staging; cached React busy/pending state alone does not. Both host actions and the reusable editor recheck actual capture/readiness before dispatch. Do not add a new public `onHeightGestureActiveChange` prop or Root API merely to convey a private DOM fact. A private host-busy DOM marker may block starting the gesture during the existing asynchronous file read; set its state synchronously before awaiting and clear it in finally. This is one narrow host guard, not a new file/replacement controller.
+
+While the height handle owns capture, block Feature host selection, lifecycle/parameter/Face dialogs, show/hide/solo, Fit, Open, Download, Undo/Redo and mode navigation at the live handler boundary. Make actual user controls unavailable after the event turn as well. Existing session guards remain native authority. Do not assert a `disabled` attribute alone proves live safety.
+
+On actual matching pointerup, process the final coordinates, release capture and call `prepareApply()` **once** if movement produced an owned draft. This follows existing `updateBooleanExtrusionFeatureGraph` → all current qualified meshes → `renderer.update` → complete RGBA read → `session.acceptCandidate`. A genuine no-op adds no native history. Native/GPU/read refusal preserves the existing raw draft, accepted graph, frame, view, selection, source/file authority and history.
+
+Escape, matching pointercancel or premature lostcapture may call the existing `discardPending()` only if the current entire pending object exactly matches this gesture's one-parameter draft, with empty Boolean drafts and unchanged frozen native/display/selection context. Otherwise retain corrective or foreign raw. Never discard another pending field. Native/display/selection, host resize, camera or file/context interleaving cancels the gesture safely and retains raw when ownership is no longer exact. Normal capture loss after recorded final release must not be mistaken for premature cancellation. No screenshot while the mouse is held; on failure cancel/pump actual capture and mouseup before screenshots.
+
+## Exact proposed owned paths
+
+Six product paths only:
+
+1. `packages/barocss-cad-editor/src/react/feature-editor.tsx` — private height gesture integration, existing native update/GPU gate, concise existing Help text.
+2. New `packages/barocss-cad-editor/src/react/extrusion-height-projection.ts` — internal arbitrary-normal public-camera projection helper, no public barrel export.
+3. New `packages/barocss-cad-editor/src/react/extrusion-height-handle.tsx` — one native-bound handle/ghost/capture component.
+4. `packages/barocss-cad-editor/src/styles.css` — minimal scoped overlay/guide styles; preserve canonical workspace density and tools.
+5. `apps/cad-editor/src/feature-app.tsx` — private live capture/in-flight-file guards around existing actions; no new native controller or persistence.
+6. New `apps/cad-editor/flows/extrusion-height-flow.mjs` — one focused source/compiled actual flow.
+
+No `session.ts`, `feature-session.ts`, Root/public types/barrels, native CAD/GPU/Viewer/interop provider, other app, old flow, `compiled-checkpoint.mjs`, fixture, manifest, lock or README change is required. Preserve #1326 `viewport.tsx`, `inspector.tsx` and `canvas-fit-flow.mjs` exactly.
+
+## Native limits and properties
+
+Current native graph limits remain 8 parameters, two Face inputs, one Boolean, 1–4 extrusion leaves, 7 features, graph revision at most 1,000,000,000 and native file at most 1 MiB. Resolved extrusion heights are `0.0001..10000` mm. Native world coordinates, source chunks, observations and mesh/GPU budgets may refuse a smaller height due to current geometry or display conditions. Do not replace these with a guessed UI guarantee.
+
+Query properties through existing `inspectExtrusionProperties({graphId,revision,featureId,outputSlotId},options)` against the accepted graph. Actual fields are `nativeProperties.report.areaMM2`, `volumeMM3`, `centroidMM`, `distanceMM` and `quality.constructionEstimateOnly`. The visible inspector already has `feature-properties-area`, `feature-properties-volume`, and `feature-properties-centroid-x/y/z`. `volumeMM3` is labeled **Construction volume estimate**. Section area is a cross-section measure and must not be mislabeled total surface area. Centroid is a homogeneous geometric construction centroid in authored XYZ/mm, not a density/mass property or guaranteed interior point. Properties options retain `maximumBoundarySegments<=64`, `maximumSurfaceEvaluations<=8` and actual native budget admission.
+
+For a height-only delta on an unchanged nonempty region, independently expect each output's unchanged cross-section area, volume-estimate delta `areaMM2*deltaMM`, and centroid delta `normal*deltaMM/2`. Compare full native numeric results, not rounded six-decimal DOM strings. Preserve all native flags. Do not sum overlapping output volumes or imply a certified whole solid. Empty output remains area/volume zero and centroid null; it does not admit a drag handle. Each properties query performs native reconstruction/validation; no constant-cost or total single-rebuild claim.
+
+## One bounded same-clean-child acceptance flow
+
+After writer STOP, the primary commits one exact aggregate, runs affected editor type-check/build:library and app build, then one headed source and one public compiled headless flow on the **same clean child**. Preserve first failed receipts and classify defects or wrong oracles before repair. Choose new owned ports after checking existing listeners. Reuse the unchanged actual compiled checkpoint/public maps and declarations; no source runtime fallback, new publication or packed-consumer claim.
+
+The one actual flow has five useful stages:
+
+1. Open the genuine shared graph fixture, display all four qualified outputs, select `leaf_top`, Fit selected, record actual native normal/top vertex and ready physical frame. Inspect each output's native construction properties. Use an independent existing public-camera forward projection of the known native endpoint plus `normal*delta`, not the new inverse helper as its own expected oracle. Real drag stages only `parameter-value-design_height` offset while accepted document, native revision/generation, history, shell scene and RGBA remain exact. Release admits the complete scene, changes four heights by the actual staged delta, advances revision/generation once and adds one history entry.
+2. Verify all four actual native top vertices shift by `normal*delta`, all bottom vertices/Face/Boolean region/IDs/options/other definitions remain exact, and all four qualified output references advance to the accepted graph revision. Read complete physical RGBA. Native cross-section area is unchanged, each construction volume estimate changes by `area*delta`, and each geometric centroid moves by `normal*delta/2`. Verify real cap/wall construction counts and unchanged certification flags, not a fabricated solid metric.
+3. One Undo/Redo restores authored parameter kind/reference/offset and complete four-output native geometry with fresh monotonic revisions; retain logical selection/output set and real camera. Check zero-movement/no-op, Escape, matching DOMcancel/lostcapture and real resize/corrective pending. Test actual live capture before raw against File/Fit/selection/actions. Clearly label any synthetic interleaving probe; do not claim operating-system IME behavior.
+4. Reach an actual invalid resolved height/native bound and an actual existing mesh/display-budget refusal, retaining native graph/history/selection/raw/camera/frame. No invented unreachable binding/contact diagnosis and no mocked renderer failure. Correct or discard owned pending through existing controls. In 1440×960 and 1000×700 inspect handle/field/help bounds and actual CSS/physical frame without changing native graph solely for layout.
+5. Genuine native feature-graph Download, actual fresh file picker Open and height re-edit. Preserve authored offset chain, IDs, four outputs and native metrics; files exclude draft/gesture/camera/ghost. Existing file/type profile and prior recovery evidence stay separate; no new IndexedDB/recovery, disk/crash/cloud, OS IME, general Solid/BRep or broad old-feature campaign.
+
+## Source-backed readiness and bounded duplicate check
+
+Read-only audit only; no new actual UI acceptance has run. Existing source references:
+
+- `feature-types.ts:18–25,64–79`: exact parameter draft and session methods.
+- `feature-session.ts:388–431`: descriptor-safe staging, true no-op, six-field actual full native graph update.
+- `feature-session.ts:324–339,482–519`: all-current-output derivation, private dual-generation candidate, full authored history/save lifecycle.
+- `react/feature-editor.tsx:16–31,175–197,328–359`: real camera/qualified receipt and complete GPU update/read/accept/rollback.
+- `react/feature-editor.tsx:502–510,555–600`: Face corner UI is an existing host raw dialog and shared-length inspector is available. There is no separate `feature-viewport.tsx` or existing Face-corner Canvas drag overlay.
+- `boolean-extrusion-feature-graph.ts:27–48,70–72,297–304`: actual definitions/results/native limits and resolved distance admission.
+- `coplanar-face-boolean-extrusion.ts:24–25,80–85,207–220`: actual native normals and layer-qualified vertices.
+- `coplanar-face-boolean-extrusion-properties.ts:25–43,163–177`: actual units, area/volume/centroid formulas and non-certification.
+- `gpu/native-mesh-buffers.ts:55–65`: exact scene scale/translation/F32 conversion.
+
+Read-only GitHub title searches via existing `gh`, on 2026-10-10: all-state `extrusion height in:title` returned closed #601 (original circle extrusion graph/shared fractional heights) and closed #600 (original circle centre/radius/height editor and Save/Open). All-state `extrusion drag in:title` returned no results. These are bounded title searches, not an exhaustive absence proof. No Issue was created or edited. The owner must recheck current open work and roadmap wording before selecting/freezing an Issue; this draft makes no new assignment claim.
+
+
+Private math seam freeze: extrusion-height-projection.ts exports internal ExtrusionHeightProjectionInput {anchorMM:[number,number,number];normal:[number,number,number];camera:MeshCamera;mmToSceneUnit:number;translate:[number,number,number];cssWidth:number;cssHeight:number;pixelWidth:number;pixelHeight:number}, ExtrusionHeightProjection data type, createExtrusionHeightProjection(input):ExtrusionHeightProjection|null, extrusionHeightDelta(projection,startCss:{xCss:number;yCss:number},currentCss:{xCss:number;yCss:number}):number|null, and projectExtrusionHeight(projection,deltaMM=0):{xCss:number;yCss:number}|null. No public barrel export. Pointerdelta maps p0projected+(current-start) to scalar normal displacement, so fixedCSS handle grip offset does not silently alter native anchor. Returned projection mayhold private numeric F32 clipping data; handle needonlyfunctions. Independent flow forward oracle uses publicprepareCamera, notnewinverse. Freeze shared native normal/top endpoint andmesh display scale+translate.
+
+Ownership: primary feature-app.tsx+styles.css; workerreact_bridge feature-editor.tsx+newextrusion-height-handle.tsx; workersession newextrusion-height-projection.ts; workerinspector_compact newextrusion-height-flow.mjs. All share one isolated branch with disjoint files, not alone/nopeerreverts; nohelpercommit/build/browser/remote. Primary aggregate after STOP, one affectedbuild+headedsource/fullpubliccompiled flow samefinalchild, immutablehandoff once. Existing public types/session/providers/checkpoint/1326files protected.
