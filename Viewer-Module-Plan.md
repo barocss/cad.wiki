@@ -738,3 +738,8 @@ Picked original Surface curvature adopted once at `1c7408c11dde13ee8358e46584754
 ## Integration #1239 adoption — 2026-10-10
 
 Picked original Surface normal angle adopted once at `12eea31231956d24ffad89e5cc3c011f88029a35`, exact `cc49f9c9` → `d5d66558`, one commit/four paths. [Receipt](https://github.com/barocss/barocss/issues/1239#issuecomment-6096666549). Current source/Face/point and original D1 bits guards remain, no D2/outward/dihedral/native-ray certificate. Native pre-1217 numerical/browser/loss/lifetime proof stays separate from current math. #1244 dirty successor WIP was preserved; frozen child only. **Merged; integration validation pending.** Exact notices accepted immediately; continue #1244 without waiting.
+
+
+## Independent parallel qualified Face framing shortcuts1343
+
+Human asks parallel ready implementation. #1343 exact frozen Viewer-Qualified-Face-Keyboard-Framing over immutable1337authorcheckpoint80c83c70; fourFaceexamplepaths disjoint NativeReplacement/download. F wholeFace/ShiftF currenttreeparent fromfocusedcanvas only/currentpublicfit.1337sourcephysicalpassed but remainingdownloadauthoritychecksPENDING inparallel;1322PARTIAL/1334primitive recoveryFAILED unaffected. No alternateFaceproof claim. Exact sourcecompiled UI/lifetime/error/default-prevention actual required beforecomplete; no newSDK/provider/publication.
