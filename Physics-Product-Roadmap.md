@@ -10,7 +10,7 @@
 
 전체 최초 로그·542산출물 ledger·source9행/control·raw851prefix·감사 자료를 로컬 **533ac85faaf5b09c3ae0a394a6e9a8a10cc3cdbf**에 보존했다. Partial manifest SHA256 `876fb6450fa913681eba45a79512340b8991a2e3af6bbc833ae9dcf7102493fd`, 자료24개/50,260,269B. 원본 출력은 하드링크로 보존됐으므로 다시 쓰거나 같은 경로에서 실행하지 않는다. #1399는 OPEN이며 Native handoff/전체World/Viewer/publicengine/release 검증을 주장하지 않는다.
 
-사용자의 미사용 워크트리 정리 요청을 원래 Integration userMessage `01a12824-ca5d-7c51-9837-b52cffd75e08`에서 확인했다. 채택 완료·깨끗함·현재 미사용을 확인한 #1344/#1298 managed checkout을 복구 가능한 archive로 보관 처리했다. 원래 branch ref와 필요했던 ignored 산출물 524/514개 및 외부 영수증을 하드링크+byte/SHA 검사로 보존했다. 현재1399 재사용 경로, 필요한 원본1279 입력, 기존 preview, dirty 및 다른 소유자 경로는 보존한다. 다른 작성자의 동시 정리도 진행됐으므로 전체 디스크 여유 증가를 Physics 삭제 결과로 단독 계산하지 않는다.
+사용자의 미사용 워크트리 정리 요청을 원래 Integration userMessage `01a12824-ca5d-7c51-9837-b52cffd75e08`에서 확인했다. 채택 완료·깨끗함·현재 미사용을 확인한 #1344/#1298/#1349 managed checkout을 복구 가능한 archive로 보관 처리했다. 원래 branch ref와 필요했던 ignored 산출물 524/514/524개 및 외부 영수증을 하드링크+byte/SHA 검사로 보존했다. 현재1399 재사용 경로, 필요한 원본1279 입력, 기존 preview, dirty 및 다른 소유자 경로는 보존한다. 다른 작성자의 동시 정리도 진행됐으므로 전체 디스크 여유 증가를 Physics 삭제 결과로 단독 계산하지 않는다.
 
 다음은 같은 #1399의 미완료 월드 검증이다. 통과한 sourcecontrols/9행 검증은 보존한다. 새 출력 경로와 충분한 저장 공간, 동일한 물리 소스·입력·규칙·수치 한도·검증 기준, 누락 없는 증거/정확한 커밋 관계를 고정한 뒤 환경 오류로 끝나지 못한 흐름을 이어간다. 저장 문제를 해결하기 위해 물리 허용 오차나 계산 한도를 바꾸지 않는다.
 
