@@ -1,3 +1,11 @@
+## #1268 adapted adoption independently qualified
+
+SoleIntegration cdfdebdd2c0b00ca8e448ce788a944d7c3dbcf31 adopts all four native added/removed line sets, exact54-line helper and five Curve length functions, preserving current1343keyboard. Native whole app/HTML/README blobs differ because the delta composes onto Root host; all-four whole child equality is not claimed. `evidence-1365-viewer/adopted-1268-semantic-qualification.json`; [independent qualified receipt6100051137](https://github.com/barocss/barocss/issues/1268#issuecomment-6100051137). Issue was already scoped CLOSED by Integration by root's fresh read; no repeated close/reopen was performed.
+
+Original first7 numeric/9refusals then Proxy assumption failure, wrapper-only original structuredClone repair and remaining-only author actual remain immutable; no firstfailedcleanup0/currentRoot native arc/numericUI/release proof or newer1281–1318 adoption. Deferred currentRoot checks remain1254/674.
+
+---
+
 ## CURRENT1268 native complete
 
 Native https://github.com/barocss/barocss/issues/1268#issuecomment-6097090805 . Clean0e3021e1ebbe8339b7e71e1932c333a863d57089,parentcde5f9e3,FOURexample131/4. Qualifiedactual7firstnumeric+9refusalpartial, firstProxyfailurepreserved, ONLYlocaloptionsqualificationrepair+remainingblockpassed/no numeric-provider-hostrepair/campaignreplay. Finalcompiledphysical-sourcecompiledloss-unavailable passed, normal1contextGL0seven0/TWOactualCLI0/2browsers4serversclosed. CurrentRootadoption/acceptance separate1254/674. NEXT1281 [[Viewer-Qualified-Face-Tree-Area]] plannedonly. Userasksmaximumparallelagents: helper/UI/privateactualdriver disjoint+root finalactual.

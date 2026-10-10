@@ -1,3 +1,13 @@
+## Current #1369 real public first-frame dependency #1375
+
+Tracked implementation: [#1369](https://github.com/barocss/barocss/issues/1369). Planned scope and actual implementation receipts remain separate.
+
+Viewer preflight checked actual current SoleIntegration source/emitted public exports and known GPU author checkpoint. Complete updateFrame exists; complete-material first mount and pure binding/frame preflight public boundaries do not in these checked providers. [GPU proposed dependency #1375](https://github.com/barocss/barocss/issues/1375) records the missing capability, with exact API/profile/paths/first-flow owner freeze required before GPU code. No proposed export is imported or treated as ready; same-backend update or empty bootstrap plus update does not prove one complete first mount. This is an actual public-code gate for the full fresh-Open profile, not unrun Root UI or approval.
+
+1369 request families/full qualification, global budgets, explicit light/material/poses/visibility/selection, first mount/switch policy and accepted-light lifecycle remain contract preparation. Existing1061V0 behavior and closed scope are preserved. Private `evidence-1365-viewer/next-1369-api-preflight.md` and `next-1369-gpu-availability.json` bind current facts. Native1365 completed6099994926 independently; currentRoot release/numericUI-file-recovery separate.
+
+---
+
 # Viewer: one qualified native scene and appearance transaction
 
 ## Product requirement and missing provider
@@ -37,3 +47,7 @@ Freeze immutable parent, exact paths, copied values/bytes/depth/arrays, actual m
 Load a genuine complete canonical multi-asset document within the admitted profile. Replace original geometry/poses/camera, two Surface shaders and light together; prove one candidate presentation and the new accepted CPU state. Include a malformed binding/refusal before GPU and one late presentation fault with prior-generation retention. A remaining fatal recovery control uses the actual public cause/status behavior without a whole old-backend campaign.
 
 Save original native sources and authored shader/uniform/reference/pose/camera/light intent; fresh Open reconstructs IR/buffers and the accepted frame, then re-edit. The Viewer flow proves the provider; Render Editor's real consumer has its own scope/receipt. Affected build and one source/emitted/native browser/file/lifecycle flow, first failures and clean SHAs suffice for this prototype checkpoint. CurrentRoot1254/674, broader backends/targets/packed/performance/release stay separate.
+
+## First presentation dependency — #1375
+
+The original proposal identified a real existing updateFrame provider, but this does not prove one-shot first mount. Viewer’s actual source/API audit identified the separate missing initial complete-frame mount and public pure preflight boundary. [GPU #1375](https://github.com/barocss/barocss/issues/1375) now tracks that provider. Existing V2 scene/options mounts and Viewport empty bootstrap plus update must not be claimed as one complete first presentation. Viewer #1369 needs actual qualified provider availability for that profile; preserve its existing active claims and choose independent ready work.
