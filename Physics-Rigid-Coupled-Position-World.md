@@ -2,7 +2,7 @@
 
 Issue [#1264](https://github.com/barocss/barocss/issues/1264).
 
-## Current status: implementation authorized — adopted dependencies verified
+## Current status: native trial completed; physical penetration NO-GO
 
 Parents #1263 detached coupled-position reference, #1234 feature-aware world physical NO-GO, #1252 residual diagnosis; engine#1179/family#660 remain OPEN. Duplicate searches found no coupled-position world consumer. This card is conditional preparation, not a claim that the reference or world passes.
 
@@ -92,3 +92,11 @@ Fresh row inspection completes all36 sortedpairs includingzero-depth hits before
 Original MAX_STEP_DISPLACEMENT_M is10m. Existingfree integration and isolated coupledtranslation eachchecktheir own10m bound; originalvalidateResult checkscomponentpositions/velocities/quaternion/contactfinitebounds, notaccepted-to-finaltotaldisplacement. The frozenphasecontract requires the originalmovementlimit afterfullphase. Newprivateworld therefore also checks eachdynamicbody norm(next.positionM - priorAccepted.positionM)<=10m beforeallstate/cache/stats/timecommit. Violation uses the existing frozen PhysicsError NUMERIC_LIMIT / `private coupled position result is invalid`. Addliteralcontrolwhereeachcomponentstageisindividuallyvalid butcombinedmotionexceeds10m, withcompleteprioracceptedretention. Nooriginalsource/limitchange.
 
 Consumer cursor equality preserves originaloperationorder: stepIndex*(1/120), not stepIndex/120. Geometryreference protocol/input errors(metricsnull) or unresolvedreferenceprecision are execution failures, separate from actualresolvedphysicalqualityviolations. Linear exactcertificate disagreementevidence is retained separately; it cannot become a fake worldGO. No parameter/tolerance/model changes or extra worldtrials. Fullsource/controlfreeze remainsrequired.
+
+## Executed frozen trial — 2026-10-10
+
+Base201681689d398f8b2a9e3472579076c8f4fa43af → measuredsourceecc4dccc7a50a5753c236647be3b491a4fafd3fa. Sourcefreeze356pins SHA155012f4859791f3cdca7ab451ea165cf15e8395df7c5ed007e2aa62a53d43a8 was posted before execution ([source receipt](https://github.com/barocss/barocss/issues/1264#issuecomment-6097446024)). Actual CAD/Physics build and strict types exit0. Postbuild504emitted-byte ledger SHAc92ada2406c62fe6129162c5ad530c0cb4991add32037fee9f0f0e8c26df6441 was independently checked and [posted before one consumer](https://github.com/barocss/barocss/issues/1264#issuecomment-6097461952).
+
+ONE consumer exit0, physical NUMERICAL_NO_GO. Three graphs retain exact accepted/working/attempted raw states, counters, errors, controls and references. ALIGNED6accepted states/step5/t0.041666666666666664s/depth0.0034315556403973985m; OFFSET4states/step3/t0.025s/depth0.0021964824677117244m; YAW5states/step4/t0.03333333333333333s/depth0.0021317300099907652m. These are resolved independent geometric violations of the unchanged2mm gate, not execution failures. Reached linear problems agree with the separate Fraction/KKT reference. Typed failure/state-recovery/cache/copy controls pass. That linear agreement does not prove all-pair final geometry.
+
+No retry/tuning, refinement, cost, Chrome or Viewer campaign was run. The private candidate and original public package remain distinct. Native evidence packaging and exact adoption are pending; this is not whole-engine GO. The next diagnostic will compare original archived prephase row coverage and accepted all-pair geometry without rerunning the failed world.

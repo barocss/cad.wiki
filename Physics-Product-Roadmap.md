@@ -4,7 +4,9 @@ Updated: 2026-10-10. Scope: BaroCSS's own reusable 3D rigid-body engine, with bo
 
 ## Current Physics execution
 
-#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168. #1264 now completed its frozen native trial: build/types/consumer exit0; physical2mm penetration NO-GO at ALIGNEDstep5 (3.4315556403973985mm), OFFSETstep3 (2.1964824677117244mm), YAWstep4 (2.1317300099907652mm). All3source/repeat/compiled-helper graphs agree. Linear Fraction/KKT checks pass for the reached rows, but accepted all-pair geometry fails. Preserve the failed candidate; next diagnosis must locate omitted/new/residual pairs before a different solver law. No tuning or10s/refinement/cost/browser GO.
+
+#1294 final hinge residual diagnosis has frozen source3245bf5a with286pins and independent source review; native build/trial is in progress. #1279 physicalNO-GO and #1280 private selected-faceGO still require exact sole Integration adoption; #1298 capsule-face world is planned with source-only difference design. Engine#1179/family#660 stayOPEN. Actual Integrationaa036507 snapshot keeps native1279/1280 unavailable. Later Integration screens/files/recovery are separately tracked674/1254.
 
 ## Latest Integration availability policy
 
