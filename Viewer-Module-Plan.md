@@ -595,3 +595,10 @@ Exact `29591a76393a19d7155715090e73f98a62d52eb4` → `813181352508fe4d67906ce1a1
 - [#1203](https://github.com/barocss/barocss/issues/1203#issuecomment-6095786637): `4fd862b85ee7108d61c62ec78fedc0ab67af3d38`, exact `813181352508fe4d67906ce1a13fb0c9e761463f` → `6cd399371a080fed4451a584a70c1658b87af8eb`, 1 commits/8 owned paths. Approximate screen UV plus fresh native sample; old pick/fit preserved. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
 
 Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1211](https://github.com/barocss/barocss/issues/1211#issuecomment-6096070646): `9c4d6ff8819409e316e1df4a4813a26751fdbb57`, exact `6cd399371a080fed4451a584a70c1658b87af8eb` → `bc030779cd36b690aa51dd47d2ee1796131e28e5`, 1 commits/4 owned paths. Example-only source-pinned original-MM chord from approximate selections. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.

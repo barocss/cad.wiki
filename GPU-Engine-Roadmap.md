@@ -176,3 +176,11 @@ Qualified immutable delta delivered once to sole Integration; tool acceptance is
 ## Immediate READY scene-service maturity — #1223
 
 [#1223](https://github.com/barocss/barocss/issues/1223), [exact original-camera/AABB contract](GPU-Engine-Scene-Frustum), follows1221 nativeCPU completion. Actual admitted outside meshworldX20..21 still appears in1draw; existing bounds/manual known plane can compose but no public versioned frustum source/query service exists. Six originalcamera Number planes and declared1e-9scaled boundaryband classify originalworldAABBs only, preserve full scene/IDs/sourceorder/visibility, and return explicit inside/intersecting/outside/hidden plus candidateIDs. This does not mutate renderer draws or prove raster/native hit. READY fromcleanb1085b34, exactlyONEsceneprovider/192planeintervals, FOURownedpaths/ONEfutureCPUsource-emitted-query-fileflow. Root proceeds immediately; unrelated graphics/access/current-root queues remain separate.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1216](https://github.com/barocss/barocss/issues/1216#issuecomment-6096070433): `d7f36e43620467c06005bb56db1d12b5902cb074`, exact `1cde4b440fdb54efa6fe6dc98f606ba90bd8e6e6` → `687273f308960f1c98f74ef5009fa6d003886309`, 1 commits/4 owned paths. CPU original camera/pixel-centre ray; native GLfalse. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+- [#1221](https://github.com/barocss/barocss/issues/1221#issuecomment-6096114330): `193ea203c054565c2d1b243dfd3b0eefdef81c3f`, exact `687273f308960f1c98f74ef5009fa6d003886309` → `b1085b34ed0de9a0c901e29c33917d242e1a469b`, 1 commits/4 owned paths. CPU local translation clip frame sampler; native GLfalse. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
