@@ -1,6 +1,6 @@
 # Driving Linear Constraints on Authored Mixed Workplane Sketches
 
-Status: #1168 selected after #1161. Exact owner contract preparation is active. No implementation or executed pass. This work belongs to CON under #532/#549/#550 and to the authored SK/PAR roadmap. The commercial target remains all129 requirements.
+Status: #1168 selected after #1161. Exact native contract is frozen before code; implementation starts. No executed pass. This work belongs to CON under #532/#549/#550 and to the authored SK/PAR roadmap. The commercial target remains all129 requirements.
 
 ## User outcome and actual gap
 
@@ -39,3 +39,11 @@ Native driving lines are one commercial foundation slice. Remaining work include
 ## Selected next child — #1168
 
 [#1168](https://github.com/barocss/barocss/issues/1168) was created after Wiki2f337e8 and source-backed solver/mixed-document checks. Native parent88a37ea3 is available; shared adoption2ffb259f is verified but integration checks remain pending. The chosen scope is complete selected Line/Polyline profiles and real explicit solver segments. Original seed/constraints remain authored authority; original full-profile/world identities and unselected Arc/Rectangle intent stay intact. Exact schema/API/selection/codec/errors/budgets/reification/counters/paths will be frozen before code. Existing559 and1161 providers need no mutation. No test pass is claimed for this prepared child.
+
+## Frozen native contract — #1168
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1168#issuecomment-6094262656) starts at native88a37ea3 in a new owned checkout. Four declared paths, runtime7/type5, new nine-field authored envelope and eight-field result. Original mixed seed and ordered constraints remain authority; solutions are derived. Exact selection, segment maps, reification, report, errors, counters, copied data, codec and commands are frozen in the Issue before code.
+
+Complete selected Line/Polyline profiles use actual sixteen-point/eight-segment/thirty-two-constraint V1 solver limits. Every real consecutive segment has an explicit different solver Curve ID. Scalar components with distances require integer fixed targets on that axis; disconnected segment graphs are valid and an orthogonal axis without distance may retain fractional anchors. No fake Arc/Rectangle/centre point or global fully-constrained claim. Actual solver failure diagnostics are copied unchanged, without a manufactured Error cause.
+
+One actual seed evaluation, one real solver call and one actual mixed target update per evaluation; update inherited base work and optional authored seed update are separate counters. Authored seed never becomes its derived solution. Raw no-op still re-solves and rebuilds. Source/IR/whole-profile bindings and original Polyline C0 states remain. Authored-only signed-zero JSON has strict bounded duplicate-key admission and full owned reconstruction. One primary affected build/new dimension-change/world-source/file/cold/compiled flow; no old producer or broad suite. Planned rank10/DOF0 oracle remains unexecuted until that flow.
