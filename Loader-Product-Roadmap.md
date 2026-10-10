@@ -88,3 +88,8 @@ CAD1373·1378·1385의 실제 반영을 확인했다. 기존 #1390을 유지하�
 ## 이전 기록
 
 [2026-10-11 이전 전체 checkpoint 기록](Loader-Product-Roadmap-History-2026-10-11)을 원본 바이트 그대로 보존했다. 현재 상태는 이 문서의 표를 기준으로 읽는다. 세부 명세와 원본 오류 영수증은 각 Issue·계약 Wiki·#674에 남아 있다.
+
+
+## Parallel preparation: #1390 selected private contract
+
+Exact installed parent dc133; external codec and consumer writers proceed in parallel after before-code record. Root alone runs FIRST after independent static review. Actual private3positive+4whole+7codec+alias and public/compiled/fresh-process gates remain UNRUN. Existing1374 sourceFIRST passed; Babylon1382 headedFIRST has ordinary resolution failure, raw retained and narrow repair next. Product and shared paths remain separate.
