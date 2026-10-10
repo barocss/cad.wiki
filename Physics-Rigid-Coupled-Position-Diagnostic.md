@@ -61,3 +61,9 @@ Issue [#1308](https://github.com/barocss/barocss/issues/1308). Exact parent adop
 ## Parallel implementation ownership
 
 [Detailed split plan](Physics-Coupled-Diagnostic-Parallel-Plan) pins reusable unchanged adapters/references, newmanifest/framevalidator boundaries,324observationspergraph and independentworkerprotocol. Lead ownsarchive/frame/coverage/bundle/consumer modules; separateworkerowns coverage-reference.py/reference-controls.mjs. Root ownsfreeze/evidence/Issue/Wiki; a separate reviewer checksoriginal/reference/copy rules. This is source-only planning, no newtrial.
+
+## Pair transition attribution frozen before implementation
+
+Retain the same9frame/324pair-pergraph scope. For EVERY pair, distinguish independently overlapping beforephase from detectorabsence; an omitted row does not prove separation or newlycreatedoverlap. Record allfailedpairs and allminimizing/tiedSATaxes, detectorbranch/axis changes and unresolvedattribution. Decode actualbinaryprePosition, nominaltranslation and postPosition separately; compare the roundedprePosition+u with the actual accepted displacement before explaining a signedgap change. No newworldreplay, largerrowcap or solverchange. [Read-only contract audit](https://github.com/barocss/barocss/issues/1308#issuecomment-6097643878).
+
+Adoptedavailability is verified by exactreceipt/topology/ownedmodes-and-blobs at the chosenbase. A nativeancestor is not the only possible adoption relation: soleIntegration may apply a one-parentpatch. Neither closedIssue nor nativeworktree availability alone proves adoptedAPI.
