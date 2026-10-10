@@ -1,3 +1,11 @@
+## Native #1160 optional Babylon selected-Curve entry (adoption pending)
+
+Native a57f63f80d286c4402797671bf6ea6ee9a5d76f2, [actual scope and API](Loader-Source-Curve-Control-Polygon-Babylon). Import BaroCADSelectedUniformCurveBabylonLoader from @barocss/cad-interop/babylon-selected-uniform-curve in the native checkout. Explicit options {sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129},curveId:'target_curve'}. parse(completeSource,liveRHScene) returns fullselectedneutral data and a disabledScene-registeredLinesMesh; validate the whole candidate, enable line, then dispose previous captured result before committing host readout. loadAsync uses sharedboundedtransport. NativeCPU remains after dispose; caller Scene/Engine/camera/material/Geometry/children remain callerowned.
+
+Wholefile/degree1..5/2..64poles/coldedit lineage is different from older oneCurvesection wrapper. Fullsource/siblings retained but onlyselectedCurve rendered. Source andfreshcompiled realBabylonWebGL2 validation passed, **native only; exactsharedadoption/currentintegrationvalidation/npm pending**, not a publishedpackage instruction. Firstcompiledbrowserinterruption/unchanged-code correction remains in receipt; earlierSnapshots below preserved.
+
+---
+
 ## #1151 code adopted; #1160 actual before-code contract fixed — 2026-10-10
 
 Actual local #1151 merge **656bb5873b853c851c1fb4a2a063c0e71d7f842f**, parents1d66ae0a/nativef988544f. Independent exact37path/nativefinalblob comparison and unchanged CAD1134 tree passed; [Loader acknowledgement6094044997](https://github.com/barocss/barocss/issues/1151#issuecomment-6094044997), [complete code-adoption boundary](Loader-Source-Curve-Control-Polygon-Three). **Merged; required current integration validation pending; Issue OPEN.** No new current build/compiledCPU/type/browser/file/recovery passes claimed at this record. Native first no-op build/compiledfailure/correctedactualbuilds/source+compiled browser receipts remain distinct. Original31maps addselectednative/Three retaining29oldermaps,24pins unchanged.

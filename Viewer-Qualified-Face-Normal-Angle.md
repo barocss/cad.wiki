@@ -32,3 +32,8 @@ Evidence `/Users/user/.barocss-ai/v3/evidence-1157-viewer/next-1166-readiness.mj
 
 CPU preparation receipt: https://github.com/barocss/barocss/issues/1166#issuecomment-6094045963
 Queue update: actual998 merge now satisfies existing1063 entry; Viewer selects1063 next. This card remains PLANNED/CPUreadiness/noAPIcode after1063, not abandoned or duplicated.
+
+
+## Selected next after1063 native completion
+
+#1063 native483c39a6/actual6094257603 is complete and awaits separate adoption. Existing1166 is now CONTRACT PREPARATION ACTIVE from this immutable parent. PublicD1 and own retained originalFace authority are available; no new provider/renderer/SDK gate. Exact helper names/two current fullSourceFaceModelSurface/nativeUV pins, normalizeddu×dv representability/nearparallel policy/copiedunsigned0..180 result/firstnativepoint anchor/host lifecycle/actual acceptance remain to freeze BEFOREcode. CPU6094045963 is preparation only. Retain actual A/A0,A/C90,C/D180,E/F180,F/A78.74476026733791 and Fnonmidpointeditednormal oracle; midpointD1unchanged. Query-only CPU afterloss/unavailable, projectionhidden, sourcechanges/Clear/mode/Dispose invalidation; priorseven panelsindependent. No1166 implementation/browser/publication claim or repeatedPlannernotice.
