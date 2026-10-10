@@ -1,3 +1,11 @@
+## Private target lifetime arithmetic clarification — before FIRST functions
+
+Published6099648420 requires staging all six candidate target sets before releasing the previous six. Thus replacements can temporarily have12 live geometry/material pairs. The draft's plannedpeak6 was conditional on actual measurement; it is not an acceptance assertion. Retain the actual stage-before-release semantics and exact ledger; measure peak rather than force6. Three successful admissions can yield3Groups18pairs, but actual create/dispose events decide. No target/native buffer/camera/Face data/public API or cap change. External writers remain STATICONLYthenSTOP; Root FIRST renderer/browser functions UNRUN. Existing previous accepted target remains until complete new staging; disposal then attach/render. Caller events0/owned18once/doublecleanup measured separately.
+
+[Before-FIRST clarification](https://github.com/barocss/barocss/issues/1325#issuecomment-6099677565).
+
+---
+
 ## #1325 Root PRIVATE LaneC before-code target contract
 
 Root A/B FIRST receipts passed [6099622620](https://github.com/barocss/barocss/issues/1325#issuecomment-6099622620)/Wiki38b0b66. Immutable clean managed aa25a365/11362tracked/current38maps/ownDISTabsent. This scope authorizes ONLY disjoint external private Three files, not public SDK/renderer API/product code/build/provider calls. Three workers STATIC Node22 --check/esbuild syntax ONLY then STOP; Root owns FIRST config launch/actual Chrome/manual UI/visible frame/save/read/fullsigned evidence/cleanup. Preserve first failures and actual scope.
