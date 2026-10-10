@@ -539,3 +539,8 @@ At inspected shared ec20329c, CAD e9d03e79 is not adopted. The new consumer rema
 ## Prepared independent grammar candidate — bounded integer power
 
 [Integer-power material authoring](GPU-Material-Integer-Power) records an unmet scalar intensity/fade task: pow(base,literal2..8), expanded to existing left-associated multiplication IR. It preserves the current source/diagnostics/profile, conservative arithmetic bounds, depth16/work256 and actual duplicated-subtree charges. This is prepared scope, not implemented/GL/full-language support. Current #1149 and #1159 retain their real missing shared CAD code dependencies; those waits do not imply an independent compiler task is blocked. The GPU author chooses whether to select this candidate after its clean parent/API/one-flow freeze. No repeated smoothstep/radians/native work, extra standing approval gate or browser-policy bypass.
+
+
+## Radians1152 exact code availability
+
+[Exact1152 adoption](GPU-Material-Radians#exact-local-code-adoption--integration-validation-pending) is confirmed at1d66ae0 with three matching native blobs and parent1146 available. Status merged; integration validation pending. Existing native CPU first failure/repair/26accepted22refusals is preserved without replay. The independently prepared integer-power candidate can reuse this actual unchanged IR/parser baseline; Surface1149/workplane1159 code availability remains separate.

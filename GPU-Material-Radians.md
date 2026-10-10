@@ -38,3 +38,8 @@ CPU source/compiler/lowering/file evidence only. actualGL:false. No browser/pixe
 Next owned #1149 remains PLANNED. CAD #1147 now has a before-code frozen claim6093519732, but no native build/flow or shared adoption receipt yet. Reconcile its exact request/report/copy/limits in prepared1149; do not use the frozen claim as producer availability. Native1152 handoff goes directly to sole Integration once, with required native1146 parent included.
 
 Native receipt: https://github.com/barocss/barocss/issues/1152#issuecomment-6093542448 . Sole Integration delivery tool accepted the one immutable handoff; recipient read/adoption is not inferred.
+
+
+## Exact local code adoption — integration validation pending
+
+Integration's immediate notice is confirmed at `1d66ae0adc64f65cda94367515f6b1b1dbc8a10b`, parents `4fe222481207afac1a2c2725f3b329e041498602` and native `92c0907b729acd07201201c599929e26cdbee606`. Native1152 range774f5c18→92c0907b contains exactly the compiler/README/new flow; all three adopted blobs equal the native child. Parent1146 is an ancestor. Stage **merged; integration validation pending**. No native build/flow replay, completed current-head checks, GL/UI/material-consumer or publication is inferred. Existing native first fixture nesting failure and example-only repair remain separate evidence.
