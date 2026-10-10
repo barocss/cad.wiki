@@ -1,6 +1,6 @@
 # Authored Workplane Sketch and World Curve Regeneration
 
-Status: prepared constructive CAD candidate [#1148](https://github.com/barocss/barocss/issues/1148) under #531/#547 SK-01/SK-08, #534 and #503/#660. Wiki preparation ed4a020 preceded Issue creation. Not implemented or executed. Preserve the owner's selected degree-five Surface editing #1147 and immutable #1139/#1134 receipts. CAD chooses its order.
+Status: #1148 native contract frozen; implementation in progress. Parent a37f02e3/native1147; before-code contract below. Native/integrated/display/Face/Solid/constraints acceptance stays separate.
 
 ## User outcome and actual gap
 
@@ -33,3 +33,12 @@ Observable proposed prototype commands: affected `pnpm --filter @barocss/cad bui
 Later editor UI uses a named Plane/local coordinates/contextual Sketch tools with explicit Apply/Cancel and current errors. Detailed frame math/quality goes in Help; no permanent tutorial or unsupported tool. Plane/Sketch source authority and rendered placement remain separate. The native child does not implement this UI.
 
 Official [Onshape Plane](https://cad.onshape.com/help/Content/PartStudio/plane.htm) and [Sketch Basics](https://cad.onshape.com/help/Content/Sketch/sketch_basics.htm), reviewed2026-10-10, document plane-based authoring and plane coordinate systems. They support the user workflow reference; the bounded explicit-frame wrapper is our design decision. No external application UI was run, no external kernel/code was adopted and no product parity is claimed.
+
+
+## Workplane Sketch native contract frozen — #1148
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1148#issuecomment-6093725380) starts from nativea37f02e33fee4902c36fff7a78ed25a47dcd366c in a new owned checkout, four CAD/example paths and runtime7/type5. A distinct authored version0wrapper retains actual583localXY intent and explicit profile→worldCurve IDs. Arbitrary dimensionlessproperU/V/normalbasis+origin are admitted by finite norm/dot/determinant residuals<=fixed1e-9, no normalization/signed-axis-only replacement. This is numerical acceptance, notexactrigidity/manufacturing certification.
+
+Actual local583evaluation/update and958affine+owned validation are authority; worldCurvegeometry/source/proofs regenerate perprofile. Everyexisting localpointBinding maps toactualchild coefficients and originalparameterobservation, INCLUDINGold583rectangleclosingpole4/parameter4→firstcornerID. No duplicateclosing row or fabricated C0 tangent. Old64charlocaldocument/pointIDs are preserved; actualCurve/worldIDs48/XYZ&knots10000 intersections refuse withouttruncation. ExistingworldIDs remain stable across updates; new/removedprofiles require explicitbindingsrepair. Genuineempty staysempty; updates rebuildtargetchildren evenno-op.
+
+Authored-only bit-faithful JSON/duplicate-key scanner/builtinparser/nativecold reconstruction and full owned evaluate/update replay are frozen. Profiles8/local128points/local8edits/poly64/childobservations127/aggregate1016/worldbindings136/sourceaggregate4MiB/JSON262144/copy1M caps are explicit; aggregate8x127 doesnotpromise8simultaneous64pointpolylines underlocal128point admission. Allactualchildwork remains in childreports; new wrapper calls are separate. Oneprimaryaffectedbuild/new obliqueplane/LinePolylineRectangle/64poly/C0/file/cold/localpoint+planeedit/bindinglifecycle/empty/atomic/compiled flow; statichelpers only. Implementation in progress; no1148native/integrated/UI/Face/Solid/constraints/pass.
