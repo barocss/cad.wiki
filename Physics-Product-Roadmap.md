@@ -14,7 +14,17 @@ The completed first target was **bounded interactive assembly preview**, followe
 
 ## Current core priority — 2026-10-10
 
-The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence is adopted atd2ad and scoped1185is CLOSED with numericalNO-GO retained. 1188phase diagnostic is adopted at8df9b338 and scopedCLOSED: unchanged raw outputs plus actual reopening chain; physical modelNO-GO retained. Native1191position-relaxation model is NO-GO: all3scenes leave the finitefloor before8s despite pairpenetration<=2mm. 1191native768042e2 is adopted at63aeed09 and scopedCLOSED with NO-GO retained. 1197phase diagnostic is adopted4f6a8ce1/scopedCLOSED; it locates a4-to-2point warmstart event. 1204cache model isadopted584d/scopedCLOSEDwithall3finitefloorNO-GO. Native1209held-rowobserver measuresneighborvelocityreopening andfreshrowgeometryterms. Next1219fixedglobalcontactisland isready; source/class drafting proceeds fromadoptedsource with fulloriginalmodelgates. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
+**목표:** 렌더러 없이도 사용할 수 있는 3D 강체 엔진을 만든다. 지원하는 형상, 접촉, 조인트와 CCD를 하나의 월드 계약으로 제공한다. 품질, 오류 처리, 실행 비용을 측정한 뒤 지원 범위를 넓힌다. Box3D는 기능과 품질의 비교 기준이다. 현재 동등한 수준을 달성했다는 검증은 없다.
+
+| 현재 항목 | 확인한 결과 | 다음 작업 |
+| --- | --- | --- |
+| 첫 범용 월드 계약 #1179 | 입력 수용 범위만 검증했다. 전체 엔진 검증은 미완료다. | 아래 ENGINE-01부터 ENGINE-05까지 순서대로 진행한다. |
+| 8개 상자 접촉 | #1185, #1191, #1204는 수치 또는 안정성 기준을 충족하지 못했다. 실패 자료를 유지한다. | 접촉 형상과 솔버의 실제 실패 원인을 좁힌다. |
+| 전역 접촉 솔버 #1219 | 면 접촉 전용 모델은 세 장면 모두에서 초기에 실행을 거부했다. 실제 병합83bbaba7를 확인하고 범위 이슈를 마감했다. 물리 품질은 NO-GO다. | [#1226: 첫 manifold 거부 형상 검사](Physics-Rigid-Manifold-Refusal). 저장된 상태와 독립 기하 검사로 최초 쌍과 거부 분기를 확인한다. |
+| 화면과 저장 흐름 | 기존 네이티브 검증과 현재 통합 검증은 별도다. | 미실행 통합 화면·저장·열기·복구는 OPEN #674에서 추적한다. 이 항목만으로 코드 소비를 대기하지 않는다. |
+| 유체·천·연성체 등 | 기존 제한된 결과를 유지한다. 범용 강체 엔진의 완료 기준을 대신하지 않는다. | 강체 핵심 이후 각 모델의 수치·비용·실제 화면 조건에 따라 진행한다. |
+
+#1226의 검사 코드와 독립 참조를 분리해서 작성하고 있다. 실제 저장 자료 분석은 아직 실행하지 않았다. 공개 솔버, 형상 수, 전체 엔진 지원 범위는 확대하지 않았다. 상세 수치와 정확한 커밋은 이 페이지의 각 영수증과 [엔진 완료 기준](Physics-3D-Engine-Target)에 남긴다.
 
 ## Roadmap checkpoint and extension ledger
 
