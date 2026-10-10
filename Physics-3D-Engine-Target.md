@@ -175,3 +175,18 @@ Next [#1226](https://github.com/barocss/barocss/issues/1226), [first refused man
 1219 is scoped CLOSED after actual merge **83bbaba7e74d2bb0615e87583164116a6abc0312**; first parent673ac26f, second nativea37f0c17. Physics verified all38 absent current-base entries, exact native/merge/current modes/blobs and ancestry. [Closure6096203982](https://github.com/barocss/barocss/issues/1219#issuecomment-6096203982). Native6096160981 and all three early non-face refusals remain physicalNO-GO. **Merged; integration validation pending** under674; full1179/family660 OPEN.
 
 1226 original APIs and now the input archive are actually adopted. Independent archive inspector implementation proceeds in codex/physics-rigid-manifold-refusal-1226, isolated physics-engine-1179 checkout, exactbase673ac26f. Archive validation, command-free working-pose reconstruction and copied read-only clipping observer are split. Actual original CAD/Physics build0 and private observertypes0; archive geometry analysis NOT yet executed. Source freeze and independent Decimal inspector are required before actual canonical consumer. Preserve all prior models, no world rerun or public solver/cap/interface GO.
+
+
+## First manifold refusal proof and geometry follow-up
+
+[#1226 native proof6096283170](https://github.com/barocss/barocss/issues/1226#issuecomment-6096283170): exact673ac26f → **e35c9d76cf0e77df867c8ce205abdd358c97b520**, three commits/38 NEW owned paths; measuredcadfee1a. Original CAD/Physics build0, private types0,11Python analytical controlsPASS,10Nodecontrols pergraphPASS, one nine-case archiveconsumer0. Original1219's27files/72raw accepted states are revalidated. Source7src/0dist versus genuine compiled0src/7dist; raw reconstructed working poses/actual helper points-null/observer/reference results agree. All66non-null encounters resolve; max deptherror1.581624946e-16m, alignmenterror1.764348519e-16.
+
+| Scene/attempt | Pair | Actual null branch | Final polygon | Candidate separation | Independent minimum |
+| --- | --- | --- | --- | --- | --- |
+| ALIGNED/5 | b4/b5 | no-clipped-candidate |8vertices|10.623611–12.479365µm|A.edge2×B.edge0|
+| OFFSET/16 | b6/b7 | no-clipped-candidate |6vertices|137.928483–249.194877µm|A.edge2×B.edge0|
+| YAW/3 | b6/b7 | no-clipped-candidate |6vertices|1.087566590–1.087566591µm|B.face1|
+
+Each chooses A.axis1+ reference/B.axis1− incident; all candidate separations exceed unchanged1e-6m. Independent overlap0.0210876863/0.1122105732/0.00021488645mm remains positive and agrees with original SAT. This is not a missing-face branch. The poses are reconstructed command-free/unaccepted, not recorded failed world states. No world is created or stepped, no contact law/threshold/model repair, no unique physical-feature/force/stability/publicAPI/cap GO. Full27file diagnostic archive/26 checked hashes retained; gzip reports verified byte-exact. Sole adoption pending6096283347; later current integrated checks stay674. Full1179/family660 OPEN.
+
+Next [#1233 SAT feature-aware box geometry](Physics-Rigid-Feature-Geometry) is READY: carry actual selected face/edge metadata, independently validate surface witnesses and reference selection on these contacts and analytical cases, before any new world campaign. Proposed geometry quality is UNMEASURED. [#1234 feature-aware global-world qualification](Physics-Rigid-Feature-Contact-Reference) is pre-created PLANNED, strictly gated on1233 geometry GO and exact adopted interface. It preserves original three scenes/full10s/2mm/finitefloor/settling/refinement/cost/actualChrome gates and64+8+32schedule; no code or world rerun until start gates hold. Planner received only new numbers/titles.

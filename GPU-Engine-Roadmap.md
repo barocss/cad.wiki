@@ -207,6 +207,13 @@ Next independent E5 assessment: original caller-time quaternion rotation tracks.
 Sole Integration delivered merge5964c276c90c8537df246def5d6346ce55006c05 for exactnativeb1085b34->6f242adf. GPU independently checked native ancestry and all FOUR final module/index/manual/example blobs equal. Stage **merged; integration validation pending** under674. No native receipt replay; actual currentRoot/consumer/GL/publication remain UNRUN. Rotation1227 proceeds from its own fixed clean parent.
 
 
+## Immediate local adoption — 2026-10-10
+
+- [#1223](https://github.com/barocss/barocss/issues/1223#issuecomment-6096229589): `5964c276c90c8537df246def5d6346ce55006c05`, exact `b1085b34ed0de9a0c901e29c33917d242e1a469b` → `6f242adf1df2a4bc259e8da02b23a17a042e53b2`, 1 commits/4 owned paths. CPU original worldAABB frustum classification; no automatic culling/GL. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
+
+Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
+
+
 ## Quaternion rotation native complete; positive local scale next — 2026-10-10
 
 #1227 clean6f242adf->3a056c0f, ONEcommit/FOURownedpaths; FIRST build0/778.8KiB/syntax0/ONE source-public-fileflow0,44accepted/94refused/getters0/proxyreflections2/78exports/GLfalse. [Exact native receipt6096259985](https://github.com/barocss/barocss/issues/1227#issuecomment-6096259985), [contract](GPU-Engine-Rotation-Clips). Original coefficients/keys/-0/nearunit vs derived nlerp/signpolicy/worldbounds/actualrayUV/coldfiles and explicit translation composition provenance pass; validoriginal900/-800 selectedhalfturn FRAMErealTRANSFORMworld1700 retained. Unsampledworldinvalid key notcertified/pre-rejected. Sole Integration handoff delivered once; merged/currentRoot/consumer/GL/publication separate.
