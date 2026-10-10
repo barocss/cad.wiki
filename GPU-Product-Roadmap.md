@@ -614,3 +614,11 @@ Actuallatest1018/1019/999/1003 gate receipts were rechecked once: remainingcalle
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1181geometry0/triangle typedbuffers adopted,57exports; originalandF32triangles checked and referenced65535/65536 boundary preserved. Currentflow/renderedparity pending;1182authoractive. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Latest exact engine-scene adoption — 2026-10-10
+
+#1182 exact233b0e39→44fc758b/three commits/four matching current bases and final native blobs adopted ONCE at **3a9627b8833e95e8d36654885b2adba46991076f**, from405997eb. Scene0 groups/shared geometry/material references, original local data versus world/normal/F32 matrices and hidden/work guards are code available.1187 has the actual dependency. Immediate GPU/Planner notices were tool-accepted. [Root receipt](https://github.com/barocss/barocss/issues/1182#issuecomment-6094860954), [pending scope](https://github.com/barocss/barocss/issues/674#issuecomment-6094860973).
+
+Native first build0/quarter-turn false refusal, before-repair contract6094820564, engine-scene-only cancellation repair and later example key-order repair remain. Direct encoding underflow stays refused; only legitimate rounded cancellation is admitted under finite/normal/area/winding checks. Thin translated2^-25 Float32 triangle collapse still refuses. Native final12accepted/86refusals/getters0/dynamic60/GLfalse is not current Root execution. Genuine1183 rendering remains separate. Current build/flow/GL was not run; no size/54-or57-export historical record is relabelled. Root/lock/inherited render-kiosk and active1187 author tree remain.
+
+Latest bounded readiness snapshot:1174 Viewer,1173 CAD Editor and1180 Render have implementation commits but no completed handoff;1184 UV texture is preparation. Preserve all author work. No Root broad verification, old repair replay, product push/PR/npm/deploy/release or new Issue.
