@@ -99,6 +99,12 @@ Loader #1345's preserved ERR_PNPM_OUTDATED_LOCKFILE was on parent bb6f234b: thre
 - Inspected native/display identity, mm versus scene units, Surface versus Engine material refs and CPU frame copy/re-admission contracts agree. See the current library specification table. Whole rendered acceptance is still unproved.
 - CAD1373, Loader1345/1381, Viewer1369 preparation, CAD Editor1377 and Render1236 authored geometry files are active owner-selected paths. Manual Unicode guide is active; planned ellipsis/outline composition waits for exact1371/1372 adoption.
 
+## Latest native construction and interoperability — 2026-10-11 KST
+
+CAD1373 is now native qualified at8bcb69dce2764566ae38ecfa33e7fd60b29e2398 from2e8c6834: first affectedbuild and actualsource/API/file/cold/emitted flow0/0,42refusals17OWNED/getter0. It preserves three complete independently weighted original Sources, aligned sources, full insertion children and explicit construction copies, then actual1139 Loft. Original ideal refinement, rounded aligned coefficients and stored Loft identity remain distinct. GPU/Loader received native evidence once; exact Integration adoption is pending at this checkpoint. Structural graph nodes/oldconsumers/smoothG1G2/Solid are not inferred.
+
+Loader1345 whole interval Boolean ingestion is actually adopted26822dfe7e76334e5d726e0d45de5de09b89aff1. Existing40maps plus one new optional map now41; dedicated12MiB/4M wrapper leaves oldcodecs unchanged. Author source/emitted9success19refusal/5gates/178DTS remain scoped, currentRootconsumerunrun. Next1381 Three adapter is prepared/active; priorprivateThree is not its new publictargetacceptance.
+
 ## Five named forward branches
 
 1. **Freeform construction and persistent features:** #1373 and structural recipes under #533/#537; progress toward broader CAD without shrinking #503 to fixtures.

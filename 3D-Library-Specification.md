@@ -2032,7 +2032,7 @@ Narrow source audit of adopted interop/native Render1380 and GPU1375 found no mi
 | Authored Box/Plane/Sphere | Declared scene-unit original parameters, EngineScene IDs/poses | Generated Number triangles and F32/U16 are derived; do not present them as native CAD geometry or millimetres. Engine materials use sceneId/materialId, a different family. |
 | Pure primitive frame DTO | Copied frozen frame plus separately owned mutable execution arrays | Re-admit .frame before later presentation; mutable views are not an opaque trusted backend token and CPU admission is not a pixel/resource guarantee. |
 
-#1236 authored geometry CPU stage is not a fully published consumer freeze yet. Viewer1369 is aligning the adopted pure provider; first mount/renderedOpen remains separate. CurrentRoot compiled outputs and acceptance are tracked674/1254.
+#1236 now has an owner-published CPU/file/session freeze in Render-Editor-Parametric-Scene-Document, parent7a41ab5e. Its first admitted profile is Box-only; adopted Plane/Sphere factories are not automatically accepted by this file profile. Actual implementation/flow and rendered acceptance remain separate. Viewer1369 is aligning the adopted pure provider; first mount/renderedOpen remains separate. CurrentRoot compiled outputs and acceptance are tracked674/1254.
 
 ## Loader #1345 native author complete — scoped adoption pending
 
