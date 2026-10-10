@@ -1,6 +1,6 @@
 # Native Degree-Five Surface Source Editing
 
-Status: source-backed next native CAD candidate; exact API/limits/one-flow contract not yet frozen and no code/pass. Selected after #1139 native completion. Parent #537/#503/#660 and SURF-01 original coefficient authoring. This complements the actual complete original Curve writer #1134 and enables editing native degree5 Surfaces such as the current #1139 output.
+Status: selected [#1147](https://github.com/barocss/barocss/issues/1147), source-backed next native CAD candidate; exact API/limits/one-flow contract not yet frozen and no code/pass. Wiki539ed72 published before Issue. Selected after #1139 native completion. Parent #537/#503/#660 and SURF-01 original coefficient authoring. This complements the actual complete original Curve writer #1134 and enables editing native degree5 Surfaces such as the current #1139 output.
 
 ## Actual current gap and duplicate audit
 
