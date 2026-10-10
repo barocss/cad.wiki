@@ -1453,3 +1453,7 @@ Firstsource001 native freshX90 re-edit succeeded, but independent report oracle 
 Immutable `/Users/user/.barocss-ai/v3/evidence-cad-editor-context-tools/manifest.json` SHA256 **6fcc3b45f4345286e048bb7213098025557cc9d883ddb782d0228c2d8ebb0491**. Source002 SHA2565953f4933ddbb49147623d516712ebcdc37bfa638216a235b0e9ed3a850dedae; compiled001 SHA2562def7b8d511739a62d1f9b4a2e77fb59a921ad36eecd313dd9af7e4e175195b9. Inspector Help hunks139–168 are disjoint from adopted1282footer: reconcile narrow delta, never replace whole inspector with native older footer. One exact aggregate tosoleIntegration; leafopenuntilactualadoption/currentintegratedchecks1254/674 separate. PlaneMove1303 proceeds from this ready fixednativechild.
 
 SoleIntegration toolaccepted completedaggregate once, read/adoption separate.
+
+## Forward candidate CE-F03 — independent body duplication #1311
+
+[Functional contract](CAD-Editor-Body-Duplicate-Plan), [Issue1311](https://github.com/barocss/barocss/issues/1311). Native canonical validation/source/reference providers exist; the new editor duplication transaction and UI are planned. Copy complete Source0 to a new asset namespace/body ID, preserve all original source and native local IDs, unchanged4asset/16body limits, actual Viewer admission/history/genuine file/re-edit. Existing active1291/1292/1303 ownership/order is preserved. CAD Editor chooses its own ready task and freezes exact API/paths/parent/one flow before code; no Planner permission gate. Assembly/Solid/feature-graph duplication is separate.

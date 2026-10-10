@@ -1,3 +1,15 @@
+## Completed implementation leaf #1299 — Root verified exact local adoption
+
+Native `670bb7448209fe785a78af13562cf4d515178a19` → `255f1a139b0b3c4449eca6407c3e372b3f33fbb6` was adopted once at `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`, actual parent `ee87676c7b08e675dcbe426e9fc9ca9b72ff0939`. Root checked all 29 new native Git blob IDs, exactly 30 changed owned paths, all 35 public maps, and the full actual current README plus the exact 24-line native suffix. Prior author blocks are retained. No unowned path changed in this adoption.
+
+This is an actual one-parent scoped adoption; the native SHA is not an ancestor. The immutable native commits remain preserved. Exact owned bytes prove code adoption. Root did not rerun author flows or providers and did not execute current composed build/browser/file Save/Open/recovery acceptance. Those checks remain UNRUN in #1254/#674.
+
+The implementation leaf is CLOSED under the current owner lifecycle. Original first private failures and successful native source/emitted CPU/selected declarations/headed/cold/whole native-buffer-camera-RGBA evidence remain in native6097655956 and ONE6746097656252. No product remote push/PR/npm/deploy/release. #801 remains held.
+
+Next independent cards #1313 Babylon and #1314 Pixi3D original exact lower-strip Face consumers were created after the ALL-state duplicate and actual dependency audit. They have explicit 22 original pins/684264 bytes, exact 30-path ownership, private start conditions and source/emitted/native/target/lifetime completion gates. They do not require the #1299 example or #1300 controller. Root manages the detailed Wiki roadmap directly; Planner receives new cards and major results only.
+
+---
+
 ## Native handoff #1299 — original exact lower-strip Face in Three
 
 Native implementation and author gates complete. Exact local serial adoption is pending; Issue remains OPEN. Current composed Root/browser/file/recovery acceptance stays #1254/#674.

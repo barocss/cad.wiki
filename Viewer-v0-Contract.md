@@ -1,3 +1,17 @@
+## #1318 BEFORE CODE freeze
+
+[6097893348](https://github.com/barocss/barocss/issues/1318#issuecomment-6097893348): fourexamplepaths directpointerFacecamera navigation usingpublicattachPointerControls/observableacceptedcamera refresh and oldgesture cancellation onnoncamera scope. Root+3helpers/parent1312e49aa736/no integratedUIwait.
+
+## CURRENT1312 native complete / NEXT1318 direct pointer Face camera navigation
+
+[1312native](https://github.com/barocss/barocss/issues/1312#issuecomment-6097865193) clean e49aa736fd1a502402f57cc3ac19542b41c9bcb5 from9405a310/FOURexample136/4. FIRST11normalcaptures28refusals/physical/sourcecompiledloss-unavailable ALLpassed/no firstfailures/test-productrepair/normal1contextGL0seven0/CLI0/all2browsers2serversclosed. Root+3helpers disjoint; source216/0compiled0/177/initialbytes-original9-providerfingerprints/no packagebuild/currentRoot1217notaccepted. Exactadoptionpending1254/674 leafOPEN. [[Viewer-Qualified-Face-Tree-Normal-Angle]] retains fullreceipt.
+
+NEXT [1318](https://github.com/barocss/barocss/issues/1318) [[Viewer-Qualified-Face-Pointer-Navigation]] directphysicaldrag-orbit/Shiftpan/wheelzoom in originalFacehost real529UI02; existing public844adapter ready; source-pinned inspections retain vs ephemeral screen scope clear. Fourexamplepaths proposed/root+3helpers/beforecode exactcontrollerlifetime-events-scope-budget-actualfreeze required. No newSDK/math/selection/providergate/no integratedUIwait. PlannerONLYnewtitle-number-link sent.
+
+## Current #1312 BEFORE CODE freeze
+
+[Exact contract](https://github.com/barocss/barocss/issues/1312#issuecomment-6097784399): two captured full tree Surface refs and explicit UV, original D1 parameter normals, example-only four paths. Parent9405a310; root+three bounded helpers. #1307 native6097714114 complete; exact adoption pending. Continue owned ready work without integrated UI wait.
+
 ## CURRENT1307 captured tree tangent angle native complete / next1312 captured tree normal angle
 
 [1307native](https://github.com/barocss/barocss/issues/1307#issuecomment-6097714114), [[Viewer-Qualified-Face-Tree-Tangent-Angle]]: clean9405a310df6afdfc17e8e22c7f79c7b6ff0eddbe directlyc8c76865/FOURexample135/4. BOTHcurrentfullTreeCurveRef/nativeT-beforeoldpublicD1helper/wholecopiedD1-norm-anglemetadata/noD2gate. Callerempty-first-pair-newfirst selfD1qualificationbeforecapture/currentrowselectionSurface-andClearRowKEEPfirst-pair/ANYstoredSourceFacechangeATOMclear/unrelated-view-filterkeep/perrefhiddenlabels/FIRSTangleanchor/CPUcapture-remeasureafterloss/readonlyViewerGPU. FIRST10captures26refusals THEN TESTcomparedwholemeasurement includingintentionallychangedFSourcepin; firstfailurekept/ONLYremainingSAMEpage numericD1-norm-unitanglecompare+Sourcepinchange-check/C1D1worksD2CONTINUITY/unrelatedpair-newfirst-reset-scale-cleanup passed/no productrepair/numericcampaignreplay. RawAoracleaxes correctedfromactualfixtureBEFOREfirstexecution; note-SHA retained. Source216/0compiled0/177/initialclients-fingerprints-original9/no packagebuild/FIRSTcompiledphysical/sourcecompiledloss-unavailablepassed/normalONEcontextGL0seven0/TWOactualCLI0/all2browsers2serversclosed. Currentnativeadoptionunverified/deferredRoot1217numericUI1254-674/notrelease.1244/1257qualifiedclosedactualreceiptsstillpreserved/newer1268-1281-1293-1302adoptionnotverified.

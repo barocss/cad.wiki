@@ -1,3 +1,15 @@
+## Completed implementation leaf #1300 — Root verified exact local adoption
+
+Native `670bb7448209fe785a78af13562cf4d515178a19` → `c4030bc8f0803d09b25343e538c12cb65d63cee9` was adopted once at `1291c6e22bb1a1f54022f636110bcbc56cbc9e99`, actual parent `06262807c54c23cdecb7b8c78ef923476a85eada`. Root checked all seven new native Git blob IDs, exactly eight changed owned paths, all 35 public maps and the full actual current README plus the exact 26-line native suffix. #1299 and every older author block are retained. No unowned path changed.
+
+This is an actual one-parent scoped adoption. The native SHA is not an ancestor; immutable native commits are retained. Exact bytes prove code adoption. Root did not rerun author flows/providers or current composed build/browser/file Save/Open/recovery acceptance. Those checks remain UNRUN in #1254/#674.
+
+The implementation leaf is CLOSED under the current owner lifecycle. FIRST compiled headed close-ledger failure6097619060 and the actual response.close event barrier repair remain preserved, with successful final source/emitted CPU/selected declarations/headed/whole native-buffer-camera-RGBA/lifetime proof in native6097672379 and ONE6746097672538. Unavailable DevTools body reads remain limitations; genuine successful lateA source/native qualification is separate. No timer, SDK/core or input workaround was used. No product remote push/PR/npm/deploy/release; #801 remains held.
+
+Next independent #1313 Babylon and #1314 Pixi3D exact Face cards are selected after duplicate/dependency checks. Their detailed original pins, paths, start conditions and completion criteria are published in Issues/Wiki. Separate clean managed branches are fixed at actual integrated `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`; each has10814 unchanged tracked hashes, all35maps and Node22 frozen offline install0/empty stderr/own dist absent. Root and three helpers are qualifying native/CPU, Babylon target and real Pixi target in parallel before the final product code contract. No product code for those cards yet.
+
+---
+
 ## Native handoff #1300 — complete native Babylon URL result replacement
 
 Native implementation and author gates complete after a bounded actual close-event observation repair. Exact local serial adoption pending; Issue remains OPEN. Current composed Root/browser/file/recovery acceptance stays #1254/#674.
