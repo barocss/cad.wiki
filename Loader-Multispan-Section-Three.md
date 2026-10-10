@@ -1,5 +1,61 @@
 # Original multi-span Surface Plane sections in Three
 
+## #1213 native owned completion — original multi-span sections in Three
+
+**Native complete. Actual local adoption and current integrated screen/file/recovery verification are pending. Issue stays OPEN; unpublished.**
+
+Exact immutable parent **29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 → child0c31ef408302b33a4d19696983284779dc5ecb6a**. ONE easylogic <cyberuls@gmail.com> commit, clean `codex/issue-1213-multispan-section-three`,22 Loader paths/619 additions: README+7 independent example modules+14 unchanged original files222356bytes. Fixed actual1201 merge0f404ec6 is an ancestor; provider at that parent is exact03d28 native. All9838 unowned baseline files and35 source/published export maps remain exact. All22 repaired-source hashes stayed unchanged through actual source browser, builds, emitted browser and child commit. No SDK/provider/runtime/root/lock/policy edits or old-example imports.
+
+### Product result and actual original authority
+
+The external Three host loads the global World Curve beside complete original Support/Plane Models. Both saved whole section validators accept; fresh same-runtime whole construction, original source/request/Models/World/dualUV/proof/bounds/observations/report compare with Object.is, including original sibling signedzero. Original degree4/17-pole World, degree3/13-pole SurfaceUV, degree4/17-pole PlaneUV and four native span lineage retained. Original U/V domains `[0,4]/[0,1]` and `[-3,9]/[-2,6]`; complete parent Models3+2 and2+1 retain unused Curve siblings and warped extra Surface. Dimensionless UV stays CPU data.
+
+Both families independently execute all17 native D0/D1 observations: World/SurfaceUV/PlaneUV/Support14 evaluated +3 exact C0 derivative refusals; Plane17 evaluated. Actual numeric negative-zero original paths6 and3 are recorded separately from literal source text. This is bounded provider/whole-original authority and approximate uniform/triangle display, not Arc portable verification, global binary64 equality, regularity, adaptive error, trim, topology, Solid or manufacturing.
+
+### Exact native and real target flow
+
+Actual public Three uniform options sourceVersion0/.001/uniformCurveDisplay{version:1,count:129}; World129 native parameters/387 F32 positions/no normals/no index, BufferAttribute shares only its own result positions. Public whole-parent Surface-only options sourceVersion0/.001/countU17/countV9/no curveDisplay/no widenedCapacity; every Surface153 vertices/256 triangles, copied position/normal/_CAD_UV attributes and768 actual indices. Normals are approximate D0 triangle display values, not certified native derivatives.
+
+First whole source CPU gate refused at the example's wrong diagnostic-cause assertion. Corrected CPU gate and FIRST source headed browser whole flow passed BEFORE own builds. The flow is warped →16 real synchronous refusals →5 shared transport refusals →nonuniform →fresh seven original files →World loadAsync +two whole-parent loadAbortable URLs →double cleanup. All refusals preserve accepted complete native/readout/resource/attribute references, caller camera, callbacks and actual full RGBA; getters0. Malformed source preserves the entire failed compiler-result cause and its original SYNTAX diagnostics. Standing caller progress Error keeps exact identity; actual transport request deltas0,1,1,1,0,three actual progress callbacks.
+
+Source and FIRST emitted public headed Chrome155/Three186/WebGL2 flows both pass independently. Three admissions capture10 distinct geometry/material pairs and9 actual adapter Group references; peak7 live pairs, final0, callbacks4. Each captured geometry/material emits dispose exactly1 after double cleanup; all9 Groups detach/clear. Original CPU records and caller Scene/camera/renderer/canvas/green Sphere refs/resources survive, actual caller geometry/material/renderer/canvas-removal counters0. Groups have no invented destroy/dispose event.
+
+Each browser observes21 exact HTTP byte/SHA/contentLength pins and raw UTF8/plain CSS,27 original-file requests and7 ledger reads. Original World on/off changes372 pixels for both families; caller83 green pixels. Frame hashes2556219737→713970754, cold713970754 matches full RGBA. Complete cold source/asset/native/readout/all target attributes/camera exact. Each flow35 GL_NO_ERROR checks, runtimeerrors0; sole console error is favicon404, warnings0. Seven screenshots per browser were saved and inspected, including both real traces, whole parent/native context and cleanup. Both own browser and Vite processes closed. Six source-versus-emitted phase comparisons of full original asset/proof/readout/target attributes/camera/frame history/counts/refusals match.
+
+### Executed bounded commands
+
+Node22.22.0/pnpm10.11. Source CPU graph178 ownsrc/0dist; browser178 ownsrc/0dist and actual178 source HTTP modules including multispan provider. Actual CAD build:library0, interop build:library0, interop type-check0 and lint0. Emitted public CPU/browser graph178 ownJS/0ownsrc; actual browser1 published bundle/0 source fallback. Strict NodeNext/noEmit/skipLibCheck selected emitted declaration consumer: TS5.9.3/168 ownDts/472 normal peerDts/0 diagnostics/0 own source fallback;35 exact maps.422 emitted file hashes retained. CPU uses real Three CPU objects and actual local HTTP six source requests; no fake DOM/renderer/GPU claim. CAD lint was not rerun for this examples-only scope.
+
+Commands, run from isolated repository root in order:
+
+```
+node packages/barocss-cad-interop/examples/multispan-section-three-verify.mjs --mode source --output <fresh-source-evidence>
+pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-section-three.config.mjs
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/cad-interop build:library
+pnpm --filter @barocss/cad-interop type-check
+pnpm --filter @barocss/cad-interop lint
+node packages/barocss-cad-interop/examples/multispan-section-three-verify.mjs --mode compiled --output <fresh-compiled-evidence>
+LOADER1213_COMPILED_BUNDLE=<absolute compiled browser.bundle.mjs> pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-section-three.config.mjs
+```
+
+Source verification requires own CAD/interop dist absent. Actual scoped metadata/raw command output/browser readouts/network/console/photos/all hashes under `/Users/user/.barocss-ai/v3/evidence-1213-loader/`. Native checkout `/Users/user/.codex/worktrees/multispan-section-three-1213/barocss`.
+
+### First failure and corrections
+
+FIRST sourceCPU exit1 in1.3883957862854004s: public SectionError/SOURCE correctly refused malformed Source0, but the example incorrectly required cause itself to be an array. Actual cause is whole `{ok:false,diagnostics:...}` compiler result. Only owned fixture receipt/assertion corrected; exact native SYNTAX cause retained. Corrected sourceCPU0/1.2795813083648682s/empty stderr; emittedCPU/types first0/2.46978497505188s. No source/provider/validator/tolerance/budget change. Before functional gates, static review corrected the observation table's actual section field, provider filename pattern, shared real source guard, immutable pin order and extracted consumer literal newline. Original static draft and first executed failure are separate preserved records. Core helper was stopped; root owned final corrections and all first functional gates. Target helper stopped before gates. No extra resource fault/replayed producer/broad suite.
+
+### Current adoption limit and next roadmap task
+
+Later CAD1217 merge673ac26f95fe9f36088f741eaf365d3c400893ac changes native constant-coordinate numeric observations. It is NOT this fixed native parent's provider. The original14 files were not regenerated/normalized/stripped; this native proof does not claim current673ac operation compatibility. Sole Integration may adopt exact22path delta once, preserve newer README additions and record actual current build/consumer/UI/file/recovery results or concrete current original-owned refusal. Do not close solely on merge.
+
+Next existing planned #1222 is original multi-span Babylon consumer, detailed directly in Wiki Loader-Multispan-Section-Babylon/Loader roadmap/3D specification. Same14 originals/22 planned paths; real RHScene/staging/shared-material/shader/camera/whole-original preparation and exact latest clean parent BEFORE final code contract. Babylon static planned10 MeshGeometry/9 uniqueMaterial differs from Three; not executed proof. #1212/#1215 trim/classification stay separate. #801 held. Planner receives only new card/major results; no assignment/approval gate. No product push/PR/npm/deploy/release.
+
+[Full native receipt6096209031](https://github.com/barocss/barocss/issues/1213#issuecomment-6096209031); [ONE674 handoff6096233621](https://github.com/barocss/barocss/issues/674#issuecomment-6096233621).
+
+## Preserved before-code contract and preparation history
+
+
 ## Final before-code contract — #1213, 2026-10-10
 
 Fixed local parent **29bef5c458d036e8dbbd0d49d02b8b47aefb2b94**, managed clean branch `codex/issue-1213-multispan-section-three`. Actual1201 merge0f404ec671d120384200d47eb340af770b35e022 is an ancestor; current public section module is exact native03d28 blob. 9839 tracked baseline files and all35 source/published interop export maps are captured. No own CAD/interop dist exists. Offline frozen Node22/pnpm installation changed no tracked file. This example is ready from merged provider availability; current integrated UI/file/recovery acceptance remains separate.
