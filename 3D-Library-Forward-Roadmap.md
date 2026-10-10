@@ -172,6 +172,12 @@ Source1/SDF analytic Cylinder/Torus and the new indexed parameter geometry are d
 - Render1236 V2 six-primitive CPU files are adopted58b281b2 fromnative65092e47. Actual source/emitted/file/native-cold proof retains fivelegacyfiles and explicit version/profile upgrade; rendererAdmission remainsnot-presented and full1236 remainsOPEN. Nativeappearance1402/Viewerlink03114482/a0b9edf3 remain available.
 - Canvas owns new1406 path segment splitting/inserted anchors and1407 two independent Unicode labels. These are module-created functional cards, not Planner ordering. Current SVG/1371/1372 data and unsupported limits remain distinct.
 
+## Existing-backend Viewer appearance qualification — 2026-10-11
+
+Viewer1369 native d59e3773→2181c03e completes the ALREADY-MOUNTED replacement subclaim. Public replaceNativeSceneAppearance requires accepted V2/nonempty or Viewport/empty-nonempty and commits full document/TEN/palette/light/camera/selection/report/URL state only after ONE updateFrame. Actual own source/compiled pixel, light, URL, loss/fatal recovery and physical File/button flows are qualified; FIRST allhidden-status oracle PARTIAL and remaining same-page tail are preserved, not relabeled first-complete. Normal cleanup seven classes0/GL0 is separate from lost handles.
+
+Exact native availability was sent once to sole Integration and Render Editor. Scoped adoption/currentRoot stricter GPU compatibility/UI/runtime remains pending. Constructor-context match remains required. No firstmount/backend switch/generic authored TriangleGeometry or fresh rendered native File Open support follows; original1375/1183/1184 denial and whole1369 remain.
+
 ## Five named forward branches
 
 1. **Freeform construction and persistent features:** adopted #1373 plus active #1395 structural recipes under #533/#537; progress toward broader CAD without shrinking #503 to fixtures.

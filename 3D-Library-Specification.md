@@ -2145,3 +2145,8 @@ Actual ordinarypublicCAD source graph189/noInterop/noDIST/nopeers/nootherexample
 Evidence `/Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/`: private-first/allraw/summary/source-metafile/preconditions/postconditions/nativecoldfiles, artifact-audit-first/artifact-audit.json, writerstatic and independentstaticreview. Source-only private readiness PASSED. PublicSDK/profile/parse-ownedread/error policy/metadata/type/source-emitted/build/fresh-process/nativecommit/adopt remain later separate contract. Existing1390 stays OPEN. No product edits or remoteproductpush/PR/npmrelease; #801HELD/current1254/674composedUNRUN.
 
 Next ready independent #1397 private implementation selected before-code6101291320/Wiki21a3619 on the same immutable source parent, exactsource leaf73de; separatecodec/consumer/independentreview owners. #1398 detailed private draft retained for following issue; native1395 fullrecipeLoftGraph is distinct from1390terminal and existing1330reader, planned future own-scope audit next.
+
+
+#1382 public contract before code
+
+Actual clean parent eecc8583c61046e6dd60887f35a7a91d1f7a74b9,12047 hashes and43preserved maps+oneoptionalBabylonentry. Issue6101425904 + detailed Babylon plan fixes actualScene/own-original release, sevenearly guards and separate postproofdisposedScene guard, fourpublicSDK admissions and publicborrowedpointer Node/realWebGL2/source-emitted+DTS gates. Original privateGPU proof remains scoped evidence; all newpublic gates UNRUN. Three distinct writer scopes proceed concurrently; Root executes and records actual evidence. Existing1408 whole current/update nativegraph reader remains a separate planned family.

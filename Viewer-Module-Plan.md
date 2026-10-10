@@ -1,3 +1,15 @@
+## #1369 first-mount API code available; required graphics still blocked
+
+[Independent source/code-stage check6101438725](https://github.com/barocss/barocss/issues/1369#issuecomment-6101438725) verifies clean GPU author **28618c1d2f0af8a703287ef593133d9bf0b3a297**, actual source/emitted declarations for `mountPrimitiveSceneFrame` and `mountPrimitiveViewportFrame`, ALL FIVE stage blobs and original API/file result SHA2d71b76af53f0871921028ff5d309976e5c1d8c0cbc6e85795b773decdab5a7c. Earlier783b0e72 remains a separate CPU-only checkout. [GPU receipt6100567808](https://github.com/barocss/barocss/issues/1375#issuecomment-6100567808) is CODE_BUILD_API_FILE_PASS / REQUIRED_GRAPHICS_BLOCKED: actualGL=false, rendererInstances=0. Missing-export statements below are historical at their exact inspected heads.
+
+No provider flow/build replay, first-target retry or product alignment occurred. Original IAB3/52215 denial persists. First material pixels/shader compile/late failure/loss/resources/disposal and arbitrary backend switches remain unqualified. Full1369/1375 stays OPEN;2181 mounted update proof remains unchanged, its exact shared adoption/currentRoot runtime/quality/release is separate.
+
+Private `native/mounted/next-first-mount-root-choices.md` prepares the actual renderer-null Viewer route: constructor mounts no backend, complete Viewport can cover empty/nonempty visible frames, one factory before accepted CPU/light/request commit. This is NOT a before-code freeze or implemented route. Other existing-backend transitions require separate ownership/recovery choices; CPU/refusal proof cannot establish first presentation or rollback.
+
+[Render1049 context rule6101122230](https://github.com/barocss/barocss/issues/1049#issuecomment-6101122230) requires comparing saved scale AND background with actual mounted constructor context before presentation/file/session commit. The four-field mounted Viewer request has no saved-file context override; no silent rescale, codec or fresh renderedOpen claim. No new Issue/Planner notice, external task reply, permanent Work/model/supervisor/cadence or product push/PR/publication.
+
+---
+
 ## #1369 mounted-only replacement native complete — full first mount remains OPEN
 
 [Qualified mounted receipt](https://github.com/barocss/barocss/issues/1369#issuecomment-6101338549) binds native **2181c03e4f97178a642862cd5e09b9fc14794af1**, direct CPU parentd59e3773. BEFORE-code6100931262/Wiki97835e62 preceded SEVEN paths301insertions/20deletions/root+THREE disjoint transient lanes. Same-author pure dependency verified before code; actual sharedCPU adoption880e2373 independently ALL5native deltas/wholechild verified when received. Own GPU epoch/native actual is separate from stricter currentRoot guards/build/consumer acceptance.
