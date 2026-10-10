@@ -39,3 +39,12 @@ General rotated/curved Boolean, arbitrary authored boundary curves, mixed featur
 
 
 Tracking: [#1129](https://github.com/barocss/barocss/issues/1129); native CAD owns before-code freeze and its own work order.
+
+
+## Frozen native contract — #1129
+
+[Exact before-code contract](https://github.com/barocss/barocss/issues/1129#issuecomment-6092756401) starts from native `d8a49733bf96382b4724b198ce06469e53c20f3a` in a new managed owned checkout after the old completed checkout disappeared externally. Seven runtime/five type names, additive authored document version0/revision0..1e6, explicit two original source assets/six support associations/local+global IDs and fixed limits are frozen. No canonical document or old provider compatibility layer changes. Initial declared dimensions must match actual2x2unit-weight degree1supports. All unrelated original objects and source spans remain authoritative.
+
+Build uses real fullSource compiles and all12Face/48derivedBoundaryCurve/twoShell/Solid children plus actual nativeBoolean. Editing first validates the whole authored parent once; then actual source-preserving1071 scalar edits privately stage changed coordinates, regenerate ALL6Faces/24derivedCurve/Shell/Solid of each changed operand and one newBoolean for a genuine change. Width-only fixture must confirm5source-edit calls/12scalarpatches. Limits12sourceedits/144scalarpatches/27cells/72panels and unchanged source/native bounds; new direct work and inherited child/base work separate. Stable authored IDs do not certify persistent generated topology naming.
+
+No-op retains exact document/source/revision; genuine dimension/origin zero-bit or operation changes increment revision1. Stale/invalid/contact/native failure publishes no partial source/document/geometry. Bit-faithful authored-only serializer preserves -0; parser cold-evaluates real sources. Owned validator reconstructs full original request/edit/proofs/children. One root affected build and one new actual source/request/file/cold/owned/compiled/declaration flow at clean committed head; helpers static only. Implementation in progress; no native/integrated/rendering acceptance claimed. #1134 remains queued.
