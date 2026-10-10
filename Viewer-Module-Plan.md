@@ -652,3 +652,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 ## Integration #1229 adoption — 2026-10-10
 
 Picked original Surface curvature adopted once at `1c7408c11dde13ee8358e46584754897e54deab1`, exact `b3a46827` → `cc49f9c9`, one commit/four example paths. [Receipt](https://github.com/barocss/barocss/issues/1229#issuecomment-6096428005). Full Source/Face/current-point and original D2 Object.is checks remain; original numerical result is evaluated at approximately selected UV. Native old-provider proof/first physical failure/remaining same-page completion/loss/lifetime remain distinct from current #1217 math. **Merged; integration validation pending.** Exact notices accepted immediately; proceed to existing #1239 without waiting.
+
+## Integration #1239 adoption — 2026-10-10
+
+Picked original Surface normal angle adopted once at `12eea31231956d24ffad89e5cc3c011f88029a35`, exact `cc49f9c9` → `d5d66558`, one commit/four paths. [Receipt](https://github.com/barocss/barocss/issues/1239#issuecomment-6096666549). Current source/Face/point and original D1 bits guards remain, no D2/outward/dihedral/native-ray certificate. Native pre-1217 numerical/browser/loss/lifetime proof stays separate from current math. #1244 dirty successor WIP was preserved; frozen child only. **Merged; integration validation pending.** Exact notices accepted immediately; continue #1244 without waiting.
