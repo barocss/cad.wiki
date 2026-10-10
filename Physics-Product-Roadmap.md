@@ -14,7 +14,7 @@ The completed first target was **bounded interactive assembly preview**, followe
 
 ## Current core priority — 2026-10-10
 
-The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence is adopted atd2ad and scoped1185is CLOSED with numericalNO-GO retained. Next1188phase diagnostic has an exact pre-code freeze and is in private implementation; its trial is not yet measured. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
+The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence is adopted atd2ad and scoped1185is CLOSED with numericalNO-GO retained. Native1188phase diagnostic is complete: unchanged raw outputs plus actual reopening chain; exact adoption pending. Next1191position-relaxation model is planned behind that adoption and its own algorithm/hash/cost freeze. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
 
 ## Roadmap checkpoint and extension ledger
 
@@ -555,3 +555,20 @@ Native1185 reference/evidence was adopted at **d2ad0f050c302e1d8082aedc48474064b
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1185 exact private eight-box bounded NO-GO reference adopted; public engine caps/stability not improved or certified by this result. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+
+## Actual phase diagnostic and next physical model
+
+[1188 native phase proof](https://github.com/barocss/barocss/issues/1188#issuecomment-6095072079): exactd2ad -> **a43b0a4a84de2fc8b74009a6fd56ae10b39ac18b**,3commits/50NEWowned examplepaths. Producer866f7edf/analyzer80689a7d; actual CAD/Physics build/private strict types and root campaigns pass. All63accepted snapshots match1185raw bytes; all1,134copied phase frames match source/repeat/compiled-dependency graphs. Source uses20originalsrc/0dist; compiled dependencies0src/20dist. The private instrumented world remains source. Independent all36pairs/frame, raw/temporal/endpoint/continuity/Decimal80/120 checks and65+13analytic controls pass. Native diagnosticvalidity is distinct from physical modelGO, which remainsfalse.
+
+At step6/pass7 eachscene detects b0/b1 with4manifold points and removes its own overlap. Floor correction then reopens b0/b1; b1/b2 correction increases that existing residual to the original first failure:
+
+| Scene | Before own b0/b1 correction | After own correction | After b0/floor correction | After b1/b2 / final |
+| --- | --- | --- | --- | --- |
+| ALIGNED | 2.202602784mm | 0mm | 1.101301392mm | 2.110962872mm |
+| OFFSET | 2.336689209mm | 0mm | 1.168344604mm | 2.240780274mm |
+| YAW | 2.342667207mm | 2.593e-14mm, within touching band | 1.171333603mm | 2.246556736mm |
+
+Later pair correction reopening a solved contact is a direct bounded causal observation. Only the36recorded detector decisions in this finalpass have missedDetect0/fallback0; this is not complete detection/manifold validation. Eachscene/pass has8neighbor reopen events and6existing-residual increase events. Eight outer passes reduce overlap but end above2mm. General convergence, velocity/force/material quality and10sstability remain unqualified. No solver change/cost/refinement/browser/publicAPI was implemented by1188.
+
+1188native evidence awaits exact sole Integration adoption, remainsOPEN; current integrated validation then stays **merged; integration validation pending** under674. Next [1191 global position relaxation](https://github.com/barocss/barocss/issues/1191), [detailed plan](Physics-Rigid-Position-Relaxation), is PLANNED: one32fixed-sweep additional position stage after unchanged response, no velocity/orientation mutation, same caller3scenes/materials/8responsepasses and original10s/refinement/cost/Chrome gates. The32sweep budget is proposed, UNMEASURED. Exact1188adoption/retainedproof and pre-code module/hash/error/cost freeze required before code. A physical modelGO is still required before any publicCPU/GPU/Viewer delivery; fullgoal1179/family660remainOPEN.
