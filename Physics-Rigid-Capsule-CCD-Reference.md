@@ -1,5 +1,13 @@
 # Original-size capsule head-on face CCD reference
 
+## Scoped dependency delivery checkpoint — 2026-10-10
+
+#1280 is CLOSED after exactlocaladoptionb8d4fb1f74e977fe25fa3a7093fa807943f207e6. Root independentlyverified46/46native modes/blobs and28artifacthashes plus276historicalsourcepins. [Canonicalclosure6097962677](https://github.com/barocss/barocss/issues/1280#issuecomment-6097962677) preserves selectedfaceGO and firstcompilerrepair; #1298 isimplementingunder[6097948886](https://github.com/barocss/barocss/issues/1298#issuecomment-6097948886).
+
+#1264 is CLOSED after exactlocaladoption41d3bf353078cdad5cb1c0cdbd99b972e0eb79cc, parent239c64ee. Root independentlycompared86/86native modes/blobs from20168168→d2e6f59a; current18a30a46 retainsadoption. [Canonicalclosure6097974561](https://github.com/barocss/barocss/issues/1264#issuecomment-6097974561) retains physicalNUMERICAL_NO_GO atALIGNED5/OFFSET3/YAW4 andalloriginal2mmgates. #1308 archiveddiagnostic canstartafterits ownfullsource/input/errorfreeze; itdoesnotneedanotherparentworldcampaign. This closureiscompletedboundedexperimentdelivery, notsolverrepair/worldGO.
+
+Both scopedadoptions are **merged; integration validation pending**674/1254. No currentproducerreplay, integratedscreen/file/recovery, force/cost/refinement/publicengine or releaseclaim. Existing1308/1309/1298contracts remainseparate; noduplicateIssue ornewPlannerapprovalgate.
+
 Issue [#1280](https://github.com/barocss/barocss/issues/1280). Current status: native selected-face GO; exact adoption pending. Historical preparation and both trial freezes remain below.
 
 ## Status: READY for one bounded private face-sweep reference; freeze before code/trials

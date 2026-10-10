@@ -1,5 +1,13 @@
 # Physics product roadmap
 
+## Scoped dependency delivery checkpoint — 2026-10-10
+
+#1280 is CLOSED after exactlocaladoptionb8d4fb1f74e977fe25fa3a7093fa807943f207e6. Root independentlyverified46/46native modes/blobs and28artifacthashes plus276historicalsourcepins. [Canonicalclosure6097962677](https://github.com/barocss/barocss/issues/1280#issuecomment-6097962677) preserves selectedfaceGO and firstcompilerrepair; #1298 isimplementingunder[6097948886](https://github.com/barocss/barocss/issues/1298#issuecomment-6097948886).
+
+#1264 is CLOSED after exactlocaladoption41d3bf353078cdad5cb1c0cdbd99b972e0eb79cc, parent239c64ee. Root independentlycompared86/86native modes/blobs from20168168→d2e6f59a; current18a30a46 retainsadoption. [Canonicalclosure6097974561](https://github.com/barocss/barocss/issues/1264#issuecomment-6097974561) retains physicalNUMERICAL_NO_GO atALIGNED5/OFFSET3/YAW4 andalloriginal2mmgates. #1308 archiveddiagnostic canstartafterits ownfullsource/input/errorfreeze; itdoesnotneedanotherparentworldcampaign. This closureiscompletedboundedexperimentdelivery, notsolverrepair/worldGO.
+
+Both scopedadoptions are **merged; integration validation pending**674/1254. No currentproducerreplay, integratedscreen/file/recovery, force/cost/refinement/publicengine or releaseclaim. Existing1308/1309/1298contracts remainseparate; noduplicateIssue ornewPlannerapprovalgate.
+
 ## Execution started after exact CCD-00 adoption — 2026-10-10
 
 Actual local adoption #1280 is **b8d4fb1f74e977fe25fa3a7093fa807943f207e6**, parentded1ef68. Root compared all46native/adopted modes and blobs from native6bd3376d→43ea7abc:exact46/46. Native selectednegative-Xface GO and manifestaa80b2a2 remain; original firstTS18048/guardrepair retained. This does not establish fullWorldCCD/angular/friction/publicengineGO. Current composed checks stay **merged; integration validation pending**674/1254. Historical wholeCADindex freeze is not silently rewritten or replayed.
