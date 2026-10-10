@@ -5,11 +5,18 @@
 | CAD1176 | Admit an unchanged original artifact with a separate portable report | Code merged at be6a902f. Original strict validator unchanged. Current integration checks remain separate. |
 | Three1162 | Read original mm/rad intent, native Curve observations and approximate line | Native source/emitted browser flow passed. Code merged at73a979d8; current validation pending. |
 | Babylon1193 | The same original artifact scenario in a real right handed Scene | Native35c74830 complete: source and emitted actual Babylon WebGL2 whole flows passed;48paths/10originals+1cold/11triples/16sync+5async. [Receipt6095569728](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728). Merged a04cb166; current integration checks pending; Issue OPEN. |
-| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 is complete. Private preparation active at fixed4f6a8ce1: original40files/currentpublicAPI+neutralCPU proof passed. Next real Pixi camera/target/caller proof, then final Issue/Wiki freeze before code. |
+| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 is complete. Final before-code contract6095661959 fixed at actual4f6a8ce1/48paths/35maps/9739baseline. Private actualChrome155/Pixi7.2.4/Pixi3D2.5/WebGL2 all10curves/10ownedsets/caller196greenpixels/31GL0 passed. Product source/cold/emitted gates pending; implementation follows freeze. |
 
 All three engine consumers use the same40originalfiles/124357bytes and keep saved construction data separate from portable numerical association. Engine resources and real browser acceptance are proved separately. Code availability permits progress while Integration records current UI/file/recovery in existing674. #801 packed consumer remains held; no npm/publication claim.
 
 ---
+
+## #1200 final before-code contract fixed - 2026-10-10
+
+[Contract6095661959](https://github.com/barocss/barocss/issues/1200#issuecomment-6095661959), [complete target/camera/errors/gates/ownership](Loader-XY-Angle-Arc-Pixi3D). Fixed actualcleanmerged4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4/9739protectedfiles/35maps/exact48ownedpaths/40originalfiles124357bytes/no productwrites/owndistabsent. Private actualpublicCAD+neutralCPU proof passed. FirstprivateheadedChrome155/PixiJS7.2.4/Pixi3D2.5/WebGL2 originalten curves displayed with170ownsource/0dist, actual129F32vertices/129sequentialUint16indices/derived+Zshadernormals/identityrootmesh. Caller actualorthographiccamera/matrices frozen, explicitmaterialcamera+lighting/globalidentitypreserved,196green2DGraphicspixels. Tenprivatecapturedroot/mesh/geometry/materialsets eachdestroy1/doublecleanup/nativeCPUreadable/live0/caller0/31GL0/runtimeerrors0; screenshotviewed/solefavicon404. Ownprivatebrowser/serverclosed. Product11/16sync5async/cold/emitted UNRUN. Root and two disjointhelpers implement onlyafterthiscontract. SourceNodeCPU uses actualCAD/neutral; no Pixitarget/fakeDOM/texture inNode. #1193alreadyadopteda04/currentintegrationchecks pending; #801held/unpublished.
+
+---
+
 
 ## Current adoption and next private preparation - 2026-10-10
 
