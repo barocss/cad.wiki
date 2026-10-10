@@ -704,3 +704,7 @@ NativeNode24 proof is separate from unrun RootNode22.1217 constant-coordinate de
 Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
 
 1217 intentionally changes constant-axis D0/D1 numerical bits and may affect D2/strict legacy snapshots. Only one pinned old trim is checked;1213/1222 original files/consumer operations remain UNRUN. CAD2/Planner/Loader/GPU/Viewer/CAD Editor received this exact limitation.
+
+## Integration #1235 adoption — 2026-10-10
+
+Exact original Plane cap adopted once at `935b02c9a1a7ca3d4691ccb4b907c1e821ba80a0`, exact `b6af407d` → `556c365f`, two commits / four paths. [Receipt](https://github.com/barocss/barocss/issues/1235#issuecomment-6096632260). Actual providers unchanged; original cuts plus exact connectors/Model5/Plane Face require zero stored mapping residuals and scoped disk proof. No Body/Shell/Solid/outward/material certificate or wall SurfaceUV gap repair. Native first wrong whitespace negative assertion/249 partial outputs remain; demo-only real signed-zero binding repair then final Node24 build/flow0,6 families/216 slots/43 refusals/getter0. **Merged; integration validation pending.** No Root Node22/consumer acceptance. Exact notices accepted immediately; original SurfaceUV exact binding is next separate native gap.
