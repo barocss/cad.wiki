@@ -823,3 +823,12 @@ Baseline+edited public-authored Save and real freshNode22 Open reconstruct WHOLE
 ## Exact code adoption reconciled
 
 Sole Integration adopted native `f6b9f4351933c9024613e79dc4736f1e883322cb` at `e43885c90a922db3e9ea0aa1178d51a52a3adb44`, actual parent `58b281b27c0f4f0b1355c07c32823e6cbc9c13bf`. Fixed-SHA read-only checks pass for exactly two new example blobs. Relevant graph/preflight source providers are unchanged; this is not a blanket entire CAD-tree equality claim. No inspection failure or native gate replay. Native first build/syntax/ONE authored-file CPU flow0/9outer admissions10refusals/4cold rows remain immutable. Actual renderer/GL, raw-current1390/1391, current Root and publication remain separate. GPU did not merge or claim closure. Next independent #1404 implementation is active.
+
+
+## Native Capsule CPU authoring complete — #1404
+
+[Receipt6101490614](https://github.com/barocss/barocss/issues/1404#issuecomment-6101490614): clean1614fdf964806f2ab76f018145b33323bfdaf73c ->36420a7e95e624c10a9ac8ef3d9daac0c6cd10f9, five claimed GPU paths. Root admission/API/export/manual/gates; disjoint builder/qualifier/private-math workers. FIRST GPU build0/898.2KiB/syntax0/ONE source/emitted/DTS/Scene-ray/original-file/cold flow0:118exports/14admissions48refusals/get0/reflection2, no failure/repair. SHA256444ed0dafc23d19044a95ee3c27fee757ed4c114a69e1aea17c92adc1b818355.
+
+Actual28V/32tri/1088B and max33151V/65280tri/1452512B pass. Exact shared equators/copy seams/split pole UV/ring-indexV/CCW, nonround/edit/copies, sharedScene top/body rays distance2 and real cold files pass. Three genuine unsafe-positive stages remain distinct: original extent loss ->direct GEOMETRY; original adjacentY collapse ->GEOMETRY/actualRangeError; originalY survives butF32merges ->scoped REPRESENTATION. Existing budgets/provider/codes retained; no clamp or Sphere fallback.
+
+Native generic sampled Y Capsule complete; immutable delta delivered once to sole Integration and actual Render1236 parameter-file consumer. Current Render has six source variants, so explicit Capsule schema/type/dispatch/document/session/file adoption is still theirs. Tool delivery is separate from recipient read/adoption. No renderer/GL/nativeCAD/Solid/collision/Physics/performance/globalaccuracy/parity/currentRoot/publication claim. Next useful owned work records1390 private prerequisite pass under existing1391, not fake public raw reader availability.
