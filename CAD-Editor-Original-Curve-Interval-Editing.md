@@ -1,5 +1,7 @@
 # CAD Editor: restrict a selected original Curve interval
 
+Tracked candidate: [#1388](https://github.com/barocss/barocss/issues/1388). Planned; exact owner freeze and chosen order before implementation.
+
 ## Functional requirement and actual native dependency
 
 Planned leaf under #1029/#537, CE-N02. All-state interval/editor searches found old #676/#791/#792 degree1..3 selected-source operations and consumers, but no complete-source degree1..5 authoring workflow. Preserve those receipts and active #1377; owner chooses ready order.
