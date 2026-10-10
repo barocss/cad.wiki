@@ -506,3 +506,8 @@ Before-code1174 receipt: https://github.com/barocss/barocss/issues/1174#issuecom
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1132/1137/1141/1145/1154/1157/1166 measurement chain and1063 Shellpick adopted in exact feature order. Current example/SDK runtime/GL/measurement pending;1174 WIP preserved. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+
+## Viewer #1174 native complete
+
+Clean1166parent4610e0fc → native1a6c29f87298cf23b084206a318fb258bfff056f, eight ownedpaths330/105. Before-code6094610216/Wikib8b0994; [native actual receipt](https://github.com/barocss/barocss/issues/1174#issuecomment-6094882892). Separate pickQualifiedFace/currentfullSourcepins/derivedF32triangle approximate ray/refusal/tie/readonly/sharedShell numericpolicy. FirstViewerNode22build0, source214/0 compiled0/175;main14controls9malformed/sixactualinteriorRGB-queryprobes/physicalcurrentrows/Face→FaceBuffer3rowretention/oneoriginalShellregression/sourcecompiledloss/unavailable/normal1contextGL0sevenresources0console0. Firstvisualstaleerror fixed ONE hostline, freshfinalcompiledshortflow; firstreports/imagespreserved/no corerepair or campaign replay. All3browsers3serverexecutionsclosed. IssueOPEN/separatecodeadoptionpending, not integratedvalidation/publication. Detailedlimitations/evidence and prior1080 unconfirmedanomaly in [Viewer-Qualified-Face-Screen-Inspection](Viewer-Qualified-Face-Screen-Inspection).1063codeactualmerged04f68a5c/all6childblobsverified/currentchecksUNRUNpending;1166codeactualmerged9616/all4childblobsverified/currentchecksUNRUNpending.
