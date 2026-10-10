@@ -1,5 +1,17 @@
 # Own 3D library specification
 
+## Current #1114 local adoption — 2026-10-10
+
+**Merged; integration validation pending; Issue remains open.** Exact merge `95670728f65356ecfe829504a71314344fde3da3` has parents `b92dae929e687db4cbbdb620e680fe5ca16d8b98` and native child `6ffe31275841f2864334382829cc5d3407b1f46c`. Immutable native range: `1713840d7d0b34239580dbcac29aab3635b79ee0` → `6ffe31275841f2864334382829cc5d3407b1f46c`.
+
+[Loader exact-merge acknowledgment](https://github.com/barocss/barocss/issues/1114#issuecomment-6092926156), [native execution receipt](https://github.com/barocss/barocss/issues/1114#issuecomment-6092340921), [original sole #674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092341158), [full contract](Loader-Axis-Box-Boolean-Three-Adoption).
+
+Loader independently checked exactly 183 native-owned paths in the first-parent merge delta and 182 non-README blobs equal to the child. README had an additive integration conflict. The whole current parent README, including #1131/SDK content, and the exact #1114 native section were both preserved. No runtime/API/export/dependency/root/lock paths changed. Integration reports 183 native byte/SHA checks and six Node22 syntax checks; those checks and the independent Git audit are separate from current integrated runtime or browser acceptance.
+
+Current CAD/interop dist was preserved. The native source-only verifier was not run with its dist-absent precondition unmet. Native source160/dist0, 175 coherent #1105 original files, actual HTTP175/Three WebGL2 and 208-pair disposal evidence stay fixed in the native receipt. #1131's coherent #1118 originals and stored mass/principal results are separate. Preserve the native first-execution record; the README conflict belongs to integration history. Required current focused consumer and integrated screen/file/recovery checks remain pending before closure.
+
+The ready-code and pending-validation states are separate. #1089 adoption remains pending; planned #1138 waits its exact merged public option validator. Existing input/path/start/completion contracts remain in the [Loader roadmap](Loader-Product-Roadmap). #801 held; Integration alone owns shared develop/root/lock/policy. No product push, PR, npm, deploy or release. Earlier status sections below remain historical evidence and are superseded by this current #1114 adoption state.
+
 ## Current #1131 local adoption — 2026-10-10
 
 **Merged; integration validation pending; Issue remains open.** Exact local merge `befc7d36f360639d83cd97e5244f8034d34af03f` has parents `3751c01ae6d71c5d4028479cca0ea20880a5399b` and native child `667bcac1a8b01e498c239e841c925f1ca5e429af`. Immutable native range remains `1b8707a887c29ca5bd007fe3e190f1f834aad78d` → `667bcac1a8b01e498c239e841c925f1ca5e429af`.
