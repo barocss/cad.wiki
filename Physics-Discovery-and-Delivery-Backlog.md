@@ -678,3 +678,7 @@ Firstverifier omitted.001; firstactualHEADROOM0 clipped12/24ceilingvertices/occl
 ## SOFT-01 next independent question — work budget, planned
 
 [8266094502750](https://github.com/barocss/barocss/issues/826#issuecomment-6094502750) prepares unchangedvolume-first8x8 vs16iterations atfixed8substeps, withalloriginal.20volume/.25edge/positive/pins/contact/recovery gates, same-sessionfullstep8.33mscost, rawreference/copy/refusal/saveddecoder andconditional5mmrefinement/actualChromium. Prior1c37NO-GOimmutable. [Detailedplan](Physics-Soft-Compression-Work-Budget). No solverimplementation/GOmeasuredyet or dependentpublic1003–1006start.
+
+## CHARACTER discovery scoped CLOSED — exactactualmerge
+
+[8306094528695](https://github.com/barocss/barocss/issues/830#issuecomment-6094528695): exactdc6→a102fivecommit/62paths adoptedoncecff9ee87, allnativechildblobs independentlyverified. OriginalNO-GO/selectedsame-rayGOretained. ScopeCLOSED; currentRootreferenceflow remainsunrun/merged; integrationvalidationpending674. Public1064available/scopedclosed;1065actual3Dnativec908hasitsownpendingadoption. No arbitraryterrain/dynamics/fullRootvalidation/publication. Next826plan remainsUNMEASURED beforeprecisepre-codefreeze.

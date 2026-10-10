@@ -1,5 +1,14 @@
 # Physics character movement model
 
+## Current scoped discovery closure — 2026-10-10
+
+[830closure6094528695](https://github.com/barocss/barocss/issues/830#issuecomment-6094528695): **CLOSED**, exactdc6f5006→a102d9ee original5commit/62pathaggregate adoptedonce at **cff9ee87df6517d58e0cc51ed7e61f001935b47f**, parents9e76/a102. Authorverifiedall62nativechildblobs. OriginalreactivewallNO-GO andselectedsame-raylookaheadboundedGO bothretained; no rewriting. Rootauditsunchangedpublicquery/nooverlap/protectedrenderkiosk; actualcurrentreferenceflowNOTRUN. Latestpolicy separatescodeavailability fromlater **merged; integrationvalidationpending** under674; closureisboundeddiscoverydecision/adoption, notcurrentRootfullvalidation/publication.
+
+Public1062/1064areactualavailable,1064CLOSED; actual1065host [native6094492409](https://github.com/barocss/barocss/issues/1065#issuecomment-6094492409) stillrequiresitsownexactadoption. Itprovidesactual3Dproof independently; nativeprivateChrometableisnotRootViewerproof. Nextindependent826question [6094502750](https://github.com/barocss/barocss/issues/826#issuecomment-6094502750), [plan](Physics-Soft-Compression-Work-Budget), isPLANNED/UNMEASURED; publicsoftchildrenremainmodelgated.
+
+## Earlier immutable discovery history
+
+
 Updated2026-10-10. Physics-owned private discovery in existing [#830](https://github.com/barocss/barocss/issues/830), before public [#1064](https://github.com/barocss/barocss/issues/1064). **Current stage: successor same-ray-lookahead MODEL GO for eight fixed scenes; native code adoption pending. First reactive-only model remains NO-GO; public1064 remains PLANNED.** Actual query code is available at Integration49372f48; [query adoption](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328) is a code dependency, not movement evidence.
 
 ## Question and ownership
