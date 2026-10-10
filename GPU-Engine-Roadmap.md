@@ -512,3 +512,12 @@ Qualified immutable CPU delta delivered once to Integration and actual Render ma
 ## CPU evaluator code adopted — #1331
 
 [Scoped closure6098814273](https://github.com/barocss/barocss/issues/1331#issuecomment-6098814273) records adoption `99b94bae2292dc063c0b114f4e0ed2698ca2f227`, actual base `d96315f09b9e161f5bab1f57282efe013db2bb2a`. GPU read-only comparison confirms FOUR paths: two new exact blobs and complete current index/README plus exact native suffix. Scope/current Root ancestry match; no inspection failure, old gate replay or integrated namespace run. Native102 tested/46accepted72refused; combined109 STATIC. Native leaf CLOSED; material authoring consumer/current1254/674/graphics/publication remain separate.
+
+
+## Direct parallel engine implementation — generic indexed Box authoring #1359
+
+The owner renewed the explicit parallel IMPLEMENTATION request. [New1359](https://github.com/barocss/barocss/issues/1359), [exactcontract](GPU-Box-Geometry), selects a substantive geometryauthoring service: scalaroriginalsizeXYZ ->actualgenericindexedTriangleGeometry ->EngineScene. Root's freshsourceexisting-capability probe admits manuallyauthoredbox24V12tri/U16/840B, refusesparameter-onlysourceINPUT andfindsnopublicfactory. All-stateboxgeometry/primitivegeometryGPUsearchesfoundnomatchingcard. Existing1272normalgenerationisreused/excludedfromduplication.
+
+Earlier238nofactorygapforSDF1210/Source2scale/sevenmix remainsvalidforTHOSEcallers. It isnotablanketbanon thedirectThree.js-level genericauthoredGeometry goal.1359explicitlychooses independentlyauthoredgenericboxsource+twoinstanceEngineSceneasanactualconsumerflow, preservingeverySDF/nativeBox/kernelprofile; no externalrenderer/newCADidentity. This supersedes onlythenocaller/no-generic-factoryselectionforthepresentboundedcoreauthoringrequest.
+
+READYcleande93ee6eparent; rootownspublicadmission/index/manual/finalgates,geometryworkerprivatefixedfaceattributehelper,flowworkerONEactualsource-emitted-file-coldqualifier. FiveowneddisjointGPU/examplepaths, no sharedroot/lock/manifest/newpermanentWork. FrozenoriginalNumberparameters/faceorder/UVseams/flatnormals/24V12tri/840bytes/diagnostics/copies/tinyFloat32limits precedecode. Actualnativebuild+oneflow determinescompletion; no GL/Three.js-parity/publicationclaim. Existing1183graphics/currentoriginal52215policydenial remains separate.
