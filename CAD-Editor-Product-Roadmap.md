@@ -2297,3 +2297,91 @@ Existing next candidate #1388 is not an implementation claim. Existing1119 actua
 Read-only local verification confirms actual shared merge **3867f274a9bb5b963f132983dd61db020fb8c7f2**, parent b946e045bdbfbde73986bbf2fdad0440b69e26ed. Its exact fourteen-file merge delta and all fourteen native260be7e4 blobs match. Twenty-five protected paths are unchanged across this actual adoption. This does not assert all providers between old nativeparent88 and current Root are identical; independent1345 leaves remain in the merged parent. Inherited dirty Render manifest and kiosk recordings remain. Issue1377 is actually closed. `adoption-locally-verified.json` SHA256 ce0aa29c94eccbd4d45d732ecc233011e170cc855e2526a975e28bc5ba7977be records this check. No incoming-message ACK/resend. Native source004/compiled001/builds004 remain fixed at260be7e4; no currentRoot browser/build or release pass follows.
 
 Preserved owned compiled Editor dist (55 files/794104 bytes) separately before reusing the clean checkout. Native branch260be7e4 and all original receipts/maps/negative artifacts stay unchanged. The checkout now uses a new clean codex/cad-editor-curve-interval branch at exact adopted3867f274. Existing planned candidate1388 is in read-only Root/React/fixture readiness; no product-code claim or freeze yet. Its actual1378 source-interval provider must be checked at this new cut. Existing1119 full Solid GPU/editor validation remains explicitly unavailable and owned by its original GPU lane. No alternate renderer/tool/port, duplicate Solid Issue, ownership transfer, parity or publication claim.
+
+
+### 2026-10-11 — existing #1388 final before-code freeze
+
+# Final PRE-CODE FREEZE — existing #1388 original Curve interval editor
+
+Parent3867f274a9bb5b963f132983dd61db020fb8c7f2, clean reused /Users/user/.codex/worktrees/cad-editor-inspector-compact/barocss, branch codex/cad-editor-curve-interval. Actual1377 adoption checked14nativeblobs/protected25acrossmerge and leafclosed; native260/evidence retained. Current1388 is existing planned leaf, not a newIssue/permission gate. No newWork/owner/renderer/SDK/parser/serializer/dependency/manifest/lock/policy/release.
+
+## Exact seventeen paths / ownership
+
+Session owner only:
+1 packages/barocss-cad-editor/src/types.ts
+2 packages/barocss-cad-editor/src/session.ts
+3 NEW packages/barocss-cad-editor/src/curve-interval.ts
+React owner only:
+4 packages/barocss-cad-editor/src/react/types.ts
+5 packages/barocss-cad-editor/src/react/index.tsx
+6 packages/barocss-cad-editor/src/react/viewport.tsx
+7 packages/barocss-cad-editor/src/react/inspector.tsx
+8 NEW packages/barocss-cad-editor/src/react/curve-interval.tsx
+9 NEW packages/barocss-cad-editor/src/react/curve-interval-handles.tsx
+10 packages/barocss-cad-editor/src/react/curve-pole-handles.tsx
+11 packages/barocss-cad-editor/src/react/pole-axis-gizmo.tsx
+Inspector owner only:
+12 NEW apps/cad-editor/fixtures/weighted-quintic-interval.cad-document.json
+13 NEW apps/cad-editor/flows/curve-interval-flow.mjs
+Primary only:
+14 packages/barocss-cad-editor/src/index.ts
+15 packages/barocss-cad-editor/README.md
+16 packages/barocss-cad-editor/src/styles.css
+17 apps/cad-editor/src/app.tsx
+
+Root/public providers/CAD/GPU/Viewer/interop/curve-focus/pureprojection/oldflows/checkpoint/package maps/lock/AGENTS remain unchanged. No helper builds/browser/commit/remote. All writers STOP before primary clean aggregate/build/source/compiled flows. Max3helpers+primary, no same-file edits.
+
+## Actual readiness, not Editor acceptance
+
+Authentic1378 MAIN complete Source0 at /Users/user/.barocss-ai/v3/evidence-source-curve-interval-cad2/demo-output.retry1/main.original.source0.css, 859UTF8/857UTF16 SHA40f818e66817a839087fee694195edfeecfa43cfd4bff5bf1904cec47540282c, Unicode/CRLF/comments/numeric spelling/-0 preserved. Modelinterval_model THREEobjects interval_discard_start/main_quintic/unused_surface. Weighted degree5/eightpoles/fourteenknots/domain[-3,5]/weights[1,3,1,3,1,3,1,3]. Actual proper[.5,3.5] yields degree5/sevenpoles/thirteenknots/domain[.5,3.5], Source1159UTF8/1157UTF16. Whole siblings preserved. Canonical fixture ONE exact sourceasset interval_asset/THREE bodies interval_quintic_body, interval_sibling_curve_body, interval_sibling_surface_body/document curve_interval_document; author envelope through actual createCadDocument/serializeCadDocument. Explicit focus quintic count65, latent display subset ONLY sibling Surface. Do not imply low-degree canonical co-display can render allquintic data.
+
+Readiness at3867: external CPU003 PASS5 nativeDocument/sourceExtraction/wholevalidator/currentSourcecoldcodec/realexisting1134generatedpole0manualRoot; firstCPU001 wrong caller kind/poleIndex andCPU002 wrong snapshotproperty preserved, both BEFORE existingRoot reedit, no native/product repair. FIRST actual HEADLESS Browser001 PASS6, Browser002 additional actual bound concern PASS7. Actual fullSourceModel3/worldXYZ selectedCurve65/nullnative/doc/body[]/sampleVersion3/realRGBA; proper restriction native+actualGPU with same camera; realINTERVAL retainsframe; codec reload; realexisting1134retainedpole0candidate thenactualfocus load thenmanualRootaccept; oneactualdispose. No newintervalUI/Root APIs/history/capture/file-picker/publiccompiled proof yet.
+
+Actual complete-source boundary: original padded65530UTF8 source focused successfully; native proper subset output65830 valid/fullcanonical rebuilt; actual public prepareSelectedUniformCurvePreview refuses complete source64KiB, prior completeSource/state/camera/selection/RGBA retained. This is GPU focus-source PREPARATION refusal, NOT a renderer load/scene-bound failure. No profile widening/source extraction. Native and display limits separate.
+
+## Exact additive Root API
+
+Use actual native SourceCurveIntervalExtractionResult imported from @barocss/cad. New public type:
+`export type CadEditorCurveIntervalField = 'min' | 'max';`
+CadEditorDraftField gains EXACT `'intervalMin' | 'intervalMax'`.
+CadEditorSession gains EXACT `stageCurveIntervalField(field:CadEditorCurveIntervalField,rawText:string):void`.
+Existing prepareApply dispatches interval raw to real interval candidate.
+CadEditorCandidate.kind gains EXACT `'curve-interval'`.
+Candidate optional `curveInterval?:SourceCurveIntervalExtractionResult` and `clearCurvePoleSelection?:true`.
+Snapshot mandatory `lastCurveInterval:SourceCurveIntervalExtractionResult|null` initiallynull, copied, transient only.
+No new public stateless interval method, standalone session, persistence/schema/native revision fields.
+
+Pending uses existing partialRecord so current selection/Open/history/file/recovery/draft guards observe it. Private original-body/reference/fullsource/Curve/domain/both epochs binding on first changed interval stage; require matching selected actual Curve in matching focus and Control point editTarget='pole', even when curveSelection isnull. Resolve actual current body qualifiedreference through native API, not old selectedpole. Reject mixing interval with XYZ/weight/translation/rotation/scale raw. Other stage methods refuse interval raw instead of silently clearing or applying it. Existing resolved-draft guard behavior remains; discardPending clears its intervalbinding. One field reset preserves other raw. Scalar max128 finite decimal/exponent/trim/-0 Object.is; no clamp/sort/normalization/truncation/coordinate-MM cap on parameters. Equal actual boundary stage may clear that raw; prepareApply emptydraft returnsnull EDITOR no-op only. Native full-domain request is INTERVAL refusal; no fabricated native noOp flag.
+
+Real request EXACT `{source:COMPLETE accepted asset source,sourceVersion:0,curveId:actual geometry.id,interval:[min,max],maximumObservations:256}`. Whole native validate. Replace only that asset source, asset revision+1/document revision+1 via real canonical createCadDocument/validation/serialization and current real revision guards. Keep Body/asset/Curve IDs/names/otherassets/whole siblings and native untouched source spans. No promote samples to coefficients, discard-context/source extraction, trimmedFace/Solid/parametricrecipe. Native temporary/output≤64poles/knots70/degree1..5/selectedcoord±10000/weights1e-6..1e6/Model16/source262144UTF8+UTF16/wrapper2MiB/observations256 actual independent limits. Actual error BUDGET→BUDGET; othersNATIVE cause retained. No guessed nativeSTALE/REVISION.
+
+Private history.intervalBoundary{bodyId} before/after accepted interval. Same-inventory history already restores complete sources; on interval accept and traversing this boundary clear obsolete affected Curve pole, RETAIN logical selectedBodyId/focused view/count/current subset/tool. Do not clamp/defaultselectindex0 or resetbyOpen. Other selected body/unchangedCurve selection rebind normally. Existing duplicateBoundary behavior untouched. After Undo original8poles, selectingindex7 thenRedo restricted7 MUSTsucceed andclearoldpole. Actual high-water doc/asset fresh revisions, editor generation/both base generations retained; UI operation+onehistory20/currentexisting2MiB payload. Do not serialize interval receipt/boundary/history/camera/raw/discardedextent. Fresh file contains current restricted complete canonical source; live Undo can recover original only while retained.
+
+## Exact additive reusable React policy
+
+New exported `CadEditorCurvePresentationReceipt` EXACT:
+`{state:ViewerState;reference:CadGeometryReferenceV0;bodyName:string;sourceModelName:string;curveId:string;preview:SelectedUniformCurvePreview;generation:number;displayGeneration:number;width:number;height:number;lifecycle:{mounts:number;disposals:number}}`.
+No pixelHash/readIndex/nonBackgroundPixels/pixelCount/backgroundRGB in metadata. CadEditorCurveFocusReceipt keeps all old fields and can extend presentation+existing pixelreceipt. Never cast metadata to measured pixelreceipt.
+CadEditorViewportProps/CadEditorProps gain optional EXACT:
+`curvePresentationPolicy?: 'legacy-pixel' | 'native-state'`
+`curveReadRequest?: number`
+`onCurvePresentation?: (receipt:CadEditorCurvePresentationReceipt|null)=>void`
+`onDisplayInvalidated?: ()=>void`
+No public Viewer exposure/new renderer. Defaultlegacy-pixel preserves old library callers. Native-state affects focusedCurve only: initial/selection/camera/resize/options/candidate/restoration/history/fit must use actual ready completeSource/ref/state/epochs metadata, NO implicit readPixels. Actual explicit curveReadRequest produces old real pixelcallbacks; itsfailure cannotrollbackacceptednative. CadEditor wrapper must not inject0/error-read nonce into this focused native-state policy. Existing canonical document/Surface legacy gates/callback types stay unchanged.
+
+MainApp opts into native-state for focusedCurve and sends curveReadRequest only ?flow; existing readRequest remains canonical/legacy protocol. App currentCurve readiness/commands use matching metadata; old pixel cache invalidated through real callback, not leftcurrent atoldergeneration. Flow explicit readFrame increments existingrequestcounter mappedto curveReadRequest. onCurveDisplay is measured/null only; normal mode has no fake pixelmetrics. On unavailable/unmount/contextloss emitmetaNULL andinvalidatepixels. Callbacks copied/nonfatal; failed candidate restore retains both original/restorecauses withactual unavailableNULL ifrestorefails. Actual loadSelectedUniformCurvePreview fullsource+onevisible/currentref/nullnative/doc/body[]/sampleVersion3/source/65/currentcamera/options, then privatetoken/bothgeneration recheck, then accept. Samefocus nativeupdates/history retainactualcamera; Open/profilechangefit perexistingpolicy. No normal productpixeladmission dependency in native-state.
+
+Only private CurvePoleHandles/PoleAxisGizmo receipt requirements widen to exact metadata fields they read; no gesture algorithmrewrite or fake fields. Metadata drives actualcamera/fit/navigation. Fresh explicitly chosen generatedpole works with native-state bridge. Point selection after intervalclear has an honest Select a point/freshPoint1 fallback, no automatic same-index rebind.
+
+## Canvas parameter editing and UI
+
+Shared private controller in EXISTING CadEditor composition, no sixth host. Contextual Restrict interval enters privateintervalmode for matching editable focusedCurve with editTargetpole. Root pending is the ONLY raw authority; private mode does not serialize. Showcompactstart/endfields/currentnativebounds/Apply/Discard/Done/Help, metadata/detailsinHelp. Parameters have no mm label. Hide other pole/transform overlays whileintervalmode; pending globalguards fenceFile/history/body/tool. Emptyidle mode may safelyexit onothercontext; preserveforeignRootraw, cancelonlyowncandidate/gesture.
+
+Canvas start/end markers use actual currentCurve+actual65originalparameters and forwardprojection through real CSS/physical/actualF32camera/Viewer scale. NearestVISIBLE sample choice is approximate/discrete, not continuousinverse/meshpick/coefficientauthoring. OriginalMain gridstep.125, indices28/52=.5/3.5. State step limitation; typed values provide exact refinement. Nonadjacent overlapping projectedcandidates refuseambiguousmapping/usefields; deterministic adjacent ties explicitly chosen. Preserve actual native endpoint -0 at endpoint choices. Typed validin-domain markers can evaluate realnativeD0; invalidrawretained no clamp. Heldghostonly, acceptedCurve unchanged. Allcamera/options/ref/fullsource/curve/domain/session/native+displayepochs/selectedbody/selection/tool/rect/physical/captures/rootraw/ownendpoint frozen. Threshold3CSS; after EACH Root stage recheck exact raw/current binding; foreignsubscriberraw retained. Release/capture after finalposition recheck owner then ONEprepareApply. Escape/cancel/loss restore ONLY movedendpoint owned pre-draft value; preserve preexistingotherintervalraw. No movement sendsnone; truefull-domain explicitApply getsnativeINTERVAL.
+
+Exact IDs: curve-interval-open/mode/start/end/confirm/discard/done/error/help/help-dialog/help-close/domain/start-handle/end-handle/ghost/status. Inspector reuses realinspector-title/heading/ghost-xs Help; Help dialog uses actualcad-editor-help-dialog z81 aboveoverlay80. Existing native menus/tooldisabled liveguards precede commands, notcached state. Ready/lifecycle/hidden/file/dialog/composition/sourceToken hazards learned1377 retained.
+
+## One actual final flow
+
+Final17file clean aggregate; Node22 package type-check/build:library/appbuild; ONE headedsourceport52132 and ONE full-public compiled headlessport52134 samefinalchild. Existingcompiled-checkpoint untouched/newpublishedRoot+Reactconsumer actual12runtime11types/no sourcefallback. Preserve everyfirstfailure/neverheldscreens/closeownports/browser only.
+Five stages: genuine picker Open exact full859B original THREEbody canonical fixture with explicitfocus65/currentCurvepole0; (2) realCanvas start to.5 while endtyped3.5 with heldnative/frame unchanged → one actualNative restriction/history/camera+completeIDs/siblings/count7/domain, typedrefinement; (3) exacthistoryUndo/Redo incl oldindex7clear; genuineproper/full-domain/reverse/outside/capture/Escape/foreignraw/compositionguards; (4) genuine padded65530 original native-valid65830 GPU focusPREPARATION refusal/fulloldsource/preview/state/camera/selection/RGBA+correctivefields;1440/1000 stableCanvas/session/lifecycle; (5) nativeDownload/freshpicker currentrestrictedSource/freshgeneratedpole0existing1134reedit/actualApply+secondDownload. Same-runtime exactwhole native validators, Nodeauthorcodec/independentbody refs; no crossVMbitidentity. Oldprimitive wholedegree1..3, fullSources4/64K scene±1000 limits unchanged. No Solid/generaltrimGraph/currentRoot1254/674/recovery/OSIME/resources/processpeak/publication/parity.
