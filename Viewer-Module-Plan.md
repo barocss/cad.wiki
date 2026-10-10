@@ -538,3 +538,8 @@ After allstatefocusedduplicate search created [#1189](https://github.com/barocss
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1174 source-qualified screen inspection/helper extraction code adopted; exact native pixel picking and current runtime/GL not certified. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+
+## Immediate local adoption — #1189, 2026-10-10
+
+Exact `1a6c29f87298cf23b084206a318fb258bfff056f` → `29591a76393a19d7155715090e73f98a62d52eb4` adopted once at **9ffa2208d6bd3a9fea80668b0c58901d6b003249**, one commit / 6 owned paths. Fit all currently drawn qualified Face F32 triangle bounds. All current scoped bases and final native blobs match without conflict or dirty overlap. Native parent is not a Root Git ancestor; exact child-only cherry-pick -x avoids replaying earlier scopes. F32 sampled display bounds are not native extrema/unshown Curve/Solid bounds. Existing camera/public DTO/pending URL remain. Failed recovery is unavailable with no pixel rollback guarantee. Original #1080 THIRD Buffer anomaly remains separately unresolved. [Adoption receipt](https://github.com/barocss/barocss/issues/1189#issuecomment-6095245170), [pending integrated checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095265187). Immediate assigned-author/Planner notices were accepted by delivery tools; read acknowledgment is separate. **Merged; integration validation pending.** Current Root build/runtime/UI/file checks were not run. Native proof and first failures remain at their exact heads. Protected render/kiosk WIP and staged-empty state remain. No product push/PR/npm/deploy/release.
