@@ -23,3 +23,10 @@ Next existing1144 remains PLANNED until actual shared1134 availability; browser1
 ## Native completion — 2026-10-10
 
 [Receipt6093390890](https://github.com/barocss/barocss/issues/1146#issuecomment-6093390890): clean4de3294cbc55cb7f0b4d5281655f0991470e67b4 →774f5c18e6aae37474759f0080706a3ac4f0bdb5,3owned paths, actual author/committercyberuls. FIRST Node22 GPU build0/703.3KiB and ONE source/emitted-public/cold-file flow0:22accepted36refusals/getters0/54exports. No first failure or repair. Nine primary fixtures per provider match old canonical polynomial/lowering exactly; independent cubic checks and real37/38term/depth/forged/getter/file-retention boundaries passed. Source/IR bytes and provider/declaration hashes retained. No runtime intrinsic, public IR/export/profile/type change or GL/editor/consumer/publication claim. Immutable handoff sent once to sole Integration; adoption remains separate. Next existing1144 selected after actual1134 merged notice.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration reports and local Git confirms merge24577d901532a715afd6b82b9e6f9919d4d9b2aa, parents f97db3d8f39cfbd5b358178ba20c61cccaf77b09 and native774f5c18e6aae37474759f0080706a3ac4f0bdb5. Exact native range4de3294cbc55cb7f0b4d5281655f0991470e67b4 ->774f5c18, one commit/three paths. All three merge blobs exactly equal native child blobs. No author native proof replay. Native22accepted36refusals/54exports/actualGL:false remains separate from Integration's currently running affected build/CPU flow. Current stage: merged; integration validation pending. GPU1152 already uses this exact native parent; its own adoption remains separate. No editor/consumer/pixel/publication acceptance inferred.
+
+The first local blob-check shell used zsh's special path variable as a loop name and temporarily changed command lookup in that subprocess; it ended127 before comparisons. Read-only Python subprocess comparisons then completed with all three exact matches. No product files or Git history changed from that verification harness error.

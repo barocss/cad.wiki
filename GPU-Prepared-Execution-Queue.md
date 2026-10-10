@@ -157,3 +157,8 @@ After native1144 Curveconsumer and1146smoothstep grammar, [1149](https://github.
 ## Native1147 received; actual1149 fixture gate resolved
 
 [1149 preparation](GPU-Native-Surface-Edit-Mesh#actual-native-provider-and-bounded-fixture-admission--2026-10-10) now uses actual CAD1147 cleana37f02e3/receipt6093591411 and exact public owned-validator report return. Seven saved native candidates passed new9x9 D0/triangle-normal+GPUFloat32 admission; C0 retains10D1refusals and passes. Tiny-domain candidate genuinely refuses collapsed triangle. Original/request/candidate SHA256s, independent copy policy, no stale-Loft recipe certificate and final source/emitted/cold composition are pinned. Shared6cb37048 still lacks this producer child;1149 remains PLANNED pending sole Integration code adoption. No producer suite replay or new GPU implementation claimed.
+
+
+## Smoothstep1146 code adopted
+
+[Exact1146 adoption](GPU-Material-Smoothstep#exact-local-code-adoption--integration-validation-pending) is confirmed at24577d901532a715afd6b82b9e6f9919d4d9b2aa with all three native child blobs equal. Stage merged; integration validation pending. Native CPU evidence is preserved without replay;1152 child adoption and CAD1147 availability for1149 remain independently tracked.
