@@ -542,3 +542,15 @@ Next existing #1334 is an actual provider bug from Viewer1322: live GL plus fail
 ## READY actual primitive fatal recovery provider — #1334
 
 [Exact before-code provider contract](GPU-Primitive-Presentation-Recovery) selects qualified1331 child e765d1e9, unchanged primitive blob1b21fe1f, THREE existing GPU paths and public PrimitiveSceneRecoveryError preserving both causes. Private sticky presentationUnavailable is separate from real hardware loss; live-context disposal remains actualGL-based. Root owns backend/error/public/manual and first code-stage build/source-emitted ErrorAPI flow; real native1322 single/doublefault/resource/Viewer proof remains separate and required. No phantom native completion or graphics workaround. Existing Viewer consumer6098519276 retains its own guarded-source paths.
+
+
+## CPU evaluator code adopted — #1331
+
+[Scoped closure6098814273](https://github.com/barocss/barocss/issues/1331#issuecomment-6098814273) records adoption `99b94bae2292dc063c0b114f4e0ed2698ca2f227`, actual base `d96315f09b9e161f5bab1f57282efe013db2bb2a`. GPU read-only comparison confirms FOUR paths: two new exact blobs and complete current index/README plus exact native suffix. Scope/current Root ancestry match; no inspection failure, old gate replay or integrated namespace run. Native102 tested/46accepted72refused; combined109 STATIC. Native leaf CLOSED; material authoring consumer/current1254/674/graphics/publication remain separate.
+
+
+### Primitive recovery code/export is available; actual defect flow remains required
+
+[1334 code receipt6098909539](https://github.com/barocss/barocss/issues/1334#issuecomment-6098909539) records clean e765d1e9 ->5a6cd59a, THREE GPU paths/FIRST build0/832.2KiB/ONE actual ordinary-source/emitted/declaration publicErrorAPI/cold flow0,103namespaces/getter0. Public two-cause AggregateError and distinct private presentationUnavailable are implemented; actual backend recovery/Viewer/lifetime remain UNRUN. Viewer owns its next aligned public guard; no currentRoot class or native qualification/handoff is invented. Preserve old1322 failure and missing original counter, required single/two-fault real-context flow and existing all-passed main/file/loss receipts.
+
+Owner's original52215 screenshot demonstrates physical front hit only. Remaining②③④⑤ and Finalize/save are human actions; current user-owned server/native93849abd and prior tool denials remain. No browser bypass, tab cleanup or server replacement; local result file will be inspected after the user genuinely completes that flow.
