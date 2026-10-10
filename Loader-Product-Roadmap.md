@@ -1,3 +1,9 @@
+## Current #1325 private target preparation
+
+Private A/B passed. Root now fixed before-code https://github.com/barocss/barocss/issues/1325#issuecomment-6099648420 / [detailed contract](Loader-Qualified-Body-Boundary-Mesh-Plan): actual41925/sessionloader1325-private-three, fixed all-three bounds camera, original6file HTTP/whole6Face buffers/actual isolated pixels/fullrestore/caller-disposal. Three independent STATICONLY writers may implement external fixture-checkpoint/host-config/observer-verifier in parallel. Root FIRST actualheaded target remainsUNRUN; public neutral SDK/product/emitted/type/build UNRUN.
+
+---
+
 ## Current Loader delivery — exact adoption and next measured work
 
 [#1340 CLOSED implementation](https://github.com/barocss/barocss/issues/1340#issuecomment-6099621999): native d96315f0→533f95bc, actual single-parent adoption **c41a5d08→f00e2d190fed7121b1a726f565992aa6180c4657**. Root exact16paths/15newblobs/CURRENTREADME+45suffix/38maps/186unchangedsource modules+additiveCADbarrel audit passed. Actual author source/emitted187inputs/headed6phases14refusals/fullsignednative-buffer-camera-RGBA/cold/lifetime/177DTS/fivegates retained; no current-root replay. ONE6746099145932 updated in place. Current composed1254/674/source-emitted/types/UI/file/recovery pending; #801HELD/publicationUNRUN.
