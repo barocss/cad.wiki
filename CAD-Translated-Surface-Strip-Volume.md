@@ -1,4 +1,4 @@
-# Status: native complete; serial adoption/current-root validation pending
+# Status: native complete; locally adopted; integration validation pending
 
 # Exact volume of a source-defined translated Surface strip
 
@@ -50,3 +50,8 @@ Independent rational oracles recompute every original source translation, exact 
 A GENUINE fully admitted tiny original Surface/Plane/two-wall/cap set with h=Number.MIN_VALUE reached final-volume positive underflow and correctly refused REPRESENTABILITY. This was not a fabricated parent/report patch. Genuine translated-pole/axis/weight/Plane-NY/pairing/own-data/sourcebits/proof/integral/conversion/counter/Body/Solid flags and atomic caller/file checks passed. Actual wide source edit, untouched siblings, complete original sources/parents/results/cold/owned/public entry and all eight runtime/type names passed. First failures and all artifacts remain immutable.
 
 Scope is exact quantitative volume of this ACTUAL source-defined injective parameterized region. It does not construct or certify a shared native Body, sewn Edges, manifold/Solid, outward material, general curved Solid properties, global floating evaluation, manufacturing, Plasticity parity or publication. All parent flags and all129 requirements/eight stages remain. Exact ledger/logs at evidence-translated-surface-strip-volume-cad2/native-handoff.json. Sole Integration may adopt this aggregate once and reconcile additive barrel/README groups with parallel siblings. Root Node22/consumer/UI/recovery remain separate. The later real Body must bind six entire actual Face images to this region, create8 shared vertices/12Edges/24Uses and vertex links, and use qualified Model16+Model2 for18 objects. It cannot be a report cast.
+
+
+## Exact local code availability
+
+Integration adopted this native child once at `67d0abb7224eb440c2c98505108eeb385d702067`. Actual leaf/demo blobs match the native ledger; additive public barrel/README groups are composed with all parallel siblings. Status **merged; integration validation pending**. No current-root Node22/consumer/UI/recovery pass is claimed. The three available providers now support selected existing [#1301](https://github.com/barocss/barocss/issues/1301), whose actual shared graph AND whole material-boundary proof are required before its separate restricted Solid claim.

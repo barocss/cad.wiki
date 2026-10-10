@@ -1,4 +1,4 @@
-# Status: native complete; serial adoption/current-root validation pending
+# Status: native complete; locally adopted; integration validation pending
 
 # Exact base Face between translated original Surface strips
 
@@ -47,3 +47,8 @@ Actual original Curve-input compatible ruled constructor is reused once, with it
 Main World/UV/Support D1 evaluated/refused34/6,40/0,34/6. Nonuniform actual UV drift gives Support36/4; real states retained without snapping. Maximum observed point gap3.7943e−15mm and chain relative2.4406e−16, separate from exact coefficient proof. Genuine qualified Y variation/Z shift reach TRANSLATION, global weight mismatch SUPPORT. Original source edit, siblings/−0, full Model3/5/cold/owned/public eight names, own-data/getters/sourcebits/tamper/counters/atomic files pass.
 
 Two existing wall bottom Curves have opposite new Uses. Generated Edge IDs remain distinct. Supplied base Line IDs/directions are frozen for the independent1278 sibling, but combined sibling execution and global sewing are not claimed by this flow. No Body/Solid/manifold/occupied material/outward Solid/general Surface/global floating/manufacturing/Plasticity parity or publication acceptance. All129 requirements/eight stages remain. Full receipts/blobs/logs in evidence-translated-surface-base-face-cad2/native-handoff.json. Sole Integration adopts this exact aggregate once; preserve all additive barrel/README groups when reconciling parallel siblings. Root Node22/consumer/UI/recovery checks remain separate. Next actual shared8-vertex/12-edge/6-Face Body requires the qualified U-end and volume providers plus complete boundary/material proof.
+
+
+## Exact local code availability
+
+Integration adopted this native child once at `44d7f2737d90c8ba63aca61a23694c7ed4d160ae`. Actual leaf/demo blobs match the native ledger; additive public barrel/README groups are composed with all parallel siblings. Status **merged; integration validation pending**. No current-root Node22/consumer/UI/recovery pass is claimed. The three available providers now support selected existing [#1301](https://github.com/barocss/barocss/issues/1301), whose actual shared graph AND whole material-boundary proof are required before its separate restricted Solid claim.
