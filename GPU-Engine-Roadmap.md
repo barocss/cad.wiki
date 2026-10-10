@@ -63,3 +63,11 @@ Every card records PLANNED/READY, exact immutable native parent/head, native bui
 - [#1184](https://github.com/barocss/barocss/issues/1184): caller-ownedUVtexture material, requires1181UV and1183material-resource seam; exactcolour/origin/sampler/bytes/lifecyclecontract beforecode.
 
 These cards were created after actualcapability/duplicate checks, not on a timer. No successorimplementation/adoption/renderparity is claimed from preparation. Planner received onlynewnumbers/titles.
+
+## Planner source-backed contract refinements
+
+[Resource authority and replacement under #1182](https://github.com/barocss/barocss/issues/1182#issuecomment-6094749179): define stable resource identity/version and replacement when source changes under the same ID. #1181's mutable derived arrays do not become original geometry authority. Freeze reconstruction/validation before upload, shared-instance updates and failure retention in the existing E1/E2 contracts.
+
+[Material-to-texture seam under #1184](https://github.com/barocss/barocss/issues/1184#issuecomment-6094749388): current material binding holds IR and numeric uniforms. Freeze an explicit texture reference/material profile and UV/shader binding while preserving the existing opaque profile. Internal FBO attachments are not public material texture support.
+
+These refinements keep #1181 independent and add no duplicate Issue or execution gate. The audit was read-only; no runtime support or parity is proved by this section.
