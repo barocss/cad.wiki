@@ -1,3 +1,9 @@
+## Current1189 actual code adoption — integrated validation pending
+
+Exact native1174→1189 delta adopted once at `9ffa2208d6bd3a9fea80668b0c58901d6b003249`. Read-only verified all SIX native child blobs and matching existing bases; new helper is a new path. No parent/provider replay. Current observed sharedHEAD1220a073 retains fit branch/public code and inherited dirty render package/kiosk recordings. SoleIntegration notice and actual Git object independently verified; own audit `evidence-1189-viewer/native/adopted-1189.json`, Root record `merge-first-20261010/1189/merge.json`.
+
+Status **merged / code available / current integrated build-runtime-UI checks UNRUN pending** in674. Issue1189 remains OPEN. Native6095138925 stays bound to own29591a76/provider hashes; not Root validation/release. Whole sampled F32display bounds semantics and pending URL policy unchanged. Prior1080Mixed→FaceBuffer3 anomaly remains separate/unconfirmed. NEXT1195 remains PLANNED/contract preparation; unrun integrated UI alone is not a downstream code gate under674/6085589830. No author proof replay or task reply.
+
 ## Current1189 native result / next1195 preparation
 
 1189 native29591a76393a19d7155715090e73f98a62d52eb4 from immutable1174, sixpaths56/8, own bounded actual passed; OPEN separate adoption pending. [[Viewer-Qualified-Face-Display-Fit]] records exact source/compiledF32clip/native-report/camera-limit/latefault/URL/loss/unavailable/physical evidence and TEST/recording corrections. Native https://github.com/barocss/barocss/issues/1189#issuecomment-6095138925. No productrepair/publication; two own browsers/two servers closed.
