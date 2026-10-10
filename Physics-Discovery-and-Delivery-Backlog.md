@@ -833,3 +833,21 @@ All39parentfiles/38hashes/609acceptedstates validated.18recordedframes/648pair o
 This proves localization and detector agreement on the frozen states. It does not identify the previous failing calculation phase or prove a repair. No World was created/stepped, no extra position sweep ran, and historical warm/phase inputs were not inferred. Current#674/#1254 integrated screens/files/recovery and engine#1179/#660 remain separatelyOPEN.
 
 Next **[#1263 CONTACT-11: coupled positional reference](Physics-Rigid-Coupled-Position-Reference)** is READY for a bounded detached mathematical solve after full source freeze. It reads only9first-failed frames, keeps orientations/velocities/raw archive unchanged and independently certifies minimum-mass translations plus all36pair geometry. **[#1264 CONTACT-12: coupled position world](Physics-Rigid-Coupled-Position-World)** is PLANNED; it requires1263GO and exact adopted interfaces. ReferenceGO is not worldGO. No repeated parent campaign, tuning or publicAPI/cap extension follows. These are proposed gates until actual execution.
+
+## #1263 네이티브 위치 참조 검증 통과
+
+[실행 결과6096998938](https://github.com/barocss/barocss/issues/1263#issuecomment-6096998938). 기준86d10516 → 측정a59b0967c80fa36a9f9642e30788dc9efd3beb1d → 네이티브e68e7ad8d293113b7a9b9d8034b462b7029f0057. 로컬 커밋3개, 신규 소유 파일53개다. CAD·Physics빌드, 타입 검사, 한 번의 소비자 실행은 모두 종료코드0이다. 정확한 병합은 아직 확인하지 않았다.
+
+원래 자료39파일/609상태와 진단 자료30파일을 검증했다. 기록된 실패 상태9개에서 원래 쌍324개와 위치 이동 후 쌍324개를 검사했다. 각 장면은 접촉 행8개, 활성 마스크255다. 소스·반복 소스·실제 빌드 의존성의 원시 비트와 결과가 일치했다. 원래 속도·회전·재질·바닥은 유지했다. 새 월드는 실행하지 않았다.
+
+| 장면 | 최대 위치 이동(m) | 이동 후 모든36쌍의 최대 침투(m) |
+|---|---|---|
+|ALIGNED81|0.00537652504602706|1.250378878601384e-16|
+|OFFSET54|0.005465161812547457|1.6373873695002593e-16|
+|YAW65|0.004789861514866403|1.4192289626294355e-16|
+
+Float64와 정확한 유리수 참조의 최대 위치 차이는1.3877787807814457e-17m다. 제약 위반9.974659986866641e-18m, 음수 승수0, 상보성 오차2.9267470739365505e-19kg*m², 정상 조건 오차0이다. 독립 참조의 정확한 인증값과 Gram 일관성은0이다. 정밀도80/120차이≤3.9349452647928925e-79m다. 승수kg*m는 힘이나 충격량이 아니다. 각그래프에서 선형 사례17개와 기존형상·복사·오류·자료 검사가 통과했다. 증거40파일/39해시, manifest40627f1fa49025ba1c71df02d37c31edb89b1aaeb0edbb8fa96aa83c845a22ce다.
+
+**통과 범위는 기록된 세 상태의 독립 위치 참조다.** #1234월드 품질NO-GO는 유지한다. 10초 안정성·정착·시간 간격·비용·Chrome·Viewer·공개 엔진은 아직 통과하지 않았다. 다음#1264의 수학 참조 조건은 충족했다. 실제 인터페이스 병합과 별도 월드 계약 고정 후 구현한다. 현재#674/#1254의 화면·파일 검증은 따로 추적한다. #1179/#660은OPEN이다.
+
+사용자 지시에 따라 독립 강체 작업을 병렬로 준비한다. 두 분리 동적 힌지 쌍과 빠른 캡슐은#1179에서 실제 입력 거부가 확인된 다른 요구사항이다. 각각 기존 이슈 중복·현재API·독립 검증 기준을 확인하고, 개별 이슈와 소유 경로를 고정한 뒤 별도 작업 공간에서 구현한다. 이 준비는 모델 통과나 구현 완료를 뜻하지 않는다.
