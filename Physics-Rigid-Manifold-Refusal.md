@@ -2,7 +2,7 @@
 
 Issue [#1226](https://github.com/barocss/barocss/issues/1226).
 
-## Status: READY — bounded archive geometry discovery; result UNMEASURED
+## Status: IN PROGRESS — archive inspector implementation; result UNMEASURED
 
 Parents #1219 [native refusal proof6096160981](https://github.com/barocss/barocss/issues/1219#issuecomment-6096160981), reusable rigid target#1179/family#660. Duplicate search across all Issues with manifold/contact titles found no owner for these three first assembly refusals.
 
@@ -33,3 +33,10 @@ Independent Decimal80/120 OBB SAT and face-alignment reference on the emitted wo
 One root-owned source/repeat/genuinecompiled-helper archive consumer; no worlds. Full reconstruction raw bytes and actual null pair/branch must agree. Preserve failed1219 horizon, no stiffness/material/sweep/threshold tuning. Analytical controls cover identity/zero-spin integration, finite gravity/order, rotated-box face and edge axes, clipping empty versus missing-face, archive corruption and input immutability. Freeze observer source and original helper hashes before actual archive analysis. Private observer builds/types and actual own consumer0 required; no new world/product build claim unless actually run.
 
 Completion is diagnostic evidence after exact sole adoption, with pending integrated checks tracked674. If all controls/parity/independent geometry pass, specify one bounded next contact-model contract from observed null branch, without claiming a new engineGO or face-only stability. No refinement/cost/Chrome/Viewer/force certificate/publication/product push/PR/release. Full1179/family660 stayOPEN.
+
+
+## Exact global-model adoption and next inspector
+
+1219 is scoped CLOSED after actual merge **83bbaba7e74d2bb0615e87583164116a6abc0312**; first parent673ac26f, second nativea37f0c17. Physics verified all38 absent current-base entries, exact native/merge/current modes/blobs and ancestry. [Closure6096203982](https://github.com/barocss/barocss/issues/1219#issuecomment-6096203982). Native6096160981 and all three early non-face refusals remain physicalNO-GO. **Merged; integration validation pending** under674; full1179/family660 OPEN.
+
+1226 original APIs and now the input archive are actually adopted. Independent archive inspector implementation proceeds in codex/physics-rigid-manifold-refusal-1226, isolated physics-engine-1179 checkout, exactbase673ac26f. Archive validation, command-free working-pose reconstruction and copied read-only clipping observer are split. Actual original CAD/Physics build0 and private observertypes0; archive geometry analysis NOT yet executed. Source freeze and independent Decimal inspector are required before actual canonical consumer. Preserve all prior models, no world rerun or public solver/cap/interface GO.
