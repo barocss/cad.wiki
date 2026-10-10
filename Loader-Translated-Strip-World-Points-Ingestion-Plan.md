@@ -1,3 +1,13 @@
+## Root exact scoped adoption closure — #1333
+
+Immutable native **4ccbb8101024a485158b13a3430db37b07d75aab →4b8caa5c54eb8588337cc02e8c76f353e3379b1b** adopted exactly once at **99b94bae2292dc063c0b114f4e0ed2698ca2f227 →30dd6457ece38a8513413a7c7ee72017a0b616a9**, single actual local parent. Root reviewed independent READONLY audit: exact9pathdelta/sevennewblobs+SHA equal; actual CURRENTFULLREADME+EXACT45native suffixonce; actualfullpackage+ONLYWorldmap/all37previousmaps INCLUDING1330Loft preserved→38. Actual182sourceclosure=180CAD+2interop,179CADnonbarrelmodules ANDbarrel exactlymatchnative/noextra0B;readonlycodecblob7a92d67 unchanged. Fourliteraloriginals1660764B and450generatedhashes pinned. Bothcommitseasylogic/nativeclean. Native4b8 is NOTancestor; scopedblob equality provesadoption.
+
+Native Root source/emitted/file/DTS/build receipt6098719641 andONE6746098688117 retained; implementationleaf CLOSED afterauthorgates+exactadoption, notcurrentcomposedreleaseacceptance. FIRSTsource examplecontrolfield-length1094345vs1094357 andnarrowpadding→privateQuotaPadding-onlyrepair preserved, SDK/caps/assertions unchanged. Repairedsource1820dist/emitted182JS0fallback/9success17refusals26attempt/getter0/36mutablepairs/173strictDTS0diag/5affectedgates0/whole142910Object.is72-0/threeexactsavedfiles preserved. No newruntime/provider/build/browserreplay duringclosure.
+
+External evidence-1333-loader/adoption-audit/summary.json SHA9e76d96ba3a53b4ea6a00ca5827966fd6fae65439706e312199d1db491139395. CurrentcomposedRoot/build/browser/fileSaveOpen/recovery1254/674 UNRUN, no renderer/Body/BRep/Solid/Boolean/manufacturing/publicationclaim. #1340degree5Threehost private actualnative+neutral/targetcamera readiness underway; #1342exacttwo-cutBand consumer preplanned; #1325realtrimmed-six-FaceproviderPLANNED/#801HELD. RootdirectWiki/nextIssue;Plannermajorresults only.
+
+---
+
 ## Native owner completion — #1333
 
 Actual immutable integrated **4ccbb8101024a485158b13a3430db37b07d75aab →4b8caa5c54eb8588337cc02e8c76f353e3379b1b**, single clean branchcodex/issue-1333-world-points-native in/Users/user/.codex/worktrees/world-points-native-1333/barocss. EXACT9ownedpaths/500additions;11101unownedtracked hashes unchanged/450actualCADinteropgenerated pinned. RootFULLparentREADME+EXACT45suffix, wholemanifestONLYoptionaltranslated-strip-world-points37map/all36olddevelopment+publishedmaps preserved. Parent is independent4cc; no1330dependency. Fixedsharedqualified-body-json.ts/CAD/publicproviders/root/lock/policy unchanged.

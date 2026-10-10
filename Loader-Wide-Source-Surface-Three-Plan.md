@@ -1,3 +1,17 @@
+## #1340 actual PRIVATE readiness — product implementation UNRUN
+
+Fixed clean managed actuald96315f0/11124trackedSHA/37maps/Node22offlinefrozeninstall/easylogic/ownCADinteropDISTabsent. Three helpers measured independent native-neutral, actualThree/camera, static contracts/pins and real native refusals; no productwrites/builds.
+
+Private FIRSTnative-neutral source185=180CAD+5interop/0dist/nopeers, direct2actualwidewriters+2wholevalidators+4neutraladmissions all0/empty stderr. Bothactualfull8fieldresults Object.is exactly retained originalownedfiles; matchingactualreportindependent/calleraliases0/request/originalsource/candidate/patcheduntouchedspans/model3/twoSurfaces+unrenderedCurve/-0 preserved. Twoactualdegrees5×5 grids36/256poles, changedpatches4/1024; eachSurface153vertices/256triangles/positions459F32/normals459F32/nativeUV306F32/indices768U16. NativeD1stored18evaluated0refusedeach; neutralnormals useD0triangle crossproducts, notD1. Fourpinquartets8original301165B unchanged.
+
+SeparatePRIVATE6genuinerefusals frozenBEFOREexecution: weight0→actualWideError NATIVE/causeWeightsmustbein[1e-6,1e6];unknownSurface→TARGET;sourcegetter→INPUT/getter0; xMMInfinity→INPUT;actualpatchreplacement20325→203250→OWNED;whole.sourceappendspace→OWNED. Direct6negativecalls/no positiveouterwriter; nativeown180CADsource0interop0dist/nopeers,exit0/emptystderr; acceptedoriginalrequest/result/11-0/candidate unchanged. No old51nativecampaign.
+
+PrivateThreeCPU4completeModel3original/editedadmissions using actualexistingBaroCADLoader17×9/.001/noCurve/noCapacity;4Groups/8actualgeometry-materialpairs/freshFloat32attributes andsame-resultsharedUint16index asactualAPI (no falseallbuffer-independence). Fixedperfamily authoredcamera+callerSphere, bothSurfacesremainidentityattached;contextPlanehonestlyoffcamera. ActualheadedChrome/WebGL2 source187HTTP187/0dist/197requests;actual4CSSoriginalbyteSHA/MIME/headers;42GL0/runtime0. Degree5actualvisibleSurfacepixels146654→147145 and3403changedpixels;maxgrid7837→7838 and867changedpixels. Caller145/223pixelsretained. Eachoriginal→editedcameraunchanged/sites441/881/NDCmax≤.8474576271. FivephotosSAVEDandVIEWED;ownedbrowserloader1340camera CLOSED/server5340 stopped. Doublecleanup8pairsdisposeonce/callergeometry-material-renderer-canvas0. FullprivateRGBA/onoff/restoration measured; defaultbrowserJSONreadout is notsigned-zero certificate (signedCPUdata is). Incidental favicon404preserved separately, no native/targetfirstfailure.
+
+Exactnative/refusal/CPU/rawsignedcamera/frame/resources/graphs/pins/stdoutstderr/photo evidence: evidence-wide-surface-three-loader-plan/{native-neutral,native-refusal-plan,target-camera,contracts}. TargetsummarySHA9b80fd059eb5c18e7b4479a2c25d47c3f33848cada05abfc7e8db9376ff0b564. ProductsourceCPU/headed/cold/HTTPtransport/refusals/fullreplacement/lifetimes/emittedJS+strictDTS/buildtype/fileflow remainUNRUN. Rootfinalmeasuredcontract must fix16paths/exactREADME/camera/options/errors/onefullsource-emittedflow BEFOREanyproductcode. Privatepreparation is notnativecompletion orcurrentcomposed1254/674 acceptance. No SDKmap/profile/transport/math widening.
+
+---
+
 Issue [#1340](https://github.com/barocss/barocss/issues/1340). Status SELECTED PRIVATE READINESS, PRODUCT UNRUN.
 
 # Complete degree-five Surface edit and replacement in an external Three host
