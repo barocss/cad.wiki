@@ -2077,3 +2077,190 @@ Final Node22 builds002 type/library/app PASS3. Headed source002/full public comp
 Static review found keyboard nudge could Apply foreign synchronous subscriber raw. Exact post-stage binding/epoch/parent-axis/camera/rect/capture/single-field ownership guard fixed; actual trustedArrowRight plus injected foreignryDeg15 now reports STALE and retains own+foreignraw/native/source/history/RGBA; discard then normal key makes one +1 localX/worldY change. c4 source001/compiled001 prior PASS records retained and not later-regression proof. RootCPU first origin/query and signedzero oracle failures/WIPTS descriptor failure/prototype wrong validator/package path failures remain; RootCPU003 PASS8 and prior headlessViewer PASS6 only readiness/manualRoot evidence. Actual small Help header aligned from observed screens.
 
 No Solid/mates/creation/part replacement/keep-world/orthographic/G1G2/manufacturing/OSIME/recovery/driver/resource/processpeak/publication upgrade. Existing1119 full Solid renderer remains separate. Existing Planner candidate [#1377](https://github.com/barocss/barocss/issues/1377) driving dimensions/selected linear constraints received once, not an implementation claim; choose ready order from actual adopted1168 provider/profile after exact source/paths/one-flow freeze. Continuous owner work does not wait for integrated validation.
+
+
+### 2026-10-11 — actual1364 adoption and1377 final pre-code freeze
+
+#1364 local adoption88f5c33a753f29f334fd3237251425521e23fe26 verified: allfourteen nativef2 blobs exact; protected23 unchanged across adoption. Leaf CLOSED. External adoption-locally-verified.json SHA28fb31cd8d7006e9ba0578673ce649a77e6ac6fe0f37deed77029f23d4b3cb0f. No currentRoot1254/674 runtime replay; inherited sharedrender/kioskWIP preserved.
+
+Existing1377 selected oncleanactual88. Native current-cut CPU readiness and one actual HEADLESS complete worldCurve display prototype passed. Exactfourteenownedpaths/nativepublicschema/finiteinteger1mmCanvasdistance/noNativeRevision/authorseedhistory/file262144/nativeintent4profile8IDs/camera/presentation/raw/capture/oneflow frozen below before productcode. Planner proposal/clarification retained, no newIssue/assignmentapproval/newWork. Diskpressure current~1.4GiB; reuseexistingcleanownedcheckout/runtime, smallbundles, nofullrepocopies/deletingimmutableartifacts.
+
+# Final PRE-CODE FREEZE — existing #1377 Driving dimensions and selected linear constraints
+
+Selected after actual1364 adoption; clean immutable88f5c33a753f29f334fd3237251425521e23fe26 in reused attachedcad-editor-inspector-compact/barocss. Nativef2Assembly handoff retained; no replay/fullrepo copy. Existing owner-authored CE-S03 proposal retained; no newIssue/approval/ownership/model/Work/schedule/publication change. Disk pressure observed499MiB then1.4GiB; keep artifacts/other owners, use existing runtime and small external bundles.
+
+## Exact fourteen owned paths
+- packages/barocss-cad-editor/src/driving-types.ts
+- packages/barocss-cad-editor/src/driving-session.ts
+- packages/barocss-cad-editor/src/index.ts
+- packages/barocss-cad-editor/README.md
+- packages/barocss-cad-editor/src/react/driving-sketch-editor.tsx
+- packages/barocss-cad-editor/src/react/driving-dimension-handles.tsx
+- packages/barocss-cad-editor/src/react/index.tsx
+- packages/barocss-cad-editor/src/styles.css
+- apps/cad-editor/src/app.tsx
+- apps/cad-editor/src/driving-sketch-app.tsx
+- apps/cad-editor/src/driving-file-actions.ts
+- apps/cad-editor/src/file-actions.ts
+- apps/cad-editor/fixtures/driving-oblique-whole.authored-sketch.json
+- apps/cad-editor/flows/driving-sketch-flow.mjs
+
+Final file name driving-dimension-handles.tsx is PLURAL, controlling earlier React proposal singular name. Primary owns barrels/README/styles/app/host/file glue; SessiontwoRootfiles, BridgetwoReactfiles, Inspectorfixture+flow. Max3helpers+primary; no same-file concurrentedits/helpercommit/build/browser/remote. Baseline25protectedidentities: providers/old sessions/handles/reader/nav/projection/flows/checkpoint/manifests/lock/AGENTS unchanged. No newrenderer/backend/parser/solver/framework/dependency.
+
+## Actual readiness
+
+Authentic3067-byte complete1168 fixtureSHA b7daeb3aba01e6d9d4b36f4cde76072ed29f4ed8b91532fa0e450d46583d7cad: FOURLine/Arc/Polyline/Rectangle profiles/EIGHTlocal+worldCurveIDs, selectedwholeLine+Polyline/fivepoints/threeconsecutive segments, fixed/horizontal/vertical/signed+6,+4,-5 definitions. Oblique plane origin[30,-20,40], actualu/v/normal nativeproperframe. NativecapEIGHTPROFILES isnot fixturecount. Whole seed endpoints line_end10 persist while solveddistance6. Native current88 CPU PASS5 full source/codec/noOp; Dx8/coldDy-7/originalseed/ArcRect/allIDs retained, removeDxrank10/DOF0→rank9/DOF1. Separate3090-byte coincident variantSHA bc699c5c (keep originalfixtureexact; nativeaddition/removal createsrealrecipe, noquietstripping). Native SOLVER/CONFLICT andfraction6.5 UNSUPPORTED diagnostics real; firstexternaloldHEADassertionfailure beforeCAD andoldf2PASS retained separately, currentwholeCAD88bundle checked.
+
+ActualHEADLESS publicViewer FIRSTPASS6 atclean88: selectedcompleteaffine Model2/local+worldCurve source→selectedworld65preview/nullnative/doc/bodies[], samplesNativeD0exact, independentlocal→obliqueWorldmax7.11e-15mm; +6→+8 nativeupdate/newsource/RGBA/camera kept; realnativeconflictkeepsframe; native-valid6000 realViewerboundrefusal ONLYcustomscale.2 (not default.01) andcompletepreview/camera/selection compensationexact; nativeauthorcodec colddisk/re-eval exactintent/frame. Receiptbrowser-probe-001.json SHA4a9763e2c308d15c1cda1e786705bb3619e4e76b8969523fd97c90b606aa223b. Browser/context/ownport52124closed. No productUI/session/history/gesture/compiled/filepickeracceptance yet.
+
+## Exact public Root declarations
+
+Export createCadEditorDrivingSketchSession plus exactly ConstraintField/View/SessionOptions/Selection/Pending/Candidate/Snapshot/Session types with CadEditorDrivingSketch prefix. Actual native types directlyimported; no native revision/expectedRevision/transaction invented. Nativeparse returnsAUTHORdoc, updater receivesAUTHORdoc, wholevalidator rebuildsrequest/document/target. Initialgeneration/displayGeneration0/selectionnull/history1/dirtytrue.
+
+```ts
+import type {
+  DrivenMixedSketchLinesDocumentV0, DrivenMixedSketchLinesResult, XYLinearSketchConstraintV1,
+} from '@barocss/cad';
+import type { CadEditorDownload } from './types.js';
+
+export type CadEditorDrivingSketchConstraintField = 'distanceMM' | 'xMM' | 'yMM';
+export interface CadEditorDrivingSketchView { profileId: string }
+export interface CadEditorDrivingSketchSessionOptions {
+  initialProfileId: string; // explicit complete target profile; no silent first-profile fallback
+}
+export interface CadEditorDrivingSketchSelection {
+  generation: number; // editor epoch; never added to native authored data
+  native: DrivenMixedSketchLinesResult['target']['worldPointBindings'][number];
+}
+export interface CadEditorDrivingSketchPending {
+  fields: Record<string, Partial<Record<CadEditorDrivingSketchConstraintField, string>>>;
+}
+export interface CadEditorDrivingSketchCandidate {
+  token: string;
+  baseGeneration: number;
+  baseDisplayGeneration: number;
+  kind: 'apply' | 'add' | 'remove' | 'open' | 'undo' | 'redo' | 'view';
+  result: DrivenMixedSketchLinesResult;
+  view: CadEditorDrivingSketchView;
+  selectionTarget: { profileId: string; pointId: string } | null;
+}
+export interface CadEditorDrivingSketchSnapshot {
+  mode: 'driven-mixed-sketch-lines';
+  accepted: DrivenMixedSketchLinesResult;
+  generation: number;
+  displayGeneration: number;
+  // Exact copied alias of accepted.document.selectedProfileIds; readonly driving scope.
+  selectedScopeIds: DrivenMixedSketchLinesDocumentV0['selectedProfileIds'];
+  view: CadEditorDrivingSketchView;
+  selection: CadEditorDrivingSketchSelection | null;
+  pending: CadEditorDrivingSketchPending;
+  candidate: CadEditorDrivingSketchCandidate | null;
+  history: { index: number; count: number; bytes: number; canUndo: boolean; canRedo: boolean };
+  dirty: boolean;
+  downloadStatus: 'Not downloaded' | 'Download started';
+  disposed: boolean;
+}
+export interface CadEditorDrivingSketchSession {
+  getSnapshot(): CadEditorDrivingSketchSnapshot;
+  subscribe(listener: (snapshot: CadEditorDrivingSketchSnapshot) => void): () => void;
+  selectPoint(profileId: string, pointId: string,
+    binding?: CadEditorDrivingSketchSelection): CadEditorDrivingSketchSnapshot;
+  stageConstraintField(constraintId: string,
+    field: CadEditorDrivingSketchConstraintField, raw: string): CadEditorDrivingSketchSnapshot;
+  discardPending(): CadEditorDrivingSketchSnapshot;
+  prepareApply(): CadEditorDrivingSketchCandidate | null;
+  prepareConstraintAddition(constraint: XYLinearSketchConstraintV1): CadEditorDrivingSketchCandidate;
+  prepareConstraintRemoval(constraintId: string): CadEditorDrivingSketchCandidate;
+  prepareView(profileId: string): CadEditorDrivingSketchCandidate | null;
+  prepareOpen(text: string, options?: CadEditorDrivingSketchSessionOptions): CadEditorDrivingSketchCandidate;
+  prepareUndo(): CadEditorDrivingSketchCandidate;
+  prepareRedo(): CadEditorDrivingSketchCandidate;
+  acceptCandidate(token: string): CadEditorDrivingSketchSnapshot;
+  cancelCandidate(token: string): void;
+  serializeAccepted(): CadEditorDownload;
+  markDownloaded(token: string): void;
+  dispose(): void;
+}
+export function createCadEditorDrivingSketchSession(
+  document: DrivenMixedSketchLinesDocumentV0,
+  options: CadEditorDrivingSketchSessionOptions,
+): CadEditorDrivingSketchSession;
+```
+
+Constructorexplicit initialProfileId nativecurrenttarget; Open opts explicit incominginitialProfileId else original logicalprofilemustexist, nofirstprofile/extractedfallback. Nativewhole0? mixedprofiles1..8 retained; editingselectedscope IDs fixedactualwholeLine/Polyline only. Rootview canreadonlyArc/Rect; selectiononlyactualselectedscopeLinePolylinepoint withgeneration+ALLactualworldPointBindingfields. No fakeCadGeometryReference/Assemblybinding. Differentpoint withpending/candidate refuses. View-only candidate incrementsdisplayepoch onprofilechange, keepsnativeepoch/history/dirty/capture/raw; ifdisplayprofilechanges Rootselectionclears unlesssameprofiletargetvalid. UI viewcommands disabledwithpending; Rootretainscorrectiveraw inexplicitviewtransactions. NativeApply/add/remove/historyg++ only; currentprofile/source reloaded,samecamera, actualselectedpointfreshbind. Open clearsselection/raw/history1/dirtyfalse/capture andincrementsboth; disposalprivate/idem/noRenderer.
+
+Pendingscalar fields perexistingconstraintID raw≤128 decimal/exponenttrimfinite/no clamp/round/parseFloat/signedzeroObject.is. distanceMM onlyexistingdistance-x/y; xMM/yMM onlyfixed.target. Wholeacceptedactiveconstraints copiedinoriginalorder/mergemultiplependingfields, seedEditNULL, actualupdate+validate. Stageinvalidatesprivatecandidate; rawfieldexactequal clearsonlyitself. TOP-LEVEL result.report.noOp controls trueNativeNoOp: keepoldResult/request/report/source/history/epochs/filecapture, clearownpending/nullcandidate. Do not usetarget.report.noOp/pixel/changedPointCount. No promote solvedtarget.document as originalseed.
+
+Immediate prepareConstraintAddition(actualXYLinearSketchConstraintV1) kindadd andRemoval(id) kindremove requireresolvedpending/noactivecandidate. Nativefullrecipeappend/removesonedefinition+update+wholevalidate. NativeIDownASCII1..48/disjointwrapper/seed/profile/point/curve/segment/otherconstraint references, selectedpoint/segmentmembership/fixedtargets/range allnativeauthority. NewUI fixed/horizontal/vertical/coincident only, distancecreationexcluded; explicitconstraintID/realpointID/solversegmentID/nativekind forms. Failednewdefinition retainsDialograw/open andoldRoot/frame/history; close onlyonactual matchingacceptedtoken. Nativeconstraints areACTIVElist, no enabledflag/disablestorage/catalog; removal deletesdefinition infile, Undo restores. NoUIEquationSolve/autoconflictrepair/seed/scope/profile creation or nonlinear/Arc/Rectconstraints.
+
+History≤20states/8MiB UTF8AUTHOREDpayload; nativefile262144 UTF8ANDUTF16 means20maxfiles≤5MiB, don'tclaim8MiB capstress. Appendone/truncateredo/evictoldestafteracceptedauthoredchange/currentcounts. UndoRedoparseAUTHORstate/evaluate/fullvalidate/authorcodec, noNativeRev; editorgeneration provides staleidentity, preservelogicalcurrentprofile/pointinventory/rebindactualtarget, don'tresetbyOpen. Downloadsaccepted.doc only vianativecodec, omitderivedtarget/solver/mesh/DOF/camera/selection/pending/candidates/history, boundednative-generationtoken; view/selectioncaptureskept/nativecommit/disposeinvalidate. Native errorcause+copiedsolverDiagnostics{code,message,path,constraintIds} preserved; realBUDGET→BUDGET/othersNATIVE, ownSTALE/lifecycleappropriate, nofakeNativeREVISION. Sourceaggregate4MiB andwrapper/solverownbudgets distinctnotprocess/runtime2MiBproof.
+
+## Exact reusable React declarations
+
+Export CadEditorDrivingSketchEditor plus EditorProps/DisplayOptions/DisplayReceipt/FrameReceipt with CadEditorDrivingSketch prefix; native aliases belowactualSDK. OneCanvas/Viewer, optionaldefaults.01/backgroundsameeditor/nativebasis only, fixedcount65.
+
+```ts
+import type { DrivenMixedSketchLinesResult } from '@barocss/cad';
+import type { SelectedUniformCurvePreview } from '@barocss/gpu';
+import type { Viewer, ViewerOptions, ViewerState } from '@barocss/viewer';
+
+type NativeProfile = DrivenMixedSketchLinesResult['target']['profiles'][number];
+type NativeSegmentMapping = DrivenMixedSketchLinesResult['segmentMappings'][number];
+
+interface CadEditorDrivingSketchDisplayOptions {
+  viewer: ViewerOptions;
+  // Actual public selected-preview load options, NOT native source sampling/parser options.
+  native: Parameters<Viewer['loadSelectedUniformCurvePreview']>[1];
+}
+interface CadEditorDrivingSketchEditorProps {
+  session: CadEditorDrivingSketchSession;
+  displayOptions?: CadEditorDrivingSketchDisplayOptions;
+  onError?: (error: CadEditorError) => void;
+  onAccepted?: (
+    snapshot: CadEditorDrivingSketchSnapshot,
+    candidate: CadEditorDrivingSketchCandidate,
+  ) => void;
+  onDisplay?: (receipt: CadEditorDrivingSketchDisplayReceipt | null) => void;
+  readRequest?: number;
+  onFrame?: (receipt: CadEditorDrivingSketchFrameReceipt | null) => void;
+  fitRequest?: number;
+}
+interface CadEditorDrivingSketchDisplayReceipt {
+  native: DrivenMixedSketchLinesResult; // full private accepted copy, including original seed
+  profile: NativeProfile;              // full actual selected target child
+  bindings: NativeSegmentMapping[];    // actual selected-profile mappings, in native order
+  preview: SelectedUniformCurvePreview;
+  view: CadEditorDrivingSketchView;
+  selection: CadEditorDrivingSketchSelection | null;
+  generation: number;
+  displayGeneration: number;
+  state: ViewerState;                  // includes actual camera and selected preview
+  lifecycle: { mounts: number; disposals: number };
+}
+interface CadEditorDrivingSketchFrameReceipt extends CadEditorDrivingSketchDisplayReceipt {
+  readIndex: number;
+  width: number;
+  height: number;
+  pixelBytes: number;
+  pixelHash: string;
+  nonBackgroundPixels: number;
+  backgroundRGB: [number, number, number];
+}
+```
+
+Useactualtarget.profiles[profileId].affine COMPLETESource0/Model2 andworldCurveID, compare previewsource/model/selectedCurve/65observations/nativealiases; never standalone solversegmentSource or removedlocalobject. WorldCurve alreadymapped origin+u*x+v*y, applyViewer scaleonly. Productcandidate: actual completeprepare/loadSelectedUniform65, actualcurrentready/onevisibleworldCurve/sampleVersion3/selectedUniformexact/nullnative/doc/body[]/nativeview, actualselection, thenprivatetoken/bothgeneration recheck/accept. SameprofileNativechanges retaincamera; profilechange/Openfitsnewactualcurve. No readPixels in productadmission. ExplicitreadRequest/onFrame onlyverification; ordinaryapp passesundefined; readfailurecannotroll backacceptedNative. Copiesonly/callbackfaultsnonfatal/unmountorunavailableNULL. Failurecancelowncandidate, restoreACTUALpriorcompletepreview/camera/selection/checkcurrentstate; failedcompensationtwoactualcauses/unavailableNULL. Noalternatebackend/sourceextraction/profilewidening.
+
+ExistingNavi/Fit/currentCustom readyguards, exactlivecamera/context/capture/pending/candidate/sourceoptions/ancestor data-driving-host-busy/menu/dialog/hidden/disposed/bothEpoch/currentview beforecommand; don'ttrustcacheddisabled. CompleteModel1..4/source65536UTF8andUTF16/count2..129/degree1..5/poles2..64/knots70/scene±1000/ViewerASCII64 remain; wrappernativeworldIDs48fit. Selected65D0nonadaptive notaccuracy/tolerance/C0D1/wholegeometrycertificate.
+
+Compactnativeconstraints inspector: currentpoint, existingdistance/fixedscalar fields/remove, AddDialogfixed/H/V/coincident withrealmembership; actualselectedScopeDOF/rank/diagnostics concise, deep source/solver/budgets/qualityinHelp. Do not claimwholeSketch/ArcRectDOF. DistancehandleprivateconstraintId chooser amongcurrentexistingdimensions, ONLYdirect fixed INTEGERsameaxis pointA andpointB selecteddisplayProfile/currentnativebindings. SolvedpointB worldPointMM anchor; actualplaneu/v columns unitprofile, translate0, parentnone; pure existingarbitrarydirection scalarprojection. Relative scalar displacement snapNEARESTINTEGERmm explicitlabel1mmstep; finaldistance=start+roundedΔ, zero preserves-signed0/noop. Rootneverroundsfieldinputs. Threshold3CSS beforeghost; frozen native+displayepochs/constraintdefinition/profile/worldID/selection/fixedanchor/plane/curve/camera/rect/physical/options/capture/exactownpendingperconstraint. Heldaccepted solvedgeometry/seed/source unchanged, one releaseprepareApply. Escape/cancel/lossrestoreONLYowndraft/priorselection; foreignraw/frame/pose/resize retainscorrective. Keyboardnudge1mmsamepoststageownershiprecheck (avoid1364foreignsubscriberbug). No freepoint/seedpoint/workplane/worldaxis-as-local/directfixedanchor drag.
+
+## App/ownership/file
+
+Fifthvisitedfamily #/sketches/driving_lines_document inMainApp; otherhostsretained. Currentfixedfixtureconstructorprofileline_profile+pointline_end. Profiletreeallfour/incomingnative1..8; native selectedscope showntruthfully whileArcRectreadonlydisplay allowed. NativeOpen262144byte/code-unit fatalUTF8 separatehelper; old2MiB/16MiBreaders unchanged/downloadunionDrivingSessiontypeonly. HostparseAUTHOR/evaluate/fullvalidate beforequeue; incomingprofilechooser ifdefaultline_profilemissing, explicitactualprofile nofallback. AcceptedunsavedOpen/New cancel/Download/Continue withfreshnative/display/view/selection/pending/fileintentepoch; downloadedcopy doesn'tautocontinue. Asyncafterread recheckvisibleconnectedroute/epoch/allobservedcaptures/candidate/disposed/currentanchor. Mark busy synchronouslyforfile/profilechooser/replacement; nodebuttonsdisablepending/candidate/capture. AddDialogownnewrecipe fieldsparentactor? realfixedpoints only, noframechangeunderModal; scalaraccepted-only actionthencloseDialog afteractualadmission. Nofakeenabledflag/add arbitrary distance/nativeidentity/source docs/meta mutation/recovery/autosave/genericdocument/sceneFramework.
+
+## One bounded actual source/compiled/browser/file flow
+
+AfterALLwritersSTOP/cleanaggregate, Node22 affectedtype-check/build:library/appbuild then ONEheadedsourceport52126 and ONEfullpubliccompiledheadlessport52128 SAME finalchild; existingcompiledcheckpoint untouched/actualpublicSDKruntime+declarations/newRootReactconsumer0diagnostics/no sourcefallback. Diskspacepreflight reserveenough; no fullrepocopy/deletingimmutableevidence/otherownerWIP. PreserveEVERYfirstfailure. No screenshotsheld.
+
+Five stages: (1) genuineOpenwhole4profile/8ID/obliqueoriginalseed10/selectedLinePolylinefivepoints/Model2+world65/nativeD0/actualRGBA/nullDoc/ref andrealDOF0/rank10; (2) realexistingDx6→8 Canvas1mmstep withdirectfixedpointA, ownedpending+ghost/acceptedoldnative+RGBAwhileheld, releaseoneNativeApply/history/independentlocal→world/otherArcRect+IDs/seedunchanged; editnegativepolyYdimension/selectedprofilecurve; (3) removeDx actualDOF0→1 evenifgeometry, actual Addfixed/H/V/coincidence usingselectedscope/nativedefinitions/UndoRedo/noOpnativeTop/fresheditorbindings, genuineCONFLICT/fractionalunsupported/unknown/stale/privatecandidate/actualcapture/Escape/cancel/keyboardforeignraw source/currentframe/history retained; (4) native-validViewerbound6000 at explicitcustomscale.2 separatefromdefault.01 withfullactualcompensation,1440+1000canvas/control/field/handle/namespace/Viewerlife/currentcamera stable; (5) genuine nativeAUTHORrecipeDownload/freshpicker/evaluate/reedit/secondDownload originalseed10, completeplane/allprofile/localworldIDs/ArcRect unchanged/activeconstraintrecipe held independently, remove nohiddenenableddata. RootCPUcounts/history20 smallpayload/file262144 nativebounds separatefromactualUI, syntheticcallback/composition/injection qualification/noOSIME/resources/contextdriver/recovery/storagecampaign. Nativecompletion/exactsoleIntegrationadoption/currentRoot1254/674/release separate; noSolid/generalnonlinear/eightobjectcopreview/manufacturing/parity/No1377completebeforeactualtests.
+
