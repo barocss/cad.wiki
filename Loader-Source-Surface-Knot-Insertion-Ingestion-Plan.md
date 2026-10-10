@@ -82,3 +82,126 @@ Productoneflow main→secondary→c0→capacity, eachunchangedfullfile publictex
 Smallfrozen earlyrefusals wrongAPIkind/strictJSON/duplicate/scalar/nonfinite/raw+canonical4MiB/perpass1M/getter0/cycle/schema/version; genuinefullcandidateSource/selectedarraypatch/actualnet coefficient/stripsreceipt/station orD1refusedreason tamper. Selectexactpaths beforeprivatecalls, useactualnativeOWNED/cause, no native32+16campaign or explicitnormoverflowresynthesis. Everyfailure acceptedfullvalues/refs/-0 retained.
 
 RootFIRSTordinarypublicsource beforeownDIST→affectedCAD/interop builds/types/lint→actualpublishedJS+strictselectedDTS/allcurrentoldmaps/noownsourcefallback→same12admissions+frozenrefusal/fileflow. Whole signedrawsource/emitted Object.is andfournativefileSHA match without nativeID/number/cert normalization. Native/private/product/adoption/current1254/674/release evidence remainseparate. #801HELD. Audit wroteonlytwoexternaldraftfiles; native/provider/codec/evaluator/bundle/build/browser/product/GH/Wiki actions0.
+
+# #1374 SELECTED private contract — before executable writes
+
+Root fixes the complete preceding draft scope at immutable dc133251f835bd4e432586cc580971b440331afd in the already installed qualified-body-babylon-1382 isolated tree. No product files or builds. The original draft is preserved below; this selected prefix controls names and ownership.
+
+Exact five EXTERNAL files in `/Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/private-readiness/`: codec writer owns private-json.ts + codec-static.json; consumer writer owns consumer.mjs + run.mjs + static.json. Root alone actual bundle/functions/artifact audit. No new install or shared metadata edit. Writers are not alone and must preserve each other and Babylon external/private evidence. Grammar/Node22 --check/esbuild.transform only then STOP.
+
+Private codec names: SOURCE_SURFACE_KNOT_LIMITS; BaroCadSourceSurfaceKnotInsertionReadError; BaroCadSourceSurfaceKnotInsertionDiagnosticCode; parseSourceSurfaceKnotJson; copySourceSurfaceKnotOwnData; sourceSurfaceKnotUtf8Bytes. Rename the actual adopted qualified-body-json.ts identifiers/context for this family and raise ONLY raw/canonical byte+UTF16 caps from 2MiB to4MiB; per-pass1M and all depth/field/array/string/key/strict descriptor/scalar/sign/alias rules stay exact. No CAD import or public export/package/core widening. Matching safe metrics/types derive from the actual algorithm.
+
+Selected bounded flow: four positive complete native cases main/secondary/c0/capacity, exactly three named fresh mutations and seven predeclared codec guards. Maximum7directmatching whole-validator calls; successful8decode and19own-copy passes as specified in preserved draft, negative codec failures are extra recorded attempts. Four unchanged tensor files are comparison DATA, not validator admissions/oracle replays; four signed native cold files reproduce exact original bytes/SHA and add0native replay. Preserve C0index6 u=-0/v=+0/nulls, ideal true vs stored residual820/936/21/0, full8native fields/Models/AST/source/strips/signedvalues; no inventedstoredexactflag.
+
+Root FIRST Node22 ABSprivate/run.mjs --outputABS_FRESH, 4096MiB/120000ms/4MiBstdout/128MiBreserve. Public source CAD wholevalidator plus exactexternalcodec only;0ownDIST/0enginepeer/noalias/no oldexamples. Existing11827tracked/current41maps/identity/oldcodec/full8pins810965B checked before/after. No public reader/profile/sourceText API or commit is authorized by this private contract. No productpushPRnpmrelease, #801HELD/current1254/674UNRUN.
+
+## Preserved exact supporting draft
+
+# #1374 private Surface knot reader prerequisite — final draft
+
+Root review/freeze required BEFORE executable writes. This author wrote only this contract draft and compact static-provider-audit.json. No provider/codec/evaluator, runtime import, bundle/build/type/test/browser, executable prototype, product or remote update was run. Static JSON/file/Git inspection is not a Loader pass.
+
+## Use existing installed isolated tree
+
+Reuse `/Users/user/.codex/worktrees/qualified-body-babylon-1382/barocss`, immutable **dc133251f835bd4e432586cc580971b440331afd**. Node22 offline frozen install0/11827tracked/current41dev+publishedmaps/ownCAD+interopdistabsence are Root's existing baseline; no new install/sharedbranch/root/lock/policy edits are needed. Babylon private files are EXTERNAL and must remain untouched. Root rechecks tree baseline/identity/maps/distabsence before each independent FIRST process.
+
+CAD1363 availability: native6be84ff2b70be94298412e1efac8cebd33364ad6→413df48a5b9f5fe13f949115261d97221a512050; adoption618d9dca3ce5b87df6f3ca57ff33a37f3bbee9fb→b8fe1a11e23b26934df2d6d24e5169b67525b2ff is an ancestor ofdc133. Current/native/adopted leaf blob8927cc43b5a2c2a4a889abd57c20cad6f24e871c and demo85504c72d2916984b690d3575a278872cc594ea5 match. Named public CAD exports are available. This is static adopted code availability; the new reader/codec/private acceptance remains UNRUN.
+
+## Exact public native authority
+
+Only `validateSourceSurfaceKnotInsertion(input:SourceSurfaceKnotInsertionResult):SourceSurfaceKnotInsertionReport` is called by this consumer, exactly once per predeclared attempt. Actual `SourceSurfaceKnotInsertionError`/DiagnosticCode and Request/Patch/Report/Result types remain source authority. Native error codes INPUT/VERSION/IDENTITY/SOURCE/TARGET/REQUEST/BUDGET/REPRESENTABILITY/BINDING/NATIVE/OWNED/FILE. Whole validator safely snapshots EXACT8fields, internally reconstructs from the complete original request, compares all fields with Object.is and returns independently copied REPORT ONLY. Retain copied original candidate separately; do not discard it and replace it with report or rebuilt DTO.
+
+Complete fields: request/source/originalModel/model/originalSurface/surface/provenance/report. Original Source0 is request.source; actual candidate is source. Models retain all3objects/order/IDs/unselected siblings, original and refined selected Surface degreeU/V, control net, weights, both knot arrays/domains/selected ordinal. Provenance retains all original per-other-axis strips/originalCurve/calculation/homogeneous steps/unchanged poles/knots/three AST patches. Request axis u|v/knot/maximumObservations1024 are exact; no normalization/default/noop/count operation.
+
+Do NOT call insertSourceSurfaceKnot, evaluateSurface/D1, refine/tessellate or recompute tensor oracle math. Whole-validator internal compiler/coefficient/evaluator work is real and excluded from the direct consumer ledger, not zero runtime native work.
+
+## Dedicated exact4MiB/1M codec, old families immutable
+
+Native own limits require a dedicated private strict family: rawUTF8/UTF16 and canonical numeric-0 JSON plus one newline4194304; per-pass values1048576; depth64/fields64/arrays8192/string262144/key128. Source strings stay≤262144. These are NOT Mesh4MiB/4M or interval12MiB/4M; Body/Curve2MiB1M and all existing codecs/entries remain byte-identical.
+
+After Root private freeze a codec writer owns ONLY external `private-readiness/private-json.ts` plus codec-static.json. Exact adopted qualified-body-json.ts algorithm is copied with names+two raw/canonical byte/unit limits changed to4MiB, value cap remains1M. No shared widening/framework/public serializer/CAD import. Proposed private names `SURFACE_KNOT_LIMITS`, `BaroCadSurfaceKnotReadError`/DiagnosticCode, `parseSurfaceKnotJson`, `copySurfaceKnotOwnData`, scalarUtf8Bytes and corresponding decode/copy metric types are only proposals until Root fixes them.
+
+Retain strict scalar Unicode/finite represented Number/numeric-0/decoded duplicate/key order/raw guard order/descriptors before values/getters0/dense arrays/plain-or-null records/no hidden-symbol-foreign-unsupported-cycle/per-occurrence acyclic alias expansion. No universal Proxy/safe-integer/fraction-normalization promise. No original input/source/tensor rewrite.
+
+## Eight exact originals
+
+Directory `/Users/user/.barocss-ai/v3/evidence-source-surface-knot-insertion-cad2/demo-output/`. Existing pins.json and new compact static-provider-audit.json identify all8unchangedbyte/SHA; total810965B, four result files737716B+four tensor files73249B.
+
+| File | Bytes | SHA256 |
+| --- | ---: | --- |
+| main.result.json |77795|e587630319800a4be7d8a3a9915d3a8a92c478162c64f22acbf480a25dd5a856|
+| main.independent-tensor-identity.json |3782|cd639c5948198d77833350f04f1e36a2862087e94d500b1c7d03639ae035825d|
+| secondary.result.json |88560|88d8d508642a85ffc51d72b9cf82fe69157d1cdffe04f7ff43f99c2b7594abcf|
+| secondary.independent-tensor-identity.json |4378|670a452e1e590aa5303344b27d1956d95c57b2c433ef5ab7b722841def16c789|
+| c0.result.json |27121|79aa6d0583a32d185e0ff77dd7fc42689b364344a7ba52867d2a823e978a59fc|
+| c0.independent-tensor-identity.json |877|03274c7b994acf3e7999a681c1789e28f98aadd998c7e6aa638c3079fd16ed4a|
+| capacity.result.json |544240|db028c424b7791233f03e352598b9a9ae180f6e87017367734cde6d9c51390b4|
+| capacity.independent-tensor-identity.json |64212|71e51ab165393373c67b2fc9895314cdafc5b216612fc1538057e8ce194afd71|
+
+Case order main→secondary→c0→capacity. Static role facts, not native passes:
+
+| Case | Axis | Net original→refined | Stations | Observations | Numeric -0 | Tensor cells | Stored nonzero/coefficients |
+| --- | --- | --- | --- | ---: | ---: | ---: | --- |
+|main|u|8×6→9×6|9×5|45|32|8|820/960|
+|secondary|v|8×6→8×7|7×8|56|46|9|936/1080|
+|c0|u|10×2→11×2|5×3|15|61|2|21/96|
+|capacity|u|15×16→16×16|32×31|992|4273|225|0/3600|
+
+All4tensor `wholeIdealTensorIdentity` are actual storedtrue. Original tensor fields are ONLY cellCount/coefficientCount/storedNonzero/wholeIdealTensorIdentity/cells. There is NO actualStoredExact/storedExact boolean. Zero-residual exactness classification is DERIVED external metadata only; never add it to native/tensor/read output or treat main/secondary/C0 as stored-exact. The full original tensor cells retain uDomain/vDomain/idealAllCoefficientsZero/counts/maximumActualResidual/witness/actualResidualSHA256. They are summary/witness/hash artifacts, not embedded full polynomial residual matrices. Preserve them whole; do not reconstruct/reduce/recompute16,692,436 rational operations or claim a newly verified residual hash from a count alone.
+
+## One bounded4positive native/copy/file flow
+
+Before functions: exact bytes/SHA/fatalUTF8 and nativeRoot8field/report discriminator checks against literal files. For each case:
+
+1. Dedicated strict decode once; two independent descriptor-safe copies A/B. Compare every value/key/array position with Object.is to trusted signed original JSON, numeric-0 paths and caller-native-report/cross-copy reference intersections0.
+2. ONE public whole-validator call on complete A. Keep A unchanged; actual returnedREPORT equals original.report and is independent. Independently copy returned report once using the dedicated codec; record report-copy work separately.
+3. Preserve both full Models/net/Surface/strips/provenance/report. Source validation is exact string/AST receipt comparison, not another compiler or writer call: sort exclusive UTF16 patches by descending start, compare originalText with request.source range, apply ONLY stored replacementText to reconstruct exact candidate source. Verify exactly weights/control-points/selected knots-u ORknots-v. All untouched source fragments/comments/Unicode/CRLF/model headers/siblings/nonselected-axis knot literal remain exact; never use regex extraction or source normalization.
+4. Retain full tensor original comparisondata and pinned bytes. Compare fields/counts/cell entries unchanged to original; sum stored declared per-cell counts if needed as labelled metadata, no polynomial/evaluator reconstruction. Do not invent new tensor/nativeflags.
+5. Private native-only numeric-0 compact JSON+ONE LF write into fresh output. Require exact originalfourresultbytes/SHA. Cold strictdecode+owncopy compares entire candidate+signs and preserves0native replay. No public serializer/profile/sourceText API is created.
+6. One local B/caller mutation demonstrates isolation of retained A/report/input/cold; keep accepted states/ref sets/signs after every later attempt.
+
+Successful codec accounting if Root selects this flow:8decode (4original+4cold);19own-copy (A/B8+report4+cold4+three negative preparations3). Exactly4positive native calls; tensor4artifacts are DATA, not four more admissions. Every codec pass records actual work/canonical bytes/depth/fields/array/string/alias/sign metrics. No alias-positive or additional boundary population is silently added to the selected4+3+7scope; per-occurrence work control below tests the existing budget path.
+
+## Stored observations and exact C0 site
+
+Preserve all1108 ORIGINAL row-major UV slots, stations.u×stations.v, original+refined selected-axis schedule and unchanged-axis schedule/first numerically-equal bit. No Set, refined-only recomputation/uniform sampling, UV-world conversion or derivative inference. Identity parameter map is `{kind:'identity',formula:'u=s;v=t',uD1Factor:1,vD1Factor:1}`.
+Native author stored2216D0/2216D1attempts/858evaluated/1358refused and32strip coefficient calls remain DATA; do not relabel them private direct telemetry. Whole D1 refused state retains actual name/reason/value:null and BOTH relativeDuDifference/relativeDvDifference null, even when unaffected-axis derivative might be inferred mathematically.
+
+Freeze C0 witness index **6**. Actual original parsed values satisfy Object.is(observation.u,-0), Object.is(observation.v,0), refinedD1.status='refused-c0', name='Error', reason='First derivative is not defined at an exact C0 interior knot', value:null, relativeDuDifference:null, relativeDvDifference:null. This exact site is statically confirmed. It is not Curve1362's index2/witness. Do not mutate zero signs or convert null to0.
+
+## Exactly three fresh native-owned mutations
+
+Latest Root budget is THREE, overriding older4patch-slot draft. All4positives finish first. Safe-copy genuine main/C0 separately; verify selected baseline property before each mutation:
+
+1. main **$.source**: append ONE ASCII space. Request source/models/net/receipts remain original; whole candidate source binding changes.
+2. main **$.provenance.patches[1].replacementText**: append ONE ASCII space; assert actual field='control-points'. Only receipt changes. Positive flow already verifies all3actual AST patches; do not add2more patch negatives.
+3. c0 **$.report.observations[6].refinedD1.reason**: append `' changed'`; assert the exact sign/null witness above before action; all other fields stay original.
+
+Exactly3negative public whole-validator attempts; maximum7directmatchingcalls=4positive+3negative. Source-derived expected mismatch is SourceSurfaceKnotInsertionError/OWNED, detail `Owned source, Models, net, strip receipts, patches, stations, observations, counts or sizes changed`; this has NOT been measured by this audit. Preserve actual class/code/message/path/cause object/plain diagnostics before assertions. Any negative accepts or unexpected error: keep FIRST, STOP, no alternate mutation/directwriter/evaluator/native32+16campaign. Compare candidate immutability and all accepted native/report/source/sign/ref state after EACH attempt.
+
+## Exactly seven dedicated codec refusals;0native
+
+1. RawUTF16 `' '.repeat(4194305)` → source-derived BUDGET.
+2. Raw scalarUTF8 `'é'.repeat(2097153)` → UTF16belowcap/UTF8=4194306, source-derived BUDGET before grammar.
+3. Duplicate decoded report key, including escaped spelling → JSON.
+4. One small plain enumerable getter → OWNED/getter0; do not clone/stringify accessor before call.
+5. One small own ancestor cycle → OWNED.
+6. Work: ordinary outerArray1024 references to SAME dense Array1024zeros. Per-occurrence work1+1024×1025=1049601 exceeds1048576; canonical2099202bytes remainsbelow4MiB, all arrays≤8192/depth2. Source-derived BUDGET; no oversized-array confound.
+7. Canonical: Array16 of the SAME immutable ASCII string262144units. Compact canonical4194354bytes including quotes/commas/brackets/LF exceeds4194304 by50, work17/array16/depth1/stringexactmax. Source-derived BUDGET; no raw/string/work confound.
+
+These are private codec controls, so root Arrays are legitimate own-copy inputs; future public reader kind/envelopes are a separate later freeze. Record actual errors/cause/work/elapsed/getter0; no fixed unmeasured primary Surface class before naming contract. Four old families keep original limits. No additional scalar/overflow/norm/root/Body/prototype campaign.
+
+## Scripts, graph, watchdog and output scale
+
+Root freezes exact private names/path/digests before writes. Proposed disjoint external ownership under `evidence-loader-surface-knot-plan/private-readiness/`:
+- Codec writer: private-json.ts +codec-static.json.
+- Consumer writer: consumer.mjs +run.mjs +static.json (ONE source consumer/runner, no fixture framework).
+RootFIRST via Node22 `ABS/run.mjs --output ABS_FRESH`, import-inert, actual dc133/tree/branch/identity/all11827trackedhashes/current41maps/oldfamilies/pins/ownDIST/space checks. No install or own library build needed. Source consumer imports ordinary @barocss/cad actualmatchingvalidator plus EXACT new external codec; esbuildwrite:false/ABSvirtualentry/selfguard/noaliases/no oldexamples/0ownDIST/0enginepeer. Measure actual graph counts, do not reuse Babylon or Curve187.
+
+Suggested operational limits:4096MiBNodeheap/120000mschildwatchdog/stdout4MiB/output128MiBreserve. Root may freeze a different watchdog before FIRST if justified; a timeout is an actual retained result, not permission to expand silently. Data is<1MiB originals; full4native+independentreports+tensorcomparison/metrics signedsummary should remain a fewMiB, not repeated per-pair full data. Write full native once peraccepted result, four exact native files, small reference-pair receipts/partialfailures. Work quota perpass is not total inherited native arithmetic.
+
+Preserve raw FIRSTargv/stdout/stderr/exit/signal/error/metafile/actualsourceclosure/peer0/baseline; per-call time/RSS/heap/work; original8pins before/after; report/cold/sign/AST/ref comparisons; all3+7actual named refusals. Progress after each positive/refusal. No hidden functions from worker imports. On failure, keep partial complete native/report/original artifacts; Root may choose a narrow separate repair, never rerun fourpositives merely to fix unrelated formatting.
+
+Private measurement readiness only follows actualRoot4+3+7/fulloriginal/cold/ref/error pass. Public14pathreader/source-emitted/DTS/build/nativecommit/scopedadoption/current1254/674/release is later independent contract. #801held/no productpushPRnpmrelease.
+
+STOP: only two external static design/audit files written. All codec/provider/reader/gate outcomes UNRUN.
