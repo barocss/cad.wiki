@@ -1,3 +1,9 @@
+## Current1218 native proof / next1229 preparation
+
+1218 nativeb3a468277e98665f4edb3de470974e3e9b441887 fromimmutable1211, FOURexamplepaths90/9, ownFIRSTactualpassed/no test-productrepair; OPEN separateadoptionpending. [[Viewer-Qualified-Face-Picked-Angle]] records exactnativeangleMathreuse/currentsource-viewscope/zeroLEGstate/physical3click-coexistingcallcounts/sourcecompiledloss-unavailable/normalGLresourcesconsole0. Native https://github.com/barocss/barocss/issues/1218#issuecomment-6096245236. No newpackagebuildclaim/nativeRaycertificate/publication; twoownbrowsers/twoserversclosed.
+
+NEXT1229 PLANNED/CONTRACTPREPARATION [[Viewer-Qualified-Face-Picked-Curvature]], source-pinnedcurrentScreenSampleUV→existingoriginalSurfaceD2-curvaturehelper/copiedsignedunits/report/nativeparameterlabel. No finalhelper-UI-math-lifetime-paths/code/proofyet; no newSDK/provider/API. ExistingC1D0-vs-D2CONTINUITYrefusal andMidpointKcoincidence distinction tofreeze; laterRootCAD1217numericrepair NOTautomaticownconsumeracceptance. PlannerONLYnew1229title-number-linknotice sent. Prior1080anomalyseparate/unconfirmed.
+
 ## Current1218 BEFORECODE freeze
 
 ThreeapproximateFacepoints/currentfullSourceFacepins→unchangedoriginalnativeanglehelper/twoPUBLICpairedqueries. [[Viewer-Qualified-Face-Picked-Angle]] freezesexactstrictcopies/zeroLEG-secondrefusal/threeclickstate/view-vs-content/lifetime/onepublicsampledispatch/fourownedexamplepaths/actualcriteria BEFOREcode. No newSDK-provider-API/Viewerproofyet/integratedUIgate.

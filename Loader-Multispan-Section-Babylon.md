@@ -1,3 +1,9 @@
+## Selected next after #1213 native owned completion — 2026-10-10
+
+#1213 native0c31ef408302b33a4d19696983284779dc5ecb6a/source+emitted actual proof is handed off in1213/674; current Integration checks remain pending. #1222 is the existing next card, not a duplicate creation. Choose an immutable latest merged commit and validate all14 original files/whole saved section authority/fresh reconstruction under current CAD1217 constant-coordinate repair before final before-code contract. Do not replace originals or borrow native Three acceptance on a newer kernel. Actual private RHScene/parent staging/shared StandardMaterial/explicit WorldShaderMaterial/shaderready/camera/caller/resources/transport proofs remain unrun. Planned17x9 Surface grid is a preparation candidate, not a frozen successful target.
+
+[1213native](https://github.com/barocss/barocss/issues/1213#issuecomment-6096209031), [674handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6096233621). No product writes or new runtime dependency follows from selection. Current native/merged/integrated acceptance are separate. #801 held.
+
 # Original multi-span Surface Plane sections in Babylon.js
 
 Planned [Issue1222](https://github.com/barocss/barocss/issues/1222). Final target before-code contract and actual target proofs are not complete.
