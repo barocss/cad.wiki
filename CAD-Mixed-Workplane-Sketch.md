@@ -1,6 +1,6 @@
 # Mixed Workplane Sketch Intent and Native World Curves
 
-Status: prepared next CAD native child after native1148/1158. No implementation or executed pass. Requirement SK-01/SK-03/SK-08 under #531/#547/#548; the full commercial129-requirement target remains.
+Status: #1161 selected after native1148/1158; exact owner contract preparation is active. No implementation or executed pass. Requirement SK-01/SK-03/SK-08 under #531/#547/#548; the full commercial129-requirement target remains.
 
 ## User outcome and actual missing operation
 
@@ -29,3 +29,9 @@ Serialize authored authority only with signed-zero fidelity, strict bounded dupl
 One primary affected build plus one new actual mixed translated-oblique Line/Polyline/Rectangle/clockwiseArc/fullturn flow, independent original→world points/tangents and real C0/centre-radius-endpoint role controls. Save/cold-open/re-edit linear point and arc radius/sweep, then plane; add/remove with explicit binding repair, closure transitions/no-op/empty and immutable prior file negative controls. Inspect actual compiled public exports/declarations in the same flow. If the internal frame gate is extracted, include a focused actual1148 API equivalence witness; no old producer, broad suite, reader or campaign replay.
 
 CAD owns only declared package/example paths in a new immutable-parent owned checkout; primary plus at most two static helpers. Freeze exact paths/commands before code. Sole Integration receives exact delta once, publishes merge SHA immediately and separately tracks unrun shared/consumer checks. Native, integration, renderer pixels, interactive tools, region/Face/Solid/constraints/feature graph/assembly/exchange/manufacturing/release completion remain separate. No new Work/model/dependency/supervisor/schedule/publication.
+
+## Selected Issue and concrete provider plan — #1161
+
+[#1161](https://github.com/barocss/barocss/issues/1161) was created after Wiki ed85d1c and a fresh925-Issue all-state audit. Read-only source checks confirm all three providers and the unchanged proper-frame gate. The selected future witness interleaves [Line, directedArc, Polyline, Rectangle, clockwiseFullturn] in authored order on a genuinely translated-oblique plane. Actual affine schedules are3+3+5+9+9=29observations; local1158Arc schedules are5+17=22 and remain separate. These are prepared fixture counts, not executed evidence.
+
+Proposed Arc roles always retain two ordered endpoint IDs, even when both fullturn coefficients coincide; closure roles can change without merging IDs or inventing topology. Endpoints bind actual pole0/2n and parameter0/n. Centre stays construction-only and radius a dimension intent, never a native pole/parameter. A world centre expression needs explicit guarded arithmetic/proof in the final contract; do not manufacture a constant Curve for it. Point budgets must count mixed centre+endpoint roles explicitly while preserving narrower original583 admission. The exact format/API/path/budget/copy/source/error/codec/count/transition contract is still being finalized before code.
