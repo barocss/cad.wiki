@@ -1,5 +1,9 @@
 # CAD Product Roadmap
 
+## Prepared workplane Sketch construction child — #1148
+
+[#1148](https://github.com/barocss/barocss/issues/1148) and [native workplane specification](CAD-Workplane-Sketch-Document) track an actual missing authored plane/local-Sketch→World-XYZ Curve regeneration/file operation under #531/#547 SK-01/SK-08. Public #583/#958 are available; matching C0 derivative refusals already work, so no new transform provider is inferred. Arbitrary proper frames, original local intent/point IDs versus explicit world bindings, actual affine48/10000 limits and atomic child/file behavior require owner freeze and one actual flow. Wiki ed4a020 preceded Issue creation. This is prepared, not implemented; selected #1147 and native #1139/#1134 remain intact. CAD chooses order; no narrowed commercial target or new approval gate.
+
 CAD owns this execution roadmap. The target is an original engine that can support commercial CAD work and act as a foundation for the 3D library family. A completed limited function is not completion of the whole product.
 
 [All 129 requirements](CAD-Feature-Backlog#full-required-feature-inventory) · [Requirement and Issue map](3D-Capability-Issue-Map) · [Native specification](CAD-Native-Model-Spec) · [Function manual](CAD-Manual) · [Consumer evidence](CAD-Consumer-Adoption-Ledger) · [Product goal #503](https://github.com/barocss/barocss/issues/503)

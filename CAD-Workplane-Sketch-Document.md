@@ -1,6 +1,6 @@
 # Authored Workplane Sketch and World Curve Regeneration
 
-Status: prepared constructive CAD candidate under #531/#547 SK-01/SK-08, #534 and #503/#660. Not implemented or executed. Preserve the owner's selected degree-five Surface editing #1147 and immutable #1139/#1134 receipts. CAD chooses its order.
+Status: prepared constructive CAD candidate [#1148](https://github.com/barocss/barocss/issues/1148) under #531/#547 SK-01/SK-08, #534 and #503/#660. Wiki preparation ed4a020 preceded Issue creation. Not implemented or executed. Preserve the owner's selected degree-five Surface editing #1147 and immutable #1139/#1134 receipts. CAD chooses its order.
 
 ## User outcome and actual gap
 
@@ -26,7 +26,7 @@ No new transform provider is needed for corners. Actual #958 compares evaluated/
 
 CAD owns only packages/barocss-cad/** and a new examples/cad-nurbs/** demo. No old provider/manifest/root/lock/editor change. Author freezes exact immutable parent, API/schema/frame tolerances, bindings, empty/edit semantics, strict data admission and bit-faithful authored serialization before code. Preserve local intent, signed-zero fields, declared frame and stable IDs through file/cold reconstruction; do not serialize display or pretend ordinary JSON retains negative zero automatically. No original mixed-source text replacement, arcs/constraints/plane-attached feature graph, Face/region/Solid or UI support is implied.
 
-Observable prototype commands: affected `pnpm --filter @barocss/cad build:library` and one owner-frozen `node examples/cad-nurbs/<workplane-sketch-demo>.mjs --source <owned-output-directory>`. The exact demo name is frozen when selected. One flow uses a translated genuinely oblique proper plane with Line, Polyline and Rectangle; construct world Curves, compare independent original→world points and successful tangent pairs, retain actual C0 refusals/bindings/closing corner, Save/cold-rebuild, edit one authored point and then plane orientation. Include honest empty/lifecycle/binding repair and atomic invalid frame/reflection/scale/local-ID/native-coordinate/budget failures. Inspect actual compiled exports/declarations in that same flow. Preserve first failures. Native, serial merge, target adoption and broader validation remain separate; no old producer/suite/reader/packed/workspace campaign or publication.
+Observable proposed prototype commands: affected `pnpm --filter @barocss/cad build:library` and one owner-frozen `node examples/cad-nurbs/workplane-sketch-document-demo.mjs --source <owned-output-directory>`. Confirm the exact name when selected. One flow uses a translated genuinely oblique proper plane with Line, Polyline and Rectangle; construct world Curves, compare independent original→world points and successful tangent pairs, retain actual C0 refusals/bindings/closing corner, Save/cold-rebuild, edit one authored point and then plane orientation. Include honest empty/lifecycle/binding repair and atomic invalid frame/reflection/scale/local-ID/native-coordinate/budget failures. Inspect actual compiled exports/declarations in that same flow. Preserve first failures. Native, serial merge, target adoption and broader validation remain separate; no old producer/suite/reader/packed/workspace campaign or publication.
 
 ## Editor and reference use
 
