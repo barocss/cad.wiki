@@ -493,3 +493,15 @@ Before-code Issue: https://github.com/barocss/barocss/issues/1382#issuecomment-6
 현재 상태: native 소유 작업 완료, Integration의 정확한 로컬 채택은 대기. 채택은 최소 compatibility와 정확한 current-full maps/delta로 기록한다. 현재 통합본 #1254/#674 화면·Save/Open·복구는 UNRUN. 제품 push/PR/npm/릴리스 없음, #801 HELD. 다음 독립 구현 #1390; Surface 축 차수 reader #1411을 사전에 생성.
 
 Issue native receipt: [6101652973](https://github.com/barocss/barocss/issues/1382#issuecomment-6101652973). Original compiled492files archive1189994B SHAa3faaf0bea02271439a0a38863d2ec560d2dc3bdb4f6aac859c5d190b0082d44, allfiles recovered SHAequal before ownDIST removal for nextsourceFIRST. Native eff01 retained.
+
+## Root exact scoped adoption closure — #1382
+
+Actual native eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → eff01fcdf2e396833eb45c8c5e462ef75136ebe6, sole Integration local aggregate f967c4729b78d361309d94520c46482672616d8e → c5e009d6a4df543e0f9b6b23e28d234e728102cc. Root pure immutable Git audit confirms EXACT14owned delta, allnew12blobs/nativeSHA equal, currentFULL43dev/published maps preserved plus1→44, allotherpackagefields unchanged, currentFULLREADME prefix+exact11line1591B suffix SHAc982929cbce209b6e8e2e2efad0ebc661e01177b0ebf13d2dd51a05a5a45d98c. No other tracked delta.
+
+Issue already CLOSED by Integration bounded-native closure6103123837. Author source/emitted Node/184strictDTS/actualheadedWebGL2/5gates proof remains actual completed scope. Root performed no provider, function, codec, build, type or browser replay during adoption audit. Currentcomposed1254/674 checks remainUNRUN/pending.
+
+Evidence /Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/public-exact-adoption-audit.json. Own ignored492compiledfiles archived1189994B SHAa3faaf0bea02271439a0a38863d2ec560d2dc3bdb4f6aac859c5d190b0082d44 with each recoveredfileSHA verified before removal; native eff01 branch retained while installedtree reused for independent1390from actualeecc. Source/emitted signed headedproofs and completedrawCLIstdout now losslesslygz archived, fullbyte/SHArecovery verified. First emitted CLI compression writeENOSPC created0Bpartial; original remained; removedonlyown0Bpartial and compression succeeded afterdiskspaceavailable. First adoption inspection git show hit default1MiB ENOBUFS; explicit16MiB pure read fixes it. A subsequent GH absentbodyfile command wrote nothing. These were storage/Git inspection after successfulproductflow, no functionalreplay or sourcechange.
+
+Next existing1390 public14path contractIssue6101674679/Wikiebd9c1f fixedbeforecode; threeimplementationagents SDK+codec/verifier/type+rawDATA workinparallel. Newplanned1411 detailedinput/15paths/startcondition/donecriteria recorded. #801HELD/nopushPRnpmrelease.
+
+Root exactclosure comment6103292032; currentcomposed1254/674UNRUN.

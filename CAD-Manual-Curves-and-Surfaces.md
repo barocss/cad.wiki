@@ -1473,3 +1473,14 @@ The genuine two-Surface MIN_VALUE export is17820 bytes. Its Cartesian decimal So
 This qualifies the strict current writer profile: printable80-column LF/finalLF, untransformed open126/128, mm/scale1 and fixed metadata. It does not qualify general IGES, CRLF, other units/entities/transforms, trimmed topology, Solid, assemblies, original author history, manufacturing or current editor/Loader/recovery/display acceptance. Integration adoption remains separate. The sole serial writer may reconcile this exact native delta once and notify its local adoption SHA immediately; later integrated validation remains tracked.
 
 [Native completion receipt](https://github.com/barocss/barocss/issues/1403#issuecomment-6101679186). Native handoff notices were tool-accepted by Integration and Planner. Recipient acknowledgement and local adoption remain separate.
+
+
+#1403 local adoption verified
+
+Integration adopted native `6d60a50894660ea16aa90e9e669219633e370027` → `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` at local develop `b63a851fb3aa3decb921ec6c80538d7c18d485d3`. Its actual acknowledgement was received. Fixed local Git inspection confirms both new files match the native bytes; the README 11-line and index 4-line suffixes are preserved alongside earlier additions. Seven inherited providers match the immutable native parent. All 11 checks are recorded in `/Users/user/.barocss-ai/v3/evidence-native-iges-import-cad2/adoption.json`.
+
+The native first build and ONE source/API/file/cold/edit/owned/public flow passed 0/0 without retry. Actual 40 refusals, 15 OWNED controls (13 mutations plus cycle/sparse), zero getter calls, full file/Model/Source binding, parsed negative zero, Source-expansion refusal and genuine Curve/Surface edit/re-edit remain preserved. This closes only the bounded current-writer native import leaf. General IGES, editor/Loader/current-root, integrated UI/SaveOpen/recovery, topology/Solid/manufacturing and publication remain separate.
+
+Next work is the user's straight-Line width→actual Face direction. A bounded existing-capability probe passed at native7ec31c6c: existing ruled and parametric-Face APIs create centered100×5 and100×8 Faces, with closed incidence and cold source equality. New public width-intent/source ownership remains separate and unimplemented. No child or product code is authorized for it yet.
+
+[Verified local adoption receipt](https://github.com/barocss/barocss/issues/1403#issuecomment-6103340692). Both adoption notices were tool-accepted.
