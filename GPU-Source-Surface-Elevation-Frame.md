@@ -40,3 +40,10 @@ OriginalU4/V4 5x5 ->U5/V4 6x5 with complete source/Model/siblings/IDs/4UTF16patc
 Complete original/elevated/editedCSS and original/newedit requests Save ->actual freshNode22 public native reconstruction/whole validation/helper against ordinary/emittedGPU produces4coldrows with whole signed Number/source/report/frame/packet/buffer agreement. Raw donor JSON remains comparison DATA; no public rawresultcodec or all-published-CAD support. Focused native/getter/rawreflection/stage/foreignedit/duplicateGPUref refusals retain state/buffers/files. Direct wrapper call ledger is separate from actual nested reconstruction/kernel work.
 
 Immutable qualified delta delivered once to sole Integration; tool delivery acceptance is separate from recipient read/adoption. CurrentRoot1254/674/actualGL/Viewer/editor/nativeD1/globalerror/Solid/parity/publication stay separate. No named dependent consumer or producer availability invented. Next owned readiness audit retains genuine public1390 rawreader, originalgraphics policy/userport,1018 distinctShellcaller and Physics999/1003 gates; no speculative new operator/primitive Issue or unchanged receipt replay.
+
+
+## Exact adoption and preserved recovery
+
+[Adoption reconciliation6103314326](https://github.com/barocss/barocss/issues/1409#issuecomment-6103314326): bc623132 adopted74333e3d with TWO exact new example blobs, unchanged six actual providers and exact single-parent delta. Native parent is ancestor; native HEAD is not implied by copied adoption. First wrong-head-ancestry inspection failed before remote write; corrected check and failure preserved, no product/gate replay. CurrentRoot/GL/consumer/publication separate.
+
+Human-authorized unused completed WT cleanup later preserved this native branch/commit plus byte/hash-verified ignored compiled proof archive before removing its checkout. Restore original path/branch/sparse data/archive before historical cold configuration rerun; [exact owned recovery ledger](GPU-Worktree-Cleanup-20261011). External source/native/evidence files remain. No new validation follows merely from archive/cleanup.
