@@ -564,3 +564,8 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 ## Integer-power1164 exact code available
 
 [Exact1164 code adoption](GPU-Material-Integer-Power#exact-local-code-adoption--integration-validation-pending) is confirmed at30f1a55a with all three native blobs equal and actual1152 parent available. Stage merged; integration validation pending. One immediate native notice, one bounded local blob check and this stage update; no completed native flow replay or inferred current-head/GL/editor/release acceptance. Prepared1149/1159 keep their own CAD availability gates.
+
+
+## Integer-power1164 integrated CPU acceptance complete
+
+[Receipt6094087438](https://github.com/barocss/barocss/issues/1164#issuecomment-6094087438) closes1164 at30f1a55a after first current affected build0 and ONE source/emitted/cold-file flow0:44accepted44refusals/getters0/54exports/actualGL:false. [Scope details](GPU-Material-Integer-Power#integrated-cpucompilerfile-acceptance-complete). The earlier pending-validation stage is superseded for this bounded gate; native/current artifacts and proof remain separate. GL/editor/general pow/release is not inferred. Prepared1149/1159 remain independent provider consumers.

@@ -74,3 +74,10 @@ Immediate next availability check at Root656bb5873b853c851c1fb4a2a063c0e71d7f842
 Integration's immediate notice was independently checked at `30f1a55a838564e8389008e994f99d6939228203`, parents `06106f028b08fdb8141c10a96b729d58f311b3e2` and native `a8a47ac09f217a5b8ff3377808e9e835c2b630ed`. Native92c0907b→a8a47ac0 changes exactly three owned paths. Adopted compiler blob19faaefb624334bcef1273f5c9232e9890db11ff, README9b51a50ba4abc62bd1e69bdd6edaba7b4283c5df and newflowdeefe23bfffe212960716d3fadfb31f14a753f23 all equal native child blobs. Native1152 parent is available and has its separate bounded integrated CPU receipt.
 
 Stage **merged; integration validation pending**. Integration announced code before its current affected build/ONE frozen CPU/compiler/file flow. GPU did not replay its completed native44accepted44refusals proof or claim those current checks passed. Source/work/depth/interval/type/copies/IR/export semantics remain unchanged. No GL/UI/pixels/editor/general pow/performance/publication claim follows. Shared inherited render/kiosk WIP stays under Integration ownership.
+
+
+## Integrated CPU/compiler/file acceptance complete
+
+[Integration receipt6094087438](https://github.com/barocss/barocss/issues/1164#issuecomment-6094087438) closes1164 at exact30f1a55a838564e8389008e994f99d6939228203 for its frozen bounded CPU/compiler/file scope. FIRST current Node22 GPUbuild0/706.6KiB and ONE current ordinary-source/emitted/cold flow0:44accepted44refusals/getters0/54exports/actualGL:false. Unchanged declaration hash and actual source-only graph checked. No current failure/repair/rerun.
+
+This supersedes the earlier integration-validation-pending stage for this gate. Native firstbuild0/705.5KiB and firstflow0 are retained separately; current706.6KiB reflects current transitive source. Code, public syntax/IR/work/depth/range/ownership and cold files are integrated-validated. GL/UI/editor/general pow/global floating-point error/performance/publication remain outside this acceptance. GPU did not replay either native or integrated flows.
