@@ -574,3 +574,10 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 ## Surface1149 native complete; workplane1159 selected immediately
 
 [1149 receipt6094173855](https://github.com/barocss/barocss/issues/1149#issuecomment-6094173855) records clean68dad2d0/one newexample, firstCAD/GPUbuilds0 and ONE new source/emitted/nativeMesh/F32/coldfile flow0:16accepted14refusals/getters0. Immutablehandoff once; no GL/editor/publication. Exact1148 provider e27 now makes [linear1159 composition](GPU-Workplane-World-Curve-Preview#exact-shared-provider-and-implementation-freeze--1159) READY from a clean frozen parent. GPU immediately implements its distinct authored-plane/localintent/worldchild/selected-preview Save/cold/re-edit flow; native1161 availability does not silently widen its payload.
+
+
+## Linear1159 native complete; next mixed Arc composition
+
+[1159 native and export compatibility receipts](GPU-Workplane-World-Curve-Preview#native-consumer-complete-and-additive-export-compatibility-repair--1159) record e27→finala6a79149, originalfirstbuild/flow0 and a narrowly repaired additive-export gate with sameflow0/14accepted20refusals. Bothimmutable deltas handed once; no mixed/GL/editor/publication acceptance. Original linear format is preserved.
+
+[Next mixedArc workplane consumer](GPU-Mixed-Workplane-Arc-Preview) closes a distinct actual source/file workflow using now-shared1161 at2ffb259f: retain mixedauthored local/world/Arccentre-radius/seam roles through existingGPUselected previews and coldre-edit. All-state duplicate/capability checks found no matchingleaf; oneownedexample suffices, no publicAPI/kernel/grammarchange. Exact contracts/pinnedinputs/oneflow and separate completion stages are prepared before code. GPU chooses this nextreadyneed, without Planner execution-order gate.

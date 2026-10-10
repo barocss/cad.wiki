@@ -1,0 +1,47 @@
+# Mixed authored workplanes and selected Arc previews
+
+Owner: Execute GPU. READY independent composition after native1159. This advances SK-01/SK-03/SK-08 under531/547/660 using actual CAD1161 code, without widening the old linear1159 format or GPU public profile.
+
+## Actual gap, reuse and readiness
+
+The mixed authored file has a distinct barocss-mixed-workplane-sketch0/mm/rad envelope, interleaved Line/Arc/Polyline/Rectangle/fullturn, construction centre/radius roles and distinct seam endpoint identities. Existing1159 consumes the exact linear1148 localSketch envelope; it does not open this format or qualify Arc parameter/role transitions. Native1161 proves its own CPU/file provider, not target GPU preview retention. Existing prepare/validateSelectedUniformCurvePreview handles admitted generated Curve Source0; no new GPU API/parser/kernel/renderer/schema/DTO or angular sampler is needed. One new bounded owned example closes this composition gap. All-state GPU mixed-workplane and GPU Arc-preview duplicate searches found no matching leaf.
+
+Actual1161 native88a37ea3 from4dde61ac and first12cases79refusals/getters0/runtime7+types5 receipt6094104060 are preserved without replay. Sole Integration adopted at2ffb259f66f1a9351fab2b308d60559256d8c314, actual1148/1158/958 prerequisites present. Current Integration runtime/UI checks remain separate. Freeze clean isolated parent2ffb259f in existingGPU source checkout/newcodex branch before code; build exact changed CAD and affected GPU once for matching emitted artifacts. No old-dist or missing-export fallback.
+
+## Before-code proposed exact contract
+
+- Public evaluate/update/validate/serialize/parseMixedWorkplaneSketchDocument. Owned validator returns MixedWorkplaneSketchDocumentReport, not the full nine-field result. Use only root public exports; internal frame/mapPoint helpers remain private.
+- Retain COMPLETE authored document, original local intents/mm/rad/frame/bindings, all native child sources/Models/F64/weights/knots/IDs/proofs and arcConstructionBindings. Original world coordinates/parameters remain separate from renderer axes, normalized parameters or angles. No implicit degree or display pose conversion.
+- Host explicitly selects up to four unique current worldCurveIds; nonempty requires1..4, genuineempty only[]. Preserve unselected Polyline and whole native document. Use complete affine.source and actual worldID perselected child with existing previewDTO1/native-selected-uniform-curve-v1/sourceVersion0. Generated child source is not the whole authored file.
+- ActualMixed limits8profiles/128TOTALauthoredpoints/8edits; Arc centre+twoendpoints count3, radiusID is dimension; affine child127/aggregate1016, Arc child17/aggregate136, bindings136, source4MiB/authoredJSON262144bothUTF16UTF8/frame1e-9. NativeCurveID48/coords&knots10000 remain. GPUeachsource65536/Model1..4/degree1..5/poles64/knots70/count2..129; atmost4selected previews, no renderer capacity promise.
+- Local Curve extraction follows the actual union: linear.local.evaluation.evaluation.curve versus arc.local.evaluation.curve; world is actual affine.geometry. Preserve source0coefficients/domain/IDs; no Arc-as-Polyline cast. Exact profile kind/order and all local/world sources are retained.
+- Verify actual Arc report nativeParameterIsAngle:false. Native domain0..spanCount is not start+sweep times normalizedparameter. Preserve one noncardinal report witness whose analyticAngleRad differs from that linear substitute; do not define angular sampling. Actual fullturn periodic:false and copied first/last coefficientbits remain. Fullturn keeps distinct endpointIDs/poles0and2n/nativeparameters0andn, separate seam-start/end roles. C0 D1 refusals remain, no smooth/periodic/global-circle certificate.
+- Centre/radius are construction roles, not Curve poles/parameters/samples. Retain actual localCenterMM/worldCenterMM/guarded axes proof/radius parameterID/valueMM/role and numerical frame quality; never select a centre ID as a geometry or manufacture a placeholder Curve.
+- Native results/REPORT are independent mutable copies; previews independent frozen copies. Save actual AUTHORED native codec plus separate fullowned and existing preview records with example-only signed-zero JSON. Cold authored parse/rebuild/newradius edit is authority. Caller/proof/preview/file state changes only after native owned validation and all GPU candidates pass; filesystem crashatomicity excluded.
+- Native MixedWorkplaneSketchDocumentError and GPU UniformCurvePreviewError retain stage-specific codes/causes. Host-only selectors use RangeError. No new public diagnostics/storage/revision/history or canonical format reinterpretation. Source/emitted public NAME sets must agree; export counts are observed, never fixed admission gates.
+
+## One actual acceptance flow and ownership
+
+Own ONLY new examples/gpu-scene/mixed-workplane-arc-preview-flow.mjs. Parent/branch/Issue number freeze before code. No oldexample/provider/compiler/manifest/root/lock/renderer/editor edits.
+
+Run affected dependency CAD build and affected GPU build, then ONE new ordinary-source/esbuild plus explicit publishConfig emitted-public/source/API/authoredfile/cold flow with --fixtures <native1161-inputs> --output <fresh-owned-dir>. Ordinary graph must include own mixed-workplane/uniform-preview source and exclude ownCAD/GPUdist; pin emitted/declaration/closure/input/output hashes.
+
+Seven pinned authentic native cases: original interleaved five; combined local point+Arc dimensions/angles edit; plane-only rebuild; partialArc→fullturn; fullturn→partial; genuineempty; Arc-only with realempty linear subset. Select explicit worldLine/worldArc/worldRectangle/worldCircle (skipunselectedPolyline) from five, []fromempty or singleArc fromArc-only. Use17originalnativeparameter samples perselectedCurve (no angle substitution). One new cold primaryArc radiusMM+.25 re-edit =>8accepted/provider,16total. Retain stable IDs/whole unselected source and endpoint/centre roles across shape transitions; native local/matrix/world D0 observations agree within1e-7mm observed tolerance. Cold complete source/owned/previews/authoredcodec and independentcopy proof.
+
+Seven actual refusals/provider,14total: wrong authored format VERSION; realradius0 ARC with actual nativecause; changed whole owned constructioncentre proof OWNED; fullturn seam endpointID tamper OWNED; constructioncentreID selector RangeError; third savedpreview observationX+1 RECONSTRUCTION after two valid prefix reconstructions; GPUpreview source getter INPUT/getters0. Each retains accepted variables/authored/native/preview files. No fabricated native-valid/profile mismatch or native producer suite replay.
+
+Native, exact Integration code availability/validation, this target CPU/file consumer, later actual renderer/editor/GL and publication stages remain separate. No exact global rigidity/circle/manufacturing/constraints/region/Face/Solid/topology/periodic continuity/performance/release claim. Existing1159linear/1149Surface/paused629/browser denials/inheritedfiles remain preserved.
+
+## Pinned real input hashes
+
+| Native case | Original request SHA256 | Authored file SHA256 |
+|---|---|---|
+| interleaved_actual_three_providers | `c3c0d6bff368e8b96981148bf03d7a807eb56b840d9e5f669ee9234f331b1653` | `dd9409f3f2851080f30b5e22274b85e483eee70139c75352306db4469ffcdcd3` |
+| linear_point_and_arc_dimensions_angles_edit | `af55ec1f00219d9836472d121b51bde488b48809819e0a05d6a0c5df7e9a282f` | `07cfc75b6cc359f6f86b58933a7943e043345e2c52c31a6f7337bb8e0fec5c64` |
+| plane_only_rebuild_all_native_children | `ace43ef8e03d7039a72751d2ac73c3db0abf76d2605957cfe64fcabf061c0d6a` | `523dbf0173eac4dbfce550eb91ec1daa4c17fa9dca0c3eef99b8f08ec802ccb1` |
+| partial_arc_to_fullturn_stable_endpoint_ids | `1e8bf4df3034b24e942dd23edc6795d7faf3cce310d4aa9f6c0dc4f1d72c09ca` | `dd562553382b99f406a34159ebc48494436c2a45b8418196872af4c4c1a981a6` |
+| fullturn_back_to_partial_arc | `28781e783aced6d92f7701644c431f34bc0346e447c38039f2a4331ae77139de` | `23cc76451d4b5b8273bbc497d0ee9b6e1d46e68449fdbf0223f354b3cf2fb07f` |
+| empty_real_linear_receipt_no_geometry | `f31bf9575104ffa26b8339beecd2f9bc0b026fd3fa9c45b33035884254153e00` | `d101014fbd206239902be93f8bc0c2e9b8c42d2cbd565cc3f67f0371bf253b99` |
+| arc_only_actual_empty_linear_subset | `40f13c9763d1befce2d45e41ad421b0ef1e067220ef8cae29dbe64bd029f4ea0` | `23372a712a5a5fb604ac59da4ff2f63e324b10774aa6ade945f7a5bbbfbb042c` |
+
+These are read-only file/source receipts, not an executed new GPU target flow. Fixture paths are caller inputs; no private source contents are embedded in product code.
