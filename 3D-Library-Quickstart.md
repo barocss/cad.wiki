@@ -1,3 +1,9 @@
+## Selected complete Curve Babylon entry is now code-adopted
+
+Exact local ba0f26cefdf795bf37ba11533edde10971ea1001 adds @barocss/cad-interop/babylon-selected-uniform-curve while preserving all33previous entries. [API/ownership/example/native proof/current pending verification](Loader-Source-Curve-Control-Polygon-Babylon). Use explicit selectedCurve options/liveRHScene and enable the returned disabledLine only after fullhostvalidation. This is actual local code availability; currentintegrated target/file/lifetime acceptance andnpmpublication remain separate. #1162 originalArcowned-portability is a different provider requirement, not a defect in this Source0selector. Earliernative-only snapshots below are historical.
+
+---
+
 ## Native #1160 optional Babylon selected-Curve entry (adoption pending)
 
 Native a57f63f80d286c4402797671bf6ea6ee9a5d76f2, [actual scope and API](Loader-Source-Curve-Control-Polygon-Babylon). Import BaroCADSelectedUniformCurveBabylonLoader from @barocss/cad-interop/babylon-selected-uniform-curve in the native checkout. Explicit options {sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129},curveId:'target_curve'}. parse(completeSource,liveRHScene) returns fullselectedneutral data and a disabledScene-registeredLinesMesh; validate the whole candidate, enable line, then dispose previous captured result before committing host readout. loadAsync uses sharedboundedtransport. NativeCPU remains after dispose; caller Scene/Engine/camera/material/Geometry/children remain callerowned.

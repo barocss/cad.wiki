@@ -1,3 +1,11 @@
+## Actual independent source / primitive boundary preparation
+
+Actual clean isolated parent9e76d317b3eaaf18014c4503c8603bbb3c40334a, branchcodex/issue-1178-source-curve-selected-pixi3d. OfflinefrozenNode22installfirst0/7.7s/stderr0/downloads0/owndistabsent. FIRST private publicCAD1134 fullsourceeditor/wholeowned validators/12selectedneutral source check0/166ownsrc0dist/all24pins116232bytes. Full Model3/ordinal1/siblings/-0/nativeparam/F32arrays/129sequentialUint16indices/derived+Zshader arrays/hulls saved; no targetallocation.
+
+FIRST actualpinnedPixi peerimport failed1 BEFORE consumer/classconstruction due ImageBasedLighting.defaultLookupBrdf=Texture.from(img)/UnrecognizedsourceResource inNode. Rawlogs/metafile/bundle retained/no DOMstub/imageproxy/rendererpatch/repair ortargetownershipcounts. NativeData CPU+sourcecomposition/type gates can remain genuineNode; actualnewPixitarget/ownership/camera/frames must be browser. This does not block the independent browser-feature scope. Finalbeforecode contract afterprivateactualcamera/primitive facts; planned13normalsets/callback14(no artificialfault), separatebrowserfocusedsets. Evidence /Users/user/.barocss-ai/v3/evidence-1178-loader-plan/primitive-preflight/findings.md. Productsource unchanged; no newSDKtarget acceptance yet.
+
+---
+
 # Complete original Source0 selected Curve/edit in Pixi3D
 
 Prepared Loader [#1178](https://github.com/barocss/barocss/issues/1178). Next independent selected feature; final actual API/camera/primitive contract precedes code.
