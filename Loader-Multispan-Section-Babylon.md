@@ -1,0 +1,43 @@
+# Original multi-span Surface Plane sections in Babylon.js
+
+Planned [Issue1222](https://github.com/barocss/barocss/issues/1222). Final target before-code contract and actual target proofs are not complete.
+
+## User outcome and roadmap order
+
+An external Babylon.js host loads the unchanged original multi-span Surface–Plane section. It shows the original global World Curve with complete original Support Surface and Plane previews. It reads whole parent Models, native nonunit domains, span lineage, dual dimensionless UV, original model-gap proof and actual C0 derivative refusals. Replacement/refusal/cold reopen keep original native authority and caller resources.
+
+Planned next Loader consumer after #1213 owned completion. This card is preparation, not a claim that Babylon native/GPU checks passed. The original product request includes independent Three, Babylon and Pixi loading. #801 packed consumer remains held; npm/publication is separate.
+
+## Duplicate and prerequisite audit
+
+All-state Loader multi-span/multispan Babylon and Pixi issue searches found no equivalent consumer. #1138 uses CAD1069 single-span sections; #1193 uses XY Arc artifacts; #1213 is the Three consumer. Do not duplicate/import their example modules. Public CAD1201 is actually merged at0f404ec671d120384200d47eb340af770b35e022 and present in checked parent29bef5c458d036e8dbbd0d49d02b8b47aefb2b94. Public Babylon Surface and uniform Curve loaders exist. No #1213 merge/import is a runtime dependency. #1212 trim candidates and #1215 stored-UV classification are separate contracts; do not extend this section display into trim, topology, Boolean or Solid.
+
+## Actual unchanged input
+
+Fourteen original files,222356 bytes, from `/Users/user/.barocss-ai/v3/evidence-multispan-vlinear-section-cad/demo-output/`. For each `warped_four` and `nonuniform_u`: `.full-original-request.json`, `.owned-result.json`, `.actual-world.source0.css`, `.surface-uv.dimensionless-only.json`, `.plane-uv.dimensionless-only.json`. Complete parents: `warped_source.original.source0.css`, `plane_source.original.source0.css`, `shifted_source.original.source0.css`, `shift_plane_source.original.source0.css`. All14 actual byte/SHA pins match the prior original pin registry. Copy exact bytes; no regeneration, normalized source, sibling removal or extracted parent Surface.
+
+Saved World is degree4/17 poles; SurfaceUV degree3/13 and PlaneUV degree4/17 are dimensionless CPU sidecars, not World lines. U/V domains `[0,4]/[0,1]` and `[-3,9]/[-2,6]` remain native. Whole parent Models contain3+2 and2+1 objects. Exact stored internal-knot D1 refusals remain refusals, separate from approximate display normals and uniform parameters.
+
+## Existing public APIs and target-specific risks
+
+Use `@barocss/cad` public builder/whole validator; `@barocss/cad-interop/babylon` BaroCADBabylonLoader(scene,options).parse(wholeParentSource)/loadAbortable(url,transport); `babylon-uniform-curve` BaroCADUniformCurveBabylonLoader(options).parse(worldSource,scene)/loadAsync(url,scene,transport). World options sourceVersion0, unitsPerMillimeter.001, uniformCurveDisplay{version:1,count:129}. Check actual whole-parent Surface-only profile with curveDisplay omitted; prepare countU17/countV9 without widening nativeCapacity before the final contract.
+
+Both routes require a live right-handed Scene. The uniform loader snapshots its constructor options; the Surface loader retains its existing options reference. Do not invent a new request-start snapshot promise. World initially registers a disabled LinesMesh with explicit ShaderMaterial. Parent Surface results register enabled Meshes; host immediately disables successful candidates, verifies all native and target data, then enables the accepted collection. No rendering callback may run during staging. Verify actual shader readiness and ownership on this target.
+
+Actual static Surface material ownership differs from Three: the two warped Support Meshes share one StandardMaterial; the Plane result has a separate StandardMaterial; World owns its explicit ShaderMaterial. Proposed warped→refusals→nonuniform→cold nonuniform→double cleanup has3 admissions/10 Mesh+Geometry objects/9 unique Materials; planned peak7 Meshes and4 callbacks. These are static planned counts, not executed lifetime proof. Freeze exact actual counts/errors/camera after private preparation; never copy Three disposal/pixel outcomes.
+
+## Proposed owned paths
+
+Exactly22 Loader paths: `packages/barocss-cad-interop/README.md`; seven new `examples/multispan-section-babylon` HTML/entry/config/fixture/checkpoint/observer/verifier modules;14 exact original files under `examples/multispan-section-babylon-data/`. No SDK/provider/runtime/export/root/lock/policy edit is planned. Helpers may own disjoint bounded files; root fixes contracts and first functional gates. No imports from old private/example modules.
+
+## Start condition
+
+Finish #1213 owned native work. Recheck duplicates, current actual provider changes and exact clean merged parent. Capture all original pins/maps/baseline paths. Privately run genuine public saved whole validation/fresh reconstruction/whole-parent admission, real Babylon camera/World visibility and Surface staging/material/lifetime preparation. Use actual NullEngine where valid and headed WebGL2 for target rendering. Fix exact original domains/options, Scene guard/error recipes, resource counts, transport, cold/source/emitted commands and owned paths in this Issue and Wiki BEFORE product code. If current provider rejects unchanged originals, record the concrete dependency instead of replacing source or relaxing native validation.
+
+## Completion criteria
+
+One bounded actual source-first CPU/NullEngine/public HTTP flow before own builds, then affected builds/selected published declarations and emitted public CPU/browser bundle without own source fallback. Source and emitted headed Babylon WebGL2 show both original World curves beside original parents; unchanged14 pins are observed over HTTP, with fresh final-family seven-file cold reopen and actual public source URL loads. Retain whole native data/signbits/Models/dualUV/proof/span/observations and genuine D1 refusals. Native authority and triangle/line display approximation remain distinct.
+
+Genuine source/options/whole-owned/Scene/transport refusals keep accepted source/readout/CPU/target refs/camera/full RGBA and allocation/disposal/callback counts. Existing bounded abort/progress/error identity/getter0 contract remains unchanged. Cold must match complete accepted original data/target attributes and actual frame. Capture actual Mesh/Geometry/uniqueMaterial refs and disposal events; double cleanup releases only owned resources once and retains caller Scene/Engine/camera/lights/marker/resources and readable native CPU data. Actual visibility/occlusion, source versus emitted graphs, first failures and repairs must be saved.
+
+Record exact parent→one native child in this Issue and ONE #674 handoff. Root updates the Wiki contract, 3D specification and Loader roadmap directly. Planner receives new card and major results only. Sole Integration writes shared develop/root/lock/policy; merged availability, native completion, required integrated screen/file/recovery validation and unpublished status remain separate. No product remote push/PR/npm/deploy/release or broad validation campaign.

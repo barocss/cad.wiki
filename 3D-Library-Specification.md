@@ -1,5 +1,10 @@
 ## Current Arc consumers and next section roadmap - 2026-10-10
 
+## Planned next #1222 original multi-span Babylon consumer — 2026-10-10
+
+[Issue1222](https://github.com/barocss/barocss/issues/1222), [detailed actualinput/22paths/dependencies/start/completion](Loader-Multispan-Section-Babylon). All-state duplicate audit found no equivalent Babylon consumer. Reuse14 original222356byte files and actual merged1201 section provider plus existing public Babylon Surface/uniform routes. Next after1213 owned completion;1213 remains active isolated/frozen22path implementation. No runtime dependency on1213 examples or1212/1215 trim/classification. Live RHScene and genuine staging/shader/camera require private target preparation before finalcodefreeze. Warped Support twoMeshes share one StandardMaterial; planned3admissions/10MeshGeometries/9uniqueMaterials/peak7/callback4 are static, unexecuted. Do not borrow Three target counts/frames. Root directly manages detailed Wiki roadmap; Planner new card/major results only.801held/unpublished/soleIntegration sharedwriter.
+
+
 ## #1213 ready and frozen before code — 2026-10-10
 
 [Final contract6096017151](https://github.com/barocss/barocss/issues/1213#issuecomment-6096017151), [full22path/input/error/resource/flow/gate contract](Loader-Multispan-Section-Three). Fixed actual29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 with1201 merged provider.14 original222356byte pins and actual public saved/fresh section admission, complete parent Surface preview, real Three/WebGL2 camera/trace/caller prerequisite passed.16 real public CPU refusal recipes passed with getter0. Next isolated source-first product flow, affected builds and emitted/type/headed proofs. Expected3admissions/10geometrymaterialpairs/9Groups/peak7/live0/callback4;16sync+5transport,21HTTPpins/27fileHTTPrequests. These product gates remain unrun.1200 merged2abb1e7e/current integration screen/file/recovery pending;801held/unpublished. Root owns Loader roadmap directly; Planner receives major results.
