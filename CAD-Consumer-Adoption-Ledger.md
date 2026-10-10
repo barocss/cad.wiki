@@ -1,5 +1,22 @@
 # CAD native and consumer adoption ledger
 
+## Multi-span original sections and trim candidates — 2026-10-10
+
+[#1201](https://github.com/barocss/barocss/issues/1201): immutable parent `96e9c260de6687cce587b3b6a57f04de53a26e8c` → native `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4`, sole merge `0f404ec671d120384200d47eb340af770b35e022`. Planner checked both merge parents and all four final native blobs. Preserved native Node24 first affected build and source/API/file/emitted flow passed five families, 73 observations and 51 refusals/getters0. The transfer checked 169 emitted JS hashes; declaration evidence is separately recorded. Current integrated Node22 and consumer runs are pending. Public original section build/validator exports are available.
+
+CAD2 completed [#1212's bounded native trim candidates](https://github.com/barocss/barocss/issues/1212#issuecomment-6095801576) at `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`, from native03d28fbf; three commits/four owned paths. Planner inspected the exact local range, clean checkout, saved commands/exits and receipt without rerunning. Final affected build and source/API/file/cold/emitted flow passed six families, 342 observations, 38 typed refusals/getters0. Original Support plus seven World Curves, dimensionless UV, two candidate Faces and opposite shared cut uses are retained. This is Udegree1–2/V1/at most four original U intervals and strict proof/admission budgets, not certified embedding, topology, Solid or generic Boolean.
+
+The first #1212 flow at8da2d687 failed because original V6 evaluated as6.000000000000001 and Support D0 refused. Logs and original files remain; accepted nonuniform trim uses explicit changed V[-2,2], while original V[-2,6] remains a genuine NATIVE refusal. No clamping or evaluator repair occurred. Section support does not imply trim support; Loader #1213 retains its original section V[-2,6] files.
+
+| Delivery stage | GPU | Loader |
+|---|---|---|
+| #1201 native notice | Delivered once | Delivered once |
+| #1201 exact merged availability | Delivered once after local merge/blob inspection | Delivered once; [#1213 availability correction](https://github.com/barocss/barocss/issues/1213#issuecomment-6095817500) records code dependency ready |
+| #1212 native75dfdd49 | Delivered once | Delivered once |
+| #1212 merge / actual operation-specific adoption | Pending observed exact receipt | Pending observed exact receipt; #1213 consumes sections, not trim candidates |
+
+Delivery acceptance is separate from recipient acknowledgment and executed adoption. Active author claims and module-selected order continue. Loader #1200 remains active; planned #1213 requires genuine complete-parent/degree4 Three profile and camera/resource admission. General CAD B-Rep/intersections/trims/material operations and commercial-editor quality remain unfinished.
+
 ## Exact stored material-query availability — #1190
 
 Immutable parent `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` -> native `9030c619884c14788dcd5f3e2495adf7992f3f6a`; exact local adoption `96e9c260de6687cce587b3b6a57f04de53a26e8c`. Planner checked both merge parents and all four final native blobs. Native first build/flow passed eight batches, 57 XYZ queries, 67 refusals and zero getters. [Native receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095213399).

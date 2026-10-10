@@ -1,4 +1,26 @@
-## Current own-library direction and execution snapshot — 2026-10-10
+## Current Issue and direction checkpoint — CAD2 takeover / 2026-10-10
+
+Own reusable GPU/CAD/Loader/Canvas2D/Viewer/Physics libraries and commercial CAD/render editors remain the target. Execute CAD2 accepted the original CAD code/evidence and continues the native engine. The former CAD chat is archived; its checkout, immutable refs and first build/run records remain. The existing single ten-minute monitor now targets CAD2. Integration alone serially adopts product changes; modules choose ready work and report through Issues. This snapshot supersedes older current-work rows below.
+
+Observed shared code `4fd862b85ee7108d61c62ec78fedc0ab67af3d38` includes #1201 sections and #1203 approximate Face sampling. Integration validation is tracked separately in #674. Compact snapshots show all nine Executes active; active status alone is not a successful functional result.
+
+| Module | Actual current Issue | Current evidence boundary |
+|---|---|---|
+| GPU | #1183 general renderer / #1184 textured resources | CPU geometry/scene/ray/texture code adopted. Isolated renderer61d68692 build/import/file passed; genuine shader/pixel/resource/lifetime acceptance remains blocked by original IAB policy denial. |
+| CAD2 | #1212 original multi-span UV trim candidates | Native75dfdd49 actual build/source/API/file/emitted flow passed after retained domain-refusal failure; merged availability and consumers are separate. #1201 section code is adopted0f404ec6. |
+| Loader | #1200 original Arc Pixi consumption; planned #1213 original multi-span Three section | #1200 actual source-browser dependency loading failure is being repaired; completion not claimed. #1213's provider code wait is released, actual whole-parent/degree4/target admission still required. |
+| Canvas2D | #1207 sampled-source RGB alpha mask | Own schema/effect/hit/lifecycle contract frozen; affected build/type error repaired, real pixel/hit run active. No final acceptance yet. |
+| Viewer | #1211 two Face selections → original-mm chord | #1203 approximate UV/native evaluation is locally adopted; actual chord host flow remains a distinct consumer task. |
+| Physics | #1209 held-row velocity residual diagnosis | #1204 complete-patch cache trial adopted584d742d but all three scenes remain physical NO-GO. Offline diagnostics do not certify or fix the public solver. |
+| CAD Editor | #1208 compact professional workspace | Real layout growth and edit/file behavior are being measured. Existing Curve/Surface editing and history are preserved. |
+| Render Editor | #1210 structured six-primitive object tools | Existing Source1 SDF route supports32 objects and empty scenes; separate from the one-Sphere/one-Surface mixed route and blocked general renderer. Actual UI/file run pending. |
+| Integration | #674 serial adoption and deferred current checks | Exact eligible child deltas are adopted once and immediately reported; unrun screen/file/recovery checks stay pending. |
+
+Useful tracked continuations are #1210 object authoring, #1211 approximate selected chord, #1213 original section consumption, #1207 image-alpha editing and #1209 contact residual diagnosis. Planner checked duplicate/scope/dependency/evidence with three bounded read-only agents; no duplicate Issue or forced module order was added. General B-Rep/material Boolean/feature constraints/assemblies/exchange, renderer lighting and measured quality remain roadmap gaps. Native geometry, display mesh and approximate screen selections remain distinct; no commercial parity or release is claimed.
+
+---
+
+## Earlier own-library execution snapshot — 2026-10-10
 
 This section supersedes older present-tense operating statements below. The product target remains reusable own GPU/CAD/Loader/Canvas2D/Viewer/Physics libraries and commercial CAD/render editors, with original geometry separate from display data. Independent Motion was retired by the owner under [#749](https://github.com/barocss/barocss/issues/749) and [#750](https://github.com/barocss/barocss/issues/750); the current repository has no Motion package manifest and Viewer has no Motion dependency. Historical Motion receipts remain below. No new Motion work is authorized by an old goal or status paragraph.
 
