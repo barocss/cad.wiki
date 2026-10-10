@@ -34,3 +34,10 @@ NormalONEcontextGL0sevenresources0/actualCLI0/allownbrowsersserversclosed/firste
 ## Preexecution source review
 
 Issue comment6098741553 records the private controller guard before post-SHA Viewer reads after Dispose. Public signatures remain fixed. A real native content/inventory change clears the previous current-source report; camera, visibility and poses retain it. No browser flow or initial client had run at this clarification. First source-review and syntax artifacts remain in evidence-1337-viewer/native. Required1322/1334 recovery failure remains separate.
+
+
+## Immutable native byte portability receipt
+
+Native80c83c70b6ff9aaf4c663b39a056da48dbdbe378/direct1322partial6f346e5f: fourNativeReplacementexamplepaths206/4 complete; source20refusals, compiled5realdownloads/coldreopens, RootPythonALL8savedbytesSHA exact, source+compiledreal-loss CPUdownload and separateknownprimitivefailure CPUdownloadpassed. FIRSTloss scripts compared methodproperty instead of calling suggestedFilename; firstrecords retained, ONLYsame-page remainingreport/cleanup completed/no lossdownload replay/productrepair. TWO actualconsoles0/bothbrowsers2serversclosed/INITIALclients-producthashproviders unchanged/no newpackagebuild. Properpublicunavailable1334UNRUN/1322stillPARTIAL; nativebyteportability is separate fromcurrentRootnumeric/history/release. Exactserialadoptionpending/IssueOPEN. Fullreceipt /tmp/viewer1337-native-receipt.md and evidence-1337-viewer/native/finalaudit.json.
+
+Parallel1343code/firstactual proceeds ondisjointFaceexample paths, no needwaitfor1334/Rootapproval.
