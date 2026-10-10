@@ -36,3 +36,6 @@ Affected CAD build and ONE new source/request/result/file/cold/actual compiled-p
 Degree6/65poles/unsupported version/expressions remain genuine refusals under current native admission. Broad old suites/readers/packed/archive/parity/whole-workspace campaigns remain deferred. Primary records exact clean immutable parent/child and first failures, performs final affected build/flow, then hands the delta to sole Integration once. Planner sends meaningful native and later exact merged availability to both GPU and Loader; consumer adoption and publication remain separate.
 
 General Curve construction/refinement/fitting, arbitrary topology/Curve boundary binding, general B-Rep Boolean, full feature/constraint/assembly graphs and commercial UI remain tracked in existing parents. This complete-source editing feature advances those authoring workflows without claiming their completion.
+
+
+Tracking: [#1134](https://github.com/barocss/barocss/issues/1134). Source/math capability audit and scoped definition are published; implementation and consumer adoption remain unrun.
