@@ -695,3 +695,12 @@ The actual #1212 V6→6.000000000000001 domain refusal is tracked by [#1217](htt
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
 
 NativeNode24 proof is separate from unrun RootNode22.1217 constant-coordinate defect/owned compatibility work is a new independently qualified scope; preserve firstV6 evidence.
+
+
+## Immediate local adoption — 2026-10-10
+
+- [#1217](https://github.com/barocss/barocss/issues/1217#issuecomment-6096173384): `673ac26f95fe9f36088f741eaf365d3c400893ac`, exact `662e8486154667fe98bb796839bb8bb331c990ea` → `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4`, 1 commits/4 owned paths. Global constant-axis D0/D1 repair; intentional numerical compatibility change. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
+
+Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
+
+1217 intentionally changes constant-axis D0/D1 numerical bits and may affect D2/strict legacy snapshots. Only one pinned old trim is checked;1213/1222 original files/consumer operations remain UNRUN. CAD2/Planner/Loader/GPU/Viewer/CAD Editor received this exact limitation.

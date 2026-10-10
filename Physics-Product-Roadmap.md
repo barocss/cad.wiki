@@ -673,3 +673,10 @@ Next [#1226](https://github.com/barocss/barocss/issues/1226), [first refused man
 1219 is scoped CLOSED after actual merge **83bbaba7e74d2bb0615e87583164116a6abc0312**; first parent673ac26f, second nativea37f0c17. Physics verified all38 absent current-base entries, exact native/merge/current modes/blobs and ancestry. [Closure6096203982](https://github.com/barocss/barocss/issues/1219#issuecomment-6096203982). Native6096160981 and all three early non-face refusals remain physicalNO-GO. **Merged; integration validation pending** under674; full1179/family660 OPEN.
 
 1226 original APIs and now the input archive are actually adopted. Independent archive inspector implementation proceeds in codex/physics-rigid-manifold-refusal-1226, isolated physics-engine-1179 checkout, exactbase673ac26f. Archive validation, command-free working-pose reconstruction and copied read-only clipping observer are split. Actual original CAD/Physics build0 and private observertypes0; archive geometry analysis NOT yet executed. Source freeze and independent Decimal inspector are required before actual canonical consumer. Preserve all prior models, no world rerun or public solver/cap/interface GO.
+
+
+## Immediate local adoption — 2026-10-10
+
+- [#1219](https://github.com/barocss/barocss/issues/1219#issuecomment-6096229400): `83bbaba7e74d2bb0615e87583164116a6abc0312`, exact `584d742dce9f0d1a173a5960740367ea62fe1bdb` → `a37f0c173ff44387b27bde19b43d81053619ec6a`, 3 commits/38 owned paths. Private global contact model; three NUMERIC_LIMIT/NO-GO scenes. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
+
+Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
