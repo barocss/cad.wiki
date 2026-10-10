@@ -1,3 +1,9 @@
+## Before-first-gate host input amendment — use the saved genuine re-edit request
+
+Example-only `host.runRefusals(asset,afterRefusal=()=>{},staleRequest)` now takes the loaded `cold_candidate_reedit` asset.request as its third argument. Browser and Node pass that actual parsed unchanged provider DTO from their asset Map. The stale-source recipe checks its candidate-based request.source against the initial accepted quartic original and refuses SOURCE_BINDING before editor/target allocation. Avoid rebuilding a same-looking request, adding global fixture caches or importing an extra request outside the actual pin reader. All21recipes/error scopes/14pairs/37ownedpaths/24pins/37browser original requests remain unchanged. New public SDK API/options/profile/flow are unchanged. Amendment precedes this host method implementation and every first product gate.
+
+---
+
 # Final before-code contract — #1151 complete original Source0 selected Curve and source editing
 
 **Ready to implement after this Issue and Wiki publication. No product code or product gate has run.** Exact clean actual merged parent **6cb37048c08ee5c99266111d4fd710636b38e25f**. Managed `/Users/user/.codex/worktrees/source-curve-selected-three-1151/barocss`, branch `codex/issue-1151-source-curve-selected-three`, effective easylogic <cyberuls@gmail.com>. Current AGENTS/HANDOFF inspected; all tracked baseline hashes match; Node22.22 frozen offline ignore-scripts install0; own CAD/interop outputs absent. CAD1134 required local CPU/API/file scope is complete/closed. #1142/#1138 adoption is not a runtime dependency.
