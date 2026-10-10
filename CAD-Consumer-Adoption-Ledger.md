@@ -17,6 +17,8 @@ Retained native execution: affected CAD build and Node24 source / Node22 emitted
 
 Status: **merged; integration validation pending**. Keep current claims, the original 40 files, separate original/portable reports and earlier failures. General mixed/driving Sketch portability, exact-circle/manufacturing claims and publication are not established. No duplicate consumer Issue or producer replay is required to communicate this availability.
 
+[Separate coverage correction](https://github.com/barocss/barocss/issues/1176#issuecomment-6094911362): the original first flow stays ten originals / 36 negative controls. The author corrected an overly broad individual-case list, then executed seven separate metadata/seam refusals through real Node22 and Chrome source/emitted APIs on the same immutable product. Original files and product code stayed unchanged. These seven controls are not retroactively counted in the first 36. Both consumers received this evidence clarification once; it is not another native/adoption delta or renderer acceptance.
+
 ## Stored plate-hole certificate: availability versus adoption — 2026-10-10
 
 [#1177 exact native and two-consumer notice receipt](https://github.com/barocss/barocss/issues/1177#issuecomment-6094732732): immutable parent `b129abeea422f35089b03cc7de6d16948b74488a` -> native `8b3305366a1fca03446ed9c43c8b5d9339db9374`; local merge `18c0dda83df38f019d5550f1bea9fcd013866727`. Planner checked both merge parents, all four final native blobs and shared ancestry. Retained native first build/source/file/cold/compiled API proof has four accepted families, 59 wrapper refusals, 36 unchanged parent refusals and zero getter calls. No Planner runtime was executed for the notice.
