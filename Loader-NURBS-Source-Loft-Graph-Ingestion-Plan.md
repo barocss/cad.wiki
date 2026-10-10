@@ -1,3 +1,15 @@
+## Selected private preparation — #1330
+
+Actual immutable integrated parent4ccbb8101024a485158b13a3430db37b07d75aab, clean managed /Users/user/.codex/worktrees/loft-graph-native-1330/barocss branchcodex/issue-1330-loft-graph-native. ActualCAD1316adoption7b4341ea and actualLoader1321adoption4ccbb810 are present. Baseline11103trackedSHA/36maps/easylogic Node22/offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. AGENTSlatestmerge-first/soleIntegration/currentowner rules read;HANDOFFabsent. No laterdevelopadvance/unmergednativecomposition.
+
+Private prerequisite only; no1330productwrites/gates/build/providerproducerreplay/browser/engines/nativecommit. Retain exact5unchanged Loftoriginals209501B perplannedcard. ONEpublicsource bundle importsactualCADwholeGraph andwholeUpdate validators; admit retainedrevision0Graph andmiddle/suppressed/noop updateonceeach(4calls). WholeObject.is originals/reportseparation/-0/null/noop/currentreceiptvsactualtransactioncounts observed. Separateprivatecompatible1321strictparse/owncopy quota/source_text/-0/canonicalfile sizes measured across4complete packets. Allfilepins unchanged. No newauthoredparse/evaluate/update producer demonstration.
+
+Four selected genuine whole mutations tofreeze actualerrors/order: originalSource.source mismatch, actualselectedCurve evaluated value mismatch, qualifiedbinding/revision mismatch, transaction.report.directCounts.sourceEditEvaluationCount mismatch. EXACTfreshcopies/privatewholevalidatorcalls; no native68-refusal campaign. Helpers writeonlyexternal evidence/publicbundle/rawfirstexecution/graphs/measurements, not product code. Rootfixesactualmutations/diagnostics/types/names/limits/tenpathcontract andsingleproductflow inIssue+Wiki BEFOREcode. Newconsumer/privateproofUNRUN atthispublication. Source-onlygraph mustresolveactualownsrc/noowndist/enginepeers.
+
+#1321nativecomplete/exactadoptioninspectioninprogress separately; sharedcodec APIbehavior neverwidened. #1325realtrimmedpacketmissing/#801HELD/currentcomposed1254/674UNRUN/no productpushPRnpmrelease. PlannedparallelWorldXYZprofile remains separate nativefamily/1MiB. Rootownsnextselection/Wiki;Plannernoticeonly.
+
+---
+
 # Planned Loader #1330 — complete source NURBS Loft Graph and update receipt ingestion
 
 ## Planned need and actual availability
