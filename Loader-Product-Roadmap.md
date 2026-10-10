@@ -1,3 +1,9 @@
+## Current parallel private preparation — #1362
+
+Existing1325 neutral SDK writers/RootactualprivateThree firstflow remain active. Root fixed1362 https://github.com/barocss/barocss/issues/1362#issuecomment-6099826097 / [actualbaseline-input-caps-directledger](Loader-Source-Curve-Knot-Insertion-Ingestion-Plan) before externalreadinessscripts: cleand9a4/11458tracked/current38maps/Node22offlineinstall0/DISTabsent; one transienthelperwritesordinarypublicsource/fixed2MiBcodec/4unchangedwhole+4boundednativeownedmutations+5codecguards/signed4files/original+refined128union/ideal-vs-rounded audit, STATICONLYthenSTOP. Root FIRSTfunctions and1362publicproductUNRUN. No duplicatecard/renderer/provider36campaign/current-root/releaseacceptance.
+
+---
+
 ## Current #1325 neutral SDK implementation freeze
 
 Root final measured before-product-code [contract](https://github.com/barocss/barocss/issues/1325#issuecomment-6099713101) / [detailed12paths/API/options/errors/ownership/firstflow](Loader-Qualified-Body-Boundary-Mesh-Plan). Actual private A/B passed; separate privateThree LaneC does not gate this renderer-free SDK. One optional qualified-body-boundary-mesh entry, two combinedparse/readfunctions explicit.001options, complete8native+independentactualreport+frozenprofile+sourceText+sixchunktypedprojection; dedicated4MiB4M family/old2MiBBodycodec unchanged/current38+one39map/FULLREADME+exact28lines/sixpins11288189B. Exactly9positive4native+12earlyrefusal=13actualnativeattempts per source/emittedmode proposed; actualFIRST/product/nativecommitUNRUN. Root owns allfirstgates/commit; three workers finishprivatefiles then splitcodec/reader/verifier+type+literalSDK work, STATICONLYthenSTOP. No new publicengineadapter or globalgeometry/Solid/errorcertificate. #1362planned/#1342/#1345prepared/#801held/current1254/674pending.
