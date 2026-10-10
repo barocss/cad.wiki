@@ -39,7 +39,7 @@ Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다
 
 전체 흐름: main owned-read → 입력 거부 4개 → edited text → single text → fresh edited text → 호출자 자원 포인터 차용 검사 → cleanup 두 번. 실제 생성·해제 수와 peak를 기록한다. shader·buffer 준비는 같은 카메라의 offscreen target에서 확인한 뒤 표시 결과를 교체한다. 실패하면 기존 결과와 프레임을 유지한다. source CPU와 headed WebGL2를 build 전에 실행하고, 배포용 JS·타입과 새 headed session을 build 후 실행한다.
 
-SDK 작성, 소비자 작성, 독립 정적 검토에 각각 에이전트1개를 사용한다. Root까지 **가능한 4개 슬롯**을 사용한다. 완료된 SDK 에이전트는 다음 Babylon 준비로 이동했다. 함수·타입·build·브라우저 첫 실행과 최종 Git 기록은 Root가 맡는다.
+SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 예제·observer·config와 원본 데이터10파일을 맡고, 다른 작성자는 검증기1파일만 맡는다. Root가 전체 정적 검토를 한다. Root까지 **가능한 4개 슬롯**을 사용한다. 완료된 SDK 에이전트는 다음 Babylon 준비로 이동했다. 함수·타입·build·브라우저 첫 실행과 최종 Git 기록은 Root가 맡는다.
 
 ## 최근 완료 영수증
 
