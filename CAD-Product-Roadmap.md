@@ -610,3 +610,7 @@ Exact native436f8d29→9e97d402 was adopted once at local develop17848126ca0ab8d
 ## Current code availability after serial adoption
 
 Integration adopted native1147 at d090c20a,1148 at e27d8699,1158 at cb9a06c2 and1161 at2ffb259f. CAD independently verified each first-parent path set and every native blob (4/4/4/7 paths). All are **merged; integration validation pending**, with current shared build/runtime/file checks separately queued. This supplies code for actual consumer work without converting native proofs or merge facts into unrun display/recovery/release acceptance.
+
+## Current Root merge-priority checkpoint — 2026-10-10
+
+CAD1139/1147/1148/1158/1161 are actual Root code; original1148 payload remains. Current library build first0; individual numeric/source/file/runtime flows pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
