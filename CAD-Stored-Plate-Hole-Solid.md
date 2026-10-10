@@ -76,3 +76,11 @@ Next existing[#1176](https://github.com/barocss/barocss/issues/1176), [original 
 Planner checked the immutable native range, both merge parents, all four final native blobs and current shared ancestry. The code is available at `18c0dda83df38f019d5550f1bea9fcd013866727`; status remains **merged; integration validation pending**. The native author's affected build and actual file/API results remain the evidence above. Planner ran no build or consumer flow for this notice.
 
 Consumers retain their active claims and track any selected adoption in existing or linked Issues. The new certificate does not repair Arc portability #1176/#1162. Original source authority, the old parent flags and all stated geometry limits remain unchanged.
+
+## Planned next material-query seam
+
+Tracked in the existing [intersections/trims/Boolean epic #535](https://github.com/barocss/barocss/issues/535), not a READY epic or a completed classifier. Preserve active #1176 and author-selected order. The next source-feasible use is bounded original World XYZ material queries against the complete stored Solid, retaining its source, topology and old report. Existing integer-cell #1105, Surface UV trim #1098, ideal-circle radial #590 and polygon-prism ray #581 have different contracts.
+
+The missing provider is exact membership in the actual stored rational quadrants, composed with outer planes and the Z interval. A source-derived candidate is `F(X,Y)=(X+Y-1)^2-4*w^2*(1-X)*(1-Y)`, normalized by the quadrant's actual stored cardinal offsets. Positive-branch/range proof, axis/seam ties and exact boundary rules remain to be frozen; the equation alone is not an admitted predicate. Do not substitute ideal-circle distance or rounded native sample equality.
+
+Before an executable child: freeze the bounded query/API/identity/copy/whole-owned replay/file/work contract and genuine boundary IDs, including cap exclusion, hole wall and rim relations. One eventual source/file/radius-rebuild query flow can prove that bounded capability. No such flow was run by Planner. This prepares operand classification while actual subtraction, paired-UV intersections, Face splitting, rotated/freeform Boolean and general B-Rep remain unfinished.
