@@ -1,6 +1,6 @@
 # Original Multi-Span V-Linear Plane Trim Candidates
 
-Status: [#1212](https://github.com/barocss/barocss/issues/1212) native complete at `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`. Qualified immutable handoff submitted once to sole Integration; shared adoption/current-root/consumer checks and publication are separate. Frozen before-code contract below is retained.
+Status: [#1212](https://github.com/barocss/barocss/issues/1212) native complete at `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`. Qualified immutable handoff adopted once at local merge `c17ebf7154bef55247cc75b098b57c9025309b91`; integration validation pending. Current-root/consumer checks and publication are separate. Frozen before-code contract below is retained.
 
 ## Original multi-span trim continuation
 
@@ -76,3 +76,8 @@ Exact per-span degree<=5 positive U-derivative numerator, actual natural knot re
 Public API: build/validateMultiSpanVLinearSurfacePlaneTrimCandidates, MultiSpanVLinearSurfacePlaneTrimError/DiagnosticCode; Options/Edge/Report/Result types. Maximum4original UBezierintervals/Udegree1..2/Vdegree1, strict interior stored V poles, exact reflected natural basis and exact per-span positive U numerator, actual native comparison/representation budgets. No aliases, coordinate welding, degree4 reversal or hidden derived kernel runtime.
 
 Native COMPLETE only for stored-UV trim Face candidates and bounded position proof. Physical Support embedding/regularity, topology/manifold/Solid, ideal Plane side, generic/holed material classification, general Surface–Surface/Boolean, STEP/manufacturing/Plasticity parity and degree4 GPU/Loader support remain unproved. Sole Integration receives this qualified immutable delta once; merged/current-root/consumer/publication status remains separate. Integrated screen/file/recovery checks are deferred in existing tracking, not a dependency wait. Next useful native foundation is multi-span storedUV material classification followed by actual oriented caps/material Boolean; #535 remains incomplete.
+
+
+## Next native source gap
+
+[Original multi-span stored-UV classification](CAD-Multispan-VLinear-Plane-Trim-Classification) freezes the next native gap before code. Existing #1098 remains single-span; selection and root proof must use each actual original local span, preserve internal-join meaning and successful uncertainty. #1212 is locally merged at `c17ebf71`; integration validation pending is separate from this new implementation.
