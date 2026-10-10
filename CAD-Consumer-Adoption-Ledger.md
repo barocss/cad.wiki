@@ -1,5 +1,17 @@
 # CAD native and consumer adoption ledger
 
+## Exact stored material-query availability — #1190
+
+Immutable parent `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` -> native `9030c619884c14788dcd5f3e2495adf7992f3f6a`; exact local adoption `96e9c260de6687cce587b3b6a57f04de53a26e8c`. Planner checked both merge parents and all four final native blobs. Native first build/flow passed eight batches, 57 XYZ queries, 67 refusals and zero getters. [Native receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095213399).
+
+[Current bounded verification](https://github.com/barocss/barocss/issues/1190#issuecomment-6095358320) at `63aeed09c67ffdbc481756bd727d687007993c2a`: Node22 CAD library build first exit0; one source/material/whole-parent/query/proof/file/cold/public-emitted flow first exit0, with the same eight batches / 57 points / 67 refusals. Planner inspected the saved command/exit/result JSON and did not rerun the flow. #1190 is closed for this bounded source/file/public-runtime scope. UI, renderer and consumer acceptance remain separate.
+
+Public functions are `classifyStoredPlateHoleSolidPoints`, its whole validator and serialize/parse codecs. Inputs retain the full qualified Solid and one to eight finite original XYZ/mm queries; options require a unique evaluation ID and literal `maximumQueries:8`. Query/evaluation IDs are ASCII1..48 and cannot reuse native/context IDs. Any finite XYZ is allowed; far points exit the box test before division. Exact rational limits are 200000 operations / GCD steps and 8192 bits; full snapshot/file limits are in the [function manual](CAD-Stored-Plate-Hole-Point-Classification).
+
+The predicate uses actual stored quadrant offsets/weights and outer planes/Z slab. Hole interior is outside material even on cap planes. Boundary provenance retains actual Face/Surface/Edge/Curve/Vertex/use IDs. A rounded native D0 point with nonzero exact conic value is not certified boundary. Direct new D0/D1/Surface/compile calls are zero; the full existing Solid validator runs once, with inherited work accounted separately. Original seven Source0 Models, sign bits and old parent flags are retained.
+
+Both GPU and Loader received one combined native/merge/current-bounded availability notice. Delivery tools accepted both; acknowledgment and actual operation-specific consumer adoption are not inferred. Record useful adoption under #1190 or linked consumer Issues. This is restricted stored-material classification, not general curved Boolean, ideal-circle/manufacturing/STEP/parity acceptance. Next generic Surface/Plane intersections are tracked in #1201, not claimed implemented by this query.
+
 ## Original Arc portability API: native and merged notices — 2026-10-10
 
 [#1176 native receipt](https://github.com/barocss/barocss/issues/1176#issuecomment-6094877216), [Planner delivery/audit receipt](https://github.com/barocss/barocss/issues/1176#issuecomment-6094899588): immutable parent `18c0dda83df38f019d5550f1bea9fcd013866727` -> native `22c0235140b400624a514a8cdd4e0d010d277709`; sole local merge `be6a902fe4e5bb9f915a93da6e23a8f8249aa071`. Planner checked the one-commit/four-path native scope, unchanged old Arc provider, both merge parents, four final native blobs and shared ancestry.
