@@ -1,3 +1,17 @@
+## Completed implementation leaf — #1251
+
+Actual native `7523e4a30802009b56c686bbe194ae4e2d79bdbe` → `30791936cc58b79a2d11b8e74e7c4f8c4e07db0f` was adopted exactly once at local develop `9264956c06b0d5d5f3a2433ac753853517424a67` (actual parent `f424169bcaf416f442dcf3e6a5f6d1dc9ea9798f`). Root checked all23 new native blob IDs, all35 public export maps and the **full current README plus the exact26line native suffix**, preserving earlier author blocks.
+
+This is a scoped local adoption commit with one parent, not native Git ancestry: the native SHA is not an ancestor. Native immutable commits are preserved; exact owned bytes are the adoption evidence. No author flow/provider replay or current composed Root acceptance was executed by this receipt.
+
+Native source/affected build/type/lint/emitted public CPU/selected declarations and actual headed author evidence remain in the existing native receipts, including original first failures, repairs and support limits. Current composed Root build/browser, file Save/Open and recovery remain UNRUN and tracked in #1254/#674. Native implementation, scoped local code adoption and unrun integrated acceptance are separate.
+
+Close this completed implementation leaf under the current merge-first owner lifecycle. Preserve its ONE #674 live receipt and all historical successful/failed native evidence. #801 remains held. No product remote push/PR/npm/deployment/release.
+
+[Assigned closure receipt](https://github.com/barocss/barocss/issues/1251#issuecomment-6097481884).
+
+---
+
 # Current #1251 native completion and parallel engine roadmaps
 
 [Native receipt6097180717](https://github.com/barocss/barocss/issues/1251#issuecomment-6097180717), [ONE674handoff6097180890](https://github.com/barocss/barocss/issues/674#issuecomment-6097180890).
