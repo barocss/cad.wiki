@@ -626,3 +626,7 @@ Latest bounded readiness snapshot:1174 Viewer,1173 CAD Editor and1180 Render hav
 ## Own general engine core — actual 2026-10-10 receipt
 
 Generic geometry #1181, hierarchical shared-resource scene #1182 and original-world ray selection #1187 are native built/one focused flow verified. Geometry and scene code are serially adopted; integrated runtime/consumer/GL/publication remain separate. [Engine roadmap](GPU-Engine-Roadmap) / [general renderer exact preparation](GPU-Engine-Renderer). Current same original browser target again refused administrator-policy verification6094863823; server normal/listener released, no bypass. Next #1183 actual rendering, then #1184 textures; full Three.js-level engine remains the target, not achieved parity.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1187 CPU source-Number nearest front-triangle selection code adopted atop1182; current flow/GL pending, native63-export scope separate and browser denial preserved. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).

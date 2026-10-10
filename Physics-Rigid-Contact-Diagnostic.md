@@ -2,7 +2,7 @@
 
 Updated:2026-10-10. [Issue1188](https://github.com/barocss/barocss/issues/1188), parent[1185](https://github.com/barocss/barocss/issues/1185), [engine target](Physics-3D-Engine-Target), [canonical roadmap](Physics-Product-Roadmap).
 
-## Status: PLANNED
+## Status: private implementation; diagnostic result UNMEASURED
 
 1185 actually fails the2mm independent pair penetration gate in all three scenes atstep6/0.05s. The cap-only private candidate uses unchanged algorithms/materials/pass counts. Final-state failure does not identify its cause. First consumer is the reusable CPU rigid world before a public eight-box contact capability.
 
@@ -44,3 +44,8 @@ No solver change is selected yet. A measured causal result can justify one minim
 | YAW | 1.900362219mm | 2.246556736mm |
 
 This locates the2mm crossing between two saved accepted states. It does not establish a cause. The planned trace must still evaluate all28cube+8floorpairs and keep immutable original final-state parity. Checked Integrationbe6a902f does not contain native11854fdb3f1c (direct ancestry exit1). Issue1188 therefore remainsPLANNED; actual1185adoption and pre-code trace freeze remain start conditions. No diagnostic code or new physical model campaign has run.
+
+
+## Exact start gate satisfied
+
+Parent1185actualadoption **d2ad0f050c302e1d8082aedc48474064b625353b**, secondparent4fdb3f1c/ALL38native modes+blobs/currentancestry verified. Scoped1185CLOSED with failed physical model retained. [Freeze6094968071](https://github.com/barocss/barocss/issues/1188#issuecomment-6094968071) fixes sourcehash643ba6a82aa7823d4b5cadf16f642c9662a4e3705405f2e7969b73f5efb5babe,126frames/case/9cases, exact hooks/copied fields/LEraw/Decimalreference/parity and stop rules before trials. Private implementation stays NEWowned example paths. No diagnostic trial result or causal conclusion yet; current integrated validation pending674 remains distinct.

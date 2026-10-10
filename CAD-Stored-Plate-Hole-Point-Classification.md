@@ -1,6 +1,6 @@
 # Stored-Rational Plate-Hole Solid XYZ Material Classification
 
-Status: next source-backed child after native-complete1176/1177. No new Issue, implementation or executed query yet. Roadmap BREP-05/07/09 under535 and product503. This prepares curved material predicates for actualBoolean, notgeneralBoolean completion.
+Status: [#1190](https://github.com/barocss/barocss/issues/1190) created after native-complete #1176 and #1177. Contract preparation; no implementation or executed query yet. Roadmap BREP-05/07/09 under535 and product503. This prepares curved material predicates for actualBoolean, notgeneralBoolean completion.
 
 ## User outcome and actual gap
 
@@ -29,3 +29,10 @@ Candidateprofile<=8finiteXYZqueries withboundedexplicitIDs, no coordinate conver
 OneaffectedCADbuild/newactualsource/wholeSolid/request/queries/independentrationalproof/file/cold/owned/publiccompiledflow atcleanimmutableHEAD. Independentcontrols: allfourcardinals; centreapertureoncap; cap/ringjunction; rectanglecorners/outerplanes; lowerchord; strictlyinside/outsidecurvedbranches; positiveheightends; signedzero/farMAX; actualroundednativeD0query withnonzeroEXACTF so itisnotfalselyboundary. NativeD0 isonlya separatefixturewitness, notqueryauthority. Source/report/query/implicitfraction/provenance/count/germ tamper andlimits refuseatomically; priorfiles unchanged. WholeJSONmustpreserveoriginalcoefficientandquerysignbits. This ispreparedfeasibility, notexecutedproof.
 
 Ownnewnativeleaf/additiveindexREADME/newcad-nurbsdemo inownedimmutableparentcheckout; existing1177/section/oldclassifiers unchanged. SoleIntegration adoption/execution andconsumer/render/STEP acceptance remainseparate. Afterwardsproceedtoactualcurvedoperandintersections/trims/materialBoolean perPlasticity roadmap; classifyingonefamily doesnotimplementplate-minus-cylinder.
+
+
+## Selected Issue and checkout
+
+[#1190](https://github.com/barocss/barocss/issues/1190) was created after the Wiki-first specification at ba86c98. The fresh audit covered 954 Issues. Existing #1098 and #650 implement different UV and linear-boundary families. No duplicate provider was selected.
+
+The owned checkout starts at adopted be6a902fe4e5bb9f915a93da6e23a8f8249aa071 on codex/stored-plate-hole-point-1190. Next: freeze the exact API, proof, boundary identity and actual flow contract before code. Parent providers and original files remain unchanged.
