@@ -29,3 +29,20 @@ Any base failure ends physicalNO-GO; retain the first failure and forbid refinem
 ### Disposition
 
 Exact sole adoption before scoped closure; retain native and merged/current validation as separate states. Only a full qualified private model can motivate publicCPU/API/profile/capability + actual3DViewer delivery contracts. GPU requires a measured bottleneck. Full1179/family660 OPEN. No product push/PR/deploy/packagepublish/release. Parent1233 geometryGO alone does not complete this whole-world task.
+
+
+## Prepared consumer contract after measured geometry GO; exact adoption still required
+
+Parent1233 native **f12c61bbbcca09cc071e7015933b15457f8ae4df**, geometryGO6096511848; actualsource/repeat/compiled archive66SAT-hit instances (57successfuloldmanifolds +9firstrefusals),171witnesses/37controlspergraph. No worldrun. This removes the unmeasuredgeometry condition, but does not complete the exactsoleadoption startgate. No1234code until actualmerge/interface verified. Currentintegratedscreens/files areindependent674followups.
+
+Beforeimplementation/sourcefreeze use this precise adapter interpretation:
+
+- One originaleligiblepair assembly perstep uses adoptedfeatureContact. Detached face/edge witnesses supplypointM=midpointM and id=key; velocitynormal is geometry.planeNormalAtoB. Originalhit normal/depth remainseparate diagnostics; positional8+32sweeps keep unchanged originaldetect/correction. Per-pointgap/depth are not assigned the wholeSATdepth or used as a new velocitybias. PhysicsContact describes assemblynormal/meanmidpoint/originalSATdepth + finalsumimpulses, not finalcorrectedgeometry orforce.
+- Facekeys remain deterministic localfeature/order labels; parent doesnotcertifyphysicalcrossstepcorrespondence. Modelwarm eligibility is explicitly an **algorithmic whole-key-set equality heuristic**, not physicalfeature certification. Reuse prior/current completepatchkeyset match from1219, now keysinclude referenceID/axis/side ANDincidentID/axis/side/index. Any changedset/kind/reference/incidentlabel clears eligibility. No normal/keydistance heuristic, extra tolerance or temporal feature claim is introduced.
+- Edgepoints alwaysstartcold. Their currentaccumulatedimpulses canremaininthisstep's solver/cache map forcontact reporting, but they are ineligible for reuse on every subsequentstep. Replacingacceptedcachewithcurrentmap drops absentpreviousrows; face↔edge prefixes cannotwarm acrosskindtransitions. Failure commitsnone ofstate/cache/privatecounters.
+- Keep64global point sweeps, sortedpair/fixedalternatingpointorder, originalpointnormal/frictionlaw, eightfreshpositiononly sweeps andunchanged32projection. Onlycontactgeometry assembly changes. Maintainexistingglobal/warm/projectionstats meanings. If addingfacePatches/edgePatches, freezecopiedintegers/init0/disposedgetters/transactionalrules andpatches=facePatches+edgePatches; edgepatchpoints=1, facepoints1..4, reusededgepoints=0.
+- Internal workingpose orwitness refusals must preserve originalworldstep NUMERIC_LIMIT transaction semantics. Constructor invalidprofiles stay originalINVALID_CONFIG. Freezeexactadaptermapping/refusalmessages after inspectingactualworldguards, beforecode/trials. No swallowederror, fallbackgeometry orposeclamp.
+
+Consumer/sourcehashes stillUNFROZEN andnewmodelUNMEASURED. Fulloriginalninebody3scenes,1200steps/2mm/finitefloor/noescape and8s/final2ssettling targets remainunchanged. OnlybaseGO permitsrefinement, thencost, thenactualChrome. Retain1219/1204/1191physicalNO-GO; no publiccap/API/fullengineGO/push/PR/release. NoPlannerresponsewait.
+
+[Prepared adapter/cache contract6096521939](https://github.com/barocss/barocss/issues/1234#issuecomment-6096521939).
