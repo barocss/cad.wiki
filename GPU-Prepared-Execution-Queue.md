@@ -818,3 +818,8 @@ Baseline+edited public-authored Save and real freshNode22 Open reconstruct WHOLE
 ## READY selected Capsule execution — #1404
 
 [Exact execution contract](GPU-Capsule-Geometry-Plan#selected-exact-execution-contract) supersedes candidate UV/arithmetic/open decisions. Actual manualcontrol28V/32tri/1088B admits; parameter-onlyINPUT/no factory. Five isolated GPU paths from1614fdf9. Root admission/export/manual/gates, worker builder and qualifier, private math. Original ten fields, positive r/L/sum<=1000, countsS128/B128/C64, copied seams/shared exact equators/split pole UV, fixed ring-index V, CCW; max33151V/65280tri/1452512B. Original and actualF32 axial levels must stay distinct; no clamps/fallback. One source/emitted/DTS/Scene-ray/original-file/cold flow before immutable handoff. This is independent of1390rawcodec and graphics blocks, preservescompleted1405wholegraph native evidence.
+
+
+## Exact code adoption reconciled
+
+Sole Integration adopted native `f6b9f4351933c9024613e79dc4736f1e883322cb` at `e43885c90a922db3e9ea0aa1178d51a52a3adb44`, actual parent `58b281b27c0f4f0b1355c07c32823e6cbc9c13bf`. Fixed-SHA read-only checks pass for exactly two new example blobs. Relevant graph/preflight source providers are unchanged; this is not a blanket entire CAD-tree equality claim. No inspection failure or native gate replay. Native first build/syntax/ONE authored-file CPU flow0/9outer admissions10refusals/4cold rows remain immutable. Actual renderer/GL, raw-current1390/1391, current Root and publication remain separate. GPU did not merge or claim closure. Next independent #1404 implementation is active.
