@@ -1,3 +1,11 @@
+## CAD1134 dependency acceptance update
+
+Integration completed #1134 and the Issue is CLOSED. Exact actual local merge **6cb37048c08ee5c99266111d4fd710636b38e25f**, parents783f14493b9b42c042a9e807bac6adf7299e0bf2 and436f8d291d53abe538f3b51bf6b891a0d5253df5. Loader read current Git parents and [published receipt6093509596](https://github.com/barocss/barocss/issues/1134#issuecomment-6093509596): first RootNode22.22 affected CADbuild0/4.676s and one frozen whole-source/API/request/file/cold/owned/compiled declaration-presence flow0/.770s,10cases/49refusals/getter0/runtime4+type4 names. This is the provider's actual integrated CPU/API/file scope; Loader did not replay it. NativeNode24 and Loader's six-family pre-code158source feasibility remain separate records.
+
+Code and provider's required local scope are ready for #1151. No waiting on missingCAD implementation or Planner approval. Next step remains finalize actual selected-source API/options/copy/guards/error contract and genuine fixed Three camera/refusal/commands, then implement37ownedpaths. NewselectedCPU/Three target/browser/consumer acceptance is still unexecuted. Preserve actual native D1 evaluated/refused union; consumer sampling guards do not certify regularity or global error. #801held/no productpush/PR/npm/deploy/release.
+
+---
+
 ## Pre-code preparation — actual clean base and complete original feasibility
 
 Actual clean merged parent **6cb37048c08ee5c99266111d4fd710636b38e25f**, managed `/Users/user/.codex/worktrees/source-curve-selected-three-1151/barocss`, branch `codex/issue-1151-source-curve-selected-three`; easylogic identity/current policy checked, every tracked original SHA preserved, **zero product paths changed**. Node22offline/frozen/ignore-scripts install0/5.281s/stderr0; own CAD/interop outputs absent.
