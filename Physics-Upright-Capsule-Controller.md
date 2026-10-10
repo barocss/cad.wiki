@@ -1,6 +1,6 @@
-# Physics upright capsule controller — public delivery draft
+# Physics upright capsule controller — public delivery contract
 
-Updated2026-10-10. Physics owns existing [CHARACTER-02 #1064](https://github.com/barocss/barocss/issues/1064). **Stage: PLANNED; API draft, no public implementation or source/compiled acceptance.** [Selected private model GO](https://github.com/barocss/barocss/issues/830#issuecomment-6093024441) supplies measured policy for eight named scenes. The first reactive-only model remains NO-GO. Actual [Viewer host1065](https://github.com/barocss/barocss/issues/1065) is a separate delivery.
+Updated2026-10-10. Physics owns existing [CHARACTER-02 #1064](https://github.com/barocss/barocss/issues/1064). **Stage: contract frozen in [1064/6093141372](https://github.com/barocss/barocss/issues/1064#issuecomment-6093141372); PLANNED until actual selected-code adoption. No public implementation or source/compiled acceptance.** [Selected private model GO](https://github.com/barocss/barocss/issues/830#issuecomment-6093024441) supplies measured policy for eight named scenes. The first reactive-only model remains NO-GO. Actual [Viewer host1065](https://github.com/barocss/barocss/issues/1065) is a separate delivery.
 
 ## First consumer and start conditions
 
@@ -8,11 +8,11 @@ A developer creates one upright capsule against a copied static-box query scene,
 
 Actual query1062/dd8 is adopted. Before public implementation, require selected private reference0d8→a102 code available in the declared product base, retained native model proof, and an exact pre-code1064freeze resolving this draft's fields/error precedence/owned paths/public exports. SoleIntegration reconciles each range once. Current integrated screen/Save/Open/recovery follow-ups under674 remain separate; their absence alone is not a code wait.
 
-## Proposed fixed public surface — not frozen yet
+## Fixed public surface
 
-Names and shapes must enter the precise Issue freeze before code. Prefer one fixed bounded profile and existing query DTOs over a general physics-world/controller framework.
+Exact fields, error precedence, ownership and production-core proof are frozen in the linked Issue. The earlier draft below remains background where useful; the exact freeze resolves all proposed wording. No runtime API exists yet.
 
-| Surface | Proposed contract |
+| Surface | Frozen contract |
 |---|---|
 | createUprightCapsuleController(config) | Own plain record: version1, profile upright-capsule-controller-v1, scene CapsuleQuerySceneV1, positionM three finite SI components within±5m |
 | step(command) | Own plain record: dtSeconds exactly1/120, sceneRevision matching copied scene, desiredVelocityMps three finite numbers with Y0 and horizontalnorm≤1m/s |
@@ -21,9 +21,9 @@ Names and shapes must enter the precise Issue freeze before code. Prefer one fix
 
 Scene restrictions remain actual query version1/profile upright-capsule-box-v1,0..32 static boxes, copied original IDs/quaternions/revision and query bounds. No scene replacement, hidden state setter, automatic clock, variable dimensions, yaw, streaming terrain, depenetration, reset-in-place or save format in the first delivery. Reset creates a new controller from the same unchanged config.
 
-Proposed snapshot fields: version/profile/sceneRevision, stepIndex/timeSeconds, positionM/velocityMps, orientationXYZW identity, fallVelocityYMps, grounded/support, blocked/assist, queryCount. Support is copied bodyId/normal ornull. Assist is copied bodyId/heightM/directionXZ/frames ornull so callers can explain pending step motion/refusal. velocityMps is derived TOTAL accepted pose delta/dt, including explicit lift/snap; fallVelocityYMps is separate internal gravity state. State0 preserves the exact original pose, zero velocities, ungrounded/nullsupport/nullassist/zeroquerycount. This snapshot is not a restorable serialization contract.
+Frozen snapshot fields: version/profile/sceneRevision, stepIndex/timeSeconds, positionM/velocityMps, orientationXYZW identity, fallVelocityYMps, grounded/support, blocked/assist, queryCount. Support is copied bodyId/normal ornull. Assist is copied bodyId/heightM/directionXZ/frames ornull so callers can explain pending step motion/refusal. velocityMps is derived TOTAL accepted pose delta/dt, including explicit lift/snap; fallVelocityYMps is separate internal gravity state. State0 preserves the exact original pose, zero velocities, ungrounded/nullsupport/nullassist/zeroquerycount. This snapshot is not a restorable serialization contract.
 
-Private lastQueries/lastSegments/gravityPrediction/rejectedattempts and diagnostic fault/small-budget hooks are verifier instrumentation, not public ABI. Decide the minimum independent source/compiled trace harness before code; do not expose private debug internals merely to simplify a test. Public state rejection must still preserve every accepted field and all private transition state.
+Private lastQueries/lastSegments/gravityPrediction/rejectedattempts and diagnostic fault/small-budget hooks are internal verifier instrumentation, not public ABI. Public facade delegates every movement/state transition to the same production core. A private direct-core actual-query recording adapter/commit observer records the internal path; its projected snapshot bits must equal the public facade and selected reference in both provider graphs. Standalone query replay is reference recheck, not observed facade-call evidence. Public cost uses observer OFF. No public debug API/global spy/build rule change. Public rejection preserves every accepted field and all private transition state.
 
 ## Selected movement policy
 
@@ -33,27 +33,27 @@ Each nonzero slide inspects the original ray plus0.02m, derives actual normal/co
 
 This GO is for the eight fixed scenes, not a universal glancing-contact clearance guarantee or arbitrary stairs. The public contract must state those limits directly.
 
-## Error plan and precedence — resolve before implementation
+## Frozen admission and error precedence
 
 Reuse actual root PhysicsError identity and existing codes when they express the phase; do not change constructor/build/source maps to paper over a duplicate runtime class.
 
 - Disposed refusal first. Factory malformed config/scene/start uses INVALID_CONFIG, valid overlapping spawn uses INITIAL_OVERLAP.
-- Validate the entire command's own keys/data descriptors/tuple/nonfinite/speed/dt before revision or limits. Getter calls0; copying never invokes untrusted accessors. Proposed malformedcommand INVALID_COMMAND and badfixedtime INVALID_STEP; settle exact precedence in the1064freeze.
-- Well-formed mismatched revision uses STALE_SNAPSHOT. Accepted240step limit and controllerquery/slide/assist work limits can use WORLD_LIMIT with distinct stable documented reasons/messages; queryscalar ITERATION_LIMIT remains its actual publicquery error. A controllerbudget is not a scalar64-cap.
-- Unresolvedcontact/assist/snap are failed movement commands with complete rollback; decide whether existing INVALID_COMMAND plus stable reason is sufficient before adding any code. Finite/statebounds use NUMERIC_LIMIT.
+- Validate the entire command's own keys/data descriptors/tuple/nonfinite/speed/dt before revision or limits. Getter calls0; copying never invokes untrusted accessors. Malformed structural/type/nonfinite/request/revision-syntax uses INVALID_COMMAND; otherwise finite wrongfixedtime uses INVALID_STEP before matching revision or checking step240.
+- Well-formed mismatched revision uses STALE_SNAPSHOT. Accepted240step limit and controllerquery/slide/assist work limits use WORLD_LIMIT with distinct bounded reason messages; queryscalar ITERATION_LIMIT remains its actual publicquery error. A controllerbudget is not a scalar64-cap.
+- Unresolvedfreshcontact/lookahead/assist/snap use INVALID_COMMAND with complete rollback and distinct bounded reason messages. No new error enum. Finite/statebounds use NUMERIC_LIMIT.
 - Genuine public query errors propagate the same canonical constructor/code; do not catch arbitrary caller-thrown errors as trusted PhysicsError.
 
-Messages are not a persisted locale/serialization schema. Error-code/reason precedence and same-graph class identity must be tested in ordinary source AND complete compiled consumers. Do not claim cross-graph instanceof.
+Codes are programmatic; callers must not parse message text as a stable reason enum or locale/serialization schema. Error precedence and same-graph class identity must be tested in ordinary source AND complete compiled consumers. Do not claim cross-graph instanceof.
 
 ## Ownership and verification
 
-Proposed owned paths: new packages/barocss-physics/src/character/**, one root-level character entry facade, src/index.ts type/value exports and packageREADME; new examples/physics-character-public-reference/**. Split admission/state, movement/lookahead, grounding/step-assist, lifecycle and facade. Keep actualquery/kernel and priorprivatecandidates immutable. Use the existing root error bridge/type architecture. No manifests/build/root/lock/provider edit is inferred; any necessary lease is recorded before the edit.
+Frozen owned paths: new packages/barocss-physics/src/character/**, one root-level character entry facade, src/index.ts type/value exports and packageREADME; new examples/physics-character-public-reference/**. Split admission/state, movement/lookahead, grounding/step-assist, lifecycle and facade. Keep actualquery/kernel and priorprivatecandidates immutable. Use the existing root error bridge/type architecture. No manifests/build/root/lock/provider edit is inferred; any necessary lease is recorded before the edit.
 
 Required native gates:
 
 1. Actual affected original Physics build plus source and emitted declaration consumers. Ordinary public source audit and separate complete publishConfig compiled-map audit,0ownsrc in compiled run; no silent source fallback.
 2. Full unchanged eight-scene0..240 public snapshot behavior/reference, originalinputbits, requestedprefix, gravity/support/assist, copies/fullrollback/cursor/querybounds,12original actual/private-labelledproofs, and genuine root error identity per graph. Additional malformed factory/command precedence/getters/scene/start/outputmutation/afterdispose/fresh tests cover the newly public boundary. Unobserved guards stay labelled.
-3. Two exact repeats, portableLE/signbit sidecars/full independent state/hit/trace replay. The independently instrumented actual implementation must match the selected private reference on all named scenes; public copied state fields need their own raw proof.
+3. Two exact repeats, portableLE/signbit sidecars/full independent state/hit/trace replay. The direct instrumented SAME production core must match public facade snapshot projection and selected reference on all named scenes. Internal observed query/commit paths and public outcomes are separately labelled; copied public state fields need their own raw proof.
 4. After all numeric/control/raw gates, onefullwarmup then3serial240steptrials peracceptedscene, combined public controller+query/copiedstate p95≤8.33ms. Private model costs do not establish public overhead.
 5. Actual source and fully compiled browser numerical table/console/cleanup/input+output parity with respective Node graph. It is still not a3DViewer/GPU/FPS result.
 6. Exact native parent→measuredsource→finalchild and actual soleIntegration merge relation. Track current integrated follow-ups as merged; integration validation pending until run. No product push/PR/pack/deploy/publish/release.
@@ -65,3 +65,9 @@ Existing adopted Viewer source exports setPackets, applyMotionFrame and setView.
 Host reads accepted controller positionM, multiplies by1000 once for the pose translation, and Viewer mmToSceneUnit applies the separate display scaling once. Load an honestly derived full upright capsule mesh once; actual authored CAD source supplies floor/step geometry and immutable lineage. Generic actor packet/picking is derived, not qualified native CAD. Freeze full bindings/context/target IDs, capsule topology/normals/winding and camera before host code. No substitute cube/sphere.
 
 Host owns Play/Pause/OneStep/Reset/fixeddt accumulator/catchup cap. Show simulatedtime, actualgrounded/blocked/support/progress/tilt and pendingassist. Refused controller input keeps the accepted pose. Late Viewer submissionfailure pauses and reports unsynchronized state with reset recovery; do not claim CPU/GPU atomic commit. Existing1065 owns actual pixels/acceptedpose/state pairs at0/60/120/180/240, source/pose/camera retention, threewarm2splays/p95/playbackratio, console/GL/resources/disposal/contextloss. No host code starts before adopted public1064fields and its native GO.
+
+## Exact start and delivery checklist
+
+[Freeze6093141372](https://github.com/barocss/barocss/issues/1064#issuecomment-6093141372) settles six type exports (CapsuleControllerConfigV1/StepV1/StateV1/SupportV1/AssistV1/UprightCapsuleController), exactlythree returned methods, exact14statekeys, own-record/dense-array/getters0/negativezero admission and no extra fields. Full malformedcommand validation precedes fixedtime→stale→stepcap. Genuine query errors remain canonical and controllerbudget is separate fromscalarcap. Sameproductioncore—not a verifier movement reimplementation—owns public transitions and internalpathproof. No publicobserver/debug/fault callback or scene setter.
+
+Current716e8442 lacks0d8/a102/Viewer049a; querydd8 is available. Read latest Integration and verify actualmodelrange adoption before declaring a starting parent/branch. If this condition changes, code may start after the exact parent record without waiting for current integrated UI follow-ups. Until then, no publicpackage edits. Existing830nativeGO/firstNO-GO and public1064/actual1065 contracts stay distinct. No newIssue needed.
