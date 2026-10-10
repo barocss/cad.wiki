@@ -2,6 +2,10 @@
 
 Updated 2026-10-10. Canonical order and accepted receipts: [Physics Product Roadmap](Physics-Product-Roadmap). This page records advance specification work requested by the owner. Every numerical threshold below is a proposed product/test target unless an executed receipt is linked. No new solver/API or real display is claimed by this page.
 
+## Current core delivery checkpoint
+
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+
 ## Work states and ownership
 
 - **Ready discovery preparation:** an existing parent can define references, fixtures and the current-capability test while a display dependency awaits. Freeze exact experiment parameters and norms before code.

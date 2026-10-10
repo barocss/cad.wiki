@@ -4,7 +4,7 @@ Updated: 2026-10-10. Scope: BaroCSS's own reusable 3D rigid-body engine, with bo
 
 ## Current Physics execution
 
-#1263 detached coupled-position reference is native GO; exact adoption pending. #1264 nextworld has the mathematical-reference gate satisfied; actual adopted interface and full world source/error/quality freeze remain required. #1252 localization is native complete and #1234 remains physicalNO-GO. Independent separated-hinge #1279 is native complete with retained197-step physicalNO-GO; fast-capsule #1280 has private selected-face nativeGO. Both exact adoptions remainpending. Next #1294 diagnoses archived final angle/anchor residuals; no historical cause or worldrepair is yetproven. Engine#1179/family#660 remainOPEN. [Reference evidence](Physics-Rigid-Coupled-Position-Reference), [world gates](Physics-Rigid-Coupled-Position-World).
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
 
 ## Latest Integration availability policy
 
@@ -827,3 +827,9 @@ Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, cap
 | [#1280](Physics-Rigid-Capsule-CCD-Reference) | Originalcapsulesize and100m/s selectednegative-XfaceTOI/remainingtimeGO. 24oraclecontrols,10cases/58receipts pergraph;raw4664bytesexact. Initialcompilerfailurepreserved, compiler/guard-only repair beforeONE numericaltrial. | 43ea7abcb83475b3beee1ceafbb40e45c94c2551; soleadoptionpending. FullworldCCD/angular/frictionremainunmeasured. |
 
 [Serialnativehandoff6097250045](https://github.com/barocss/barocss/issues/674#issuecomment-6097250045). At currentactual Integration8a744dadf52cd941303463df405d9da315f24c8c, neither nativeisancestor and all41/46newpaths areabsent. Sharedrender/kiosk WIP remainsuntouched. Scopednativecompletion isnotadoption/fullquality/publication. #1263 detachedpositionGO and #1264 actualinterface/fullworldgatesstayseparate; #1179/#660remainOPEN.
+
+## Parallel continuation after exact contact adoption
+
+Root checked all52/42/53finalowned modes/blobs and second-parent/ancestor relationships at actual Integration6825189972fc21c015fe5c1cf2ccf708e2ffbb21. Closure receipts: [#1234](https://github.com/barocss/barocss/issues/1234#issuecomment-6097320449), [#1252](https://github.com/barocss/barocss/issues/1252#issuecomment-6097321043), [#1263](https://github.com/barocss/barocss/issues/1263#issuecomment-6097321667). No new world run follows from adoption.
+
+All four runtime slots are used: root manages source freezes/evidence/roadmap; one helper implements#1294diagnostic; a second independently implementsitsPythonreference; a third prepares the nextCCDcontract then implements#1264world. Owned file responsibilities are disjoint. Code, controls and originaldependencies are frozen before any actualtrial. [#1264start](https://github.com/barocss/barocss/issues/1264#issuecomment-6097325179). No productpush/PR/release.

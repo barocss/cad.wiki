@@ -2,7 +2,7 @@
 
 Issue [#1252](https://github.com/barocss/barocss/issues/1252).
 
-## Status: READY for read-only archive diagnosis; source freeze before trials
+## Current status: CLOSED scoped native task — merged; integration validation pending
 
 Parents: #1234 feature-aware global-world physical NO-GO, #1233 qualified feature geometry, engine#1179/family#660. Canonical [Physics-Product-Roadmap](https://github.com/barocss/barocss/wiki/Physics-Product-Roadmap). Duplicate search inspected existing PHYS-ENGINE-CONTACT issues and penetration issues; #1188 analyzes a different prior solver/phase campaign and does not cover this new accepted-state archive.
 
@@ -68,3 +68,11 @@ All39parentfiles/38hashes/609acceptedstates validated.18recordedframes/648pair o
 This proves localization and detector agreement on the frozen states. It does not identify the previous failing calculation phase or prove a repair. No World was created/stepped, no extra position sweep ran, and historical warm/phase inputs were not inferred. Current#674/#1254 integrated screens/files/recovery and engine#1179/#660 remain separatelyOPEN.
 
 Next **[#1263 CONTACT-11: coupled positional reference](Physics-Rigid-Coupled-Position-Reference)** is READY for a bounded detached mathematical solve after full source freeze. It reads only9first-failed frames, keeps orientations/velocities/raw archive unchanged and independently certifies minimum-mass translations plus all36pair geometry. **[#1264 CONTACT-12: coupled position world](Physics-Rigid-Coupled-Position-World)** is PLANNED; it requires1263GO and exact adopted interfaces. ReferenceGO is not worldGO. No repeated parent campaign, tuning or publicAPI/cap extension follows. These are proposed gates until actual execution.
+
+## Scoped native completion and exact local adoption confirmed
+
+Native `86d10516858410906482397450a3b265c1a8b096` is second parent of local merge `98010f830a06b61e7758d2f11ecbdee20974ac0b`. Both merges/ancestors and all 42 owned final modes/blobs were checked against actual Integration `6825189972fc21c015fe5c1cf2ccf708e2ffbb21`; they match. Base `55879d8f9ee3c1c6031a00ffe0cbf9e1fecd4ccb` is the original native delta parent. No product push or PR.
+
+Read-only detector/reference localization is complete; b0/b1 is the only pair above 2 mm at each first failure. No historical cause or repair claim.
+
+Status: **merged; integration validation pending**. Required composed screen, Save/Open and recovery follow-ups remain in #674/#1254. This closes only the stated native experiment/diagnostic scope under the current owner policy. #1179/#660 remain OPEN. Next #1264 now has the adopted code dependencies; it requires its own frozen source and original full world quality gates.

@@ -1,6 +1,6 @@
 # Original-size capsule head-on face CCD reference
 
-Issue [#1280](https://github.com/barocss/barocss/issues/1280). Status: implementation authorized in an isolated lane; no trial result yet.
+Issue [#1280](https://github.com/barocss/barocss/issues/1280). Current status: native selected-face GO; exact adoption pending. Historical preparation and both trial freezes remain below.
 
 ## Status: READY for one bounded private face-sweep reference; freeze before code/trials
 

@@ -2,6 +2,10 @@
 
 Updated: 2026-10-10. Owner steering: compare our Physics direction with [Box3D](https://box2d.org/posts/2026/06/announcing-box3d/) and make the goal explicit. Parent [#660](https://github.com/barocss/barocss/issues/660); first core qualification [PHYS-ENGINE-00 #1179](https://github.com/barocss/barocss/issues/1179). This page refines the [canonical roadmap](Physics-Product-Roadmap). It does not declare feature parity, a tested performance result or release acceptance.
 
+## Current core delivery checkpoint
+
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+
 ## Product goal
 
 Build our own, independently usable, renderer-neutral **3D rigid-body engine** for interactive scenes and assembly simulation. A developer must be able to configure different admitted scenes through one coherent public world API. Reliable contacts, joints and fast-body handling must work together in the supported combinations. The engine must handle declared limits and failures predictably, without scene-specific hidden rules.
