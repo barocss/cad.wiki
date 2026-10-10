@@ -1,6 +1,6 @@
 # Original Multi-Span V-Linear Surface–Plane Sections
 
-Status: [#1201](https://github.com/barocss/barocss/issues/1201) created after native-complete #1190. Before-code contract preparation; no implementation or executed section yet. Roadmap BREP-03/04/09 under535 and product503. The goal is an actual curved intersection provider with whole coefficient-model dual-UV gap proof.
+Status: native complete at `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4` for [#1201](https://github.com/barocss/barocss/issues/1201). CAD2 verified the exact legacy checkpoint and sent one native handoff to sole Integration. Shared adoption, current-root validation, degree4 consumer support and publication are separate. Original before-code scope and history below are retained.
 
 ## Existing providers and unique gap
 
@@ -55,3 +55,25 @@ Original U degree1..2/V degree1, one through four Bezier intervals, at most9x2 s
 Derived weights use unchanged exactFloat policy. Memoized identical reduced-rational conversions have at most512 entries and call the unchanged utility on cache miss. Cartesian poles use nearest-even; exact bound errors and upward rounding remain explicit. Global arithmetic limits stay200000 operations/GCD steps and8192 bits. Up to17 original-domain observation slots record actual D0/D1 and each provider's actual C0 evaluated/refused union. A rounded mapped U beside a knot can give a different Surface D1 state; no forced refusal or synthetic derivative is inserted.
 
 Mixed signed-zero copies in a knot block refuse; there is no silent representative choice. Original assets/Model/Surface/World/UV/proof/observations/counters are reconstructed in owned validation. Static findings are repaired before execution; native/shared/consumer completion remains separate. No build, section, error-bound or runtime pass is claimed by this contract paragraph.
+
+
+## CAD2 exact native receipt (2026-10-10)
+
+[Takeover and reconciled receipt](https://github.com/barocss/barocss/issues/1201#issuecomment-6095682788). Exact immutable parent `96e9c260de6687cce587b3b6a57f04de53a26e8c` → native `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4`. One commit, four owned paths, clean checkouts, verified author/committer easylogic. Legacy checkout is preserved read-only; CAD2 owns `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`.
+
+FIRST affected build and FIRST actual new source/API/whole-original/request/World/dualUV/polynomial/exact-proof/file/cold/owned/public-emitted flow both exited 0 at that exact SHA before transfer. CAD2 reconciled all four Git blobs, exit files, empty stderr, actual summary and SHA256 of all 169 emitted files. Exact-head reuse avoids a duplicate transfer run. No native first failure occurred.
+
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/multispan-vlinear-plane-section-demo.mjs --source /Users/user/.barocss-ai/v3/evidence-multispan-vlinear-section-cad/demo-output
+```
+
+Bundled Node24 at `/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin`; `REPO_DEPS_ROOT=/Users/user/.barocss-ai/v3/integration`. First logs, `checkpoint.initial.json`, `runtime-closure.json`, `cad2-transfer.json` and complete files remain in the evidence directory.
+
+Five accepted families: warped_four, reversed_plane, nonuniform_u, linear_four, single_compat. 73 observation slots, 51 explicit refusals and zero getter calls. Actual old1069 multi-span SUPPORT refusal and actual old single-span World/UV compatibility passed. Main stored coefficient-model World→Surface gap upper bound is `5.958196898821674e-15 mm`; World→Plane is zero. Maximum measured exact work is 180570 of 200000 operations and 1081 of 8192 bits. Native C0 D1 refusals are preserved per actual provider coordinate.
+
+Public runtime API: `buildMultiSpanVLinearSurfacePlaneSection`, `validateMultiSpanVLinearSurfacePlaneSection`, `MultiSpanVLinearSurfacePlaneSectionError`, `MultiSpanVLinearSurfacePlaneSectionDiagnosticCode`; Asset, Options, Report and Result types use the same prefix. Result retains whole original models, one native World curve/source/model, dimensionless original Surface and Plane UV curves, exact per-span coefficients and global model bounds. Save the complete request/result using the demonstrated signed-zero-preserving flow. Reopen the original sources and reconstruct before owned validation.
+
+Admission requires Udegree1..2/Vdegree1, one through four original Bezier intervals, internal multiplicity equal to degree, strict opposite plane-side signs, complete chart membership and exactly representable positive derived weights. Tangency, coincidence, partial/zero-sign crossings and unrepresentable products refuse. Work margin for wider weights is limited. Output degree4 requires separately established consumer support. Global binary64 evaluation error, regularity, topology, trimmed Face/Solid, Surface–Surface or general Boolean, STEP/manufacturing and Plasticity parity are unclaimed.
+
+Next native order: source-backed original UV trim and split-Face continuation, then oriented caps and material Boolean. Sole Integration adopts once and reports exact local availability; integrated screen/file/recovery validation is tracked afterward, not a wait gate.

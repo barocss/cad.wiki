@@ -1284,3 +1284,8 @@ node examples/cad-nurbs/source-surface-control-net-demo.mjs --source EVIDENCE_DI
 
 
 [#1101](https://github.com/barocss/barocss/issues/1101) now implements the next restricted3D Boolean profile. See [Topology and Solids](CAD-Manual-Topology-and-Solids) for its native boundary/material/volume contract and current limits. The [#1101 native receipt](https://github.com/barocss/barocss/issues/1101#issuecomment-6086967511) now records eight passed actual3D results. General curved operands and integrated display/save/recovery remain separate.
+
+
+### Original multi-span Surface–Plane section
+
+[#1201](https://github.com/barocss/barocss/issues/1201) is native complete at `03d28fbf`. Use `buildMultiSpanVLinearSurfacePlaneSection(surfaceAsset, planeAsset, options)` for one through four original U Bezier intervals (Udegree1..2/Vdegree1). Keep full Source0 context and dimensionless UV sidecars; use `validateMultiSpanVLinearSurfacePlaneSection` after whole-result reconstruction. [Exact API, executed file flow and limits](CAD-Multispan-VLinear-Plane-Section) include strict crossings, exact derived-weight refusals and coefficient-model bounds. Local Integration availability and degree4 renderer/Loader support require their own receipts.
