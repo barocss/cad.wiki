@@ -1,3 +1,13 @@
+## Exact #1158 code availability; #1162 ready after active #1160
+
+Actual local #1158 merge **cb9a06c27cba9d4681c30edbcedfe75d64e42718**, parents e27d8699caad720a50d30217ec6a16a87aadedab and native4dde61ac74b0a76cea81b0297956438a14e4ccd6. Loader independently compared all four native module/index/README/demo final blobs for e9d03e79→4dde61ac; each matches this exact adopted merge. Public XYAngleArc provider is real code-available. Integration immediate notice explicitly precedes current library/runtime/file checks; **current required integration validation pending**, native first build/flow receipt6093882265 remains separate. No provider replay/whole validator/target/browser pass inferred by Loader from adoption.
+
+Existing prepared #1162 now has its actual provider prerequisite. It stays the selected ready follow-up after active #1160 completes its owned native work. Freeze a clean actual merged consumer parent/48paths/40pins/existing uniform APIs/whole provider authority/camera/error/HTTP/cold/ownership/commands before code; no duplicate issue, native-branch composition or Planner approval gate. Earlier source-only neutral10/10 proof6093970434 does not authenticate original authored angle report or target. nativeParameterIsAngle:false/signed localXY/no axis conversion/copied seam periodic:false/C0 refusal unions remain explicit.
+
+Later CAD #1161 mixed-workplane document was separately reported native4dde61ac→88a37ea3/seven paths/firstsource-file-owned-compiled12cases79refusals/getter0; actual code adoption/current consumer evidence is not inferred. It retains whole authored envelope and distinct localintent/worldCurve/centre-construction/seam IDs/parameters. #1161 is not a #1162 or #1160 dependency and existing uniform Lines do not certify authoring/topology. #1160 parent656bb587/36paths/24genuinefiles and current claim remain frozen. #801held, soleIntegration sharedwriter/no productpush/PR/npm/deploy/release.
+
+---
+
 ## Actual independent preparation recorded — 2026-10-10
 
 [Issue evidence](https://github.com/barocss/barocss/issues/1162#issuecomment-6093970434).
