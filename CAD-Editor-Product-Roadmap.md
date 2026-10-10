@@ -1509,3 +1509,16 @@ ACCEPTANCE finalsamecleanhead affectededitor type-check/build:library+appbuild, 
 
 
 Pre-edit scope correction after preserved compiled001 failure at clean9672c3bf: include NINTH owned path apps/cad-editor/flows/compiled-checkpoint.mjs. Its published declaration consumer hard-coded the old CadEditorCandidate kind union and refuses the new duplicate kind (TS2322), before browser startup. Replace only that stale fixture kind with CadEditorCandidate['kind'] and compile-check new exported options/method/selectionTarget/presentation. No product API/semantics change or other old flow edit; native product7blobs remain unchanged. Preserve original failed diagnostics and rerun same clean final child affectedbuilds/source+compiled. This minimal consumer fixture compatibility repair is frozen before edit.
+Independent body duplication is native complete at **d6edd1e1a4eace0edd31815c55887979b608bec2** from **88ce38a7012633900615faa2ddf40057202efb55** (two local commits, nine exact owned paths including the pre-edit frozen declaration fixture repair).
+
+Objects Copy icon and Edit > Duplicate body copy the entire accepted Source0 asset byte for byte to separate generated asset/body IDs. Only actual native Viewer admission commits copied source, selected copy and one history entry. Structural Undo/Redo restores inventory/presentation with fresh accepted asset revisions; ordinary same-inventory history retains its old behavior. Existing Canvas Move edits only the copied asset. Copies initially overlap.
+
+Final affected editor type-check, build:library and app build passed0. Headed source002 and full-public compiled headless002 passed all seven stages at the same clean child, pageErrors[]. Actual Surface full-source copy, native affine copy-only Move, real captures/raw/decision/Help/replacement guards, four-display refusal, real unsupported whole-asset display refusal with frame rollback, genuine Download/fresh Open/re-edit and focused quintic full-Model4/65samples/nullDocument/body[] were checked. CPU-only refusal probes are labeled separately. Canvas/session/Viewer mount counters and camera retention were observed.
+
+First compiled001 TS2322 is preserved: the old published declaration fixture hard-coded the former candidate union, before browser startup. The frozen ninth path now references the public candidate kind and compile-checks duplicate API/options/optional fields. No product runtime fix was needed; all seven product blobs are unchanged from9672c3bf. Source001 PASS remains preserved.
+
+Immutable handoff: /Users/user/.barocss-ai/v3/evidence-cad-editor-body-duplicate/handoff-1311-d6edd1e1.json
+SHA256: 447328945b90b5700558d8f76de36017d8b59a4d3b608fc5762217a5dca30aa1
+Verification SHA256: ab502601fdf17b0cb9b505d5cb7dbe3098479bd754ed4efbab54b4aa705be2af
+
+Sole Integration should reconcile this exact native delta once and preserve already adopted1265/1291 app UI and1282/1292/1303 Inspector composition. This implementation leaf remains open until actual serial adoption. Required later currentRoot checks stay1254/674; no currentRoot numeric/OSIME/GPU allocation/recovery/commercial parity/publication/release PASS is claimed. Native limits remain4assets/16bodies/display4/history20states8MiB; no linked-instance/assembly/generalSolid copy.
