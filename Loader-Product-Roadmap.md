@@ -2354,3 +2354,7 @@ Record exactclean parent→child/59committedhashes withfirstNode/browser scope i
 ## Current Root merge-priority checkpoint — 2026-10-10
 
 Actual1151/1138/1142 code is adopted. Source/published maps33 retain all previous31 and add Babylon/Pixi uniform Curve entries. Current interop library build first0; current individual target checks remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1160 selectedBabylon adopted with source/publishedmaps34.1162Arc browserOWNED mismatch64fields is real portability blocker; no completehandoff/forcedtolerance. Currenttarget/types pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.

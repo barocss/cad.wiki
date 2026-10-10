@@ -502,3 +502,7 @@ New exactlocaladoptions independently checked from actualGitobjects/allnativechi
 #1174 frozen BEFOREcode fromimmutable1166native4610: namedpickQualifiedFace/copiedfullSourcepins/derivedtriangle-depth-approxambiguity; publicwholeScenevalidate/tessellateSurface/prepareMesh/prepareCamera, once-scale+translate, exact1063numericpolicysharedinternalextraction, strictcurrentCSS/lifecycle. Eightownedpaths/disjointcore-host/rootbuildactual; no provider/root/config changes. [Exactcontract](Viewer-Qualified-Face-Screen-Inspection). No implementation/actual proof yet. Prior1080 anomaly remains unconfirmed and separate.
 
 Before-code1174 receipt: https://github.com/barocss/barocss/issues/1174#issuecomment-6094610216
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1132/1137/1141/1145/1154/1157/1166 measurement chain and1063 Shellpick adopted in exact feature order. Current example/SDK runtime/GL/measurement pending;1174 WIP preserved. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
