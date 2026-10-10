@@ -1,3 +1,144 @@
+# #1362 FINAL public product before-code contract
+
+**FINAL before-code contract. Public SDK/source/emitted/file/type/build acceptance UNRUN at publication.** Root authorizes exactly thirteen isolated product paths after this contract is published in Issue and Wiki. Root owns first gates and native handoff. #1325 native314de8f3 is handed to Integration; its exact adoption is pending. Three disjoint writers may implement #1362 after publication.
+
+## Immutable availability and actual private result
+
+Pin managed parent **d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, `/Users/user/.codex/worktrees/source-curve-knot-loader-1362/barocss`, branch `codex/issue-1362-source-curve-knot-ingestion`, easylogic. Actual CAD1353 adoption `e95eaeda → d9a4a620` contains native `ed5084bc → 6be84ff2` and exact leaf blob `67e06f8699a4f12ac30d37e5d9224a3ac11bfcef`. Baseline11458 tracked hashes, current38 development/published maps, Node22 offline frozen install0 and own CAD/interop dist absent were recorded before private execution.
+
+Read `private-first/first-execution.json` and signed `summary.json`: FIRST Node22 exit0, empty failure field, measured elapsed255.312667ms (not a performance guarantee). Actual ordinary-public source closure186 CAD+1 interop/0dist/no aliases or renderer peers. Exactly four positive whole-validator calls and four predeclared negative whole-validator calls; five codec controls/getter0. No outer positive insertion, direct D0/D1 evaluator, producer demo or renderer replay. Whole candidate/report/copies/signed cold files/original pins retained.
+
+| Case | Stored observations | Original→refined poles | Numeric -0 paths | Ideal oracle | Actual stored exact |
+| --- | ---: | ---: | ---: | --- | --- |
+| main | 9 | 8→9 | 18 | true | **false** |
+| quartic | 5 | 5→6 | 18 | true | true |
+| c0 | 5 | 10→11 | 40 | true | true |
+| capacity | 128 | 63→64 | 685 | true | true |
+
+Private decoder/copier values per pass1038/783/868/5880, maximum depth7/record27/array128/string2727. Raw/canonical signed UTF8 bytes15053/10710/11381/70643 exactly match originals; Unicode makes UTF16 eight units shorter in each. All actual mutable intersections0. Reuse old fixed 2MiB/1M codec unchanged; no new codec or capacity profile is needed.
+
+## Exact thirteen owned paths
+
+Under `packages/barocss-cad-interop/` only:
+
+1. `src/source-curve-knot-insertion.ts` — public reader/types/profile/error wrapper.
+2. `package.json` — ONE optional `./source-curve-knot-insertion` development and published JS/DTS map, current38 preserved→39.
+3. `README.md` — entire current parent prefix plus the exact Root-frozen suffix once.
+4. `examples/source-curve-knot-insertion-native-verify.mjs`.
+5. `examples/source-curve-knot-insertion-native-contract.ts`.
+6–13. `examples/source-curve-knot-insertion-native-data/` with the eight exact filenames below.
+
+Root owns manifest/README/first gates/commit/Issue/Wiki. SDK writer owns one file; verifier writer owns one; typed consumer/data writer owns nine. All are on the same isolated immutable parent and must not revert others. Writers run static syntax/diff only, then STOP. No root barrel/CAD/SDK renderer/transport/old codec/lock/policy/dependency/old example changes. Root freezes the exact40-line suffix SHA0448eda99859e5243ab9d1bdf1230c56dcae4cce2c3373e164a54fdca01027bb; original full parent README is preserved.
+
+## Exact two functions and four output fields
+
+Optional public entry: `@barocss/cad-interop/source-curve-knot-insertion`.
+
+- `parseBaroCadSourceCurveKnotInsertion(text:string):BaroCadSourceCurveKnotInsertionRead`
+- `readBaroCadSourceCurveKnotInsertion(input:unknown):BaroCadSourceCurveKnotInsertionRead`
+
+Result EXACT `{native,validationReport,profile,sourceText}`:
+
+- `native`: independently copied complete mutable CAD `SourceCurveKnotInsertionResult`, exactly `request,source,originalModel,model,originalCurve,curve,provenance,report`.
+- `validationReport`: actual public `validateSourceCurveKnotInsertion` returned `SourceCurveKnotInsertionReport`, recopied independently and value-equal to native.report. Call this matching whole validator ONCE per eligible admission. Retain supplied complete copied candidate; do not replace it with a DTO rebuilt from only request.
+- `sourceText`: exact original immutable admitted text, including formatting/newline; owned-data admission null. No invented serialization.
+- `profile`: shared only if deeply frozen, with exact fields below. No profile metadata inside native or report.
+
+Discriminator is ONLY `native.report.schema === 'barocss-source-curve-knot-insertion-report'` and version0. Require exact eight-field root after descriptor-safe copy, before native work. There is no invented outer format or Source0 extraction. Keep request.source as complete original text and source as separate complete candidate text. Models remain in original order, including unrelated Curve/Surface siblings and the selected ordinal.
+
+Actual request fields/source version/knot/domain/multiplicity, three exclusive UTF16 AST patches, untouched source ranges/comments/Unicode/CRLF, original/refined Curve coefficients/weights/knots/IDs/provenance/homogeneous steps/preservation/full report remain unchanged.
+
+## Deep frozen profile — exact field names
+
+```text
+schema: 'barocss-source-curve-knot-insertion-ingestion'
+version: 0
+nativeSchema: 'barocss-source-curve-knot-insertion-report'
+nativeVersion: 0
+sourceFrame: 'authored-xyz-no-axis-conversion'
+lengthUnit: 'mm'
+parameterFrame: 'original-native-curve-parameter'
+ownership: 'independent-copied-cpu-data-gc'
+limits: {utf8Bytes:2097152,utf16Units:2097152,values:1048576,depth:64,recordFields:64,arrayElements:8192,stringUnits:262144,keyUnits:128}
+capabilities: {nativeSourceInsertion:true,copiedWholeReceipt:true,renderer:false,url:false,byteInput:false,publicSerializer:false,dispose:false,genericRefinement:false,globalShape:false,globalBinary64:false,g1g2:false,topology:false,solid:false,manufacturing:false,editorDisplay:false,persistentTopology:false,publication:false}
+```
+
+Nested limits/capabilities are readonly and frozen. Native/report mutable data cannot alias input, each other, another admission or mutable profile values. Strings may share as immutable primitives. CPU data is owned by GC; there is no public dispose, serializer, unchecked validation token, URL/async/byte overload, renderer construction or insertion operation in this reader.
+
+## Codec and actual errors
+
+Use adopted private `qualified-body-json.ts` READONLY SHA `451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683`; parse/copy returns `{value,metrics}`. Raw UTF16/scalar UTF8 guards precede grammar. Preserve finite represented binary64/-0 and canonical validated primitives/newline. Duplicate decoded keys/scalar Unicode/BOM/comments/trailing/nonfinite JSON reject. Plain/null records/dense arrays/own enumerable data only; key/prototype guards before values, getters0, no cycles/hidden/symbol/foreign/unsupported own values. Acyclic aliases copied per occurrence. Per-pass work is not combined native reconstruction work. No safe-integer or global decimal policy; no universal Proxy side-effect guarantee.
+
+Public `BaroCadSourceCurveKnotInsertionReadError` plus same-name const/union `BaroCadSourceCurveKnotInsertionDiagnosticCode` with EXACT `INPUT|JSON|OWNED|BUDGET|SCHEMA|NATIVE`, message≤1024. Wrong API kind INPUT; codec actual errors retain their code and exact codec error as cause in this new primary class (no primary Body error leak); shape/report schema/version SCHEMA; actual whole validator failure NATIVE with exact `SourceCurveKnotInsertionError` cause object and any deeper actual cause retained. Do not invent a native OWNED code for every malformed caller; preserve actual native diagnostics.
+
+Four private measured ownership controls all actually returned `SourceCurveKnotInsertionError/OWNED`, no nested cause, message `Source Curve knot insertion: Owned source, Models, coefficients, patches, native observations, counts or sizes changed`. Public wrapper must keep that object as cause, not replace its name/code/message.
+
+## Original pins — eight immutable files /259171 bytes
+
+Directory `/Users/user/.barocss-ai/v3/evidence-source-curve-knot-insertion-cad2/demo-output/`.
+
+| File | Bytes | SHA256 |
+| --- | ---: | --- |
+| main.result.json | 15053 | `3a57ad95493787359b449d1f238678729738fdcf105ec5e45863afb3f3420931` |
+| main.independent-math-oracle.json | 29914 | `69c54eaae68744b53603aa738c1c87730986257805573ed65acf3a7db8a389f7` |
+| quartic.result.json | 10710 | `70f3cbb79b2eec332f5429627fc3c995bf1b0bf822e74f06eefc9fe46a101eb4` |
+| quartic.independent-math-oracle.json | 10189 | `870cbd9f60db496f0e7dec6335fdddfd94f0e135b2c4183bda34891de8dac7cc` |
+| c0.result.json | 11381 | `8c5f3880a5754bade66e42c55c43eedffcecf5c84b896a971ad880ac28af5256` |
+| c0.independent-math-oracle.json | 9961 | `18d6a9b14a7b807d79b6622a7ad0dfc3d20a79841bc49778278ee6fb93fa0555` |
+| capacity.result.json | 70643 | `918142d080497fc95949e0199fd4f7f92036df1107e4fa933e0b91d0c78a5566` |
+| capacity.independent-math-oracle.json | 101320 | `40aeb35466e2e7800324b4bdc40d42c2aaad4b67a263cd8cef39c8b0d2717188` |
+
+Oracles are retained independent comparison data, not four more native admissions and not new reader output fields. Preserve every rational coefficient/residual. **Ideal whole homogeneous identity true does not make actual stored main coefficients exact**: main actualStoredExact false; other three true. Native geometricValidity/not-certified and all false globalShape/globalBinary64/G1G2/topology/Solid/manufacturing/editor/persistent/publication flags stay false regardless of oracle outcome.
+
+## Observation schedule and honest counters
+
+Preserve all **147 stored ordered stations** (9+5+5+128) and their full before/refined D0/D1 unions and reported differences. They are the union of original/refined knot-span breakpoints and representably strict midpoints; do not rebuild from refined-only spans, use Set that erases -0, add uniform sampling or recompute report maxima. C0 and capacity native refusals retain actual name/reason/value:null and relativeDerivativeDifference:null. Capacity retains old midpoint0.5 plus inserted knot0.125/new midpoints0.0625/0.5625. ParameterMap remains identity u=t/d1Factor1.
+
+Stored author report counts294 D0/294 D1 attempts/170 evaluated/124 refused describe native author observations. The reader/consumer makes no separate direct D0/D1 calls. Whole validator internally reconstructs genuine native work; don't claim total native D0 execution is zero or transplant stored counts into a Loader telemetry ledger. Static matching-validator callsite count and explicit public consumer attempts are different evidence.
+
+## ONE bounded product flow — twelve successes, sixteen refusals
+
+For main→quartic→c0→capacity, each original result file goes public textparse→owned read→private admitted native-only signed save/reopen through public textparse: **12 successes** and12 eligible public whole-validator calls. Save four files with -0 tokens/newline and require exact original bytes/SHA. Four oracles are compared whole to their matching native data and retained; not extra validator calls. Whole eight fields/report/provenance/source/Model3/siblings/Curve/domain/parameterMap/stations/unions/preservation/quality/caps/sign paths/sourceText/profile must agree. Test input/native/report/cross-read mutable intersections0 across66 admission pairs; local mutation cannot change other accepted/reopened data.
+
+Freeze the following exact **16** refusal slots; all are product UNRUN until Root FIRST:
+
+| Slot | Exact action | Expected public phase/code |
+| --- | --- | --- |
+|1|parse input0|INPUT; no native|
+|2|read input0|INPUT; no native|
+|3|parse malformed `{`|JSON; no native|
+|4|parse decoded duplicate report key including escaped key spelling|JSON; no native|
+|5|parse escaped lone surrogate `"\\ud800"`|JSON; no native|
+|6|parse nonfinite number `1e400`|JSON; no native|
+|7|raw UTF16 text length2097153|BUDGET; no native|
+|8|raw text `é` repeated1048577 (UTF8 2097154)|BUDGET; no native|
+|9|own enumerable report getter on fresh whole main, getterCalls0|OWNED; no native|
+|10|fresh whole main request references its own root (ancestor cycle)|OWNED; no native|
+|11|whole main report.schema='unknown'|SCHEMA; no native|
+|12|whole main report.version=1|SCHEMA; no native|
+|13|fresh main source += ASCII space|NATIVE; exact measured OWNED cause|
+|14|fresh main provenance.patches[0].replacementText += ASCII space|NATIVE; exact measured OWNED cause|
+|15|fresh main curve.controlPoints[0][0] +=1|NATIVE; exact measured OWNED cause|
+|16|fresh c0 report.observations[2].refinedD1.reason += ' changed'|NATIVE; exact measured OWNED cause/value:null retained|
+
+Total28 public attempts/12 successes/16 refusals per source or emitted flow; expected eligible direct whole-validator attempts16 (12 positive+4 ownership negative). Guard paths have no eligible native call. Record static one-callsite ordering and real public attempt ledger; do not fabricate a dynamic kernel counter. Preserve accepted whole values/references/signs and literal files after EACH refusal. Keep first actual errors and stop unexpected acceptance; no mutation search, native36+16 campaign or extra D0/D1 replay. Canonical own-data 2MiB quota remains enforced by the reused codec; this bounded set does not add an unmeasured canonical-over-cap campaign.
+
+## Root completion and author scope
+
+Root freezes13 paths, full parent README plus exact suffix, current38 maps plus leaf39, old codec/rootbarrel/all11456 unowned baseline hashes and original pins before FIRST source. Source CPU/file uses ordinary public entry before own dist and no aliases/renderer peers. Then affected CAD build/type and interop build/type/lint; actual emitted-only public JS resolver and strict selected NodeNext/noEmit/skipLibCheck declarations/maps39, no src fallback. Repeat the identical12+16 file/copy/oracle flow. Compare whole signed raw source/emitted data/reports/profiles/error/cause/file witnesses with Object.is; no ID/numeric/certification normalization. Measure new graphs/typed/generated counts, don't copy private187. No full-repo/provider/renderer/old-entry campaign.
+
+Product/native completion, exact scoped local adoption and current composed #1254/#674/SaveOpen/recovery/release remain distinct. Root commits exact clean parent→child/13 paths and posts ONE live674 native handoff. Integration alone adopts current full README suffix/new optional map while preserving later entries; close only after exact scoped adoption under current lifecycle. #801 HELD; no product push/PR/npm/deploy/release.
+
+Publication baseline: no product code written or function/build gate executed. Writers may now implement only their assigned paths, Node22 syntax/transform/diff ONLY then STOP. Root owns FIRST functions and all semantic gates.
+
+Before-product-write documentation correction: the same40-line README suffix now describes the fixed optional reader and example; draft/proposed wording removed. Initial draft SHA5c7be67d remains in preserved external draft. Final suffix SHA0448eda99859e5243ab9d1bdf1230c56dcae4cce2c3373e164a54fdca01027bb. Public functions remain UNRUN before code.
+
+[Before-code freeze](https://github.com/barocss/barocss/issues/1362#issuecomment-6099974655).
+
+---
+
+## Preserved previous contracts and evidence
+
 # Private readiness actual receipt
 
 ## Root first private readiness passed; public product remains UNRUN

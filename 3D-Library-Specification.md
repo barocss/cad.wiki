@@ -1,3 +1,11 @@
+## Planned complete-source Surface knot receipt ingestion #1374
+
+[1374](https://github.com/barocss/barocss/issues/1374) is prepared ahead of actualCAD1363 adoption. Whole8field source/Model/threeASTarraypatch/selectedandotheraxis/stripreceipts/D1C0nulls remain authority. Eight original inputs810965B,1108storedstation Cartesianunion; idealtensor identity vs actualroundednonexact main/secondary/C0 retained. Native4MiB1M differs from oldCurve2MiB1M and mesh4MiB4M, so fullfamilyproposes14paths with dedicatedfixedcodec, unchangedoldprofiles. Startactualadopt→boundedprivatewhole+codecmeasurement→finalIssue/Wikifreeze→12publicread/fileadmissions per source/emitted+frozenrefusals/DTS. No newSurfacewriter/math/tessellation/globalSolid certificate. #1362continues3disjointproductwriters; no Plannerapproval.
+
+## Loader native and next public contract
+
+#1325 native aa25a365→314de8f3 completed and handed to Integration, exact scoped adoption pending. Source+emitted full bits/files match; fiveaffectedgates0/177strictDTS; realprivateThree18Faces passed. Currentcomposed#1254/#674 remainsUNRUN. #1362 public13path contract is frozen beforecode following actualprivate4positive4native5codec readiness. Root ownsfirstgates; threewritersdisjoint. #1342 planned display corrected to existing Surface-only17x9 plus selected-uniform129 originalWorldCurve IDs on completeModel5; adaptive degree1..3cannotadmit degree4cuts. No newSDK/cap widening or invented filledBand certificate. #801HELD/no productpushPRnpmrelease.
+
 ## Loader measured readiness: #1325 and #1362
 
 #1325 real private Three flow passed: full six-Face main/edited/single,18 actual visible Faces, fixed-camera2575 changed pixels, owned18 geometry/material disposal events once, caller retained and double cleanup exactRGBA. This is private target readiness; neutral public source passed9reads16refusals after one virtual sourcefile guard repair. Public builds/emitted/DTS/native handoff pending. #1362 first private whole Source0 knot readiness passed4positive/4OWNED/5codecguard attempts; old2MiB1M unchanged. Final public contract required before product write. Original147station union/rounded main exactness false preserved. No new global certificate; composed#1254/#674 remains UNRUN/#801HELD.

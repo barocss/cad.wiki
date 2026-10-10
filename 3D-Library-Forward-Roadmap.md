@@ -1,3 +1,11 @@
+## Planned complete-source Surface knot receipt ingestion #1374
+
+[1374](https://github.com/barocss/barocss/issues/1374) is prepared ahead of actualCAD1363 adoption. Whole8field source/Model/threeASTarraypatch/selectedandotheraxis/stripreceipts/D1C0nulls remain authority. Eight original inputs810965B,1108storedstation Cartesianunion; idealtensor identity vs actualroundednonexact main/secondary/C0 retained. Native4MiB1M differs from oldCurve2MiB1M and mesh4MiB4M, so fullfamilyproposes14paths with dedicatedfixedcodec, unchangedoldprofiles. Startactualadopt→boundedprivatewhole+codecmeasurement→finalIssue/Wikifreeze→12publicread/fileadmissions per source/emitted+frozenrefusals/DTS. No newSurfacewriter/math/tessellation/globalSolid certificate. #1362continues3disjointproductwriters; no Plannerapproval.
+
+## Loader native and next public contract
+
+#1325 native aa25a365→314de8f3 completed and handed to Integration, exact scoped adoption pending. Source+emitted full bits/files match; fiveaffectedgates0/177strictDTS; realprivateThree18Faces passed. Currentcomposed#1254/#674 remainsUNRUN. #1362 public13path contract is frozen beforecode following actualprivate4positive4native5codec readiness. Root ownsfirstgates; threewritersdisjoint. #1342 planned display corrected to existing Surface-only17x9 plus selected-uniform129 originalWorldCurve IDs on completeModel5; adaptive degree1..3cannotadmit degree4cuts. No newSDK/cap widening or invented filledBand certificate. #801HELD/no productpushPRnpmrelease.
+
 ## Planned next native-family reader — #1362
 
 Root created [1362 complete-source Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) after ALL-state exact-title knot0/refinementonlyclosed792 and native1353consumer audit. Actual1353 code is available at **e95eaeda→d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, nativeed508→6be84ff2 sourceleaf67e06f86 byte-identical. This renderer-free card preserves exact8fieldwholeSource0/Model3/selectedthreeASTpatches/request/provenance/report-onlyvalidator/147stored observations/-0/C0refusals/ideal-versus-rounded difference. Eight authentic result+oracle pins259171B; proposed13paths/fixedold2MiB1McodecREADONLY reuse requires actualprivate measurement. Actual128 capacity stations are ORIGINAL+REFINED union, not refined-only. No new renderer/globalshape/Loftcapacity/G1G2/Solidcertificate.

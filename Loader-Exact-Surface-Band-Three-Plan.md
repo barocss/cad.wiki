@@ -1,3 +1,103 @@
+# #1342 planned display option amendment
+
+Status: PLAN ONLY. Root publishes the final Issue/Wiki amendment and chooses the immutable private execution parent. This draft executes no codec, whole validator, compiler, sampler, target, transport, build or browser. Native code availability is verified; consumer acceptance remains UNRUN.
+
+## Actual available provider
+
+Captured local Integration develop: `92b6f7efb8357ac68f1e6ff758274e457abb9156`.
+CAD1327 scoped adoption: `30dd6457ece38a8513413a7c7ee72017a0b616a9` → `7e96b959746a3fee957644fd1b5ccaf79c992c6c`, a single-parent four-path adoption and ancestor of the captured develop.
+Native range: `7b4341ea6cc9d7959121dcd42bff99102141f9f1` → `876f38fbb21729453fdb5c440322b16564c88307`.
+Native/adopted/current `packages/barocss-cad/src/exact-surface-band-trim.ts` blob is exactly `1e11d440e042e34302132fa64df92019c8fe5c38`.
+The actual CAD public exports and retained eight files are available. Native author checks and adoption do not certify this consumer or its display.
+
+## Correct the current assumption
+
+The present Issue/Wiki proposes `nativeCapacity:{version:1,maximumObjects:16}` plus `CurveDisplayV1` for all five objects. This is insufficient for the retained originals.
+
+Each complete `world.model` has one original SupportSurface and four World Curves, in original order. Both cut Curves have degree4, 17 poles and 22 knots. Both connector Curves have degree1, two poles and four knots.
+Current `native.ts:245` delegates the adaptive-v1 path to `sampleCurveWideAdaptive`. Its actual `curve-wide-adaptive-sampling.ts:335` guard requires degree1..3. Capacity16 changes the object-count budget; it does not change this degree guard.
+No existing adaptive acceptance, error bound or degree widening is inferred. A genuine adaptive refusal has not been executed by this audit.
+
+Replace the proposed display with existing independent Surface-only and selected-uniform public entries. No SDK, export map, compiler, evaluator or capacity change is required.
+
+## Existing public entry/API/type contract
+
+1. `@barocss/cad`
+   - `validateExactSurfaceBandTrim(input:ExactSurfaceBandTrimResult):ExactSurfaceBandTrimReport`.
+   - Retained runtime `ExactSurfaceBandTrimError` / `ExactSurfaceBandTrimDiagnosticCode`.
+   - Types `ExactSurfaceBandTrimOptions`, `ExactSurfaceBandTrimEdge`, `ExactSurfaceBandTrimResult`, `ExactSurfaceBandTrimReport`.
+   - Whole validator returns an independently copied REPORT only. Preserve a separately owned complete original 11-field result. Do not substitute the returned report for the result.
+2. `@barocss/cad-interop/native`
+   - `parseBaroCadSource(source,options)`; `BaroCadParseOptions`, `BaroCadNativeResult`.
+   - Exact Support options: `{sourceVersion:0,countU:17,countV:9,unitsPerMillimeter:0.001}`.
+   - Omit `curveDisplay` and `nativeCapacity`. The existing Surface-only path retains the entire Model5 and four original unrendered Curve IDs; it accepts based on Surface count. Actual geometry admission remains unrun.
+3. `@barocss/cad-interop/native-selected-uniform-curve`
+   - `parseBaroCadSelectedUniformCurveSource(source,options)` and `validateBaroCadSelectedUniformCurveSourceOptions(input)`.
+   - `BaroCadSelectedUniformCurveSourceOptions`, `BaroCadSelectedUniformCurveSourceResult`.
+   - `BaroCadUniformCurveSourceError`; existing codes/options/source/profile/sampling/parameters/positions/segments semantics remain unchanged.
+   - Exact per-Curve options: `{sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129},curveId:<original ID>}`.
+   - The actual profile supports complete source0/mm Models of1..16objects, selected degree1..5,2..64poles,≤70knots, bounded coordinates/positive weights. It retains original selected ordinal, all unrendered sibling IDs, whole Model/source, native domain/parameters/points/intervals and Float32 display positions.
+4. `@barocss/cad-interop/three`
+   - `new BaroCADLoader(supportOptions).parse(world.source)` → `BaroCadThreeResult`.
+   - Existing public `loadAbortable(url,transport)` may retrieve the one complete unchanged world Source0 for a frozen cold flow.
+5. `@barocss/cad-interop/three-selected-uniform-curve`
+   - `new BaroCADSelectedUniformCurveLoader(selectedOptions).parse(world.source)` → `BaroCadSelectedUniformCurveThreeResult`.
+   - Existing `loadAsync(url,transport={})`; `BaroCadLoadTransportOptions`.
+   - Owned original Line geometry/material disposal, caller replacements/children and options snapshot behavior remain the actual existing SDK policy.
+
+Every selection reads the SAME original whole `world.source`; do not extract/rewrite a one-Curve source. There is no new public family or dispatcher.
+
+### Exact original Curve selections, in Model order
+
+| Case | Selected Curve IDs after Support ordinal0 |
+| --- | --- |
+| main | `warp4lo_cut`, `main_right`, `warp4hi_cut`, `main_left` |
+| rev | `warp4lo_cut`, `rev_right`, `warp4hi_cut`, `rev_left` |
+| edited | `editedlo_cut`, `edited_right`, `editedhi_cut`, `edited_left` |
+
+Selected ordinals remain1,2,3,4. Each result retains the other four original IDs. Cut native domain is0..4; connector native domain is0..1. The129samples use the actual original native parameter, not normalized UV, angle or a new arc-length parameter.
+
+## Whole proof and staging
+
+Before any target allocation, verify complete owned band result and separate returned whole report, literal world Source0 association, complete lower/upper parent bindings, all11fields, main/edited original coefficient oracles, original Model5 objects, all40stored observations per family, derivative refusal unions and numeric negative-zero bits. This is three direct whole-validator admissions, not a replay of the native builder/demo or57refusal campaign.
+
+Prepare one complete candidate: Support neutral result plus four selected neutral results of the same whole source. Their independently retained source/model/native coefficients and qualification must agree with the original band. Then create the actual detached Three results, verify every typed buffer, original geometry/material instance, identity pose and source/Face/edge binding. Attach only after all five are valid. Retain the previous accepted collection until candidate preparation succeeds, then release its owned results before the callback/render. Genuine preparation failure releases any actual candidate allocations and keeps accepted data, resources, camera and frame unchanged; no fabricated fault population is proposed.
+
+The Support is the whole untrimmed rectangle. It may extend outside the exact band. The four Lines show approximate samples of original World Curves, not a trimmed fill, reconstructed Edge, adaptive error certificate or Body mesh.
+
+The loop Uses are separate native proof: their order, vertex endpoints, senses and directed intervals may reverse. Natural-parameter Line samples remain in the original Curve direction. Do not reverse coefficients or sample arrays to create a false correspondence. Label the native Face orientation and Use traversal in the readout. Reverse-only input can have the same pixels; pixel change is not a requirement for a proof-only orientation change. Edited geometry requires its own actual observation.
+
+Record actual per-result/child resources and retain original native/CPU arrays after disposal. Use each SDK result's real idempotent dispose; there is no Group.dispose. Any aggregate host Group is caller-owned and is removed/cleared explicitly. Counts, temporary live resources and per-object visibility must be measured, not copied from a planned20pair flow.
+
+## Immutable input pins
+
+Original directory: `/Users/user/.barocss-ai/v3/evidence-exact-surface-band-trim-cad2/demo-output/`.
+All eight file bytes/SHA were rechecked by read-only filesystem access. Total1,101,560B. Inputs are unchanged and contain full parent/source proof.
+
+| File | Bytes | SHA256 |
+| --- | ---: | --- |
+| edited.actual-model5.source0.css |1906|fe015aa76e9adf6f190af4a36b1dd911aad77640f6a4ab8e629162b47e5ca35b|
+| edited.band-result.json |348829|93a1ffe78fa0d96a47ea1b842e075b2eed1926069b6bdef057e8a8b403ad27d6|
+| edited.independent-coefficient-oracle.json |25196|e195c3373776f3ea6d58240af78347d40cb27016be9f5102ab21e04c1a18fddf|
+| main.actual-model5.source0.css |1897|c9c3589c130c2aac68d38eaa64bba53502abbb02f8f30ed465d5c68f78c7ff5b|
+| main.band-result.json |348393|fbd9e91ceddccf4c23543cd115ca9e3d7fe8f0af474b413bf110bb99f23ccfa4|
+| main.independent-coefficient-oracle.json |25159|272993465e132147aac31cf74728453f7e8d5cd747a8903079192b4b8b64d3c3|
+| rev.actual-model5.source0.css |1894|26d7f00185c46c2a4ec5d2638c9cafba0d6d94cd204b736c0f7ea70a4e728e30|
+| rev.band-result.json |348286|2e2b878392d1a4336eb0327d838acb0fce261481ee41c79a106ca4bfdcfb4490|
+
+## Next private contract and completion
+
+Root first freezes an immutable available parent, source maps/dist absence, these pins, call budget, selected options, few exact native/source/binding/getter controls and unique raw log paths. Proposed disjoint external ownership: native fixture/consumer/runner/static record; actual Three host/observer/HTML/config; read-only comparison verifier. The first source closure must use ordinary public imports and actual peer, no old example imports/source aliases/provider positive builder replay. One native pass per saved family, three Surface admissions and twelve selected-neutral admissions are the bounded full original display prerequisite; every count is proposed until Root executes it. Predeclared negatives must stop on unexpected acceptance; no mutation search.
+
+After actual public native/neutral/ThreeCPU and headed original/edited camera-buffer-resource qualification, Root records measured profile, errors/cause/getter0, shader/material/camera, Source0 literal HTTP/pin/cold/transport boundaries and full source/emitted acceptance in the final product freeze.
+The planned product remains16paths: README, seven independent example modules, eight original data files. Existing public entries/maps/root/lock/policy/CAD remain unchanged. Product main→rev→edited→fresh unchanged cold→doublecleanup uses the same saved authorities and retains complete signed data/readout. Actual source/emitted JS/DTS/buffers/camera/fullRGBA/caller retention and real once-only owned disposal remain required. No current target or runtime pass is asserted by this draft. #801 remains held; no product push/PR/npm/release.
+
+[Issue amendment](https://github.com/barocss/barocss/issues/1342#issuecomment-6099974884).
+
+---
+
+## Preserved previous contracts and evidence
+
 ## #1342 provider availability checkpoint
 
 Actual CAD1327 native7b4341ea→876f38fb is now scopedadopted **30dd6457ece38a8513413a7c7ee72017a0b616a9→7e96b959746a3fee957644fd1b5ccaf79c992c6c**, actualsingleparent/fourpaths. RootREADONLYcodecheck confirmed exacttwo native/adopt leaf+demo blobs; wholeCURRENTCADindexprefix retained+ONLYnamedBandAPI/typeadditions. Actualcode prerequisite is satisfied. Loaderwholevalidator/privatefive-objectnativeCapacityV1+CurveDisplayV1/targetcamera/emitted/readiness remainUNRUN; do notclaim renderedBand/filledtrim/Bodymesh. Followactive1340claim;1325truefilledsix-FaceproviderremainsPLANNED. Exactdependency-adoption.json evidence-surface-band-three-loader-plan.

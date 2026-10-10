@@ -1,3 +1,25 @@
+## Loader #1325 native complete; exact scoped adoption pending
+
+Immutable native **aa25a3653922cd50637d5564a7604b2e635a2b44 →314de8f35075364298c4a81e66c5a9d72674a8e1**. Managed clean tree `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`, branchcodex/issue-1325-qualified-body-mesh; easylogic. Exactly12 interop paths/708 additions; no CAD/root/lock/policy edit. Native implementation complete; bounded Issue remains OPEN for exact local adoption and its recorded follow-ups.
+
+Actual public neutral source BEFORE own DIST:187 own files/0compiled/0enginepeer/noalias/no old example. Actual emitted JS:187compiled/0ownsource. Both9read admissions+16refusals/getter0/13eligible whole attempts,36 mutable cross-copy pairs all alias0. Full source↔emitted Object.is3156393 visits/7119 numeric negative zeros equal; full original8fields/request/report/profile/typed F32positions+facetnormals/F64nativeUV/U32indices+3remaps/F64nativegap/18upperYedit preserved. Three native-only signed saved/reopened files equal original bytes/SHA. Original6pins11288189B retained. Conversion gaps stay observed separate native/extra/total, no global error claim.
+
+Actual affected CADbuild/type and interopbuild/type/lint all0. Selected strict actualpublished177declarations/noownsrcfallback/diagnostics0, all39 JS+DTS maps available. All11360 unowned tracked hashes unchanged; old38development+publishedmaps exact and old2MiBcodec451ea4 unchanged. FULL parentREADME+EXACT28suffix lines.466 generated file hashes retained in native-audit.json.
+
+FIRST failures preserved: initial virtualstdin relative filename doubled against resolveDir, exact-self guard refused BEFORE functions; one ABS sourcefile repair, guard unchanged; repairedsourceflow0. FIRSTInteropbuild2 TS7053 atreaderline127; literal key tuple `as const` type-only repair, runtime transform identical; repairedInteropbuild/type/lint0. Initial Root status.trim metadata operation lost leading space/ENOENT before functions; raw porcelain parsing repaired. No donor change, relaxed assertion or native replay campaign.
+
+Separate private Three real headed flow passed main→edited→single→doublecleanup:18visible Faces, fixed-camera2575changedpixels, measuredpeak12/eighteen geometry+material disposal events once/live0, caller246RGBApixels/disposal0/exactcaller-onlyRGBArestored. AllactualGLerrors0/runtimeErrors0. Exact original native/request Object.is1013950visits/2427negativezeros unchanged. Photos actualedited/single/cleanup1800×1282 and fullmainRGBA retained; mainphoto absent dueoriginalbadaria-label locator timeout. See private-three-receipt/audit; this is private target readiness, not newpublicrendererSDK acceptance.
+
+Integration handoff: apply exact12pathdelta only once onto current develop; preserve CURRENT complete manifest/allmapentries and CURRENT complete README. Add only optionalqualified-body-boundary-mesh map and exact28suffix. Other new family/renderer maps may have arrived after nativeaa25; do not replace current package or README with oldnativecopies. Preserve native8fields and frozen4MiB/4M quota/typed .001 contract. No positive native-constructor campaign or whole-root replay. Record actualadopt parent→child and affected verification scope; current composed#1254/#674 remainsUNRUN/#801HELD.
+
+Artifacts `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/`: native-handoff.json/native-audit.json/generatedhashes, original+repairedrawlogs/graphs/summary/threefiles/DTS, privateA/B/C actualreceipts. ProductremotePush/PR/npm/deploy/release NOTperformed.
+
+[Native receipt](https://github.com/barocss/barocss/issues/1325#issuecomment-6099931093).
+
+---
+
+## Preserved previous contracts and evidence
+
 # Private Three actual receipt
 
 ## Root private Three readiness passed; public SDK gates remain separate
