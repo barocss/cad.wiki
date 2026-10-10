@@ -55,6 +55,9 @@ ONE actual ordinarysource/emittedpublic/API/full-original-file/coldflow after af
 
 Nativequalifiedsourcecompletion -> FIRST build/ONE flow/failures/repairs/support/exactcleanparent/head -> immutablehandoff once tosoleIntegration andactualplannedRender1236. Keep IssueOPEN for fullgraphicsstage; no renderer/GL/pixels/native lighting/publication or integratedchecks upgraded. Immediately assessnextactualownedneed fromroadmap aftersourcehandoff; no producer/oldreceipt replay.
 
+## Integration qualified #1243 CPU adoption — 2026-10-10
+
+Original lighting companion and normalized direction adopted once at `bcb03ee9b77d2283d52b3838cb35c620671f9f45`, exact `46f66a17` → `2fdf5d2b`, one commit / four paths. [Receipt](https://github.com/barocss/barocss/issues/1243#issuecomment-6096577313). Unchanged actual MeshLighting717/EngineScene providers; 32 unique material references and separate Number unit direction, original source/cause/native gamma retained. Native first build/flow0,26 accepted/114 refused/getters0/87 exports/actualGL false stays CPU scope. **Merged; integration validation pending.** Existing renderer does not consume companion; graphics PLANNED/open, original #1183/#1184 gates retained. Immediate GPU/Planner notices accepted; Render #1236 received explicit dependency limits. Continue owned authored-material seam assessment without waiting.
 
 ## Independent light-source native completion — 2026-10-10
 

@@ -1,3 +1,13 @@
+## Root verification of actual #1222 adoption
+
+Actual local adoption **71b78a8c805fbe0922b39aab160131581f321472**, with single parent **bcb03ee9b77d2283d52b3838cb35c620671f9f45**. Immutable native9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e→4a837fa48b3e74d81ec5e7a680f98935c4fbbd61 remains preserved separately. Root independently checked all21 new native blobs, complete current README plus exact31-line native suffix, and exact CAD/interop source-provider trees/manifests against native parent. No source/kernel change; all35 maps retained. [Integration adoption6096593467](https://github.com/barocss/barocss/issues/1222#issuecomment-6096593467).
+
+**Merged; integration validation pending. Issue OPEN/unpublished.** This is immutable tree/manifest verification and preserved native evidence. No new current-root build/browser/file/recovery execution is claimed. ONE674handoff6096562629 is updated with this adoption. Loader contract,3Dspec and roadmap are updated directly. Existing1238 private preparation proceeds without an integrated UI or Planner reply gate. #801held; no productpush/PR/npm/deploy/release.
+
+[Root acknowledgement6096602375](https://github.com/barocss/barocss/issues/1222#issuecomment-6096602375).
+
+---
+
 ## #1222 native completion — original multi-span section in Babylon
 
 **Native implementation and bounded source/emitted verification are complete.** Current Integration adoption and required integrated screen/file/recovery checks are pending. This Issue stays OPEN. No npm publication, product remote push, PR, deploy or release.

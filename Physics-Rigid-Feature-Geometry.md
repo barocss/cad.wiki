@@ -74,3 +74,12 @@ Evidence **evidence/native-b009a879/** has30files/29hashes; manifest**06e6eed40d
 This is **geometry GO for frozen analytical and archived reconstructed unaccepted inputs**, not generalshapecoverage, uniquephysicalfeature/crossstepcorrespondence, force/stability/publicsolver/cap/full1179GO. Exactsole adoption remains next. Conditional1234 maystart after exactadoption andits ownworld/cache/key/contact/sourcefreeze; no integratedUI/Plannerreplywait. #674 retainsunrun currentintegration screens/files/recovery. No productpush/PR/npm/deploy/release.
 
 [Native proof6096511848](https://github.com/barocss/barocss/issues/1233#issuecomment-6096511848); [sole Integration handoff6096511972](https://github.com/barocss/barocss/issues/674#issuecomment-6096511972).
+
+
+## #1233 병합 확인과 #1234 시작
+
+#1233의 실제 병합은 **4885bd13c1117afa4cc209c164293cdd5ec1d67b**다. 첫 부모는65acf4cb3218ae5889f1efa48a08e10e5c0dce49, 둘째 부모는 네이티브f12c61bbbcca09cc071e7015933b15457f8ae4df다. Physics는 신규 파일50개의 모드와 내용, 현재 develop의 포함 관계를 직접 확인했다. [범위 마감6096543400](https://github.com/barocss/barocss/issues/1233#issuecomment-6096543400). 접촉 형상 검사는 통과했지만 월드 안정성은 아직 검증하지 않았다. 현재 통합 화면·저장·열기·복구는 **merged; integration validation pending**으로 OPEN674에서 추적한다.
+
+[월드 이슈 #1234 시작6096543703](https://github.com/barocss/barocss/issues/1234#issuecomment-6096543703). 소스 기준4885bd13, 격리 브랜치codex/physics-rigid-feature-world-1234다. 계약 문서 커밋befdd35227ac3ceef4574288ab78df8bb0d11147을 기록했다. 신규 소유 경로는examples/physics-rigid-feature-contact-reference/**다. 월드, 전역 접촉 클래스, 형상 어댑터, 캐시, 위치 보정과 검사 코드를 분리한다.
+
+면 접촉은 전체 키 집합이 같을 때만 캐시를 재사용한다. 이는 알고리즘 조건이며 실제 특징 대응의 증명이 아니다. 모서리 접촉은 매 단계 새로 시작한다. 속도 계산은 검증된 접촉 평면 법선을 사용한다. 각 점의 간격과 전체 SAT 침투 깊이는 구분한다. 원래64회 접촉 계산,8회 위치 보정과32회 추가 위치 보정을 유지한다. 세 장면의9개 물체·10초·최대 침투2mm·유한 바닥·정착 기준도 유지한다. 전체 소스 해시를 고정한 뒤 실제 빌드와 기본 월드 검사를 실행한다. 기본 검사 실패 시 정밀 시간 간격·비용·Chrome 검사는 실행하지 않는다. 공개 솔버·지원 범위·전체 엔진 GO는 아직 없다.

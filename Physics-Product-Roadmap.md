@@ -20,11 +20,11 @@ The completed first target was **bounded interactive assembly preview**, followe
 | --- | --- | --- |
 | 첫 범용 월드 계약 #1179 | 입력 수용 범위만 검증했다. 전체 엔진 검증은 미완료다. | 아래 ENGINE-01부터 ENGINE-05까지 순서대로 진행한다. |
 | 8개 상자 접촉 | #1185, #1191, #1204는 수치 또는 안정성 기준을 충족하지 못했다. 실패 자료를 유지한다. | 접촉 형상과 솔버의 실제 실패 원인을 좁힌다. |
-| 전역 접촉 솔버 #1219 | 면 접촉 전용 모델은 세 장면 모두에서 초기에 실행을 거부했다. 실제 병합83bbaba7를 확인하고 범위 이슈를 마감했다. 물리 품질은 NO-GO다. | [#1226](Physics-Rigid-Manifold-Refusal)의 네이티브 검사에서 접촉점 제거 분기를 확인했다. [#1233: SAT 피처 기반 접촉 형상](Physics-Rigid-Feature-Geometry)의 네이티브 검증이 통과했다. 정확한 병합 후 [#1234: 전역 월드 검사](Physics-Rigid-Feature-Contact-Reference)를 시작한다. |
+| 전역 접촉 솔버 #1219 | 면 접촉 전용 모델은 세 장면 모두에서 초기에 실행을 거부했다. 실제 병합83bbaba7를 확인하고 범위 이슈를 마감했다. 물리 품질은 NO-GO다. | [#1226](Physics-Rigid-Manifold-Refusal)의 네이티브 검사에서 접촉점 제거 분기를 확인했다. [#1233: SAT 피처 기반 접촉 형상](Physics-Rigid-Feature-Geometry)의 네이티브 검증이 통과했다. 정확한 병합4885bd13을 확인하고 #1233을 마감했다. [#1234: 전역 월드 검사](Physics-Rigid-Feature-Contact-Reference)를 시작했다. |
 | 화면과 저장 흐름 | 기존 네이티브 검증과 현재 통합 검증은 별도다. | 미실행 통합 화면·저장·열기·복구는 OPEN #674에서 추적한다. 이 항목만으로 코드 소비를 대기하지 않는다. |
 | 유체·천·연성체 등 | 기존 제한된 결과를 유지한다. 범용 강체 엔진의 완료 기준을 대신하지 않는다. | 강체 핵심 이후 각 모델의 수치·비용·실제 화면 조건에 따라 진행한다. |
 
-#1226은 정확한 병합을 확인하고 범위 이슈를 마감했다. #1233은 접촉 형상의 네이티브 검증을 통과했다. 후속 월드 검사 #1234의 접촉점과 캐시 규칙도 정리했다. #1234 구현은 #1233의 정확한 병합을 확인한 뒤 시작한다. 공개 솔버, 형상 수, 전체 엔진 지원 범위는 확대하지 않았다. 상세 수치와 정확한 커밋은 이 페이지의 각 영수증과 [엔진 완료 기준](Physics-3D-Engine-Target)에 남긴다.
+#1226은 정확한 병합을 확인하고 범위 이슈를 마감했다. #1233은 접촉 형상 검사를 통과했고 정확한 병합4885bd13을 확인한 뒤 마감했다. 후속 월드 검사 #1234를 시작했다. 접촉점, 캐시, 통계, 오류 처리와 품질 기준을 기록했다. 전체 월드 품질은 아직 측정하지 않았다. 공개 솔버, 형상 수, 전체 엔진 지원 범위는 확대하지 않았다. 상세 수치와 정확한 커밋은 이 페이지의 각 영수증과 [엔진 완료 기준](Physics-3D-Engine-Target)에 남긴다.
 
 ## Roadmap checkpoint and extension ledger
 
@@ -740,3 +740,12 @@ SAT 접촉66건은 이전 면 접촉 성공57건과 첫 거부9건의 합이다.
 ## Integration #1233 adoption — 2026-10-10
 
 Private feature geometry adopted once at `4885bd13c1117afa4cc209c164293cdd5ec1d67b`, exact `5a4d02f6` → `f12c61bb`, five commits/fifty new example paths. [Receipt](https://github.com/barocss/barocss/issues/1233#issuecomment-6096534833). Unchanged original Physics providers/1219/1226 inputs and29artifact hashes verified. Native frozen/archive geometry GO (66=57+9 SATinstances/171witnesses/37controls per graph) retains JSONsignedzero and aggregate-count first errors. No world/force/stability/publicsolver GO. **Merged; integration validation pending.** Exact author/Planner notices accepted immediately. #1234 real geometry-code dependency is available; freeze its own world/cache/key/contact/source scope and continue without integrated UI waits.
+
+
+## #1233 병합 확인과 #1234 시작
+
+#1233의 실제 병합은 **4885bd13c1117afa4cc209c164293cdd5ec1d67b**다. 첫 부모는65acf4cb3218ae5889f1efa48a08e10e5c0dce49, 둘째 부모는 네이티브f12c61bbbcca09cc071e7015933b15457f8ae4df다. Physics는 신규 파일50개의 모드와 내용, 현재 develop의 포함 관계를 직접 확인했다. [범위 마감6096543400](https://github.com/barocss/barocss/issues/1233#issuecomment-6096543400). 접촉 형상 검사는 통과했지만 월드 안정성은 아직 검증하지 않았다. 현재 통합 화면·저장·열기·복구는 **merged; integration validation pending**으로 OPEN674에서 추적한다.
+
+[월드 이슈 #1234 시작6096543703](https://github.com/barocss/barocss/issues/1234#issuecomment-6096543703). 소스 기준4885bd13, 격리 브랜치codex/physics-rigid-feature-world-1234다. 계약 문서 커밋befdd35227ac3ceef4574288ab78df8bb0d11147을 기록했다. 신규 소유 경로는examples/physics-rigid-feature-contact-reference/**다. 월드, 전역 접촉 클래스, 형상 어댑터, 캐시, 위치 보정과 검사 코드를 분리한다.
+
+면 접촉은 전체 키 집합이 같을 때만 캐시를 재사용한다. 이는 알고리즘 조건이며 실제 특징 대응의 증명이 아니다. 모서리 접촉은 매 단계 새로 시작한다. 속도 계산은 검증된 접촉 평면 법선을 사용한다. 각 점의 간격과 전체 SAT 침투 깊이는 구분한다. 원래64회 접촉 계산,8회 위치 보정과32회 추가 위치 보정을 유지한다. 세 장면의9개 물체·10초·최대 침투2mm·유한 바닥·정착 기준도 유지한다. 전체 소스 해시를 고정한 뒤 실제 빌드와 기본 월드 검사를 실행한다. 기본 검사 실패 시 정밀 시간 간격·비용·Chrome 검사는 실행하지 않는다. 공개 솔버·지원 범위·전체 엔진 GO는 아직 없다.
