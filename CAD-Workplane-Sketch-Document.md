@@ -1,6 +1,6 @@
 # Authored Workplane Sketch and World Curve Regeneration
 
-Status: #1148 native contract frozen; implementation in progress. Parent a37f02e3/native1147; before-code contract below. Native/integrated/display/Face/Solid/constraints acceptance stays separate.
+Status: #1148 native CPU/API/file complete at e9d03e79. Shared integration and consumer display remain separate. See the executed receipt below.
 
 ## User outcome and actual gap
 
@@ -42,3 +42,13 @@ Official [Onshape Plane](https://cad.onshape.com/help/Content/PartStudio/plane.h
 Actual local583evaluation/update and958affine+owned validation are authority; worldCurvegeometry/source/proofs regenerate perprofile. Everyexisting localpointBinding maps toactualchild coefficients and originalparameterobservation, INCLUDINGold583rectangleclosingpole4/parameter4→firstcornerID. No duplicateclosing row or fabricated C0 tangent. Old64charlocaldocument/pointIDs are preserved; actualCurve/worldIDs48/XYZ&knots10000 intersections refuse withouttruncation. ExistingworldIDs remain stable across updates; new/removedprofiles require explicitbindingsrepair. Genuineempty staysempty; updates rebuildtargetchildren evenno-op.
 
 Authored-only bit-faithful JSON/duplicate-key scanner/builtinparser/nativecold reconstruction and full owned evaluate/update replay are frozen. Profiles8/local128points/local8edits/poly64/childobservations127/aggregate1016/worldbindings136/sourceaggregate4MiB/JSON262144/copy1M caps are explicit; aggregate8x127 doesnotpromise8simultaneous64pointpolylines underlocal128point admission. Allactualchildwork remains in childreports; new wrapper calls are separate. Oneprimaryaffectedbuild/new obliqueplane/LinePolylineRectangle/64poly/C0/file/cold/localpoint+planeedit/bindinglifecycle/empty/atomic/compiled flow; statichelpers only. Implementation in progress; no1148native/integrated/UI/Face/Solid/constraints/pass.
+
+## Executed native receipt — #1148
+
+[Native receipt](https://github.com/barocss/barocss/issues/1148#issuecomment-6093783769): immutable a37f02e33fee4902c36fff7a78ed25a47dcd366c → clean e9d03e79d8d2511c3bdee3437d0e6bba10363b44, four paths/289 added lines. All three commits have verified author and committer easylogic <cyberuls@gmail.com>. FIRST affected library build and FIRST new actual source/file/compiled flow both exit0: **11 accepted cases,69 refusals,getters0,160 source inputs,161 compiled JS files,7 runtime exports+5 public types**.
+
+The translated oblique Line/Polyline/Rectangle case retains three actual local583 profiles, three complete affine958 children, ten point bindings and17 observations. Rectangle keeps five bindings including closing pole4/parameter4→first corner; nine observations preserve three real C0 refusal pairs. Actual64-point Polyline fits127 observations and62C0 refusal pairs. Eight profiles with16points are separately admitted; old128point aggregate still refuses129.
+
+Authored point and plane edits preserve existing world Curve IDs. Removal/addition requires explicit full binding repair; same-transaction reuse of old world ID and retained-ID retargeting refuse. Empty produces zero children; genuine no-op rebuilds all target children. Signed-zero authored-only files, duplicate decoded-key refusal, actual cold rebuild/re-edit, all source recompiles and actual compiled exports/declarations pass in the same flow.
+
+Actual native affine coordinate-bound/product-underflow failures and invalid frame/local/lifecycle/codec/owned inputs refuse atomically. Previous results/files remain intact; actual C0 reasons/tangent/pole/source/binding/count changes fail full owned replay. Evidence directory: `/Users/user/.barocss-ai/v3/evidence-workplane-sketch-cad`; first logs/checkpoint/runtime closure and actual request/result/authored/source files retained. Exact Integration handoff sent once. No shared merge, consumer pixels, editor UI, exact rigidity, constraints, region/Face/Solid, manufacturing or release acceptance is implied.

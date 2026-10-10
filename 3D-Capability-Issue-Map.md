@@ -255,3 +255,7 @@ Each row proves only its named native or display subset. These are existing exec
 ### ENG-02 current signed-axis frame subset — #1125
 
 [Native receipt](https://github.com/barocss/barocss/issues/1125#issuecomment-6092429679): first build/new actual flow passed33cases/61refusals/all24proper rotations/getters0 atd8a49733. Exact owned integer-cell mass fractions transform centroid/centroidal and origin tensors with exactSI/nearest-error/upward and both exact/stored Sylvester proofs; complete parent unchanged. Explicit frame labels and bounded integer translations only. Native complete, Integration handoff once; no whole-Solid assembly binding, arbitrary-angle, general curved properties or whole-group completion.
+
+## Workplane Sketch native update — #1148
+
+[Executed receipt](https://github.com/barocss/barocss/issues/1148#issuecomment-6093783769) adds authored arbitrary proper plane and actual local583→world958 Curve regeneration to SK-01/SK-08. Native e9d03e79, FIRST build/new flow11cases69refusals/getters0/public12; original point IDs/closing C0, stable explicit world bindings, point/plane edits, authored signed-zero files/cold re-edit and atomic failures are verified. [Scope](CAD-Workplane-Sketch-Document). Native-only until sole Integration adoption/checks; no constraint/region/Face/Solid/UI/render completion. SK-03 circle/arc workplane intent and full general feature handoff remain open.

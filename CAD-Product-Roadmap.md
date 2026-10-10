@@ -1,8 +1,8 @@
 # CAD Product Roadmap
 
-## Prepared workplane Sketch construction child — #1148
+## Workplane Sketch native checkpoint — #1148
 
-[#1148](https://github.com/barocss/barocss/issues/1148) and [native workplane specification](CAD-Workplane-Sketch-Document) track an actual missing authored plane/local-Sketch→World-XYZ Curve regeneration/file operation under #531/#547 SK-01/SK-08. Public #583/#958 are available; matching C0 derivative refusals already work, so no new transform provider is inferred. Arbitrary proper frames, original local intent/point IDs versus explicit world bindings, actual affine48/10000 limits and atomic child/file behavior require owner freeze and one actual flow. Wiki ed4a020 preceded Issue creation. This is prepared, not implemented; selected #1147 and native #1139/#1134 remain intact. CAD chooses order; no narrowed commercial target or new approval gate.
+[#1148 receipt](https://github.com/barocss/barocss/issues/1148#issuecomment-6093783769) completes the bounded authored arbitrary proper plane/local Line-Polyline-Rectangle→World Curve API/file operation at native e9d03e79. FIRST build/new flow passed11 accepted cases/69 refusals/getters0/public12. Actual583/958 children, closing corner/C0 states, stable explicit world IDs, point/plane edits, lifecycle/empty/no-op and signed-zero cold files are proven. [Contract and limits](CAD-Workplane-Sketch-Document). Shared adoption and consumer rendering remain separate; SK-01/SK-08 and commercial constraints/regions/Face/Solid stay open. CAD selects the next source-backed roadmap gap.
 
 CAD owns this execution roadmap. The target is an original engine that can support commercial CAD work and act as a foundation for the 3D library family. A completed limited function is not completion of the whole product.
 
