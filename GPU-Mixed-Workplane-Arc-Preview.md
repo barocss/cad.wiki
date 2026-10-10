@@ -1,6 +1,6 @@
 # Mixed authored workplanes and selected Arc previews
 
-Owner: Execute GPU. READY independent composition after native1159. This advances SK-01/SK-03/SK-08 under531/547/660 using actual CAD1161 code, without widening the old linear1159 format or GPU public profile.
+Issue [#1172](https://github.com/barocss/barocss/issues/1172). Owner: Execute GPU. READY independent composition after native1159. This advances SK-01/SK-03/SK-08 under531/547/660 using actual CAD1161 code, without widening the old linear1159 format or GPU public profile.
 
 ## Actual gap, reuse and readiness
 
@@ -45,3 +45,10 @@ Native, exact Integration code availability/validation, this target CPU/file con
 | arc_only_actual_empty_linear_subset | `40f13c9763d1befce2d45e41ad421b0ef1e067220ef8cae29dbe64bd029f4ea0` | `23372a712a5a5fb604ac59da4ff2f63e324b10774aa6ade945f7a5bbbfbb042c` |
 
 These are read-only file/source receipts, not an executed new GPU target flow. Fixture paths are caller inputs; no private source contents are embedded in product code.
+
+
+## Exact implementation claim — #1172
+
+Clean parent2ffb259f66f1a9351fab2b308d60559256d8c314; isolated existing `/Users/user/.barocss-ai/v3/wt/gpu-source-curve-edit-preview`; branchcodex/gpu-mixed-workplane-arc-preview. Actual native1161 code/public API and prerequisites are present, old1159finala6/1149native68dad2 branches preserved. Exactly one new example path as above. Publicformat/profile/schema/API/source/frame/mm/rad/identity/copies/caps/errors/canonicalnativeparameter semantics and pinned7inputpairs/16expectedaccepted14refused/oneflow are frozen before code. Native targets use actualMixedReport; selectors unchangedhost1..4 and17nativeuniform observations. Additional coldprimaryArc radius.valueMM+.25 with identical radius/center/endpoint/worldIDs. Semantic names/source-emittedkeysets are required, cardinalities observed dynamically.
+
+Build exact changed CADdependency and affected GPU once after cleanexamplecommit, then ONE new source/emitted/authoredcodec/nativeWorld/Arcroles/parameters/cold-file flow. No constructor/provider/oldlinearflow replay or new kernel/renderer/typed storage/profile widening. Stage completion and actual first failures/repairs remain evidence-driven; no pass claimed. Actual gh login and Git author AND committer easylogic <cyberuls@gmail.com> checked.

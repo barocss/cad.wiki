@@ -581,3 +581,8 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 [1159 native and export compatibility receipts](GPU-Workplane-World-Curve-Preview#native-consumer-complete-and-additive-export-compatibility-repair--1159) record e27→finala6a79149, originalfirstbuild/flow0 and a narrowly repaired additive-export gate with sameflow0/14accepted20refusals. Bothimmutable deltas handed once; no mixed/GL/editor/publication acceptance. Original linear format is preserved.
 
 [Next mixedArc workplane consumer](GPU-Mixed-Workplane-Arc-Preview) closes a distinct actual source/file workflow using now-shared1161 at2ffb259f: retain mixedauthored local/world/Arccentre-radius/seam roles through existingGPUselected previews and coldre-edit. All-state duplicate/capability checks found no matchingleaf; oneownedexample suffices, no publicAPI/kernel/grammarchange. Exact contracts/pinnedinputs/oneflow and separate completion stages are prepared before code. GPU chooses this nextreadyneed, without Planner execution-order gate.
+
+
+## Ready mixed Arc target #1172 selected
+
+[New1172](https://github.com/barocss/barocss/issues/1172) consumes the distinct actual1161 envelope from clean2ffb259f through existing selected-source previews. Exact original Arc radians/nativeparameter/seam/centre-radius/source/copy/error/cap and one new CPU/file acceptance are frozen; source language and public GPU contracts remain unchanged. It starts immediately after native1159, with no native producer/linear proof replay or unrelated dependency gate. Planner receives only the newnumber/title notice.
