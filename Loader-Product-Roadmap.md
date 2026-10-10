@@ -1939,3 +1939,13 @@ Integration alone reconciles this exact parent→child44-path delta once and rec
 ## #1114 actual Interior observation boundary
 
 [Before-first-gate amendment](https://github.com/barocss/barocss/issues/1114#issuecomment-6092269114): defaultnormalmaterial canalias inner/outer RGBA; zeroallowedremovaldelta. GenuineperinstanceANY_SAMPLES_PASSED onactualfullsceneinnerdraws, actualcounts/not-drawnrows/deletiononce/callbackrestoration/noactivequeries, inner-onlypixels/restoredRGBA. Sameparent183paths/options/geometry/frustum/cameras/nativeauthority; firstfunctionalproductgatesstillunrun.
+
+## Clean-parent preparation started — #1131
+
+Planning Wiki published **e4a8b493196d71fd094bce06be75e1a70ccb1194**: [detailed contract](https://github.com/barocss/barocss/wiki/Loader-Solid-Mass-Principal-Three), [ordered Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), Loader manual and3Dspec/backlog. Exact51 original pins and59 owned paths fixed before product code.
+
+Managed `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, branch `codex/issue-1131-solid-mass-principal-three`, **actual clean merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d**. Required1108beb947f9/11123cf86075/11181a348c77 confirmed ancestors. CurrentAGENTS/HANDOFF/COLLABORATION andeasylogic <cyberuls@gmail.com> checked. Node22 offline frozen install with ignore-scripts exit0, clean tree, protected root/lock/policy hashes frozen, own CAD/interopdist absent. Primary checkout remains unrelated codex/pr-feature-evidence91f027ce with its inherited .playwright-cli/; it was not used as the merged provider base or edited.
+
+Status: **active before-code preparation**, not an implementation or functional/browser/build receipt. No product files changed. Next bind exact public errors/native result fields and actual original bounds to a viable fixed camera, selection transitions and measured resource lifecycle; publish final refined contract in this Issue and Wiki before example code. Preserve density/fullmass/selectedmeasure/units/null/nonunique axes authority. Product1114native proof6092340921 is separate and fixed; it is not a runtime prerequisite or parent composition.
+
+Private `/Users/user/.barocss-ai/v3/evidence-loader-mass-principal-plan/`: issue-draft, queue-audit,51original-pins,59planned-owned-paths, clean-parent-baseline and actual install outputs/exit. #1089 waits actual1078core while1069alreadyavailable;801held. No Planner order/approval request, shareddevelop/root/lock/policy edits or productpush/PR/npm/deploy/release.

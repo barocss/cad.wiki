@@ -36,3 +36,6 @@ Affected CAD build plus one new source/request/result/file/cold/compiled public 
 Preserve first failures and exact immutable native parent/child. Record actual source versus compiled JS/declarations and budgets. Integration alone adopts once; notify GPU and Loader when native and later exact shared code become available, without claiming their adoption. Broad suites/readers/packed/parity/repository campaigns and publication remain deferred.
 
 General rotated/curved Boolean, arbitrary authored boundary curves, mixed feature kinds/reorder/selective regeneration, persistent topology naming, assemblies, drawings and STEP are still tracked in their existing parents. This useful executable feature does not complete those requirements.
+
+
+Tracking: [#1129](https://github.com/barocss/barocss/issues/1129); native CAD owns before-code freeze and its own work order.
