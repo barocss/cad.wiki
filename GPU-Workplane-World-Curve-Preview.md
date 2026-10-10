@@ -1,6 +1,6 @@
 # Authored workplanes and selected world-Curve CPU previews
 
-Owner: Execute GPU. Stage: **PLANNED composition**, not READY implementation. This advances SK-01/SK-08 under [#531](https://github.com/barocss/barocss/issues/531), [#547](https://github.com/barocss/barocss/issues/547) and [#660](https://github.com/barocss/barocss/issues/660).
+Issue [#1159](https://github.com/barocss/barocss/issues/1159). Owner: Execute GPU. Stage: **PLANNED composition**, not READY implementation. This advances SK-01/SK-08 under [#531](https://github.com/barocss/barocss/issues/531), [#547](https://github.com/barocss/barocss/issues/547) and [#660](https://github.com/barocss/barocss/issues/660).
 
 ## Deliverable and existing capability check
 
@@ -74,3 +74,8 @@ ONE new combined ordinary-source and explicit publishConfig compiled flow: recon
 Refuse foreign/duplicate/stale/five-ID selection, invalid count 130, improper frame, missing native binding, tampered whole owned world/source data, tampered preview observations and accessor data with getter calls zero. For the late failure, retain the valid primary native result and three saved previews, change only the third saved preview's first observed X by +1, then stage validation in selected order. Two unchanged previews reconstruct first; the third must refuse actual GPU RECONSTRUCTION before any accepted variable or file replacement. This is a saved-derived-data failure, not a fabricated native-valid/GPU-profile mismatch. Compare actual source and compiled exports/results in this same flow and record exact input/output hashes, first failures and repairs.
 
 Native completion, exact Integration adoption, new GPU consumer completion and publication have separate receipts. No GL/browser/pixels, UI drawing/editing, camera, picking, adaptive accuracy, constraints, region/Face/Solid, persistent topology, global error or release claim follows from this CPU/file card.
+
+
+## Preparation record
+
+Local specification commit 1e714a493bb7f285d2a5bae6d51f68c6e940535c preceded Issue creation. The first two Wiki pushes encountered concurrent remote advancement and were rejected as non-fast-forward; normal fetch/merge preserved other lanes and all published history. Issue1159 was created before the eventual Wiki publication, so its initial phrase “published before this card” was corrected. No implementation claim or product code followed; the exact specification and readiness gates are available before any future code. This is a documentation publication-order correction, not a native build/flow failure.
