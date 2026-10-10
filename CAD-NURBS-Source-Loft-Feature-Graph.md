@@ -203,3 +203,10 @@ Full authored-only Save→coldOpen→re-evaluate, complete Graph/update owned re
 Evidence `/Users/user/.barocss-ai/v3/evidence-nurbs-source-loft-feature-cad2` includes exact contract, checkpointsinitial/retry1, FIRST failure/partial/runtime, final logs/exits/runtime copy, native-handofffourblobs and output manifest. Scope is complete-source authoring and dependent piecewise rational Loft feature lifecycle. G1/G2/smoothLoft/topology/Solid/global numeric/manufacturing/editor/consumer/publication remain excluded. SoleIntegration adopts exact delta once and immediately sends merge; additive index/README must preserve already adopted1319 group. Deferred1254/674 checks do not gate author work. Planner owns once-only qualified GPU/Loader notice. Next common-map translated-strip Boolean remains source/math contract preparation until its before-code Issue freeze.
 
 Completion: https://github.com/barocss/barocss/issues/1316#issuecomment-6098195675 . Integration/Planner delivery tools accepted, exact local merge/read acknowledgement separate.
+
+
+## Exact local adoption — #1316
+
+Integration adopted native `ded1ef68b9877de2b487721bc7228e37daed2865 → 2890765ad18b871f9aa69a3f6106ac6e2617bb91` once at local develop `7b4341ea6cc9d7959121dcd42bff99102141f9f1`. New leaf/demo blobs exactly match native; current index/README retain the exact1316 additions and existing1319/Body/base/end groups. Status: **merged; integration validation pending**. This receipt verifies local Git/source only. Initial demo failure and final qualified native source/update/cold/public flow remain preserved. Current-root Node22/consumer/editor/display/file checks remain pending#1254/#674 and do not gate independent author work.
+
+The own independent-weight piecewise Loft feature and affected-only lifecycle are available from actual merged code. G1/G2/smoothLoft/topology/Solid/global numeric/manufacturing/publication remain open. Next native scope is a restricted common-source-map Y-interval Body Boolean; its contract is being corrected for source-qualified producer-fixed model names before Issue/code freeze. No new Boolean implementation pass is claimed.
