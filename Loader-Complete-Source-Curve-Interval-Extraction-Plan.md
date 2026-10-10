@@ -256,3 +256,322 @@ After recorded postconditions Root retained dc133 branch and switched the same O
 
 Issue: https://github.com/barocss/barocss/issues/1397#issuecomment-6101447124
 ONE674: https://github.com/barocss/barocss/issues/674#issuecomment-6101447351
+
+
+# #1397 SELECTED PUBLIC IMPLEMENTATION CONTRACT — before code
+
+Root selects the exact following machine contract and all reviewed narrow API, profile, messages, paths, inputs, refusal order and gates in the draft below. Draft future/proposed/UNRUN descriptions preserve pre-execution status; selection no longer pending after Issue+Wiki markers are published. Actualfunctions remainUNRUN. Independent review and Root final selection precede product code.
+
+Root found one draft defect: “missing bindings” belongs to another family. This family has no bindings root. Selected control deletes ACTUAL provenance from an independently copied MAIN, counts unchanged. Original unmodified draft8c68721b is preserved externally; no product/harness failure occurred. User typo/removal assignment was already corrected to actual interval extraction.
+
+Actual clean12102trackedSHA/44maps/ownDISTabsent/Node22offlinefrozenFIRSTinstall0/easylogic at1397-public-baseline.json. This isolated author does not include1390, does not borrow its passing checks, and does not mutate shareddevelop/root/lock/policy. Root owns actualFIRST/provider/bundle/build/type/commit and metadata; helpers only owned code/grammar/staticSTOP. No oldprivateproof replay.
+
+```json
+{
+  "issue": 1397,
+  "parent": "0f49268ae9be87debb3a8c290c34ab6189b8f762",
+  "branch": "codex/issue-1397-source-curve-interval-public",
+  "root": "/Users/user/.codex/worktrees/source-curve-interval-loader-1397/barocss",
+  "originalPins": [
+    {
+      "file": "main.result.json",
+      "role": "whole-result",
+      "bytes": 41274,
+      "sha256": "67e432d23d13b6ef76e300a1e08324ad55946d5ab4e1bb1c994936ec61dd9a97"
+    },
+    {
+      "file": "quartic.result.json",
+      "role": "whole-result",
+      "bytes": 17299,
+      "sha256": "7e55bf6ea8a2ec23ea55c0c2997e95ca831520d4f8ec6225b1e3ded7fcc40a76"
+    },
+    {
+      "file": "c0.result.json",
+      "role": "whole-result",
+      "bytes": 15025,
+      "sha256": "2a1606cefeb4f283acc17d4adb22362dad5681fba0d367e87640f5010cf2cd08"
+    },
+    {
+      "file": "capacity.result.json",
+      "role": "whole-result",
+      "bytes": 96382,
+      "sha256": "cba552a6f057419192bd4ebc623952743f2b52193fb5b590975dfa2fe530a745"
+    },
+    {
+      "file": "main.independent-math-oracle.json",
+      "role": "oracle-data",
+      "bytes": 21784,
+      "sha256": "271b83492acfbfda4bc40098189df1141725fd09822479cc1aaf2f21badc4821"
+    },
+    {
+      "file": "c0.independent-math-oracle.json",
+      "role": "oracle-data",
+      "bytes": 1116,
+      "sha256": "8ee28ee3da03a4b4dee3bbb787bdfe13c5a00ac86d9944d488a1280ec95c8357"
+    },
+    {
+      "file": "actual1134-retained-generated-pole-edit-request.json",
+      "role": "edit-provenance-data",
+      "bytes": 1296,
+      "sha256": "fffd8e1d783808bd7303aa6870c0fce7a6017e8ce3969ddf818c902edcd14e24"
+    },
+    {
+      "file": "actual1134-retained-generated-pole-edit.json",
+      "role": "edit-provenance-data",
+      "bytes": 9427,
+      "sha256": "3948ccee76f395d91ca23dab74a1dfdff801cea840202b0a9c580dd49f49726d"
+    }
+  ],
+  "ownedPaths": [
+    "packages/barocss-cad-interop/src/source-curve-interval-extraction-json.ts",
+    "packages/barocss-cad-interop/src/source-curve-interval-extraction.ts",
+    "packages/barocss-cad-interop/package.json",
+    "packages/barocss-cad-interop/README.md",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-verify.mjs",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-contract.ts",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/main.result.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/quartic.result.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/c0.result.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/capacity.result.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/main.independent-math-oracle.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/c0.independent-math-oracle.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/actual1134-retained-generated-pole-edit-request.json",
+    "packages/barocss-cad-interop/examples/source-curve-interval-extraction-native-data/actual1134-retained-generated-pole-edit.json"
+  ],
+  "profile": {
+    "schema": "barocss-source-curve-interval-extraction-ingestion",
+    "version": 0,
+    "nativeSchema": "barocss-source-curve-interval-extraction-report",
+    "nativeVersion": 0,
+    "sourceFrame": "authored-xyz-no-axis-conversion",
+    "lengthUnit": "mm",
+    "parameterFrame": "original-native-curve-parameter",
+    "ownership": "independent-copied-cpu-data-gc",
+    "limits": {
+      "utf8Bytes": 2097152,
+      "utf16Units": 2097152,
+      "values": 1048576,
+      "depth": 64,
+      "recordFields": 64,
+      "arrayElements": 8192,
+      "stringUnits": 262144,
+      "keyUnits": 128
+    },
+    "capabilities": {
+      "nativeWholeValidation": true,
+      "copiedWholeReceipt": true,
+      "renderer": false,
+      "url": false,
+      "byteInput": false,
+      "publicSerializer": false,
+      "dispose": false,
+      "sourceEdit": false,
+      "sampling": false,
+      "genericInterval": false,
+      "genericRefinement": false,
+      "globalShape": false,
+      "globalBinary64": false,
+      "g1g2": false,
+      "topology": false,
+      "solid": false,
+      "manufacturing": false,
+      "editorDisplay": false,
+      "persistentTopology": false,
+      "publication": false
+    }
+  },
+  "rootFields": [
+    "request",
+    "source",
+    "originalModel",
+    "model",
+    "originalCurve",
+    "curve",
+    "provenance",
+    "report"
+  ],
+  "counts": {
+    "primarySuccesses": 12,
+    "primaryRefusals": 15,
+    "primaryAttempts": 27,
+    "primaryEligible": 15,
+    "childSuccesses": 4,
+    "childAttempts": 4,
+    "childEligible": 4,
+    "combinedSuccesses": 16,
+    "combinedRefusals": 15,
+    "combinedAttempts": 31,
+    "combinedEligible": 19,
+    "primaryMutablePairs": 66,
+    "childMutablePairs": 6
+  },
+  "earlyMissingField": "provenance",
+  "codecSHA": "59bd289915d3f9fe13297d876d401b04edccfc69cfa97f01ef54604e11544f78",
+  "priorMaps": 44,
+  "currentMaps": 45
+}
+```
+
+# #1397 public complete-source Curve interval extraction — contract DRAFT
+
+Root selected actual author0f49268ae9be87debb3a8c290c34ab6189b8f762, branchcodex/issue-1397-source-curve-interval-public, /Users/user/.codex/worktrees/source-curve-interval-loader-1397/barocss. Root12102trackedSHA/current44ALLdev+publishedmaps/Node22offlinefrozeninstallFIRST0/easylogic/ownCADInteropDISTabsent recorded1397-public-baseline.json. AddONLYoneoptionalpair44→45. This is availability/setup, NOT publicacceptance. Rootmustpublish selectedIssue/Wiki afterindependentreview BEFOREcode. #1390'sdifferenteeccparent43maps andnative0f9937 are notdependenciesorborrowedpasses.
+
+This draft reads existingcanonicalOPEN1397/Wiki Loader-Complete-Source-Curve-Interval-Extraction-Plan, actualadoptedCADleaf andmeasuredprivateproof. Existing1397 retained; no newIssue. NarrowcanonicalALL-state source-curve-interval-extraction query finds1397/native1378 only. Old792selected≤16poleinterval,1362insertion,1390Loft,1408recipegraph,1345BodyBoolean have different schemas. No product/remote/function/provider/codec/bundle/type/build/browser execution bythisaudit. #1390verifierimmutable.
+
+## Measured PRIVATE proof versus required future PUBLIC proof
+
+Actualprivatebeforecode6101291320/Wiki21a3619/completion6101447124 atdc133: FIRSTrunner0/stderr0/no functionalretry, built-inartifactauditFIRST0. Summary410dc2b6e15692a9740ebff1089507b8bea82f7880ffc910d91185a0c25c2f3e. Fourcomplete8fieldpositives/3fixedMAINnativeOWNED/7codec/getter0, directwhole7. Successfuldecode8/copy19;attemptsdecode11/copy23. SAMEPROCESSsignedcold4 byteexact/0nativecold.189actualCADsource/0Interop/0DIST/0peer/noalias,11827/41pre-postbaselineunchanged. FreshPID/publicSDK/emitted/DTS/build/GPU were UNRUN.
+
+ActualCAD1378 parent413df48a5b9f5fe13f949115261d97221a512050→2e8c683447e9aae289008061d1e2b57b4d35c335 adopted0f17e67278e128f47c6fae03e0a621894f54f264. Native/adoptedleaf73de3b68683f740c04eec3f47ec68fc18c765f28/SHA42c1347be0572b64b058e7c812368b2ff083abf9f0a7b72469f33d98957dae4b. ActualpublicCADvalidateSourceCurveIntervalExtraction returnsREPORTONLY afteroneinternalcompleteextract(originalrequest), allObject.is compare, independentreport snapshot. Consumermustnot call extractor/helper/compiler/D0D1/editor/oracle directly; inheritedwholeworkisreal, not zero kerneltelemetry.
+
+Dedicatedprivatecodec59bd289915d3f9fe13297d876d401b04edccfc69cfa97f01ef54604e11544f78 is BYTEEXACTold451ea4algorithm withONLYfamily names/context, ALL2MiB1Mcapsunchanged. Copyexactbytes tonewsource-curve-interval-extraction-json.ts. Do not widenotherfamilies or importexternalprivatecode inproduct.
+
+## Exact optional API and ownership
+
+ONE @barocss/cad-interop/source-curve-interval-extraction:
+- parseBaroCadSourceCurveIntervalExtraction(text:string):BaroCadSourceCurveIntervalExtractionRead
+- readBaroCadSourceCurveIntervalExtraction(input:unknown):BaroCadSourceCurveIntervalExtractionRead
+
+ExportRead, BaroCadSourceCurveIntervalExtractionReadError, mergedconst/type BaroCadSourceCurveIntervalExtractionDiagnosticCode. SixcodesINPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE; message≤1024. No options/defaults/operations/URL/bytes/publicserializer/dispose/renderer/sampler/uncheckedReadtoken/codec-helper exports.
+
+ReturnEXACTordered{native,validationReport,profile,sourceText}. Native fullSUPPLIED SourceCurveIntervalExtractionResult EXACT8request/source/originalModel/model/originalCurve/curve/provenance/report. TwoModels each3objects, selectedindex1, unselectedCurve+Surface unchanged; no thirdModel/terminal/outerversion. Keepfulloriginal+candidateSource0/comments/Unicode/CRLF/header/IDs/order/knot/weight/pole/bit data. Native andactualreturnedREPORT independentlymutable andinput/crosscall/report independent; ONLYprofile deeplyfrozen/readonly may share. sourceTextEXACTparseJSONtext/nullowned, not reconstructedsource or trustedtoken.
+
+Order:wrongAPIkind INPUT→strictJSONwhenparse→safeowncopy/canonical/occurrence quotas→exactroot8/report.schema barocss-source-curve-interval-extraction-report/version0→ONE actualwholecall→independentactualreportcopy→Read4. Never readcaller.report beforecopy. Dedicatedcodecerrors propagateDIRECT/no same-family rewrap; ONLYwholefailure NATIVE with ORIGINAL actual SourceCurveIntervalExtractionError/cause. No Proxy-guarantee/safeinteger/fraction normalization.
+
+Root tofreeze exactnewwrappermessages:
+- INPUTparse: Source Curve interval extraction text must be a string
+- INPUTowned: Source Curve interval extraction owned data must be a record
+- SCHEMAroot: A complete source Curve interval extraction record with the exact eight fields is required
+- SCHEMAreport: The native source Curve interval extraction report schema and version 0 are required
+- NATIVE: Whole native source Curve interval extraction validation refused the copied data
+
+Private3actualcauses SourceCurveIntervalExtractionError/OWNED, exact Source Curve interval extraction: Owned source, Models, plan, stages, maps, native witnesses, stations, counts or sizes changed; causeabsent. Publicwrapping/earlyguards UNRUN. Realothercauses retainedwhole, no relabel/search.
+
+## Exactprofile proposal
+~~~json
+{
+  "schema": "barocss-source-curve-interval-extraction-ingestion",
+  "version": 0,
+  "nativeSchema": "barocss-source-curve-interval-extraction-report",
+  "nativeVersion": 0,
+  "sourceFrame": "authored-xyz-no-axis-conversion",
+  "lengthUnit": "mm",
+  "parameterFrame": "original-native-curve-parameter",
+  "ownership": "independent-copied-cpu-data-gc",
+  "limits": {
+    "utf8Bytes": 2097152,
+    "utf16Units": 2097152,
+    "values": 1048576,
+    "depth": 64,
+    "recordFields": 64,
+    "arrayElements": 8192,
+    "stringUnits": 262144,
+    "keyUnits": 128
+  },
+  "capabilities": {
+    "nativeWholeValidation": true,
+    "copiedWholeReceipt": true,
+    "renderer": false,
+    "url": false,
+    "byteInput": false,
+    "publicSerializer": false,
+    "dispose": false,
+    "sourceEdit": false,
+    "sampling": false,
+    "genericInterval": false,
+    "genericRefinement": false,
+    "globalShape": false,
+    "globalBinary64": false,
+    "g1g2": false,
+    "topology": false,
+    "solid": false,
+    "manufacturing": false,
+    "editorDisplay": false,
+    "persistentTopology": false,
+    "publication": false
+  }
+}
+~~~
+
+Two true/18false capabilities are metadata, not extractor ornewglobal/storedexact certificate. Nativequality flags stayoriginal. Deepreadonlysame-valuecanaries applyprofile/limits/capabilities/Error.code/DiagnosticCode, native/report remainmutable.
+
+## Limits and full geometry semantics
+
+RawUTF16/rawscalarUTF8 andsignedcanonicalJSON+ONE LF≤2097152, pertraversal1048576values/depth64/record64/array8192/string262144/key128. Strictfinitebinary64/numeric-0/scalarUnicode/decodedduplicates/ownenumerabledescriptors/getter0/plain-null/densearrays/unsupported-hidden-symbol-foreign-cycle refusal/peroccurrencealiases/quotaorder unchanged. No genericquotaframework orotherBody/Curve/Surface/Mesh/Boolean limitschange.
+
+NativeSource0256KiB262144/Model≤16/degree1..5/originaltemporaryoutput≤64poles/knots≤70/cuts≤2/insertions≤5percut≤10total/helper≤2. ProperclosedincreasingORIGINAL-domain subset,atleastoneinteriorendpoint; no fullcopy/sort/clamp/reversal/reparameterization. Identityu=t/D1factor1. Preserve BOTHboundary requested/effective/origin/adoptedOriginalEndpointBits; quarticrequested+0→nativeendpoint/output-0 isnativepolicy, not normalization. C0start-0/capacity[-0,63]→[1,62] fullbitsretained. Native64freshcutneeds65refuses; existingC0directcopy64 legitimate, nofake second-stageoverflow.
+
+Complete stages input/refined/lower/upper/helpercoefficient/sharedpointweight/maps/copiedknotorigins/cutwitnesses allretained. Three storedexclusiveUTF16patches pure-splice source exactly; no newwriter/compiler. Numeric-0 paths18/197/117/1069 exact. CurveD1 evaluatedpoint/derivative; refused-c0/name/reason/value:null. OriginalC0mayrefusewhileclampedoutputevaluates; nullablederivative comparison andungatedone-sidedchild-childdiagnostic stayseparate. No normal/G1G2/tangent/globalcertificate.
+
+Nativeordinaryobservations5/3/3/123(total134), poles8→7/5→5/11→6/64→62. StoredD0+D1attempt292/evaluated160/refused132 include cutwitnesswork, notconsumercounters. MAINoracleideal48zero/stored42of48nonzero/false; C0ideal24zero/stored24zero/true; preservefullDTO/stages/hashes asDATA, no rationalreplay/newflagtonative. Actual1134retainedgeneratedpole0 request/edit onintervaloutput isDATA, not fifthintervaladmission.
+
+## Exact14ownedpaths and8literalpins203603B
+
+Underpackages/barocss-cad-interop:
+1.src/source-curve-interval-extraction-json.ts
+2.src/source-curve-interval-extraction.ts
+3.package.json RootONLY44currentFULLmap+one45thdev/publishedpair
+4.README.md RootONLYFULLcurrentparentprefix+exactmeasuredsuffixonce
+5.examples/source-curve-interval-extraction-native-verify.mjs
+6.examples/source-curve-interval-extraction-native-contract.ts
+7–14.examples/source-curve-interval-extraction-native-data/exact8filesbelow
+
+SDKcodec2+metadata2+verifier/type2+data8=14. Publicsrcleaf andpublisheddist JS/DTS only; noCAD/helper/Rootbarrel/root-lock-policy/dependency/peer/version oroldexample edit/import. Donor evidence-source-curve-interval-cad2/demo-output.retry1 unchanged.
+
+| File | Role | Bytes | SHA256 |
+| --- | --- | ---: | --- |
+| main.result.json | whole-result | 41274 | 67e432d23d13b6ef76e300a1e08324ad55946d5ab4e1bb1c994936ec61dd9a97 |
+| quartic.result.json | whole-result | 17299 | 7e55bf6ea8a2ec23ea55c0c2997e95ca831520d4f8ec6225b1e3ded7fcc40a76 |
+| c0.result.json | whole-result | 15025 | 2a1606cefeb4f283acc17d4adb22362dad5681fba0d367e87640f5010cf2cd08 |
+| capacity.result.json | whole-result | 96382 | cba552a6f057419192bd4ebc623952743f2b52193fb5b590975dfa2fe530a745 |
+| main.independent-math-oracle.json | oracle-data | 21784 | 271b83492acfbfda4bc40098189df1141725fd09822479cc1aaf2f21badc4821 |
+| c0.independent-math-oracle.json | oracle-data | 1116 | 8ee28ee3da03a4b4dee3bbb787bdfe13c5a00ac86d9944d488a1280ec95c8357 |
+| actual1134-retained-generated-pole-edit-request.json | edit-provenance-data | 1296 | fffd8e1d783808bd7303aa6870c0fce7a6017e8ce3969ddf818c902edcd14e24 |
+| actual1134-retained-generated-pole-edit.json | edit-provenance-data | 9427 | 3948ccee76f395d91ca23dab74a1dfdff801cea840202b0a9c580dd49f49726d |
+
+Only4resultfiles eligible; oracle2/edit2 DATA remainnon-admissions, no regeneration/reformat. Allbefore-afteroriginalpins and4signednativepins exact/-0/LF.
+
+## Proposed public file flow and actual FRESH PID, Rootfreeze required
+
+Issueplannedfourroles×parse→ownedread→sameprocesssavedparse=12primarysuccesses. Privatecold0native is NOT publiccold. RootnewtaskrequiresfreshPID, so freezeadditional4childreads BEFOREcode; don't claimprivatealreadydid it.
+
+For main/quartic/c0/capacity: publicparse(original)→read(parsed.native)→native-onlysignedsave→publicparse(reopenedexactbytes). FullObject.is native/report/profile/text/Source/Models/patches/stages/D1/bits. OnefullnormativeRead per4case pluscompact12witnesses/digests;66primarymutableReadpairs0 withfrozenprofileonlyexcluded. Native/caller/report isolation via one deliberate localmutation, restoreoriginalbits beforeallrefusalretention snapshots.
+
+Separateconsumerbundle/actualdistinctPIDchild publicparsesALL4savedfilesonce; PID/parentPID/ppid/argv/rawstdout/stderr/status/signal/error recorded. Child fullvalues+signs+report/profile/sourceText comparedtoorigliteral and6childmutablepairs0. Return compact signedwholeReadhashes/witnesses,parentcomparesfullnormativeReadexpectedhashes. No cache reset/fs reread substitution, no crossprocessref120claim.66primary+6child refs; processseparation separate.
+
+Proposed15refusals below→PRIMARY27attempts=12success+15refusals/15eligible(12+3native). CHILD4attempts/4success/4eligible. COMBINED31attempts/16success/15refusals/19eligiblematchingwhole. Eligiblearithmetic/staticONEcallsite+actualpublicledger not kernelinstrumentation. PIDs/times/RSS/physicalpaths separatepuresemantics.
+
+## Exactly15boundedrefusals beforefirstgates
+
+ThreeprivatelymeasuredMAINwholemutations: $.source appendspace; $.provenance.patches[1].replacementText appendspace withfieldcontrol-points/original416..574; $.report.quality.globalShapeErrorCertified false→true. Wholeoriginalrequest unchanged. PUBLICNATIVEwrap actualOWNEDcause/message above; unexpectedclass/cause/acceptance stopsFIRST, no alternativemutants orprovider38/39campaign.
+
+Sevenprivatelymeasuredcodecs:
+1.spaces2097153 → BUDGET Raw JSON UTF16 code-unit budget exceeded
+2.é1048577 → BUDGET Raw JSON UTF8 byte budget exceeded
+3.escapeddecodedreportduplicate → JSON Duplicate decoded JSON key
+4.smallplainenumerablegetter → OWNED Getter or hidden own data refused/getter0
+5.smallancestorcycle → OWNED Own ancestor cycle refused
+6.RECORDpadding:Array1024 references SAMEdenseArray1024zeros → BUDGET Owned canonical JSON plus newline budget exceeded
+7.RECORDpadding:Array8 SAMEASCIIxstring262144 → samecanonicalBUDGET
+
+Envelopes alreadyRECORDSmeasuredprivate. Combinedaliasexpansion doesNOT proveoccurrence-onlyquota:actualbytecaprefusedfirst. Keepactualmessage/phase, failedtraversal hasno fabricatedreturnmetrics. Privatefirstreceipts recorded before retention assertions mayshowfalse; finalsummary/auditactualretentionpassed areseparate. Directsamefamilycodecerrs, noaddedcausewhereprivate measurednone.
+
+FiveNEWpublicearlycontrols UNRUN:parse nonstringdescriptor-getter object INPUT/getter0;readsmallrootArray INPUT;owned safely copied MAIN with the actual provenance root field deleted SCHEMA;report.schemaunknown SCHEMA;report.version1 SCHEMA. Noextra malformed/surrogate/nonfinite matrix withoutRootamendedcounts. Total15=3native+7codec+2INPUT+3SCHEMA; only3negativecallsreachmatchingvalidator.
+
+AfterEACHrefusal preserveeveryacceptedfullnative/report/profile/text/source/models/stages/maps/coefs/witnesses/D1/signpaths/refsets/original8+signed4pins; candidateinputunchanged/getter0. SaveFIRSTrawreceiptbeforeassert, actualcauseincludingplain diagnostics. No donorrounding/source repair or errornormalization.
+
+## Type, source/emitted gates and completion
+
+Typecontract importsoptionalpublicentry+actualCAD Request/Patch/Result/Report/Model/Curve/CurveD1Result. ExactRead4/actualnative8/REPORT/string|null, allboundarymap/stage/coefficient/nullableD1types; literal8limits/20capabilities/read-onlysame-valuecanaries andError.code+constunion6. Native/report mutable; no .normal/serializer/options/helpertoken. Unknownownedread acceptsunknownatcompiletime: don't addfake expect-error forArray there.
+
+RootFIRSTordinarypublicSOURCE beforeownCADInteropDIST, ABSvirtualprimary+distinctfreshchild/writefalse/noalias/0runtimepeer/noold/privateexampleimport. ActualselectedparentALL44dev/publishedmap preserved+ONE45th. CADbuild/type+Interopbuild/type/lint Rootserial; actualpublishConfigJS+DTSselectedNodeNext strict/noEmit/skipLibCheck/ownsrcfallback0. Same source/emittedindependent31attemptflow/fresh4PID/pins/causes/copies/full4normative signedObject.is anddigests; no nativeID/source/number/boundary normalization. Current1390gates can't certify1397.
+
+Import-inertCLI --mode source|emitted --outputABSfresh/Node22/heap4096MiB/childwatchdog180s/outer240s/128MiBreserve areoperationalbounds, notgeometrycert. PreserveFIRSTrawgraphs/logs/dts/status/signal/time/callledger/coldfileSHA andrepairs. Completion exactcleanparent0f49268→child14pathnativehandoff/scopedIntegrationadoption/FULLREADME+suffix/45maps/actualpublic+typed+fresh-processproof; privateproducer/privatevalidator/Loadernative/root1254/674/GPU/persistence/publication distinct. #801HELD/no productpushPRnpmdeployrelease/newWork/providercampaign. Root publishesfreezeafterreview andallocatescode; thisdraftonlyreads/writesitsownexternal2files.
+
+
+## Root exact additive metadata selection before code
+
+Preserve entire author-parent README prefix and append only external1397-public-readme-suffix.txt:1454B SHA09481d26bf8de5b6f005c56b879a66f10caa0ccc707c58e8b70edbc65e911848. Preserve ALL44development/published maps plus exact ./source-curve-interval-extraction src/dist JS/DTS pair→45; all other manifest fields unchanged. No source code or metadata product writes have happened.
+
+
+Before-code Issue: https://github.com/barocss/barocss/issues/1397#issuecomment-6103461745 . Finalcontract22639B SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88; independent reviewed source-curve-interval-public-contract-independent-review.json7251B SHAe98383c8e851c8a8625085a59034a76aef86cf3627f0568df47842f2561b3756. Actual new SDK/code/source/emitted/type/fresh-process acceptance remains UNRUN.
