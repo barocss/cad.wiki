@@ -512,6 +512,10 @@ Exactae8e9505→a66965e6/two native commits was adopted once at `255fb8cc903e91a
 
 Native002/001 files/RGBA/Help/focus/refusal proof remains author evidence. Prepared compiled checkpoint, separately executed compiled flow/declaration consumer and pure surviving-selection proof remain distinct. First ArrowDown harness failure and real macOS i-typeahead/Tab/probe/popup cleanup are preserved. Current Root builds/UI/file/recovery and new-GPU compatibility are pending; native CLOSED is not their completion.
 
+## Latest Integration Face corner availability — #1110
+
+Exacta66965e6→4601d947/two native commits/twelve paths adopted once at `0881bdeef88092026713e041a609160e432c554b`. [Merge receipt](https://github.com/barocss/barocss/issues/1110#issuecomment-6089522138); [open current validation](https://github.com/barocss/barocss/issues/674#issuecomment-6089522381). No provider/root/lock/dependency changes. Adjacent authored endpoints only, graph/revision/Face/slot/Line/pole binding and actual922transaction remain within existing planar Face profile. GeneralCurve/NURBS/topology/Solid editing is separate. Original interruptedDownload/CONTACTguidance failure, native002/00120stages and prepared-versus-executed compiled states remain distinct. Files have no camera. Current Root build/UI/file/recovery/newGPU acceptance is pending; native CLOSED is author completion.
+
 ## Native delivery checkpoint — CE-P02 parameter lifecycle / #1097 (2026-10-10)
 
 Native authoring is complete at clean child `ae8e9505fbe9cbbb58806b46ed615894343e5708`, parent `6aaefb79a3f0c6f740d6d3dc0037324ff36d2657`, branch `codex/cad-editor-parameter-lifecycle`, ten owned editor/app paths. Fixed CAD/interop/GPU/Viewer trees remain exactly the combined consumer-parent receipt. No provider/shared/root/lock/dependency delta. Native #1093 merged at0aa5ee03 with Integration screen/save/recovery pending is separate. #1097 Integration adoption and post-merge acceptance are also separate, pending.

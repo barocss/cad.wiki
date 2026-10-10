@@ -52,7 +52,7 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078#issuecomment-6087319123) | Native complete `6a64aa81`;11 paths | Own merge pending | 151src/0dist,151distJS/0src,143emitted declarations;5pins/12controls/42refusals/getter0 |
 | [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089) | Prepared;fiveoriginalpins/newThreeuniformadapter+CPUcontext | Wait actual1078core +actual1069builder/wholevalidatoradoption | DrawoneoriginalworldCurve; preserve/coldreopen/fullvalidateoriginalparentSources/twodimensionlessUV charts |
 | [#1100 Curve conversion loss](https://github.com/barocss/barocss/issues/1100#issuecomment-6087261817) | Native complete `be147177`; three paths | Merged `4fffd5c22568f450a0822b70276273b36fa012f1`; integration validation pending | Exact native blobs retained; public source/Three CPU16 refusals/12 controls and builds remain author proof |
-| [#1106 stored trim UV / Three Support](https://github.com/barocss/barocss/issues/1106#issuecomment-6090886360) | Selected; private final contract preparation | Actual1083+1098 available; own target unimplemented |36 pins/3groups/9native queries; whole untrimmed Support Surface and uncertain success |
+| [#1106 stored trim UV / Three Support](https://github.com/barocss/barocss/issues/1106#issuecomment-6090886360) | Active; final contract6091946232/44paths/36pins | Actual1083+1098 available; own target unimplemented |36 pins/3groups/9native queries; whole untrimmed Support Surface and uncertain success |
 | [#1114 complete integer Boolean / Three](https://github.com/barocss/barocss/issues/1114) | Existing prepared future card | Actual1101+1105 available; own target unimplemented | Complete panels/Body/Shell/void/WorldXYZ; final pins/parent/target budget required |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
@@ -1710,3 +1710,138 @@ First primary private positive preparation0/stderr empty, ordinary write:false s
 Independent fixed-source tiny negative audit observed9 real refusals: subdivision17BUDGET, four queries/max3BUDGET, Infinite queryINPUT, colliding IDIDENTITY, options getterINPUT/calls0, changed trim qualityTRIM(causeOWNED), owned Face tamperingOWNED, capacity15RangeError, malformed sourceBaroCadSourceError/compilerSYNTAX. First private observer wrongly expected SyntaxError name; raw failure retained, observer corrected/final0. No product/target allocator correction. Finite outside-chart UV and iteration-cap uncertain/maxSubdivisions0 stay successful states. Whole-source host binding must be explicit; never invent native BINDING or compiler failure for a valid different source.
 
 Next before-code gate: final actual camera, host binding guards, accepted-state transitions, exact negative list/error identities, ownership/peak resources,44paths/36pins and commands in Issue/Wiki; then isolated example implementation and actual HTTP/WebGL2/frame-retention/lifecycle. Private evidence `/Users/user/.barocss-ai/v3/evidence-1106-loader-plan/`. No GPU/browser/editor Save/Open/Integration/publication proof yet. Existing1114 remains future ready without duplicate;1089 dependency/801 hold unchanged.
+
+## Final before-code contract — #1106
+
+Selected existing scoped Loader card after1094 owned completion. Actual clean merged parent **8a751f550e67bb251e717537cb1a160e112eba0f**, managed `/Users/user/.codex/worktrees/trim-uv-three-1106/barocss`, branch `codex/issue-1106-trim-uv-three`. Actual CAD1083 merge96f3aca52e841034c19c3cc1f09e4af396a953a9 and1098 merge14f650de5ec49e1598610a003216cc4ac6476c36 are ancestors. Pending integrated UI checks are not a code gate. No1078/1094/provider author branch composition. Current AGENTS/owner scope/identity checked; easylogic <cyberuls@gmail.com>. Node22 offline frozen install0/tree clean/own dist absent; root/lock/policy hashes frozen. Shared render/kiosk/main Playwright files preserved.
+
+### Exact scope and genuine data
+
+Exactly44 paths below: README plus seven new example modules and36 authentic original input files. No runtime/API/export/manifest/root/lock/dependency/CAD/GPU/Viewer changes. Existing36 byte/SHA table in this Issue is authoritative, additionally fixed below. Consume request.trim directly; do not copy/read three redundant full-trim JSONs. First private clean-parent feasibility160src0dist/36pins/three native groups/nine queries/three real CPU Surface pairs passed, not a product/browser gate. Keep complete original world Source0 Model.version0/eight objects/one Surface/seven unrendered Curves including degree4, two parent sources/Models3 and1, all seven dimensionless sidecars, graph6vertices7edges2loops2Faces and genuine full owned classification. No source/schema8 retagging or parent builder demo replay.
+
+Public `classifyVLinearSurfacePlaneTrimUV(trim,queries,options)` and `validateVLinearSurfacePlaneTrimUVClassification(result)` reproduce exact whole saved results and validate full parent internally. Omitted curveDisplay and public Three/neutral sourceVersion0,countU8,countV8,unitsPerMillimeter.001,nativeCapacity{version:1,maximumObjects:16}; one Mesh64vertices98triangles, original XYZ/Yup at one scale. Match position/normal/_CAD_UV/index buffers to actual neutral output; preserve whole Model/source/order/bits/nativequality. UV readout gives query u/v/ID, qualified Face/source/Surface IDs, chart/cut relation, face classification, method/subdivisions and native quality. Primary u.5,v.30000000000000004 at cap16 is uncertain success for both Faces. Two additional native success controls: finite outside-chart u-.5/v.5 in dyadic yields outside/not-applicable; primary cap0 remains uncertain. These controls do not create target geometry or rewrite nine original queries. No trimmed mesh, UV world Lines/fill/world projection/ideal Plane side/Solid or manufacturing authority.
+
+### Actual fixed camera / one host flow
+
+Canvas900x640,pixelRatio1,antialiasfalse,preserveDrawingBuffertrue, clear0x101b2c. Orthographic left/right±.015,top/bottom±.010666666666666666,near.0001/far1; eye(.025,.026,.04),target(.005,.005,.011),up(0,1,0). Fixed public MeshNormalMaterial/DoubleSide/no lights or object pose/refit; standing caller green sphere radius.00018 at(.017,.004,.012). Private CPU projection of all original Surface vertices lies X[-.2365554,.3122532],Y[-.4993873,.5784223],Z[-.9380660,-.9067550]. First private camera observer inspected group children after dispose cleared the group and failed; raw first failure retained, moved inspection before disposal, corrected camera preflight0. This is a private observer repair, not product failure or pixel evidence.
+
+Initial dyadic load→12 genuine refusals→primary cap16 load→edited-source load→cold complete edited reopening→dispose twice. Exactly4 fresh accepted results/4 distinct geometry-material pairs, peak2 live pairs while candidate staged; final each disposed1/caller0. Validate whole source/bindings/native/neutral while candidate detached; attach/update accepted readout, dispose previous before onChange/render. Reopen re-proves original files/parents/whole classifier and fresh public Three display. Cleanup clears accepted/current state before callback, preserves retained native/CPU data and caller Scene/marker/renderer/camera/canvas. No simulated GL allocation failure or untested candidate cleanup claim. Actual headed flow must observe visible Surface pixels for each case, full RGBA unchanged for refused batch, exact edited cold-reopen buffers/RGBA, old resource release timing, standing marker pixels after cleanup, console and actual GL errors. Camera identity stays fixed.
+
+### Frozen12 refusals and actual identities
+
+Start from accepted original dyadic. Native private preparations already observed real first nine code/name shapes; final host executes all twelve and records actual causes/counters/retention:
+
+1. maxSubdivisions17 → VLinearSurfacePlaneTrimUVError/BUDGET.
+2. four original queries with maxQueries3 → same/BUDGET.
+3. query uInfinity → same/INPUT.
+4. query ID equals original Surface ID → same/IDENTITY.
+5. own options getter → same/INPUT, actual getter calls0.
+6. changed full trim report.quality.solid true → same/TRIM with genuine cause OWNED.
+7. changed owned classification qualified Face ID → same/OWNED through public whole validator.
+8. nativeCapacity.maximumObjects15 → genuine RangeError/no code.
+9. malformed original text `@model {` → actual BaroCadSourceError/compiler diagnostic SYNTAX (SyntaxError subclass; name is not SyntaxError).
+10. valid complete source plus comment differs from request.trim.world.source → example-only LoaderTrimUVHostBindingError/SOURCE_BINDING before target.
+11. altered dimensionless sidecar differs from genuine stored edge.pcurve → same example-only error/UV_SIDECAR_BINDING before target.
+12. public Three countU18 → genuine RangeError/no code.
+
+No fabricated BINDING/allocator cause. Finite chart-exterior,cap0/iteration limit are success. Preserve accepted source/native/owned/readout, Scene children/object/resources/buffer identity/values and exact RGBA. No successful resource pair allocated/disposed by these refusals. Preserve all input bytes/objects. First private negative observer wrongly expected SyntaxError name; original stderr preserved and observer corrected to actual BaroCadSourceError/final0. Product first gate results remain unrun.
+
+### Commands and completion
+
+Node22, ordinary public imports/write:false esbuild, no alias/new conditions/prebuild/custom resolver. Before own builds:
+
+`node packages/barocss-cad-interop/examples/native-trim-uv-classification-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1106-loader/node-first`
+
+Affected build scope: source consumer transform, browser module and Vite config; actual own source/dist counts and metafiles,44 candidate path hashes before/after,36 disk pins/native cold+neutral+real Three CPU/refusal/lifetime tests. Examples-only does not claim library/emitted JS/type publication.
+
+`pnpm exec vite --config packages/barocss-cad-interop/examples/native-trim-uv-classification-three.config.mjs --host 127.0.0.1 --port 5206 --strictPort`
+
+Own headed Playwright CLI Chrome session loader1106, actual HTTP36 byte/SHA pins and9 CSS text/plain/Content-Length, actual source URLs/0dist, fixed-camera first UI buttons above, screenshots visually inspected, read-only window.loader1106.snapshot reports actual CPU/GPU state. No evaluate-driven product actions. Record first failures/repairs; close only owned browser/server. Freeze exact parent→clean child44 paths/committed hashes and record native receipt+sole674 handoff/Wiki/Planner result. Own merged validation/closure remain separate; editor Save/Open/recovery/other engines/packed801/registry unrun. Product remote push/PR/npm/deploy/release prohibited. Existing1089 waits actual1078 core;1114 retained ready future card without duplication.
+
+### Exact44 owned paths
+
+- `packages/barocss-cad-interop/README.md`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three.html`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three.config.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-fixture.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-checkpoint.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-observer.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-verify.mjs`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic_exact.authored-classification-request.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic_exact.owned-classification.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.actual-trim-model8.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.bottom.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.rightLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.rightHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.top.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.leftLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.leftHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.sharedCut.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.original-support-whole.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/dyadic.original-plane-whole.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary_cap_sixteen.authored-classification-request.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary_cap_sixteen.owned-classification.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.actual-trim-model8.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.bottom.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.rightLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.rightHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.top.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.leftLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.leftHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.sharedCut.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.original-support-whole.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/primary.original-plane-whole.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited_source_rebuild.authored-classification-request.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited_source_rebuild.owned-classification.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.actual-trim-model8.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.bottom.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.rightLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.rightHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.top.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.leftLow.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.leftHigh.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.sharedCut.dimensionless-uv.json`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.original-support-whole.source0.css`
+- `packages/barocss-cad-interop/examples/native-trim-uv-classification-three-data/edited.original-plane-whole.source0.css`
+
+### Exact36 original pins
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| `dyadic_exact.authored-classification-request.json` | 90701 | `f19676a4341bb9905f0dc6b621cd905327e2051eb22b4fbcca86d9bfa91c73e2` |
+| `dyadic_exact.owned-classification.json` | 100143 | `c2eef0e1232a6a897fd5565b4a6eea8c26f70db327aa5d47aa5b2eb9c6214a95` |
+| `dyadic.actual-trim-model8.source0.css` | 1078 | `c9ff1774362b447d764afc922aec3043229f064ff48f707124d13a90af4c2e70` |
+| `dyadic.bottom.dimensionless-uv.json` | 192 | `b51156e07b6f385043e7bd45b00bd8c6aff6b595d3283d4e1e8e86c09952314a` |
+| `dyadic.rightLow.dimensionless-uv.json` | 201 | `0936282441de2371600761c7c6853da5c9ec6ce9d79dc81184fde885a7bea869` |
+| `dyadic.rightHigh.dimensionless-uv.json` | 201 | `a0ebea85265209648106a85003a09f8afa25bf229fea839ad31ca5e77730e8f4` |
+| `dyadic.top.dimensionless-uv.json` | 192 | `974dd8d2dd691aca08334151a9e9b3d536fed7b8eb5b69890f59ef675af604b8` |
+| `dyadic.leftLow.dimensionless-uv.json` | 201 | `57fc01fd9936752f66d6c0705b4984934851d3980b78fa56374e87079b7d1a43` |
+| `dyadic.leftHigh.dimensionless-uv.json` | 201 | `754fb8ada8b6c338b13f6fb63e27217d2120d832d07b6516e4d5348b5cdc13d8` |
+| `dyadic.sharedCut.dimensionless-uv.json` | 236 | `ebe950c09687667fcf3c986057753cfa3499db237c2e01752b5bd41f84d0bffd` |
+| `dyadic.original-support-whole.source0.css` | 437 | `240468164d12e9793247a87f1c0539ee2f395223069ae8d03f4d70bf89ac7ba3` |
+| `dyadic.original-plane-whole.source0.css` | 227 | `ec2fb0e6e8e28a733ac7d820c49824aa640e2333a427576f691ab89c0d46ed3d` |
+| `primary_cap_sixteen.authored-classification-request.json` | 105935 | `2f8ebfdaf6c8a33bee6a0b5d31489df1eb51ea2d1c59e7135b21f5c4261c8392` |
+| `primary_cap_sixteen.owned-classification.json` | 121641 | `52d14096d99e1e25039d4de7e5028967dcd17605e0b863829ba3f84709371d6e` |
+| `primary.actual-trim-model8.source0.css` | 1281 | `620c92af37f7566c0e12748e750276fdd372f0f19409fe7be6553c567608a7de` |
+| `primary.bottom.dimensionless-uv.json` | 193 | `fea14e242e674eeea76dfb252b50dbbbac7325ac6814a47c69139c69a1b242b9` |
+| `primary.rightLow.dimensionless-uv.json` | 199 | `5a4dbde13e7258ec74c857676f53eb43c226ba33db5d3e5c6b3a1ca04794305e` |
+| `primary.rightHigh.dimensionless-uv.json` | 199 | `6d71ab4b48ec35d19c762ff8472513c9caffc60cb0e1253302c622296e11427a` |
+| `primary.top.dimensionless-uv.json` | 193 | `651280c49959a6846078493dffb5a6159520f2d70dfdd60a1721781b125df13c` |
+| `primary.leftLow.dimensionless-uv.json` | 199 | `816edf34437041eb7505a7aad7b35c30355bf041c97741edad15cd98451252ff` |
+| `primary.leftHigh.dimensionless-uv.json` | 199 | `cd0304fa577ff08097307b391e34d70d74e15825f51dab230a8c1326c7ed5634` |
+| `primary.sharedCut.dimensionless-uv.json` | 317 | `e6d331bce8a1f3c3f8b54ebe646dbd611d660c3a08ef309fb571d056cd19f9b2` |
+| `primary.original-support-whole.source0.css` | 511 | `ab61f8ba3074f69807868b428c53486ec1ca451bf593ab4c7a81121344ffa31c` |
+| `primary.original-plane-whole.source0.css` | 231 | `e70f44cf151ec1d319ad897b3d60a7b427d23b8de3164877847f627b45285292` |
+| `edited_source_rebuild.authored-classification-request.json` | 103813 | `be1fe3d4447f7dbff7baf84e48ff4b2bd251a8d4d8d48c6d709a96b438c94332` |
+| `edited_source_rebuild.owned-classification.json` | 111889 | `219b2909293459d67a066883911b2a62d5ca80674530581f72532d47fed86109` |
+| `edited.actual-trim-model8.source0.css` | 1245 | `994b3e632ec2490bcfe171e0900be10ac0ef812364db715477de297329230602` |
+| `edited.bottom.dimensionless-uv.json` | 192 | `beb8f618ce1f2f8196e609893ac07ea31cbc1065c646ea217c3c6c2140d4be3e` |
+| `edited.rightLow.dimensionless-uv.json` | 198 | `ea3635f3066145c88ce1f5602bb02748af712ff61c0637563a2540fcdf779574` |
+| `edited.rightHigh.dimensionless-uv.json` | 198 | `5f6721ee58051709234ebd207d337e526462807f46f977fc9d5c18946e35e907` |
+| `edited.top.dimensionless-uv.json` | 192 | `8fc5c0d23f0e798a37b84f3f4b74ac2d117113f0b8c510c8126db3bf01eab896` |
+| `edited.leftLow.dimensionless-uv.json` | 198 | `4c170bf6d53a45c1b4bdfe05ccddadfc4fb939a359310bf89e91e4a422e55340` |
+| `edited.leftHigh.dimensionless-uv.json` | 198 | `6f0fe6147235e19f268f569628ddb1e84392e6dc8110c81ade28982ae2b6e838` |
+| `edited.sharedCut.dimensionless-uv.json` | 316 | `dc33e3e11277cd14f0a23959b7fd64d2e3a6c82dfd1d8d01e4d475535390ceb0` |
+| `edited.original-support-whole.source0.css` | 511 | `38c9ceee0ffbba81c991ec029424d5471dcfed4481e575e8ad92fac86eb0e656` |
+| `edited.original-plane-whole.source0.css` | 231 | `e70f44cf151ec1d319ad897b3d60a7b427d23b8de3164877847f627b45285292` |
