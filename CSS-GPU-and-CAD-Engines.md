@@ -1354,3 +1354,8 @@ Three fresh source chains pass: main h4/exact520 →290 vertices/576 triangles/8
 This certifies indexed closed manifold topology and sampled/display arithmetic only. Parent exact material flags stay in the retained Body. No geometric triangle embedding, exact mesh volume, global approximation error, new Solid/manufacturing, Renderer/Loader or publication acceptance. Actual consumer contracts remain Loader1325/GPU1351.
 
 Sole Integration can adopt this exact delta once. The three new leaf/private/demo blobs must match; compose additive barrel/README groups if current base advanced. Notify the actual local merge immediately; current-root screen/file/recovery stay1254/674. Planner handles once-only qualified GPU/Loader availability. No product push/PR/npm/deploy/release or broad validation. Next source-only candidate: complete-source degree4/5 Curve knot insertion under537; duplicate audit/contract freeze underway, no code/pass claimed.
+
+
+## Exact local adoption1348 — 2026-10-11
+
+Sole Integration adopted native ed5084bc→84b7389c at `aa25a3653922cd50637d5564a7604b2e635a2b44`. All FIVE native blobs match exactly; no composition needed. Code is available to existing Loader1325/GPU1351. Native source/compiled/file/topology evidence is preserved above. Status: merged; integration validation pending. Consumer and current-root screen/file/recovery1254/674 remain separate.
