@@ -32,3 +32,12 @@ Node22 affected GPU build then ONE focused source/emitted/publicDTS/file/cold fl
 ## Scoped setup recovery and implementation stage
 
 Fullcheckoutcreation failedENOSPC/exit128; incompletepath automaticallyremovedbyGit. Same exact branch/path sparsecheckout materializedonlyGPU,CAD,gpu-scene androotfiles,8.7MiB; no other-lane/native/evidencecleanup. BeforecodeIssue/Wiki contract retained. Root public source and separate helper nowimplemented; FIRST Node22GPUbuild0/867.1KiB. Actual source/emitted/DTS/API/file/cold qualification pending, no completedhandoff/adoption/graphics/nativeSphereclaim. [Setupreceipt](https://github.com/barocss/barocss/issues/1379).
+
+
+## Native CPU Sphere authoring complete — #1379
+
+[Receipt6100188184](https://github.com/barocss/barocss/issues/1379#issuecomment-6100188184): clean618d9dca ->2449de36, five owned GPU/example paths. Root and three helpers implemented public admission, lattice, qualifier and private math in separate responsibilities. FIRST Node22build0/867.1KiB/syntax0/ONE source-emitted-DTS-Scene-original-file-coldflow0:112exports12accepted40refused/getter0/reflection2. SHA2565afa16e059b2dbb0775afc2caecb5328bb4b31b2ecb6c8c5c0103265c9b739a8. No product gate failure or repair.
+
+Actual low W4H2 radius2 control13V8tri464B, predeclared trig tolerance, seam bit copies, sector pole UVs, radial normals versus facets, all triangle winding, max16639V32512tri727520B/U16, nonround scalar/F32 distinction, copies/edit/nullroot/refusals/priorfiles and shared two-instance EngineScene/cold Node22 pass. Native generic sampled mesh and source params remain distinct from SDF/nativeCAD/pixels/analytic enclosure. Exact new leaf/helper/example blobs and additive index/manual handoff delivered once to sole Integration; delivery-tool acceptance is not adoption/read. Native COMPLETE; current1254/674/consumers/publication separate.
+
+Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatically removed incomplete new directory; exact branch/path restored with own sparse8.7MiB checkout, no other-lane/native/evidence cleanup. Actual free space537MiB afterflow; no global cleanup. Existing originalIAB policydenials and user-owned server/tab remain protected. Immediate next readiness assessment covers actual new knot provider composition and generic authoring contracts; no old gate replay or graphics availability invented.
