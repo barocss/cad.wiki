@@ -1,5 +1,17 @@
 ## #1369 first-mount API code available; required graphics still blocked
 
+## Independent mounted source adoption — 2026-10-11
+
+- Actual Integration `0c2bfb5faac797e97f728609a5d29a4b6b24330b` adopts native `d59e3773` -> `2181c03e` from actual parent `e43885c9`.
+- ALL SEVEN native/adopted base and child blobs, added/removed line multisets and ordered sequences match. Current fixed shared source retains all seven blobs. No adapted mismatch.
+- Scope remains existing V2/nonempty or Viewport/empty-or-nonempty: one complete update, then accepted original document/TEN/material/light/source generation commit. No first mount or arbitrary switch.
+- Host File intent invalidates before admission; accepted File/inspection cleanup occurs only on success. Current summaries and Dispose order remain exact.
+- GPU backend blob `03d38aad82b796f4bc651de50e38349161aaf1ed`, barrel and README are unchanged before/after adoption. Root Curve scaling/F32 guards are preserved; GPU history is not replayed.
+- Current ignored Root JS and DTS lack `replaceNativeSceneAppearance`. This is source adoption only, not current build/runtime/UI/file/recovery qualification.
+- Original native FIRST source PARTIAL/allhidden oracle error and same-page remaining tail, FIRST compiled proof, setup/npm failures, loss/fatal/physical evidence retain their original provider epoch. No campaign replay or promotion to current Root acceptance.
+- GPU28618c1d complete-mount public code exists; required first graphics remain blocked under original IAB3/52215 denial. Full1369/1375 remain OPEN. No product publication or protected shared WIP changes.
+- Private proof: `evidence-1369-viewer/native/mounted/adopted-1369-mounted-{delta.json,core.md,host.md}` plus root/emitted/provider-isolation observations. Current Root qualification and release remain separate.
+
 [Independent source/code-stage check6101438725](https://github.com/barocss/barocss/issues/1369#issuecomment-6101438725) verifies clean GPU author **28618c1d2f0af8a703287ef593133d9bf0b3a297**, actual source/emitted declarations for `mountPrimitiveSceneFrame` and `mountPrimitiveViewportFrame`, ALL FIVE stage blobs and original API/file result SHA2d71b76af53f0871921028ff5d309976e5c1d8c0cbc6e85795b773decdab5a7c. Earlier783b0e72 remains a separate CPU-only checkout. [GPU receipt6100567808](https://github.com/barocss/barocss/issues/1375#issuecomment-6100567808) is CODE_BUILD_API_FILE_PASS / REQUIRED_GRAPHICS_BLOCKED: actualGL=false, rendererInstances=0. Missing-export statements below are historical at their exact inspected heads.
 
 No provider flow/build replay, first-target retry or product alignment occurred. Original IAB3/52215 denial persists. First material pixels/shader compile/late failure/loss/resources/disposal and arbitrary backend switches remain unqualified. Full1369/1375 stays OPEN;2181 mounted update proof remains unchanged, its exact shared adoption/currentRoot runtime/quality/release is separate.
