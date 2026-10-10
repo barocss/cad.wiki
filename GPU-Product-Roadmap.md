@@ -559,3 +559,8 @@ radians(x) charges two old-IR nodes for x*0.017453292519943295, argument once, w
 [1164 source authoring](GPU-Material-Integer-Power#native-implementation-complete--1164) is native-complete at a8a47ac0 from92c0907b: FIRST affected build0 and ONE first actual source/emitted/cold-file flow0,44accepted44refusals/getters0/54exports. Actual repeated products preserve IR/profile/exports and charge every duplicated base, parsed exponent and multiply; work256/depth16 controls and genuine refusals pass. [Receipt6094039762](https://github.com/barocss/barocss/issues/1164#issuecomment-6094039762), immutable handoff once to sole Integration. No current integration, material consumer, GL/editor or release claim.
 
 Immediate next owned audit at shared656bb587 retains the real1147/1148 code-availability gates for1149/1159. No nonexistent native provider or browser restoration is inferred. New concrete authoring needs can advance independently; no repeated completed receipt or speculative next function follows merely from this Issue boundary.
+
+
+## Integer-power1164 exact code available
+
+[Exact1164 code adoption](GPU-Material-Integer-Power#exact-local-code-adoption--integration-validation-pending) is confirmed at30f1a55a with all three native blobs equal and actual1152 parent available. Stage merged; integration validation pending. One immediate native notice, one bounded local blob check and this stage update; no completed native flow replay or inferred current-head/GL/editor/release acceptance. Prepared1149/1159 keep their own CAD availability gates.
