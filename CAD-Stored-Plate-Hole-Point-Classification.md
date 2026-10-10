@@ -36,3 +36,10 @@ Ownnewnativeleaf/additiveindexREADME/newcad-nurbsdemo inownedimmutableparentchec
 [#1190](https://github.com/barocss/barocss/issues/1190) was created after the Wiki-first specification at ba86c98. The fresh audit covered 954 Issues. Existing #1098 and #650 implement different UV and linear-boundary families. No duplicate provider was selected.
 
 The owned checkout starts at adopted be6a902fe4e5bb9f915a93da6e23a8f8249aa071 on codex/stored-plate-hole-point-1190. Next: freeze the exact API, proof, boundary identity and actual flow contract before code. Parent providers and original files remain unchanged.
+
+
+## Frozen contract and roadmap check — 2026-10-10
+
+[Before-code API and proof contract](https://github.com/barocss/barocss/issues/1190#issuecomment-6095130012) fixes four owned paths, six public runtime names, six types, eight finite queries, full parent/source retention, exact stored conic branches and native boundary provenance. The implementation is active; no build or accepted query is claimed yet.
+
+The owner again required Plasticity-level capability and continuous roadmap checks. This child fills a real material-classification gap for the curved family. It does not close BREP-05. The next selected gap must advance curved operand intersections, original UV trims and split-face/material Boolean. Fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain required. Keep all129 requirements; do not use a narrow child or mesh display as product completion.
