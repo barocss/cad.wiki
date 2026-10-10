@@ -609,3 +609,10 @@ New1353nativeandadoptedd9a4 Curveknotinsertionsupplycompleteoriginal/refined3-ob
 ## READY independent Sphere authoring — #1379
 
 [Exact contract](GPU-Sphere-Geometry), independent sibling of1376 from618d9dca. Public factory missing; actual manually authored control works. Root public admission/manual/final gates, separate lattice and qualifier worker ownership. No graphics dependency or normal/kernel replacement. Original trig/radial attributes versus typed execution, seam/pole ownership and work/error budgets frozen before code. CPU native/adoption/consumer/publication stages remain separate.
+
+
+## Native Plane CPU complete — #1376
+
+[Receipt6100156165](https://github.com/barocss/barocss/issues/1376#issuecomment-6100156165): clean618d9dca ->c34c56ba, five frozen GPU/example paths. Root and three helpers kept disjoint implementation/flow/private math responsibilities. Firstbuild0; diagnostic wording refinement then finalbuild0/867.3KiB. Firstsyntax0. First ONEflow1: three non-round negativeX expected literals were incorrect; originaloperation .3*(1/3-.5) evaluates-.05. Qualifier-only correction, no product change. Same repairedflow/freshoutput0:112exports14accepted76refused/getter0/reflection4/earlyenum0. SHA25606d57b5417d9b2253ddfae874b263d7f5e6b3f2bc304be3ef2e7473b2ae84564.
+
+Actual2x1/nonround/max128 geometry/UV/CCW/copies, two shared Scene instances withX-90ground, source-world raytriangle3/d3/UV[.5625,.25] and real Node22 coldsource/emitted files passed. No graphics/nativeCAD/parity claim. Immutable completed handoff delivered once to sole Integration, tool acceptance separate from adoption/read. No new actual external consumer invented. Next independent Sphere1379 implementation has its own firstbuild0; setupfullcheckout failedENOSPC, Git automatically removeditsincompletedirectory, exactsamepath/branch sparseownedpaths8.7MiB recoveredwithout other-lanecleanup. Actual source/file gate pending.
