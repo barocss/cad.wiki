@@ -148,3 +148,8 @@ CPU/native bytes can remain readable after loss/unavailable, but opening a NEW d
 API-ready USERFILE opening is preferable to another tree math wrapper or unsupported Face keyboard adapter. Root must audit current native profile/File boundary and select/freeze after1318native handoff. If root finds an exact existing file-open Issue, reuse it; no nominal duplicate new API. Provider availability, native author result, exact serial adoption/current Root acceptance/release remain separate.
 
 Prepared UTC 2026-10-10T13:29:20.152489+00:00
+
+
+## Qualified required recovery completion
+
+6099319762 supersedesPARTIAL onlyatcurrentcompositeauthorheads: immutable6fFilehelper+originalnormal/physical/sourcecompiledlossproof unchanged; incomingactualGPU5a6code→exactown70579alignment+Viewerconsumer eb00c34c/6099319471 FOURFIRSTsourcecompiled single-double requirednativefaultgatepassed. Publicunavailable whileGLlive/bothErroridentities/oldCPU-provenance-nativequerykeep/OpenFitblock/Dispose7zero/CLI0; originalfirstfailed1322counterunsaved/logretained/notretro6fstandalonefix/no oldmainphysicallossreplay. Ownimplementation+requiredactualcomplete; exactserialadoptionpending/IssueOPEN/currentRootacceptance-release distinct.

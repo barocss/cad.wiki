@@ -1,3 +1,153 @@
+## Root immutable preparation baseline
+
+Actual managed parent **aa25a3653922cd50637d5564a7604b2e635a2b44**, clean `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`, branch `codex/issue-1325-qualified-body-mesh`; easylogic identity; Node22 offline frozen install0/empty stderr; tracked11362 hashes and all38 development/published maps pinned; own CAD/interop DIST absent. Native1348 exact five blobs adopted from84b7389c; adoption actual parent d6b552f98f4a509611ffce42a65080db063fdda0. No author/provider ancestry inference.
+
+Private script writing may proceed in disjoint external files after this publication. Root alone executes FIRST functional gates. Neutral codec/helper writer owns only external mesh-json.ts plus static syntax; native consumer writer owns only external neutral-consumer.mjs and run.mjs; projection writer owns only external project.mjs. All writers STATIC ONLY then STOP, no function invocation/provider/build/browser/product edit. External private source consumer may use fixed public CAD whole validator, never direct tessellator or producer campaign. Retain true FIRST stdout/stderr/status/bundle and any narrow harness repair.
+
+Root direct calls: exactly3 unchanged whole-validator positives then at most4 predeclared whole-validator negatives; 5 small own-codec guards; neutral projection has no provider calls. LaneC is separately START-PENDING on positive A/B receipts and a Root-frozen genuine camera/session/port contract. Do not launch renderer from this publication. Whole8field native result is the ingestion authority, exact main/edited/single source originals remain unchanged. Further public API/maps/README/errors/product gates require a later final measured contract.
+
+# #1325 Root frozen PRIVATE readiness contract
+
+**Root private preparation contract; all functional measurements UNRUN. Product code remains forbidden until measured limits and the final product contract are published.** This file does not create another Issue or claim a new public API. Existing #1325 is the selected card. Preserve other authors' work.
+
+## Actual starting dependency
+
+Native #1348 `ed5084bcb443e4844524b21bb3ddd315366b2c97 → 84b7389cad5b330917ef3c1560993977d6672a5f` is adopted at `aa25a3653922cd50637d5564a7604b2e635a2b44`, actual single parent `d6b552f98f4a509611ffce42a65080db063fdda0`. Read-only audit independently confirms all five native/adopted blobs. Exact adopted source, not ancestry of the native author commit, establishes availability. Original native handoff reports renderer/Loader acceptance false and integrated validation pending.
+
+Root must select and record ONE clean managed parent containing this adoption and the existing qualified Body reader. Pin HEAD, Git identity, tracked-file SHA baseline, actual full public maps, Node22 install outcome and absence of own CAD/interop dist before execution. Do not reset or write shared develop. A later unrelated develop change is not an automatic new dependency.
+
+## Six literal inputs — no reconstruction or substitution
+
+Directory: `/Users/user/.barocss-ai/v3/evidence-qualified-strip-body-mesh-cad2/demo-output/`.
+
+| File | Bytes | SHA256 |
+| --- | ---: | --- |
+| main.mesh-request.json | 1997510 | `6777a43586cfb0ef6df0f4979f83ec610e37223b98b6294f02cdb8372cb2ae09` |
+| main.mesh-result.json | 2783390 | `30013ca3ff2e04b77388a5c7d5ea2fe1f3ea97c6054089f7491e54ef7ffb2165` |
+| edited.mesh-request.json | 2011904 | `af325a5efddf789fae2c7021db94eb6220fc0a05bf632afeef50dbe96eeb5d65` |
+| edited.mesh-result.json | 2806407 | `241b8ebe23c844f3717110b3d856499ec6e1b6e9cfc5a9aa6a2eda1e40e9bfa0` |
+| single.mesh-request.json | 702431 | `a7cd5e9628940555f6c5c9555491292429536788c4d2dc4af85a3f67dbc3f06c` |
+| single.mesh-result.json | 986547 | `935c30ad1693d27765c6aad0a66613edda9a2904258f3a0bb469b41eaefa627a` |
+
+Requests are whole `{body,options}` provenance. Results are EXACT `{body,options,packet,edgePaths,faceSamples,renderChunks,proof,report}`. All three retain two full source-qualified Models[16,2], 18 original objects, six Faces, twelve Edge paths, original Use/pcurve and material/source authority. Do not replace an embedded Body with the similar #1321 donor, strip parents or regenerate a smaller result. Literal request body/options must equal the corresponding result body/options with Object.is.
+
+Edited source authority is the original upper Surface's eighteen stored Y coordinates, each increasing by exactly +1. Retain every individual original/candidate binary64 before/after value from the pinned files: examples include 4→5, 5→6 and 53→54; the coordinates do not all start at 4. X/Z remain unchanged. Main/edited have 290 shared binary64 authority vertices, 576 triangles, 864 discrete mesh edges and six chunks. Single has 98/192/288 and six chunks. Actual maximum render vertices are 1728. Main/edited each retain 345 evaluated D1 states and 45 `refused-c0` states; single retains 150/0. Native refusal point/du/dv/normal nulls stay null. These are literal metadata facts, not new consumer measurements.
+
+## Lane A — strict ingestion and whole native authority
+
+External files only under `evidence-1325-loader-plan/private-readiness/neutral/`:
+
+1. `plan.json`: immutable parent, six pins, helper source hashes and predeclared actions.
+2. `mesh-json.mjs`: private fixed-family strict parser and descriptor copy candidate.
+3. `consumer.mjs` and `run.mjs`: ordinary public source bundle, no source aliases or old example imports.
+4. Raw first command, stdout, stderr, status, esbuild metafile, source graph and full signed summaries.
+
+Do **not** reuse the existing shared 2MiB codec unchanged: main and edited result bytes already exceed it. Do not widen or mutate `qualified-body-json.ts`. A private compatibility candidate can reuse its proven algorithm with a separate frozen limit set:
+
+`utf8Bytes=4194304, utf16Units=4194304, values=4194304, depth=64, recordFields=64, arrayElements=8192, stringUnits=262144, keyUnits=128`.
+
+Raw UTF16 then scalar UTF8 guards precede decode. Each parser/copy pass charges its own values. Canonical validated primitive encoding preserves `-0` plus final newline and checks both 4MiB caps. Dense ordinary arrays and plain/null-prototype own records only; descriptor/prototype/key checks precede reading values. No getters, cycles, symbols, hidden fields, sparse arrays, unsupported values or nonfinite numbers. Copy acyclic aliases per occurrence. No universal Proxy side-effect promise. Record actual limits/metrics; never imply the native internal rebuild is included in the codec's quota.
+
+The nested Body retains its native 2MiB contract. Do not add profile metadata to native/report or alter native file-size fields. The two native discriminators are packet `barocss-qualified-translated-strip-body-mesh/0` and report `barocss-qualified-translated-strip-body-mesh-report/0`; neither is the thirteen-field Body's discriminator.
+
+For each of three unchanged complete results:
+
+- Strict decode, independent copy A/B, whole Object.is and every numeric-negative-zero path. Hash original bytes before/after. Measure actual value/depth/key/array/string/canonical counts per pass.
+- Invoke the actual public `validateQualifiedTranslatedStripBodyMesh` **once** on the safe complete copy. Retain copied candidate and independently copied actual returned report. Compare the whole report with native.report. No direct tessellator or producer demo/evaluation.
+- Check mutable-reference intersections input/native/report/cross-copy are zero; use one local copy mutation and show other values remain unchanged.
+- Privately save admitted whole native with signed `-0` tokens/newline and reopen; saved bytes/SHA must equal the exact original. This is private file evidence, not a public serializer.
+- Preserve entire Body, Models/source text, authority packet, edge/Use caches, Face samples/UV, D1 success/refusal union, all six chunks, discrete proof and all native quality/counter/limit fields.
+
+Record **three eligible public whole-validator calls** as the direct ledger. Stored `report.directCounts.nativeAttemptCount` describes native provider work scope, not Loader runtime telemetry. Parent reconstruction and validator-internal work remain separately scoped.
+
+### Predeclared small guard and ownership set
+
+Freeze these recipes before execution; preserve actual errors/cause chains instead of coercing them into an expected common error:
+
+- raw UTF16 >4MiB before decoding;
+- raw scalar UTF8 >4MiB while UTF16 remains within cap;
+- one decoded duplicate key;
+- one own enumerable getter on the whole result, actual getterCalls0 before native work;
+- one own ancestor cycle before native work.
+
+Four fresh main-result native candidates, one whole-validator call per candidate:
+
+1. `renderChunks[0].authorityIndices[0]` replaced with a different existing packet vertex index;
+2. `renderChunks` loses its sixth chunk;
+3. one `faceSamples` entry with `d1.status==='refused-c0'` has its stored `reason` changed;
+4. `body.models[0].source` gets one ASCII space while all stored Body proof is retained.
+
+These measure genuine chunk/remap/whole-union/source ownership. The actual provider may reject at different nested stages; report exact native names/codes/causes and actual direct calls. Do not re-run the native 31-refusal campaign. Every refusal retains the independently accepted native/report/reference/sign state. If a mutation unexpectedly passes, preserve that first result and stop; do not search many alternative mutations.
+
+Codec budget controls have no native calls. The complete native mutation ledger adds at most four direct validator attempts to the three positives. No runtime target-allocation claim belongs to this lane.
+
+## Lane B — faithful six-chunk neutral projection
+
+After Lane A succeeds, privately project each validated result at **unitsPerMillimeter=0.001**, authored XYZ with no swizzle, translation, resampling or welding. This scale is a proposed readiness setting, not already certified.
+
+For every original chunk, retain exact Face ID/role/orientation and qualified support reference. Validate equal rank and association:
+
+- positionsMM and normals: 3 values per corner;
+- parametersUV: 2 original binary64 values per corner;
+- indices, authorityIndices, faceSampleIndices and quantizationGapsMM: one per corner;
+- triangleIndices: one per triangle;
+- local UInt32 indices are valid and resolve the original corresponding Face/sample/authority indices.
+
+Use Float32 positions from `positionsMM * .001`, unchanged Float32 facet normals, faithful UInt32 local indices and retained Float64 native UV. Keep source numeric arrays and typed output independent. No UV-to-World fill or a retagged Source0 Surface packet. All six per-Face chunks are present even though their typed display vertices duplicate globally shared authority positions. Preserve global authority positions/indices and native edge incidence/remaps separately; don't weld or infer target manifoldness from physical GPU vertex duplication.
+
+### Additional conversion measurements
+
+Native positionsMM are **already** quantized Float32-number values in mm. For each display corner using its authorityIndices:
+
+1. retain native `quantizationGapsMM` unchanged;
+2. compute the additional scale/upload gap between `Math.fround(chunk.positionsMM[k] * .001) / .001` and the pre-upload chunk position;
+3. separately compute total display-to-authority XYZ gap against binary64 packet.positionsMM;
+4. record actual maxima per chunk/case without inventing a global approximation bound;
+5. check finite uploaded components, nonzero triangle area, winding agreement with facet normals and native Face orientation. Preserve native UV bits independently of any future Float32 attribute.
+
+Never sum per-component scalar gaps and relabel them as the provider's geometric error certificate. Do not enforce an invented maximum below a measured donor; Root must publish any later accepted display tolerance explicitly. If the genuine .001 projection collapses or becomes unsafe, keep the first refusal and stop without source/normal/scale repair.
+
+## Lane C — ONE actual Three private target readiness
+
+Proceed only after A/B have concrete positive receipts. This is not a new public Body loader or product acceptance.
+
+External self-contained HTML/config/runtime only under `private-readiness/three/`; ordinary public source imports and existing Three peer, no old host imports, fake DOM, renderer mock, own library build or public export changes. The unique loopback port and session are not selected in this draft; Root fixes both later, before any launch, to avoid other workers' active browsers. The raw six-file allowlist serves disk bytes with exact Content-Length/type; no CSS rewriting or source regeneration.
+
+Use real Chrome/Three/WebGL2, manual render, DPR1, no AA and preserveDrawingBuffer. Create one caller Scene/camera/renderer/canvas/green marker once. Derive one fixed camera from **all three authoritative packet bounds/vertices plus marker geometry** and freeze actual quaternion/projection/near/far/marker before observing changes. Keep chunks at authored identity. If all-three framing masks a meaningful edit, report the actual limit and stop for a camera contract; do not move the mesh.
+
+Prepare six actual BufferGeometry/Mesh sets per result from Lane B arrays, actual per-Face approximate facet normal material with explicit policy, binary64 UV retained separately from any uploaded attribute. Capture actual geometry/material dispose listeners and all attribute/typed-buffer references before cleanup; Groups detach/clear and have no fake dispose event. Qualify all six chunks before attach, release previous owned targets before render, caller resources retained.
+
+Private flow: main → edited → single → double owned cleanup. Capture complete source-qualified/native/readout/buffer state beside measured pixels. Prove all six actual geometry buffers and declared Face associations regardless of visibility. Combined opaque rendering can occlude back Faces; individually isolate each actual chunk with saved/restored visibility and record its actual pixel contribution at the same fixed camera. A documented edge-on Face may correctly contribute zero pixels. Record its projected geometry and the edge-on limitation; do not move the camera, alter geometry or mark zero pixels as a visibility pass. Restore full RGBA exactly. Record combined frames and actual main→edited changes, caller pixels after cleanup, GL checks, console/runtime errors, actual source URL graph/0 own dist, input pins, actual resource arithmetic and CPU readability after disposal. Do not borrow a Body/Face camera, predict pixel counts or use image edits.
+
+If all six chunks are distinct and allocated once per case, 18 geometry/material pairs and three Groups are a **planning expectation**; measured peaks/events are required, not invented. Scene/camera/material/marker/renderer/canvas caller events must be actual zero before browser teardown. Save and view photos. Close only this task's browser/server and preserve first raw failures and bounded external-harness repairs.
+
+## Concrete command design — run only after Root preparation publication
+
+```sh
+PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH node /ABS/evidence-1325-loader-plan/private-readiness/neutral/run.mjs
+PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH node /ABS/evidence-1325-loader-plan/private-readiness/neutral/project.mjs
+PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH node /ABS/managed-barocss/node_modules/vite/bin/vite.js --config /ABS/evidence-1325-loader-plan/private-readiness/three/vite.config.mjs
+PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH /Users/user/.codex/skills/playwright/scripts/playwright_cli.sh -s=loader1325-private-UNIQUE open http://127.0.0.1:ROOT_FIXED_PORT/ --headed
+```
+
+The first two scripts bundle using esbuild `write:false` from the pinned managed package source. They write only external bundle/metafile/first stdout/stderr/status/signed proof. Provider calls live only in the native lane. Projection and browser scripts consume its admitted copies without repeating the producer. Observer snapshots are read-only; UI buttons perform changes. No compiled or product gates are executed during this private preparation.
+
+## Start, done and halt
+
+**Start:** actual clean parent/identity/source/codec/pin/limits snapshot; Root publishes this bounded private scope; no own CAD/interop dist; disjoint helper ownership; no public product files changed.
+
+**Done:** actual first native3 + at-most4 ownership negatives, strict codec positives/guards and metrics, exact signed whole files/independent reports/copies, faithful six projections with measured extra Float32 gaps and genuine geometry checks; one real Three profile with full restore/owned/caller/GL/network/photo/cleanup evidence. Mark native private, neutral private, actual GPU private and product/emitted acceptance separately. Product remains UNRUN.
+
+**Halt:** unexpected authoritative acceptance/refusal, unsafe projection, unresolved camera/visibility, cap/work incompatibility, missing actual input or source dependency. Keep raw first error/output and original data. Do not manufacture a passing packet, widen old readers, run all target engines, add a general Solid kernel or create another Issue.
+
+Parent material/restricted Solid certificate remains the existing native Body authority. Approximate mesh manifold/topology proof, native D1 union, Float32 faceted normals and target resource/pixel evidence are distinct. No mesh geometric embedding, ideal/exact volume, global approximation error, new Solid, picking/membership, Boolean, manufacturing, exchange or release certification follows.
+
+STOP: this file is a design only. No command above was executed.
+
+---
+
+## Prior planning history — current prerequisite state is above
+
 ## Actual start-condition checkpoint
 
 #1321 exact adoption4ccbb810 is now available. #1325 remains PLANNED because the public bounded trimmed-six-Face packet/provider with actual original outputs, domain/seam and approximation witnesses is absent. Untrimmed Support does not satisfy this dependency.

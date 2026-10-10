@@ -81,3 +81,12 @@ Quality EXACT `{geometricValidity:'not-certified',topologyCertified:false,solid:
 Limits EXACT `{maximumDegree:5,maximumOriginalPoles:63,maximumRefinedPoles:64,maximumKnots:70,maximumInsertions:1,maximumObservations:128,maximumPatches:3,maximumModelObjects:16,coordinateAbsMM:10000,minimumWeight:0.000001,maximumWeight:1000000,maximumReplacementLiteralCharacters:512,maximumPointDifferenceMM:1e-7,maximumRelativeDerivativeDifference:1e-7,sourceUTF16:262144,sourceUTF8:262144,maximumFileUTF16:2097152,maximumFileUTF8:2097152,ownValues:1048576,ownDepth:64,arrayElements:8192,recordFields:64,keyCharacters:128,stringCharacters:262144,identifierCharacters:48}`.
 
 CurveD1Result actual derivative field is checked against the existing public type before code; do not invent its field name. Root API types may refer to existing unchanged helper provenance/D1 types internally without adding new barrel exports.
+
+
+#1353 pre-FIRST numeric guard clarification
+
+Read-only source review found one concrete arithmetic gap before the first build/API execution: finite D1 components do not imply finite vector norms. In the frozen relative derivative formula, finite nonzero difference divided by an infinite scale could become0 and underreport the comparison.
+
+The same core owner will calculate differenceNorm/originalNorm/refinedNorm/scale separately and require all finite before the unchanged ratio. Nonfinite pure norm arithmetic refuses REPRESENTABILITY. Public schemas, formula, sources, helper/compiler/native providers and limits remain unchanged. This is a narrow guard repair, not a new feature or numeric certification.
+
+The same bounded first flow may include one genuine refusal control: unit-weight degree1 points±[1.65,1.65,1.65], domain[0,3e-308], knot1.5e-308, through actual complete source decimal compilation. The theoretical individual derivatives are finite while their norm exceeds binary64. Actual source/native/root admission is unrun; preserve upstream refusal stage if it occurs. This adds no fifth positive family or preliminary execution. All first failures and exact runtime evidence remain subject to the frozen gate.
