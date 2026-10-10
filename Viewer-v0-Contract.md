@@ -1,3 +1,9 @@
+## Current1203 native result / next1211 preparation
+
+1203 native6cd399371a080fed4451a584a70c1658b87af8eb fromimmutable1195, EIGHTpaths156/25, ownboundedactualpassed; OPEN separateadoptionpending. [[Viewer-Qualified-Face-Screen-Native-Sample]] records exactoriginalparameter/sameacceptedbarycentric/native-eval-vs-display/sourcecompiled/lifecycleproof and BOTHfirstTESTfixturefailures beforecorrectnonunitFaceadmission. Native https://github.com/barocss/barocss/issues/1203#issuecomment-6095681008. No productrepair/native-raycertificate/publication; twoownbrowsers/twoserversclosed.
+
+NEXT1211 PLANNED/CONTRACTPREPARATION: [[Viewer-Qualified-Face-Picked-Chord]], example-onlytwoscreensamples→two STRICTBARE originalCPUinputs→source-pinnedchord/approximatechosenUVdisclosure/callerlabels. CurrentfirstpointCPUauthority mustbedistinctfromephemeralscreen-scope onviewchange. No finalhelper/UI/math/paths/code/proofyet. Existingpublicproviders/retainednativeauthor; no integratedUIwaitgate. PlannerONLYnew1211title-number-linknotice sent. Prior1080anomalyseparate/unconfirmed.
+
 ## Current1203 BEFORECODE freeze
 
 Existing strictFace ray accepted barycentrics/originalpublicpacket.parameters→approxnativeUV→onefreshoriginalSurfaceevaluation/copiedsampleDTO. [[Viewer-Qualified-Face-Screen-Native-Sample]] exactnames/numeric/sourceassociation/lifetime/8ownedpaths/actualcriteria frozen BEFORE implementation. No Viewerqueryproofyet; native-hitcertificate explicitlynotclaimed. Requiredcodeavailable/notwaitingRootUI.
