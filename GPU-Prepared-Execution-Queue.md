@@ -604,3 +604,8 @@ New1353nativeandadoptedd9a4 Curveknotinsertionsupplycompleteoriginal/refined3-ob
 ## READY generic Plane authoring — #1376
 
 [Contract](GPU-Plane-Geometry). Actual618d9dca generic geometry/scene/raycast dependencies are available. Original parameter/subdivision source currently refuses INPUT while manually authored grid succeeds; no public factory/card equivalent. Exact seven-field source,1..128 subdivision work, Number versus F32 authority, deterministic lattice/UV/CCW/error/copy gates and ONE acceptance are frozen. Root and three transient helpers own disjoint responsibilities. No graphics or unrelated provider wait. Native proof and adoption pending; no publication claim.
+
+
+## READY independent Sphere authoring — #1379
+
+[Exact contract](GPU-Sphere-Geometry), independent sibling of1376 from618d9dca. Public factory missing; actual manually authored control works. Root public admission/manual/final gates, separate lattice and qualifier worker ownership. No graphics dependency or normal/kernel replacement. Original trig/radial attributes versus typed execution, seam/pole ownership and work/error budgets frozen before code. CPU native/adoption/consumer/publication stages remain separate.
