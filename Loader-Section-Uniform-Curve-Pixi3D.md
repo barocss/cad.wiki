@@ -1,3 +1,9 @@
+## Before-first-gate actual renderer lighting binding
+
+Installed Pixi3D creates the genuine `renderer.plugins.lighting` LightingEnvironment through its renderer plugin. StandardMaterial accesses the lighting environment even for unlit shaders. Example keeps that actual caller plugin, its renderer and LightingEnvironment.main identity; captures its real destroy counter0 and binds each accepted owned material.lightingEnvironment to the same actual plugin before the first render. No new light or lighting environment is created; no target SDK ownership expansion. Host detached-candidate checks and controlled refusal remain renderer independent; accepted original/cold onChange applies caller renderer bindings before drawing. This static peer requirement is fixed before any first product gate.
+
+---
+
 ## Before-first-gate example observation clarification
 
 Final contract6093339072/Wiki15b8a09 precedes implementation. Browser verifies full RGBA/caller Camera/Stage after **each** genuine refusal through optional synchronous observer `host.runRefusals(asset,afterRefusal=()=>{})` and `host.runTransportRefusals(url,afterRefusal=()=>{})`. Host invokes it after its complete retained-state checks and actual receipt; no target/core API or ownership expansion. Browser records actual ResourceTiming world-request delta for each of five transport recipes separately from original-file reads. Per-instance caller/target children survival means alive and detached after owned container destruction; no parent preservation promise. No first product gate has run.
