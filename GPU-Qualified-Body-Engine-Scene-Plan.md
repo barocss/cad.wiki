@@ -88,3 +88,14 @@ Before-code inspection limits/failures retained: guessedengine-geometry.ts absen
 
 
 Qualified immutable ONEexample delta delivered once to soleIntegration and actualLoader1325consumer; toolacceptance is notread/adoption/consumeracceptance.
+
+
+[GPU adoption reconciliation6099320454](https://github.com/barocss/barocss/issues/1351#issuecomment-6099320454).
+
+## #1351 exact code adoption reconciled
+
+Sole Integration adopted native aa25a3653922cd50637d5564a7604b2e635a2b44 ->4cebbbe60ccea9c498287292c25fd4ae6ef0b232 at c6d45418e64cec2a3d8db3d1be9b7d0933cbcf9c. Actual current base29f8934a63b449ecf1491e371e23b70e94d23fb1; exactly ONE new example and exact native/adopted blobbd326197787e964df435db739e5d927af55dc09c. Full GPU/CAD source trees and both source/publish package maps remain byte-unchanged from the qualified nativeparent; current Root ancestry verified. Initial comparison across the advanced nativeparent also showed independent documentation changes; the actual single-parent adoption delta is exactly oneexample. No inspection assertion failure, product repair, old build/flow/namespace/producer replay.
+
+[Scoped closure6099304087](https://github.com/barocss/barocss/issues/1351#issuecomment-6099304087) already CLOSED this bounded CPU leaf. GPU did not merge or claim first closure. Native109GPU/524CAD namespaces and4admissions14refusals/getter0/5positiveownednativevalidations remain executed native receipts; current combined Root runtime is UNRUN. Code available; current integrated1254/674/source-emitted-types/UI/file/recovery/lifetime and1183graphics/1334actualrecovery/Loader1325/publication remain separate. Complete native Body/F64/source/UV/ID/refusal and derived target buffers/UV gaps retain their exact boundaries.
+
+Evidence /Users/user/.barocss-ai/v3/evidence-qualified-body-engine-gpu/adoption-reconciliation.json. Root immediately continues existing1334 required actualrecovery consumer evidence, preserving the original failed native case; no new missing GPUgrammar/operator is requested by current1049CPUmaterial/new-save sessionstatus. Original1095manualfullreceipt absent and actualpolicydenial unchanged. No newhandedoff replay or speculativetimerbacklog.
