@@ -446,3 +446,13 @@ A small frozen refusal set should cover wrong API kind, malformed/decoded duplic
   "functionalCalls": 0
 }
 ```
+
+## Final metadata and static review before public FIRST (2026-10-11)
+
+Contract [6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816) remains fixed. Root metadata FIRST `git diff --check` returned 2 for a trailing blank line, before any product function. Both raw files remain preserved. The same 32-line README suffix now ends with `Examples require Node.js 22.`; SHA256 `c0b1d962e76ac55dd0b58cb0ae4cacb8351f9bc925b012fe40365e5f51a88247`. No behavioral change follows. Parent manifest is preserved in full plus one optional entry, author maps 38→39.
+
+Both writers have stopped. Independent static peer review found no actionable defect. SDK SHA `0863f6cd68de62b8b8cbebb63f67d1bc2c11b9b6d2d341bce58e3327c844e77a`, codec `11d6d6413839f29dd6fc7ab8fde31ba646749d3a5aa10c31d08c9b4daa5563a6`, verifier `98405b43a54d23cb6bc11757fd6bfca3663e453c79f25ac4766e14ebb1081869`, type consumer `5fd5a4a173cf94ffdf537f15c694152a1415c0fef24589f2ccaa755121d13c05`. Six literal pins retain 17,957,399 bytes. Source, emitted, DTS and builds remain UNRUN at this checkpoint; Root now executes actual source FIRST, then affected gates and emitted flow.
+
+## Public source FIRST and affected gates
+
+Root public source FIRST passed:9 complete admissions/19 expected refusals/28 public attempts/13 eligible whole-validator attempts/getter0/36 mutable-reference pairs with no shared references. Actual source flow was 129233.82ms, final RSS2060156928B; no performance guarantee. Five affected CAD and interop build/type/lint gates passed. Actual published JS and strict declaration flow is running; native commit/adoption remain pending. Initial setup and metadata failures stay recorded. Pure audit initially assumed pins were an array; the `.pins` envelope/path correction affected audit code only, with no product replay.

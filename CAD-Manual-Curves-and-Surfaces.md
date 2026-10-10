@@ -1364,3 +1364,14 @@ Next source-only proposal: complete-source proper Curve interval restriction wit
 ## Exact local1363 adoption — 2026-10-11
 
 Sole Integration adopted6be84ff2→413df48a at `b8fe1a11e23b26934df2d6d24e5169b67525b2ff`. Both new leaf/demo blobs match exactly; complete native additive index/README suffixes are preserved in full current files alongside1348/1353/all APIs. Native complete-source U/V structural authoring is available. Status: merged; integration validation pending. Current-root screen/file/recovery1254/674 and consumer acceptance remain separate.
+
+
+## Complete-source proper Curve intervals: native and local adoption, 2026-10-11
+
+[Native receipt](https://github.com/barocss/barocss/issues/1378#issuecomment-6100335960), [verified local adoption](https://github.com/barocss/barocss/issues/1378#issuecomment-6100357776), [frozen contract and scope](CAD-Source-Curve-Interval-Extraction).
+
+Native parent413df48a to final clean2e8c683447e9aae289008061d1e2b57b4d35c335; Integration develop0f17e67278e128f47c6fae03e0a621894f54f264. The two new leaf/demo blobs are exact. Native additive export/documentation groups remain intact in the current composition. Initial and final demo-only eligibility-fix checkpoints both passed affected build and the same ONE source/API/file/cold/owned/public flow. No native failure occurred; both successes and runtimes/logs remain preserved.
+
+The complete-source degree1..5 proper-interval constructor retains full original/candidate sources and Models, unchanged authored ID/siblings/outside text, three selected array patches, staged child/copy/clamp maps and actual native cut D0/D1 evidence. Original/temporary/output remain native64 poles/70 knots; a fresh65-pole temporary refinement refuses. The complete request/result envelope is2MiB, with existing Source262144/Model16 and old split/interval profiles unchanged. Exact ideal restriction and actual stored rounding remain separate. In four executed cases, initial reports total292 D0 and292 D1 attempts;38 genuine refusals include16 owned changes/getter0. The rounded MAIN stored identity is false; three other stored cases are exact under the independent polynomial oracle. Source C0 refusal and a child endpoint's derivative availability remain distinct.
+
+Evidence at /Users/user/.barocss-ai/v3/evidence-source-curve-interval-cad2 includes immutable path blobs, both checkpoints/runtimes,39 output files,186 source inputs and374 emitted JS/declaration hashes. Status: merged; integration validation pending. Current-root screen/file/recovery1254/674 and consumers are separate. No global error, smoothness, topology/Solid, editor/manufacturing/publication acceptance. Next owned native #1373 complete-source three-section knot-aligned Loft is implementing under its published contract with disjoint source/demo authors and bounded read-only math review; no Loft pass is claimed yet.
