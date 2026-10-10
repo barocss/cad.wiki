@@ -36,3 +36,32 @@ Freeze exact API/state/refusal/lifecycle and acceptance in Issue/Wiki before imp
 5. Ordinary source with0own dist and fully transitive actualpublishConfig compiled with0own src. Actual retainedCPUquery after loss→callerrestore and presentation-unavailable; GPU remains sticky-refused, Dispose invalidates and clears host output. Lost explicitdelete0 not claimed.
 
 Plan/preparation, native implementation/own actual proof, exact local merge/code availability, later integrated checks and release are separate. Current stage is PLANNED / CONTRACT PREPARATION. No implementation or native measurement delivery is claimed by creating this card.
+
+
+## Frozen author contract before implementation
+
+#1120 frozen before-code contract
+
+## Public API
+`Viewer.measureQualifiedFacePoints(first: ViewerQualifiedFacePointInput, second: ViewerQualifiedFacePointInput): ViewerQualifiedFacePointDistance` is a CPU-only read query.
+
+`ViewerQualifiedFacePointInput` is an exact plain own enumerable data union:
+- Surface: `{kind:'surface',sourceId,expectedSource,faceId,modelId,geometryId,u,v}` (eight fields).
+- Curve: `{kind:'curve',sourceId,expectedSource,faceId,modelId,geometryId,t}` (seven fields).
+Strings: sourceId1..48 characters; faceId/modelId/geometryId1..128 characters; expectedSource1..65536 UTF8 bytes. No coercion, extra keys, symbols, inherited fields or accessor fields. Descriptor inspection reads no accessor. Proxy reflection traps are not certified getter-free; proxies are not supported plain data.
+
+Resolve the current `qualifiedFaceScene` asset by exact sourceId. Require expectedSource exact equality, original Face topology ID and original Model name equality. Surface geometryId must equal the current Face surfaceId; Curve geometryId must reference an original Curve in that retained complete Model. Evaluate public CAD original Surface/Curve under inclusive original domains. Parameters must be finite binary64 numbers. No source recompilation, triangle sampling or new provider API. Failure is RangeError; disposed/wrong mode follows existing Viewer RangeError checks.
+
+`ViewerQualifiedFacePoint` is the corresponding input plus fresh `pointMM:[number,number,number]` and `pointScene:[number,number,number]`. `ViewerQualifiedFacePointDistance` has `{first,second,distanceMM,distanceScene,metric:'straight-chord',basis:'authored-xyz-matches-rhyup',certification:'not-certified'}`. All references and arrays are caller-owned. Output retains the exact expectedSource pin and original IDs/parameters. Native original authored XYZ coordinates share the explicit Face-mode basis. Compute pointScene = pointMM * current scene.mmToSceneUnit + current scene.translate exactly once. Compute distanceMM with Math.hypot of original binary64 differences; distanceScene = distanceMM * scene.mmToSceneUnit, avoiding translated-coordinate cancellation. Reject nonfinite evaluated/conversion/distance values. Same-source and identical point pairs are admitted. No arc length, geodesic, global native intersection, screen precision or history certification.
+
+The query calls live() but not gpuLive(), changes no Viewer state/measurement/camera/GPU/request generation and takes no cache. Both inputs are validated before evaluation. Current source pins survive camera/grid/color/resize; accepted source replacement invalidates old content pins. Retained Face CPU authority remains queryable after actual context loss or presentation-unavailable; GPU stays refused. Clear, other successful mode replacement and Dispose invalidate scope. Legacy unqualified native methods still refuse Face mode.
+
+## Owned paths and implementation
+New src/qualified-face-measurement.ts plus additive src/index.ts, package README; existing Face example app.js/index.html/README only. No provider/config/manifest/root/shared Integration edits. Preserve immutable1080d63 parent; separate child delta. Core owns helper/index; host owns three example files; root README/build/actual.
+
+Host adds two current source/geometry/parameter controls and Measure native points action. Each action pins current accepted source/Face/Model. Output shows source IDs, original parameters, pointMM/pointScene and distances with explicit mm/scene units. No new selection/measurement overlay. Successful asset replacement/Clear/Dispose clears stale output; failed replacement preserves output. CPU action remains usable with retained sources after loss/unavailable. Existing source inspection remains separate. Physical controls, wrong refs/stale pins and programmatic negatives are distinguished.
+
+## Actual acceptance
+Use byte-original1080 six sources and authentic F interior edit. Independently evaluate original A/F Surface and repeated c0 Curve points and chord distance; same-source/domain endpoints, copies, readonly state/draw/resources, camera/color/grid/resize, changed scene translation, .12 and second legal scale. Old source pin after F edit refuses and retains frame. Reject missing/extra/accessor/nonfinite/out-of-domain/foreign namespace/Face/model/geometry/kind/wrong mode/clear/dispose. No signed-zero source claim unless present. Normal actual Chromium WebGL2 onecontext/GL0/seven resources0/actualconsole0. Source209+ changed modules and explicit all-transitive compiled0ownsrc consumers each execute real entry. Actual retained CPU query after loss→restore and unavailable; GPU refusal/Dispose scope. Lost explicit delete0 not claimed. Native math acceptance does not resolve1080 first unconfirmed Mixed→Face combined retention anomaly; exact Integration component follow-up stays pending.
+
+Stage: CONTRACT FROZEN BEFORE CODE. Required public CAD math and external GPU1072 code already available. Own immutable1080 parent chain is author work, not external SDK publication or integrated UI proof.
