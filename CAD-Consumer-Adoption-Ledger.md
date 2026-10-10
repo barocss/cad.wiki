@@ -6,7 +6,7 @@
 
 Public classifyMultiSpanVLinearSurfacePlaneTrimUV and wholevalidator/Error/DiagnosticCode/Query/Options/Report/Result retain complete original section/trim/source/models/siblings/signbits. Exact actual localspan hull/root brackets use original coordinates, notqueryU asCurveparameter. Internaljoin selects precedingupperendpoint. One tofourqueries and explicitmaxSubdivisions0..16 can return successfuluncertain; no forced material answer. Observed newrootmax25708operations/105bits/zeroFloatConversions is a measuredflowcount, notuniversalworst-case cost. Inheritedwork is separate. This is storedUV candidate material membership, notembeddedSupport/Solid/generalBoolean/idealPlaneside ormanufacturing certification.
 
-One exact native availability notice was delivered to each GPU and Loader. Delivery acceptance is not acknowledgment or executed operation adoption. Exact merge/current integration and consumers remain separate. CAD2 continues existing #1217 concreteconstant-coordinate repair; original V6 runtime failure and all prior receipts stayimmutable.
+One exact native and one later merged availability notice were delivered to each GPU and Loader. Local merge `e77d4142d315942647ff65f922dd36e6a447976b` retains all4 nativeblobs and actual parent providers; Planner independently checked merge parents/blobs. Delivery acceptance is not acknowledgment or executed operation adoption. CurrentRoot Node22 build/runtime/consumer checks remain unrun in#674. CAD2 continues existing #1217 concreteconstant-coordinate repair; original V6 runtime failure and all prior receipts stayimmutable.
 
 ## Multi-span original sections and trim candidates — 2026-10-10
 

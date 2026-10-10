@@ -645,3 +645,8 @@ Next existing[#1219 fixedglobalcontactisland](https://github.com/barocss/barocss
 ## Exact residual diagnostic adoption
 
 1209isnowactuallyadoptedat **e2ebf96631d158c961358c49884887b78cc34e6b**, secondnative9e7384de. Physicsindependentlyverifiedall10currentbase/final modes/blobs andcurrentancestry. Scoped1209CLOSED; native6095951061/rawinput/51mathcontrols/52localrows/44matchedfreshrows and original1191/1204NO-GOremain. **Merged; integration validation pending** under674; no newworld/solver/physicalGO.1219source/classpreparationalreadyproceeds, exactsource/error/counterfreezebeforetrackedimplementation/run. Face-manifoldrefusalappliesonlytovelocityassembly; the8+32positionphases useoriginaldetect/correctanddo notbuildimpulserows. Nointegratedscreen/file/Plannerreplywait.
+
+
+## Global-island implementation checkpoint
+
+1219sourceisimplementedat **305cde5f645ee9e8d3b664151039cb714be0b151** (base584d742d,6NEWownedpaths). Copiedworld/FrozenContactIsland/cache/position modules areseparate; exactfreeze6096043079 preserved. StrictprivateTypeScriptcheck exits0. This is notnativecompletion: actualoriginalaffectedbuild/newconsumer/source-repeat-compilednumerical/raw/refusal/counter/copyflow remainsnextwork, and conditionalrefinement/cost/Chrome/Viewer isunexecuted. No physical/publicAPI/capGO. ExistingisolatedbranchproceedswithoutintegratedUIorPlannerreplywait.
