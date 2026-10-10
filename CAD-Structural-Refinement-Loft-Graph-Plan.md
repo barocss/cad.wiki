@@ -125,3 +125,10 @@ Actualrevision0..6 lifecycle passes: .5→1.25 from currentN8 originals, suppres
 Native graph/codec/selective update is qualified. Handoff tools accepted once to Integration and Planner; recipient read/localadoption/consumer availability separate. Current-root1254/674/screen/file/recovery and newreader/editor support are unrun. No expression/shared-source DAG/reorder/globalerror/G1G2/Body/Solid/manufacturing/publication acceptance. All129/eightstage requirements remain. Evidence /Users/user/.barocss-ai/v3/evidence-source-knot-recipe-loft-graph-cad2/native-handoff.json and output-manifest.json.
 
 Next existing owned candidate #1401 complete-source Surface U/V axis degree elevation is under bounded source/flow/math plans. Sourceproposal reuses unchanged1385privatehelper with four real AST patches and explicittargetDegree, original/candidatefullSources/net/Models. No1401code/pass yet. Candidate1403 IGES import remains later, not an active claim.
+
+
+## Verified local adoption, 2026-10-11
+
+[Adoption receipt](https://github.com/barocss/barocss/issues/1395#issuecomment-6101310441). Integration develop1614fdf964806f2ab76f018145b33323bfdaf73c contains native4129877d→317fdf24, two commits/four paths. Local Git confirms exact leaf/demo blobs and complete native index/README additions in current composition. FIRST demo-key failure/15partials/fullruntime and final SAMEbuild/flow0/0 are retained.60controls/23OWNED/getter0/compiled16symbols/updatecodec remain native evidence. Current retained state and actual prior-validation/new-selective work remain separate.
+
+Status: merged; integration validation pending. Current Root/consumer/newreader/editor/screen/file/recovery1254/674 are unrun. Validated adoption notice tools accepted once to Integration/Planner; recipient read and consumer availability separate. Parent533 stays open. Next1401 Surfaceaxisdegree elevation is being prepared; no widerDAG/globalerror/G1G2/Body/Solid/manufacturing/publication acceptance.
