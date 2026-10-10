@@ -1,0 +1,39 @@
+# Restricted Stored-Rational Plate-Hole Solid Qualification
+
+Status: next native child prepared after #1168. No implementation or executed certificate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
+
+## User outcome and actual missing certificate
+
+Qualify the existing native plate with one circular-through-hole as one closed embedded material body for an explicitly admitted STORED-COEFFICIENT family. Keep original Face/Edge/loop/pcurve/source identities and the exact native bundle. A qualifier must add real boundary and embedding evidence; it cannot relabel sampled observations or the current candidate report as a Solid.
+
+At native b129abee, actual `buildOwnPlateCircularHole` and `validateOwnPlateCircularHoleBundle` provide seven Faces, ten Vertices, fifteen Edges, nine Loops and thirty uses. They reconstruct original source/geometry/topology and check sampled incidence/normals, but explicitly return `geometricValidity:not-certified`, `topologyCertified:false`, `solid:false`. Existing #636 implemented this candidate; #524 validates a different axis-box Solid. Fresh938-Issue all-state audit and scoped source search found no stored plate-hole Solid qualifier. The old parent flags remain unchanged.
+
+## Narrow geometric authority and exact admission
+
+Use the real parent owned validator once before new proof work and retain its whole report and seven compiled Source0 Models. Reuse existing request-local `SectionRationalContext` for exact fractions decoded from finite binary64 storage; freeze operation/GCD/bit/copy/source limits before code. Do not introduce a different geometry engine or mutate source/pcurve coefficients.
+
+For all six planar supports, prove an actual nondegenerate affine chart from the stored2x2/unit-weight coefficients. For every planar use, require original edge/pcurve basis, knots/domain and positive weights, then EXACT pole composition O+A*u+B*v=world pole in rational arithmetic. Refuse a rounded chart discrepancy; do not weld, normalize or hide it with sample tolerance. For the wall require native U2/V1,9x2 poles, identical XY/weight columns and exact Z0/thickness. Prove ring u=t with v0/1 and seam u0/4 with v=t whole-parameter correspondence. Preserve all actual native C0 derivative refusals.
+
+The stored ring has four positive-weight rational quadratic spans. Check exact closure, distinct cardinal endpoints, tangent-control corner structure, strict per-axis monotonic derivative-numerator signs and disjoint quadrant interiors. Prove the complete positive-weight control hull lies strictly inside the outer rectangle. These conditions establish a stored Jordan hole without using ideal-circle equations. The wall is its exact product with a positive height interval; outer planes and caps are separated in their interiors. Check every actual face orientation from the stored coefficients, not from sampled normals alone.
+
+This is mathematical geometry defined by STORED coefficients. The stored weight is an exact dyadic value, not exact sqrt(1/2). It does not prove global ideal-circle accuracy, binary64 evaluator error, manufacturing tolerance or pi-based volume/mass.
+
+## Topology proof with self-loops and a seam
+
+Use endpoint GERMS `(edgeId,endpointIndex)` for vertex links. A ring self-loop has distinct start/end germs at one vertex. Retain both wall corners involving the same seam Edge and both opposite uses on that wall. Existing #1057 disk-patch incidence rejects self-loop endpoints/same-edge corners and cannot be reused or cast as this certificate.
+
+Require every Edge to have two opposite uses, every directed loop to close by declared vertex IDs, and every vertex germ link to be one oriented cycle. The eight outer vertices and two ring seam vertices each have three germs/three actual corner arcs. Check the whole boundary's connectivity and orientation. Cap faces are annuli; with the seam retained, use Euler V−E+sum(1−innerLoops)=10−15+(4outerSides+0bottomCap+0topCap+1wall)=0. Do not use naive V−E+F=2. The admitted boundary has genus1 and bounds one extruded material component.
+
+## Concrete independent controls and one flow
+
+Prepared positive fixtures:8x8x2,centre[4,4],nominal radius1; and80x40x8,centre[40,20],radius5. Their planar pcurve poles are exactly dyadic. The80x40 case has top S(u,v)=(80u,40v,8), bottom S(u,v)=(80v,40u,0), with ring pole chart values7/16,1/2,9/16 and3/8,1/2,5/8. An off-centre dyadic candidate32.5/18.75/r2.5 is also source-feasible. These are static prepared controls, not executed results.
+
+A width81 candidate remains valid for the old sampled parent, but45/81=5/9 cannot be a finite binary64 exact chart. Even a rounded evaluator returning45 is not a mathematical coefficient match. The new exact qualifier must refuse it while preserving the old candidate and every original source byte. Test changed parent source/UV/weights/knots/seam/use/wall data against the actual parent FIRST; do not pretend the later proof ran. Test new owned certificate/germ/weightedEuler/counters separately.
+
+One affected library build and one new actual native/source/request/owned/file/cold/compiled flow, including original source Models and independent exact coefficient/germ/Euler controls, native C0 failure retention, zero getters, strict budget/unsupported input and prior-file/result atomicity. Freeze exact API/result/report/Source0/identity/work/ownership/copy/error/commands/path contract before code. No old producer, reader, broad suite or renderer campaign.
+
+## Delivery and subsequent Boolean work
+
+Candidate scope is a new native qualifier, additive index/README and new cad-nurbs demo in a new immutable-parent owned checkout. Existing candidate/arithmetic/geometry/box validators stay unchanged. Return a NEW named restricted Solid certificate and retain old parent `solid:false`; no fake AxisBox report or general Solid operand cast. Own copied CPU data and full owned replay are required. Sole Integration receives the exact immutable delta once, reports actual merge and tracks remaining execution separately.
+
+This certificate would prepare one curved-boundary family for further native material/operation work. It does not implement plate-minus-cylinder general Boolean, rotated/freeform solids, persistent naming, STEP Solid exchange, renderer/editor adoption, exact pi mass/volume, manufacturing or commercial-engine completion. Keep all129 requirements and existing Boolean roadmap open.
