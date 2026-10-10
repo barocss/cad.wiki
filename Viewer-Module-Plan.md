@@ -1,3 +1,13 @@
+## #1229 native complete / next #1239 preparation
+
+#1229 native cc49f9c9c5946a4337299754add75a41390dd272 from immutable1218 b3a46827, FOURexample paths80/8. [[Viewer-Qualified-Face-Picked-Curvature]] records original D2/native signed units at approximately selected UV/current copied source pins and pinned report lifetime. Own main/remaining physical/sourcecompiled loss/unavailable passed; first physical TEST wrong accessible button name preserved/remaining-only corrected/no product repair. Normal ONEcontext GL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096394701; OPEN separate exact adoption pending/not Rootcurrent validation/publication. Providers unchanged, CAD1217 not consumed.
+
+NEXT #1239 PLANNED/CONTRACT PREPARATION [[Viewer-Qualified-Face-Picked-Normal-Angle]]: two approximately picked native Surface normals/original unsigned angle, reuse strict picked points+1166 fullsource/publicD1 helper/noD2gate. No final exact helper/UI/math/lifetime/paths/code/proof. New title-number-link ONLY notice sent Planner; no completion/status/taskreply. Continue ready owned work without integratedUI wait.
+
+## Actual #1218 code adoption
+
+SoleIntegration e9d9c017851cd02498467be3cf6b777f5594dffd adopts native bc030779→b3a46827 ONEcommit/FOURexamplepaths. Read-only ALL4nativechildblobs independently match. Own evidence-1218/native/adopted-1218.json/Rootmerge-first-20261010/1218/merge.json. CurrentRoot query/UI/numeric checks UNRUN/pending/#674; IssueOPEN/notfullyvalidated/published. Native pre1217 proof unchanged, old point-bit snapshots may refuse under later1217; newpoint-path static compatibility is not runtime proof. Incoming notice received only/no reply. SharedprotectedWIP preserved. Prior1080anomalyseparate/unconfirmed.
+
 ## #1229 BEFORECODE frozen contract
 
 [[Viewer-Qualified-Face-Picked-Curvature]] freezes example-only helper/current-sample action/native D2 reuse/pinned report lifetime/FOUR owned paths/FIRST actual acceptance. No code or proof yet; retained providers unchanged, no Root1217 acceptance.
@@ -616,3 +626,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 - [#1211](https://github.com/barocss/barocss/issues/1211#issuecomment-6096070646): `9c4d6ff8819409e316e1df4a4813a26751fdbb57`, exact `6cd399371a080fed4451a584a70c1658b87af8eb` → `bc030779cd36b690aa51dd47d2ee1796131e28e5`, 1 commits/4 owned paths. Example-only source-pinned original-MM chord from approximate selections. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
 
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+## Integration adoption checkpoint — 2026-10-10
+
+[#1218](https://github.com/barocss/barocss/issues/1218) adopted once at `e9d9c017851cd02498467be3cf6b777f5594dffd`, native `bc030779cd36b690aa51dd47d2ee1796131e28e5` → `b3a468277e98665f4edb3de470974e3e9b441887`. Source-pinned three-point unsigned angle; current numeric/UI checks pending. [Adoption receipt](https://github.com/barocss/barocss/issues/1218#issuecomment-6096382447). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.

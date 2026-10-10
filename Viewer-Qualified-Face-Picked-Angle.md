@@ -1,3 +1,7 @@
+## Actual code adoption e9d9c017
+
+All4nativechildblobs independently verified; currentRoot query/UI/numeric acceptance UNRUN/pending in674. Immutable native6096245236/pre1217 provider-bound proof unchanged; IssueOPEN/notpublication. Evidence native/adopted-1218.json. No author replay or incoming taskreply.
+
 ## #1218 NATIVE COMPLETE — original angle at three approximately selected points
 
 Clean nativeb3a468277e98665f4edb3de470974e3e9b441887 fromimmutable1211bc030779cd36b690aa51dd47d2ee1796131e28e5, branchcodex/issue-1218-qualified-face-picked-angle, owncheckout /Users/user/.codex/worktrees/viewer-object-tree-935/barocss. FOURexamplepaths90insertions/9deletions ONLY: newpicked-angle.js/additiveappHTMLREADME. BEFORECODE6096140685/Wikiaae7d20 precededcode. Git/GitHub easylogic/cyberuls@gmail.com verified. NoSDK/provider/root/config/manifest/fixture edits/nativepush/PR/publication. OPEN separateexactserialadoptionpending; oneimmutablequalifiedhandoff here before nextcard.
