@@ -1,3 +1,7 @@
+## BEFORE HTML edit — ownership amendment
+
+The1189 HTML footer currently says individual geometry fit is unavailable.1195 adds a dedicated qualified-source framing action, so this existing product sentence must be corrected. Add existing examples/viewer-qualified-face-scene/index.html to HOST ownership for that ONE footer sentence only. Exactownedpaths now SIX, unchanged API/math/validation/build/actual contract6095276473. This amendment is posted BEFORE that HTML edit. No provider/root/config/fixture changes.
+
 ## #1195 BEFORECODE frozen contract — frame one current original qualified Face
 
 Parent immutable1189 `29591a76393a19d7155715090e73f98a62d52eb4`; new author branch `codex/issue-1195-qualified-face-asset-fit`. Required publicGPU1072/current1189 code is available through actual9ffa2208 adoption; own retained parent/provider code verified. Integrated UI/build checks remain pending and are not a code gate674/6085589830. No code/actual1195 proof yet.
