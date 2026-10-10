@@ -27,3 +27,10 @@ Only all-baseGO permits1/240/2400steps with unchanged quality and matched-time b
 ## Disposition and downstream delivery
 
 GO or NO-GO is scoped to these frozen caller-configured stacks; fullengine1179/family660stayOPEN. A qualified model can justify publicCPUprofile/API/error/bounds and actual3DViewerhost contracts after interface freeze. GPU needs an actual measured bottleneck. A failed model preserves original failure and one next justified question, without silently raising sweep count or changing materials. No productpush/PR/deploy/packagepublish/release.
+
+
+## Exact phase adoption and next private stage
+
+[Scoped1188closure6095156051](https://github.com/barocss/barocss/issues/1188#issuecomment-6095156051): actual merge **8df9b338c9f18e1bb295ef8bf80e5fa7dfcb787a**, firstparent8edacc93/secondnativea43b0a4a; all50owned modes/blobs and current ancestry verified. Original build/phase/raw/reference proof6095072079 retained. Diagnosticvalid=true, physicalModelGO=false. **Merged; integration validation pending** underOPEN674; current integrated reference/source+compiled/screen/file/recovery not run. No public solver/cap/engineGO or publication.
+
+Existing1191private position stage starts from exact8df9 in isolatedcodex/physics-rigid-position-reference-1191. [Freeze6095156451](https://github.com/barocss/barocss/issues/1191#issuecomment-6095156451) records exact orchestration3ac5de63 and module484abee2 hashes,32fixed sorted-pair sweeps after unchanged response, box-only admission/refusal/copy/stat semantics and original quality/refinement/cost/Chrome gates. Onlynewexamples/physics-rigid-position-reference paths; original21helper hashes unchanged. Private model result is UNMEASURED, notGO; full1179/family660stayOPEN.
