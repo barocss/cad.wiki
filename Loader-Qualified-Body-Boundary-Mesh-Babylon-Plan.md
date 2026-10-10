@@ -322,3 +322,155 @@ Root whole artifact audit confirmed completeNode↔browser Read5/request/native/
 Evidence `/Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/`: private-headed-first/failures, private-headed-repaired/browser-signed.json and six full phase frames, photos/rawcommands, private-headed-artifact-audit.json, private-headed-playwright-records, final static reviews and repair receipt. Own namedbrowser/server closed; generated own CLI records retained externally. No caller host teardown or global browser kill.
 
 Public Babylon adapter/class/typing/emitted/source browser gates remain UNRUN. A separate public contract must freeze actualScene/API/captured-original disposal and explicit borrow control before code. Current composed1254/674UNRUN/#801HELD/no productpushPRnpmrelease.
+
+
+# Selected public product contract — #1382
+
+This owner selection controls the historical private observations and proposed language retained below. All public SDK/function/build/source-emitted/DTS/borrowed-pointer acceptance is UNRUN before code.
+
+## Actual immutable author
+
+Parent eecc8583c61046e6dd60887f35a7a91d1f7a74b9; branch codex/issue-1382-qualified-body-mesh-babylon-public; managed author /Users/user/.codex/worktrees/qualified-body-babylon-1382/barocss. Clean baseline 12047 tracked hashes; ALL CURRENT development/published export pairs 43 preserved, add exactly one pair to reach 44. Own CAD/Interop DIST absent. Original private dc133 branch retained separately; actual1397 private FIRST/postbaseline passed before switching this owned tree. Shared develop untouched. Git easylogic <cyberuls@gmail.com>; normal pinned Babylon9.29 optional peer/deep modules; existing installed modules reused. Full-new-checkout NoSpace setup failure retained separately; this is not a provider failure.
+
+Baseline qualifiedBody leaf 418db2a4cdff5ed808e51a1180bec7027fda2ebb; old451 codec SHA 451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683. Six unchanged originals11288189B exactly as below. Keep all nonowned tracked hashes, original inputs, old providers/codecs/manifest peers/scripts/root/lock/policy unchanged. Exactly fourteen paths below.
+
+## Final guard order and exact new messages
+
+Constructor first snapshots explicit options through existing dedicated own-copy and identical Three-family record/0.001 messages, then checks actual Scene. Instance guard TypeError('A live Babylon Scene instance is required'); disposed actual Scene RangeError('The Babylon Scene must not be disposed'); useRightHandedSystem !== true RangeError('The Babylon Scene must use the right-handed coordinate system'). Order instance → disposed → right-handed. parse/read checks Scene before invoking exactly one existing neutral parse/read. No Uint32-capability SDK guard; real headed host checks actual WebGL2/uintIndices/U32buffer/draw.
+
+Seven early guards after accepted MAIN: malformed parse; nonstring getter parse; small owned cycle read; wrong explicit scale constructor; nonScene constructor; existing callerScene RH=false then read existingMAIN followed by finally restore RH=true; options.unitsPerMillimeter enumerable getter constructor. The instance/RH messages above are exact. Options getter propagates existing OWNED codec error/getter0. Inherited four retain actual existing error/cause. After EACH guard accepted full data, original target arrays/refs/Scene/camera/material/RTT/frame preserved; no new target objects or eligible native validator calls. A separate eighth guard after proof and explicit caller host teardown disposes actual caller Scene, calls retained SDK.read({}), expects disposed message; do not relabel separately measured teardown as through-proof caller0. No additional construction/population/fault tests.
+
+## Fixed public consumer interface and file flow
+
+Four admissions MAIN owned-read (sourceText=null) → edited parse → single parse → freshHTTP edited parse (sourceText literal original text). Exactly24 captured original triples, peak12, final0, callback5, fulloriginal native8/report/projection/D1/sign/UV/remaps/qualification retained; independent owned target arrays. CPU NullEngine does not prove shaders or GPU. Scene membership uses captured membership rather than assumed total swap-order.
+
+Runtime+observer share local exports only; no old/private/example imports. Public headed interface window.__loader1382Public = frozen {snapshot(includeRGBA=false), stringifySnapshot(includeRGBA=false)}; documentElement.dataset.loader1382Ready and loader1382Complete exact string true at real readiness/completion. Real DOM buttons guards/edited/single/cold/cleanup retain sequential readiness. Six combined phases main/guards/edited/single/cold/cleanup with fullRGBA onlyonce perphase; perFace isolated counts and restored fullcombinedframe. Same fixed private camera/color/GLobservations measured anew. HTTP /loader1382-data/{pin.file} and /loader1382-ledger, normal actual package resolveDir, no aliases/optimizer peer duplicates. Selected source/emitted modes through config/verify arguments. No public SDK telemetry/render hooks.
+
+After freshcold evidence and before cleanup, callerSphere.geometry.applyToMesh(currentOwnedMesh0), set its material to callerSphere.material. No render between replacement and owned doublecleanup. SDK safely detaches foreign geometry with releaseForMesh(mesh,false), mesh.dispose(true,false), fallback originalgeometry once ifstilllive, originalmaterial once regardless currentpointer. All24 originals once, foreign/caller0 through proof, separate host RTT1. Failure preserves first actual thrown value even undefined and attempts remaining captured cleanup; construction primary preserved. SDK never recurses caller children or directly disposes caller Scene/Engine/camera/canvas.
+
+## Parallel ownership and Root gates
+
+SDK writer owns one SDK leaf only. Browser writer owns HTML/runtime/config/observer four only. Node verifier writer owns verify.mjs one only, selected virtualDTS inline. Root owns additive package/README two and originaldata six. Helpers are not alone and must not revert others. Grammar/esbuild.transform only then STATIC STOP. Root alone source CPU+source actualheaded FIRST before ownDIST; CADbuild/type andInteropbuild/type/lint; actual publishedJS CPU+headed and strictselectedDTS; fullCPU/native signed semantics and allsixRGBA source=emitted. One flow permode; actualfirst failures retained and bounded repair only. Native proof/provider/oracle campaigns not rerun. No inherited core19 refusal duplication. Record exact parent→child and actualscope onIssue/ONE674/Wiki. No productpush/PR/npm/deploy/release; #801HELD. Currentcomposed1254/674UNRUN separate.
+
+---
+
+## Retained detailed scope and original evidence
+
+# #1382 public Babylon boundary-mesh adapter contract DRAFT
+
+Root must freeze the selected Issue/Wiki, actual merged author parent, names, messages, ownership, files and one acceptance flow before product code. This draft reads current private checkpoint/browser code, signed raw receipts, ordinary Babylon9.29 source and the adopted neutral reader. No new module import, codec/provider/engine function, bundle/type/build/browser/gate ran. Only this draft is written. Product acceptance is UNRUN.
+
+## Measured prerequisite and scope separation
+
+Source-only private author dc133251f835bd4e432586cc580971b440331afd/current41maps/11827tracked/ownCAD+InteropDIST absent. Public neutral Bodymesh is available. Root chooses a new clean immutable author parent containing its exact adopted neutral leaf/codec/CAD closure; do not assume the current shared map count or require the Three adapter as a dependency.
+
+Read raw private-headed-repaired/browser-signed.json, not an inferred screenshot or NullEngine promise: readytrue/busyfalse/errornull/completetrue. Four eligible actual public neutral parses main→edited→single→fresh edited cold plus4early guards. Actual24 distinct Mesh/Geometry/StandardMaterial originals, peak12/final0, each original disposal24 totals, callbacks5, caller Mesh/Geometry/Material/Camera/Scene/Engine/canvas0; one separately host-owned RTT disposal1. Root's independent raw audit is still a separate receipt; no source-emitted product comparison exists yet.
+
+Actual caller Engine.webGLVersion2, canvas900×640/noAA/hardwareScaling1, constant unlit opaque purple emissive(.48,.36,.96)/backFaceCullingfalse/default depth. All24 element uploads are Uint32Array. Captured staged owned draws are TRIANGLES/type5125 UNSIGNED_INT; caller Sphere uses separate5123 draws. Raw191 total draw records and110 GLchecks/0GLerror/runtimeerror/cleanup-error are observation counts, not a future required fixed draw count. Four actual RTT candidates had18891/21225/11124/21225 nonbackground pixels and perFace U32draws, all shaderReady/isReadyForSubMesh and real GPU index refs qualified.
+
+Six combined phase hashes (FNV1a32): main268404311, guards268404311, edited301684771, single87002328, cold301684771, cleanup1364428632. Caller greenSphere pixels251 in every phase. Main→edited targetpositions and combinedframe change; cold edited completeRead/target arrays and fullRGBA equal earlieredited; cleanup caller-onlyRGBA equals measuredbaseline. These are this private Chrome/driver values, not universal API constants or proof for product compiled mode.
+
+PerFace isolated actual contribution counts, with callerSphere kept and fullcombinedRGBA restored:
+
+| Case | lower | upper | cap | base | uMin | uMax |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+|main|9626|9638|8368|8861|399|891|
+|edited|9626|9662|10464|11082|498|1120|
+|single|1858|1857|8370|8867|399|897|
+|cold edited|9626|9662|10464|11082|498|1120|
+
+Isolation is a Face contribution observation, not proof that every Face is visible in the opaque combined view or a new physical boundary/Solid certificate. Provided F32 facet-normal CPU buffers are checked, but disableLighting/emissive shader does NOT render or certify native D1 normals. F64dimensionless nativeUV remains CPU only, no uploaded uv attribute or texture.
+
+Earlier genuine Node NullEngine private-first/summary.json is independent:3neutral parses+4guards/18sets/peak12/final0/doublecleanuponce/getter0/caller0, zero shader/render/GPU/indexdraw proof. Do not transplant Node3reads as headed4reads or infer GPU from Uint32CPU. Root preserved initial headed failure/repairs and must carry them into the final receipt.
+
+## Minimal optional public entry and exact shape
+
+Propose ONE optional entry `@barocss/cad-interop/qualified-body-boundary-mesh-babylon` with development src/qualified-body-boundary-mesh-babylon.ts and published dist JS+DTS. No new codec/core projection/Rootbarrel/dependency/version or provider change.
+
+Class `BaroCADQualifiedBodyBoundaryMeshBabylonLoader(options:BaroCadQualifiedBodyBoundaryMeshOptions, scene:Scene)`:
+
+- parse(text:string):BaroCadQualifiedBodyBoundaryMeshBabylonResult
+- read(input:unknown):BaroCadQualifiedBodyBoundaryMeshBabylonResult
+
+No unchecked Read-token overload, URL/load/bytes/serializer/options default/render/stage hook/disposeScene/shape generation API. Constructor snapshots literal `{unitsPerMillimeter:0.001}` through the existing dedicated own-data copy and same option messages as the neutral/Three family. Scene is caller-owned and retained as a live actual ordinary Babylon Scene; constructor and each call guard actualScene/RH/live status before neutral admission/target allocation.
+
+Result EXACT `{data,meshes,faceBindings,dispose}`:
+
+- data:complete actual BaroCadQualifiedBodyBoundaryMeshRead, exact five fields native/validationReport/profile/sourceText/projection. Calls existing public neutral parse OR ownedread exactly ONCE per eligible target operation. Copying/report/projection occurs there, not a second SDK validation/evaluation. Retain full native8/report/options/Models16+2/source/qualifiedFace/D1 C0 unions/triangle metadata/conversion gaps/UV/remaps/signs.
+- meshes:readonly frozen array of EXACTsix captured actual Mesh objects, one per admitted chunk, returned disabled but already registered in callerScene. No fabricated detachedGroup/root/TransformNode or extra seventh object. Mesh names are original faceId; identity position/rotation/scaling/nullrotationQuaternion/parentnull. Caller explicitly stages/enables/attaches if desired.
+- faceBindings:readonly frozen array aligned with meshes/chunks. Each frozen binding EXACT `{faceId,role,orientation,supportRef,object}`; object is actual Mesh; separate copied supportRef contains the actual string qualification fields only, frozen. Do not freeze Mesh/Scene/native/projection or put unsolicited mutable userData/metadata on Mesh. No new native IDs or qualification normalization.
+- dispose():idempotent captured-original release; never Scene/Engine/Camera/canvas/caller geometry/material/foreign children. data and cached native/projection arrays remain readable after disposal, despite Babylon getters clearing current GPU/Geometry arrays.
+
+Public type names BaroCadQualifiedBodyBoundaryMeshBabylonResult and BaroCadQualifiedBodyBoundaryMeshBabylonFaceBinding plus existing neutral options/Read/errors/projection-code types reexports for consistency with Three. No public telemetry type or new shader/index certificate is added. Neutral profile remains unchanged with rendererfalse because it describes CPU authority; the target objects are separate result fields. Do not mutate native/report/profile flags.
+
+## Explicit Scene and index-width boundary
+
+Static actual Scene class identity comes from the pinned normal peer modules; public SDK/consumer use ordinary deep @babylonjs/core entries, avoiding optimizer duplicates. Proposed actualInstance guard TypeError; wrongRH/disposed actualScene RangeError. Root must freeze their precise messages/order before implementation. These are new SDK guards, not already measured private4early guards.
+
+Constructor option descriptor copy/quota error propagates existing family error, without arbitrary new target wrapper. Preserve actual neutral read/parse/projection class/code/path/cause unchanged. Construction failures preserve the exact primary Error OR primitive reason after all permitted cleanup attempts; no invented allocation/native error codes or provider retries. parse/read reevaluate scene state so changing RH or disposing it after construction cannot silently allocate.
+
+IMPORTANT actual NullEngine9.29 caps.uintIndices=false at nullEngine.pure.js119, while its CPU getIndices retains a supplied Uint32Array. Do NOT add an unconditional uintIndices/WebGL2 SDK gate and then claim genuine Node positives passed. Recommended minimum SDK guarantees independent Uint32CPU index data in its actual Mesh/Geometry; its supported GPU display profile is caller's real WebGL2+uintIndices context and must be checked before staging/render by the headed consumer. SDK synchronous parse/read cannot certify a real bound GPU buffer/draw in NullEngine. If Root instead chooses a public engine-cap refusal, the final contract must explicitly change Node target scope or freeze a separate genuine NullEngine branch; no fake cap mutation/DOM/renderer is permitted.
+
+In headed source/emitted acceptance require actual engine.webGLVersion2/uintIndicestrue, Geometry.getIndexBuffer().is32Bits, real gl.isBuffer and Uint32element upload, and perqualifiedFace drawElements type5125. No U16 fallback/narrowing, CPU constructor inference or borrowedThree rendering proof. Bound ordinary current Babylon profile only; generic engine capability dispatch is not added.
+
+## Exact target construction and material policy
+
+Neutral admission completes before any Mesh/Geometry/material allocation. For each chunk create Mesh(faceId,scene), immediately disable in same synchronous stack, cache ownedMesh immediately for partial-cleanup. NEW independent copied Float32Array positions/normals and Uint32Array indices go into VertexData.applyToMesh(mesh,false), no recomputation/welding/axis conversion/scale2/UV upload. Actual neutral coordinates were already scaled once by .001.
+
+Capture Geometry as soon as available and actual StandardMaterial as soon as constructed. Material is distinct perFace with alpha1/transparencyMode MATERIAL_OPAQUE/backFaceCullingfalse/disableLightingtrue/emissiveColor Color3(.48,.36,.96), unchanged default depth. Do not switch to lit normals/different purple/automaticmaterial or texture as a visibility repair. Returned meshes stay disabled; SDK does not compile shaders/render/await an RTT. Shader offscreen transaction belongs to the consumer.
+
+Construction catches any partial failure, attempts release of all captured originals and rethrows primary unchanged; secondary cleanup exceptions cannot replace the primary. Normal dispose attempts all remaining originals and throws first actual cleanup failure, using a separate boolean so an undefined thrown value is not lost. No extra resource population or artificial construction-fault test.
+
+## Captured ownership and the unmeasured replacement gap
+
+Private headed flow tested only unmodified pointers. Public replacement preservation is a proposed stronger contract and MUST get one explicit public-source/emitted Node+headed control before completion. Static APIs: Mesh.geometry has only getter (mesh.pure.js843); Geometry.applyToMesh is the supported replacement (geometry.js583). Applying foreign geometry releases previous association WITHOUT shouldDispose, so old capturedGeometry may remain live. Mesh.dispose(true,false) releases its CURRENT geometry with shouldDispose=true (mesh.pure.js2664), which can delete a sole foreign replacement. Never infer captured ownership from a current pointer.
+
+Recommended captured policy:
+
+1. For each ownedMesh, if its current geometry differs from captured original, detach that foreign association using public currentGeometry.releaseForMesh(ownedMesh,false) before disposing the Mesh. Do not write _geometry or assign nonexistent Mesh.geometry setter. This leaves a callerSphere's original geometry/material usable and does not auto-delete a sole caller geometry.
+2. Dispose ownedMesh with doNotRecurse=true and disposeMaterialAndTextures=false. Caller children/materials/textures are not recursively destroyed; no promise of retaining a deleted owned parent transform is inferred.
+3. Each captured original Geometry is released once: normal Mesh auto-release first, fallback originalGeometry.dispose() only if !isDisposed(). Cache original arrays before cleanup because Geometry.dispose clears current arrays/indexbuffers; do not double-call its non-idempotent delegate.
+4. Dispose each original captured StandardMaterial once, regardless of replacement pointer. Keep caller materials/textures outside the captured lists. External direct disposal of original owned resources before adapter.dispose is not a new tested ownership guarantee.
+5. Release-all/first-error and construction-primary behavior as above. If foreign detachment itself fails, preserve first error and do not let a later unsafe current-pointer Mesh disposal delete that foreign resource; continue remaining captured cleanup. No error injection matrix follows.
+
+Planned ONE no-new-admission control: after fresh editedcold frame/native/CPU/Face/readout evidence is recorded, call callerSphere.geometry.applyToMesh(currentOwnedMesh0), set currentOwnedMesh0.material=callerSphere.material, then doublecleanup. Captured originalMesh/Geometry/Material counts remain24once; foreignSphere resources+Scene/Engine/Camera/canvas/RTT ownership measured separately. Borrowed pointer changes are intentional, so do not claim that ownedMesh0 still points at its original buffers after replacement. This control is UNRUN until final public gates. No standalone fake foreign geometry/newresource population/child campaign.
+
+## Consumer staging and one public flow
+
+Five example files embed host/observer functions locally; no imports of old private files or older product examples. Host asynchronous candidate prepare keeps prior accepted six enabled and frame unchanged; synchronous SDK parse/read returns six disabled Scene-registered candidates. Await actual forceCompilationAsync/isReadyForSubMesh for six plus caller initially. Private-genuinely-measured ONE RTT stage checks nonbackground pixels and U32draws, temporarily enables candidates only across synchronous manual render, disables immediately BEFORE awaited readPixels, restores camera/UBO/view-projection/defaultFramebuffer/viewport/renderList/enabledflags in finally, preserving primary with separate cleanup errors. Only fullCPU+actualtarget readiness success permits newenable→priorcapturedrelease→acceptedcallback→visible draw. No async hook is added to public SDK.
+
+Freeze public four-admission flow: main ownedread→edited textparse→single textparse→fresh edited textparse (request+result2 freshly fetched). Four public neutral eligible calls,24sets peak12/final0/callback5 conditional until actual product. SourceText mainnull, text cases exact saved text; main ownedread is NEW public coverage, because privateheaded used fourtextparses. Initial6+fresh2pins eight rawdata requests; no URL API in SDK. Actual request/module/ledger counts measured separately.
+
+First freeze the four bounded inherited neutral controls: malformedparse, nonstringgetterparse, small ownedcycle read, wrongexplicitscale constructor. These retain actual family names/messages from existing neutral/option snapshot and getter0/no targetallocation. Then explicitly freeze new actualScene instance/RH/live and optiongetter controls (up to4additional early controls), no eligible whole calls/resource allocation; all accepted fullCPU/targetrefs/arraybits/scene/camera/RTT/frame/caller retained afterEACH awaited refusal. These new adapter errors are currently UNRUN. No core19refusal duplication/providercampaign/allocationfault population.
+
+After cold evidence, run only the borrowed-pointer control and doublecleanup. Renderer/caller references and baseline caller collection order retained; ownedScene collection removals may use Babylon swap order and are checked by captured membership/unique resources, not false total-order assumptions. CallerGeometry/material/Engine dispose after proof is separately final external teardown, not through-proof0.
+
+Same fixed private camera proposal: RHFreeCamera eye(.095,.070,.085),target(.020,.02328125,.00225),upY,orthographicx±.05/y±.035555555555555556,near.001/far.5. Actual headedEuler[-.39620294871993444,.7363092597887497,0]/nullquat; view/projection/raw native zero retained. CallerSphere diameter.002/segments16 at(-.008,-.005,.005),unlitopaquegreen. Observe anew in product source/emitted; don't require previous driver pixel constants.
+
+## Exact fourteen owned paths
+
+Under packages/barocss-cad-interop:
+
+1. src/qualified-body-boundary-mesh-babylon.ts — SDKwriter only, one leaf.
+2. package.json — Root currentFULLmanifest plus ONE optionaldev/publishedleaf; all othermaps unchanged.
+3. README.md — Root currentFULLprefix plus measuredexact suffix once.
+4. examples/qualified-body-boundary-mesh-babylon.html.
+5. examples/qualified-body-boundary-mesh-babylon.mjs — local host/runtime/staging/readouts.
+6. examples/qualified-body-boundary-mesh-babylon.config.mjs — rawpins/ledger/source-emitted route/ordinarypublicpeer.
+7. examples/qualified-body-boundary-mesh-babylon-observer.mjs — capturedoriginalrefs/events/snapshots; no global prototypes.
+8. examples/qualified-body-boundary-mesh-babylon-verify.mjs — source/emitted actual NodeNullEngine/publicSDK flow, graphs, inline selectedvirtualDTS; no separate contract.ts.
+9–14. examples/qualified-body-boundary-mesh-babylon-data/{main,edited,single}.mesh-{request,result}.json — six unchanged originals total11288189B, exact existing hashes.
+
+Arithmetic SDK1+metadata2+examples5+data6=14. No new codec/neutral/evaluator/test/helperentry/focuspopulation/rootbarrel/peer/root-lock-policy changes. No unchecked SDK result admission helper. Root freezes branch parent/currentmap counts/baselines before implementation. Runtime consumers use only the new optionalpublicSDK and existing public neutral types; no oldexample imports.
+
+## Root gates and public completion
+
+Writers grammar/transforms only thenSTATIC STOP. Root FIRST ordinary publicsource beforeownCAD+interopDIST; exactsourceclosure/newSDK/neutral/CAD/actualBabylon only/noaliases/nooldexamples/0ownDIST. NodeNullEngine source +compiled same four actualSDK operations/earlycontrols/cold/copiedWholeData/indexCPU/captured24sets/callerbaseline/borrowedcleanup, no fakeDOM/shader/GPU claim. Node eligible four calls/other guards arithmetic distinguished from hidden compiler/native work.
+
+Root sourceheaded realWebGL2 before ownbuild; then affectedCADbuild/type+Interopbuild/type/lint; actualpublishConfigJS+newSDK+neutral/CAD/Babylonbrowserclosure and zeroownsrcfallback. StrictselectedNodeNext/noEmit/skipLibCheck virtualDTS against actual published data/options/Scene/Mesh/binding/read-onlyarray/supportRef and nullable sourceText/nativeprojection/Uint32 types. Same-valuereadonly canaries for binding/list/profile; actualMesh.geometry API getter-only, supported Geometry.applyToMesh typed. All selectedparentmaps preserved plus one exact leaf; no stale hardcoded41-count after currentadoptions.
+
+Repeat product compiled headed flow. Compare complete source/emitted signed data/projection/native/report/sourceText/profile/qualification/CPUposition-normal-index-UV/arrays/signs/camera/refusal errors and allsixphase fullRGBA without normalizing nativeIDs/numbers/source. Only actual operationalURL/time/randomphysicalIDs separated. Three normative fulloriginal Reads once plus four admission/cold witnesses; no 24isolatedRGBA dumps. Actual24original disposal/caller0/onehostRTT1/allface contribution/cold equality and allfirstfailures preserved. PublicSDKborrowedcontrol must pass; no private-only guarantee substitution.
+
+Completion is exact clean parent→child14path native handoff, affected/publicsource-emitted/DTS/actualfile+GPU+ownership receipts, scoped Integration adoption with currentFULLREADME/maps. Nativeauthor/publicproduct/current1254/674/rootintegration/publication are distinct. No productpushPRnpm/deploy/release/#801unhold. Root owns final Issue/Wiki freeze and FIRST executions; this draft remains static.
+
+Before-code Issue: https://github.com/barocss/barocss/issues/1382#issuecomment-6101425904
