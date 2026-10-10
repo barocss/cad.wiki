@@ -1,0 +1,35 @@
+# GPU #1351 — complete qualified Body mesh Faces for engine scenes
+
+[Owned Issue1351](https://github.com/barocss/barocss/issues/1351).
+
+# Planned six-Face native Body mesh composition for the GPU engine
+
+Owner: Execute GPU. Status **PLANNED, not READY**. Real dependency: CAD #1348 (before-code6098970093) supplies the missing six clipped Face mesh result for Loader #1325. Its actual native implementation/output acceptance is not yet available. No producer, renderer or new public GPU API is inferred.
+
+## Existing capability and duplicates
+
+All-state title searches `gpu translated`, `gpu body mesh`, `gpu trimmed` returned zero. Existing GPU #1072 accepts natural forward rectangular FaceBundles, not trimmed/reversed Bodies. Primitive scenes admit four entries, not six complete Faces. GPU integer-axis-box and extrusion profiles validate different native families. Existing public prepareTriangleGeometry/prepareEngineScene already admit six independent indexed geometries; no new parser/kernel/mesher/budget widening is justified. Loader1325 owns neutral transport/projection; Loader1342 owns individual Support/boundaries in Three. Neither is this GPU CPU composition.
+
+## Bounded ownership and availability gates
+
+Exactly ONE proposed new example: examples/gpu-scene/qualified-body-engine-scene-flow.mjs. No package/root/lock/manifest/Viewer/Loader/CAD/kernel or shared integration writes. Root owns final evidence; helpers can own only this new file or private independent arithmetic, never overlap. No code until actual1348 qualified native receipt/full original main+edited files/public constructor+owned validator/emitted declarations are available, an exact clean compatible parent is selected, and all actual input hashes/error/refusal stages are frozen in this Issue and owned Wiki. Source/API native availability and serial adoption remain separate; a genuinely compatible qualified native producer can be composed in isolation without waiting for unrelated UI.
+
+No public export, DTO, schema or version change. Use existing TriangleGeometryV0 and EngineSceneV0 through actual public prepareTriangleGeometry/prepareEngineScene. Retain whole actual8-field1348 result and independent native validation report externally; validator returns report, not a replacement result. Native original Body Models16+2/all18 objects/source/UV/effective Uses/D1 refusal states/IDs/Float64 packet remain authoritative. Do not trim sources, reinterpret native UVs, normalize refused normals, reverse already reversed winding or replace native proof with GPU admission.
+
+## Proposed exact adapter contract
+
+One complete Body result -> six geometry entries and six mesh nodes in the original Face order. Private qualification map retains Body/mesh/Face IDs and each chunk's authorityIndices/faceSampleIndices/triangleIndices/parametersUV. Stable execution IDs use a fixed ASCII namespace plus Face ordinal (<=64); the qualification map preserves full native identifiers without renaming source identity. One unlit linear RGB material, no lighting/texture/simulation/animation/picking claim. Group/transform/scale defaults are identity; caller camera is explicit and remains derived display state.
+
+Host explicitly selects positive scale **1 scene unit/mm** and basis **(x,z,-y)** for points and normals, separately documenting the native authored-XYZ/no-axis-conversion frame. This orientation-preserving host mapping is not an automatic native frame reinterpretation. The first flow must check the real mapped range and actual Float32 admission. Use CAD's actual faceted float32-number render chunk values as derived input; keep original binary64 packet and native sample/remaps separately. No double native coefficient conversion.
+
+TriangleGeometry requires mandatory UV arrays2*vertices. Initial unlit composition supplies explicit **derived zero texture UVs**; preserve original native parametersUV unchanged in the qualification map/full native result. Do not label zeros as native UV, omit UVs or claim native texture mapping. CAD indexEncoding:uint32-number is retained externally; the actual per-chunk sequential indices select GPU Uint16 through existing admission.
+
+For the proposed largest four-span result: four384-vertex/128-triangle chunks and two96-vertex/32-triangle chunks total1728 expanded vertices/576triangles;15552 numeric slots and58752 buffer bytes. These are static schema arithmetic, not accepted output measurements. Actual current GPU limits: geometry131072 vertices/triangles,1441792 numeric slots,5767168 bytes; scene16geometries/32materials/64nodes/32instances,262144 vertices/triangles,2883584 numeric slots,11534336 bytes,524288 instance vertex work. Preserve position/UVabs<=1000, nonzero Float32 representation/winding/noncollapse and normal unit tolerance1e-6. CAD's normal tolerance1e-5 does NOT establish GPU admission. Genuine mapped range/normal/collapse refusal keeps the complete native result/files and prior accepted execution data; no healing, subset or relaxation.
+
+Full native result4MiB profile remains separate from small EngineScene DTO/resources. Private file codec must preserve signed zeros/original strings without adding a public serializer. Copy isolation and native-versus-derived stages remain explicit. Exact final private request/output field list, bytes/work caps and actual native refusal causes will be frozen before code using genuine delivered files. Boolean0..2Bodies/empty/wrapper support is excluded from this one-Body increment.
+
+## ONE future acceptance flow
+
+At an exact clean parent/head, root runs affected GPU build and ONE ordinary-source/emitted/declaration/API/original-file/cold qualifier. Read authentic complete main and actual edited1348 results; validate each whole result through actual public owned validator once, independently retain report/full result/source hashes, stage all six execution chunks and prepare one EngineScene only after all admissions succeed. Compare role order, orientation once, native source numeric bits/UV/IDs/remaps, mapped derived positions/normals/indices, actual budgets/Uint16 buffers and copy isolation. Actual edited source must change corresponding native/display points while unchanged full original authority remains retained. Save/reopen complete original result plus private qualification map/scene and rederive through actual public APIs. Bounded genuine changed proof/getter/range/normal/winding/collapse controls retain prior native/source/files/execution buffers and available original diagnostic causes. Do not fabricate a refused native precursor as reached GPU admission.
+
+Record first failure/repair, exact provider/source/emitted hashes, clean parent/head, bytes/counts, copies and support limits in Issue/Wiki. Native CPU composition, serial adoption, Loader neutral packets, #1183 shader/pixel/resource/lifetime execution, Viewer/currentRoot1254/674 and publication remain separate. No GL/browser proof or denied-origin bypass is included; #1183 remains graphics UNRUN. No producer campaign replay/broad tests/performance/Review/product push/PR/release/deploy.
