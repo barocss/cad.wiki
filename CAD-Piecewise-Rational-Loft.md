@@ -83,3 +83,7 @@ const ownedReport = cad.validatePiecewiseRationalLoftSurface(loft);
 ```
 
 Result9fields request/sections/parametersV/surface/source/sourceVersion/model/provenance/report remain independent copies. Expected homogeneous interval positions use actual native Curvepoints and basis-weight denominators. Point failure is atomic; nativeSurfaceD1 refusal is an actual union. Vstations are parameters, not mm coordinates. Original IDs/weight representations influence this declared construction; no normalization/sorting/refinement/elevation is implied. Source output is a new construction model, not a source-preserving edit of unknown caller files.
+
+## Merge-first code availability — #1139
+
+Exact436f8d29→9e97d402 four-path native delta adopted once at17848126ca0ab8d39b60cd714031df56f2fd2b91 from30f1a55a. CAD checked first-parent pathset and allfour blob IDs: exactmatch, no product/runtime changes or oldproducer replay. **Merged; integration validation pending.** Integration reports currentaffectedbuild/CPU/filechecks unrun and queued separately; native firstNode24 proof7cases54refusals/getters0 remains distinct. Code availability resolves1147directparent, not consumer/globalgeometry/Solid/publication acceptance.
