@@ -44,3 +44,10 @@ Exactbase5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0 → spec checkpoint **e1f5c6cc
 ActualFloat64 winner is face-a/face-b/edge-cross; no reordered SAT/tie preference. Paired witnesses expose signed point gap/depth, distinct from original whole SAT depth. Keys are deterministic local labels, not temporal feature certification; edge warm starts stay cold in planned1234. Exact INVALID_CONFIG / 'private feature geometry requires two admitted boxes'; NUMERIC_LIMIT / 'private feature contact requires valid box witnesses'. No callback/mutable body/force escapes. Complete numeric degeneracy guards and source hash freeze are still required before implementation/trials.
 
 SAT feature selector draft is being prepared separately from face and edge construction. New1233 privatebuild/independent witness controls/archive geometry consumer have NOT run; no geometry/model/publicAPI/cap GO.1234 stays PLANNED. Native1226 diagnostic and1219physicalNO-GO preserved. No integration UI/Planner response wait or productpush/PR/release.
+
+
+## Exact first-refusal diagnostic adoption
+
+1226 is scoped CLOSED after actual merge **fc949bd2dfec1ed85413683fcb59ec59005e3e45**, first parent5a4d02f6, second nativee35c9d76. Physics verified all38 current-base entries absent, exact native/merge/current modes/blobs and native/merge ancestry atcurrente9d9c017. [Closure6096341903](https://github.com/barocss/barocss/issues/1226#issuecomment-6096341903). Native6096283170/66independent encounters/11Python+10Node-pergraph controls and original1219physicalNO-GO remain. **Merged; integration validation pending** under674; no current composed analyzer/UI/file/recovery or physical engineGO claim.
+
+1233 continues from available original APIs and adopted input archive. Exactbase5a4d02f6 → private contract checkpointe1f5c6cc; isolatedcodex/physics-rigid-feature-geometry-1233. SAT selector source drafting is separate from face/finite-edge witnesses. Complete source/degeneracy freeze, newprivate types/build and independent archive geometry trial remain next. No geometryGO.1234 is PLANNED until parent geometryGO and exact adopted interface. No integratedUI/Plannerresponse wait.

@@ -24,7 +24,7 @@ The completed first target was **bounded interactive assembly preview**, followe
 | 화면과 저장 흐름 | 기존 네이티브 검증과 현재 통합 검증은 별도다. | 미실행 통합 화면·저장·열기·복구는 OPEN #674에서 추적한다. 이 항목만으로 코드 소비를 대기하지 않는다. |
 | 유체·천·연성체 등 | 기존 제한된 결과를 유지한다. 범용 강체 엔진의 완료 기준을 대신하지 않는다. | 강체 핵심 이후 각 모델의 수치·비용·실제 화면 조건에 따라 진행한다. |
 
-#1226의 실제 저장 자료 분석은 완료했다. 정확한 병합은 확인 중이다. #1233의 접촉 형상은 아직 측정하지 않았다. 후속 월드 검사 #1234는 조건을 충족할 때 시작한다. 공개 솔버, 형상 수, 전체 엔진 지원 범위는 확대하지 않았다. 상세 수치와 정확한 커밋은 이 페이지의 각 영수증과 [엔진 완료 기준](Physics-3D-Engine-Target)에 남긴다.
+#1226의 실제 저장 자료 분석과 정확한 병합을 확인하고 범위 이슈를 마감했다. #1233의 접촉 형상은 아직 측정하지 않았다. 후속 월드 검사 #1234는 조건을 충족할 때 시작한다. 공개 솔버, 형상 수, 전체 엔진 지원 범위는 확대하지 않았다. 상세 수치와 정확한 커밋은 이 페이지의 각 영수증과 [엔진 완료 기준](Physics-3D-Engine-Target)에 남긴다.
 
 ## Roadmap checkpoint and extension ledger
 
@@ -714,3 +714,10 @@ Exactbase5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0 → spec checkpoint **e1f5c6cc
 ActualFloat64 winner is face-a/face-b/edge-cross; no reordered SAT/tie preference. Paired witnesses expose signed point gap/depth, distinct from original whole SAT depth. Keys are deterministic local labels, not temporal feature certification; edge warm starts stay cold in planned1234. Exact INVALID_CONFIG / 'private feature geometry requires two admitted boxes'; NUMERIC_LIMIT / 'private feature contact requires valid box witnesses'. No callback/mutable body/force escapes. Complete numeric degeneracy guards and source hash freeze are still required before implementation/trials.
 
 SAT feature selector draft is being prepared separately from face and edge construction. New1233 privatebuild/independent witness controls/archive geometry consumer have NOT run; no geometry/model/publicAPI/cap GO.1234 stays PLANNED. Native1226 diagnostic and1219physicalNO-GO preserved. No integration UI/Planner response wait or productpush/PR/release.
+
+
+## Exact first-refusal diagnostic adoption
+
+1226 is scoped CLOSED after actual merge **fc949bd2dfec1ed85413683fcb59ec59005e3e45**, first parent5a4d02f6, second nativee35c9d76. Physics verified all38 current-base entries absent, exact native/merge/current modes/blobs and native/merge ancestry atcurrente9d9c017. [Closure6096341903](https://github.com/barocss/barocss/issues/1226#issuecomment-6096341903). Native6096283170/66independent encounters/11Python+10Node-pergraph controls and original1219physicalNO-GO remain. **Merged; integration validation pending** under674; no current composed analyzer/UI/file/recovery or physical engineGO claim.
+
+1233 continues from available original APIs and adopted input archive. Exactbase5a4d02f6 → private contract checkpointe1f5c6cc; isolatedcodex/physics-rigid-feature-geometry-1233. SAT selector source drafting is separate from face/finite-edge witnesses. Complete source/degeneracy freeze, newprivate types/build and independent archive geometry trial remain next. No geometryGO.1234 is PLANNED until parent geometryGO and exact adopted interface. No integratedUI/Plannerresponse wait.
