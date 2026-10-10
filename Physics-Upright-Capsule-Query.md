@@ -1,6 +1,6 @@
 # Physics upright capsule query contract
 
-Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: native complete; exact query adoption pending.** Both required prior code dependencies are adopted at Integration8a751f55. The isolated Physics candidate implements the names/types below and passes native public acceptance. That candidate is not yet available on Integration or published.
+Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: code adopted; merged; integration validation pending.** [Exact merge49372f48](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328) adopts native dd8ff339 once, with all82changed blobs exact. Native public acceptance is retained; current merged-head checks are pending, and no publication is claimed.
 
 ## Outcome and start condition
 
@@ -172,3 +172,10 @@ Original25,672LEbytes match selected private22+9data exactly across all environm
 First prototype defects and controls are retained: caller-thrown error reflection mapping, tuple-edit TS failure, actual compiled duplicate constructor, wrong near-unit test w>1 and its correct input refusal. Public fields/kernel/input31/gates remained unchanged. First duplicate result/resolution/buildlogs are saved; first emitted bundle text was not saved. Final bridge/class gates pass. Optional-tool import cleanup was repaired after the normal measured browser flow; actual missing-tool path exits1 promptly before server bind, without mathematical changes or unnecessary numeric replay. Genuine public NUMERIC_LIMIT/cap64ITERATION_LIMIT were not observed; guard source and original private small-cap evidence are explicitly separate.
 
 Current Integration1713840d does not contain this native query child or Viewer980. #1062 stays OPEN until sole Integration adopts exact8a→dd8once. Native proof is complete for the selected contract, not a current Root check/publication claim. After actual merge, #1064 can use these fields with its own movement/ground/step model GO; #1065actual host later. Latest674 pending integrated screen/Save/Open/recovery alone is not a code or CLOSED gate.
+
+
+## Exact actual code availability
+
+[Scoped closure6092454328](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328): verified local merge `49372f4885ebe95f381dfb8e039be76a356b1399`, parents1b8707a8/dd8ff339. All82native changed blobs match the merge tree. #1062 is CLOSED for scoped native delivery plus actual adoption. Current affected build/complete source+compiled/numeric/raw/cost/browser and applicable consumer screen/Save/Open/recovery remain explicit follow-ups under open #674. They were not executed by the acknowledgement. Stage is **merged; integration validation pending**, not fully validated or published.
+
+Actual public code can now be used by next existing1064; its independent movement/ground/step model GO is still required. Query numeric GO does not itself prove controller behavior. Viewer980 remains absent at49372f48. Existing reference/code/kernel/type guarantees and first failures remain unchanged.
