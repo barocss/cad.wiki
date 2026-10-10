@@ -680,3 +680,8 @@ Latest readiness: no new completed fixed handoff in the last scan. Viewer1195 pa
 Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
 
 The human-authorized CAD2 replacement owns the next CAD scope; old CAD checkpoint evidence remains intact. Native1201 Node24 first proof is separate from unrun RootNode22/global consumer acceptance.
+
+
+## Concrete native reliability gap: constant-coordinate reproduction
+
+The actual #1212 V6→6.000000000000001 domain refusal requires a bounded own-evaluator repair, separately from active #1215 material classification. [Functional defect contract](CAD-Native-Constant-Coordinate-Reproduction) preserves original input/domain, genuine outside-domain refusals, actual C0 behavior and prior evidence. The author chooses ready order and freezes D1/compatibility details before code. No broad numerical campaign or tested fix is claimed.
