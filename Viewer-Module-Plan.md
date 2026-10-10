@@ -1,3 +1,9 @@
+## #1369 mounted-only operation BEFORE-code contract
+
+[Exact freeze](https://github.com/barocss/barocss/issues/1369#issuecomment-6100931262) selects already-mounted V2(nonempty) or Viewport(empty/nonempty) ONE updateFrame forcomplete canonicalDoc/TEN/pose/visibility/camera/material/light. Exact7paths/root+3disjointhelpers; acceptedCPU/request afterGPU success; existing1334errors; light lifetime/full-inventory palette and explicit nonprimitive reset semantics frozen. Same-author actualpure dependencyd59 ownsource/emitted is verified, shared adoption remains absent/unverified. No firstmount/switch/RenderOpen/currentRoot/release claim. Implementation starts only after this publication.
+
+---
+
 ## Four further Viewer code adoptions independently qualified
 
 Fresh issue reads showed #1302, #1307, #1312 and #1318 already CLOSED by Integration. Independent bounded source review qualifies their exact scoped code adoption under1254/674; no reopen/reclose, author campaign replay or shared WIP mutation occurred.
