@@ -812,3 +812,6 @@ Two independent gaps from the retained #1179 admission fixture have concrete con
 | [#1280](https://github.com/barocss/barocss/issues/1280) / [detailed contract](Physics-Rigid-Capsule-CCD-Reference) | `examples/physics-rigid-capsule-ccd-reference/**` | Original 0.1/0.2 m capsule at 100 m/s against a 0.002 m wall; selected head-on face TOI and remaining-time response, independent segment/OBB distance and error/copy/graph gates. No fullWorldCCD or angular response claim. | Implementation authorized; results unmeasured. |
 
 Both lanes start at actually adopted `6bd3376d6943a8d84b83ca62b0031a9ec8927bea`, own their ignored build/dependency outputs, and freeze complete sources/controls/errors before trials. Physics manages Issue/Wiki and immutable native handoff. Sole Integration owns shared develop. #1263 native detached-reference GO and #1264 actual interface/full-world gates remain as recorded. #1179/#660 stay OPEN. No product push, PR, publication or release is authorized.
+
+
+#1264의 다음 월드 단계는 [구체적인 단계·API·오류·자료 계약](Physics-Rigid-Coupled-Position-World)에 기록했다. 기존64회 속도 풀이를 유지하고, 새 위치 단계에서 모든36쌍을 검사한다. 기존8+32회 위치 보정을 대체한다. 구현은 실제 인터페이스 병합 후 시작한다. 현재 에이전트3개는 힌지 구현, 캡슐 구현, 캡슐 독립 수치 참조를 동시에 작성한다. 결과는 아직 미측정이다.
