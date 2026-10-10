@@ -59,3 +59,9 @@ Save original native sources and authored shader/uniform/reference/pose/camera/l
 ## First presentation dependency — #1375
 
 The original proposal identified a real existing updateFrame provider, but this does not prove one-shot first mount. Viewer’s actual source/API audit identified the separate missing initial complete-frame mount and public pure preflight boundary. [GPU #1375](https://github.com/barocss/barocss/issues/1375) now tracks that provider. Existing V2 scene/options mounts and Viewport empty bootstrap plus update must not be claimed as one complete first presentation. Viewer #1369 needs actual qualified provider availability for that profile; preserve its existing active claims and choose independent ready work.
+
+## Pure preparation versus first mount — #1375 readiness
+
+Actual private GPU prepareCompleteFrame still invokes live-backend prepareSceneParticles; it is not an available public pure validator. Existing #1375 now tracks an independent no-canvas/preflight subclaim proposal: complete admitted geometry/poses/camera/light/candidate-qualified materials, particles:null and explicit copied/canonical data. Names, owned DTO, profile/limits and mount consumption are GPU-frozen before code. No new export is available from that proposal.
+
+A CPU source/emitted/API/file flow may qualify this boundary independently. The complete first mount still requires a genuine first presentation, allocation/listener/resource failure cleanup and actual lifecycle proof. A failed FIRST mount has no accepted frame to restore; no prior-pixel/cross-backend guarantee follows. Viewer1369 remains incomplete until the required real provider is available and consumed. Render1380 is independent original-document/file preparation, not rendered Open.
