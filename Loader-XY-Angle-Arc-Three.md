@@ -1,0 +1,89 @@
+# Loader: authored signed-sweep XY arcs in Three
+
+Issue [#1162](https://github.com/barocss/barocss/issues/1162). Loader owns this prepared example contract.
+
+## Prepared Loader example — signed-sweep XY arc intent and native proof in Three
+
+Planned; no product implementation yet. This is a bounded host example through the existing public uniform Curve Loader. Current order remains #1160 first when its actual #1151 neutral dependency is adopted. This independent future card becomes code-ready after exact #1158 adoption; native completion alone is not merged availability. Loader owns Issue/Wiki/example; Planner receives its number/title and major results only.
+
+### Actual requirement and duplicate audit
+
+A caller must load the genuine CAD-authored signed-sweep arc Source0, display its original native XYZ Curve, and inspect the same saved authored start/sweep/units and complete native owned result beside the Line. The UI must distinguish ordered native parameter sampling from angular sampling, positive local-XY counter-clockwise from negative clockwise, and copied full-turn endpoint bits from periodic continuity. It must retain native interior C0 D1 refusal reasons without disguising them as computed derivatives.
+
+Existing Loader #860 is a qualified quarter-Curve arc-length estimate/document example. It does not adopt the new startAngleRad/sweepAngleRad request or whole XYAngleArc result. CAD #554/#587 are older quarter/circle construction and sketch documents; #1158 owns the new provider; #1161 owns later mixed-workplane authored intent; Canvas2D #925 is a different renderer/path builder. Current interop source/examples/README contain no buildXYAngleArc/validateXYAngleArc/startAngleRad/sweepAngleRad/nativeParameterIsAngle use, and targeted all-state Loader arc/signed-sweep/XYAngleArc searches found no matching external Three host. Do not duplicate a parser or create an Arc-specific Loader unless an actual existing admission gap is independently found and contracted.
+
+### Actual input and code dependencies
+
+Unchanged **40 files / 124,357 bytes**, ten real #1158 families and four artifacts each, from `/Users/user/.barocss-ai/v3/evidence-angle-arc-cad/demo-output`: actual-curve-source.source0.css, authored-request.json, owned-result.json, independent-rational-angle-witness.json. Names: noncardinal_positive_single_span, noncardinal_clockwise_single_span, positive_multispan_native_c0, negative_multispan_native_c0, arbitrary_start_full_turn_copied_seam, clockwise_full_turn_copied_seam, exact_authored_cardinal_quarter, authored_minus_zero_cardinal_start, center_radius_angle_changed_request_rebuild, same_request_deterministic_rebuild. Full original single-Curve Model, degree2/3..9 controlPoints/1..4 spans/native domain [0,spanCount]; no file extraction, source regeneration, provider producer replay or new arc mathematics. Preserve bit-faithful JSON (-0), all source coefficients and every saved result/report/witness field.
+
+Provider native e9d03e79d8d2511c3bdee3437d0e6bba10363b44 → 4dde61ac74b0a76cea81b0297956438a14e4ccd6, three commits/four CAD paths; receipt https://github.com/barocss/barocss/issues/1158#issuecomment-6093882265. Source-backed check at shared develop75d6469a7b950283a9a424491c6a664867b77697: native child is not an ancestor and xy-angle-arc.ts is absent. Required new buildXYAngleArc/validateXYAngleArc/Error/DiagnosticCode and Request/Report/Result must exist on an actual merged clean parent before whole-owned authority checks. Existing public compileCadModel/native sampler, native-uniform-curve and three-uniform-curve code are separate reusable dependencies. #1151 selector/#1138/#1142 target wrappers and #1161 workplane Arc are not runtime prerequisites. #801 remains held.
+
+### Admission and semantic contract
+
+Use original Source0 through existing public parseBaroCadUniformCurveSource and BaroCADUniformCurveLoader with explicit {sourceVersion:0,unitsPerMillimeter:0.001,uniformCurveDisplay:{version:1,count:129}}. This is 129 ordered native parameters/128 straight display intervals, not 129 angles or equal arc-length samples. Preserve original domain and native XY Z=0, identity Group/Line pose, scale once. Existing source/count/profile/finite F32/strict ordered parameter/adjacent segment guards remain intact. A source-only compatibility probe is preparation, not new API/provider authority/target or npm acceptance.
+
+Independently reconstruct every saved request using actual merged buildXYAngleArc, validate BOTH actual rebuilt and original parsed owned results with public validateXYAngleArc, compare complete data by recursive Object.is (never native JSON.stringify roundtrip), verify independent saved witness and source/Model/Curve/proof association. Keep whole authored intent and analytic numerical observations in readout separate from neutral/target display data; Loader geometry alone cannot authenticate the original angle request. Do not implement Bernstein/trigonometric/arc reconstruction in Loader. Provider allowed radius .001..10000mm, coords abs10000mm/start abs<=2π/sweep abs1e-6..2π remain provider guards, not relaxed by a consumer. Numerical observations are not global exact-circle/manufacturing certificates. Fully copied seam remains periodic:false; actual exact interior C0 D1 reason union stays native-refused. No snapping, inferred endpoint topology, tangent repair, arbitrary workplane, live document or automatic recipe changes.
+
+### Exact 48 planned owned paths
+
+All relative to packages/barocss-cad-interop/: README.md; seven new examples/xy-angle-arc-three.html, .mjs, .config.mjs, -fixture.mjs, -checkpoint.mjs, -observer.mjs, -verify.mjs; forty unchanged original files under examples/xy-angle-arc-three-data/ named in the pin table. No package map/SDK leaf/barrel/parser/transport/native/CAD/math/GPU/Viewer/root/lock/policy edits. If an actual runtime gap is found, report the concrete failure and contract a separate repair before changing runtime. Integration alone shared develop/root/lock/policy; no product push/PR/npm/deploy/release.
+
+### Start conditions
+
+1. Refresh local policy/Git/Issues/Wiki and duplicates. Independently confirm exact #1158 local merge and actual public provider dependency, plus current existing uniform entries. Use a clean isolated actual merged parent; never compose unmerged native branches into a false consumer base. Pending integrated UI/file/recovery alone does not block code availability.
+2. Confirm all40 original byte/SHA pins, explicit units/domain/owned native bits/proof and actual existing uniform admission without fixture repair. Protect full tracked baseline/48path allowlist; freeze exact source/public-JS/type command names and actual build:library scripts.
+3. Prepare a genuine fixed Three camera over all ten original hulls and traces, caller marker/lifetime, real HTTP and staged replacement. No final camera, error count, graph count, pixel count or passed browser is asserted by this planned card.
+4. Publish actual parent, existing API/copy/guards, precise invalid candidate recipes, camera/pose, file/request ledger, admission/resource/callback counts, cold inspection checkpoints and exact commands in Issue+Wiki before product code. Helpers may own disjoint paths and stop writes before gates; no Planner approval prerequisite.
+
+### Planned actual flow and completion
+
+Load each of the ten genuine four-file families in the listed order. Positive/negative one-span and multi-span readouts retain authored directions; full-turn pairs preserve seam bits and three C0 refusal records; exact cardinal and -0 retain intent/native signed zeros; changed centre/radius/angle genuinely changes source/native/target/frame; deterministic rebuild matches the original noncardinal family. Cold reopen the final deterministic family by fresh HTTP reads of all four genuine artifacts and actual public loadAsync over its Source0; expose a separate cold UI checkpoint before cleanup. Planned eleven accepted targets + one real allocated-and-rejected detached host candidate = twelve owned geometry/material pairs, peak two, callbacks twelve including final cleanup; exact failure/error/replacement recipes/counts are fixed after real preparation. The controlled rejection is host staging cleanup, not a simulated engine constructor/shader failure certificate.
+
+Each malformed/tampered/binding/parameter/proof/owned result/native D1 reason candidate refusal retains accepted complete source/Model/native/request/owned/witness/readout/target refs+buffers/identity poses/callbacks/camera/full RGBA. Shared transport refusal behavior only to the actual required fixed recipes, without a provider suite replay. All40 original HTTP pins + four genuine cold files, actual headers/lengths/fatal UTF8 and true request ledger; observation traffic is counted separately. Final full readout/native data survive double disposal; every owned original geometry/material once, caller Scene/camera/renderer/canvas/marker replacements and children remain live/disposal0. Trace visible, uniform target F32 and neutral native geometry match, cold positions/full frame/readout identical, actual console/GL results and environment diagnostics recorded.
+
+Run one bounded source public/provider/full-file/cold/owned/native/ThreeCPU verifier (source graph only before own dist); actual affected CAD and interop build:library; emitted public JS closure with zero own source fallback and strict emitted types for used imports, not all-peer certification; affected type/lint. Then independently execute fresh headed source and saved-published-bundle Three/WebGL2 actual same UI/HTTP/readout/refusal/replacement/cold/cleanup flow and inspect screenshots. Preserve first failures/repairs/exact content hashes. Record clean immutable parent→child/48owned paths/actual outputs in this Issue and one #674 handoff, update Wiki/spec/roadmap directly and notify Planner of major result. Native work, exact code adoption, required integrated verification and npm/publication remain separate; Issue does not close from native or merge alone.
+
+### Original file pins
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| noncardinal_positive_single_span.actual-curve-source.source0.css | 272 | 2ef9d1fb2c9bc37cc09fd2126b5feb7553b95d2dee6e9243dd70932ee536f375 |
+| noncardinal_positive_single_span.authored-request.json | 156 | 67b4e89823ee35526f5e3326f684d27c63b7659780f7a857b9da4938694239c6 |
+| noncardinal_positive_single_span.owned-result.json | 5368 | f7a6403f908c9ab6ee5d5c6fb573c471d98e841f8e113cc39dd9fe63e035510f |
+| noncardinal_positive_single_span.independent-rational-angle-witness.json | 2349 | ef1df30c21eaf61a3e60cfcbcf6c619a3dab365d313f00d477908969684f7ca6 |
+| noncardinal_clockwise_single_span.actual-curve-source.source0.css | 275 | d87bdb5987851eac51d8c52218ae696d1287e752824cd593a6adddad85f16005 |
+| noncardinal_clockwise_single_span.authored-request.json | 161 | ef421046c4b425a23b5c888ee9aa29678fde7254541a68929feb5adcc1ce8224 |
+| noncardinal_clockwise_single_span.owned-result.json | 5366 | cfbeb54ee0ccb95763fac62f790bfefb6e2dda3c5f88f9f364c5308857cf2641 |
+| noncardinal_clockwise_single_span.independent-rational-angle-witness.json | 2328 | 581f9e58aa32b3e419acb5d04558a5435e60ae1278db708948261f574c9f4d24 |
+| positive_multispan_native_c0.actual-curve-source.source0.css | 480 | 51e43cf0bf88c7bfd1d9c8793df392c5975370325440b76caf8385ce48c7acdf |
+| positive_multispan_native_c0.authored-request.json | 160 | 3b7c637cc3b57105c15c782f4172eab2a15e4a6ec6f081f692728d710017b30b |
+| positive_multispan_native_c0.owned-result.json | 10346 | 1994be521e0fcdcb96d53367e4986ae83a425e358384f2a28c59d501989fe59f |
+| positive_multispan_native_c0.independent-rational-angle-witness.json | 6091 | fb1394b824b2042e4bb9d32649b8d1fccdf02de85b2ed59e8f9173483f3176d6 |
+| negative_multispan_native_c0.actual-curve-source.source0.css | 450 | feee04c65516db40dfe3c50bddbf49d9e31c8cfbf44457b06b650611007a9704 |
+| negative_multispan_native_c0.authored-request.json | 166 | df5e783a146e71209e7912d59ea2b882d84e889dd014a9e359855d742305ecc7 |
+| negative_multispan_native_c0.owned-result.json | 10167 | afc335088e628b4743cd3020961a09e898d95a1b8bdee97c10eb4c6996fc8083 |
+| negative_multispan_native_c0.independent-rational-angle-witness.json | 6071 | 3f02512d70694207da91131940355f478f962cffce8eed4453774c9b6b173b01 |
+| arbitrary_start_full_turn_copied_seam.actual-curve-source.source0.css | 570 | b88f1baa83d37dfbc2b13590fc9c94e84cf60feea198cccc9c029410ec721067 |
+| arbitrary_start_full_turn_copied_seam.authored-request.json | 157 | a6d4358655a55ed9e8d4489c1c8713cb961e3047134a0e2c2baed79b6e896c03 |
+| arbitrary_start_full_turn_copied_seam.owned-result.json | 12830 | 10c044dcffcd27fcdf2c437b895ee82079ce18b10500baafb48d9e32a9f561a2 |
+| arbitrary_start_full_turn_copied_seam.independent-rational-angle-witness.json | 7908 | dfec274cb561af693ada7cd4d9ed658a5c7569cb9c35cc991c0f3d8608ccb39f |
+| clockwise_full_turn_copied_seam.actual-curve-source.source0.css | 586 | 7445a56e3758a850df43baa752203c7cb1237c4c018ae0bd9c235ecd008c5533 |
+| clockwise_full_turn_copied_seam.authored-request.json | 162 | eb8023728abe03540ee265471b1b6701a1490df283c1097c9bf47660a650c7ed |
+| clockwise_full_turn_copied_seam.owned-result.json | 12863 | cb082fdfe3013466a81fe3e0ab0fe2f22a5414df53b785dfc44610c5ab903547 |
+| clockwise_full_turn_copied_seam.independent-rational-angle-witness.json | 7992 | db950304c438ce54674f1e8834cd7a915dc427b632806e4655eb0f9048560c4e |
+| exact_authored_cardinal_quarter.actual-curve-source.source0.css | 211 | 70a05f9653c9a1cffa5137e249a61f818c9a2f4197c096a93a64e0b3842f26d5 |
+| exact_authored_cardinal_quarter.authored-request.json | 145 | a071b5c4518ba52e735d256f414037486136f9059bb63f0c55ee5789b722fa4f |
+| exact_authored_cardinal_quarter.owned-result.json | 4829 | 50ce43b8fb3bebc6b9f9e613c8901a816f7f7e7265fb848e3b102661ab799fe8 |
+| exact_authored_cardinal_quarter.independent-rational-angle-witness.json | 2115 | ad6e01e9f9d697462fc9f3f4f8ff148af73705dd86c59c3c873adf9762a4e6a0 |
+| authored_minus_zero_cardinal_start.actual-curve-source.source0.css | 211 | c021f08f0d2cffd5d151abeaa9e1417bded0c0a194d085e9dea0d6cfa6aabe8e |
+| authored_minus_zero_cardinal_start.authored-request.json | 147 | ad17139d3a656e776ae6cf160eb07f434b4333af6fa7aba050ebce26617a917a |
+| authored_minus_zero_cardinal_start.owned-result.json | 4832 | a1d5cd5e7d40a65e7549497486f65cbf4c54987ff8dc4854e552367267ee41f7 |
+| authored_minus_zero_cardinal_start.independent-rational-angle-witness.json | 2115 | ad6e01e9f9d697462fc9f3f4f8ff148af73705dd86c59c3c873adf9762a4e6a0 |
+| center_radius_angle_changed_request_rebuild.actual-curve-source.source0.css | 287 | 28ee77c440f5fb4a87dd6a5ce6e97cec838c954be3f64258b444afa20f31c534 |
+| center_radius_angle_changed_request_rebuild.authored-request.json | 157 | 1461b85c7d8c5e13d7d3f81ef353d693b2affcd2ab8b88fd6afe4e0d60644b8d |
+| center_radius_angle_changed_request_rebuild.owned-result.json | 5494 | 561ecceb139a959bc4a91e570e1975215c5142ccf7ee97516ff0f0698b5334e1 |
+| center_radius_angle_changed_request_rebuild.independent-rational-angle-witness.json | 2395 | 2d02d8a4248f3cad26a520f05a696b8946172ea029b2ed888619bde3dde11c63 |
+| same_request_deterministic_rebuild.actual-curve-source.source0.css | 272 | 2ef9d1fb2c9bc37cc09fd2126b5feb7553b95d2dee6e9243dd70932ee536f375 |
+| same_request_deterministic_rebuild.authored-request.json | 156 | 67b4e89823ee35526f5e3326f684d27c63b7659780f7a857b9da4938694239c6 |
+| same_request_deterministic_rebuild.owned-result.json | 5368 | f7a6403f908c9ab6ee5d5c6fb573c471d98e841f8e113cc39dd9fe63e035510f |
+| same_request_deterministic_rebuild.independent-rational-angle-witness.json | 2349 | ef1df30c21eaf61a3e60cfcbcf6c619a3dab365d313f00d477908969684f7ca6 |

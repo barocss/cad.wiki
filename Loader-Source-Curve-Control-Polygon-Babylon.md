@@ -1,3 +1,9 @@
+## Current dependency refresh — 2026-10-10
+
+Inspected actual shared develop **75d6469a7b950283a9a424491c6a664867b77697** still lacks the #1151 neutral selected leaf/public entry and native f988544f is not an ancestor. #1160 stays the next planned implementation. Independent genuine Babylon API/camera/ownership preparation is permitted with the already adopted CAD compiler/sampler; it is not new target acceptance. New [#1162](Loader-XY-Angle-Arc-Three) is a separate later Three authored signed-sweep XY-arc example waiting actual #1158 provider adoption; it does not change this card's 36 paths/24 original files/dependencies or pose/unit/parameter semantics.
+
+---
+
 # #1160 — whole original Source0 selected Curve and source editing in Babylon
 
 [Issue1160](https://github.com/barocss/barocss/issues/1160). Planned; actual selectedCPU1151 merge required before product implementation.
