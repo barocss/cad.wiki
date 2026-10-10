@@ -1,6 +1,6 @@
 # Restricted Stored-Rational Plate-Hole Solid Qualification
 
-Status: next native child prepared after #1168. No implementation or executed certificate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
+Status: next native child [#1177](https://github.com/barocss/barocss/issues/1177) created after #1168. Before-code contract preparation; no implementation or executed certificate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
 
 ## Plasticity target relationship
 

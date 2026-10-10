@@ -4,7 +4,7 @@
 
 The owner requires a CAD engine at the level of [Plasticity](https://www.plasticity.xyz/). Current native capabilities remain restricted foundations; general curved Solid Boolean and commercial part/surface operations are incomplete. [Capability gaps, execution order and acceptance scenarios](CAD-Plasticity-Engine-Target) now guide this roadmap.
 
-Prioritize curved embedded material, intersections/trims/classification, general Solid Boolean, then fillet/chamfer/hollow/thicken and direct Face edits. Surface quality, persistent naming, editable exchange and actual consumer inspection remain required outcomes. Preserve all 129 requirements and all eight stages. A closed child or attractive mesh does not complete the engine target. Next source-backed child: [stored-rational plate-hole Solid qualification](CAD-Stored-Plate-Hole-Solid).
+Prioritize curved embedded material, intersections/trims/classification, general Solid Boolean, then fillet/chamfer/hollow/thicken and direct Face edits. Surface quality, persistent naming, editable exchange and actual consumer inspection remain required outcomes. Preserve all 129 requirements and all eight stages. A closed child or attractive mesh does not complete the engine target. Next source-backed child: [#1177](https://github.com/barocss/barocss/issues/1177), [stored-rational plate-hole Solid qualification](CAD-Stored-Plate-Hole-Solid), now in before-code contract preparation.
 
 ## Workplane Sketch native checkpoint — #1148
 

@@ -68,4 +68,4 @@ The current prototype gate remains an affected build and one actual scoped opera
 
 ## Immediate child
 
-The [restricted stored-rational plate-hole Solid qualifier](CAD-Stored-Plate-Hole-Solid) is the next source-backed foundation. It proves only that admitted family's stored geometry and material boundary. It does not supply general plate-minus-cylinder Boolean, arbitrary chart tolerance, exact ideal-circle mass, commercial fillets or Plasticity parity. Use its result to prepare subsequent actual material and Boolean providers.
+[#1177](https://github.com/barocss/barocss/issues/1177), the [restricted stored-rational plate-hole Solid qualifier](CAD-Stored-Plate-Hole-Solid), is the next source-backed foundation. Created after Wiki-first scope publication; detailed contract preparation is next. No implementation or qualification run is claimed. It proves only that admitted family's stored geometry and material boundary. It does not supply general plate-minus-cylinder Boolean, arbitrary chart tolerance, exact ideal-circle mass, commercial fillets or Plasticity parity. Use its result to prepare subsequent actual material and Boolean providers.
