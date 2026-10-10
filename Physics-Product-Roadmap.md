@@ -736,3 +736,7 @@ SAT 접촉66건은 이전 면 접촉 성공57건과 첫 거부9건의 합이다.
 이 결과는 고정한 제어 입력과 재구성한 미승인 저장 입력의 **접촉 형상 GO**다. 월드 실행, 적층 안정성, 접촉 힘, 공개 API나 전체 엔진 완료를 증명하지 않는다. JSON의0/−0비교와57/66집계에서 발생한 두 검사 실패도 그대로 보존했다. 접촉 알고리즘과 허용오차는 조정하지 않았다.
 
 다음 작업은[#1234](Physics-Rigid-Feature-Contact-Reference)다. [접촉점·캐시 계약6096521939](https://github.com/barocss/barocss/issues/1234#issuecomment-6096521939)을 준비했다. 면 키 비교는 알고리즘상 재사용 조건이며 실제 특징 대응의 증명이 아니다. 모서리는 매 단계 새로 시작한다. 원래64+8+32순서와10초·2mm·유한 바닥·정착·정밀 시간 간격·실행 비용·실제Chrome검증 기준을 유지한다. #1233의 정확한 병합과 후속 소스 고정 전에는 구현하지 않는다. 이미 병합된 코드의 소비는 미실행 통합 화면을 이유로 대기하지 않는다. 현재 화면·저장·열기·복구는OPEN674에서 계속 추적한다.
+
+## Integration #1233 adoption — 2026-10-10
+
+Private feature geometry adopted once at `4885bd13c1117afa4cc209c164293cdd5ec1d67b`, exact `5a4d02f6` → `f12c61bb`, five commits/fifty new example paths. [Receipt](https://github.com/barocss/barocss/issues/1233#issuecomment-6096534833). Unchanged original Physics providers/1219/1226 inputs and29artifact hashes verified. Native frozen/archive geometry GO (66=57+9 SATinstances/171witnesses/37controls per graph) retains JSONsignedzero and aggregate-count first errors. No world/force/stability/publicsolver GO. **Merged; integration validation pending.** Exact author/Planner notices accepted immediately. #1234 real geometry-code dependency is available; freeze its own world/cache/key/contact/source scope and continue without integrated UI waits.
