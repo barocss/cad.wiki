@@ -460,3 +460,17 @@ First actual source browser failure: missing favicon HTTP404, while main already
 Evidence /Users/user/.barocss-ai/v3/evidence-body-mesh-three-loader-plan/native-handoff.json and native-audit.json, raw first failures, commands/outputs/graphs/signedfiles/frames/photos preserved. No product remote push/PR/npm/release. Integration handoff tool accepted; recipient read/ack separate. Native bounded leaf awaits exact scoped adoption. Current composed **#1254/#674 UNRUN**, #801HELD.
 
 Issue receipt: https://github.com/barocss/barocss/issues/1381#issuecomment-6100984205; ONE live #674: https://github.com/barocss/barocss/issues/674#issuecomment-6100454556
+
+---
+
+## Root scoped closure — #1381
+
+Native **0f4ae42186fd6f5c12fe9a69a9c00b35de6ab734 → b257126ca3f4f4f7841ea658220d56d09eef2c73** was adopted exactly at **85cf445be8cafd795ae2815998c7b941df252c03 → a00224258c15e00d0dee04ba82312db207648a92**. Root immutable Git audit passed14ownedpaths/12newfilesexact, FULLCURRENT41→42dev/publishedmaps and FULLCURRENTREADME209611B prefix+31line suffixSHA3a2be0a5c58b227b82acd64686113ce257622428791e58cb524291bef3d3a252. Existing neutral1325/Bodycodec/meshcodec/Curve1362/Boolean1345/Rootmanifest/lock unchanged. No consumer/build/browser/provider replay in this scoped adoption audit. Actual author5gates0/180DTS/source-emitted190/real18Faces+2575pixels+caller246/24resources/GL110checks0/wholeRGBA and firstfaviconrepair are retained above. Initial pure adoption inspection used a nonexistent Curve '-json' filename, raw error retained then corrected to actual existing source-curve-knot-insertion.ts; no product mutation/re-execution.
+
+**Bounded native Loader leaf is complete and closes.** Current composed #1254/#674 acceptance remains UNRUN; no publish/release. Next independent #1382 private headed and #1374 public contract proceed; planned #1390/#1397/#1398 keep actual start conditions.
+
+Completed author checkout is now managed-archived: exact root /Users/user/.codex/worktrees/qualified-body-three-1381/barocss, artifact01a12729-edf0-7982-ab86-0f37a15fda9f. Recoverable Git source/nativecommit preserved. Own ignored generated474files archived /Users/user/.barocss-ai/v3/evidence-body-mesh-three-loader-plan/native-compiled-output.tar.gz, SHAa6ab3c47cbafe03f0d8d7a126a7fe3cffd0d34dddb6a6b5028fda3f3a7b46522,1143269B; fresh extraction verified every byte/hash before removal. Restore managed checkout then unpack owned generated archive. Large original CPU summaries/rawsigned CLI exports are lossless gzip archived; /Users/user/.barocss-ai/v3/evidence-body-mesh-three-loader-plan/large-receipts-archive.json retains exact raw bytes/SHA/recovery audit. All screenshots, actual browser-signed JSON and raw first failures remain external. Old author source path is historical and no longer live; sharedroot WIP and activeBabylontree unchanged.
+
+Evidence: /Users/user/.barocss-ai/v3/evidence-body-mesh-three-loader-plan/native-audit.json, native-handoff.json, adoption-audit.json, compiled-output-archive-audit.json, large-receipts-archive.json. No productpushPRnpmrelease.
+
+https://github.com/barocss/barocss/issues/1381#issuecomment-6101026188

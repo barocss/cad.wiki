@@ -2,9 +2,9 @@
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **14개**다. 기능 Issue 7개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
-최근 완료: #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
+최근 완료: #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 제품 구조
 
@@ -23,7 +23,6 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1381 Three](https://github.com/barocss/barocss/issues/1381) | 작성자 검증 완료, 반영 대기 | #1325의 전체 Body mesh 결과 → 6개 Face Mesh와 독립 CPU 데이터 | 공개 SDK source/emitted·파일·WebGL2·180DTS·5 gates 통과. native b257126c. 정확한 로컬 반영 대기 |
 | 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node 통과, WebGL2 계약 고정 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
 | 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | private whole 검증 통과, 공개 reader 계약 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. 공개 계약을 먼저 고정. 저장 잔차와 이상적 항등식을 구분 |
@@ -47,7 +46,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 ## 현재 측정 결과
 
-#1381 native 0f4ae421→b257126c. 실제 source와 emitted WebGL2 각각18/18 Face가 관찰됐고 edited2575pixels, cleanup246green pixels, 여섯 전체RGBA가 두 모드에서 같았다. 자원24세트 각1회 해제, caller0. 소스 첫 favicon404는 보존하고 HTML만 수정한 뒤 새 session으로 통과했다. scoped 반영과 current composed acceptance는 별도다.
+#1381 완료: native 0f4ae421→b257126c, 실제 채택85cf445b→a0022425. 실제 source와 emitted WebGL2 각각18/18 Face가 관찰됐고 edited2575pixels, cleanup246green pixels, 여섯 전체RGBA가 두 모드에서 같았다. 자원24세트 각1회 해제, caller0. 소스 첫 favicon404는 보존하고 HTML만 수정한 뒤 새 session으로 통과했다. 정확14경로 scoped audit와 bounded leaf 종료를 마쳤다. current composed acceptance는 별도다.
 
 #1382 Node 준비는 원본3·거부4·자원18세트 통과했다. NullEngine is32Bits=false는 실제 관찰값이다. GPU index 지원을 뜻하지 않는다. 실제 WebGL2 준비 계약을 Issue6100985223에 먼저 고정했다.
 
@@ -57,6 +56,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 | Issue | 작성자 커밋 | 정확한 로컬 반영 | 검증 범위 |
 | --- | --- | --- | --- |
+| [#1381](https://github.com/barocss/barocss/issues/1381) | 0f4ae421 → b257126c | 85cf445b → a0022425 | source/emitted 실제 WebGL2·18Faces·24자원·180DTS·5 gates, scoped Git audit |
 | [#1325](https://github.com/barocss/barocss/issues/1325) | aa25a365 → 314de8f3 | 256714a2 → bb6f234b | 중립 전체 reader/source/emitted/파일/타입, 별도 private Three 실제 화면, scoped Git audit |
 | [#1362](https://github.com/barocss/barocss/issues/1362) | d9a4a620 → 2db81da8 | c7e7a596 → 0f4ae421 | 전체 Curve knot reader/source/emitted/파일/타입/5 gates, scoped Git audit |
 | [#1345](https://github.com/barocss/barocss/issues/1345) | d9a4a620 → b3943a9a | 527a4407 → 26822dfe | source와 실제 published JS 각9success/19refusals, 178DTS/5 gates, 전체 signed 값·파일과 scoped Git audit |

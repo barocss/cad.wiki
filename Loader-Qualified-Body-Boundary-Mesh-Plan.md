@@ -377,3 +377,11 @@ FIRST public source native+neutral admission before own builds; one affected bui
 Exercise a small genuine refusal set for wrong family/version, changed source/Face/Edge/Use qualification, missing Face, mismatched Body/native certificate, over-cap mesh and malformed/nonfinite buffers. Refusals retain prior independent CPU values and allocate no renderer resources. Save/Open exact original file witnesses, copy independence, first failures/repairs and exact parent→child/ONE674 receipt are mandatory. Current composedRoot/UI/recovery/npm/release remains separate and unrun until actually checked.
 
 If provider remains unavailable, keep this Issue PLANNED with the exact missing API/packet and update this roadmap. Continue another ready independent Loader Issue. Do not implement speculative adapters or duplicate planned cards.
+
+---
+
+## Completed #1325 artifact path correction
+
+The completed clean native314de8f35075364298c4a81e66c5a9d72674a8e1 managed checkout /Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss is archived (artifact01a12714-8c37-7b42-be15-ad27f9041509). Source/nativecommit remains recoverable. Owned generated466files are retained in /Users/user/.barocss-ai/v3/evidence-1325-loader-plan/native-compiled-output.tar.gz (1121928B/SHA39dac4f4341485111440145258172e7cacab135860a5f028cc5e29e116233013), all freshly recovered byteSHAverified in compiled-output-archive-audit.json. Original failed/successful logs/signed data/photos remain external. Old source path is historical, not live. No consumer/provider/build/browser replay or source rewrite; prior scopedclosure/current1254/674UNRUN unchanged.
+
+https://github.com/barocss/barocss/issues/1325#issuecomment-6101026625
