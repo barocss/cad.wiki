@@ -466,3 +466,10 @@ Readonly shared code reconciliation also confirms following exact immutable chil
 ## Current Root merge-priority checkpoint — 2026-10-10
 
 Actual feature chain through1123 is adopted without alignment/provider replay. Current Viewer library build first0. Current runtime/GL/context/file checks remain pending;1080 initial third-allocation retention anomaly unresolved. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+
+
+## Viewer #1166 contract frozen before implementation
+
+From immutable1063 `483c39a6b65f7f67eb59d8c97f65e215159dc492`, Viewer freezes example-only normalAnglePin/queryQualifiedFaceNormalAngle, two full Source0/current Surface pins, both full Models before publicD1, checked native U/V cross and unsigned normal angle. No D2 gate; represented positive cross without epsilon or global accuracy claim. Four owned example paths; no code/actual proof yet. [Detailed exact contract](Viewer-Qualified-Face-Normal-Angle). Original CPU readiness6094045963 remains separate. Root current six-library build0 at08fd7474/674 receipt6094359559 is compatibility only; integrated runtime/file/pixels/recovery remain pending. No Issue closure/publication; prior1080 anomaly remains unconfirmed.
+
+Before-code Issue receipt: https://github.com/barocss/barocss/issues/1166#issuecomment-6094395648

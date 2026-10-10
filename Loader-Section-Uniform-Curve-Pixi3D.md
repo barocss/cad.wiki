@@ -1,3 +1,11 @@
+## Current library compatibility only — 2026-10-10
+
+At exact shared **08fd74740f7a8eddbe7bbed547b0ce713f61cd32**, [Integration6094359559](https://github.com/barocss/barocss/issues/674#issuecomment-6094359559) records first actual Node22 build:library0 for CAD/GPU/Viewer/CAD Editor/Render Editor/CAD interop and33matchingmaps/allprevious31preserved plus exactBabylon/Pixi entries. This is library build compatibility only. Current1138/1142typed-consumer/runtime/browser/pixel/file/recovery gates remain unrun; IssuesOPEN. Native/source/compiled target receipts retain their original heads; no librarybuild is relabeled as target acceptance. No gate replay by Loader.
+
+Active next1162actualcleanparentb097ba52/48paths/40Arcfiles/finalcontract6094349332/Wikif15e83b remains unchanged; helper43fixture/controller/observer/data stable, helper4browser/verifier finishing, firstproductgates not run. Existing1160nativea57f63f8/6094261262/sole6746094261514 remains ownadoption/currentvalidationpending. Root inheritedwork and global1080 retention follow-up belong to Integration, not this Arc consumer. #801held/no productpush/PR/npm/release.
+
+---
+
 ## Loader exact code-adoption acknowledgement — #1142
 
 Actual local merge **e642cfd416735c108d5f9a2c07957f2dc2a8ccb1**, parents 835bd30f0a06f631210bc0cfa9e80f7f67e898e7, d505a134370769d03f98eba0a657d871fc83173e. Original immutable range 783f14493b9b42c042a9e807bac6adf7299e0bf2→d505a134370769d03f98eba0a657d871fc83173e (onecommit/17interoppaths). Loader independently verified **all15 new native blobs equal** and both reconciled sharedinteropfiles: whole prior README preserved plus exact native suffix; source/published previous 32 keys unchanged, add ONLY exact native ./pixi3d-uniform-curve keypair→33 maps; every other manifest/publish field unchanged. No imaginary equality for manually reconciled README/package blobs.

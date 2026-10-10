@@ -859,6 +859,11 @@ Records `/Users/user/.barocss-ai/v3/merge-first-20261010/{1140,1135,1165}/merge.
 
 The same fixed shared5c02b270 actually exports native#1134 `editSourceCurveControlPolygon`. This provides the previously missing combined consumer-parent availability for the next engine-facing Curve pole/weight task, alongside1140/1135/1165. Current author1e9d9c38 still has the old provider tree; start any future consumer from a real isolated clean5c02b270 base and freeze exact native/display/selection/draft/history/file contracts before code. GUI is still missing; shared API availability alone does not establish a Curve editor. Native1..5 versus current adaptive-display1..3 limits remain separate.
 
+
+## Prepared original Curve coefficient authoring bridge — CE-N01
+
+[Curve pole authoring](CAD-Editor-Curve-Pole-Authoring) records a real missing editing task beyond read-only length/curvature and file housekeeping. Adopted #1134 preserves complete original Source0; actual Viewer #1090 selected-Curve display can provide an explicit focused degree1..5 mode. Current session/Inspector remain Curve read-only. Preserve ordinary degree1..3 canonical viewing and Surface editing; qualify focus receipts separately rather than forge document bindings. Native authoring16objects/262144source exceeds current focus4objects/65536source: wider real provider/consumer support and simultaneous display remain tracked commercial gaps. One bounded functional child can connect fields/native full-source transaction/history/file and explicit admitted view, with the owner's exact before-code freeze and real flow. #629 remains paused; no commercial completion, broader test or fixed owner order is implied.
+
 ## Current Root merge-priority checkpoint — 2026-10-10
 
 Actual1140→1135→1165 code is adopted. Manual recovery, native length and replacement guards are available; current library build first0, current UI/file/focus/persistent-session recovery remains pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
