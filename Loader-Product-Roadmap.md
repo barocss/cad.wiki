@@ -1,3 +1,13 @@
+## Planned ahead of missing dependency — #1325 trimmed Body boundary display
+
+[Issue1325](https://github.com/barocss/barocss/issues/1325) / [detailed contract](Loader-Qualified-Body-Boundary-Mesh-Plan). Root created this card after ALL-state LoaderBody/trimmedmesh/qualifiedboundary duplicate checks. Actual native1301 complete Body inputs are pinned; active1321 synchronousCPU admission is separate. External engines need the actual six trimmed boundary Faces. Current rectangular Support meshes cannot be named the Body boundary.
+
+PLANNED: a public source-qualified bounded trimmed-six-Face display packet/provider interface is not available in the inspected current contract. Start only after actual1321 adoption plus named provider/packet/version/nativeparent/originalfileSHA/work+approximation bounds, six-Face/domain/shared-edge witnesses, and Root before-code path/API/budget/units freeze. Loader ownership is renderer-free optional neutral projection/profile, preserving full13nativefields/Models16+2/qualifiedFaceEdgeUse/material/-0. No CADkernel ownership transfer, speculative target code, untrimmedboundarysubstitute, native triangle-derived certification or801replacement.
+
+Detailed page fixes actualinput, scope, ownership, missingdependency, fourstartconditions and source/emitted/wholeproof/typedbuffers/genuine-refusal/file/copy completion. Root maintains plannedcards during dependency waits and selects ready1321 first; Planner receives newcard/majorresults only. No productpush/PR/npm/deploy/release. Currentcomposed1254/674 unrun remains separate.
+
+---
+
 ## Root confirmed scoped local adoption — #1314 CLOSED
 
 Actual adoption `9174fbf3d6f804eb1e6679bdbc3d9d17e67148c7`, single parent `ed8c545b76480aff2c7b37a594856cea576f64a9`. Native immutable `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4` → `9905c048672ed1fde3c6574414c9feebb81b5476` preserved. Root's bounded read-only audit confirms29 exactnewblob IDs/nativeSHA pins, EXACT30pathdiff, actual CURRENT FULL README plus EXACT24line native suffix once and prior1313suffix once, all35 complete development/publishedmaps and six actual providerblobs. NativeSHA is NOT ancestor; exact scopedbytes establish this adoption. No author/provider replay or extra gate.
