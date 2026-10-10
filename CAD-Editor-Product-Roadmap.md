@@ -1307,3 +1307,39 @@ Worker inspector_compact owns ONLY packages/barocss-cad-editor/src/react/inspect
 
 Flow: ordinary1440 and compact1000 default closed with query controls hidden; native inputs visible. Native click and focused summary Space/Enter opens/closes, same analysis DOM/query raw/mode/results/callback values and full SessionSnapshot, camera, Canvas identity/lifecycle. Invalid native draft retained across collapse/reopen; actual valid Apply/read/UndoRedo and query invalidation continue. Genuine Download/fresh-context picker reopens supported source, default closed, native re-edit works. Reuse immutable accepted Recovery receipt without claiming a new storage check if unnecessary. Keep source/display/numeric limits honest. Same clean exact child source/compiled evidence, protected providers/root/lock unchanged, immutable manifest and one completed aggregate to sole Integration. Native completion separate from actual serial adoption; keep leaf open until adoption. Later integrated checks1254/674 do not gate other parallel work.
 
+
+
+## Native completion: parallel panel widths #1265
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1265#issuecomment-6097134345).
+
+Native implementation complete: the Objects and Properties panel boundaries now support real pointer capture and drag resizing, keyboard Left/Right in8px steps, and Home to restore responsive defaults. Hiding panels and F8 focus retain custom widths. Objects136–320px, Properties208–400px; actual Canvas stays at least360px at supported1000px+ workspace. Escape, pointer cancellation, capture loss and stale host size restore the original nullable widths. This changes UI widths only.
+
+Exact native parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → dded7ddb1ffd28ded60fcc3133fd1ed59dd9666e**, branch `codex/cad-editor-panel-resize`. Five owned app paths only. Final app tsc/Vite build002 passed. Headed source003 and full-public compiled/headless002 both passed all5 stages at this same clean child, pageErrors empty. Actual CSS/physical RGBA, unchanged full SessionSnapshot, camera, same Canvas/session identity and Viewer mount/disposal counters checked. No GPU allocation claim.
+
+Actual Surface raw1e308 and1.1 survived resize/hide/focus/cancel; valid native Scale Apply plus Undo/Redo passed. Own UI capture blocks conflicting native/history/Fit commands. Four real native captures before raw, actual candidate/decision/Help guards and labeled synthetic scheduling/IME boundaries passed. Focused Curve kept full source/65 samples/null document/empty documentBodies across resizing. Genuine Download/fresh picker reset UI widths to responsive defaults and supported native re-edit; accepted Recovery retained only its existing8 keys, without widths/layout.
+
+First source001 failed a held-drag state assertion; same exact ade96fe8 code passed source002, so that transient cause remains unresolved and the original JSON/log/after-cancel screen is preserved. First compiled001 timed out awaiting `lostpointercapture` before sending the next real pointer event. The test now sends a trusted same-position mouse move, records actual trusted capture loss, then checks restoration; final product4blobs are unchanged from ade96fe8. Both final flows passed without relaxing product assertions. Original failures remain preserved.
+
+Protected complete editor-library/CAD/GPU/Viewer/interop/root/lock trees remain unchanged. No install/shared-root edits/publication/PR/release. Sole Integration receives the immutable native aggregate once. Keep implementation leaf open until exact serial adoption; later current integrated UI/file/recovery checks stay in1254/674 and do not block the independent1271/1282 implementations.
+
+Immutable manifest `/Users/user/.barocss-ai/v3/evidence-cad-editor-panel-resize/handoff-1265-dded7ddb.json`, SHA256 **fd65084e3706619b4431408b18322912dd70d8869d4dedd95b197c8abad9b6a1**. External verification1265 SHA25609ab7527d6645184f8fec99d2429f56fdba28397474246a77a6e69201ccdbd74.
+
+Sole Integration delivery accepted once; recipient read/adoption remains separate.
+
+
+## Native completion: parallel view navigator #1271
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1271#issuecomment-6097137735).
+
+Native implementation complete: compact viewport navigator now offers Front, Back, Right, Left, Top, Bottom and Isometric. Every button changes the actual Viewer camera and reads the current camera for orientation/pressed state. Perspective, target, distance, field of view and near/far are retained. Custom orbit reads Custom; the control occupies two compact rows without changing Canvas layout.
+
+Exact parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → 72c64631cac754eabe07017c5dcd127b04d17e16**, isolated branch `codex/cad-editor-view-navigator`. Four owned paths only. Affected editor-library and app builds passed. Headed source001 and full-public compiled/headless001 passed all5 stages at the same clean child, pageErrors empty. Actual native camera directions/up/target/distance/clip, fresh RGBA and unchanged full SessionSnapshot/source/Canvas identity/Viewer lifecycle verified. Existing Front/Right/Top/Iso test IDs retained.
+
+Real native axis, rotation, scale, free Surface and orbit captures before raw refuse view changes through the live capture guard. Existing pending/candidate/selection decisions remain guarded; source guards also include unavailable/disposed states; synthetic same-event scheduling and keyboard boundaries are labeled. Focused quintic Curve preserved complete source/65 samples/null document/empty documentBodies across all7 views. Ordinary/compact screenshots and bounds inspected. Genuine native Download/fresh picker/focused Curve re-edit passed; camera orientation is not added to file or Recovery schema. Accepted Recovery evidence is reused without a new storage check claim.
+
+No kernel/provider/Root/public API/schema/profile/dependency changes. No install/shared-root edits/product push/PR/release. Sole Integration receives this immutable native aggregate once; exact serial adoption and current integrated checks remain separate in1254/674. Keep the leaf open until actual adoption. Independent1265/1282 continue without an integration validation wait.
+
+Immutable manifest `/Users/user/.barocss-ai/v3/evidence-cad-editor-view-navigator/manifest.json` SHA256 **b7f4c9bee4bf830cd50b7e23bf2774494a19c1a4dae7b1f870001406bf8d36d4**.
+
+Sole Integration delivery accepted once; recipient read/adoption remains separate.
