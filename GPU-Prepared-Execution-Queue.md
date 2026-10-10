@@ -737,3 +737,8 @@ Complete native results compared/retainedinmemory, semanticdigestONLY; notsaved/
 [Issue1396](https://github.com/barocss/barocss/issues/1396) / [exact contract](GPU-Cylinder-Geometry) freezes a distinct genericparameter-to-indexedmesh need fromthegeneralengine goal. Actualmanual4-sidedclosed22V16tri800B accepts; parameter-onlyINPUT/noprepareCylinderGeometry. GPUsourceblobs fromprobe9d8cb20e match actualcandidate85cf445b; allstateonly573SDFcard, separateprofile. No CAD/SDF/oldrenderer/kernel dependency/change.
 
 Rootpublicadmission/manual/barrel/finalgates andthreedisjointhelper roles implementalwaysclosedYcylinder radius/height/subdivisions, copiedseams/caprimpositions, flatcap versusradialnormals andfixedUV/CCW, max16901V33024tri738976B. OriginalNumber parameters/geometry versusF32/U16/copies/errors beforeoneactualsource-emitted-DTS-Scene/ray/file/coldgate. Ownsparsecheckout/fivepaths; no sharedroot/lock/newWorks. Native/adoption/consumer/GL/current1254/674/publicationdistinct. Existing1391sourceCPUproofreused, raw1390file/graphics blocks maintained; no blanketidle orreceipt replay.
+
+
+## Source-builder code adopted — exact reconciliation
+
+Sole Integration1391 SOURCE_BUILDER_CPU adoption85cf445be8cafd795ae2815998c7b941df252c03. Read-only fixed-SHA comparison confirms exacttwo nativeexampleblobs andunchangedGPU/CADsource trees between nativeparent9d8cb20e andactualbase. No oldgate replay/inspectionfailure. Nativea8678b26/firstV8digest failure+qualifierrepair/repaired6admissions24refusals remainimmutable. Codeavailable; full1391 remainsOPEN across1390rawfile andGL/firstmount/lifetime/current1254/674/consumer/publication. GPUdidnotmerge/close. Next1396sourceauthoring proceedsindependently.
