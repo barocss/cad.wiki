@@ -1,3 +1,13 @@
+## Current Loader order — actual native mesh dependency available
+
+Existing [#1325](https://github.com/barocss/barocss/issues/1325) selected; no duplicate card. Root frozen private preparation [6099370117](https://github.com/barocss/barocss/issues/1325#issuecomment-6099370117), [detailed contract](Loader-Qualified-Body-Boundary-Mesh-Plan). Actual CAD1348 five-path adoption **d6b552f98f4a509611ffce42a65080db063fdda0 → aa25a3653922cd50637d5564a7604b2e635a2b44** verified by native/adopted blob equality, not native ancestry. Provider prerequisite is available; Loader ingestion/target acceptance remains UNRUN.
+
+Clean managed aa25 parent/tracked11362/all38maps/Node22offlineinstall0/ownDISTabsent frozen. Six unchanged whole request/result pins11288189B; main2783390B/edited2806407B cannot pass old2MiB codec. Separate4MiB/4M family measurements preserve nestedBody2MiB and complete8fields/Models16+2/sources/6chunks/12Edges/nativeUV/remaps. Main/edited345D1evaluated+45C0null/refused retained; approximate Float32 facet normals and additional upload gap stay separate. Eighteen edited Y coefficients each+1 with exact individual before/after retained; X/Z unchanged.
+
+Root+three disjoint external-script writers may prepare strictcodec, whole-consumer/runner, and neutralprojection concurrently; STATICONLY/STOP. Root FIRST3wholevalidator positives+atmost4predeclared native mutations+5smallcodecguards before measurement claims. LaneC one realThree readiness is START-PENDING on A/B and separate camera/port freeze. No product edit until final measured Issue/Wiki contract. #1340 fullsource/emittedCPU and headed6phase flows ran; its native receipt is being assembled. #1342 and #1345 private preparation drafts independently ready; no genericSolid/fullfacetembedding/capwidening/provider replay. #801HELD, composed1254/674UNRUN.
+
+---
+
 ## Qualified Body display dependency now specified — #1325 / #1348
 
 CAD #1348 has frozen the actual native qualified translated-strip six-Face mesh provider contract (Issue6098970093). It is implementation in progress, not an available validated packet. Existing Loader #1325 remains the sole consumer card; no duplicate geometry Issue. Preserve the actual complete Body, native Face/Use/UV, shared Vertex/Edge witnesses, six chunk/remaps, parent flags and 2MiB parent versus 4MiB new result limits. Start requires actual native receipt and exact Integration code adoption, then measured family/copy/work/target contract before Loader edits.
