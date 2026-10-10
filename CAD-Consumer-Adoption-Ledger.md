@@ -1,5 +1,13 @@
 # CAD native and consumer adoption ledger
 
+## Native constant-coordinate repair — #1217
+
+[#1217 native receipt](https://github.com/barocss/barocss/issues/1217#issuecomment-6096146200): exact662e8486 → `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4`, sole merge `673ac26f95fe9f36088f741eaf365d3c400893ac`. Planner inspected first build/flow exit0, immutable range and both merge parents/four final nativeblobs without a repeated run. Five actual constantV6 overshoots are repaired on the original U[-3,9]/V[-2,6] data; at t=-1 [7,6.000000000000001,0] becomes[7,6,0]. Original section/trim/cold/owned/public-emitted reconstruction now succeeds without altered domains, clamping, source replacement or tolerance.
+
+Only globally Object.is-identical authored coordinate axes are reproduced after all legacy D0 projection/D1 quotient and finite/denominator checks. Uniform signedzero/subnormal pointbits are preserved; constant first derivatives are +0. Nonconstant, mixedzero and local-onlyconstantspan behavior remains in the legacy path. Direct caller V=6.000000000000001 still refuses. D2 inherits numeric changes but has no new accuracy qualification; this is a concrete invariant repair, not global CAD/numerical/manufacturing acceptance.
+
+BOTH GPU and Loader received one combined native+exactmerge availability notice. Actual operation adoption remains unverified. One preserved old V2 trim was accepted unchanged at the repaired head; Loader1213's14 oldsection files and planned1222 operations remain UNRUN. Old strict observation snapshots can refuse when new evaluation bits differ; original files must remain immutable. New source reconstruction does not certify savedartifact acceptance. Current Root Node22 build/runtime/dist/consumer validation stays pending#674. [Named compatibility boundary](https://github.com/barocss/barocss/issues/1217#issuecomment-6096077616) remains tracked in the repair and relevant consumer Issues.
+
 ## Original multi-span storedUV material predicate — #1215
 
 [#1215 native receipt](https://github.com/barocss/barocss/issues/1215#issuecomment-6095961744): immutable75dfdd49 → `662e8486154667fe98bb796839bb8bb331c990ea`, one commit/fourownedpaths. Planner inspected the actual Git range and saved native handoff/command-exit JSON. FIRST Node24 affected build and dedicated source/API/file/cold/owned/public-emitted flow passed sevenparentfamilies/19groups/62queries/47refusals/getters0,171JS+171declarations/342hashes. Prior native evaluator/section/trim/single-span classifier remain unchanged.
