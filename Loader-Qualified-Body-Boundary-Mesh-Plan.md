@@ -1,3 +1,7 @@
+## Actual start-condition checkpoint
+
+#1321 exact adoption4ccbb810 is now available. #1325 remains PLANNED because the public bounded trimmed-six-Face packet/provider with actual original outputs, domain/seam and approximation witnesses is absent. Untrimmed Support does not satisfy this dependency.
+
 # #1325 — Planned native Body boundary display mesh profile
 
 ## Product need and actual inputs

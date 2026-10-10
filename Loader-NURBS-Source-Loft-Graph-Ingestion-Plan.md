@@ -1,3 +1,13 @@
+## Root exact scoped adoption closure — #1330
+
+Native **4ccbb8101024a485158b13a3430db37b07d75aab →36706731849bef755cf132cfd7feec849e9092a0** adopted exactly once at **c07e56a2c8aba59f167aecc062eb6eefd4b3e2f9 →d96315f09b9e161f5bab1f57282efe013db2bb2a**, single actual local parent. Root reviewed independent READONLY audit: exact10pathdelta/eightnewblobs+SHA equal; actual current-parent FULL README+native50suffix exactly once; actual full package.json+ONLY LoftGraph37thmap/all36prior development/publishedmaps preserved. All180nativeCAD provider source bytes match adoption, including barrel. Five literalfiles209501B/alltennativehashes retained. Native367 is NOT ancestor: exact scoped bytes establish adoption, not history fiction. Both commits easylogic.
+
+Implementation leaf CLOSED by Integration, adoption receipt6098659341. Native Root source/emitted/filecopy/strictDTS/build gates remain immutable receipt6098590582; no replay/new browser/provider/build campaign ran during closure. Source182/emitted182JS/strict173DTS0diag/12success16genuine refusals/66copyPairs/17540wholeObject.is1106negativezeros/four exact rewrittenfiles unchanged. No first native product failure/SDK repair.
+
+External exact audit evidence-1330-loader/adoption-audit/summary.json SHA d19f729fe3398e0b5bd2067cb314969de8c402f5541f7d52d58109d5095ed2b9. Native owner tree clean; shared inherited .playwright-cli only recorded/preserved. Current composed Root/build/browser/file SaveOpen/recovery #1254/#674 remains UNRUN; no renderer/smoothLoft/generalSolid/Boolean/publication acceptance. #801HELD, #1325 planned pending actual bounded trimmed provider, #1333 independent implementation continues.
+
+---
+
 ## Native owner completion — #1330
 
 Immutable actual integrated **4ccbb8101024a485158b13a3430db37b07d75aab →36706731849bef755cf132cfd7feec849e9092a0**, single clean branchcodex/issue-1330-loft-graph-native in/Users/user/.codex/worktrees/loft-graph-native-1330/barocss. EXACT10ownedpaths, sameall10hashes FIRSTsource→beforecommit,11101unownedtracked unchanged/450actualownCADinteropgeneratedhashes pinned. RootFULLparentREADME+EXACT50suffix, wholemanifestONLYoptionalnurbs-source-loft-feature-graph37map/all36olddevelopment+publishedmaps preserved. NativeCAD1316 andadopted1321fixedprivatecodec available; no unmergedprovider or laterparentadvance. Sharedroot/lock/policy/dependency/CAD/SDK/GPU/Viewer untouched.

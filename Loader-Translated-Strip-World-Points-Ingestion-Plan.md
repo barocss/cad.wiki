@@ -1,3 +1,13 @@
+## #1333 FIRST source gate failure and narrow example repair
+
+Actual Root FIRST source gate before own CAD/interop dist exited1,5.3337328434s. Signed canonical control had1094345 bytes, while the private measured control was1094357. The public SDK did not fail: the example used the shorter property `padding` instead of the measured private control property `privateQuotaPadding` (12-byte difference). The failed exact-size assertion ran before this ninth refusal invocation.
+
+Preserve source-first stdout/stderr/bundle/metafile/consumer exit at /Users/user/.barocss-ai/v3/evidence-1333-loader/source-first. Narrow repair changes ONLY that example property to `privateQuotaPadding`; keeps exact1094357 assertion, 1MiB accepted/2MiB transient guards,9success17refusal26attempt flow and four zeroL native mutations. SDK, CAD, limits and all assertions remain unchanged. Same source flow will run once under source-repaired before builds. No emitted or current composed acceptance yet.
+
+Repaired Root source flow before own builds exited0/empty stderr/6.8551938534s: 9success,17genuine refusals,26attempts,getter0,36mutablepairs. Actual property privateQuotaPadding now yields1094357 signed bytes; SDK/limits unchanged. Five affected build/type/lint gates passed. FIRST emitted+DTS still executing; no completed native claim yet.
+
+---
+
 ## Before FIRST functional gate: canonical refusal control correction
 
 The frozen receipt 6098619174 remains historical evidence. The canonical-size control must use a fresh **oldedit_0.point-result.json (694318 bytes) + five dense strings of 80000 ASCII characters**, giving **1094357 canonical bytes**. This exceeds the family 1048576-byte cap and remains within the unchanged shared 2MiB transient copy guard. Fresh zeroL + the same padding is about666057 bytes and cannot demonstrate this refusal.
