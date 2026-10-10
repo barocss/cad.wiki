@@ -1,3 +1,9 @@
+## CURRENT1312 native complete / NEXT1318 direct pointer Face camera navigation
+
+[1312native](https://github.com/barocss/barocss/issues/1312#issuecomment-6097865193) clean e49aa736fd1a502402f57cc3ac19542b41c9bcb5 from9405a310/FOURexample136/4. FIRST11normalcaptures28refusals/physical/sourcecompiledloss-unavailable ALLpassed/no firstfailures/test-productrepair/normal1contextGL0seven0/CLI0/all2browsers2serversclosed. Root+3helpers disjoint; source216/0compiled0/177/initialbytes-original9-providerfingerprints/no packagebuild/currentRoot1217notaccepted. Exactadoptionpending1254/674 leafOPEN. [[Viewer-Qualified-Face-Tree-Normal-Angle]] retains fullreceipt.
+
+NEXT [1318](https://github.com/barocss/barocss/issues/1318) [[Viewer-Qualified-Face-Pointer-Navigation]] directphysicaldrag-orbit/Shiftpan/wheelzoom in originalFacehost real529UI02; existing public844adapter ready; source-pinned inspections retain vs ephemeral screen scope clear. Fourexamplepaths proposed/root+3helpers/beforecode exactcontrollerlifetime-events-scope-budget-actualfreeze required. No newSDK/math/selection/providergate/no integratedUIwait. PlannerONLYnewtitle-number-link sent.
+
 ## Current #1312 BEFORE CODE freeze
 
 [Exact contract](https://github.com/barocss/barocss/issues/1312#issuecomment-6097784399): two captured full tree Surface refs and explicit UV, original D1 parameter normals, example-only four paths. Parent9405a310; root+three bounded helpers. #1307 native6097714114 complete; exact adoption pending. Continue owned ready work without integrated UI wait.

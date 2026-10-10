@@ -1,5 +1,40 @@
 # Viewer qualified Face tree normal angle — #1312
 
+NATIVE COMPLETE / ownFIRSTactualpassed / exactserialadoptionpending. [6097865193](https://github.com/barocss/barocss/issues/1312#issuecomment-6097865193).
+
+# #1312 qualified immutable native handoff — native complete / exact serial adoption pending
+
+NATIVE COMPLETE / own FIRST bounded actual passed. CLEAN own `/Users/user/.codex/worktrees/viewer-object-tree-935/barocss`, branch `codex/issue-1312-qualified-face-tree-normal-angle`, immutable native **e49aa736fd1a502402f57cc3ac19542b41c9bcb5**, direct parent **9405a310df6afdfc17e8e22c7f79c7b6ff0eddbe**. Exactly FOUR example paths136 insertions/4 deletions: NEW tree-surface-normal-angle.js20lines, additive app.js/index.html/README.md. No SDK/provider/root/config/manifest/fixture changes, native product push/PR/publication. Author/committer/GitHub easylogic/cyberuls verified. BEFORE CODE6097784399/Wikie8fb5b3 precedes all product edits.
+
+## Frozen functions and host
+
+`queryQualifiedTreeNormalAngle(viewer,firstRef,firstU,firstV,secondRef,secondU,secondV)` fresh BOTH strict full7 tree Surface refs under inherited descriptor/copy budgets/full Source0/all5Model Object.is/completeFace/forwardFace; ALL4 explicit finite primitive UV before unchanged queryQualifiedFaceNormalAngle. Copied version0 first/second whole node+UV and WHOLE old measurement. Existing helper qualifies both complete Source/Model before TWO public SurfaceD1 calls (SOURCE count, not runtime-instrumented totalCADcalls). Original D1/du-dv norms/unitdirections/parametercross/crossnorm/unitnormal/unsignedatan2 0..180/radians/nativeerrors copied. Native increasingU×increasingV normal, not outwardSolid/topologicaldihedral/acuteplane/globalcert; normmm per originalnumericparameter, notphysicalvelocity. No D2 gate, solver, derivative substitution, clamp, options or native-radius API.
+
+Caller empty→first→complete→newfirst/selfnormalqualified before adoption; SAMEregularnormal0 accepted. Exactstored first full node/UV/allD1normalmetadata; pre/post paired current refs, selectedsecond and prior capture checks. ZERO arguments alone read BOTHTreeUV; suppliedpartial/undefined/null refuse. Different row/Curve/Clear tree selection KEEP current first/pair; Curve disables newnormalcapture. ANYreferencedSource/fullFace changes atomicallyclear pair; unrelatedsource/view/CSS/backing/grid/color/order/translate/filter keeps. Per-ref filtered endpoint labels hide/disclose; firsthidden hides angle anchoredATFIRSToriginalpoint+18CSS only readability/approx-noocclusion/notnativehit. Resetonlythispanel; existingmanual8/treepoint-length-area-curveSurfacecurvature/tangentpair/picked4 independent. CPU capture/remeasure retainedafterloss-unavailable/all3labelshide/GPUFrameblocks; Clear-mode-Disposeclear.
+
+## FIRST build and actual evidence
+
+FIRST Node22 helper-hostsyntax/diff/sourcecompiledclientbundles0/originalconfigs/publicnames. Actualsource216ownsrc/0owndist; ALL actualtransitive publishConfig compiled0ownsrc/177owndist. INITIAL clients/audits/fixturemanifest beforeflows. Originalninefixture hashes/providerpublicentry-types unchanged. NO newpackagebuildclaim(example-only). Provider-bound CAD984+GPUfc0/249 baseline, not laterRootCAD1217/GPUguard/currentRootconsumeracceptance.
+
+FIRSTsource MAIN ELEVEN numeric captures/TWENTYEIGHTrefusals ALLpassed; NO first failures, test/product repair or oldcampaignreplay. A/A0,A/B180,A/C90,C/D180,E/F180,F/A78.74476026733791deg plus varyingE/FUV/editcontrols. Whole oldpublicD1-normalmetadataObject.is; independent rawcontrolnet/polynomialDu×Dv normals and acos comparison. Oracle clamps ONLY independentcosine roundoff (recorded), production unchanged atan2; localcomparison1e−7rad notglobalbound. Separate compiled PUBLIC CPU ONLY sixA/E/FUV selfcontrols/TWELVEsidefreshpublicevaluateSurfaceD1 recursiveObject.is comparisons passed/audit0ownsrc144owndist; noextraViewerGLclaim.
+
+Full refs/repeatedIDs/all5Models/copies/queryreadonlyViewerstate-camera-pixels-draw-upload-resources. Bothroot/nestedProxy/getter0/extra/fullFaceCurvecontent/Model/kindCurve/null-undefined-partial-string-object-nonfinite-domain/stalefirst-second refusal retainedacceptedpair/getters-coercions0. Curve+clearedrow keepsfirst/currentfilterhide/viewCSS/grid-order-translate/storedremeasure. GenuineFpoleedit changesSourcepin and nonmidnormal; midpointnormal unchanged evenwhilepinchanged—NOeveryfieldchange/wholemetadataequalityacrosschangedSourceclaim. UnrelatedFeditkeepsA/C90. GenuineCOMPLETEC1Source0/all5Model publiccompile-Facevalidate and ACTUALVieweradmission: Surfaceu.5,v.75 D1normalangle90 works while separate publicD2CONTINUITYrefuses. FIXEDbothUV WHOLEhelperDTO/nativeD1-angle Object.is invariant at.12/.03+translate on SAMEcanvasafterDispose; no inferredscreenUVbitclaim. Extreme normalization-collapse/nonzero-product-underflow/singularmetric policies inheritedSOURCEreviewed/notnewexecutedfixtureclaims. NormalONEcontextGL0sevenresources0.
+
+FIRSTcompiledphysical ALLpassed: realTree keyboard Surface/UVcaptures/Curve disablesFIRSTKEEP/Clear rowKEEP/90/self0/E-F180/nonemptysameFtreeSurfaceArea+SurfaceCurvature and retainedoldtreeTangentpair/point/manual8/picked4 JSONindependence. ActualhiddenSurface capture/filterendpoint-labeldisclosure/firstangleanchor/clearrestore/stalefilteredcallbackrefusal/invaliddraftretains-successstatus/native queryreadonlyViewerGPU. SAMEconnectedfocusedrow orbit/CSS320x240observerdraw0/WHOLEparentFrame/failedPREadmissionSourcekeeps/Help screenshot visuallychecked/resetonlynormal/oblique78.744760/unrelatedFeditkeepsA-Cpair/referencedFsourceATOMclear/ClearDispose0.
+
+FIRSTsource AND compiled actualWEBGLloss→callerRestore retainswholeCPUScene-camera-currenttreepoint-first/pair/nativeD1normal-angle; query+storedremeasure identical180 and NEWCPUcaptureafterfailure self0 succeeds. ALL3labels hide and Frame blocks. Separate TWO actualviewblitfaults structuredCONTEXT/Aggregate originalGPUfault1+recoveryfault2/unavailableactualContextLostfalse/CPUquery-newcapture retained/unavailableDispose7zeroGL0. NoPixelRollback or lostexplicitdelete0claim.
+
+TWOactualCLI consolesmessages-errors-warnings0. ALL2ownbrowsers2serverexecutions CLOSED; cliartifacts outsidecheckout. Evidence `/Users/user/.barocss-ai/v3/evidence-1312-viewer/native/`: frozen-firstsyntax/main-first-passed/physical-first-passed/source-loss-passed/compiled-loss-passed/unavailable-passed/privatefirstdrivers-CLIlogs/INITIALclients-audits-fixtures/unchangedprovider-fingerprints/public-d1-CPUONLY/actualconsole/qualified-face-tree-normal-angle.png/final-evidence-audit.json. NoFPS/GPUtime/globalaccuracy/editorSaveOpen-history-release/1080Mixed→FaceBuffer3fix claim.
+
+## Qualified adoption and lifecycle
+
+Reconcile ONLY immutable9405a310df6afdfc17e8e22c7f79c7b6ff0eddbe→e49aa736fd1a502402f57cc3ac19542b41c9bcb5 four-pathdelta once; no parent/provider replay/sharedWIP overlap. Exactserialadoption notverified: implementationleaf OPEN.1254/674 permits scopedclosure afterindependentallbase-childblobverifiedadoption; deferredcurrentRoot1217numeric/UI/files/recovery remain separatelyindexed, notrelease. LastcompactRoot957e5b70/pending1268-1281-1293-1302-1307noexactreceipt; current1244/1257qualifiedclosures preserved. Root+THREEboundedtransienthelpers implementeddisjointcore-host-privateactual/rootfinalactual. ExactlyONEqualifiedimmutableIssuehandoffhere BEFOREnextcard; noRootassignment/approvalwait/taskreply. Continue readyownedwork without integratedUI waiting.
+
+
+## Historical beforecode contract
+
+# Viewer qualified Face tree normal angle — #1312
+
 BEFORE CODE exact freeze [6097784399](https://github.com/barocss/barocss/issues/1312#issuecomment-6097784399). Implementation authorized on immutable1307 parent9405a310. Native actual/serial adoption/current integrated acceptance/release distinct.
 
 # #1312 exact BEFORE CODE contract
