@@ -1,3 +1,31 @@
+## Current independent Three preparation — #1381
+
+Root fixed [private contract6100268432](https://github.com/barocss/barocss/issues/1381#issuecomment-6100268432) before executable writes. Clean managed0f4ae421/11591tracked/current40maps/offlinefrozeninstall0/ownDISTabsent; actualneutral1325reader available. One helper prepares private actualpublicneutral+Three Node resource/copy/file flow. Two other helpers implement and inspect #1345 private codec/consumer. Root runs FIRST functions. Three Nodeobjects do not certify its later public adapter or shader/browser acceptance. Private1325 WebGL2 evidence remains separately recorded.
+
+---
+
+## External engine roadmap — three independent target modules
+
+The neutral Body mesh reader is complete in #1325. The next product result is a public API that creates actual engine objects from its six qualified Face chunks. Each engine uses its own optional entry. Existing Source0 loaders remain separate.
+
+| Stage | Issue / module | Input and required result | Start condition | Completion evidence |
+| --- | --- | --- | --- | --- |
+| 1. Neutral authority | #1325, CLOSED | Whole eight-field receipt; six CPU chunks; copied native/report; exact signed files | Exact native314de / adoptbb6f complete | Actual source/emitted/file/DTS/five affected gates and scoped blob audit retained |
+| 2. Three adapter | [#1381](https://github.com/barocss/barocss/issues/1381), PLANNED | Strict text or owned whole receipt → detached Group with six Mesh objects and CPU Face bindings | Clean parent with actual neutral map; private actual typed indices, resources, shader and fixed camera checks | Public source and emitted adapter; native file bits; all Faces; edited pixels; caller preservation; double cleanup; declarations |
+| 3. Babylon adapter | [#1382](https://github.com/barocss/barocss/issues/1382), PLANNED | Same receipt → six owned Mesh objects in caller's live right-handed Scene | Independent actual index representation, scene, material and geometry lifetime checks | Its own source/emitted and headed/file flow; caller Scene/resources unchanged |
+| 4. Pixi3D adapter | [#1383](https://github.com/barocss/barocss/issues/1383), PLANNED | Same receipt → detached Container3D and six Mesh3D objects | Actual WebGL2 eligibility, UInt32 index component5125, Camera/Lighting binding and ownership checks | Its own genuine browser/source/emitted/file flow; no fake DOM or UInt16 narrowing |
+| 5. Host transport / package acceptance | Separate later card if required | Bounded JSON URL lifecycle and actual published package host entry | Target parse/read APIs and real user host need are proven | Transport cancellation/size/error semantics and release owner's package acceptance, separately authorized |
+
+Three target source/example/data paths do not overlap. They can be implemented at the same time when their actual start conditions hold. Root writes only one package/README change at a time in the respective isolated branch. Integration adopts each exact delta once. No target result certifies a different engine.
+
+Current parallel work: #1345 private codec and consumer scripts use two disjoint writers. A third writer prepares the next Three module. After the bounded #1345 reader, #1381 is the next ready external engine slice. Babylon and Pixi3D follow independent readiness. #1374 Surface reader and #1342 Band inspection retain their own complete-source scopes; an unavailable target dependency does not stop those ready CPU tasks.
+
+Each adapter admits the complete receipt through the neutral reader once. It uploads the existing F32 position/facet-normal and U32 triangle arrays. It retains F64 native UV, remaps, native flags and gap measurements in CPU metadata. It does not tessellate full support rectangles or infer a new Body, general Boolean, global error or manufacturing certificate. The first target slice is parse/read only. Existing 256KiB Source0 URL transport cannot be used as a 4MiB JSON contract.
+
+Detailed plans: [Three](Loader-Qualified-Body-Boundary-Mesh-Three-Plan), [Babylon](Loader-Qualified-Body-Boundary-Mesh-Babylon-Plan), [Pixi3D](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Plan). Six original files total11,288,189bytes, fixed by SHA in each plan. First failures and exact native/adoption ranges belong to the Issue and one live #674 receipt. Current composed#1254/#674 and npm/release acceptance are separate. #801 remains HELD.
+
+---
+
 # Current Loader execution status — exact local scoped availability
 
 | Issue | Current owned status | Evidence and next condition |

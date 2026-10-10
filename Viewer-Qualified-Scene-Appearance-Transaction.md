@@ -1,3 +1,11 @@
+## Independent CPU request-family preparation (not implementation)
+
+Root+three bounded helpers prepared one real canonical direct-geometry document transaction fixture: complete2 original assets/all3 native objects each/all6 authored bodies/revisions retained; exactly2 Surfaces+Curve selected by actual interopV2/TEN pins, repeated nativeModel/Surface IDs resolved by asset.a versusasset_b candidate namespace. Two existing authored shader examples pass public compile/IR/lower; explicit camera/light pass public validateMeshOptions. Source190/0dist and ALLpublish0source/151dist CPU outputs match, provider hashes unchanged. This is no MeshMaterialBinding validation, firstMount/atomic/Open or ViewerV1 proof.
+
+Measured proposed runtime request12168UTF8bytes/682values/depth14/record21. Real canonicalDoc source262144bytes perasset/1MiBaggregate/file2MiB and owned262144values budgets preserved; no guessed256KiB total request/file cap. Proposed exact version/source/display/appearance four-field envelope is NOTFROZEN. Component-bound descriptor envelope and Render-owned authoredFile vs runtimeResult/IR separation recorded in `evidence-1369-viewer/request-family-budget-preflight.md`; `transaction-actual-prefreeze.md` maps one complete material/light/source generation and genuine file consumer flow. GPU1375 remains actual public code gate; no proposed symbol imported, no sequential setters mislabelled atomic. Final V1 API/sourcefamily/mountswitch/light reset/wholebudget/paths/actualfreeze before implementation.
+
+---
+
 ## Current #1369 real public first-frame dependency #1375
 
 Tracked implementation: [#1369](https://github.com/barocss/barocss/issues/1369). Planned scope and actual implementation receipts remain separate.

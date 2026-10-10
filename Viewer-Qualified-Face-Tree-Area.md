@@ -1,3 +1,11 @@
+## #1281 adapted Surface-area adoption independently qualified
+
+SoleIntegration `14582c6e68fa3ac7d239b277d1e1cdb853250f15` adopted native1268→1281. Independent review verifies all FOUR native added/removed line sets, exact54-line helper and area lifecycle functions, full original-domain midpoint anchor even for partial helper regions, preserved #1268 length/#1343 keyboard and current scoped code. App/HTML/README whole native child blobs are adapted, not equal. [Independent receipt6100169374](https://github.com/barocss/barocss/issues/1281#issuecomment-6100169374); `evidence-1369-viewer/adopted-1281-semantic-qualification.json`.
+
+Issue was already scoped CLOSED by Integration; no reopen/reclose. Original FIRST8 source numeric controls/20 refusals and compiled physical/source+compiled loss/unavailable proof remain immutable. Native parameter-area multiplicity/heuristic error is not Solid union/global bound. Current Root numeric/UI/file/recovery/release remain separate and unrun1254/674. Incoming1293 actual773daccc code notice received only; independent adapted qualification not yet performed.
+
+---
+
 ## CURRENT1281 native complete
 
 Native https://github.com/barocss/barocss/issues/1281#issuecomment-6097201815 . Clean611c570dd5114cd61ea9184a9c3677e9cd39fa7e parent0e3021e1/FOURexample132/4. FIRSTsource8numeric/20refusals/physical/sourcecompiledloss-unavailable allpassed/no firstfailures-repairs/source216/0compiled0/177/no packagebuild. NormalONEcontextGL0seven0/TWOactualCLI0/2browsers2serversclosed. Rawplanar publicestimates A/B/C100.00000000000004,D100.00000000000001 vs mathematical100/no clamp. PublicE104.8495063801158,F104.84950638011578,editedF104.76829259538647; observedindependentrefinementdifferencesnotcertbound. NEXT1293 [[Viewer-Qualified-Face-Tree-Curvature]] PLANNEDonly. UserMAXparallelroot+3helpers capacity/disjointownership/rootfinalactual authorized; oldtwo-helperlimit superseded onlycapacity. Exactadoptionnotverified/scopedclosure1254-674later/deferredRootacceptance separate.
