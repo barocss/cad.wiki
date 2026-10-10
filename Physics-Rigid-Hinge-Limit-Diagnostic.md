@@ -2,7 +2,7 @@
 
 Issue [#1294](https://github.com/barocss/barocss/issues/1294).
 
-## Current status: isolated implementation preparation; full source freeze before execution
+## Current status: frozen implementation; native build/trial in progress
 
 Parents #1279 numerical NO-GO, engine #1179/family #660. Exact source/archive/full-control freeze precedes any execution. Duplicate search for hinge angle found original joint/robot cards but no final accepted-angle diagnostic. This is a separate question; do not rerun or tune #1279.
 
@@ -31,3 +31,7 @@ Freeze literal observer controls: resting pair; exactly at±.8 limits; slight kn
 ### Required result and next gate
 
 Persist all selected records, independent residuals, exact one-call outputs, negative controls, graphs/hashes and first failure with immutable source/native commits. A successful diagnostic can justify a separate coupled limit/anchor correction contract; it is not repair acceptance. Public/wholeworld correction requires separately frozen API/model/10s gates. Keep #1279 physicalNO-GO and #1179/#660 OPEN. Sole Integration adopts a scoped native delta once; exact adoption supports leaf closure while current integrated validation is tracked under#674. No productpush/PR/deploy/npm/release.
+
+## Full pre-execution source freeze
+
+Actualbase6bd3376d6943a8d84b83ca62b0031a9ec8927bea → measured3245bf5ae319990732e725a8eadee7af0f76f34b,14onlynewownedfiles. frozen-source286pins SHAeb679d523ad0815bd36425191d94b429262c8f364d235bd16e5b9e65f3b3a333, [receipt posted before all execution](https://github.com/barocss/barocss/issues/1294#issuecomment-6097501427). Independent source review confirms allpins, raw13 restore order,24one-call bound and noWorld/motor/tuning. Actual emittedbytes will be pinned before one diagnostic consumer. No numerical diagnostic outcome is claimed here yet.
