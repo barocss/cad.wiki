@@ -1,6 +1,6 @@
 # Generic indexed triangle geometry — first own-engine core
 
-Owner Execute GPU. READY independent E0 under [engine roadmap](GPU-Engine-Roadmap), family660. The owner explicitly selected Three.js-level own engine capability. This first leaf is general authored geometry and derived buffers, not native CAD identity or full rendered engine acceptance.
+Issue [#1181](https://github.com/barocss/barocss/issues/1181). Owner Execute GPU. READY independent E0 under [engine roadmap](GPU-Engine-Roadmap), family660. The owner explicitly selected Three.js-level own engine capability. This first leaf is general authored geometry and derived buffers, not native CAD identity or full rendered engine acceptance.
 
 ## Actual gap and exact owned baseline
 
@@ -24,8 +24,13 @@ Errors: INPUT descriptor/shape/prototype/nonfinite/id; VERSION unsupportedformat
 
 ## ONE actual source/API/file flow
 
-One affected GPU build then NEWtriangle-geometry-flow.mjs --output <freshdirectory>. Use ordinary public source/esbuild graph excludingownGPU/CADdist and explicitpublishConfig emittedroot/types, requirednamedAPIs and dynamicfull-exportkeyequality. Original independent three-vertex triangle and indexedfour-vertexquad with explicitnormals/UVs/source0; negativezero/nonalias/frozen-source/mutable-buffer/cold-authoredJSONreprepare; exact min/max and bytecount. Actual referencedindex65535 choosesUint16 and65536choosesUint32 using65537vertices; duplicateunusedvertices retained and not silentlywelded. One higher-vertex small-index control keepsUint16. These are genuine index-boundary witnesses, not maximumgeometry/performance campaigns.
+One affected GPU build then NEWtriangle-geometry-flow.mjs --output <freshdirectory>. Use ordinary public source/esbuild graph excludingownGPU/CADdist and explicitpublishConfig emittedroot/types, requirednamedAPIs and dynamicfull-exportkeyequality. Original independent three-vertex triangle and indexedfour-vertexquad with explicitnormals/UVs/authored geometry0; negativezero/nonalias/frozen-source/mutable-buffer/cold-authoredJSONreprepare; exact min/max and bytecount. Actual referencedindex65535 choosesUint16 and65536choosesUint32 using65537vertices; duplicateunusedvertices retained and not silentlywelded. One higher-vertex small-index control keepsUint16. These are genuine index-boundary witnesses, not maximumgeometry/performance campaigns.
 
 Refuse oldSurfaceformat, wrongversion/frame/units, attrsizes/oversize length, sparse/extra/symbol/prototype/accessor/getter0, nonfinite/out-of-range positionsUV/indices, badunitnormals/repeatedindex/degenerate/winding, actualF32nonzero underflow and actualF64-valid/F32collapsedtriangle. Save original sourcegeometry with example-only signedzeroJSON, reconstruct throughpublic API and independently check arrays/bounds/index width; prioracceptedgeometry/buffers/filebytesremain afterrefusal. Preserve exact firstfailures/repairs/cleanSHA/results/hash/type support limits.
 
 Native CPU/API/file completion, exact soleIntegration adoption/current target checks, E1scene/E2renderer/actualbrowser/editor adoption and publication remain separate. NoGLbrowser proof or Three.jsparity from this geometry leaf. Current1095/1119denial is not bypassed. No old nativeproducer/broadunit/gallery/reader/packed/parity/review/performancecampaign, productpush/PR/npm/deploy/release or newWork/model/schedule.
+
+
+## Exact before-code claim — #1181
+
+Actual ghlogin and author+committer easylogic <cyberuls@gmail.com>. Clean9e76d317b3eaaf18014c4503c8603bbb3c40334a/newcodex/gpu-triangle-geometry, four exactownedpaths above. Canonicalfullcontract4a162a8 precededIssuecreation. OriginalgenericMesh publicAPIrefusal persisted in evidence-triangle-geometry-gpu/before-code.json. Existing helper/descriptor source inspected, no reusednativeauthoringprofile orcast. BeforecodeAPI/source/header/version/frame/units/ID/copies/work/bytes/errors/indexthreshold/representation/coldflow are frozen. Modulehelper owns onlytriangle-geometry.ts; root ownsbarrel/README/ONEnewflow and finalverification. No executednewcapabilitypass yet.

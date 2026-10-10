@@ -22,19 +22,19 @@ References were checked from official current documentation. This table is a pro
 
 ## Ordered engine delivery phases
 
-### E0 — generic geometry authority and buffers: READY implementation
+### E0 — generic geometry authority and buffers: READY #1181
 
 Actual public before-code probe has no prepareTriangleGeometry and rejects an independently authored three-vertex mesh through prepareMesh with RangeError 'Packet has missing or unsupported fields'. Existing Surface packet also caps4096vertices and always emitsUint16. Fake surfaceId/native UV/source wrappers cannot establish general mesh authority. [Exact geometry specification](GPU-Triangle-Geometry) defines one additive owned public preparation leaf, source/unit/frame/copy/representation budgets and ONE actual triangle/quad/32bit/file flow. No CAD provider or browser is needed for this CPU foundation.
 
-### E1 — scene hierarchy and resource references: prepared card
+### E1 — scene hierarchy and resource references: PLANNED #1182
 
 Depends on exact E0 geometry public code and source receipt. Proposed general scene0 contains identified group/mesh nodes, explicit parent IDs and local translation/quaternion/positive scale, geometry/material catalogs and camera. Root/child identity and references are unique, parents acyclic, nesting/work/draw/aggregate buffer limits finite. Preserve original local geometry/pose and derive world matrices/bounds/visibility; no native source edits. Start with opaque materials and genuine empty scenes. One CPU/source/file flow uses two nested groups and two meshes sharing one geometry, independently expected world points/normals/bounds, bad parent/cycle/reference/scale refusal and accepted-state retention. Freeze exact DTO/API/units/copies/caps/errors before code; this is not current runtime support.
 
-### E2 — general own WebGL2 scene renderer: prepared card
+### E2 — general own WebGL2 scene renderer: PLANNED #1183
 
 Depends on E0 and E1, actual camera/material source contracts and valid same-target browser access. Reuse own camera/shader/resource machinery; add a distinct generic mesh path with world/normal matrices and real UNSIGNED_SHORT/UNSIGNED_INT dispatch. Share geometry buffers by exact resource identity/version; do not upload each identical instance as an unrelated native Surface. Keep old APIs/packets/source profiles intact. Exact steady/candidate peak handles/bytes, program/cache ownership, material/geometry invalidation, draw order, context loss and caller/owned canvas lifetime are frozen before code. ONE actual source/API/browser flow must draw triangle and uint32 mesh with two instances, camera/resize/update/refusal/pixels and zero owned handles after disposal. Current old browser denial is preserved; no alternative tool/browser/origin/port is a bypass. CPU code availability alone is not rendered acceptance.
 
-### E3 — UV texture-backed material: prepared card
+### E3 — UV texture-backed material: PLANNED #1184
 
 Depends on E0 UV data and E2 exact material/resource seam. Caller supplies bounded decoded image/data bytes, no hidden transport. Declare row origin, flip, color space/legacy gamma boundary, sampler/filter/mipmap behavior, texture IDs/versions and source-versus-derived data. One checkerboard pixel/UV/update/late failure/dispose flow; original geometry/UV/IDs retained. Internal framebuffer color attachments are not this capability. Transparency/alpha sorting is a separate subsequent card.
 
@@ -53,3 +53,13 @@ A coherent independently runnable own-engine scene application must exercise pub
 ## Stage ledger and autonomous work rules
 
 Every card records PLANNED/READY, exact immutable native parent/head, native build/ONE actual flow/first failures/repairs/support limits, sole Integration code adoption, current integrated target evidence, named consumer adoption and publication separately. Choose ready owned work without Planner order approval; create bounded missing cards after actual capability/duplicate checks. Planner receives new numbers/titles only. Dependency waits advance detailed next-phase preparation, while independent core implementation continues. No timer backlog or repeat of completed fixtures.
+
+
+## Prepared real dependency cards
+
+- [#1181](https://github.com/barocss/barocss/issues/1181): generictriangle source/buffers, currentREADYparent9e76/fourownedpaths/oneCPUflow.
+- [#1182](https://github.com/barocss/barocss/issues/1182): hierarchy/sharedgeometry-material CPUframe, requiresactual1181publicreceipt; exactDTO/math/work/copylimitsfreeze byauthor beforecode.
+- [#1183](https://github.com/barocss/barocss/issues/1183): own generalWebGL2 frame renderer, requires1181/1182 and actualauthorizedsame-targetbrowser gate; fullresource/candidate/cache/losscontract beforecode.
+- [#1184](https://github.com/barocss/barocss/issues/1184): caller-ownedUVtexture material, requires1181UV and1183material-resource seam; exactcolour/origin/sampler/bytes/lifecyclecontract beforecode.
+
+These cards were created after actualcapability/duplicate checks, not on a timer. No successorimplementation/adoption/renderparity is claimed from preparation. Planner received onlynewnumbers/titles.
