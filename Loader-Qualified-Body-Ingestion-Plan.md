@@ -1,3 +1,61 @@
+## FINAL measured before-code contract — #1321 native qualified Body ingestion
+
+### Immutable availability and private results
+
+Actual integrated parent **2cb2f890d19cfb628c899be10b5b77eec0e25bd4**, clean managed `/Users/user/.codex/worktrees/qualified-body-native-1321/barocss`, branch `codex/issue-1321-qualified-body-native`; CAD1301 actualded1ef68 ancestor, native51821d21 authority. Root11052trackedSHA/35maps/easylogic/Node22offlinefrozeninstall0/empty stderr/ownCADinteropdistabsent fixed. No laterdevelopadvance or unmergedbranch is added. #1313/#1314 are CLOSED after exact scopedadoptions2cb2f890/9174fbf3; currentcomposed1254/674 remainsUNRUN.
+
+Public private prerequisite: FIRSTNode22/source178CAD0interop0dist/nopeers/whole publicvalidateQualifiedTranslatedStripBody exactlyONCE each retained3donors; exit0/empty stderr/4694.88ms total(per-call1444.54/1285.75/1393.86ms, measurements nottimeguarantees). Whole originalcandidate unchanged, actual returnedREPORT equalsnative.report/no mutablealias, all60 numeric-0paths each, Models[16,2]/18objects/full6Faces12Edges8Vertices24Uses8links/sixwholematerialimages preserved. No directbuilder/producer/replay/negativecampaign.
+
+Separate private codec FIRSTactualNode22 exit0/empty stderr/1.459s, complete3literal donor decode/copyA/copyB each174033/174033/174145 valueoccurrences perPASS, depth15/maxrecord42/maxarray40/maxstring4068/4121/4143, all60numeric-0 and entireObject.is bit equality, exactrawUTF8=UTF16=canonicalcompact-0+newline sizes. Caller/crosscopy mutations isolated. ONLY3private controls decodedduplicateJSON/getterOWNEDgetter0/cycleOWNED and positivealiascontrol5occurrences/alias1/two-0/distinctcopies succeeded. Other scalar/size/refusal cases remain productUNRUN atfreeze. Externalcodec9231B SHA289a7704db994b74023c4cdc27478193f942378786c81b36c12f43d2eb73dff7. PrivatefirstPythonlaunchSyntaxError occurred BEFORENode, preservedharness-first-error; launcheronlyrepair/codecunchanged. Privatecounts do not substitute productacceptance.
+
+### Exact public API and native authority
+
+One optional renderer-free entry **@barocss/cad-interop/qualified-body**; add ONLY36th development/publishedJS+d.ts map, preserveallold35/rootbarrel/transportcaps. Functions:
+
+- `parseBaroCadQualifiedTranslatedStripBody(text:string):BaroCadQualifiedBodyRead`
+- `readBaroCadQualifiedTranslatedStripBody(input:unknown):BaroCadQualifiedBodyRead`
+
+Output EXACTfields `{native,validationReport,profile,sourceText}`. native is independently copied mutable **complete13field QualifiedTranslatedStripBodyResult**; validationReport is the actual independently copied `QualifiedTranslatedStripBodyReport` returned by whole publicvalidator, equalvalues to native.report/no sharedmutableobjects. sourceText is EXACT immutable admittedstring includingformat/newline, own-data null. No invented serializedstring. Immutable profile metadata may be shared only if deeplyfrozen; native/report mutablecopies may never alias input/eachother/otheradmissions.
+
+Profile fixedfields schema='barocss-qualified-translated-strip-body-ingestion',version0,nativeSchema='barocss-qualified-translated-strip-body',nativeVersion0,sourceFrame='authored-xyz-no-axis-conversion',lengthUnit='mm',volumeUnit='mm3',uvLengthUnit='dimensionless',ownership='independent-copied-cpu-data-gc',limits(theeight namedcodec limits below),capabilities{nativeRestrictedBody:true,renderer:false,url:false,byteInput:false,genericSolid:false,boolean:false,worldPointQuery:false,manufacturing:false,exchange:false,publication:false}. ProfileONLYoutside native. ExplicitCPUgc/no displayresources/no disposalAPI.
+
+Native artifact has EXACT13rootfields/no root schema-version; real discriminator native.report.schema/version0. After strict/safe copy and shape/schema admission, always call actual public wholevalidator ONCE, returnthecopiedcompletecandidate with actualseparatereport. It reconstructs complete parents/sources/Models16+2/graph/local-globalrefs/material/observations/flags and doesnotreturnwholeBody. Never trustflags/rebuildparentsbutignoreincomingproof. Native restrictedSolid/manifold/materialTRUE authority and allfalsegenericBoolean/globalC1/globalBinary64/manufacturing/publication fields retained; do NOT transplant falseBodyflags fromindividualFacehosts. No flattening to18-object Source0, axis/unitcoercion, source/UV/Use loss.
+
+Public `BaroCadQualifiedBodyReadError` (message≤1024) and `BaroCadQualifiedBodyDiagnosticCode` constant+union with ONLY INPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE. Wrongprimitive APIkind INPUT; strictgrammar/decodedduplicate/scalarUnicode/nonfiniteJSON →JSON; descriptor/getter/cycle/prototype/hidden/symbol/sparse/unsupportednumber own →OWNED; any quota→BUDGET; unrecognizednative.report.schema/version/recordshape dispatch→SCHEMA; authoritative wholevalidator failure→NATIVE retaining EXACTactualCADerror as cause (native wholeownershipnormally OWNED). Do not rewrite causes/errors toexpectednames. ReflectionProxytraps have no universal side-effect guarantee.
+
+### Limits, copy and number semantics
+
+Named private/shared profilelimits **utf8Bytes2097152,utf16Units2097152,values1048576,depth64,recordFields64,arrayElements8192,stringUnits262144,keyUnits128**. Rawtext byte/unitcaps checked beforegrammar; no BOM/comments/trailingdata/extensions/decodedduplicatekeys/raw+escapedlonesurrogates/nonfinite literals. StandardfiniteJSONNumber binary64conversion preserves original-0; NOsafeinteger/fraction-rounded-specialrule/decimalarithmetic guarantee. Parservaluequota and descriptorcopyquota apply EACHpass; combinedwork/native parentwork notclaimed1M.
+
+Own copy Reflect.ownKeys count/prototype/keyguard BEFOREdescriptors; plain Object/null-proto records/denseordinaryarrays, enumerablevaluefields, no getterinvocation/symbols/hidden/foreign/sparse/unsupportedvalues/cycles. Acyclical alias occurrences COPIED independently/chargedperoccurrence, no alias-preservingmemo. Canonicalowncopy byte/unitcost from validatedprimitive escaping and -0tokens plus finalnewline, no JSON.stringifycaller tree/toJSON/getter or lossyclone. Canonicalnative.report.fileSizes unchanged; nativeexactsizework excludes Loaderprofile/rawformat and native directcounts excludeparent/internalrebuild. OldSource0 cap262144/document/feature transports unchanged; no byteoverload/URL/async/load/cancel/stale/genericBody/render/serializer API.
+
+### Original inputs and exact nine owned paths
+
+Three unchanged complete originals under CAD1301demo-output: bodymain.owned-body.json **2001336/f9d9d0914659c3bca8b6ee362da1c8c822543b88c4a28c4e2ca0b6de27a6be48**; edited.owned-body.json **2011758/c103947b30bbb1a2f39f48c4f8a79aa987c1fd4489f8ca924a3b44ed0f6b4ba4**; actualmaximum nonuni.owned-body.json **2044025/1098d4c4d6395cc7ccaf3a36bef3c51bf2b651c5e8637854940103f09bcbb6cb**. Total6057119B; no reduced/reformatteddonor or newproducer.
+
+Owned under packages/barocss-cad-interop ONLY:
+1.src/qualified-body.ts
+2.src/qualified-body-json.ts
+3.package.json
+4.README.md (RootEXACT53lineappend/currentparentprefix)
+5.examples/qualified-body-native-verify.mjs
+6.examples/qualified-body-native-contract.ts
+7–9.examples/qualified-body-native-data/{bodymain,edited,nonuni}.owned-body.json
+
+No SDK/CAD/GPU/Viewer/sharedroot/lock/policy/dependencies/old-exampleimports. Threehelpers notalone: nativewrapper1path; measuredcodecTS1path; fileverifier/typeconsumer+3literaloriginals5paths. Root2paths and FIRSTproductgates/commits/IssueWiki. Helpers afterproductwritesNode22STATICONLY thenSTOPwithhashes; no firstproductfunctional/build/browser/server/nativecommit. No newpermanentWork/model/schedule.
+
+### ONE bounded product source/emitted/file checkpoint
+
+FIRST publicsource before ownCAD/interopdist: each3original textparse→own-dataread→example-private -0-preservingnative-onlysave/reopen (9successful admissions). WholeObject.is native/report/profile/sourceText/60-0/completegraph/Models16+2/material and originalbytes/SHA; allmutableinput/returned/report/crosscallobjectintersections0. Add ONEgenuine aliasedmainBody read with equalstructuralUse values, copieddistinct occurrences/no calleralias (10thsuccess). Copy/input/result/report mutations remain local and leaveotheraccepted/reopened/nativeoriginalvalues intact. Independentfilewriter isexample-private/alreadyadmitteddata only, notpublicserializer. Source/emitted privatewrittenfilehash+bytes must match eachoriginal literal.
+
+Frozen16genuine refusals: wrongtextprimitiveINPUT; malformedJSON; decodedescapedduplicateJSON; escapedlonesurrogateJSON; nonfiniteJSON; rawUTF16overcapBUDGET; rawUTF8overcapBUDGET; owngetterOWNED(getter0); owncycleOWNED; wrongnativeSchemaSCHEMA; wrongnativeVersionSCHEMA; wrongownedprimitiveINPUT; fourmainfreshwhole mutations `models[0].source+=' '`, `proof.material.embeddedClosedBoundary=false`, `faces[0].supportRef.objectId=edges[0].curveRef.objectId`, `report.quality.genericBoolean=true` →actualwholeNATIVE/causeCADOWNED. Exactsource/code/refqualification/material/claim authority tested withoutnewproducer. Retain prioracceptedwholevalues/references/-0 after every refusal. Actualpublicadmissioncallledger/observederrors/cause retained; do not invent dynamicnative telemetry. Onevalidatorcallsite per eligible admission is sourceverified; only separately measuredprivate3calls are nativecallcounterexecution evidence.
+
+Rootsourcefullflow →affectedCADbuild/type+interopbuild/type/lint →actualemittedpublicJS/fullresolverclosure/no ownsourcefallback and selectedstrictNodeNext/noEmit/skipLibCheckemittedDTS/maps36retaining35 →same boundedwholefile/copy/refusalflow. Originalpins/newmaps and11050unownedhashes preserved (11052baseline minusREADME+ownpackage). Recordfirstfailures/narrowrepairs, exactcleanparent→child/9paths/ONE674nativehandoff. Rootownsactualfirstgates; no provider/all-entry/renderer/archivecampaign. Native/localadoption/currentcomposed1254/674/publication remain separate/#801held/no productpushPRnpmpublishrelease.
+
+Plannednext1325 boundarymesh card exists withactualmissingpublictrimmed-six-Facepacket startconditions; no speculativeSupport-boundarysubstitute. RootdirectlymanagesWiki/roadmap; Plannermajorresultnoticeonly, no approval wait.
+
+---
+
 ## Selected private preparation — #1321
 
 Actual clean immutable integrated parent `2cb2f890d19cfb628c899be10b5b77eec0e25bd4`, adopted CAD1301ded1ef68 ancestor. Managed `/Users/user/.codex/worktrees/qualified-body-native-1321/barocss`, `codex/issue-1321-qualified-body-native`; easylogic identity,11052 tracked hashes/all35maps, Node22 frozen offline install exit0/empty stderr, own CAD/interop dist absent. Existing1321 is reused; no duplicate. #1313 native complete/scoped adoption CLOSED; #1314 independent native complete awaiting adoption.
