@@ -160,3 +160,9 @@ A CPU source/emitted/API/file flow may qualify this boundary independently. The 
 GPU1375 now exposes preparePrimitiveSceneFrame at exact adoption89cf31f7896938efb035818f9b82e556e8b16ab3, native9e00c357->783b0e7208a0c64feeb46865929e43c201a153a7. Four public types, copied canonical frame0/scene2, explicit qualified-v2/viewport-v2 profiles and independently owned derived buffers are available in source. Native affectedbuild/source/emitted/DTS/file/cold success is retained; current Root build/dist/consumer validation is separate. Re-admit returned.frame for later use, not its mutable execution buffers as a trusted backend token.
 
 The preceding missing-pure-export statement is historical. Complete first mount/presentation/listener/resource lifecycle remains pending in full1375; Viewer1369 and renderedOpen1048/1049 remain OPEN. This provider enables actual pure candidate preparation; it does not imply that the later presentation cannot fail or that prior pixels exist during a failed first mount.
+
+## Existing-backend stateful continuation — same whole Issue
+
+Qualified pure native d59e follows70ad GPUalignment but is not yet in currentRootviewerexport at observedb946; sourceandcurrentadoption stayseparate. Viewer is active on the next frozenexisting-backend transaction after a twice-confirmedidle audit. Actual adoptedupdateFrame supportsonecomplete geometry/options/material update. Freeze fullsource/inventory/bindings/visibility/poses/camera/material/light/request-generation acceptance ONLYafter success, actual1334 recovery and unavailable state, and source/presentation refusal retention.
+
+This increment refusesfreshmount/unsupportedbackend switching beforemutation. It doesnot executeorqualify deniedfirstmount code onanothertarget. FullfreshOpen andfirstpresentation remain1375/1369 requirements. Preservepureproof; no copy/privateimport or duplicatealignment is needed just to make currentRootappear ready.

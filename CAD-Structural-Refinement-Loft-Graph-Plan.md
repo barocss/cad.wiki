@@ -1,5 +1,7 @@
 # CAD: persist a shared structural refinement and dependent Loft
 
+Tracked executable candidate: [#1395](https://github.com/barocss/barocss/issues/1395). Planned; exact owner schema/envelope freeze before code.
+
 ## Requirement and actual ready dependencies
 
 Planned executable child of533/537/660. Existing533 comments6100105597/6100473850 describe this missing requirement; all-state graph/knot/recipe searches found no executable leaf. Preserve old1316 source-scalar graph and existing1330/1341 consumers. Providers1134/1353 and adopted1373 are available; source1385 degree elevation remains a separate capability.
