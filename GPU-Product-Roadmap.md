@@ -569,3 +569,8 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 ## Integer-power1164 integrated CPU acceptance complete
 
 [Receipt6094087438](https://github.com/barocss/barocss/issues/1164#issuecomment-6094087438) closes1164 at30f1a55a after first current affected build0 and ONE source/emitted/cold-file flow0:44accepted44refusals/getters0/54exports/actualGL:false. [Scope details](GPU-Material-Integer-Power#integrated-cpucompilerfile-acceptance-complete). The earlier pending-validation stage is superseded for this bounded gate; native/current artifacts and proof remain separate. GL/editor/general pow/release is not inferred. Prepared1149/1159 remain independent provider consumers.
+
+
+## Surface1149 native complete; workplane1159 selected immediately
+
+[1149 receipt6094173855](https://github.com/barocss/barocss/issues/1149#issuecomment-6094173855) records clean68dad2d0/one newexample, firstCAD/GPUbuilds0 and ONE new source/emitted/nativeMesh/F32/coldfile flow0:16accepted14refusals/getters0. Immutablehandoff once; no GL/editor/publication. Exact1148 provider e27 now makes [linear1159 composition](GPU-Workplane-World-Curve-Preview#exact-shared-provider-and-implementation-freeze--1159) READY from a clean frozen parent. GPU immediately implements its distinct authored-plane/localintent/worldchild/selected-preview Save/cold/re-edit flow; native1161 availability does not silently widen its payload.
