@@ -1,3 +1,67 @@
+# #1369 mounted-only BEFORE-code freeze
+
+[Exact issue freeze](https://github.com/barocss/barocss/issues/1369#issuecomment-6100931262). This next increment is FROZEN after Issue/Wiki publication. Same-author qualified CPU parentd59e3773 is available in ownsource/emitted; shared CPU adoption absent at checked3867f274 is recorded separately. Full1375 firstmount remains unavailable.
+
+---
+work_id: viewer-1369-mounted-appearance
+artifact_type: before-code-contract
+status: ready_for_build
+owner_role: Viewer
+source_request: Existing1369; continuous parallel implementation on an already accepted backend
+last_updated: 2026-10-11
+---
+
+# #1369 BEFORE-code mounted-only native appearance operation
+
+Exact author parent d59e3773f2a0de531928489868be2bb2a766c781; branch codex/issue-1369-mounted-scene-appearance. Root independently checked exact own pure helper source/emitted against this native commit before code. Current shared3867f274 public source/barrel lacks the CPU helper: exact shared adoption is NOT verified. This is a SAME-AUTHOR continuation from qualified own d59/source-emitted CPU proof, not an external unavailable API import or shared adoption claim. Actual public GPU PrimitiveSceneRendererV2.updateFrame and PrimitiveViewport.updateFrame are implemented/emitted in the aligned own provider. New first mount1375 names remain absent. Whole1369 stays OPEN.
+
+## Exact product paths and ownership
+
+SEVEN paths only in this increment:
+- NEW packages/barocss-viewer/src/mounted-native-scene-appearance.ts: core helper lane.
+- packages/barocss-viewer/src/index.ts and packageREADME: root instance state/operation/lifetime/barrel type-use and documentation.
+- NEW examples/viewer-native-scene-replacement/mounted-appearance.js; additive app.js, index.html, README.md: host lane.
+Third lane owns PRIVATE first actual drivers/evidence outside checkout. Root final affected Viewer build, source/ALLpublished clients, INITIAL audits, actual browser and Issue/Wiki immutable native handoff. Pure native-scene-appearance.ts and its standalone CPU qualifier remain unchanged. No GPU/provider/root/manifests/lock/server/original fixtures/Render authored codec or permanent chat/model/supervisor/cadence changes. No product push/PR/publication.
+
+## Public operation and supported current backend
+
+Add class method `replaceNativeSceneAppearance(input:ViewerNativeSceneAppearanceInputV1):void`. Existing doc-only four-field v1 request/type is reused; existing replaceNativeSceneV0 overload/signature remains separate. No prepared-token overload, context override, generic lighting setter or new public result type.
+
+Before CPU candidate work, gpuLive + explicit context-loss guard and actual private renderer class must be PrimitiveSceneRendererV2 or PrimitiveViewport. A fresh/no-backend, Mesh/V0/V1/Shell/Mixed/qualified-Face/other renderer refuses without mutation or mount. A current V2 accepts nonempty only; an empty candidate on V2 refuses before GPU update. Current Viewport accepts empty/nonempty. No backend switch, constructor or empty bootstrap/update is performed by this method. Coarse host ready/empty eligibility is not a public backend certificate; method guard remains authority.
+
+Capture current renderer and SDK sceneRequest before preparation; recheck both and live status after candidate preparation. Use actual completed prepareViewerNativeSceneAppearance with the existing constructor mmToSceneUnit/background copied during preparation. Existing constructor ownership/admission semantics are unchanged; no new global caller-options immutability claim or arbitrary Proxy-trap side-effect guarantee.
+
+Internal helper `prepareMountedNativeSceneAppearance(input,context)` freshly invokes public pure preparation, then actual public Interop reprojects COMPLETE owned source.result/options to reconstruct ALL original hidden/visible packets, Curve sample0/1 and fullTEN documentBodies. Check reconstructed inventory/pins against prepared source. No Source0 retag/partialModel/typed F32 execution buffers as native authority. Return exact internal7fields `{prepared,packets,curves,documentBodies,hiddenGeometry,surfaceMaterials,lighting}`; all metadata/canonical material refs and lighting owned before GPU. Surface material canonical geometryId maps to Viewer surfaceId. Canonical lighting must be present. Repeated internal projection is permitted; no total CAD-call/performance certificate.
+
+Call ONE actual existing renderer.updateFrame on `candidate.prepared.prepared.frame`; provider re-admits original canonical frame, particles:null/materials/options together and drops old cloth. No presentation through present(), setters, new mount or trusted execution-view token. Existing primitiveResult preserves original recoverable error and actual1334 fatal ordered causes; on real live-context fatal recovery only unavailable status changes. No new error-code/name heuristic/CONTEXT marker/private GPU fields/pixel rollback promise.
+
+ONLY after update success, assign complete document/TEN bodies, original packets/Curves/full inventory/visibility/motion/camera, canonical material defaults and accepted light. Set nativeReplacement true; clear other source modes/selections/four SDK measurements/fluid/particles/cloth. Increment SDK sceneRequest exactly once after acceptance. Refusal/recoverable failure preserves accepted CPU/source/pins/camera/material/light/selection/layers/request eligibility; successful replacement supersedes previously held URLs. Host File controller intent is separate.
+
+## Accepted lighting and palette lifetime
+
+Add private accepted-light override initialized null; fallback retains current constructor semantics. New operation commits canonical copied explicit light after presentation. gpuOptions and getState.lighting use the accepted override when present. Later primitive camera/fit/orbit/pan/dolly/pose/reset/selection/visibility/material/resize/source loads/modelset/document/assembly/uniform/Shell/Clear retain this explicit light. Dispose keeps it as last diagnostic light metadata, matching retained camera. No pre-presentation light mutation.
+
+MixedDepth and independent qualified-Face source modes have their own fixed frame/light policy: on successful explicit load, reset the override to constructor diagnostic baseline. Failure keeps the prior accepted override. Do not silently inject a primitive lighting field into those provider contracts or claim their pixels use the new native light.
+
+New private appearance-document marker binds palette to the exact accepted document. In later present on the current packets/Curves for this mode, assign surfaces-FIRST palette against FULL inventory before visibility filtering, including Curve offset, while existing selected-color rules remain. Legacy source admission/reset/Clear/Dispose clears this palette marker on success; old mode palettes/signatures remain unchanged. Bound Surface selection/hide refusals remain. No GPU/source ID edits or highlight API.
+
+## Example action
+
+New explicit Replace scene and appearance button uses unchanged canonical2asset document/all3originalobjects EACH/all6bodies; selected2Surfaces+Curve/current freshTEN. Two genuine authored shader source literals from existing examples compiled through actual publicGPU; uniforms with real ranges/defaults, explicit light, whole motion, visible subset and fixed explicit camera. New helper builds payload only; existing sourceAction invalidates HOST File intent BEFORE attempt consistently with other source buttons and clears accepted File metadata/inspection only after successful operation. This is not SDK URL eligibility. No new Save/Open codec. Add independent accepted-light/material summary/Help and proof builder/action hooks. Button ignores disposed/running/lost/unavailable; unsupported actual backend shows original method refusal. No native-firstmount/fullfreshOpen claim.
+
+## Required FIRST actual evidence
+
+FIRST affected Node22 Viewer library build original configs/types, example syntax/diff. INITIAL7product/provider-entry-types/source+ALLactualpublish clients/original9fixtures+canonical/shader hashes before feature flows. No aliases/customconditions/rawNodeTS/pack/build-root/provider campaign replay. Root+three transient disjoint lanes.
+
+One genuine already-accepted V2 multiasset complete update source ANDcompiled: native whole source/Models/TEN/displaynamespace/signedzero/poses/visibility/camera/canonical2materials/light matched independently, ONE candidate presentation and OLD wholeCPU state at actual presentation and backendreturn; then all accepted fields/generation. Existing Viewport empty/nonempty and V2empty preGPUrefusal; no-backend/unsupportedmode/strictrequest/copied ownership/refusals without backend writes. Hidden earlier unbound Surface palette remains fixed under later view; light/material/source holds through bounded later camera/pose/material/visibility/Clear/legacy primitive operations.
+
+Real held URL is retained after refused candidate and superseded only by accepted replacement. Actual late GPU allocation failure after genuine uploads saves completebefore/afterCPU-source-light-material-pixels/resources/errors/counter BEFOREassert; recoverable exact original error retains prior values. Actual TWO blit errors preserve ordered original/recovery identities through realPrimitiveSceneRecoveryError, livehardwarefalse/unavailable, CPU retained; forbid later pixel reads afterfatal; GPUactions block. Actual source+compiledloss/callerrestore retains CPU provenance/light and GPUstickyblock/Dispose; lost explicitdelete0 not claimed. Normal onecontext/allsevenresourceclasses0/GL0 and actualCLI errorswarnings0; close only owned servers/browser sessions.
+
+First errors/scripts/metadata immutable; repair only concrete failed/unrun blocks. Physical button/help/currentstatus/nativequery and othercontrols retain their existing scopes, no sourceDownload-as-sceneFile. This existing-backend actual flow does NOT execute or substitute for denied GPU firstmount. Full1369/1375 firstmaterialmount/arbitraryswitch/freshRender authoredOpen/currentRoot numericUI-file-recovery/release remain separate1254/674. Contract becomes FROZEN only after this exact Issue/Wiki publication; no product edits yet.
+
+
+---
+
 ## Next operation/lifetime preparation after CPU completion — not frozen
 
 Private `evidence-1369-viewer/native/next-operation-lifetime-prefreeze.md` maps actual owned d59e3773 routes. Proposed additive doc-only `replaceNativeSceneAppearance(input:ViewerNativeSceneAppearanceInputV1):void` would reuse the completed pure preparation with immutable constructor units/background. Existing mounted V2 nonempty and Viewport empty/nonempty expose real updateFrame; full first mount from no backend/other modes still needs actual1375 complete-frame ABI and graphics qualification. This is preparation, not an implemented operation or supported overload.
