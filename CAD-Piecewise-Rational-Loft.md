@@ -1,6 +1,6 @@
 # Piecewise Rational Loft Through Independent Sections
 
-Status: prepared constructive CAD candidate under #537 SURF-04/#534 PART-05/#503/#660. Not implemented. Preserve current #1129 and queued #1134; CAD chooses its own ready work.
+Status: prepared constructive CAD candidate [#1139](https://github.com/barocss/barocss/issues/1139) under #537 SURF-04/#534 PART-05/#503/#660. Not implemented. #1129 is native complete and merged with integrated checks pending; #1134 remains the selected contract-preparation task. CAD chooses its own ready work.
 
 ## Actual construction gap
 
