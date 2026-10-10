@@ -851,3 +851,15 @@ Float64와 정확한 유리수 참조의 최대 위치 차이는1.38777878078144
 **통과 범위는 기록된 세 상태의 독립 위치 참조다.** #1234월드 품질NO-GO는 유지한다. 10초 안정성·정착·시간 간격·비용·Chrome·Viewer·공개 엔진은 아직 통과하지 않았다. 다음#1264의 수학 참조 조건은 충족했다. 실제 인터페이스 병합과 별도 월드 계약 고정 후 구현한다. 현재#674/#1254의 화면·파일 검증은 따로 추적한다. #1179/#660은OPEN이다.
 
 사용자 지시에 따라 독립 강체 작업을 병렬로 준비한다. 두 분리 동적 힌지 쌍과 빠른 캡슐은#1179에서 실제 입력 거부가 확인된 다른 요구사항이다. 각각 기존 이슈 중복·현재API·독립 검증 기준을 확인하고, 개별 이슈와 소유 경로를 고정한 뒤 별도 작업 공간에서 구현한다. 이 준비는 모델 통과나 구현 완료를 뜻하지 않는다.
+
+
+## Parallel rigid implementation — 2026-10-10
+
+Two independent gaps from the retained #1179 admission fixture have concrete contracts and separate managed workspaces. They can run concurrently with contact reference adoption. This does not waive API/model start gates or claim public support.
+
+| Issue | Owned new path | Exact question and gate | Current status |
+| --- | --- | --- | --- |
+| [#1279](https://github.com/barocss/barocss/issues/1279) / [detailed contract](Physics-Rigid-Multi-Hinge-Reference) | `examples/physics-rigid-multi-hinge-reference/**` | Original four-body/two-disjoint-hinge fixture, 1200 steps/10 s; independent anchor/axis/momentum metrics, per-joint routing, retained transactions and actual source/compiled original helpers. No shared-body/general network claim. | Implementation authorized; results unmeasured. |
+| [#1280](https://github.com/barocss/barocss/issues/1280) / [detailed contract](Physics-Rigid-Capsule-CCD-Reference) | `examples/physics-rigid-capsule-ccd-reference/**` | Original 0.1/0.2 m capsule at 100 m/s against a 0.002 m wall; selected head-on face TOI and remaining-time response, independent segment/OBB distance and error/copy/graph gates. No fullWorldCCD or angular response claim. | Implementation authorized; results unmeasured. |
+
+Both lanes start at actually adopted `6bd3376d6943a8d84b83ca62b0031a9ec8927bea`, own their ignored build/dependency outputs, and freeze complete sources/controls/errors before trials. Physics manages Issue/Wiki and immutable native handoff. Sole Integration owns shared develop. #1263 native detached-reference GO and #1264 actual interface/full-world gates remain as recorded. #1179/#660 stay OPEN. No product push, PR, publication or release is authorized.
