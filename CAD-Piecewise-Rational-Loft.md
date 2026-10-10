@@ -1,6 +1,6 @@
 # Piecewise Rational Loft Through Independent Sections
 
-Status: #1139 native contract frozen; implementation in progress. #1134 is native complete and integration availability remains separate. #1129 bounded CPU/API/file integration is complete. Parent #537 SURF-04/#534 PART-05/#503/#660; general smooth loft/Solid/display are open.
+Status: #1139 native complete at9e97d402; [receipt](https://github.com/barocss/barocss/issues/1139#issuecomment-6093399065); Integration adoption/checks separate. #1134 is merged with integration validation pending. Next#1147 Surface source editing contract preparation. #1129 bounded CPU/API/file integration complete; general smoothLoft/Solid/display open.
 
 ## Actual construction gap
 
@@ -45,3 +45,41 @@ Tracking: [#1139](https://github.com/barocss/barocss/issues/1139). Current1134cl
 Root nativevalidators/source compiler and actual D0/D1 providers remain authority. Three represented original Uqueries at every station and adjacent represented midpoint give at most87point comparisons/87nativeSurfaceD1attempts; interval expected positions use actual nativebasis weightdenominators and homogeneous blend, with naiveCartesian difference only an observed witness. Observed1e-7mm comparison guard is notglobalerrorcertification. InternalVformalC0/inheritedUC0/arithmetic refusal is retained as actual evaluated/refused nativeD1 union, without fabricated derivative or smoothG1/G2claim. Point failure is atomic. Directcallcaps CurveD0129/SurfaceD087/Basis84/decimal2306/copy1M/source262144 and full owned reconstruction are frozen.
 
 One primary affected build/new actual4weightednonunit/U5/16x15maxgrid/request/source/file/cold/owned/compiled flow; statichelpers only. Implementation in progress, no1139native/integrated/display/closedSolid pass claimed. #1134 remains native complete and its integration availability separately tracked.
+
+
+## Independent-weight piecewise rational loft: native complete — #1139
+
+[Receipt](https://github.com/barocss/barocss/issues/1139#issuecomment-6093399065) records clean `9e97d402517487c04c38cdda536ddaf83d9418f4`, exact four-path range from436f8d291d53abe538f3b51bf6b891a0d5253df5/260added lines. FIRST affected Node24 CAD build and FIRST new actual request/API/new-construction-source/file/cold/owned/publishConfigcompiled/declaration flow passed7cases/54refusals/getters0,source158/runtimeJS159/public8. No repair/retry or oldconstructor/demo replay. All three native commit author/committer emails actually verifiedcyberuls. Existing630/847/952/1014/math/compiler/caps/manifests unchanged.
+
+| Actual native family | Grid U×V | Model objects | Point/D1 queries | D1 evaluated/refused | Evidence |
+|---|---:|---:|---:|---:|---|
+| Four nonuniform independent-weight quadratic sections |3×4|5|21|15/6|NonunitU[-3,7],V[-2,.5,4,9]; independent rationalBernstein witness |
+| One section pole+weight rebuild |3×4|5|21|15/6|Caller originals retained/currentSurface changed |
+| Degree5Bezier sections |6×4|5|21|15/6|NativeU5 and exact newSourceModel |
+| Actual maximum grid/U5/V1 |16×15|16|87|48/39|129CurveD0/84nativebasis/2306decimalemissions completecaps |
+| Original knot/coordinate/station−0 |3×4|5|21|15/6|Bit-faithful request/owned/newSource/cold/compiled |
+| Inherited U C0 |3×4|5|21|10/11|Real native derivative refusal union |
+| Subnormal V stations |3×4|5|21|0/21|Repeated represented midpoints/actualC0/arithmetic refusal |
+
+Independent verifier-only single-span rationalBernstein denominators/points agree with native station/interval geometry. Four original independently NONUNIFORM weights produce observed maximum0.8686398260454619mm difference from naiveCartesian interpolation; homogeneous comparison residual0 in this fixture. Maximum-grid observed homogeneous residual7.17448075233818e-15mm passes local1e-7guard. These are observations, not global binary64 enclosures or G1/G2/Solid certification.
+
+Curvecolumns/weights/commonoriginalUknots and explicit clampedlinearVstations retain exact bits. NewSource0 Model contains orderedoriginalsectiongeometry plusSurface<=16; it does not replace unseen complete mixedoriginal source text. Actual native validation/compiler/fullModel+provenance/currentD0D1/owned/cold/compiled checks agree. ActualD0 failure retains positive-finite rational denominator Error; sourcecapacity fails during private boundedappend and publishes no partialModel/file. All prior inputs/results/file bytes survive native/input/ID/basis/station/sourcebudget/copy/getter/owned source/provenance/refusal/counter tampering.
+
+Root direct limits2..15sections/U2..16/U1..5/V1/point87/D1attempt87/CurveD0129/basis84/decimal2306/source262144UTF16UTF8/copy1Mdepth64. Vstations have positive finite adjacent/full spans. NativeD1 samequery unions preserve formalV-C0/inheritedU-C0/arithmetic guard messages without fabricated derivative or smoothLoft fallback. Source/kernel/profile caps are unchanged; direct counters exclude inherited validators.
+
+Native complete, handed once for Integration. No local adoption or sharedNode22/UI/recovery/GPU/Loader/liveDoc/topology/packed/release pass claimed here. General smooth independent-weight loft, guides/transport/caps/Solid/globalerror and curved/rotated/cylindricalBoolean remain open. Next new [#1147](https://github.com/barocss/barocss/issues/1147) is selected for before-code contract preparation; [native degree-five Surface source specification](CAD-Native-Surface-Source-Editing) closes the actual old619/1071 selected3/16edit/64patch authoring gap without fake oldreport or consumer rebind.
+
+
+## Current public use
+
+```js
+const loft = cad.buildPiecewiseRationalLoftSurface(sections, stationsV, {
+  surfaceId: 'loft_surface', modelName: 'new_loft',
+  maximumSections: 15, maximumUPoles: 16,
+  maximumPointObservations: 87, maximumDerivativeObservations: 87,
+});
+const ownedReport = cad.validatePiecewiseRationalLoftSurface(loft);
+// Save loft.source only after the native construction succeeds.
+```
+
+Result9fields request/sections/parametersV/surface/source/sourceVersion/model/provenance/report remain independent copies. Expected homogeneous interval positions use actual native Curvepoints and basis-weight denominators. Point failure is atomic; nativeSurfaceD1 refusal is an actual union. Vstations are parameters, not mm coordinates. Original IDs/weight representations influence this declared construction; no normalization/sorting/refinement/elevation is implied. Source output is a new construction model, not a source-preserving edit of unknown caller files.

@@ -508,3 +508,31 @@ One primary affected build/new actual4weightednonunit/U5/16x15maxgrid/request/so
 ## Next source-backed gap: native degree-five Surface source editing
 
 [Prepared specification](CAD-Native-Surface-Source-Editing) follows #1139 native completion. Actualkernel supportsU/V1..5/16x16 while existing619/1071 selectededitor remainsdegree3/coords10000/16edits64patches. Source1134Curve1..5/64 and new1139SurfaceU5 are already native actual dependencies; a source-preserving nativeSurface5/full256pole1024field edit child is missing. Freshall-state title/source audit found no matching child; exact additiveAPI/own/source/work/observation/file contract must freeze before code. Oldproviders/consumerprofiles remain unchanged; no execution or completeSURF-01 claim. Tracking Issue will be created after this source-backed Wiki specification is published.
+
+
+## Independent-weight piecewise rational loft: native complete — #1139
+
+[Receipt](https://github.com/barocss/barocss/issues/1139#issuecomment-6093399065) records clean `9e97d402517487c04c38cdda536ddaf83d9418f4`, exact four-path range from436f8d291d53abe538f3b51bf6b891a0d5253df5/260added lines. FIRST affected Node24 CAD build and FIRST new actual request/API/new-construction-source/file/cold/owned/publishConfigcompiled/declaration flow passed7cases/54refusals/getters0,source158/runtimeJS159/public8. No repair/retry or oldconstructor/demo replay. All three native commit author/committer emails actually verifiedcyberuls. Existing630/847/952/1014/math/compiler/caps/manifests unchanged.
+
+| Actual native family | Grid U×V | Model objects | Point/D1 queries | D1 evaluated/refused | Evidence |
+|---|---:|---:|---:|---:|---|
+| Four nonuniform independent-weight quadratic sections |3×4|5|21|15/6|NonunitU[-3,7],V[-2,.5,4,9]; independent rationalBernstein witness |
+| One section pole+weight rebuild |3×4|5|21|15/6|Caller originals retained/currentSurface changed |
+| Degree5Bezier sections |6×4|5|21|15/6|NativeU5 and exact newSourceModel |
+| Actual maximum grid/U5/V1 |16×15|16|87|48/39|129CurveD0/84nativebasis/2306decimalemissions completecaps |
+| Original knot/coordinate/station−0 |3×4|5|21|15/6|Bit-faithful request/owned/newSource/cold/compiled |
+| Inherited U C0 |3×4|5|21|10/11|Real native derivative refusal union |
+| Subnormal V stations |3×4|5|21|0/21|Repeated represented midpoints/actualC0/arithmetic refusal |
+
+Independent verifier-only single-span rationalBernstein denominators/points agree with native station/interval geometry. Four original independently NONUNIFORM weights produce observed maximum0.8686398260454619mm difference from naiveCartesian interpolation; homogeneous comparison residual0 in this fixture. Maximum-grid observed homogeneous residual7.17448075233818e-15mm passes local1e-7guard. These are observations, not global binary64 enclosures or G1/G2/Solid certification.
+
+Curvecolumns/weights/commonoriginalUknots and explicit clampedlinearVstations retain exact bits. NewSource0 Model contains orderedoriginalsectiongeometry plusSurface<=16; it does not replace unseen complete mixedoriginal source text. Actual native validation/compiler/fullModel+provenance/currentD0D1/owned/cold/compiled checks agree. ActualD0 failure retains positive-finite rational denominator Error; sourcecapacity fails during private boundedappend and publishes no partialModel/file. All prior inputs/results/file bytes survive native/input/ID/basis/station/sourcebudget/copy/getter/owned source/provenance/refusal/counter tampering.
+
+Root direct limits2..15sections/U2..16/U1..5/V1/point87/D1attempt87/CurveD0129/basis84/decimal2306/source262144UTF16UTF8/copy1Mdepth64. Vstations have positive finite adjacent/full spans. NativeD1 samequery unions preserve formalV-C0/inheritedU-C0/arithmetic guard messages without fabricated derivative or smoothLoft fallback. Source/kernel/profile caps are unchanged; direct counters exclude inherited validators.
+
+Native complete, handed once for Integration. No local adoption or sharedNode22/UI/recovery/GPU/Loader/liveDoc/topology/packed/release pass claimed here. General smooth independent-weight loft, guides/transport/caps/Solid/globalerror and curved/rotated/cylindricalBoolean remain open. Next new [#1147](https://github.com/barocss/barocss/issues/1147) is selected for before-code contract preparation; [native degree-five Surface source specification](CAD-Native-Surface-Source-Editing) closes the actual old619/1071 selected3/16edit/64patch authoring gap without fake oldreport or consumer rebind.
+
+
+## Local original Curve source writer availability — #1134
+
+Native436f8d291d53abe538f3b51bf6b891a0d5253df5 is adopted at local develop6cb37048c08ee5c99266111d4fd710636b38e25f. CAD checked exactly four first-parent changed paths and all resulting blobs match the native child. Status: **merged; integration validation pending**. NativeNode24 first10case/49refusal/getter0 flow stays separate from Integration's ongoing affectedRootNode22 checks; CAD did not rerun those. ActualGPU1144 code dependency is available, but CAD source262144/object16 profile differs from GPUsource65536/object4/sample129, so native edit success does not claim consumer acceptance.

@@ -77,3 +77,8 @@ const report = cad.validateSourceCurveControlPolygonEdit(edited);
 ```
 
 Only requested original numeric scalar literals change. API does not write files or modify the caller. D0 failure publishes no partial output; native D1 refusal is a labelled observation union. The writer does not rebind live topology or make an old snapshot current in a consumer. Current compiled consumer/file validation and publication remain distinct.
+
+
+## Local original Curve source writer availability — #1134
+
+Native436f8d291d53abe538f3b51bf6b891a0d5253df5 is adopted at local develop6cb37048c08ee5c99266111d4fd710636b38e25f. CAD checked exactly four first-parent changed paths and all resulting blobs match the native child. Status: **merged; integration validation pending**. NativeNode24 first10case/49refusal/getter0 flow stays separate from Integration's ongoing affectedRootNode22 checks; CAD did not rerun those. ActualGPU1144 code dependency is available, but CAD source262144/object16 profile differs from GPUsource65536/object4/sample129, so native edit success does not claim consumer acceptance.
