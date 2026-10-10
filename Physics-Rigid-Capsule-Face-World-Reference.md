@@ -1,5 +1,20 @@
 # Original-size capsule selected-face world transactions
 
+## 최신 결과: 캡슐 월드 검증 완료 — 2026-10-10
+
+**#1298은 제한된 선택 면 월드 검증을 통과했다.** 기준 `b8d4fb1f` → 측정 소스 `eb3cc5c1` → 네이티브 `2d0c4a2f612e8582865ff1a74a0ee03f2eeced38`이다. 로컬 커밋 3개와 새 파일 57개만 추가했다. 원래 추적 파일 10,875개는 유지했다. [네이티브 결과](https://github.com/barocss/barocss/issues/1298#issuecomment-6098426266)와 [Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6098426685)에 정확한 커밋과 범위를 남겼다. 실제 통합은 아직 확인하지 않았다.
+
+- CAD·Physics 빌드, 엄격한 타입 검사와 한 번의 실제 검증 실행이 모두 종료 코드 0을 반환했다.
+- 소스·반복·컴파일 경로마다 11개 단계가 수용됐다. 총 33개다. 24개 독립 기하 제어와 11개 비교기 제어도 통과했다. 비교기용 합성 기록은 월드 증거로 계산하지 않았다.
+- 원래 캡슐의 접촉 시간은 `0.0029900000000000005 s`다. 선택 면 응답 위치 `-0.10099999999999998 m`는 기존 8회 접촉 처리 뒤 `-0.101 m`가 됐다. 실제 기록된 접촉 깊이는 `2.7755575615628914e-17 m`이며 임펄스는 0이다. 이 차이를 숨기거나 보정 경로를 건너뛰지 않았다.
+- 전체 스텝과 두 반 스텝의 최종 몸체·시간·최초 접촉 시간이 일치했다. 각 스텝의 이벤트와 접촉 비율은 구분했다. 자세는 단위 자세, 각속도는 정확히 0을 유지했다. 최대 위치 오차는 `2.7755575615628914e-17 m`, 속도 오차는 `1.4601662185926434e-14 m/s`다.
+- 오류·복사·폐기와 이전 수용 상태 보존을 확인했다. 생성 뒤 호출자 입력을 바꾸는 추가 복사 제어도 기존 세 경로에서 통과했다. 이 제어는 월드 스텝을 실행하지 않았다.
+- 소스 해시 334개, 실제 빌드 파일 514개, 원래 증거 28개와 당시 소스 해시 276개를 확인했다. 세 경로의 4576 B 자세 자료와 10976 B 전체 수치 자료가 일치한다. 전체 수치 자료의 음의 0도 38개 보존됐다.
+
+이번 GO는 **privateSelectedCapsuleFaceWorldGO**다. 일반 CCD, 임의 크기·회전 캡슐, 각·마찰 반응의 정확성, 공개 월드 API, 긴 시간 안정성, Viewer·비용·발행 검증은 별도다. #1298은 정확한 통합을 확인한 뒤 범위 이슈를 마감한다. 통합 화면·저장·복구는 #674/#1254에서 추적한다.
+
+**다음 작업도 병행한다.** #1308은 소스 해시 409개를 고정했고 실제 빌드·타입 검사를 통과했다. 저장된 실패 상태 9개, 접촉 쌍 관찰 972개와 전후 관계 324개를 비교한다. 월드나 새 솔버를 실행하지 않는다. #1309의 자세 기준 코드는 작성됐다. 유효 입력에서 각운동량이 줄어들 수 있다는 해석적 예측을 발견했다. 해당 입력을 실제 후보 실행에 포함한다. 아직 #1309 측정 결과는 없다. 허용값을 바꾸거나 입력을 제외해 GO를 만들지 않는다.
+
 ## Execution started after exact CCD-00 adoption — 2026-10-10
 
 Actual local adoption #1280 is **b8d4fb1f74e977fe25fa3a7093fa807943f207e6**, parentded1ef68. Root compared all46native/adopted modes and blobs from native6bd3376d→43ea7abc:exact46/46. Native selectednegative-Xface GO and manifestaa80b2a2 remain; original firstTS18048/guardrepair retained. This does not establish fullWorldCCD/angular/friction/publicengineGO. Current composed checks stay **merged; integration validation pending**674/1254. Historical wholeCADindex freeze is not silently rewritten or replayed.
