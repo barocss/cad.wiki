@@ -1,3 +1,13 @@
+# Current #1238 implementation delivery closed
+
+## Implementation delivery complete; integrated acceptance retained separately
+
+Native `71b78a8c805fbe0922b39aab160131581f321472` → `7de61d1a92d1dfeac351ca1c60bbf4c895750f29` /1commit22paths is adopted exactly once at **3da163887198cc2f835e578dfd5e0814f0b107aa** (actual parent 93ab4176d4f231224984a2d300a55c9a65d08dc8). Root checked21newblobs equal immutable native and complete currentREADME with exact27line suffix. All14original222356byte files remain unchanged. Integration records35maps/actual provider compatibility/protectedWIP. [Actual native build/source+emitted CPU/Chrome155 PixiGL/cold/refusal/lifetime receipts6096956277](https://github.com/barocss/barocss/issues/1238#issuecomment-6096956277) retain original scope and first failures: private actualdepthMask repair, first CLI spelling and interruptedsourcepage, reopenedcomplete unchanged22pathflow.
+
+Current owner lifecycle closes this completed implementation leaf after actualnativegates/exactserialadoption. Current composed Rootbuild/types/renderer/browser/editorSaveOpen/recovery/context/publication are UNRUN here; no adoption-only acceptance. These deferred checks remain explicitly #1254/#674. Product is not pushed/published/released. #801held. Existing #1251 now immutable7523parent/finalcontract6097102317/Wikib31cc149; three implementation helpers run concurrently, Root owns first productgates. No waiting for Planner/integratedreplay.
+
+---
+
 # Current #1251 frozen parallel implementation contract
 
 ## Final before-code contract #1251 — parallel implementation, Root functional gates
