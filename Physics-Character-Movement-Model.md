@@ -61,3 +61,16 @@ Every accepted step must be finite, in public-query bounds, upright<=5degrees an
 - Two complete runs/scene are exact. Canonical Node after helpers stop numericalwork: one full untimed240step run, then3serial240steptrials, combinedcandidate+allpublicqueries/copiedoutputs p95<=8.33ms. Construction/oracle/hash/IO excluded; save median/spread, counts and every first failure.
 - Conditional actual Chromium public-query/private-controller numerical table/cost/repeat/raw/console/ownedcleanup only after allNodebehavior/numeric gates pass. This is not a rendered Viewer scene.
 - Preserve exact parent→clean measured source→native/first failure relationships. GOqualifies only this first profile; actual public1064implementation/source+compiled/build remains its own gate. Actual Viewer1065poses/pixels/lifecycle/playback is later.
+
+
+## Review additions before the exact pre-code freeze
+
+Read-only review found no contradiction in the selected ceiling/high-step geometry or explicit assist cancellation, but requires the following executable proof. This is still an unmeasured model draft, not GO.
+
+- **No preview teleport:** every accepted frame checks actual horizontal displacement norm<=requested speed×dt+1e-9m. Also check the directed forward component; a0.152m preview is never stored as the actor pose. Independent trace reconstruction distinguishes inspected points from committed segments.
+- **Whole trajectory:** slope peak positiveX<=0.02m uses all240poses, not just the finalpose. Wall/headroom/high-step blocking and overlap gates use everyacceptedpose plus final progress. Record the first violation and its preceding accepted state.
+- **Vertical order:** start from a copied accepted state. If previously grounded or assisted, privatefallVY=0; otherwise update fallVY by-9.81×dt BEFORE forming dy=fallVY×dt. On blocked positive-Y unwalkable contact, set privatefallVY=0 under the explicit gameplayrule. After accepted motion, apply the current-pose walkable down snap, commit its Y-only height and support, then end assist/setgrounded/resetfallVY. Derived outputvelocity is totalacceptedposechange/dt, including explicitlift/snap. A rejected candidate retains velocity/grounded/contact/support/assist/cursor/trace as well as pose.
+- **Fresh touch:** departure exclusion uses only a fresh fraction0hit at the current pose, with its actualID/normal and normaldotmovement>=-1e-12. Never exclude a cached previous-frame support. A second unresolvedtouch with the single exclusion yields fullframe refusal; verify all retained fields and later repaired input.
+- **REST and gravity:** source initialY0.505m stays exact atstate0. After first accepted walkable snap, Y=0.502m within1e-6m on the flatfloor; every REST X/Z drift<=1e-12m. Before support/assist changes the candidate, log the free-gravity predictor fallNext=fallPrev-9.81dt, deltaY=fallNext×dt and compare with an independent scalar recurrence. Snap is explicitly a separate gameplaymovement, not relabelled gravity acceleration.
+
+All these constants/rules and the exact scene formulas must enter the parent830freeze before code. The source hierarchy owns query only; a private model candidate adds no public controller API until full behavioral/numeric proof.
