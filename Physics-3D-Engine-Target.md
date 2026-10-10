@@ -35,7 +35,7 @@ Primary local audit paths: `packages/barocss-physics/README.md`, `src/types.ts`,
 
 | Order | Outcome | Completion condition | Current status |
 | --- | --- | --- | --- |
-| ENGINE-00 | Freeze first reusable-world consumer and compatibility matrix | Exact scenes/units/inputs/errors/thresholds/runtime; supported/refused/unmeasured matrix; next smallest measured gap | [#1179](https://github.com/barocss/barocss/issues/1179), READY for contract discovery; qualification unrun |
+| ENGINE-00 | Freeze first reusable-world consumer and compatibility matrix | Exact scenes/units/inputs/errors/thresholds/runtime; supported/refused/unmeasured matrix; next smallest measured gap | [#1179](https://github.com/barocss/barocss/issues/1179): actual admission-stage native complete atdeebb4e5; exact adoption pending. Five actual input refusals; full numerical/Viewer/cost qualification unrun |
 | ENGINE-01 | Reliable primitive rigid world | Different admitted drop/stack/rotation/joint/fast-body scenes use one contract; contact quality, state retention and actual Viewer controls pass | Planned; narrow child Issues follow ENGINE-00, reuse existing #769/#820/#821/#823/#824/#864/#939 evidence |
 | ENGINE-02 | Useful collision geometry | Selected convex/compound/static triangle mesh/heightfield inputs, complete pair matrix, bounds/cooking/invalid-input/refusal tests and observed proxy improvement | Planned after concrete consumer and gap; old #822 no-go remains valid for its original case |
 | ENGINE-03 | Robust articulated and fast scenes | Declared multi-joint network and simultaneous collision/CCD scenes pass anchor/axis/contact/energy and independent sweep checks | Planned; one bounded hinge is not this milestone |
@@ -67,3 +67,12 @@ Only qualification relevant to the frozen consumer runs. Do not rerun broad camp
 A count of closed Issues or passing fixed demonstrations cannot establish this result. Report the tested shape-pair matrix, supported feature combinations, representative scenes, quality limits, exact runtime/hardware and costs. Reproduce the accepted results through public source and compiled APIs. State native, adopted, current-flow validated and published status separately.
 
 “Box3D-equivalent” needs matched workloads and stated coverage, quality and cost comparisons. Until that work is executed, describe our product as an experimental 3D Physics library with the current explicit support matrix, and this page as its development target.
+
+
+## First actual public compatibility result — 2026-10-10
+
+[Native receipt](https://github.com/barocss/barocss/issues/1179#issuecomment-6094677172): exact9616f178 -> deebb4e5, clean measured e6e9acb9, three commits/12 NEW example-only paths. Node22.22.0 actual source39src/0dist and compiled0src/2dist agree on all nine frozen inputs. Original CAD/Physics builds and actual local setup helper exit0; first missing-workspace-link build failure remains in the evidence. No package/root/lock changes.
+
+Four inputs construct and pass one-step/copy/bad-step-retention/disposal controls:16-box drop, original two-box persistent contact, basic eight-box stack, original single offset hinge. Five actual inputs refuse INVALID_CONFIG: aligned and rotated eight-box persistent stacks (four-body cap), persistent contact in large mode, two separated dynamic hinge pairs, capsule CCD. Admission is not physical quality; full10s/numerical/refinement/cost/Viewer gates remain unrun. This is actual consumer evidence of missing combinations, not inference from feature names.
+
+Decision: NO-GO for current public profiles meeting the reusable-world combination goal. GO only to prepare selected private contact discovery [PHYS-ENGINE-CONTACT-00 #1185](https://github.com/barocss/barocss/issues/1185). It is PLANNED until exact1179 admission-reference adoption/retained proof plus candidate/hash/math freeze. First proposed private change4->9 admits caller-defined eight-box stacks; existing manifold/response/materials/order remain fixed. Numerical failure, if any, must drive a separate minimum solver change. No public cap edit or modelGO yet. #1179 remains OPEN; #660 remains OPEN; pending integrated current checks under674 are not reported as passed.
