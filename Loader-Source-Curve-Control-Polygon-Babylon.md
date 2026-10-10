@@ -1,3 +1,49 @@
+## Native complete — complete original Source0 selected Curve/edit in Babylon
+
+**Native complete; local adoption and required integration validation pending; Issue OPEN.** Exact actual merged parent **656bb5873b853c851c1fb4a2a063c0e71d7f842f → a57f63f80d286c4402797671bf6ea6ee9a5d76f2**, one clean easylogic commit/36interoppaths/1169insertions. Managed /Users/user/.codex/worktrees/source-curve-selected-babylon-1160/barocss, branchcodex/issue-1160-source-curve-selected-babylon. All36hashes stable from source-before-dist through sourcebrowser/build/compiled/correctedbrowser/commit; all protected baseline files/root/lock/policy unchanged. Actual24CAD1134originals116232bytes/SHA/CRLF retained. Default stageddiffcheck2/96expectedCRLFwarnings(192rawlines); per-command core.whitespace=cr-at-eol check0, no normalization. No productpush/PR/npm/release.
+
+Before-code Issue6094062132/Wiki39e9ed4 after independently verified1151merge/all37nativeblobs/unchangedCAD1134. Two helpersSDK3/example31 stopped writes before gates; rootREADME/package/gates. Existing31source/published keys preserved, one additive optional entry makes32.
+
+### Delivered actual public contract
+
+@barocss/cad-interop/babylon-selected-uniform-curve exports plain BaroCADSelectedUniformCurveBabylonLoader/result/options/transporttypes. Independent descriptor-safe selected-validator ctor snapshots; parse(source,Scene), sharedboundedloadAsync(url,Scene,transport={}). Actual genuine/live/RHScene guard before fetch/parse/allocation and afterasync; exact frozen RangeError/codeabsent. Shared256KiB/4096chunks/fatalUTF8/abort/progress/callerError semantics and seven neutral codes retained.
+
+Whole Source0/mm Model1..16/originalASCIIID1..48/selectedordinal/copiedCurve degree1..5/poles2..64/knots70/coords1e6/weights1e-6..1e6/fullsource/siblings/domain/F64nativeparameters+mm points/intervals/F32positions/quality retained. No extraction/reserialization/newmath/sampler/Surfaceupload/oldsectionUV/adaptive/globalgeometry/topology/Solid certificate.
+
+One actual Scene-registered initiallydisabled identityLinesMesh/129vertices/256adjacentline-listindices/nativeXYZ/.001once/distinctF32targetcopy/cyan40-201-235/explicitcapturedShaderMaterial/realstaticcolorshaders/Geometry/independentqualifiedmetadata. Enable validatedcandidate/releasepriorcapturedtriple beforecallback. Idempotent originalmesh/Geometry/material cleanup; foreignGeometryrelease(false)/callerreplacements+children alive. Real Geometry.dispose wrapper and mesh/materialonDispose observers. Lifetime measured after real setter assignments, not no-engine-setter-side-effects proof. Controlled allocated staged rejection is not shader/constructorfault certificate.
+
+Actual public CAD1134 editor+wholevalidator reconstruct original/candidate/request/fullModel/Curve/provenance/exclusiveUTF16patches/report/nativeD0 and D1evaluated-or-refused union. RecursiveObject.is/originalparsedJSON preserve -0, no nativeJSONroundtrip. Sixgenuinefamilies quartic/quintic/noop/signedzero/savedcoldreedit/max64all256fields; Model3/target_curve originalordinal1/unrenderedcontext_curve+context_plane. Both freshcoldfourfileinspections+actualpubliccandidateURL loads/fullreadout/position+index/frame exact; actualsavedreeditrequest negative sourcebinding.
+
+### First source/build/emitted/types/lint checkpoints
+
+Offline frozenNode22.22/pnpm10.11 hoisted ignore-scripts first0/6.7s/stderr0/downloads0. Source verifierFIRST0/1.166s/stderr0: actual161ownsource/0dist in CPU AND browserclosure, own outputs absent. Genuine NullEngine/publicprovider/editor+validator/sampler/selector/SDK/wholefiles/cold/localHTTP/refusals/lifetime;24sync/5async/cold2/fiveactualfileHTTPrequests/13accepted+controlled1/14triples/peak2/live0/eachmesh-Geometry-materialdispose1/callback14. Focusedfourtriples separately test count2/129/optionssnapshot/getters0/copies/metadata/oldprofile/realinvalid-LH-disposedScene0alloc/foreignmaterial-Geometry-child/nativeCPU retained. No NodeGPU claim.
+
+Actual FIRST CADbuild:library0/4.210s/interopbuild:library0/10.193s/emptystderr, no wrongaliases. FIRST compiledpubliccheckpoint0/6.231s/emptystderr: actual161ownemittedJS/zeroownsourcefallback CPU+browserbundle. All32actual source/publish keysets/JS+d.ts files agree/allprevious31preserved. StrictNodeNext/noEmit/skipLibCheck publicnewtarget+neutral/transitiveCAD types:153owndeclarations/2830normalpeer declarations/diagnostics0/sourcefallback0. Not allentryruntime/fullpeeracceptance. First affectedinteroptype-check0/10.800s/lint0/4.030s/stderr0.
+
+### Two genuine full WebGL2 flows
+
+Headed Chrome155/Babylon9.29/WebGL2/frozen900x640RHFreeCamera/Euler/noAA/hardwareScaling1/nativeXYZ. Sourcebefore-own-dist161ownsourceURLs/0dist. Freshcorrectedcompiled actualone loader1160-published.mjsURL/0ownsourceURLs backed161emittedJSmetafile (not161distnetworkURLs). Each23CLIcommands/six original-twocold-edited-native-cleanup screenshots individually inspected. Independent fullsource/compiled history(framehashes),camera,coldchecks,counts EXACT equal.
+
+Each13trace observations pixels40/49/49/48/48/21/22/40/40/40/40/712/711. All24sync (existing21plusinvalidplainScene/separateLH/separatedisposedRH)/5async preserve acceptedfullsource/Model/native/editor/readout/targetposition+indexrefs and bits/poses/Scenecollections/callback/camera/fullRGBA. Genuine underlying codes/causes/RangeErrors/getters0; transportrequestdeltas0/1/1/1/0 and standingcallerErroridentity. Observations awaited aftereveryadmission/async boundary.
+
+32actualHTTPbyteSHA pins(initial24+fresh4quartic+fresh4reedit)/CSStextplainUTF8/exactContentLength;37originalrequests=32pins+3progress+2publiccoldURL. Sevenledgerreads separate observationtraffic. Host14distinct ownedmesh/Geometry/materialtriples(13accepted+controlled1),peak2/live0/eachdispose1/doublecall/callback14/fullnativeCPUreadable. Focusedfourtriples separately perflow. CallerEngine/Scene/camera/canvas/Spheremarker mesh/Geometry/material allretained/disposal0/32greenpixelsaftercleanup. All81GLchecks0 percompleteflow/runtimeErrors0/warnings0; solefavicon404preserved, not error-freeconsole. Smallquintic21pixeltrace actually visible in broadfixedframing; no inflatedcoverage.
+
+### First compiled-browser failure / correction / tooling
+
+Initial compiledopen showedapp then CLIpage unexpectedlyabout:blank before readiness (causeunknown), emptyready/RootKeyError. Root batched orchestration incorrectlycontinued dependent blanksnapshot/screenshot/clicke6refnotfound1 instead of stopping at readinessfailure. Same unchangedbundle diagnosticreopen readytrue but retainedinitial24+reopen24=48fileledger, not completeflow. Preserve firstrawlogs/blankimage/partial48ledger; Issue6094210391/#6746094210572. Close onlyownsession/server and runfresh uniquesession/server/ledger fullcorrectedflow above. NO product/data/buildrepair, guessedcause, erasedfailure or relabeledfirstpass. All ownbrowsersclosed/threeownserversstopped deliberatelyCtrlC130; unrelatedhosts untouched.
+
+Private receipt formatting also initially failed f-string SyntaxError on literal braces; both gh body-file commands refused absent files/no remote write. Correct plain-text template here; no productrepair. Raw initial tool output remains history. This is formatting, not a failed native SDK gate.
+
+### Evidence / delivery / next
+
+Evidence /Users/user/.barocss-ai/v3/evidence-1160-loader/: baseline/36allowlist/frozencontract/pins/identity/exactcommands-cwd-exits-stdout-stderr/source+compiledgraphs/publictypes/build/type/lint/actualbrowserresults/12inspectedscreenshots/console/UA/HTTP/firstfailure+correction/finalframecomparison/stablehashes/commit/stagedCRLFchecks. Private primitive/camera prep remains separate. SharedRoot #1151partialbuild/compiledCPU/type6094051678 retains its actualscope; currentintegratedUI/file/recoverypending.
+
+Integration alone adopts this immutable36pathdelta once/reconcilescurrentREADME/maps/oldfixedmapgateexpectations and records exactmerge/minimumcompatibility/currentrequiredtargetscope beforeclosure. Native work is not currentRoot/npm acceptance. Next existingready #1162 has actualadopted1158cb9a06c2 provider/unchanged40Arcfiles124357bytes; no newSDKgap/duplicateIssue/Plannergate. Freezeactualcleanmergedparent/API/wholeownedauthority/camera/48paths/refusals/commands beforecode and proceed. #1161mixedintent/fullenvelope/centre+seam roles/Surfaceproviders remain separatefutureconsumers. #801held/soleIntegration sharedwriter/no productpush/PR/npm/release.
+
+[Native receipt6094261262](https://github.com/barocss/barocss/issues/1160#issuecomment-6094261262); [sole674handoff6094261514](https://github.com/barocss/barocss/issues/674#issuecomment-6094261514). First interruptedcompiledbrowser [6094210391](https://github.com/barocss/barocss/issues/1160#issuecomment-6094210391)/[6746094210572](https://github.com/barocss/barocss/issues/674#issuecomment-6094210572).
+
+---
+
 ## #1160 final before-code contract — actual #1151 code adopted
 
 Actual clean isolated parent **656bb5873b853c851c1fb4a2a063c0e71d7f842f**, branch codex/issue-1160-source-curve-selected-babylon, managed /Users/user/.codex/worktrees/source-curve-selected-babylon-1160/barocss. Actual merge parents1d66ae0a/nativef988544f; original native37final blobs equal adopted37blobs, unchanged CAD1134 package tree. [Loader exact adoption acknowledgement6094044997](https://github.com/barocss/barocss/issues/1151#issuecomment-6094044997). #1151 current affected build/compiledCPU/types/UI/file/recovery still pending at this freeze; actual code availability is sufficient. Issue1151 remains open. Existing #1160 reused, no duplicate/newprovider/no unmerged1138 import. Planned history stays preserved.
