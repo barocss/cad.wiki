@@ -1,3 +1,30 @@
+## Selected parallel preparation — #1313 and #1314
+
+| Issue | Product result | Actual input | Independent start | Status |
+| --- | --- | --- | --- | --- |
+| [1313](https://github.com/barocss/barocss/issues/1313) | Read original exact lower-strip Face certificates in Babylon beside the complete Support. | 22 pinned original low/high files, 684264 bytes; complete Model5, parents, native Face and UV/oracles. | Actual adopted1253/1261 and existing Babylon9.29 public Surface/neutral APIs. | Selected private native/target preparation. No product code. [Detailed contract](Loader-Exact-Lower-Strip-Face-Babylon). |
+| [1314](https://github.com/barocss/barocss/issues/1314) | Read the same original authority in real Pixi3D with its owned resources. | Same unchanged22files; distinct own literal copies. | Actual adopted1253/1261 and existing Pixi7.2.4/Pixi3D2.5 public target/neutral APIs. | Selected independent private preparation. No fake Node target. No product code. [Detailed contract](Loader-Exact-Lower-Strip-Face-Pixi3D). |
+
+These scopes address separate external renderer consumers and can run concurrently. ALL-state audit found106Loader cards; the older open delivery backlog already has native work,801 is held, and exact lower-strip/Face+engine searches found no duplicate. Provider availability is actual local code. New translated Body/Solid dependencies are unnecessary for this bounded Face readout. Root owns selection, Issues, contracts and roadmap. Planner receives the newly created cards and major results only.
+
+Both managed branches are pinned to actual integrated `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`. Branches `codex/issue-1313-exact-lower-strip-face-babylon` and `codex/issue-1314-exact-lower-strip-face-pixi3d` retain the original inputs and public35maps. Product writes wait for actual private whole saved/fresh native/oracle/refusal and engine camera/material/visibility/lifetime profiles, then Root publishes the measured final before-code contract. This is a measurement dependency, not a Planner approval gate.
+
+Each exact30-path plan owns README append plus seven independent modules and22unchanged originals. Source-before-dist, actual source/emitted public CPU/selected declarations/headed fullflow/whole native-buffer-camera-RGBA/-0 equality, real HTTP pins/fresh11cold/error preservation, actual disposal and caller retention, saved and viewed photos are required. No old example imports, SDK/provider/root/lock/export edits, broad campaigns or publication. Full input hashes, public APIs, start conditions, display limits and completion criteria are in each detailed contract.
+
+Execution split: Root fixes parents/baselines/Issue+Wiki and first product gates/commits; one transient helper may qualify original native/public CPU inputs, one the Babylon target, and one the real Pixi target in separate external evidence folders. Product code starts only after those prerequisites and final freeze. All four active slots can be used; sole Integration writer stays serial.
+
+## Completed implementation leaf #1299 — Root verified exact local adoption
+
+Native `670bb7448209fe785a78af13562cf4d515178a19` → `255f1a139b0b3c4449eca6407c3e372b3f33fbb6` was adopted once at `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`, actual parent `ee87676c7b08e675dcbe426e9fc9ca9b72ff0939`. Root checked all 29 new native Git blob IDs, exactly 30 changed owned paths, all 35 public maps, and the full actual current README plus the exact 24-line native suffix. Prior author blocks are retained. No unowned path changed in this adoption.
+
+This is an actual one-parent scoped adoption; the native SHA is not an ancestor. The immutable native commits remain preserved. Exact owned bytes prove code adoption. Root did not rerun author flows or providers and did not execute current composed build/browser/file Save/Open/recovery acceptance. Those checks remain UNRUN in #1254/#674.
+
+The implementation leaf is CLOSED under the current owner lifecycle. Original first private failures and successful native source/emitted CPU/selected declarations/headed/cold/whole native-buffer-camera-RGBA evidence remain in native6097655956 and ONE6746097656252. No product remote push/PR/npm/deploy/release. #801 remains held.
+
+Next independent cards #1313 Babylon and #1314 Pixi3D original exact lower-strip Face consumers were created after the ALL-state duplicate and actual dependency audit. They have explicit 22 original pins/684264 bytes, exact 30-path ownership, private start conditions and source/emitted/native/target/lifetime completion gates. They do not require the #1299 example or #1300 controller. Root manages the detailed Wiki roadmap directly; Planner receives new cards and major results only.
+
+---
+
 ## Current Loader state — two parallel native implementations complete
 
 Root and three transient helpers used all four active slots. #1299 Three exact lower-strip Face and #1300 Babylon complete-source asynchronous replacement were implemented on separate immutable-parent branches with disjoint file ownership. Root executed the first actual product CPU/build/type/lint/headed-browser gates and committed both clean native results.
