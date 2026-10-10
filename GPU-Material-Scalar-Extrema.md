@@ -24,3 +24,15 @@ Hand immutable new delta once to sole Integration; actual consumer only if selec
 
 Issue: https://github.com/barocss/barocss/issues/1127
 Status: READY; frozen before product code.
+
+## Native scalar min/max completion
+
+Clean native parent `60f8fe43b34a2366fd513df44923b9d623fb7339` → child `4de3294cbc55cb7f0b4d5281655f0991470e67b4`, branch codex/gpu-material-scalar-extrema, isolated /Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss. Exactly three owned paths: mesh-material.ts, GPU README and new material-scalar-extrema-flow.mjs.1124 range remains immutable and is not repeated in this handoff. Git easylogic author/committer and gh login verified.
+
+First affected build0 (700.7KiB), first ONE new actual source/emitted-public API/cold-file flow0:26 accepted cases,38 refusals,getters0,54 runtime exports. No first build/flow failure or repair. Actual canonical old clamp/unary/float IR and trusted lowering equality passed. Negative/crossed/literal intervals, division/scalar mix, nested min/max/abs, existing local min/max names, original Unicode comment/source offsets, direct bounded ratios and near-work limits passed. Actual generated work/depth, both argument range, arity/type, forged runtime IR/getter refusal preserved original accepted snapshot. Source/IR cold reconstruction and caller mutation isolation passed. Old inline enlarged interval remains accepted; new syntax intentionally retains±1000 gate.
+
+Ordinary public root source graph has no GPU/CAD dist fallback; compiled API consumed actual publishConfig dist entry. Declaration hash `1a053e26308500aada122107823add113842a9ab0e4ba28ada51c65bf1012944` equals1124 exactly; emitted root `983f3cb2d4a634c85d2a6281cf98025838249654f7e3a73ebecebff04366a815`. No API/export/type/IR0/profile/kernel/GLSL intrinsic added. Tight source interval reasoning is separate from stored CPU fixture Math.min/Math.max observations; no global numeric or rendered certificate.
+
+Evidence /Users/user/.barocss-ai/v3/evidence-material-scalar-extrema-gpu/{contract.md,build-first.log,build-first.exit,flow-first.log,flow-first.exit,checkpoint.json,flow-first/actual-result.json} plus original source/IR files. Native COMPLETE is CPU grammar only. One immutable three-path handoff to sole Integration; merged/integration validation/actual material consumer/publication separate. No1124 old flow/producer/broad validation replay, browser retry or denial workaround.
+
+Next owned current deliverable remains prepared1119 whole native Boolean rendering; its CPU1117 dependency is actually merged but genuine current browser access restoration is still missing.1095 actual picking claim/first denial remains.1018 lacks a distinct Shell material caller;1019 uses existing Viewer-owned query; public999/dynamic1003 retain concrete gates. The independent source grammar slices identified by this owner correction are now implemented; no additional concrete source requirement or missing bounded card is established by these two completions alone. Keep the existing prepared contracts without inventing consumer needs.
