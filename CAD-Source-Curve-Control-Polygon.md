@@ -1,10 +1,10 @@
 # Complete Original Source Curve Coefficient Editing
 
-Status: #1134 native contract frozen; implementation in progress. #1129 CPU/API/file integration is complete in its recorded scope; #1139 remains queued. Parent #537/#503/#660 and the full original-geometry authoring target.
+Status: #1134 native complete at436f8d29; [receipt](https://github.com/barocss/barocss/issues/1134#issuecomment-6093222025); Integration adoption/checks separate. #1129 CPU/API/file integration is complete in its recorded scope; #1139 selected for contract preparation. Parent #537/#503/#660 and the full original-geometry authoring target.
 
 ## Real gap and admitted kernel
 
-Current public editCurveControlPolygon/ Wide regenerate a one-Curve Model named profile and admit selected degree1..3. They do not preserve a complete mixed original asset. Surface #1071 has a true source-preserving writer; a matching Curve operation does not exist. #629 stays paused. Source display #1055/#1090 and uniform parser #1078 do not provide coefficient editing. Fresh all-state curve/source/control/whole-source title searches found no matching implementation card.
+Current public editCurveControlPolygon/ Wide regenerate a one-Curve Model named profile and admit selected degree1..3. They do not preserve a complete mixed original asset. Surface #1071 has a true source-preserving writer; before #1134 a matching Curve operation was missing. The new complete-source Curve writer is now native complete; see current API/receipt below. #629 stays paused. Source display #1055/#1090 and uniform parser #1078 do not provide coefficient editing. Fresh all-state curve/source/control/whole-source title searches found no matching implementation card.
 
 Actual public validateCurve/evaluateCurve/evaluateCurveD1/sampleCurve and Source0 compileCadModel admit original Curve degree1..5 with2..64poles, degree below count, knots=count+degree+1 (at most70), finite nondecreasing open/clamped knots and native interior multiplicity checks. Coordinates are finite within±1e6mm; weights1e-6..1e6. Native sampleCurve count2..4096 is separate from pole capacity. GPU2..129 samples means at most128 intervals, NOT128poles. No128pole support is promised.
 
@@ -48,3 +48,32 @@ Tracking: [#1134](https://github.com/barocss/barocss/issues/1134). Source/math c
 Every requested scalar binds actual AST/IR/native coefficient and exclusiveUTF16source range, including no-op. Only Object.is changed literals use existing decimal emission and private patches, then full candidateModel comparison. Exact result retains request/originalModel/model/source/editedCurve/provenance/patches/report. Whole owned reconstruction compares complete bits. Source262144UTF16/UTF8/model16/copy1M/depth64/field256 caps are frozen. Noop retains unusual literal spelling and original source; realzero-sign edits are changes.
 
 Exactly three represented original parameters left/left-half+right-half/right use actual D0before/after6calls and D1before/after6ATTEMPTS. Narrow-domain duplicate parameters are preserved/disclosed, not perturbed. D0arithmetic refusal is atomic NATIVE. D1 actual C0/arithmetic refusal stays a labelled union with real bounded error message and no fabricated derivative; native-valid edits may retain such refusal. Observed changes are not global geometry/error/regularity certification. One affected build/new genuine mixed-source/request/file/cold/owned/compiled/declaration flow includes4/5degree,rational,two-pole,64pole/256field,UnicodeCRLF,signedzero,C0/arithmetic cases. Implementation in progress; no new native pass claimed. Future commits explicitly pin and verify real owner author/committer email.
+
+
+## Complete original Curve scalar editing: native complete — #1134
+
+[Receipt](https://github.com/barocss/barocss/issues/1134#issuecomment-6093222025) records clean `436f8d291d53abe538f3b51bf6b891a0d5253df5`, exact four-path range from `dbd7d3892785a640461cf9d096a71a430fa18c22`,248added lines. FIRST affected Node24 CAD build and FIRST new actual mixed-source/API/request/fullsource-file/cold/owned/publishConfig compiled-JS/declaration flow passed10cases/49refusals/getters0, source157/runtimeJS158/public8. No repair/retry or oldproducer replay. Actual author/committer on all three native commits are easylogic/cyberuls@gmail.com, checked by CAD after creation. Oldnormal/Wide/Surface/math/compiler/manifests are unchanged.
+
+Actual quartic rational[-3,7], quintic[2,12], rational quarterarc, two-pole and64pole degree5/70knot edits pass. The maximum case changes ALL64poles/256fields and creates256actual original scalar patches. Original metadata/order/IDs/degree/knots/domain/count, unselected Curve+Surface, UnicodeCRLF/comments/source spans/untouched−0 remain. True no-op retains unusual+0.000/1.0000 and original source; real+0→−0 edits one literal. Candidate file cold-reopen/re-edit and full owned/actual compiled API reproduce all source/geometry/proof bits.
+
+Independent native D0/D1 attempts agree. Genuine C0 midpoint3 in original domain[2,4] produces4successful/2refused D1 attempts with actual native message and midpoint observed change0.5mm. Tiny positive domain[0,MIN_VALUE] retains represented parameters[0,0,5e-324], D0observations succeed and all6D1attempts retain real finite-range refusal. No derivative is fabricated. A different valid Curve with tiny first span and huge domain reaches actual D0 atomic NATIVE refusal with positive-finite rational denominator cause. Duplicate Curve INSIDE the Model retains actual DUPLICATE source diagnostics; expressions retain actual compiler SYNTAX. Native coordinate/weight, copy/request/owned/proof/source/derivative/count failures preserve prior inputs/results/file bytes. NativeValid does not certify regularity, global evaluation error, topology/Solid or display.
+
+The new native public names are editSourceCurveControlPolygon/validateSourceCurveControlPolygonEdit/SourceCurveControlPolygonError/SourceCurveControlPolygonDiagnosticCode plus Request/Patch/Report/Result types. Exact8fields request/originalModel/model/source/curve/provenance/patches/report retain independent copied data. WholeSource sourceVersion0 <=262144UTF16/UTF8/model16; selecteddegree1..5/poles2..64/knots<=70/coords1e6/weights1e-6..1e6;64edits/256fields/patches/copy1Mdepth64. Direct work originalCompile1/candidateCompile1/newEditedCurveValidation1/domainQuery1/D0calls6/D1attempts6/decimalEmissionschangedFields; inherited work separate. Three parameters are originalleft/halfleft+halfright/right, duplicates disclosed. Whole literal AST/IR/native binding applies even no-op; exact metadata/siblings/untouched spans and candidate geometry verify after private changes.
+
+Native complete, handed once for Integration. No local adoption/shared Node22/UI/recovery/qualified topology/liveDoc/GPU/Loader/render/release pass claimed here. Next existing [#1139](https://github.com/barocss/barocss/issues/1139) piecewise rational loft is selected for contract preparation, no code/pass claim. General curved/rotated/cylindrical Boolean and smooth loft/persistent naming remain separate open requirements.
+
+
+## Current public use
+
+```js
+const edited = cad.editSourceCurveControlPolygon({
+  source: completeOriginalSource,
+  sourceVersion: 0,
+  curveId: 'target_curve',
+  edits: {poleEdits: [{index: 1, xMM: 12, weight: 2}]},
+});
+const report = cad.validateSourceCurveControlPolygonEdit(edited);
+// Save edited.source as the complete candidate file after the call succeeds.
+```
+
+Only requested original numeric scalar literals change. API does not write files or modify the caller. D0 failure publishes no partial output; native D1 refusal is a labelled observation union. The writer does not rebind live topology or make an old snapshot current in a consumer. Current compiled consumer/file validation and publication remain distinct.

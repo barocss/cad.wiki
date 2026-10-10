@@ -4,6 +4,12 @@
 
 Both editors target commercial authoring products. Follow [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract): refined task UI, complete staged feature/interaction inventory, contextual Help for explanations, honest capability status, stable viewport/focus and actual error recovery. packages/ holds reusable modules; apps/cad-editor and apps/render-editor are the full shadcn applications. Maintain references to established editors as design research. Current functional milestones continue; broader validation remains separately deferred.
 
+### CE-F04 child #1140 — protect accepted unsaved content on replacement
+
+[#1140](https://github.com/barocss/barocss/issues/1140) now tracks this prepared requirement; not implemented or executed. Wiki preparation `d0ee954` preceded Issue creation. The owner selects its order alongside existing recovery and measurement candidates.
+
+Static source review at local `716e84428bd0f5145b6c6aac9c0a63254b14a5fa` found that host Open/New sample reaches `prepareOpen`, whose current admission protects pending fields but does not require a decision for accepted dirty content. This is a distinct commercial file-navigation requirement from pending-field conflicts and CE-R01 persistent recovery; no new runtime failure is claimed. Prepare a bounded existing-owner child under #1029: before replacing accepted dirty content, offer Download copy, explicit Continue without downloading and Cancel. Cancel must retain accepted/native/source/history/drafts/selection/camera/frame and download identity; download initiation must not imply verified disk persistence or silently continue. Reuse current public snapshot/accepted download/prepareOpen/shadcn paths; exact continuation/stale/failed Open rules and one affected build plus real edit/Apply/Open/New/Cancel/file flow are frozen by CAD Editor before code. Check duplicate Issues before creation; the author selects order. Revision diagnostics in ordinary feature properties are also a parent#1029 copy refinement: concise current/refresh status on the task screen, exact revision retained in contextual Help/details/evidence. Neither observation upgrades commercial or integrated acceptance.
+
 Status: owner-authorized roadmap published before startup Issues and Work creation; commercial UX requirement added 2026-10-10. Implementation acceptance requires actual receipts.
 
 ## Current commercial capability index — 2026-10-10

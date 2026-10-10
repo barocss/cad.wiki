@@ -1,5 +1,9 @@
 # Original section context in a Three uniform Curve loader
 
+## Current Root compiled CPU/type result
+
+[Integration6093142941](https://github.com/barocss/barocss/issues/1089#issuecomment-6093142941) records first affected interopbuild0 and actual compiled public checkpoint0 at716e8442:159ownJS/151owndeclarations/29matchingmaps/0sourcefallback/0typediagnostics.472 peer declarations are separate. Complete original section/parents/dualUV/cold native and buffer equality,16sync+5async/HTTP4/3hostpairs eachdispose1/caller0 passed CPU scope. Loader read the receipt, did not replay Root. Native158/150/actual Three browser evidence stays immutable. Current source/browser/editor Save/Open/recovery remains pending; Issue open. The earlier build-in-progress wording below is superseded.
+
 ## Current uniform Curve availability and next implementation — 2026-10-10
 
 #1089 merged at `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`; integration validation remains pending and Issue open. [Loader acknowledgment6093011203](https://github.com/barocss/barocss/issues/1089#issuecomment-6093011203). Exact native range `a2c647e3be7c46862775e3e277114dd0e71a7de5` → `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`,19 paths/18 child-equal blobs. The additive README conflict preserves the complete current SDK/#1114/#1131 content plus the exact native section. Actual maps29 and public neutral option validator confirmed by Loader. Reported Integration byte/SHA19 and syntax8 are adoption checks; affected build is in progress, not claimed passed. Native source/compiled/types/Three browser evidence remains separate.

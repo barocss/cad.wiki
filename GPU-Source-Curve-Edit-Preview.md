@@ -1,0 +1,38 @@
+# Selected GPU preview of a complete-source Curve edit
+
+Owned Issue: [#1144](https://github.com/barocss/barocss/issues/1144).
+
+Owner: Execute GPU. Status: PLANNED consumer implementation; prerequisite1134 exact local adoption is not yet observed. This advances the original-geometry authoring roadmap without changing paused629 or any editor. Planner is informed of creation only.
+
+## Scenario and existing capability
+
+Edit one original Curve coordinate/weight inside an intact mixed Source0 asset; prepare a selected GPU-owned uniform preview from the returned full source, save/reopen that original candidate source and prepare it again. Original source/native coefficients/IDs/domain are authority; uniform points are derived observations. This is a new bounded consumer composition, not another producer correctness campaign.
+
+CAD1134 native dbd7d3892785a640461cf9d096a71a430fa18c22 ->436f8d291d53abe538f3b51bf6b891a0d5253df5 provides editSourceCurveControlPolygon and its owned validator. Native first Node24 build/flow passed10cases49refusals/getters0 in receipt6093222025; no current GPU target adoption follows. GPU1055 already provides prepareSelectedUniformCurvePreview/validateSelectedUniformCurvePreview and retains complete original source/Model/selector. Static inspection proves the composition path exists; its actual new source/API/file flow is UNRUN. All-state source-edit/Curve-preview/GPU title/body searches found1055 and paused629, but no matching consumer child. No new kernel or public GPU API is justified.
+
+## Required readiness and owned scope
+
+Before code, verify actual Integration adoption of1134's exact four native files/public names and the existing1055 preview provider. Select and record a clean immutable compatible parent; native readiness is distinct from shared availability. GPU owns only new examples/gpu-scene/source-curve-edit-preview-flow.mjs. No package/compiler/provider/barrel/types/manifest/root/lock/static/policy/editor/old example edits. One example may bundle actual ordinary source and explicit publishConfig emitted providers through existing esbuild; it must fail on mixed/stale providers rather than substitute a missing export. Integration alone adopts the completed delta once. Affected GPU build and ONE new actual CPU source/API/cold-file flow are required.
+
+## Frozen compatibility and authority
+
+- CAD request/result remains1134 version0/Source0/Model0/mm, full original asset, selected original Curve ID, absolute xMM/yMM/zMM/weight patches. IDs/degree/knots/domain/object order/comments/untouched signed bits remain native authority. The writer's own validator is used; consumer does not rewrite literals or topology.
+- GPU DTO remains format barocss-gpu-uniform-curve-preview, version1, profile native-selected-uniform-curve-v1, sourceVersion0. Exact input keys source/curveId/count; no source1 or implicit default selection.
+- GPU actual stricter caps remain65536UTF16 and UTF8,1..4whole objects, unique ASCII1..128 Model/object IDs, degree1..5,2..64poles,<=70knots,count2..129.129 samples means128intervals, not128poles. CAD's262144source/16objects capacity does not broaden GPU admission.
+- Authored XYZ and pointsMM remain original millimeters with original parameter values. No scene-unit transform, Float32 conversion, renderer/camera/pose, line width, pixels or geometric-error certification is added. Never cast degree4/5 into sampling-v1/wide degree1..3.
+- Both providers return independent frozen CPU data under existing ownership/copy/work/error budgets; output source/DTO files are caller-owned. A new local acceptance variable changes only after CAD edit + owned validation + GPU preparation + owned reconstruction succeed. Failed staging retains previous accepted DTO, sources and saved file bytes. This example is not a live session/revision/Apply API.
+- Preserve exact CAD diagnostics/errors/cause and GPU UniformCurvePreviewError INPUT/BUDGET/SOURCE/PROFILE/NATIVE/RECONSTRUCTION. A GPU refusal after a valid CAD edit is a consumer profile refusal; it does not invalidate the native source or fabricatedly become a native rejection. No fallback to truncating objects/source or lowering degree.
+- Fixed selected count9 for primary authored quartic/quintic cases and129 for one real64pole degree5 case. No adaptive/chord-error/tangent/curvature/global math promise. Existing D1 refused observations in the edit result remain refused; this consumer needs finite D0 samples only.
+- Source files retain exact bytes. For owned/request JSON use an explicit bit-faithful numeric codec that retains -0; record it as example-only, not a public schema change. No network/server/browser needed for this CPU flow.
+
+## ONE acceptance flow
+
+Use actual saved1134 mixed original sources/requests after before-code fixture selection and input hashes. Select rational quartic domain[-3,7], quintic domain[2,12] and real64pole/70knot degree5. Execute edits through actual public CAD API; prepare before/after through actual public selected-preview API; independently compare accepted model/selected coefficients/original domains and every returned parameter/point to existing native sampleCurve. Preserve unrelated Curve/Surface/source spans and observe a changed sampled point without claiming a global bound.
+
+Save the complete candidate source and bit-faithful owned preview, cold reopen/reconstruct, then edit that reopened source once and repeat the same selection. Verify ordinary source and explicit compiled-public providers separately with their manifests/hashes; no dist fallback in ordinary source.
+
+In the same flow, retain a real no-op source spelling and signed zero, and refuse wrong selector, count130, altered owned observations, a native-invalid patch, plus a valid native mixed source with5objects and a valid source above65536. Last two establish real consumer-profile boundaries without widening1055. Preserve previous accepted state/files and getter0 for an own accessor refusal. Do not replay1134's10case/49refusal producer suite or old1055 acceptance.
+
+Record exact first failures/repairs, parent/head, affected build, flow results, provider/file hashes and limitations. Native completion, shared Integration adoption, rendered/editor/Loader adoption and publication remain separate. Actual GL:false. No broad suites/campaign, paused629 restart, release or deployment.
+
+Canonical Wiki: https://github.com/barocss/barocss/wiki/GPU-Source-Curve-Edit-Preview
