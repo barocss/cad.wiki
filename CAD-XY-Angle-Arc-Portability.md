@@ -1,6 +1,6 @@
 # Original XY Angle-Arc Artifact Portability
 
-Status: existing [#1176](https://github.com/barocss/barocss/issues/1176) selected after native-complete #1177. Native fix is not implemented. No new portability verification or browser pass is claimed.
+Status: [#1176](https://github.com/barocss/barocss/issues/1176) native complete at22c02351 and merged atbe6a902f. Actual original-file Node24/Node22/headedChrome155 source and emitted verification passed; integration and Loader/Three consumer checks remain separate.
 
 ## Actual failure and source-backed selection
 
@@ -34,3 +34,20 @@ Source→completeModel→originalCurve is exact Object.is binding, including ori
 Whole-fieldwalk is exhaustive and bounded to2048leaves. The returned portable report lists deterministic field rules/counters without runtime-dependent gap values. The complete originalartifact remains unchanged. Savedmaxima/counts/spanweightbindings/fullturnseam and originalresidualguards are checked internally; actualoriginalCurveD0/D1 at every savedparameter must agree under the declared perunit rules or retain actualC0 refusal. All40originals/124357bytes are pinned beforecode and must remain byteSHA-identical.
 
 Root owns implementation and ONE affectedbuild/newsource+emittedNode22/headedChrome original-file flow; two helpers only author the demo or review proof statically. Browser flow is a real namedheadedChrome session on ownsource/emittedentrypoints and SAMEwhole originalfiles, not a Mathshim orThreeconsumer acceptance. DirectrequestReplay1/originalsourcecompile1/originalD0<=17/originalD1<=17; inheritedproviderwork separate. Snapshot131072occurrences/depth32/array2048/fields64; original/wrappedfile262144UTF16UTF8, ownstringsaggregate1048576. No run/pass yet.
+
+
+## Executed native and genuine browser checkpoint — #1176
+
+[Native receipt](https://github.com/barocss/barocss/issues/1176#issuecomment-6094877216), [exact first-control scope correction](https://github.com/barocss/barocss/issues/1176#issuecomment-6094887946), [additional metadata/seam acceptance](https://github.com/barocss/barocss/issues/1176#issuecomment-6094911362). Parent18c0dda8→clean22c0235140b400624a514a8cdd4e0d010d277709, fourpaths/240additions/oneverified easylogic cyberuls@gmail.com Author+Committer commit. Existingbuilder/exactvalidator unchanged.
+
+FIRST affectedCADbuild andFIRSTNode24source→actualNode22.22emitted flow exit0: all10 completeoriginals/36negativecontrols/getters0/40pinnedfiles124357bytes unchanged;166sourceinputs(noCADdistimport)/167compiledJS/runtime6+type3. RealheadedChrome155 SOURCE and EMITTED APIs passed all10/36/getter0 with SAME originalfiles and fullportable reports equaltoNodebaseline. Eachflow90actualoriginalD0/90D1attempts=80evaluated+10genuineC0refused. Consoles0errors/0warnings; ownbrowser/serverclosed. This is browserCPU/API/originalfile interoperability, notThree rendering orLoaderconsumer acceptance.
+
+Alloriginalsource/Model/Curve/request/report/fullturn/-0 bits retained. Exhaustive fieldrules221/443/554leaves perprofile distinguish exact fields from disclosed NEW unit-specific numericalassociation. Savedweight/maxima/point/radial/tangent consistency andactualoriginalCurvequeries verified. Derivative-residual field remains boundedreference association, notexact saved-vectornormidentity. GenuineoldstrictChrome rejects9/10, includingpositive_multispan; Nodeoldstrict10/10 pass. New API handlesretainedoriginals withoutrelabellingoldvalidatorportable.
+
+FIRSTbrowserlauncher hit oldglobalnpm tar failure beforepage/API; correctedCLIopenedpage but a waitstatement required currentCLIasynccallbacksyntax. Both firstlogs preserved. Root fixed ONLYevidenceorchestratorPATH/callback, thenbrowser-onlysame-head retry2 passed; product/core/demo/threshold/originals were unchanged andNativefirstpasses were notrerun/relabelled. Later separateactualNode22+Chrome SOURCE/EMITTED metadata subflow passed7dedicatedperiodic/quality/directcount/refusalcount/closedflag/trigpolicy/seambit refusals onSAMEcode. First36 staysfirst36; additional7 is separate evidence.
+
+## Exact local adoption and next task
+
+Adopted ONCE atbe6a902fe4e5bb9f915a93da6e23a8f8249aa071 from3a9627b8. CAD checkedexactly fourfirst-parentpaths/allnativeblobs match22c02351. Status: **merged; integration validation pending**. No currentRootbuild/browser/Threeconsumer pass followsfrommerge. Loader1162 canamenditscontracttoverifyXYAngleArcArtifact(originalSavedOwned),retaincompleteartifact andseparateportable report/all40pins,thenrunitsownactualsource/emittedThree/frame/lifetime/coldfile acceptance. The preserved oldfailure is notrewritten.
+
+Next source-backedcurvedmaterialfoundation: [storedplateholeXYZpointclassification](CAD-Stored-Plate-Hole-Point-Classification). GeneralSolidBoolean/STEP/Plasticityquality andotherprovider/documentportability remainopen.
