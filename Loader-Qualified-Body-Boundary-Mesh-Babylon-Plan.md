@@ -305,3 +305,20 @@ Originaldirectory:/Users/user/.barocss-ai/v3/evidence-qualified-strip-body-mesh-
 STOP: draft/static source audit only; actualheadedworkflow UNRUN.
 
 Frozen before-code Issue: https://github.com/barocss/barocss/issues/1382#issuecomment-6100985223
+
+
+## #1382 actual private headed Babylon prerequisite complete
+
+Selected before-code6100985223/Wikid0e05cc; installed immutable parentdc133251f835bd4e432586cc580971b440331afd/11827tracked/41maps/ownDISTabsent. External checkpoint/browser/HTML/config only, no publicSDK/product edits.
+
+Actual FIRST browser failed before native/Engine at Vite ordinary package resolution. Full server stderr, initial stdout, console and viewed failure photo retained in private-headed-first. Narrow config repair537759d0→f3425ee changed only ordinary resolver importer from monorepo-root package.json to actual Interop package.json; normal public exports unchanged/no sourcealias/distfallback. Fresh named headed Chrome then actual MAIN succeeded. Root run-code returned unqualified window in Node and raised ReferenceError after admission; this was an inspector error, corrected without replaying main. Root pure audit first assumed typed projection was array rather than actual{type,values}; second caught its own new CLI records in clean check. Both raw inspection errors retained; only pure audit repaired and own CLI records moved external. No additional native/GPU campaign.
+
+Actual genuineWebGL2/Babylon9.29 fixedRHScene/FreeCamera/opaque unlitPurple/greenSphere. MAIN→4guards→edited→single→fresh coldedited publicparse→doublecleanup all passed.4positive neutral calls/4early JSON,INPUT,INPUT,OWNED/getter0 =8directcore attempts.24distinct Mesh/Geometry/StandardMaterial triples, peak12/final0/all original24mesh+geometry+material once/callback5. CallerSphere/geometry/material/Camera/Scene/Engine/canvas counters0; one hostRTT disposal. Shader-ready actual Uint32GPUuploads24/actual owned draws144 type5125. RTT disabledcandidate compile→temporarysyncenable/draw→disable BEFORE awaitread→restoreSceneUBO/camera/defaultFBO/viewport→enable new6→release old6.110actual GL checks/error0/runtime0/cleanup0/consoleerrors0warnings0.
+
+At one fixed camera, all18originalFace isolated contributions positive (minimum399px), full combined frame restored. MAIN→edited changed2334pixels; full guardsRGBA equalsMAIN, coldRGBA equalsedited; cleanup restores actualcaller-only251greenpixels. Six combinedRGBA900×640 retained; no24isolated frame copies. MAIN/edit/single/cold/cleanup screenshots saved AND viewed by Root. Purple material is unlit; native facet normals remain exact CPU arrays, no GPU-normal-shading/global/solid certificate.
+
+Root whole artifact audit confirmed completeNode↔browser Read5/request/native/projection/signs and target typed arrays/F64UV exact:1751736valuevisits/4037numeric -0. Full native/source/report retains C0 refusal, originalmodel16→construction2, exact flags. Fresh HTTP8pins measured status200/contentLength/MIME/bytes/SHA and finalledger8 complete. Native cold earlierNullEngine flow3files0readreplay remains distinct from actual headed cold publicparsefresh. Actualsource580observedURLs/0ownDIST/0alias; baseline11827 and41maps unchanged/clean. Earlier NullEngine is CPU-only and did not supply this GPU evidence.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-body-mesh-babylon-loader-plan/`: private-headed-first/failures, private-headed-repaired/browser-signed.json and six full phase frames, photos/rawcommands, private-headed-artifact-audit.json, private-headed-playwright-records, final static reviews and repair receipt. Own namedbrowser/server closed; generated own CLI records retained externally. No caller host teardown or global browser kill.
+
+Public Babylon adapter/class/typing/emitted/source browser gates remain UNRUN. A separate public contract must freeze actualScene/API/captured-original disposal and explicit borrow control before code. Current composed1254/674UNRUN/#801HELD/no productpushPRnpmrelease.

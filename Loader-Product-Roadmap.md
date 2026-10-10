@@ -102,3 +102,8 @@ Native a0022425→86dc1a3e;14ownedpaths/479adds. Source and actualpublishedJS ea
 ## #1374 native closure
 
 Exact Integration572ca35d→eecc8583 matches nativea002→86dc1a3e,14paths/new12blobs/ALLCURRENT42→43maps/fullREADME27suffix; Rootpureadoptaudit done. Author actual source/publishedJS+strictDTS+5gates accepted. Currentcomposed1254/674UNRUN, separate from closedbounded nativeleaf. Next existing1390 privatecodec9d4432fc+consumer a15bcb01/run4dbd10f2/static independentreview; actualFIRSTpending. Babylon1382 genuineheadedflow complete4admissions4guards24sets/original18Facespositive, publicSDKcontractdraft separate.
+
+
+## Babylon #1382 actual private GPU preparation complete
+
+4actual publicneutraladmissions+4earlyguards/getter0;24ownedtriples/peak12/final0/all24eachonce/caller0/RTT1. RealWebGL2/Babylon9.29 fixedRHcamera/unlitopaquePurple;24UInt32uploads/144owned5125draws/110GLchecks0errors.18originalisolatedFacespositive(min399px), edit2334changedpixels/coldRGBAexact/cleanup251green; photosviewed/fullRead↔Node exact1751736visits4037-0/8HTTPpinbytesexact/source580URLs/11827baseline41mapsunchanged. Firstresolvefailure plus one ordinaryimporterrepair retained. PublicSDK/emitted/DTS/newborrowcontrol remains nextcontract.
