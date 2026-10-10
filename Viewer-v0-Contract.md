@@ -1,3 +1,9 @@
+## Current1195 native result / next1203 preparation
+
+1195 native813181352508fe4d67906ce1a13fb0c9e761463f fromimmutable1189, sixpaths88/15, ownboundedactual passed. [[Viewer-Qualified-Face-Asset-Fit]] records strictsourcepin/wholevalidation/singleF32target/8native-retention/sourcecompiled-lifecycle/firstCLIstartup errors preserved. Native https://github.com/barocss/barocss/issues/1195#issuecomment-6095405625. OPEN separateadoptionpending; no productrepair/publication or integratedvalidationclaim. Twoownbrowsers/twoserversclosed.
+
+NEXT1203 PLANNED/CONTRACTPREPARATION: [[Viewer-Qualified-Face-Screen-Native-Sample]], approximateparameter selection in currentF32Face triangle then freshoriginalSurfaceevaluation. Originalpacket.parameters notnormalizedUV; deriveddisplaypoint andnativeevaluation distinct. No finalAPI/math/paths/code/Viewerproof yet. Existingpublicproviders/ownretainedauthor; no integratedUIwaitgate. PlannerONLYnew1203title-number-linknotice sent. Prior1080anomalyseparate/unconfirmed.
+
 ## Current1195 BEFORECODE freeze
 
 fitQualifiedFace(strictfivefieldcurrentSource-Face-Model-Surfacepin):void will frame one asset from complete current2..6scene/F32displaybounds/unchanged camera-setView policy. Exact [[Viewer-Qualified-Face-Asset-Fit]] contract/5ownedpaths/actualcriteria frozen BEFORE implementation. Requiredcodeavailable; integratedUIwait notgate. No1195implementation/proof yet.
