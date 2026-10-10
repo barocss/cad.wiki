@@ -48,3 +48,11 @@ INPUT/BUDGET/BOOLEAN/BINDING/REPRESENTABILITY/OWNED diagnostics preserve actual 
 ## Remaining work
 
 [#1118](https://github.com/barocss/barocss/issues/1118) will analyze principal moments and axes for the stored tensor. It is selected, not yet native verified. Nonuniform/physical material density, arbitrary curved/rotated/floating Solid properties, physics pose conversion, manufacturing tolerance and general eigenvector/global-error certification remain separate.
+
+## Local code availability — #1112
+
+Native `3d765753fffc1b7ab74f98b8dad36030b6cc46b7` is adopted at local develop `3cf860756a1ef4a26fdf3d2f904e4deee2a43336`. The first-parent delta contains four owned paths, and every adopted file blob matches the native child. Status: **merged; integration validation pending**.
+
+The native first build and new source/API/file/compiled flow passed11measures/28refusals/getters0. Actual observed float conversions reached42; the separate logical final/error conversion ceiling is60. Exact/stored tensor PD and conversion-error witnesses remain preserved. Empty mass0/null centre/tensor carries no PD claim. Declared density is not physically certified.
+
+This update verifies Git/source adoption only. No new integrated build, screen, Save/Open, recovery, physics-pose or renderer check is claimed. Dependent native work may use the actual merged provider. [#1118](https://github.com/barocss/barocss/issues/1118) remains selected for principal analysis; no implementation or native pass is claimed.

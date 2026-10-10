@@ -328,7 +328,7 @@ CAD created and selected [#1112](https://github.com/barocss/barocss/issues/1112)
 
 #1108 native `de09dfc13184428d62aa200dfc9a39648ecb8ab2` is adopted at `beb947f95dda87586b74613c6346d5602c5bb6a1`. The first-parent merge delta has four owned paths; all resulting file blobs match the native child. Status: **merged; integration validation pending**. Native first build/contact flow and unchanged positive baselines remain preserved. No new integrated build, screen, Save/Open or recovery pass is claimed. The widened integer-box Boolean and unchanged exact XYZ Point API are available for dependent implementation.
 
-## Exact Solid moments: frozen contract and implementation — #1112
+## Exact Solid moments: completed native contract — #1112
 
 [Contract](https://github.com/barocss/barocss/issues/1112#issuecomment-6089513893) freezes native base `de09dfc13184428d62aa200dfc9a39648ecb8ab2`, four owned CAD/example paths and one new build/source-file flow. `measureAxisBoxSolidBooleanMass` and its owned validator accept the complete current Boolean and declared uniform density in kg/m3. Results retain the parent plus per-Body/total values.
 
@@ -345,3 +345,11 @@ At density1000kg/m3, the10x20x30mm analytical box gives0.006kg, centre[5,10,15]m
 Only occupied cells contribute. Uniform density is declared, not physically certified. Raw/central moments and exact integer SI conversion produce per-Body and total results. Largest observed new exact work was56757operations/9416GCD steps; actual float conversions up to42. Existing Boolean/Point/prism/principal/rational/math/compiler providers remain unchanged. This is exact restricted coefficient-model mass computation, not general curved/manufacturing/physical pose/principal-axis acceptance. Native and integrated consumer states remain separate. See [Solid Properties Manual](CAD-Manual-Solid-Properties) for the public contract.
 
 CAD created and selected [#1118](https://github.com/barocss/barocss/issues/1118), principal inertia and axes for this actual owned mass family. The old principal API accepts only a normal-prism mass DTO. The new child must retain exact moments/conversion-error authority, analyze the stored tensor with bounded iterations/residuals, return sorted moments/right-handed axes and disclose nonunique repeated-eigenvalue clusters. Contract preparation only; no1118 code or native pass is claimed.
+
+## Local code availability — #1112
+
+Native `3d765753fffc1b7ab74f98b8dad36030b6cc46b7` is adopted at local develop `3cf860756a1ef4a26fdf3d2f904e4deee2a43336`. The first-parent delta contains four owned paths, and every adopted file blob matches the native child. Status: **merged; integration validation pending**.
+
+The native first build and new source/API/file/compiled flow passed11measures/28refusals/getters0. Actual observed float conversions reached42; the separate logical final/error conversion ceiling is60. Exact/stored tensor PD and conversion-error witnesses remain preserved. Empty mass0/null centre/tensor carries no PD claim. Declared density is not physically certified.
+
+This update verifies Git/source adoption only. No new integrated build, screen, Save/Open, recovery, physics-pose or renderer check is claimed. Dependent native work may use the actual merged provider. [#1118](https://github.com/barocss/barocss/issues/1118) remains selected for principal analysis; no implementation or native pass is claimed.
