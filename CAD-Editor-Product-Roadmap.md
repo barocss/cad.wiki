@@ -1343,3 +1343,20 @@ No kernel/provider/Root/public API/schema/profile/dependency changes. No install
 Immutable manifest `/Users/user/.barocss-ai/v3/evidence-cad-editor-view-navigator/manifest.json` SHA256 **b7f4c9bee4bf830cd50b7e23bf2774494a19c1a4dae7b1f870001406bf8d36d4**.
 
 Sole Integration delivery accepted once; recipient read/adoption remains separate.
+
+
+## Native completion: parallel compact Analysis #1282
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1282#issuecomment-6097147230).
+
+Native implementation complete: secondary Analysis is collapsed by default. Native coordinate/weight and transform fields remain primary. The accessible native details/summary supports click, Tab, Space and Enter. GeometryAnalysis stays mounted while hidden, preserving query raw/mode/results/errors and host callbacks without changing native source/history/dirty/camera/Canvas.
+
+Exact parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → 809e8fedc85da7de579798b85332d14c718c76b8**, branch `codex/cad-editor-inspector-disclosure`, isolated attached checkout. Exactly2 owned paths: inspector.tsx and new inspector-disclosure-flow.mjs. Four commits: one small product wrapper plus three runner corrections. Final affected library and app builds passed. Same clean headed source004 and full-public compiled/headless001 passed all5 stages, pageErrors empty.
+
+Actual compact1000/ordinary1440 default presentation and keyboard/tab behavior verified. Full SessionSnapshot, camera, Canvas identity/lifecycle retained on disclosure. Native query/refusal/raw/results/callback retention, real corrective coordinate Apply while closed, Undo/Redo query invalidation, Curve length callback and genuine Download/fresh context picker/native re-edit passed. Fresh context/new mount defaults closed; same-mounted file Open does not promise a disclosure reset. No new Recovery/storage acceptance claim.
+
+All3 first source failures remain preserved: the new runner initially compared monotonic asset revisions during Undo, assumed selected geometry DOM in a fresh unselected session, and omitted the existing dirty fixture replacement confirmation. Runner assertions/sequence were corrected with those native semantics qualified; no product fix beyond the details wrapper. Final two flows passed without relaxing source/geometry/identity assertions. Existing old analysis flow is historical and assumes initially visible controls; new actual flow explicitly opens the disclosure.
+
+Immutable `/Users/user/.barocss-ai/v3/evidence-cad-editor-inspector-disclosure/handoff-1282-809e8fed.json` SHA256 **462096186e592bedffbac0c110c7c004eb16c865a61ba18b204e14ae14236ca7**. Source004 SHA256e2b4251413ce0fcafee94ef548be97abf1c0855dbe4a00dcb7786dadcfd16b1b; compiled001 SHA2565b30a8eabc94fd9f960271b31b90ae2f1a2242dcb9511f4a0c1f9826db401e6e. Providers/styles/viewport/geometry-analysis/Root/manifests/lock/docs/oldflows unchanged. No install/shared edits/publication/PR/release. One completed aggregate to sole Integration; keep leaf open until actual serial adoption, current integrated checks remain separate1254/674.
+
+Sole Integration delivery accepted once. All3 parallel native functions are complete independently; shared serialadoption and latercurrentchecks remain separate.
