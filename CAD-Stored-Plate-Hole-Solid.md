@@ -61,3 +61,10 @@ Accepted8x8x2,80x40x8,offcentre dyadic andactual radius5→2.5 rebuild. The new 
 Width81 is actualoldparent-valid but newexactchart-invalid; independent rational difference is retained. Parent geometry/source/UV/weight/knot/use mutations refuse via the real parent first with native cause. New owned proof/germ/Euler/counter/signbit/source/report tamper, getter/data/file/depth/duplicate/version capacities and atomic previous-result/file preservation were executed. Native C0 semantics are unchanged. No exactidealCircle/globalbinary64/manufacturing/pi-volume/STEP/generalBoolean/renderer/Plasticity parity certificate is implied.
 
 Native complete and handed once to sole Integration. No shared adoption/current-head flow or consumer display is claimed here. Next actual curved material XYZ classification is under source-backed preparation; no implementation/pass yet.
+
+
+## Local adoption and next concrete dependency
+
+Adopted ONCE at18c0dda83df38f019d5550f1bea9fcd013866727 from2a3ee559. Root checked exactly four first-parent changed paths and all resulting blobs match native8b330536. Status: **merged; integration validation pending**. No current adopted-head build/flow or renderer acceptance is claimed. The native first4case/59refusal/getter0 flow remains separate.
+
+Next existing[#1176](https://github.com/barocss/barocss/issues/1176), [original Arc artifact portability](CAD-XY-Angle-Arc-Portability), addresses an actual saved-file browser dependency failure. After that repair, resume curved material XYZ classification as the next Boolean foundation. General Boolean remains incomplete.
