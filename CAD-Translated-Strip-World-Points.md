@@ -142,3 +142,10 @@ Full complete request/result JSON+newline/-0 meet the frozen1MiB UTF16 AND UTF8 
 This is exact WorldXYZ membership of the named source-defined translated strip region. Native Body topology/BRep boundary mapping, arbitrary curvedSolid, renderer picking, Boolean/collision/manufacturing/global native evaluator error and publication remain excluded. Integration is the sole serial adopter; adopt exact delta once and notify merge immediately. Current-root screen/file/recovery remain deferred#1254/#674. Planner sends qualified GPU/Loader availability once. Existing1316 source-Loft leaf/demo implementation continues concurrently in a separate checkout; no deferred integrated check gates author work.
 
 Completion: https://github.com/barocss/barocss/issues/1319#issuecomment-6098074374 . Integration and Planner message tools accepted; read/ack and exact merge are separate.
+
+
+## Exact local adoption — #1319
+
+Integration adopted native `4c7b0db85ebe43e745b49b6dc5791191d4194225 → bed16bc6cd124700756a3aee7621218c50aff1e0` once at local develop `ed8c545b76480aff2c7b37a594856cea576f64a9`. New leaf/demo blobs exactly match native. Current index/README preserve base/end/Body1301 groups and the exact native1319 additions. Status: **merged; integration validation pending**. This receipt checks local Git/source only; the native first build/new source flow is preserved. Current-root Node22/renderer/screen/file/recovery remain pending#1254/#674. Complete1287 parent false Body/BRep flags remain unchanged.
+
+Existing1316 runtime is written and stopped; its dedicated demo is still being completed and first gate remains unrun. Common-map interval Boolean is a source/math proposal only; no Boolean Issue, code or native pass yet.
