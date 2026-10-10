@@ -650,3 +650,19 @@ Next existing[#1219 fixedglobalcontactisland](https://github.com/barocss/barocss
 ## Global-island implementation checkpoint
 
 1219sourceisimplementedat **305cde5f645ee9e8d3b664151039cb714be0b151** (base584d742d,6NEWownedpaths). Copiedworld/FrozenContactIsland/cache/position modules areseparate; exactfreeze6096043079 preserved. StrictprivateTypeScriptcheck exits0. This is notnativecompletion: actualoriginalaffectedbuild/newconsumer/source-repeat-compilednumerical/raw/refusal/counter/copyflow remainsnextwork, and conditionalrefinement/cost/Chrome/Viewer isunexecuted. No physical/publicAPI/capGO. ExistingisolatedbranchproceedswithoutintegratedUIorPlannerreplywait.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1209](https://github.com/barocss/barocss/issues/1209#issuecomment-6096070110): `e2ebf96631d158c961358c49884887b78cc34e6b`, exact `4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4` → `9e7384de78641499c0f78bec6b82fe482329bf70`, 2 commits/10 owned paths. Saved Physics trace held-row residual observer; no new world. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+
+## Global contact model: native NO-GO; next manifold discovery
+
+[#1219 native proof6096160981](https://github.com/barocss/barocss/issues/1219#issuecomment-6096160981): exact base584d742d → **a37f0c173ff44387b27bde19b43d81053619ec6a**, three commits/38 NEW owned example paths. Measured580395fc. Original CAD/Physics build0, strict private types0, one nine-case source/repeat/genuinecompiled-helper consumer0. All72 accepted snapshots/raw signbits/public metadata/all three private counter arrays/independent Decimal geometry/first failures agree. Source39src/0dist versus compiled0src/20dist; private four modules stay source. Actual original two-box/copy/profile/restitution/dt-command-NUMERIC retention/disposal controls pass. Prior65+6 analytical controls retained, not rerun.
+
+All original scenes refuse the first detected contact without a face manifold: ALIGNED attempted5/accepted4, OFFSET16/15, YAW3/2, exact NUMERIC_LIMIT / `private global contact island requires face manifolds`. Maximum accepted pair depth0.112629543/0.117035955/0.095726133mm. Accepted transaction remains exact. **Physical model NO-GO**: these short states do not prove the full horizon. No refinement/cost/Chrome/Viewer/retune. Full archive28files/27 checked hashes. Sole Integration handoff6096161190; exact adoption pending, later integrated checks remain674. Full1179/family660 OPEN.
+
+Next [#1226](https://github.com/barocss/barocss/issues/1226), [first refused manifold discovery](Physics-Rigid-Manifold-Refusal): inspect the original pair and null branch from the validated immutable archive, reconstructed command-free working geometry, original helpers and independent Decimal SAT. No world stepping or candidate rerun. Actual code dependencies already adopted; the archive is caller-supplied input, so this bounded read-only discovery can start while1219 adoption is pending. Public contact-model/API/cap work requires a separate measured design GO. Preserve1219 immutable branch and all failed models. Planner receives only1226 number/title. No integrated screen or Planner response wait.

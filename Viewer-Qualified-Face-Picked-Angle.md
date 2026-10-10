@@ -1,3 +1,31 @@
+## #1218 BEFORECODE frozen contract — three approximate selections, original angle
+
+Immutable1211parentbc030779cd36b690aa51dd47d2ee1796131e28e5/newbranchcodex/issue-1218-qualified-face-picked-angle. Actual1211code9c4d6ff8 and1203sampleAPI available/nativeproofretained; no integratedUIwaitgate674/6085589830. No1218code/proof yet.
+
+### Helper and exact reuse
+
+NEW examples/viewer-qualified-face-scene/picked-angle.js exports `measurePickedFaceAngle(viewer,first,vertex,third)`. Eachstoredpointmustpass existingisPickedFacePointCurrent (strictboundedplainownJSONdescriptor snapshot, depth16/values8192/arrays512/keys64/string65536UTF8+codeunits/no ordinarygetters/Proxy/currentSource0+full5Model-Facecontent). Validate ALLTHREE BEFORE any originalpairedquery, then structuredClone allinputs. No hiddenScene-index/alias/fake source/historytoken.
+
+Reuse UNCHANGED queryQualifiedFaceAngle fromnative-angle.js on THREESTRICTBAREstoredpoint.input. It performs TWO PUBLIC measureQualifiedFacePoints pairs(first,vertex)/(third,vertex), repeatedvertex identity/bits check, originalMMvectors/hypot norms>0, finite normalizedcomponents/nonzero normalizationcollapse guard/nonzerofactor-productunderflow guard/finitecross-dot, unsignedatan2(hypotcross,dot) radians0..pi/degrees0..180. Noepsilon/clamp/fallback/newsolver/D2gate. Regularcollinear0/180 allowed; zeroLEG refused (zerochord1211 remainsallowed). Verify allreturnedoriginalpointMM Object.isbits againststoredpointMM BEFORE reportadoption, refuseforgedcoords. Returncopied `{version:0,first,vertex,third,measurement,selection:'approximate-display-parameters',certification:'not-certified'}`. RetainedsampleSceneoldprovenance; freshmeasurementScene usescurrentScaleTranslate. No native-ray/tangent/dihedral/outwardSolid/globalangularaccuracycertificate. QuerynoViewer-GPU-selection-cache-requestwrites; budgetsameexisting3points/publicqueries, notlatencycertificate.
+
+### Host state, failure and dispatch
+
+Independentcheckbox “Picked angle mode”/button “Reset picked angle”/Help/output “Approximate selected angle … degrees”. Statesempty→first→vertex→complete; NEXTvalidclickaftercomplete startsnewfirst/reportnull. Secondcandidate vertex mustpass originalpaired chord/currentpoint validation and distanceMM>0 BEFOREadoption; identicalfirst/vertex refuses andkeepsfirst. Thirdcandidate finalhelper zeroLEG/unsafeangle/forged/stale/miss failures keepacceptedfirst+vertex/report. ExplicitResetclearsthree. Missnullneveradvances. Modecheckboxonlyparticipation/CPUstateretains.
+
+Keep first/vertex/nativeUV acrosscamera-backingCSS/content-identicalcolor-grid-order-SceneTranslate;1203ephemeralscreenreportseparate. Any STORED source/Facecontent changes, absence/mode/Clear/Dispose invalidateswholepickedangle set. Changesonlyunreferencedassetsretainset. No silentUVremap/unseenidenticalSDKreloadhistorycertificate. Loss-unavailable keepscurrentCPUset/report+remeasure possible; newclicksamplingdisabled/refuses; fourlabels hidden. Clear/modeDispose invalidates.
+
+NativeSample/PickedChord/PickedAngle share ONEpublicsampleQualifiedFace percanvasclick whenanyenabled; existingFaceInspect mayone separatepick. Dispatch nativeSample thenChord thenAngle each independentlycandidate-beforeadoption/catchrefusal. NoexactoneCADcallclaim; actualpublicsamplecallcounts onlyifobserved. Existingmanual8panels+chord independent.
+
+Caller3endpointDOMlabels plusangle label ATvertex throughPUBLICprojectQualifiedFacePoint approximate/noocclusion/notcentroid. Individualoffscreen hidesendpoint; anglelabelonlyifvertexprojected. ViewCSS moveslabelswithoutGPUwrites/nativeparameters changing. Root hooksmeasurePickedFaceAngle/pickAngleAt(point)/refreshPickedAngle/remeasurePickedAngle/resetPickedAngle/pickedAngleSnapshot {first,vertex,report,phase,output,labels}, copiesonly. PreservecurrentSourcequalifiedcoords/acceptedFacefullcontent.
+
+### Ownedpaths and actual acceptance
+
+Helperagent owns NEWpicked-angle.js only; host owns existingapp.js/index.html only; rootexampleREADME/finalsyntax-bundles/actual. FOURexamplepaths/noSDK-provider-root-config-manifest-fixture. Node22FIRSThelper-appsyntax/diff/sourcecompiledclientbundles; unchangedpublicemittedentry+d.tsfingerprints/no newpackagebuildclaim. OwnactualpublicsourceTS vsALLactualtransitivepublishdistcompiled0ownsrc/originalconfigs.
+
+ActualTHREEoriginalSurfacepickedpoints viareal publicsample/currentFaceMMbodypins; planeA regular0/90/180 withinnumericrepresentation pluscrossSourceA/Foblique/independentnativeacos-oratan2/publicD0bits/currentcopies/full5Model sourcealiasesnone. First2keepacrossviews/CSS/offscreen; originalzeroLEGfail-retains/thirdnext-cycle-reset/miss-failedload-currentSourceedit/forgedstoredMM-getter0-Proxy/fullFacecurrentrefusals/read-onlyViewerstate-pixels-draw-upload-resources. Physical3clicks/publicacceptedviewsetup acrossA/F; approxdisclosure/currentlabel/Help/NativeSample+Chord+Anglecoexist observedONEsampleperclick/manual8+chordreportretained. FIXEDUVangle/legsMM invariant .12/.03SceneScale+translate; inferredscreenUVnotbitinvariant. SourcecompiledactualLoss→callerRestoreCPUretains/remeasure/newsamplingrefuses/labelhide/Disposeclears; separatemarkedunavailableactualContextLostfalse/noPixelRollback/currentCPUrevalidation. NormalONEcontextGL0seven0actualCLIconsole0/ALLownprocessesclosed/firstfailurespreserve. Numericdegenerate/underflow branches notexecuted here muststay source-reviewed notglobalcertificate. Prior1080Mixed→FaceBuffer3 anomaly separate/unconfirmed. NoFPS-GPUtime/editorSaveOpen/history/release. Planner1218creationnoticeALREADYsent/no repeats/completion/status-taskreply/approval.
+
+
+## Original preparation
 # [#1218](https://github.com/barocss/barocss/issues/1218)
 
 # Viewer roadmap — source-pinned angle from three Face screen samples

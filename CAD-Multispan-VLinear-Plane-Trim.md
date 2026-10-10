@@ -81,3 +81,8 @@ Native COMPLETE only for stored-UV trim Face candidates and bounded position pro
 ## Next native source gap
 
 [Original multi-span stored-UV classification](CAD-Multispan-VLinear-Plane-Trim-Classification) freezes the next native gap before code. Existing #1098 remains single-span; selection and root proof must use each actual original local span, preserve internal-join meaning and successful uncertainty. #1212 is locally merged at `c17ebf71`; integration validation pending is separate from this new implementation.
+
+
+## Original V6 repair at a later native checkpoint
+
+The FIRST #1212 V6 domain refusal and its 76 partial output files remain unchanged. [#1217](https://github.com/barocss/barocss/issues/1217#issuecomment-6096146200) now repairs the globally constant native coordinate invariant at `b6af407d`. Its separate genuine source/file/public-emitted flow rebuilt the ORIGINAL U[-3,9]/V[-2,6] section and trim with unchanged source/knots/poles/weights/IDs and no clamp. This later result does not rewrite the original failure or reinterpret #1212's changed-domain positive fixture. Actual C0/provider states and numerical/consumer limits remain explicit.

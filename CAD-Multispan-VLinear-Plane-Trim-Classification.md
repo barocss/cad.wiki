@@ -1,6 +1,6 @@
 # Original Multi-Span Stored-UV Material Classification
 
-Status: [#1215](https://github.com/barocss/barocss/issues/1215) native complete at `662e8486154667fe98bb796839bb8bb331c990ea`. One qualified immutable handoff submitted to sole Integration. Current-root and consumer validation and publication remain separate. The frozen before-code contract below is retained.
+Status: [#1215](https://github.com/barocss/barocss/issues/1215) native complete at `662e8486154667fe98bb796839bb8bb331c990ea`. The qualified native delta was adopted once at local merge `e77d4142d315942647ff65f922dd36e6a447976b`; integration validation pending. Current-root and consumer validation and publication remain separate. The frozen before-code contract below is retained.
 
 ## Original multi-span stored-UV material classification
 

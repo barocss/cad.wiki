@@ -685,3 +685,13 @@ The human-authorized CAD2 replacement owns the next CAD scope; old CAD checkpoin
 ## Concrete native reliability gap: constant-coordinate reproduction
 
 The actual #1212 V6→6.000000000000001 domain refusal is tracked by [#1217](https://github.com/barocss/barocss/issues/1217), a bounded own-evaluator repair separately from active #1215 material classification. [Functional defect contract](CAD-Native-Constant-Coordinate-Reproduction) preserves original input/domain, genuine outside-domain refusals, actual C0 behavior and prior evidence. The author chooses ready order and freezes D1/compatibility details before code. No broad numerical campaign or tested fix is claimed.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1212](https://github.com/barocss/barocss/issues/1212#issuecomment-6095867032): `c17ebf7154bef55247cc75b098b57c9025309b91`, exact `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4` → `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8`, 3 commits/4 owned paths. Original stored-UV trim Face candidates; native Node24 refusal/retry preserved. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+- [#1215](https://github.com/barocss/barocss/issues/1215#issuecomment-6096070258): `e77d4142d315942647ff65f922dd36e6a447976b`, exact `75dfdd49fd6ba441a7a08fbe53ba79a6e8e32bc8` → `662e8486154667fe98bb796839bb8bb331c990ea`, 1 commits/4 owned paths. Stored-UV classification with honest uncertain/BUDGET; no embedding. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+NativeNode24 proof is separate from unrun RootNode22.1217 constant-coordinate defect/owned compatibility work is a new independently qualified scope; preserve firstV6 evidence.

@@ -2537,3 +2537,10 @@ Exact native `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` → `9785a3767df69389792
 - [#1193](https://github.com/barocss/barocss/issues/1193#issuecomment-6095637875): `a04cb166c1420f8ad873f886524d5e050cd3d2fb`, exact `61e14d8db80619153a94adba40bdefe757639a1d` → `35c748307f1fec150077a20033098046ed3290fe`, 1 commits/48 owned paths. Original Arc Babylon consumer; complete artifact/separate report;35 maps preserved. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
 
 Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1200](https://github.com/barocss/barocss/issues/1200#issuecomment-6095902450): `2abb1e7e1da29e52501ae6a1cd5997c102a0a936`, exact `4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4` → `dd6e0cbd6311c94795e1cbbde032c1119492fbcd`, 1 commits/48 owned paths. Original Arc Pixi3D consumer; inherited CAD lint failure retained. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.

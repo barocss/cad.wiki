@@ -2,7 +2,7 @@
 
 Issue [#1217](https://github.com/barocss/barocss/issues/1217).
 
-Status: planned concrete defect repair; final native parent and D1/ownership/compatibility contract must be frozen by Execute CAD2 before implementation. Parent product requirements #503/#535. This does not reorder active #1215 multi-span stored-UV classification.
+Status: native complete at `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4` for #1217. FIRST affected build and FIRST genuine source/file/public-emitted flow passed. The qualified native delta was adopted once at local merge `673ac26f95fe9f36088f741eaf365d3c400893ac`; integration validation pending. Current-root/consumer validation and publication remain separate. Original before-code history and first failure below are retained.
 
 ## Actual failure and scope
 
@@ -82,3 +82,35 @@ Independently known coefficients are the constant oracle. Include unequal positi
 Cold compile complete original and newly authored test sources; signed-zero-preserving JSON, per-file 1048576 UTF16/UTF8 cap, immutable prior bytes and caller data. Source-only bundle and actual publishConfig compiled entry must run the same bounded cases; existing public declaration names remain available. Parent/new bit evidence, one old-owned replay outcome, current source reconstruction and typed refusals are saved. No broad unit/readers/packed/archive/Node-matrix/fullrepo/gallery/performance/Review/verify-local campaign.
 
 Native fix, exact local merge, current-root/consumer validation and publication remain separate. Sole Integration adopts one qualified immutable delta once. Planner receives the actual API/numeric/ownership/compatibility limits and supplies GPU/Loader notices. General B-Rep/intersection/trim/cap/material Boolean, embedding, manufacturing, STEP and commercial parity remain under #503/#535 and are not completed by this repair. No model, schedule, product push/PR/npm/deploy/release action.
+
+
+## Native repair completed: original V6 retained
+
+Exact native range `662e8486154667fe98bb796839bb8bb331c990ea` → `b6af407d8b7b3ec9e073f7c1ff7100c23eeff4c4`. One local commit, four frozen owned paths, 198 additions and 7 removals. Clean checkout `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`, branch `codex/cad2-native-constant-1217`. Author and Committer are both `easylogic <cyberuls@gmail.com>`. Existing API names, declarations, DTO/schema versions, source compiler, admission profiles, original sources/IDs/knots/weights and other provider code remain unchanged.
+
+FIRST affected build and FIRST dedicated real source/API/file/cold/public-emitted flow both exited 0 at the clean repaired head. No native first failure occurred for #1217. Exact commands:
+```sh
+pnpm --filter @barocss/cad build:library
+node examples/cad-nurbs/native-constant-coordinate-demo.mjs --output /Users/user/.barocss-ai/v3/evidence-native-constant-coordinate-cad2/demo-output
+```
+Node24.19.0 from the bundled runtime; `REPO_DEPS_ROOT=/Users/user/.barocss-ai/v3/integration`. Exact checkpoint, first stdout/stderr/exits, 342 new emitted JS/declaration hashes, original source pins, hash-verified archived parent runtime and full handoff are under `/Users/user/.barocss-ai/v3/evidence-native-constant-coordinate-cad2`. All historical inputs and 342 parent emitted files remain unchanged. There are 61 new output files; largest is 217237 bytes, within the 1048576-byte/code-unit file cap.
+
+### Actual repaired result
+
+Loaded the original saved failed Source0 request, with U[-3,9] and V[-2,6], unchanged complete original Models, selected Surface/Plane, siblings, sign bits and IDs. At all five recorded representative parameters, original constant V6 is reproduced exactly. At t=-1, old own-engine output `[7,6.000000000000001,0]` becomes `[7,6,0]` in both the source bundle and actual public compiled entry. No Vmax2 substitution, coordinate clamp, tolerance or domain expansion was used.
+
+Actual #1201 section and #1212 trim rebuilt on this ORIGINAL V6 domain. Whole native ownership validation, cold source/request/result/World/UV files and public emitted reconstruction passed. The new original V6 trim has 63 actual observations and the same six logical vertices, seven World edges and two opposite shared-cut uses. Whole coefficient-model edge gap is 2.979098449410837e-15 mm; maximum local observed point gap is 7.105427357601002e-15 mm. Actual D1 evaluated/refused counts remain per provider: World54/9, UV60/3, Support56/7. These local observations are separate from coefficient-model proof and do not certify global floating evaluation or manufacturing.
+
+Six constant families (+6, -6, +0, -0, positive/negative smallest subnormal) passed with unequal positive Curve/Surface weights. Points preserve exact globally authored bits; constant D1 derivatives/partials are generated +0. Curve and Surface samplers inherit the repair. In the observed records, ±6 lost one-bit overshoot, uniform -0 changed from +0 to its authored sign, and some Surface subnormal losses were corrected. Three exclusion families (nearby nonconstant coordinate, mixed signed zero, local-only constant span) and all tested nonconstant axes remain bit-identical to the hash-pinned old runtime.
+
+Sixteen genuine native refusals passed in each source/public runtime, retaining the old causes: C0 D1, invalid weights, invalid/NaN/outside domains, underflowed denominator, unrepresentable D1 distance and finite arithmetic before override. Direct caller V=6.000000000000001 into the original Support STILL refuses. All legacy projection and D1 quotient checks happen before restoration; no constant shortcut masks them.
+
+### Compatibility evidence and unrun consumers
+
+The ONE pinned old accepted #1212 nonuniform V[-2,2] whole owned trim was actually accepted by the repaired runtime. Its bytes and observation data were unchanged; no regeneration was performed. This is one artifact result, not universal old-report compatibility. Constant-axis D0/D1 numerical bits intentionally change in other inputs. Strict older owned observation snapshots can still refuse whole reconstruction; preserve them and reopen original source/requests to create separately saved current results when actually needed.
+
+Loader #1213's 14 immutable #1201 section files and planned #1222 consumer operations remain UNRUN here. New source reconstruction and the one old trim pass do not establish their saved-artifact acceptance. Their files were not stripped, normalized or regenerated. Any observed consumer refusal must retain its real cause and be resolved under its existing scope before claiming adoption.
+
+D2 already consumes D1 outputs. The flow records representative old/new inherited effects, but its second-derivative code is unchanged and no exact/unchanged D2 numerical guarantee is added. No local-span constant extension, broad accuracy/performance campaign, generic B-Rep/Solid/Boolean, embedding/regularity, manufacturing, STEP, renderer/Loader acceptance or commercial parity follows.
+
+Native repair COMPLETE for the frozen full-global D0/D1 invariant. One qualified immutable handoff now goes to sole Integration and Planner. Integration adopts the exact delta once, then reports merged availability; current-root/consumer/UI/file/recovery checks and publication remain separate. Original #1212 first V6 failure logs remain immutable. No root/lock/policy/other lane/old CAD/model/schedule/publication changes.
