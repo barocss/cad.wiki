@@ -1,0 +1,71 @@
+# Plasticity-Level CAD Engine Target
+
+Status: owner target accepted on 2026-10-10. This is a capability and quality target for our original CAD engine. Current implementation has substantial gaps. It is not a commercial parity receipt.
+
+## Reference and interpretation
+
+The owner requires an engine at the level of [Plasticity](https://www.plasticity.xyz/). Its [official product tour](https://www.plasticity.xyz/product), checked on 2026-10-10, describes solid and surface modeling, fillets, direct face edits, G0/G1/G2 blending and inspection, control-point editing, patterns, section analysis and CAD exchange. The FAQ identifies Parasolid as its geometry kernel, HOOPS Exchange as its format translator and xNURBS as a Studio surface tool. These are published capabilities, not operations measured by this CAD lane.
+
+The [official Boolean manual](https://doc.plasticity.xyz/solid/boolean) covers Solid/Solid, Solid/Sheet, Sheet/Solid and Sheet/Sheet combinations, multiple targets/tools and retained tools. The [Fillet Shell](https://doc.plasticity.xyz/solid/fillet-shell), [Offset Face](https://doc.plasticity.xyz/solid/offset-face) and [xNURBS](https://doc.plasticity.xyz/solid/xnurbs) manuals are additional references.
+
+Our interpretation: target useful modeling outcomes, native geometry and topology quality, reliable edits and interoperable saved bodies. Counting command names, adding wrappers or showing a plausible mesh does not establish that target. The original engine and existing compileCadModel authoring direction continue. Native operations must also serve structured API and interactive consumers. No kernel implementation can acquire Plasticity's quality merely by exposing its command names.
+
+## Source-backed gap at native b129abee
+
+| Capability | Current native evidence | Required next outcome |
+|---|---|---|
+| Boolean | #881 bounded common-plane linear Face arrangement; #1101/#1105/#1108 exact integer axis-box Solid operations; #1129 bounded authored box feature | Curved and rotated bodies, multiple tools, material classification and valid trimmed output; Solid/Sheet cutting follows declared profiles |
+| Embedded Solid | Restricted axis-box validation; #1057 closed patch incidence; #636 plate-hole candidate explicitly has solid:false | Original support/UV agreement, orientation, valid vertex links, embedded boundaries and occupied material for curved families |
+| Intersections and trims | #986 guarded Curve/holed-plane query; #1069 bounded Surface/Plane section; #1083/#1098 bounded native trim work | Surface/Surface intersections with paired original-domain pcurves, split Faces, contact cases, sewing and classification |
+| Shape construction | Bounded extrusion, revolution, fixed-frame sweep and rational loft families | Capped and trimmed useful bodies; transport frames, guide curves, continuity and valid resulting Solid |
+| Detail and direct edits | General topology-changing fillet, chamfer, hollow, thicken and face-edit outcomes have no completion receipt here | Native replacement geometry, trim repair, corner transitions, neighboring-face repair and atomic failure |
+| Curve and surface quality | Original NURBS, D0/D1/D2, local curvature, source editing and bounded loft are available | G1/G2 construction and whole-boundary checks, extension, patch/blend, robust offsets and explicit approximation bounds |
+| Authored edits | Specialized feature graph, source writers, mixed workplanes and driving linear constraints | Mixed feature sequences, suppression/reorder, stale-reference diagnostics and persistent naming across splits/merges |
+| Exchange and presentation | Scoped native file/selected geometry/consumer receipts | Editable trimmed Solid STEP round trip, faithful selected identity, watertight derived display and useful section/continuity inspection |
+
+This table refers to native feature receipts. Exact shared adoption, consumer support and release status remain in their own ledgers. Native #1168 is complete and merged at 9e76d317; its current integration execution remains pending. These gaps cannot be closed by that Sketch work.
+
+## Execution order
+
+Keep all 129 existing requirement IDs and their parent Issues. The eight roadmap stages remain. Apply this priority to the next CAD children:
+
+1. **Curved material foundation.** Qualify the existing stored-rational plate-hole family, with unchanged parent source and explicit exact admission. Handle ring self-loops and the wall seam. Deliver a genuine restricted embedded material certificate.
+2. **Intersections, trims and classification.** Add actual operand-family intersections and paired UV boundaries. Represent transverse crossings, tangencies, overlap, coincidence and uncertainty separately. Split and classify Faces without substituting sampled display paths.
+3. **Curved and rotated Solid Boolean.** Start with an executable plate-minus-cylinder scenario using actual operand construction and operation. Then add intersecting cylinders, oblique cuts, multiple tools and curved/freeform surfaces. Each child declares its admitted operands. A special hole builder remains separate from subtraction.
+4. **Part details and direct modeling.** Add fillet/chamfer, shell/hollow/thicken and face push/pull/offset/draft/delete repair. Reuse intersection, trim and Solid providers. Radius or thickness edits must rebuild actual neighboring topology.
+5. **Surface quality and construction.** Add transported sweep, guide loft, caps, surface extension, patch/blend and G1/G2 boundary control. Pair each useful construction with native validity and continuity evidence.
+6. **Editable delivery.** Add persistent naming, mixed feature regeneration, STEP Solid exchange and consumer flows for the admitted operations. Save/open/edit and performance work accompany operation implementation rather than becoming an unrelated final cleanup.
+
+Select an existing executable Issue first. Create a missing child from an actual source gap. Do not open a second broad Boolean epic. CAD owns its implementation queue and Wiki. Planner receives brief new-Issue and completion notices. Sole Integration retains shared adoption. Renderer, Loader and editor implementations retain their owners.
+
+## Representative modeling scenarios
+
+These are OUR proposed acceptance scenarios. They are not claims that Plasticity was run. Freeze exact dimensions, tolerances, identity rules and supported subcases in each executable child before implementation.
+
+| Scenario | Required native result and edit behavior | Difficult cases to include as support expands |
+|---|---|---|
+| Mounting plate | Create plate; subtract cylindrical tools; change tool radius/position; regenerate; save/open | Oblique tool, partial cut, multiple holes, disjoint tool, tangent/coincident contacts, thin web |
+| Rounded enclosure | Fillet selected edges; hollow with removed face; edit radius and thickness | Multi-edge corners, radius exceeds available space, offset self-intersection, failed edit retains prior body |
+| Mechanical bracket | Extrude and revolve profiles; union/intersect parts; draft or move selected face | Rotated/fractional placement, cavity, multiple output bodies, changed face count and stale selection |
+| Product surface | Build guide loft/sweep; trim; join; blend adjoining patches | Reversed parameters, incompatible bases, poles, seams, G0/G1/G2 mismatch, local singularities |
+| Curved body cutting | Cut Solid with Sheet and trim Sheet with Solid | Open sheet boundaries, separate regions, retained tool, explicit material side and orientation |
+| Exchange | Export admitted trimmed Solid to STEP; import; continue native edits | Units, orientation, holes, multiple bodies, curved trim loops and independently read topology |
+| Interactive inspection | Select original Face/Edge; inspect section and continuity; edit and save | Native identity versus mesh indices, cache invalidation, shared seams and visible error states |
+
+## Completion and numerical policy
+
+A supported operation needs declared geometry families, domains, units, tolerances, resource limits and contact behavior. It must return native geometry/topology or a clear unsupported/uncertain/failure result. Preserve the last accepted input, result and saved file on failure. Keep authored intent, native boundary data and derived meshes distinct.
+
+Use exact stored-coefficient arithmetic where it establishes an admitted construction. General intersections and offsets also need a documented bounded numerical policy. Exact dyadic admission alone cannot deliver ordinary arbitrary-position modeling: later operations must state justified residual/enclosure bounds and uncertainty handling. Never silently widen an exact provider or hide a failed proof behind a display tolerance.
+
+For general Solid output, verify paired Edge uses and pcurves, loop closure, orientation, vertex links, component and cavity structure, embedding/self-intersection policy, and inside/outside meaning. A closed combinatorial Shell is insufficient. Seams and non-disk Faces need their actual topology; a universal sphere Euler check is incorrect.
+
+For fillets, blends and offsets, record the entire admitted boundary's continuity/error conditions and singularity handling. Local D1/D2 samples or attractive reflections alone do not establish G1/G2 quality. For STEP, compare independently read body topology and geometric accuracy, not just file existence or a triangle preview.
+
+Product-quality acceptance also requires useful model sizes and measured latency, peak memory, cancellation and repeated-edit behavior. Each child sets its own bounded work profile. Commercial comparison requires a reproducible representative corpus, pinned versions/settings and measured results; no percentage parity or universal robustness claim is available now.
+
+The current prototype gate remains an affected build and one actual scoped operation/file flow. Record first failures and repair concrete defects. Wider quality, independent exchange and consumer/render campaigns stay explicit future acceptance work; this target does not add a broad blocking gate to every child.
+
+## Immediate child
+
+The [restricted stored-rational plate-hole Solid qualifier](CAD-Stored-Plate-Hole-Solid) is the next source-backed foundation. It proves only that admitted family's stored geometry and material boundary. It does not supply general plate-minus-cylinder Boolean, arbitrary chart tolerance, exact ideal-circle mass, commercial fillets or Plasticity parity. Use its result to prepare subsequent actual material and Boolean providers.

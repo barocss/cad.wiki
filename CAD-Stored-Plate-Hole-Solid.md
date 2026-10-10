@@ -2,6 +2,10 @@
 
 Status: next native child prepared after #1168. No implementation or executed certificate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
 
+## Plasticity target relationship
+
+The owner target is now [Plasticity-level CAD capability](CAD-Plasticity-Engine-Target). This child is the first curved material foundation in that execution order. Its strict exact-chart family remains narrow; subsequent actual operand intersections, classification and curved Boolean must widen practical modeling. Completing this qualifier does not close BREP-05 or the product target.
+
 ## User outcome and actual missing certificate
 
 Qualify the existing native plate with one circular-through-hole as one closed embedded material body for an explicitly admitted STORED-COEFFICIENT family. Keep original Face/Edge/loop/pcurve/source identities and the exact native bundle. A qualifier must add real boundary and embedding evidence; it cannot relabel sampled observations or the current candidate report as a Solid.
