@@ -1,3 +1,7 @@
+## Current1218 BEFORECODE freeze
+
+ThreeapproximateFacepoints/currentfullSourceFacepins→unchangedoriginalnativeanglehelper/twoPUBLICpairedqueries. [[Viewer-Qualified-Face-Picked-Angle]] freezesexactstrictcopies/zeroLEG-secondrefusal/threeclickstate/view-vs-content/lifetime/onepublicsampledispatch/fourownedexamplepaths/actualcriteria BEFOREcode. No newSDK-provider-API/Viewerproofyet/integratedUIgate.
+
 ## Current1211 actual code adoption — later integrated checks pending
 
 Exact example-only delta adopted at `9c4d6ff8819409e316e1df4a4813a26751fdbb57`. Read-only verified ALL FOUR native child blobs/current existing bases; picked-chord.js is new. No parent/provider replay, conflict or protected WIP overlap. Ownnative/adopted-1211.json andRootmerge-first-20261010/1211/merge.json preserve exact audit. CurrentRootUI/query checks UNRUN/pending in674; IssueOPEN/notfullvalidation-publication. Native6095924025 and firstpartial4+12/disposed-snapshotTESTfailure/remaining-onlycleanup proof unchanged. Firstfailedcleanup neverclaimedresourceszero. SDK/providers unchanged, prior1080anomalyseparate/unconfirmed. NEXT1218 contractpreparation can continue with actuallyavailablecode and nativeproof; unrunintegratedUI alone is not a codegate674/6085589830. No taskreply/newPlannernotice/authorcampaignreplay.
