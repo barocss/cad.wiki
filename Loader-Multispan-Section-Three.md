@@ -1,3 +1,17 @@
+## Loader acknowledgement — exact #1213 local adoption
+
+Actual local merge **5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0**, parents **048a025b59d5826dd97569a4bf0159f0447df4a4 / native0c31ef408302b33a4d19696983284779dc5ecb6a**; native parent29bef5c458d036e8dbbd0d49d02b8b47aefb2b94. Root independently verified all21 new native blobs exact, README equals complete current premerge README plus exact native suffix, whole interop manifest/35 source+published maps unchanged. [Native receipt](https://github.com/barocss/barocss/issues/1213#issuecomment-6096209031), [ONE674handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6096233621).
+
+Integration's actual current minimum Node22 public CAD source probe at048a025b accepts both unchanged saved whole original sections and fresh whole recursive Object.is reconstruction.171 own source/0dist;14 originals222356bytes SHA unchanged. Requested33853 root changed before first API execution; actual048 source graph matches all requested inputs and saved raw guard/actual result. This is source compatibility only: current library build/full Three verifier/renderer/browser/emitted/file/recovery remain UNRUN. Native fixed29bef actual source/emitted Three proof and first cause assertion failure remain separate.
+
+**Merged; integration validation pending; Issue OPEN/unpublished.** No adoption-only closure. #1222 continues independently at already fixed clean actual9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e: root private current saved+fresh whole original source170src and actual public Babylon NullEngine179src/7Meshes7Geometries6uniqueMaterials/doublecleanup/caller0 passed, real headed target prerequisite pending before code. Do not reset an active immutable parent for unrelated later merges or silently normalize originals. #801 held; no productpush/PR/npm/deploy/release/broad suite.
+
+Read-only exact adoption evidence `/Users/user/.barocss-ai/v3/evidence-1213-loader/actual-adoption.json`; Integration `/Users/user/.barocss-ai/v3/merge-first-20261010/1213/{merge.json,current-source-probe/result.json}`.
+
+[Exact adoption acknowledgement6096317522](https://github.com/barocss/barocss/issues/1213#issuecomment-6096317522).
+
+## Native fixed-parent proof and historical contracts
+
 # Original multi-span Surface Plane sections in Three
 
 ## #1213 native owned completion — original multi-span sections in Three
