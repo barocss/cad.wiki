@@ -587,6 +587,9 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 
 [New1172](https://github.com/barocss/barocss/issues/1172) consumes the distinct actual1161 envelope from clean2ffb259f through existing selected-source previews. Exact original Arc radians/nativeparameter/seam/centre-radius/source/copy/error/cap and one new CPU/file acceptance are frozen; source language and public GPU contracts remain unchanged. It starts immediately after native1159, with no native producer/linear proof replay or unrelated dependency gate. Planner receives only the newnumber/title notice.
 
+## Current Root merge-priority checkpoint — 2026-10-10
+
+1152 and1164 bounded CPU/compiler/file acceptance passed at their recorded exact heads;1164 is CLOSED. Actual1144/1149/1159 code is adopted;1159 count suffix preserves full key equality. Current GPU library build first0; current example flows/GL/UI remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
 
 ## Three completed examples now code adopted
 

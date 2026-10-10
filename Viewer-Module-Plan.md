@@ -462,3 +462,7 @@ Readonly shared code reconciliation also confirms following exact immutable chil
 |#1080|`bf1f6c8e5f5c16e70ff4c3ce3bfc9576264034c5`|16/16 verified|Pending; no passed/publication claim|
 |#1120|`1488171494435061f766ec428e1c8fa02260681b`|6/6 verified|Pending; no passed/publication claim|
 |#1123|`94f8aecdfd761c4b8f6777c6748e5590a86520a9`|7/7 verified|Pending; no passed/publication claim|
+
+## Current Root merge-priority checkpoint — 2026-10-10
+
+Actual feature chain through1123 is adopted without alignment/provider replay. Current Viewer library build first0. Current runtime/GL/context/file checks remain pending;1080 initial third-allocation retention anomaly unresolved. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
