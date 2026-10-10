@@ -1,3 +1,9 @@
+## Qualified Body display dependency now specified — #1325 / #1348
+
+CAD #1348 has frozen the actual native qualified translated-strip six-Face mesh provider contract (Issue6098970093). It is implementation in progress, not an available validated packet. Existing Loader #1325 remains the sole consumer card; no duplicate geometry Issue. Preserve the actual complete Body, native Face/Use/UV, shared Vertex/Edge witnesses, six chunk/remaps, parent flags and 2MiB parent versus 4MiB new result limits. Start requires actual native receipt and exact Integration code adoption, then measured family/copy/work/target contract before Loader edits.
+
+Per #1325 clarification6099018051, flat display triangles approximate the curved Face. Validate declared original Face, samples and global/local/remap identity against the complete native result. Do not upgrade this into exact facet embedding or manufacturing/Solid certification. Native C0 normal refusals remain null/refused; approximate Float32 facet normals have their own label. #1340 remains active; #1342/#1345 independent prerequisites remain separate.
+
 ## Current Loader parallel execution
 
 #1340 final 16-path contract fixed before code. Root plus three workers own separate fixture/checkpoint, observer/verifier, and HTML/runtime/config/literal data scopes. Private native and actual headed Three readiness passed; full product/source/emitted/cold/14-refusal acceptance UNRUN. Exact API, frames, ownership and gates: [#1340 plan](Loader-Wide-Source-Surface-Three-Plan).
