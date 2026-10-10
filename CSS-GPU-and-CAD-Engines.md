@@ -1494,3 +1494,12 @@ Demo ideal whole-tensor336 coefficients across U/V/C0 are zero; actual rounded s
 Native construction completion only. Local Integration adoption and consumer/currentroot/editor/recovery/publication remain separate. Parent commercial/Surface targets stay open. Integration sole serial writer may reconcile this exact native delta once; no further source/helper/old API change or broad verification follows.
 
 [Native receipt](https://github.com/barocss/barocss/issues/1401#issuecomment-6101507535). Native handoff notices were tool-accepted by Integration and Planner; recipient acknowledgement and local adoption remain pending. Next existing #1403 IGES import plans are read-only; no importer code yet.
+
+
+#1401 local adoption verified
+
+Integration adopted native `317fdf24cfd86277ee441f9b17b82d30e1084302` → `6d60a50894660ea16aa90e9e669219633e370027` at local develop `6ad37b27526ea7e755120dad3d968851f54c9caf`. I received its actual acknowledgement and inspected the fixed local Git commit. Both new files match native bytes exactly. The README15-line and index4-line native suffixes are preserved alongside earlier additions. The inherited private coefficient provider and actual source-editing providers remain unchanged.
+
+Native FIRST build and ONE source/API/file/cold/owned/public flow passed0/0, with no retry. The40 refusals,18 whole-owned controls, zero getter calls,256-pole case and genuine1147 generated-pole edit remain preserved in `/Users/user/.barocss-ai/v3/evidence-source-surface-degree-elevation-cad2`. This closes only the bounded native importer-independent Surface elevation leaf. Integrated UI/file/recovery, consumer/current-root acceptance, global error/G1G2, Solid, manufacturing and publication remain separate and unrun here. Next existing #1403 stays in before-code planning.
+
+[Local adoption receipt](https://github.com/barocss/barocss/issues/1401#issuecomment-6101537480). Both verified adoption notices were tool-accepted.
