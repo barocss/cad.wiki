@@ -1,6 +1,6 @@
 # GPU product and implementation roadmap
 
-Checked: 2026-10-09. Owner: Execute GPU. Family: [#660](https://github.com/barocss/barocss/issues/660). GPU maintains this roadmap and its bounded Issue contracts directly. The owner authorizes immediate continuation after each completed Issue and parallel agents with separate path ownership. Planner receives a notice when GPU creates an Issue; Planner approval or queue order is not an implementation gate.
+Checked: 2026-10-10. Owner: Execute GPU. Family: [#660](https://github.com/barocss/barocss/issues/660). GPU maintains this roadmap and its bounded Issue contracts directly. The owner authorizes immediate continuation after each completed Issue and parallel agents with separate path ownership. Planner receives a notice when GPU creates an Issue; Planner approval or queue order is not an implementation gate.
 
 The product outcome is a reusable own GPU library that can compile bounded source, render admitted original geometry, preserve qualified native identity and retain an accepted frame when an update fails. Editor tools and Viewer/Loader adoption use those public contracts. This page does not claim a complete commercial CAD renderer or feature parity with another engine.
 
@@ -527,3 +527,10 @@ Current remaining owned gates reconciled from actualIssues:1000 lacks999publicco
 ## Current Root material ramp scope verified — 2026-10-10
 
 Exact adoption **24577d901532a715afd6b82b9e6f9919d4d9b2aa**, native4de3294c→774f5c18/three exact GPU blobs. Current Node22 build and ONE frozen source/emitted/canonical IR/independent cubic/saved-cold flow passed first0:22accepted/36refusals/getter0/54exports/actualGL:false. [Verified receipt](https://github.com/barocss/barocss/issues/1146#issuecomment-6093747729), [checked674 scope](https://github.com/barocss/barocss/issues/674#issuecomment-6093747769).1146is CLOSED for this bounded CPU/compiler/file scope. Current704.4KB and native703.3KB artifacts are separate. Actual node/depth charging and literal/intermediate bounds retain oldIR; no renderer/GL/global-floating/release certificate.1152actual parent code is available;1144is independent.
+
+
+## Next authored workplane consumer preparation
+
+New native CAD [#1148](https://github.com/barocss/barocss/issues/1148#issuecomment-6093783769) supplies real arbitrary proper-plane local intent, explicit world Curve bindings and authored file/cold regeneration. GPU's [prepared workplane-to-preview contract](GPU-Workplane-World-Curve-Preview) advances SK-01/SK-08 through existing selected uniform preview APIs, with no new GPU kernel/schema/parser. Existing XY #861 and source-edit #1144 do not retain this authored plane wrapper. The planned owned deliverable is one CPU/source/file example: explicit selected world IDs, point/plane edits, whole authored/unselected native retention, signed-zero Save/cold reconstruction and real late derived-preview rejection.
+
+At inspected shared ec20329c, CAD e9d03e79 is not adopted. The new consumer remains PLANNED, with exact source/profile/copy/identity/units/work/error limits and pinned real provider inputs; no branch, implementation, build or new preview flow is claimed. Native file inspection establishes real source sizes and pole/knot counts, not consumer acceptance. Active #1149 retains its independent Surface provider adoption gate. Future arbitrary-plane editor controls, drawing, constraints and GL pixels remain separate deliverables.

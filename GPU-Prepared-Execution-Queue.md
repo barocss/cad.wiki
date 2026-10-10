@@ -167,3 +167,10 @@ After native1144 Curveconsumer and1146smoothstep grammar, [1149](https://github.
 ## Smoothstep1146 integrated CPU gate complete
 
 [Integration receipt6093747729](https://github.com/barocss/barocss/issues/1146#issuecomment-6093747729) closes1146 at24577d90 after its first current Root build and ONE CPU/compiler/file flow:22accepted36refusals/getter0/54exports/actualGL:false. This supersedes its earlier integration-validation-pending stage for that CPU gate. No GL/editor/publication or1152/CAD1147 adoption is inferred.
+
+
+## Prepared authored workplane world-Curve consumer
+
+The actual CAD #1148 native receipt e9d03e79/6093783769 creates a concrete next SK-01/SK-08 composition need: retain the authored arbitrary-plane document while selected generated world Curves feed existing GPU uniform previews. [Detailed proposed contract](GPU-Workplane-World-Curve-Preview) checks existing #583/#805/#861/#1055/#1144 and all-state duplicates, pins six real native input files and exact frames/units/IDs/copies/budgets/errors, and prepares one source/compiled/authored-file/cold flow. Own only one new GPU example; no new public API or UI is required for this slice.
+
+PLANNED until sole Integration adopts exact #1148 and a clean compatible parent is frozen. The saved native 64-point world child has 66 knots and 5171 source bytes, within the inspected existing GPU profile. Those are static file facts, not a new GPU execution receipt. Selection preserves all eight-profile authored/native results while staging at most four previews; empty remains genuinely empty. No producer replay, browser workaround or assumed consumer/UI/publication support. #1149 remains the current selected Surface composition awaiting exact #1147 shared availability.
