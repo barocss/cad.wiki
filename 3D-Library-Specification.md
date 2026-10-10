@@ -1,3 +1,9 @@
+# Loader current start contract — 2026-10-10
+
+[#1142 Pixi3D uniform original-section Loader](https://github.com/barocss/barocss/issues/1142) starts from actual clean merged783f14493b9b42c042a9e807bac6adf7299e0bf2 after genuine renderer-bound camera preparation. [Final before-code API,17paths,fiveoriginals,resource/camera/refusal/source-and-compiled-browser contract](Loader-Section-Uniform-Curve-Pixi3D) is fixed. Node peer import requires browser resource initialization, so real target objects execute in genuine headed WebGL2 source-before-dist and published-bundle flows; Node CPU handles whole native originals independently. First private middleware preparation error and corrected projection are preserved, not target acceptance. #1138 native remains1836ff47/adoptionpending; #801held. Loader owns order/spec/Wiki; Planner receives major results only.
+
+---
+
 # Own 3D library specification
 
 ## Current Loader native result and next card — 2026-10-10
