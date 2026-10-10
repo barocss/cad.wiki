@@ -1,6 +1,6 @@
 # Piecewise Rational Loft Through Independent Sections
 
-Status: prepared constructive CAD candidate [#1139](https://github.com/barocss/barocss/issues/1139) under #537 SURF-04/#534 PART-05/#503/#660. Not implemented. #1129 is native complete and merged with integrated checks pending; #1134 remains the selected contract-preparation task. CAD chooses its own ready work.
+Status: #1139 native contract frozen; implementation in progress. #1134 is native complete and integration availability remains separate. #1129 bounded CPU/API/file integration is complete. Parent #537 SURF-04/#534 PART-05/#503/#660; general smooth loft/Solid/display are open.
 
 ## Actual construction gap
 
@@ -36,3 +36,12 @@ No old constructor/demo replay, broad unit/reader/packed/archive/parity/workspac
 
 
 Tracking: [#1139](https://github.com/barocss/barocss/issues/1139). Current1134claim and module-selected order remain; this constructor is planned, not executed.
+
+
+## Piecewise rational loft: native contract frozen — #1139
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1139#issuecomment-6093298366) starts from native436f8d291d53abe538f3b51bf6b891a0d5253df5 in a new owned checkout, four CAD/example paths and runtime4/type4.2..15originalsections with exactcommon Udegree1..5/count2..16/knot/domain bits and independent nativepositiveweights copy into an actual Surface with Vdegree1 and original strictly increasing finite stations. No Curve64/Surface16 confusion, input sorting/normalization/elevation/renaming or oldctor/profile changes. NewSource0Model copiedsections+Surface<=16objects compiles and matches every geometry bit; it does not replace unseen mixed original files.
+
+Root nativevalidators/source compiler and actual D0/D1 providers remain authority. Three represented original Uqueries at every station and adjacent represented midpoint give at most87point comparisons/87nativeSurfaceD1attempts; interval expected positions use actual nativebasis weightdenominators and homogeneous blend, with naiveCartesian difference only an observed witness. Observed1e-7mm comparison guard is notglobalerrorcertification. InternalVformalC0/inheritedUC0/arithmetic refusal is retained as actual evaluated/refused nativeD1 union, without fabricated derivative or smoothG1/G2claim. Point failure is atomic. Directcallcaps CurveD0129/SurfaceD087/Basis84/decimal2306/copy1M/source262144 and full owned reconstruction are frozen.
+
+One primary affected build/new actual4weightednonunit/U5/16x15maxgrid/request/source/file/cold/owned/compiled flow; statichelpers only. Implementation in progress, no1139native/integrated/display/closedSolid pass claimed. #1134 remains native complete and its integration availability separately tracked.
