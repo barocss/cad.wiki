@@ -1,3 +1,12 @@
+## Actual dependency available; private and product reader UNRUN
+
+CAD1363 exact native6be84ff2b70be94298412e1efac8cebd33364ad6→413df48a5b9f5fe13f949115261d97221a512050 is adopted at618d9dca3ce5b87df6f3ca57ff33a37f3bbee9fb→b8fe1a11e23b26934df2d6d24e5169b67525b2ff. Four exactCADpaths/publicwholeREPORTONLY API available. Native author firstflow is retained separately; currentcomposed1254/674UNRUN. #1374 remains planned and ready for a separately frozen clean parent/private4MiB1Mcodec/whole8fields/fourtensorreceipts; no provider/browser run follows from this availability notice. Current #1345 private preparation proceeds independently.
+
+
+---
+
+Historical plans and receipts follow. Earlier UNRUN or pending entries describe their recorded time.
+
 # #1374 complete-source Surface U/V knot insertion ingestion
 
 [Issue1374](https://github.com/barocss/barocss/issues/1374). State: PLANNED. Actual1363scoped adoption and private measurement required before product code.

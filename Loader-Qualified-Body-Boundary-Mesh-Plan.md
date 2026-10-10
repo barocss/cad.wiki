@@ -1,3 +1,16 @@
+## Root exact scoped adoption closure — #1325 CLOSED
+
+Actual adoption **256714a28f92696b5f067178a740e3873af0ee18 →bb6f234bf51753a917664e4b936b0f1dd7ce4f92**, one parent/exact12paths. Native **aa25a3653922cd50637d5564a7604b2e635a2b44 →314de8f35075364298c4a81e66c5a9d72674a8e1** preserved. Root read-only commit audit confirms10newnative/adoptblobIDs+SHA equality, CURRENTFULLmanifest38oldmaps+39thownleaf/allotherfields exact, CURRENTFULLREADME+28suffixonce, all6literalpins11288189B unchanged. Native graph187:186modules identical; onlyCADbarrel adds Curve1353 and Surface1363 exports aftertheentireoldprefix. Native314 is NOTancestor; exactscopedblobs establishadoption. Native466generated hashes/actualsource-emittedfiles/DTS/privateThree receipts retained, no provider/build/browser replay in this audit.
+
+Integration closed the bounded native implementation leaf after exactadoption and authorgates. Currentcomposed#1254/#674 remainsUNRUN; privateThree readiness is distinct from new publicrendererSDK/currentRoot certification. Audit operation firsthit Gitshow ENOBUFS default1MiB on2.0MiBfile; preserved firststderr/exit1 and increased externalcommandmaxBuffer64MiB, thenpureauditpassed. This did not invokeproduct/provider functions or change product code. Protected shared render/kioskWIP was only read, never modified byRoot.
+
+Artifacts `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/adoption-audit.json`, raw firstoperation failure plus repairedaudit/native-handoff. #801HELD/no productpushPRnpmrelease. Next#1362native2db81da8 handedtoIntegration; nextready#1345 isolatedprivatebaseline preparation proceeds. #1374 plannedSurfacefamily dependency nowactuallyadoptedb8fe1a11, private measurement stillUNRUN.
+
+
+---
+
+Historical plans and receipts follow. Earlier UNRUN or pending entries describe their recorded time.
+
 ## Loader #1325 native complete; exact scoped adoption pending
 
 Immutable native **aa25a3653922cd50637d5564a7604b2e635a2b44 →314de8f35075364298c4a81e66c5a9d72674a8e1**. Managed clean tree `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`, branchcodex/issue-1325-qualified-body-mesh; easylogic. Exactly12 interop paths/708 additions; no CAD/root/lock/policy edit. Native implementation complete; bounded Issue remains OPEN for exact local adoption and its recorded follow-ups.
