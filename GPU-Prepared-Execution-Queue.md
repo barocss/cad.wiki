@@ -179,3 +179,8 @@ PLANNED until sole Integration adopts exact #1148 and a clean compatible parent 
 ## Native1158 notice and next consumer boundary
 
 [1159 scope update](GPU-Workplane-World-Curve-Preview#new-native-angle-arc-provider--scope-separation) records actual new CAD1158 native signed-sweep XY arcs and their original non-angular rational parameters. Existing GPU uniform preview profile already admits the inspected quadratic pole/knot shape; no new backend/card or target acceptance follows. Actual1148 authored Line/Polyline/Rectangle intent does not accept Arc, so a future workplane Arc consumer needs a real native intent provider and exact contract. Current75d6469a lacks1147/1148/1158 availability for the prepared compositions. Existing material radians1152 stays native-complete and awaiting its own adoption; no producer/native/browser proof is replayed.
+
+
+## Surface-consumer provider chain:1139 adopted,1147 still missing
+
+[Exact parent availability](GPU-Native-Surface-Edit-Mesh#exact-parent-loft-code-available--1139) at17848126 confirms four unchanged1139 native blobs. New-construction piecewise Loft is code available with its true original-station/C0 limits; integrated current checks pending. It does not implement the wide complete-source writer. Native1147 is not an ancestor at this head, so prepared1149 and independent1148/1159 gates are preserved. No stale recipe, derivative normal, renderer/API pass or producer replay is manufactured.

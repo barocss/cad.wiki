@@ -73,3 +73,12 @@ Actual shared HEAD remains6cb37048c08ee5c99266111d4fd710636b38e25f; native1147 c
 | actual_u_and_v_c0_refusal_union | 0e54a40ea17deb7fabc5c97903074b1e5944af6713b9f9384791ca382a026532 | fb85163c492c47ea3802328b8b2ba47968d1ea9c01a5ce6a4d10cd23c7da3434 | 86805f67a20ef3130fff8d2b08a8378e32823548daa6b831277a390f6bef4203 | CPU packet + Float32 accepted |
 | tiny_u_domain_native_d1_arithmetic | e514beb20134c9520be01486a5aa3252b727cdcdc75c28255130f80a9f81bc1a | 8549ca472fa60cdc45851a2943339af98dd04528fd76b3f4c66e6abae299fbca | ea772a8fad2c956c16f62cb01fe594ba94629e3d93d4ff3f71322c0671f0b81b | Collapsed or nonfinite preview triangle |
 | actual_loft_surface_edit_preserves_curve_siblings | 537b0478c2221a2aa05410186c66e31dd1d413057cf2d9318d1fd19826834ef0 | c255d56bd66566c48836808c87606f3b1f8ca279361c1ab1a53012379f076663 | 1ca674c8913607a6d126f977d1c438e63d10a0ba6a94578e16a378ecd3225501 | CPU packet + Float32 accepted |
+
+
+## Exact parent Loft code available — #1139
+
+Native1139 range436f8d291d53abe538f3b51bf6b891a0d5253df5→9e97d402517487c04c38cdda536ddaf83d9418f4 is adopted at `17848126ca0ab8d39b60cd714031df56f2fd2b91`, parents30f1a55a and9e97d402. GPU independently compared the four adopted helper/index/README/demo blobs with the native child; all match. The actual piecewise Loft constructor and owned validator are now source-code available. Stage merged; current integrated validation/emitted compatibility pending. Native Node24 firstbuild/newflow0,7cases54refusals/getters0 remains its own receipt6093399065; no replay.
+
+This constructor builds a NEW complete construction Model from independently weighted matched original sections; it is not the complete-source coefficient writer. Original stations/Udomain/weights/IDs/negative zero and genuine C0/arithmetic D1 refusals remain distinct from derived D0 mesh normals. It does not certify smooth Loft, unseen mixed-file replacement or Solid. The earlier prepared native1147 Loft fixture and its stale recipe refusal remain unchanged.
+
+At this exact shared head, native1147 a37f02e3 is still not an ancestor. Therefore1149 remains PLANNED until exact1147 writer/public source and matching emitted availability plus the clean implementation parent are frozen. Parent1139 merge is a resolved provider-chain stage, not adoption of its1147/1148 descendants or a new GPU target flow. Native fixture admission already recorded is not repeated.
