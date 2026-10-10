@@ -1,3 +1,39 @@
+## Root confirmed scoped local adoption — #1313 CLOSED
+
+Actual adoption `2cb2f890d19cfb628c899be10b5b77eec0e25bd4`, single actual parent `63d20195a9d980a31930c682ed56e8be87d5a11f`. Native immutable `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4` → `e02fe5afb1e87dbf5b17f38d1383e616bb00e87b` retained. Root delegated a bounded read-only Git audit and inspected its exact evidence: all29 native newblob IDs, EXACT30-path delta, all35 complete source/publishedmaps, six protected providerblobs, and actual CURRENT FULL README plus exactly24line native suffix once match. NativeSHA is NOT an ancestor; scoped exact bytes are the adoption proof. No author gates/provider replay occurred.
+
+#1313 implementation leaf is CLOSED under actual merge-first lifecycle. Native source/emitted/selectedtypes/headed/wholeRGBA/cold/lifetime proof and first Node18 external-comparer invocation failure plus sameNode22 correction remain intact. Current composedRoot/build/browser/fileSaveOpen/recovery remains UNRUN #1254/#674. This adoption does not certify those checks, Body/Solid/packed/npm/release. #801 remains held.
+
+Audit `/Users/user/.barocss-ai/v3/evidence-1313-loader/adoption-audit/summary.json`; assigned native6098021890/ONE6746098022161. Root directly updates Wiki/roadmap and continues independent1314/native-only1321.
+
+## Native complete — #1313 Babylon original exact Face
+
+Exact immutable parent `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4` → child `e02fe5afb1e87dbf5b17f38d1383e616bb00e87b`. Clean managed branch `codex/issue-1313-exact-lower-strip-face-babylon`. Root and three transient agents used all four slots with separate owned files. Final contract Issue6097882193 and Wiki7314b726721da7bbe158c2b622fd42325f79f4fa preceded product edits.
+
+Exactly **30 owned paths / 612 additions**: seven independent example modules,22 unchanged literal original files (684264 bytes), and the exact24-line README suffix. All10813 unowned tracked files and all35 public maps are unchanged. All30 product hashes match the snapshot taken BEFORE Root's first functional run.436 actual generated JS/declaration files are pinned. No SDK/CAD/GPU/Viewer/sharedroot/lock/policy changes or old-example imports.
+
+### Executed author gates
+
+- FIRST public source CPU:183 own source/0 dist. Whole saved/fresh native Face results,80 independent observations and projection/edge oracles, originalparents2+2/six signed-zero paths each, completeModel.version0/mm/Support1+four unrenderedCurves, originalUV/nativeUse orientation retained.13 genuine refusals/getter0; five actual public transport refusals/requestdeltas0,1,1,1,0; four genuine CPU HTTP and11 fresh files plus whole public Source URL. Real Babylon NullEngine resources3 sets/peak2/final0/callback4/disposeeach1/caller0.
+- FIRST headed SOURCE Chrome155/Babylon9.29/WebGL2: all six phases low/source-refusals/transport-refusals/high/fresh11cold+URL/doublecleanup passed. Default untrimmed Support material, synchronous disabled staging and actual shader readiness, source-qualified nativeUV metadata/noGPUUV, fixed actualcamera/caller preserved.33 literal byte/SHA/length/MIME pin observations and37 genuine original HTTP.3 distinct Mesh/Geometry/materialsets, peak2, final0, callback4, each disposal1/callerEngineSceneCameraLightSphereGeometryMaterialCanvas0/nativeCPU readable.41 GL checks0/runtime0/console errors0/warnings0.
+- FIRST affected CAD build/type and interop build/type/lint: each exit0/empty stderr. FIRST emitted CPU and browser bundle closure:183 actual emitted JS/0 own source fallback. Selected strict TypeScript5.9.3 NodeNext/noEmit/skipLibCheck:173 own declarations,2830 peer declarations, diagnostics0/sourcefallback0; all35 complete development/published maps retained. This is selected-entry declaration proof, not an all-peer certificate.
+- FIRST headed EMITTED: same complete six-phase flow passed,41 GL0/runtime0/consoleerrors0/warnings0. Root raw-CLI Object.is comparator pins **all six whole native/source/proof/readout/actual buffers/camera and all13,824,000 RGBA bytes**, retaining1024 raw signed-zero values. Only top-level sourceMode/sourceURLs delivery metadata excluded; actual graphs independently verified. No native IDs/numbers/engine resource IDs or request metadata normalized. Low frame2815844611/high1318683790/caller cleanup3583611669; low40174/high40163 Supportpixels/caller71; cold full high frame exact with new distinct resources.
+- Six actual final source/emitted low/high/cleanup photos SAVED AND VIEWED by Root. Own browser sessions closed; own servers intentionally stopped with SIGINT130 (parent KeyboardInterrupt retained).
+
+### First failures and corrections
+
+No first product CPU/build/type/lint/browser gate failed and no product repair was needed. A separate external readonly comparator was first invoked with system Node18.10.0 and failed `JSON.rawJSON is not a function`. Root preserved `comparison-harness-first-failure.json` and ran the SAME comparator with pinnedNode22 via `run_gate.py`; exit0/empty stderr. Original raw browser proof and all30 product hashes unchanged. This invocation failure is not an SDK/native/target failure. Private source/target records and distinct private five-HTTP transport probe are preserved; private proof is separate from product acceptance.
+
+### Scope and next handoff
+
+Display is the complete untrimmed Support, with four original Curves retained as unrendered native siblings. Individual exact Face certificates, native C0 refusals and false Body/Solid/manufacturing flags remain. No clipped fill, UVWorld conversion, triangle reversal, generic Body/Solid/Boolean/WorldXYZ query or publication claim.
+
+Integration adopts ONLY this immutable30-path delta once. Preserve the full actual current README and append EXACT native24-line suffix. Record actual parent/adoption SHA and compatibility scope; native SHA ancestry is not assumed for a scoped adoption. Current composed Root/build/browser/fileSaveOpen/recovery acceptance remains UNRUN in1254/674. #801 remains held; no productpush/PR/npm/deploy/release. Root directly manages Issue/Wiki/roadmap. Pixi1314 independent implementation continues. Next concrete1321 already exists for complete qualifiedBody ingestion; avoid a duplicate or a silently widened old256KiB cap.
+
+Evidence: `/Users/user/.barocss-ai/v3/evidence-1313-loader/` (before-first-functional/native-handoff, source-first/compiled-first, five affected gates, source/compiled-browser-first rawCLI/complete requests/console/photos, source-emitted-compare.json, first external comparator failure and corrected execution). Native product worktree: `/Users/user/.codex/worktrees/exact-lower-strip-face-babylon-1313/barocss`. No current integration acceptance is claimed by these author gates.
+
+---
+
 ## Final measured before-code contract — #1313
 
 Immutable actual integrated parent `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`, managed clean branch `codex/issue-1313-exact-lower-strip-face-babylon`. Baseline10814tracked hashes/all35maps/easylogic, Node22 frozenofflineinstall0, ownCAD/interopdistabsent. Required1253/1261publicproviders actuallyavailable. Exactly30paths under `packages/barocss-cad-interop`: README suffix(Root), seven independent example modules,22literal original files684264bytes. No other old-example imports/provider/SDK/root/lock/policy/map changes.
