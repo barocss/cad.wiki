@@ -2,7 +2,7 @@
 
 Issue [#1233](https://github.com/barocss/barocss/issues/1233).
 
-## Status: IN PROGRESS — private contract/SAT source drafting; result UNMEASURED
+## Status: Native geometry GO — exact Integration adoption pending
 
 Parents [#1226 native diagnostic6096283170](https://github.com/barocss/barocss/issues/1226#issuecomment-6096283170), #1219 retained physical NO-GO, engine#1179/family#660. Duplicate search over all SAT/contact-geometry/manifold title Issues found no existing owner for this measured gap.
 
@@ -51,3 +51,26 @@ SAT feature selector draft is being prepared separately from face and edge const
 1226 is scoped CLOSED after actual merge **fc949bd2dfec1ed85413683fcb59ec59005e3e45**, first parent5a4d02f6, second nativee35c9d76. Physics verified all38 current-base entries absent, exact native/merge/current modes/blobs and native/merge ancestry atcurrente9d9c017. [Closure6096341903](https://github.com/barocss/barocss/issues/1226#issuecomment-6096341903). Native6096283170/66independent encounters/11Python+10Node-pergraph controls and original1219physicalNO-GO remain. **Merged; integration validation pending** under674; no current composed analyzer/UI/file/recovery or physical engineGO claim.
 
 1233 continues from available original APIs and adopted input archive. Exactbase5a4d02f6 → private contract checkpointe1f5c6cc; isolatedcodex/physics-rigid-feature-geometry-1233. SAT selector source drafting is separate from face/finite-edge witnesses. Complete source/degeneracy freeze, newprivate types/build and independent archive geometry trial remain next. No geometryGO.1234 is PLANNED until parent geometryGO and exact adopted interface. No integratedUI/Plannerresponse wait.
+
+
+## Native feature geometry qualification — geometry GO; physical model unmeasured
+
+Exact base **5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0** → native **f12c61bbbcca09cc071e7015933b15457f8ae4df**, five localcommits /50 NEW owned paths only under examples/physics-rigid-feature-geometry/**. Cleanisolated codex/physics-rigid-feature-geometry-1233. Measured**b009a87934532056cef4b4d6698619b627e4d9b8**; immutable fullsource6096470330 and harness-only corrections6096481532/6096494670 preserved. No original package/world/manifold/API/cap modifications.
+
+Actual original CAD/Physicsbuild0, strictprivate types0, finalarchive consumer0. Each graph37analytical controls PASS; source6src0dist, source-repeat6src0dist, genuinecompiled0src6dist; privategeometrySOURCE. Original1219archive27hashedfiles/72acceptedrawstates and1226archive26hashedfiles/workingraw are revalidated. **66SAT-hit instances =57successfuloriginalmanifolds +9originalfirstrefusals**, producing**171witnesses** acrossthreegraphs. All actualfreshselector/originaldetect hit bits, reconstructedrawposes, detachedcopy/key/error/refusal and source-repeat-compiled outputs+rawsignbits agree.
+
+| Original firstrefusal | Actualnewfeature | Points | signedgapm |
+|---|---|---|---|
+| ALIGNED5 b4/b5 | edgeA2×B0 |1|−2.1087686323087212e-5|
+| OFFSET16 b6/b7 | edgeA2×B0 |1|−1.1221057318289912e-4|
+| YAW3 b6/b7 | Bface1 |1|−2.1488644997171953e-7|
+
+Independent raw-quaternion Decimal80/120 scalarbasis/inverseface membership and Gram/KKT finite-segment minimum +allnonzeroSATaxes PASS. Max witnessmembership **5.143346112452214e-16m**, nearestsegment distanceerror2.5671330274834557e-16m, midpoint2.220446049250313e-16m, gap/depthidentity1.563579885095745e-20m, normal2.221629246416479e-16, precision3.062162493067214e-79. Frozen1e-12m/1e-12normal/1e-25precision goals met. Controls includeactualBreference, swapped/containment/touch, duplicatefinaledgepoints, skew/clamped/parallel/nearparallelsegments, invalidsparse/nonfinite/profile/10mguard, copyandrawnegativezero, andfournegativeindependentoracle mutations.
+
+Initial037e7a24consumer exit1 comparingJSON0againstfresh−0 is preserved. Next44cb65a5allninegeometrycases/controls/paritypassed butfinalaggregate exit1 frommislabel66successfulmanifolds ispreserved. ONLY parentJSONzero comparison andharnesscount/artifactserialization changed. Geometry/SAT/reference/controls/tolerances neverretuned. Finalsamebounded consumer completed0; no worldcreated/stepped/candidatecampaign.
+
+Evidence **evidence/native-b009a879/** has30files/29hashes; manifest**06e6eed40da499deeb4b8728f549b346f41e1336beed04201de9bd418cc6e456**. Gzipreports/summary/controls/logs decompress byteexact; rawgeometry fields retain signs, plus graphaudits/provenance/source hashes. Failurelogs/freeze areseparatehistoricalartifacts. Fullnativepaths/clean/baseabsence/source+manifesthashes checkedbeforehandoff.
+
+This is **geometry GO for frozen analytical and archived reconstructed unaccepted inputs**, not generalshapecoverage, uniquephysicalfeature/crossstepcorrespondence, force/stability/publicsolver/cap/full1179GO. Exactsole adoption remains next. Conditional1234 maystart after exactadoption andits ownworld/cache/key/contact/sourcefreeze; no integratedUI/Plannerreplywait. #674 retainsunrun currentintegration screens/files/recovery. No productpush/PR/npm/deploy/release.
+
+[Native proof6096511848](https://github.com/barocss/barocss/issues/1233#issuecomment-6096511848); [sole Integration handoff6096511972](https://github.com/barocss/barocss/issues/674#issuecomment-6096511972).

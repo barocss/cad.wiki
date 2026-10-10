@@ -1,3 +1,7 @@
+## Actual code adoption 1c7408c1
+
+ALL4nativechildblobs independentlyverified; currentRootquery/numeric/UI checks UNRUN/pendingin674. Immutable native6096394701/provider-boundpre1217proof unchanged/IssueOPEN/notpublication. Ownnative/adopted-1229.json/Rootmerge-first1229/merge.json. FirstphysicalTESTfailure/remaining-only proof preserved. No author replay/incomingtaskreply.
+
 # [#1229](https://github.com/barocss/barocss/issues/1229) native receipt
 
 ## #1229 NATIVE COMPLETE — original Surface curvature at a picked parameter

@@ -1,3 +1,13 @@
+## #1239 native complete / next #1244 preparation
+
+#1239 native d5d66558603c72ece79372a35ff7aaf64dce7a54 from immutable1229 cc49f9c9, FOURexamplepaths91/9. [[Viewer-Qualified-Face-Picked-Normal-Angle]] records two picked parameter normals/current fullSourceFace pins/UNCHANGEDoriginalD1-angle reuse/noD2gate. Own FIRST sixmain controls/tenrefusals/physicaltwo clicks/sourcecompiled loss/unavailable ALLpassed/no test-productrepair; genuineC1D1angle90whileD2CONTINUITY refuses. Physicalobserved2publicsamplecalls/2clicks ALLfive modes/manual8+pickedcurvature/chord/pointangle independent. NormalONEcontextGL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096503445; OPEN separateexactadoptionpending/notRootcurrentacceptance/publication. Providersunchanged/CAD1217notconsumed.
+
+NEXT #1244 PLANNED/CONTRACTPREPARATION [[Viewer-Qualified-Face-Object-Tree]]: actualCAD529UI05+540ENG08 source→Face→oneoriginalSurface/fourCurves hierarchy/current copied nativeproperties/explicitparameter pointquery. Currentflat6Face rows and935CadDocumentbodylist differ. No finalhelper-nodeRef-propertyDTO-UI-param-lifetime-budget-paths/code/proofyet; no newSDK/provider/selectionhighlight/privatebuffer/globalIDalias. Nativecurrentpins/publicpairedpoint query/compile+domains suffice. PlannerONLYnew1244title-number-linknotice sent; no completion/status/taskreply. Existing1001 actual999CPU+1000physicalradius gate rechecked unchanged/planned, no POINTSsubstitute. Continue independentreadyownedwork without integratedUI waiting.
+
+## Actual #1229 code adoption
+
+SoleIntegration1c7408c11dde13ee8358e46584754897e54deab1 adopts nativeb3a46827→cc49f9c9 ONEcommit/FOURexamplepaths. Read-onlyALL4nativechildblobs independentlymatch; own1229native/adopted-1229.json/Rootmerge-first-20261010/1229/merge.json. CurrentRootbuild-flow-query-numeric checks UNRUN/pending/#674; IssueOPEN/notfullyvalidated-published. Nativepre1217proof unchanged/currentRootmathdifferent/providerbitguardsmayrefuse; no automaticnumericalUIacceptance. IncomingnoticeRECEIVEDONLY/no reply. SharedprotectedWIPpreserved/Prior1080anomalyseparate-unconfirmed.
+
 ## #1239 BEFORECODE frozen contract
 
 [[Viewer-Qualified-Face-Picked-Normal-Angle]] freezes two current picked normals/original D1 reuse/noD2gate/copiedpins/first self-validation/click dispatch/lifetime/FOURownedpaths/FIRST actual. No code or proof yet. #1229 actual1c7408c1 ALL4childblobs independently checked; currentRoot validationpending.
