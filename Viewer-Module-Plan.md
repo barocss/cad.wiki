@@ -1,3 +1,7 @@
+## #1239 BEFORECODE frozen contract
+
+[[Viewer-Qualified-Face-Picked-Normal-Angle]] freezes two current picked normals/original D1 reuse/noD2gate/copiedpins/first self-validation/click dispatch/lifetime/FOURownedpaths/FIRST actual. No code or proof yet. #1229 actual1c7408c1 ALL4childblobs independently checked; currentRoot validationpending.
+
 ## #1229 native complete / next #1239 preparation
 
 #1229 native cc49f9c9c5946a4337299754add75a41390dd272 from immutable1218 b3a46827, FOURexample paths80/8. [[Viewer-Qualified-Face-Picked-Curvature]] records original D2/native signed units at approximately selected UV/current copied source pins and pinned report lifetime. Own main/remaining physical/sourcecompiled loss/unavailable passed; first physical TEST wrong accessible button name preserved/remaining-only corrected/no product repair. Normal ONEcontext GL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096394701; OPEN separate exact adoption pending/not Rootcurrent validation/publication. Providers unchanged, CAD1217 not consumed.
