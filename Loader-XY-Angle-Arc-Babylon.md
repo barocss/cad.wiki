@@ -1,0 +1,50 @@
+# Original XY angle-arc artifacts in Babylon.js
+
+[Planned Issue1193](https://github.com/barocss/barocss/issues/1193). Status: preparation; final actualparent/primitivecamera/resource/error contract required before productcode.
+
+## Product scenario
+
+An external Babylon.js host loads the exact original CAD signed-sweep XY Arc Source0 and complete saved construction artifact. It shows authored mm/rad intent, original rational native Curve parameters and preserved D0/D1/seam data beside an approximate Line. Original saved artifact and new portable numerical association report are distinct. The host can replace the accepted original, refuse invalid candidates without changing the accepted data/frame, and cold reopen the same original files.
+
+## Duplicate audit and current prerequisites
+
+2026-10-10 root inspected all open Loader titles and all Arc titles plus Loader Wiki roadmap. Existing1162 is Three only;1138 is ordinary uniform section context, not signed-sweep original artifact/portable authority;1160 is selected mixed Source0 Curve edits;548/1158/1176 are CAD providers;1172 is GPU mixed-workplane Arc. No Babylon original Arc consumer card exists. Existing Loader feature cards have native handoffs/current verification follow-ups; #801 is explicitly held and remains outside this task.
+
+Actual CAD1176 new verifier adoptedbe6a902fe4e5bb9f915a93da6e23a8f8249aa071/native18c0dda83df38f019d5550f1bea9fcd013866727→22c0235140b400624a514a8cdd4e0d010d277709; root checkedfourexactnativeblobs/unchangedlegacyprovider/currentancestry. Actual public Babylon uniform wrapper1138 adoptede642cfd416735c108d5f9a2c07957f2dc2a8ccb1, current source read at actualmerge61e14d8db80619153a94adba40bdefe757639a1d. Existing CAD1158/nativeuniform1078 profile code is available. New1162nativebe6→9785a3767df693897929afa0c23a13985b41a701/receipt6095082281 supplies independent Three evidence and a reusable example pattern, not a Babylon proof or required new runtime dependency. Do not cherry-pick providers/nativeexamples into a consumer parent.
+
+Parent candidate61e14d8d contains these actual APIs and35maps; before implementation freeze ONE actual clean merged parent and dynamically preserve its actual maps. Later shared merge/state is checked once at start. Shared current build/UI/file/recovery checks remain separate; code availability does not require Planner approval or a provider demo replay.
+
+## Exact actual input
+
+Same40original CAD1158 files/10cases/124357bytes used in1162; fixed per-file SHA/bytes table in evidence-1162-portable-loader-plan/actual-original-api-preflight.json and old/new1162fixtures. Original source directory /Users/user/.barocss-ai/v3/evidence-angle-arc-cad/demo-output; byte-identical preserved newThree native files under /Users/user/.codex/worktrees/xy-angle-arc-portable-three-1162/barocss/packages/barocss-cad-interop/examples/xy-angle-arc-three-data. Four percase: authored-request.json, actual-curve-source.source0.css, owned-result.json, independent-rational-angle-witness.json. No producer replay, regeneration, normalizedJSON/source/coefficients or fixture rounding.
+
+Cases: positive_multispan_native_c0/noncardinal_positive_single_span/noncardinal_clockwise_single_span/negative_multispan_native_c0/arbitrary_start_full_turn_copied_seam/clockwise_full_turn_copied_seam/exact_authored_cardinal_quarter/authored_minus_zero_cardinal_start/center_radius_angle_changed_request_rebuild/same_request_deterministic_rebuild. Whole original source0/mm onequadraticCurve Model, IDs/request/rawdomain/-0/coefficients/native report/witness/fullturncopiedseam periodicfalse/C0D1actualrefusals retained. Authored radian angle != original dimensionless rational parameter, uniform samples != arclength/uniformangle.
+
+## Actual API / minimum scope
+
+Use publicCAD verifyXYAngleArcArtifact(savedOwned) and validateXYAngleArcArtifactVerification(wholeVerification). Keep COMPLETE verified.artifact recursively Object.is identical to raw saved original; retain a separate complete verification.report with units/fieldRules/limits/actualD1 counts. Exact rawCSS===artifact.source and authoredrequest===artifact.request guards. OriginalSource0 compilation→fullModel→Curve exact; existing native sampler/F64parameters/points/F32positions .001once originalXYZ/nativeperiodic/quality retained. No fresh builder-to-original bit equality. Freshbuilder+oldstrict onfreshresult are same-runtime controls; oldstrict on ORIGINAL saved input recorded accepted/refused separately. Existing Chrome9/10OWNED vsNode10accepted not silently fixed. No Loaderepsilon/Mathreplacement/authentication/globalcircle/manufacturing/generalportability claim; actual provider absolute association rules remain unchanged.
+
+Use existing @barocss/cad-interop/babylon-uniform-curve / BaroCADUniformCurveBabylonLoader(options).parse(source,scene), loadAsync(url,scene,transport). Actual live Scene/useRightHandedSystem:true required. Result retainsfullnative and line:LinesMesh; realgeometry+explicitShaderMaterial captured; registeredScene candidate initiallydisabled. Validate complete CPU authority first, then actualnative/target arrays+metadata/identitypose whiledisabled, enable newcandidate and disposeprevious ownedline/geometry/material BEFORE caller rendercallback. Original native targetpositions copiedFloat32; actual CreateLines index pattern/vertex count/buffers/material readiness frozen after independent real primitive preparation. No new adapter/kernel/exports/degreeprofile/UV/topology/sectionproof/sibling selection/storage/codec/workplane/constraints/Solid support.
+
+## Planned48 owned paths
+
+Onlypackages/barocss-cad-interop/README.md plus sevennewexamples/xy-angle-arc-babylon.html/.mjs/.config.mjs/-fixture/-checkpoint/-observer/-verify and forty byteexact copies under corresponding -data/. No otherSDK/neutral/CAD/GPU/Viewer/package/lock/root/policy edits. RootREADME/contract/evidence/gates; atmost two disjoint helpers/core3 andtarget44. Stop writes before firsthash/gates. Productlocal codex branch, actualparent→child48paths/clean identity easylogic, Integration sole develop/root/lock/policy writer.
+
+## Start conditions and preparation
+
+1. Verify no duplicate native card/newclaim; fixed actual API/provider blobs present in cleanmerged parent; all40original pins retained; maps dynamicunchanged.
+2. Private bounded source actualpublic portable/fullowned/neutral original readiness, genuine Babylon primitives using actual NullEngine only if supported; never mock renderer/Scene/DOM/Math. Node CPU/types/composition evidence separate from real Engine/browser acceptance.
+3. Real headed Babylon9.29/WebGL2 primitive preparation for all10original traces and actual camera+3D caller marker before frozenproduct contract. Do not borrow Three/Pixi camera/handedness conventions or assert unexecuted target/refusal counts. Observe real ShaderMaterial readiness and actualresource lifetimes. Source/newSDK here is existingwrapper, not handwrittenreplacement.
+4. BEFORE any product code freeze final API/proof/readout/targetattributes/index/realcamera/sceneownership/counts/errors/gates/48paths/originalpins in thisIssue and Wiki. Preparation source tree stays clean.
+
+## Planned one bounded completion flow
+
+Real initialpositive_multispan →16genuine original/newportable/core/binding refusals from1162 withactualBabylonpubliccodes verified inpreflight →5realsharedasyncdeltas0/1/1/1/0/getter0/standingcallerErroridentity →remaining9originals →cold finaloriginal usingfreshfourfiles+actualpublicsourceURL →dispose twice. If realSceneguard/buffer/material requirements require additional bounded controls, freeze measuredrecipes/counts beforecode; no fabricatedtargetfault or partialallocation case.
+
+Target population planned11normal line/geometry/materialsets/peak2/live0/callback12/eachcapturedowneddispose1; no extraallocation forportableCPUproof. Alloriginal10actualtracesvisible and individual changed/equal/signedzero/copyseam witnesses observed. Refusal preserves fulloriginalartifact+separateverification/report/native/readout/targetarrays+refs/Scene meshorder/pose/callerCamera/Engine/canvas/fullRGBA. Foreignreplacement/children cleanup follows existingcapturedwrappercontract and measuredactualpeer API. Caller resources remain live; optionalprimitive-focus population separate from host11. No reuse of Three11pairs as Babylon lifetime proof.
+
+Initial40+fresh4=44realHTTPbyteSHApins;48fileHTTP=44pins+3progress+1publiccoldURL;7ledgerread observations separate. CSStext/plainUTF8/exactContentLength/fataldecode/rawSHAs; concurrentcompletionorder notfixed. Coldwholeoriginal artifact/separate verification/native readout/F32positions/actual indexbuffers/frameRGBAexact; originalnative data readable afterownedcleanup.
+
+Source Node22 data/publicCAD+neutral/Babylon CPU wheregenuine environmentworks +esbuild actualsource consumer/browser/config graphs withowndistabsent. Source genuineheadedBabylon WebGL2 entireboundedflow BEFORE ownbuild. ActualCAD andinterop build:library; genuinepublishedJS/newartifact/publicBabylon types strictNodeNext/noEmit/skipLib/normalpeerresolutions/noownsourcefallback/dynamicunchangedmaps. Affectedinteroptype-check/lint firstonce. Freshactualsavedpublishedbundle browser ONEbundle/0ownsourceURLs backedactualmetafile, samewholeoriginal/readout/cold/resource/frame flow. Record realGL/errors/warnings/environment404, visuallyinspectedinitial/authored/cold/native+portable/cleanup screenshots. Preservefirstfailures+scopedrepairs/rawoutputs beforecorrected gates.
+
+Completion: cleanlocal native exactparent→child48paths, all48hashes/pins/protectedfiles stable, actualcommands/cwd/exits/stdoutstderr/type+browsergraphs/coldfiles/ownership recorded inthisIssue andONE674nativehandoff. Native/adoption/currentintegration/file-recovery/publication separate; keepIssueOPENuntilrequiredcurrentchecks. DirectWiki roadmaps/spec/issue state; Plannernewcard/majorresults only, noassignment/approvalwait. No productpush/PR/npm/deploy/release/fullsuite/providerdemo/packed801 run.
