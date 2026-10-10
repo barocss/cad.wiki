@@ -1,3 +1,13 @@
+## Root confirmed scoped local adoption — #1314 CLOSED
+
+Actual adoption `9174fbf3d6f804eb1e6679bdbc3d9d17e67148c7`, single parent `ed8c545b76480aff2c7b37a594856cea576f64a9`. Native immutable `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4` → `9905c048672ed1fde3c6574414c9feebb81b5476` preserved. Root's bounded read-only audit confirms29 exactnewblob IDs/nativeSHA pins, EXACT30pathdiff, actual CURRENT FULL README plus EXACT24line native suffix once and prior1313suffix once, all35 complete development/publishedmaps and six actual providerblobs. NativeSHA is NOT ancestor; exact scopedbytes establish this adoption. No author/provider replay or extra gate.
+
+#1314 implementation leaf CLOSED under merge-first ownerlifecycle. Native firstsource181CADneutralONLY differs from realheaded182source0dist/Pixi7.2.4/Pixi3D2.5/WebGL2 sixphases and emittedwholeequality/cold/lifetime/42GL0/13,824,000RGBAbytes/352-0/6photosSavedViewed. PrivateCLI/eval/Pythonfailures retained; no firstPRODUCTfailure/repair. UNTRIMMEDSupport/nativeUVCPU; noBody/Solid/Boolean/membership/packed/registry claim. CurrentcomposedRoot/build/browser/fileSaveOpen/recovery remains UNRUN #1254/#674; this closure does not complete those checks. #801held/no productpush/PR/npm/deploy/release.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1314-loader/adoption-audit/summary.json`; native6098100308/ONE6746098100515. Root directly managesWiki/roadmap and proceeds existing1321 from actualadoptedCAD1301 with scopedbefore-code privatepreparation.
+
+---
+
 ## Native complete — #1314 original exact Face in Pixi3D
 
 Immutable actual parent `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4` → native `9905c048672ed1fde3c6574414c9feebb81b5476`. Clean managed `codex/issue-1314-exact-lower-strip-face-pixi3d`; **30 paths / 413 additions**,29 new independent example/data paths plus EXACT24-line README suffix. Final Issue6097926352/Wikif3e9150 contract preceded product edits. Root+three transient helpers used all four slots with disjoint ownership. All30 product hashes match BEFORE-FIRST-functional snapshot;10813 unowned tracked hashes, all35 complete public maps and22 literal original files/684264bytes preserved.436 generated files pinned. No old-example imports or shared/SDK/CAD/GPU/Viewer edits.

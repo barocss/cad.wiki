@@ -482,3 +482,14 @@ The current Render continuation can compose these bounds with existing viewport 
 ### #1319 query provider now merged
 
 [Exact region-query adoption](GPU-Source-Qualified-Face-Scene#exact-region-query-adoption--1319) records `ed8c545b76480aff2c7b37a594856cea576f64a9`, four exact reconciled paths and preserved whole #1287/XYZ/mm/false Body authority. Code availability is established; integrated runtime and GPU trim/ray/pixel consumers remain separate. This does not establish a new READY GPU requirement or justify replaying completed provider flows.
+
+
+## Actual Source1 Frame consumer decisions — #1323
+
+[Render #1323](https://github.com/barocss/barocss/issues/1323) now owns Frame all / Frame selected. Its initial body mentions pending #1320 adoption; [current correction6098125370](https://github.com/barocss/barocss/issues/1323#issuecomment-6098125370) supersedes that wait with actual `dd6f3a1263d1dff4ef247d4316bbb94f3d7094ac` availability. Proposed eight Render paths are not a completed before-code freeze or implementation receipt. The scope is Source1 only; Source2, CAD and general mesh framing are excluded.
+
+For selected original IDs longer than48 characters, compose `prepareSourceSceneBounds({sourceVersion:1, source})` with a full-ID lookup in its returned objects. The optional provider selection input still has its frozen1..48 limit; requesting all does not shorten or rename compiled original IDs. This uses the accepted original source and provider authority, without a new GPU API or cap change. Missing or stale original IDs must retain the previous local view according to the consumer's actual transaction contract.
+
+Render owns backing aspect, current view orientation/FOV, visual margin and legal camera/clip fitting. Existing camera bounds alone do not prove visibility: actual Source1 scene-view lowering stops radial travel at `min(100, far)`. Root's read-only `src/compiler.ts`/`src/scene-view.ts` inspection confirms the100 limit and clip expression. Framing must retain prior local camera/source/history on geometric or camera refusal; no extent clamp, source rewrite or claimed Float32/pixel/rigorous containment. Frame changes viewportCamera only, while explicit Set scene camera remains separate. Raw pending source/object/key fields, authored camera/clip/history and Save bytes stay within Render's preservation contract.
+
+Future consumer acceptance remains Render-owned: independent eight-corner projection/radial controls, all/selected/empty/long-ID/range refusal, actual default Source1 renderer, retained raw fields and source/history, unchanged Save bytes and fresh Open. GPU native #1320 evidence is reused, not replayed. No GPU implementation gap is established by these decisions; graphics denial and Source2 lifetime gates remain separate. A separate initial Wiki-tail lookup used the source checkout and failed; reading the actual Wiki checkout resolved it, without product or gate changes.
