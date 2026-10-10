@@ -53,3 +53,8 @@ Support: exact clip0/request0 metadata, XYZW dimensionless Number local keys, se
 Qualified immutable CPU delta ready for sole Integration serial adoption. Native completion does not close required integrated validation. Next independent E5 owned task proceeds immediately: positive nonuniform local-scale keys. Actual clean current public control confirms originalchildX2 -> literal parent scale[2,3,4] childX4, original retained/publicsamplerabsent; validchildX11 -> parentscale100 gives actual TRANSFORM refusal. Freeze exact source/reference/range/work/diagnostics and ONE normal/world/ray/file flow after duplicate checks, no unrelated consumer/GL wait.
 
 Native [receipt6096259985](https://github.com/barocss/barocss/issues/1227#issuecomment-6096259985); immutable qualified handoff delivered once, tool acceptance is not read/adoption.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration delivered merge048a025b59d5826dd97569a4bf0159f0447df4a4 for exactnative6f242adf->3a056c0f. GPU independently checked native ancestry and all FOUR final module/index/manual/example blobs equal. Stage **merged; integration validation pending** under674. No native receipt replay, no uncommitted following scale WIP adopted. Actual currentRoot/consumer/GL/publication remain UNRUN. Positive scale1231 proceeds from its own fixed clean parent.

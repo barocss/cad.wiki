@@ -217,3 +217,15 @@ Immediate next E5 authoring need: positive local-scale keys. Actual clean3a056c0
 ## READY E5 positive scale source implementation — #1231
 
 [Owned Issue1231](https://github.com/barocss/barocss/issues/1231), [exact scale grammar/API/ranges/work/diagnostics/ONE flow](GPU-Engine-Scale-Clips). Clean3a056c0f actual source control confirms existing nonuniform scene transforms, originalretention/missing sampler and actual selectedworld1100 refusal. All-state995/1107actualnativeadoption checks keep oldnative mm display/Viewer/CADeditor/signedCanvas2D/Motion ownership separate. Local dimensionless positive0.01..100 linear scale keys, unchanged scene0/world/normal/Float32 validators, TWO bounded providers and original+derived+cold provenance. FOUR isolated paths; rootcore/final receipts/helpernewexampleonly. Planner informed only new1231 number/title once. Root continues implementation immediately; runtime/native completion not yet claimed.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration delivered merge048a025b59d5826dd97569a4bf0159f0447df4a4 for exactnative6f242adf->3a056c0f. GPU independently checked native ancestry and all FOUR final module/index/manual/example blobs equal. Stage **merged; integration validation pending** under674. No native receipt replay, no uncommitted following scale WIP adopted. Actual currentRoot/consumer/GL/publication remain UNRUN. Positive scale1231 proceeds from its own fixed clean parent.
+
+
+## Positive scale native complete; E4 transparency next preparation — 2026-10-10
+
+#1231 clean3a056c0f->c9ce1e30, ONEcommit/FOURownedpaths, FIRST build0/786.2KiB/syntax0/ONE source-public-fileflow0,34accepted/96refused/getters0/proxyreflections2/81exports/GLfalse. [Exact native receipt6096328730](https://github.com/barocss/barocss/issues/1231#issuecomment-6096328730), [full contract](GPU-Engine-Scale-Clips). Originalslopedquad independent worldnormal/ray/bary/UV/sharedbounds, allTHREE explicit translation/rotation/scale source-service provenance/coldrecords, originals/frozen/callermutation and selectedrealFRAMEworld1100 refusals pass. Source geometry/native mm pose1107 unchanged. Sole Integration handoff delivered once; adoption/currentRoot/consumer/GL/publication separate.
+
+Next concrete E4 roadmap preparation: material transparency, currently opaque-only engine. Actual shader/pixel/resource/lifetime native1183/1184 gates remainunrun, exact policy refusal6094863823 preserved. Prepare bounded opacity/source/blend/order/ownership/resource contract and one future browserflow with actual missing dependencies; do not call graphics READY or fake GLsupport. Readonly generic box factory assessment found no publicfactory, but no concrete mesh-authoring caller: actual1210 consumer remains working SDFSource1 primitives; no speculative duplicate box card. Completed TRS services already compose correctly, and scalar mix/division/abs/minmax/smoothstep/radians/power current existing grammar receipts stay preserved without replay.
