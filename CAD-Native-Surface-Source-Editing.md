@@ -1,6 +1,6 @@
 # Native Degree-Five Surface Source Editing
 
-Status: selected [#1147](https://github.com/barocss/barocss/issues/1147), source-backed next native CAD candidate; exact API/limits/one-flow contract not yet frozen and no code/pass. Wiki539ed72 published before Issue. Selected after #1139 native completion. Parent #537/#503/#660 and SURF-01 original coefficient authoring. This complements the actual complete original Curve writer #1134 and enables editing native degree5 Surfaces such as the current #1139 output.
+Status: selected #1147 exact native contract frozen; implementation in progress, no pass yet. Parent9e97d402/native1139; oldprofiles unchanged. #1148 workplane Sketch remains queued.
 
 ## Actual current gap and duplicate audit
 
@@ -27,3 +27,12 @@ Four owned paths: one new CAD helper, index barrel, packageREADME, one new nativ
 Actual genuineU/Vdegree5 Surface (includingU5/V1 piecewise output coefficients) and maximum16x16 grid/256pole/1024changedfields; nonzerooriginaldomains/unrelatedCurve+Surface/originalsiblingmetadata/UnicodeCRLF/-0/noop/coordinate+weight edit, filecoldreopen/reedit. Independently compare literalASTpaths/sourcepatches/wholeModels/selectedcoefficients and realNativeD0/D1. Exercise realC0/arithmetic/samplefailures, nativecoords/weights/degree/count, requestedduplicate/index/budget/sourceexpressions/copy/getter/ownedtamper and atomicpriorfile/result retention. No old producer replay, new kernel, broad reader/packed/browser campaign or release.
 
 Native editing success does not update a live document revision, rebind qualified topology, regenerate a consuming Solid, or certify GPU/Loader/editor adoption. Existing source-qualified geometry/consumer references remain their own contracts. General curved/rotated/cylindrical Boolean, smooth independent-weight loft, persistent topology naming, assemblies and publication remain in their existing parents.
+
+
+## Native Surface whole-source editing contract frozen — #1147
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1147#issuecomment-6093519732) starts fromnative9e97d402517487c04c38cdda536ddaf83d9418f4, four ownedCAD/example paths and runtime4/type4. The additive Wide operation owns actualnativeU/V1..5/grid2..16/256pole/1024field semantics with fulloriginalSource0/AST/IR/lexeme/exclusiveUTF16scalar proofs. Old619/1071/Curve1134/loft1139/math/compiler/consumers remain unchanged; no olddegree3report cast.
+
+Every requested field includingno-op binds exact originalbits. Only genuinely changedliterals useexistingdecimal/privatepatch/candidatewholeModelcompilation, preserving header/metadata/order/IDs/siblingCurve+Surface/degrees/knots/domains/grid/commentsUnicodeCRLF/unalteredsignedzero. ActualneweditedSurface validation1/originalcompile1/candidatecompile1/domainquery1/9originalUVpairs18D0hard/18D1attempts with realC0/arithmeticunion. Narrowduplicateparameters retainednotperturbed; nofakeDerivative/globalerror/Solid/display/recipebinding claim. Source262144UTF16UTF8/model16/copy1Mdepth64/1024patch andliteral512 caps andatomicpreviousfiles are frozen.
+
+Oneprimaryaffectedbuild/new actualmixedSource/API/request/fulloriginalcandidatefiles/cold/owned/compiled/declaration flow includesgenuineU/V5/16x16/1024changedfields/coords>10000butwithin1e6, validSourcegrowthbudget, UC0VC0/arithmetic/nativeD0failures andeditedpiecewiseloftSource withunchangedCurve siblings butinvalidoldLoftrecipe. HelpersSTATICONLYtwo disjointpaths; actualcommitidentitypinnedandverified. Implementationinprogress, no1147nativepass. #1148 remains queued.
