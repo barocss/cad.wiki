@@ -659,11 +659,11 @@ The existing ten-minute Execute monitor now checks the CAD Issue queue and actua
 #1190 is adopted at96e9c260 with all native paths/blobs checked. Shared execution remains pending. Before creating its next child, CAD checks existing637/638 circle-wall sections and1069 exact single-Bezier sections so the next task fills a real curved-intersection/UV-trim gap. A roadmap requirement stays open until its complete declared outcome is verified.
 
 
-## Next actual curved-intersection child — #1201
+## Original curved-intersection checkpoint — #1201
 
 [#1201](https://github.com/barocss/barocss/issues/1201), [original multi-span V-linear Surface–Plane section](CAD-Multispan-VLinear-Plane-Section), was created after source and duplicate checks. It extends the single-Bezier whole-model-gap provider to original piecewise Surfaces and global World/dual-UV curves. Existing637/638 circle-wall sections are preserved and are not counted as missing. A noncircular warped Surface is the independent construction control. Exact derived-weight representation and global work limits remain explicit admission constraints.
 
-This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. General Boolean remains open. #1201 is in contract preparation; no intersection result or consumer support is claimed yet.
+This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. #1201 native03d28fbf passed its affected build and five-family source/file/public-emitted flow, and is adopted at0f404ec671d120384200d47eb340af770b35e022; current integrated and consumer checks are separate. CAD2 next completed bounded trim candidates #1212 at75dfdd49, with actual build/flow after preserved domain refusal. [Trim manual](CAD-Multispan-VLinear-Plane-Trim) records admission and failure limits. Multi-span material classification, valid embedding/topology, Solid and general Boolean remain unfinished. Planned Loader #1213 consumes sections and does not imply trim or consumer support.
 
 
 ## Bounded current #1190 completed while merge queue had no ready handoff

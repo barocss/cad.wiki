@@ -1,5 +1,13 @@
 # Complete-patch warm cache model
 
+## Current result — merged; private model NO-GO; integration validation pending
+
+Native63aeed09 →5d38b67e is adopted at `584d742dce9f0d1a173a5960740367ea62fe1bdb`. [Actual #1204 native receipt](https://github.com/barocss/barocss/issues/1204#issuecomment-6095663431). Saved source/source-repeat/compiled measurements retain finite-floor failures at ALIGNED799, OFFSET504 and YAW604; numericalGO and fullModelGO are false. Campaign exit0 means the experiment ran correctly, not that the model passed quality. These private examples do not change the public solver/API/cap. Refinement, cost and browser checks were not executed. Current integrated validation stays pending #674.
+
+[#1209](https://github.com/barocss/barocss/issues/1209) is an independent held-row velocity diagnostic on existing #1197 archives. It can distinguish velocity and geometry terms, but does not certify the cause of #1204 failures or stack stability. The original READY contract below remains historical.
+
+---
+
 Issue[#1204](https://github.com/barocss/barocss/issues/1204). Parent [phase diagnostic](Physics-Rigid-Velocity-Diagnostic).
 
 ## Status: READY — one private model question; no public solver approval
