@@ -540,3 +540,12 @@ Native complete, handed once for Integration. No local adoption or sharedNode22/
 ## Local original Curve source writer availability — #1134
 
 Native436f8d291d53abe538f3b51bf6b891a0d5253df5 is adopted at local develop6cb37048c08ee5c99266111d4fd710636b38e25f. CAD checked exactly four first-parent changed paths and all resulting blobs match the native child. Status: **merged; integration validation pending**. NativeNode24 first10case/49refusal/getter0 flow stays separate from Integration's ongoing affectedRootNode22 checks; CAD did not rerun those. ActualGPU1144 code dependency is available, but CAD source262144/object16 profile differs from GPUsource65536/object4/sample129, so native edit success does not claim consumer acceptance.
+
+
+## Prepared constructive workplane Sketch candidate — #1148
+
+Planner added [#1148](https://github.com/barocss/barocss/issues/1148) after publishing [workplane Sketch specification](CAD-Workplane-Sketch-Document). Current#1147 native degree-five Surface source editing remains selected for contract preparation. #1139/#1134 native/merge receipts are preserved; this new candidate is unimplemented and does not change the current order.
+
+The missing authored wrapper combines actual583localXY intent and958nativeaffine Curve transformation with a named proper plane, arbitrary orientation, explicit original-profile→worldCurve bindings, full original/transformed children and bit-faithful authored file reconstruction. Frame unit/orthogonal/determinant residual and numerical admission/aggregate source/copy/work caps must freeze before code. A signed-axis-only replacement leaves the arbitrary-workplane requirement open. Source-frame acceptance is bounded numerical evidence, not exact global rigidity/manufacturing.
+
+Actualrectangle5poles/knots[0,0,1,2,3,4,4] yields9observations with3nativeC0refusalpairs and6evaluated pairs; actual958accepts matching before/after refusal states. Polyline64fits127observations. Keep actualchild proof/closingcorner occurrence and authoredpoint/source bindings, not fabricated tangents. OldSketchIDs64 versus affineCurve/worldIDs48/XYZ-knots10000 remain real intersections; no silenttruncate/rename/providerrelax. Local profiles/lifecycle require explicitbinding repair, and empty intent stays genuinely empty. Face/Solid/constraints/liveUI/persistentnaming remain outside the native proposal.
