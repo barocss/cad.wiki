@@ -45,3 +45,7 @@ Step196detachedprojection returns angle0.797128646551988rad with independent res
 ## Immutable native receipt
 
 Measured3245bf5a → native **4e4f307097eb54b9173552edad68a704457a7f76**,2commits/44onlynewownedpaths/clean. Manifest4053c025ac041b468f6b68fafd676b4fce382ede58f11b9d9f82edf2c8075fe0,27artifacthashes/28files. Root verifiedallartifact/decoded/sourcehashes and addedpathset. [Native receipt](https://github.com/barocss/barocss/issues/1294#issuecomment-6097592143). Build/types/oneconsumerexit0. Controls25independent/17typed/10archive pergraph;source8originalsrc/compiled8genuineemittedhelpers. Maxoriginal/reference mathdelta1.439070499421966e-17,Decimalalgebra4.377246663946343e-80 (atan2separate). DiagnosticGO is distinct from physical1279repair/10sGO; actualadoptionpending.
+
+## Next candidate
+
+[#1309 coupled hinge reference](Physics-Rigid-Coupled-Hinge-Reference) defines one clamp/held-orientation/COM-preserving anchor correction and an explicit velocity/reaction rule. It tests original196/197archives and independentpose/momentum controls first. The law is untested; no extraoriginalpasses/tolerancetuning or worldrepairclaim. A laterworld/motorconsumerrequiresitsownIssueandGO.
