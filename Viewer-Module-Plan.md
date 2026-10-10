@@ -1,5 +1,10 @@
 ## #1369 first-mount API code available; required graphics still blocked
 
+## Ready independent assembly instance chooser — #1418
+
+[Before-code host contract](https://github.com/barocss/barocss/issues/1418) and [[Viewer-Assembly-Instance-Choice]] freeze THREE existing assembly-example paths. Stage any1..4 of the six complete original instances, Apply with ONE existing loadAssembly or Discard. Existing hardcoded four-instance host cannot admit the omitted parent/xyz_order_root physically. No new SDK/provider/helper, authored editing, first material mount or old997 campaign replay. Full-content/epoch/stale-row pins, private native options, truthful fitted camera, retained draft on refusal, CPU stage/Discard after loss/unavailable, GPU Apply blocking and scoped actual source/ALL-compiled/physical gates are frozen before code.
+
+
 ## Independent mounted source adoption — 2026-10-11
 
 - Actual Integration `0c2bfb5faac797e97f728609a5d29a4b6b24330b` adopts native `d59e3773` -> `2181c03e` from actual parent `e43885c9`.
