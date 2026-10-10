@@ -1,3 +1,13 @@
+## Next operation/lifetime preparation after CPU completion — not frozen
+
+Private `evidence-1369-viewer/native/next-operation-lifetime-prefreeze.md` maps actual owned d59e3773 routes. Proposed additive doc-only `replaceNativeSceneAppearance(input:ViewerNativeSceneAppearanceInputV1):void` would reuse the completed pure preparation with immutable constructor units/background. Existing mounted V2 nonempty and Viewport empty/nonempty expose real updateFrame; full first mount from no backend/other modes still needs actual1375 complete-frame ABI and graphics qualification. This is preparation, not an implemented operation or supported overload.
+
+Before code, freeze accepted light across later camera/fit/pose/visibility/material/legacy load/Clear routes; source/material/light and URL generation must commit only after successful presentation. Freeze selection/layers/native-provenance commit, recoverable versus fatal ordered causes, hostile Proxy re-entry scope check and separate host File-intent policy. Reconcile full-inventory palette assignment with later present paths: current present assigns palette after filtering, while pure preparation assigns before filtering. Preserve current mode behavior through an explicit new-mode policy.
+
+No proposed mount export is imported, sequential empty bootstrap/update is not one complete first presentation, and no private PARAM file becomes Render authored Save/Open. GPU author783b0e72 still has only qualified CPU preparation; fresh source/emitted check found no mountPrimitiveSceneFrame/mountPrimitiveViewportFrame. Shared sourceCPU is present but ignored dist still lacks its marker. No browser/denial retry/currentRoot runtime/pixel/resource claim. Whole1369/1375 remain OPEN. Root must choose exact delivery slice and lifetime policies before publication/code; this note is not the before-code freeze.
+
+---
+
 ## #1369 native CPU preparation completed; full transaction remains OPEN
 
 [Qualified CPU receipt6100644042](https://github.com/barocss/barocss/issues/1369#issuecomment-6100644042) binds native **d59e3773f2a0de531928489868be2bb2a766c781**, direct own GPU CPU alignment70ad1c5d. Before-code freeze6100491149/Wiki19443940 preceded FIVE Viewer/CPU-example paths,624 insertions. Root plus THREE transient helpers implemented separate core, example and private verification files. Exact runtime export `prepareViewerNativeSceneAppearance(input,context)` and THREE public types are available in own source/emitted build.
