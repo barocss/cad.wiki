@@ -1,3 +1,9 @@
+## Before-first-gate example observation clarification
+
+Final contract6093339072/Wiki15b8a09 precedes implementation. Browser verifies full RGBA/caller Camera/Stage after **each** genuine refusal through optional synchronous observer `host.runRefusals(asset,afterRefusal=()=>{})` and `host.runTransportRefusals(url,afterRefusal=()=>{})`. Host invokes it after its complete retained-state checks and actual receipt; no target/core API or ownership expansion. Browser records actual ResourceTiming world-request delta for each of five transport recipes separately from original-file reads. Per-instance caller/target children survival means alive and detached after owned container destruction; no parent preservation promise. No first product gate has run.
+
+---
+
 # Final before-code contract — #1142 Pixi3D uniform original section
 
 Actual clean merged parent **783f14493b9b42c042a9e807bac6adf7299e0bf2**, managed `/Users/user/.codex/worktrees/section-uniform-pixi3d-1142/barocss`, branch `codex/issue-1142-section-uniform-pixi3d`. Common #1069/#1078/#1089 public APIs are present; unmerged #1138 is not a dependency. Current AGENTS/HANDOFF and easylogic identity checked. Node22.22 offline frozen ignore-scripts install0,9.3s/stderr0; clean tree, own CAD/interop dist absent. Private baseline pins every tracked original file. Product edits and first product gates have not begun.
