@@ -523,3 +523,10 @@ Current own native bounds and renderer/picking checkouts are clean. No new READY
 ## READY code-only shared-backend picking continuation — #1095
 
 Actual Render click request in #1029 now establishes a concrete need beyond the earlier no-new-requirement snapshot. [Before-code freeze6098449752](https://github.com/barocss/barocss/issues/1095#issuecomment-6098449752) owns six isolated paths from unqualified1297 parent `e8f0fb3b`, preserving1095 donor `93849abd`. Common-backend identity cache/compiler/facade reconciliation is code-ready; it does not imply any renderer qualification or adoption. Root continues backend/public/manual; helpers own compiler and focused source qualifier separately. No new Issue, kernel, callback/strategy or fake geometry route. Original required graphics proof remains genuinely denied and user-owned52215 is preserved.
+
+
+## Code-only picker checkpoint and READY independent material evaluation
+
+[Source1 shared-backend receipt6098554570](https://github.com/barocss/barocss/issues/1095#issuecomment-6098554570) completes code/build/source flow at2b688342, but actual shader/pixel/lifetime remains blocked by [new same-target denial6098592704](https://github.com/barocss/barocss/issues/1095#issuecomment-6098592704). The live original listener and user recovery answer are preserved; no fake availability, bypass or qualified handoff.
+
+Existing [1331 before-code freeze6098575923](https://github.com/barocss/barocss/issues/1331#issuecomment-6098575923) now implements a real public binary64 authored-material evaluator from qualified9f2a445d, FOUR isolated paths/THREE additive runtime exports. Root owns module/public/manual and final gates; flow helper owns one new qualifier, numeric helper supplies independent controls, and independent1334 recovery planning remains read-only. Exact source/profile/UVsign/uniformzero/unsafe-name/causes/two-snapshot/visit policies are frozen in [complete CPU contract](GPU-CPU-Material-Evaluation-Plan#ready-before-code-freeze--public-authored-material-cpu-evaluation-1331). No new Issue or unrelated consumer wait.

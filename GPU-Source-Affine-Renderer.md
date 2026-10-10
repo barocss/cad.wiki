@@ -93,3 +93,10 @@ Exact owned continuation: #1297 CODE_IMPLEMENTED / BUILD_AND_SOURCE_ADMISSION_PA
 ## Source1 picker reconciliation before code
 
 New actual [owner click requirement6098395343](https://github.com/barocss/barocss/issues/1029#issuecomment-6098395343) justifies an existing #1095 continuation. [Exact six-path freeze6098449752](https://github.com/barocss/barocss/issues/1095#issuecomment-6098449752) and [complete shared-backend contract](GPU-Rendered-Source-Object-Picking#before-code-freeze--source1-picking-on-the-shared-backend) preserve parent `e8f0fb3b` and donor `93849abd` in a separate isolated branch. Root ports Source1 identity cache/resource lifetime into the common backend and restores its exact public facade; compiler/flow helpers have separate files. Source2 gains no picker or new profile, current original coefficients/shaders and recovery remain unchanged. Both branches' graphics qualification remains blocked; no unqualified adoption/handoff or browser retry.
+
+
+## Common backend picker code stage and current denial
+
+[Source1 reconciliation6098554570](https://github.com/barocss/barocss/issues/1095#issuecomment-6098554570) records clean `e8f0fb3b` -> `2b688342`, six owned paths/FIRST build0/837.4KiB/syntax0/ONE source-emitted-compiler-file flow0,101exports16accepted16refused/getter0. Source2 has no picker; visible/affine lowering remains text-equal to the actual immutable parent. ActualGL/pixels/instances/lifetime remain false. Parent1297 and donor1095 histories are preserved; no qualified renderer handoff/adoption.
+
+[Current exact-target denial6098592704](https://github.com/barocss/barocss/issues/1095#issuecomment-6098592704) follows a fresh owner confirmation that the same URL opens in Codex IAB. No matching tab was found; ONE browser3/original52215 create again refused admin-policy verification before access. User-owned PID53235 remains live/unchanged; no tab/console/GL/pixels/bypass or alternative origin/tool. No further retry until actual policy recovery. Independent1331 CPU evaluation continues from qualified9f2a445d.
