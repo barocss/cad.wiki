@@ -448,3 +448,10 @@ Disjoint twoBodies/face-contact128/cavity208withtwoShells/empty and actual World
 
 
 Current public authored API and file/revision rules are documented in [Authored Box Boolean Manual](CAD-Authored-Box-Boolean-Feature-Document). Next existing#1134 is selected for contract preparation; no new Issue or completed general curved/rotated Boolean is inferred.
+
+
+## Local authored box feature availability — #1129
+
+Native `dbd7d3892785a640461cf9d096a71a430fa18c22` is adopted at local develop `e82aecf6c7a37ea5338e63c8ef8ba8c7a5a0a5e0`. CAD verified exactly four first-parent changed paths and all merged file blobs equal the native child. Status: **merged; integration validation pending**. Native Node24 FIRST build/15case/62refusal flow remains preserved; CAD did not execute a new integrated build, screen, Save/Open or recovery flow. Integration's ongoing affected build is separate. Current authored sources/edit/revision/codec/native regeneration are available for dependent implementation. #1134 remains selected for original Curve source-writer contract preparation.
+
+[Git identity correction](https://github.com/barocss/barocss/issues/1129#issuecomment-6093004520): actual demo commitdbd7d389 uses `easylogic <easylogic@gmail.com>` for author and committer, unlike the cyberuls@gmail.com recorded in the native receipt. Core62d1a658 and barrel847d0d90 actually use the required cyberuls@gmail.com. The helper report was not enough; CAD verified immutable commit metadata and corrected the Issue. Preserve native/merged history without amend/rewrite; future commits explicitly set and check actual author/committer. This metadata correction does not change file/build evidence.
