@@ -173,6 +173,8 @@ This table is distinct from Verified local completion above. No current integrat
 | [#1113](https://github.com/barocss/barocss/issues/1113) | `6a04c2bfea969c438fa6453e98dd54881a414d0a` | 9 Render paths; full native-file inventory/explicit Surface/atomic draft asset import | [receipt](https://github.com/barocss/barocss/issues/1113#issuecomment-6090915005) | Pending current builds/source/CUA import/files/refusal/Help/recovery |
 | [#1112](https://github.com/barocss/barocss/issues/1112) | `3cf860756a1ef4a26fdf3d2f904e4deee2a43336` | 4 CAD paths; declared uniform-density integer-cell mass/centroid/inertia and exact conversion bounds | [receipt](https://github.com/barocss/barocss/issues/1112#issuecomment-6091997981) | Pending current CAD build/source/compiled/cold-file checks; physical material/pose separate |
 | [#1117](https://github.com/barocss/barocss/issues/1117) | `27288bad979d1d11b408a47e06f1fddc2972c0c5` | Exact new3-path aggregate; validated separated/contact CPU buffers, original1111 not replayed | [receipt](https://github.com/barocss/barocss/issues/1117#issuecomment-6091998317) | Pending current build/NEWCPU flow; native actualGL:false |
+| [#1116](https://github.com/barocss/barocss/issues/1116) | `7ff00c2b9d59ff089f06916474bfe8e258bd9446` | 11 CAD Editor paths; selected extrusion construction estimates and explicit inspector | [receipt](https://github.com/barocss/barocss/issues/1116#issuecomment-6092061381) | Pending current builds/UI/qualified reads/Help/files/recovery |
+| [#1008](https://github.com/barocss/barocss/issues/1008) | `1713840d7d0b34239580dbcac29aab3635b79ee0` | 5 pinned Pixi SDK paths; current source-default documentation preserves previous SDK/guard/host sections | [receipt](https://github.com/barocss/barocss/issues/1008#issuecomment-6092061789) | Pending current public source types/CUA host; native compiled proof historical |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -198,7 +200,7 @@ These are open674followups, not unexecuted passes or code dependency blockers. N
 
 ### Current serial integration checkpoint — 2026-10-10
 
-Current local develop: `27288bad979d1d11b408a47e06f1fddc2972c0c5`. The earlier 12 verified scopes remain separate from 39 merge-first code Issues with pending integrated checks.
+Current local develop: `1713840d7d0b34239580dbcac29aab3635b79ee0`. The earlier 12 verified scopes remain separate from 41 merge-first code Issues with pending integrated checks.
 
 - [ ] #1093: current whole-source Surface edits, complete inventory and genuine native Save/Open/re-edit, refusal/history/draft/focus/recovery. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086290126).
 - [ ] #1092: current library build and pure mixed source/API/qualification/cold-file checks. Native `actualGL:false` and `appMixedMode:false` remain explicit. [Tracked follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499). Actual mixed app acceptance belongs to #1099.
@@ -264,7 +266,15 @@ Assigned authors and Planner received exact notices after each merge. Tools acce
 
 Assigned CAD/GPU andPlanner notices were accepted bytools; read acknowledgment andnewRootbuild/UI/file/recovery are not inferred. Existingrender/kiosk hashes areunchanged; no productpublication/monitor/worktreecleanup followed. Theolder1111positiveprofile entry remains its historicalscope; current1117is the separate expanded-domain adoption.
 
-Next existing candidate: open #1008, pinned public-export Pixi3D SDK host. Its exact native range and current source-default mapping need the next bounded audit. Current1062can implement from actualmergeddependencies. No new or duplicate Issue was created.
+### Construction inspector and pinned Pixi host availability
+
+#1116 exact4601d947→76e7bf79, one commit and11 paths, merged at7ff00c2b. Actual interop937/CAD931 queries the private accepted graph through qualified selection and explicit budgets. The inspector reports area mm2, construction volume estimate mm3 and centroid XYZ/mm for one selected output. It does not change source/history/drafts/camera, union overlapping leaves, or consume1112Solidmass/density/inertia. Native source001/final compiled002 and18stages passed; prepared checkpoint and executed public consumer remain distinct. Headed compiled001 DevTools viewport observation is preserved; final002 was unattended headless actualGL at the same clean head. No independent generation-guard necessity claim follows from same-ID/revision Open also clearing selection. [Current follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6092061600).
+
+#1008 exact7a05da10→a1088c7c, two commits and5 paths, merged at1713840d. README conflict was resolved while preserving988/1007/source-default/1100guard/991host content. Four new files match native child. Current bare Vite/NodeNext imports use src/*.ts; library builds do not switch them to compiled. Native pinned Pixi3D2.5.0/PixiJS7.2.4 compiled type/WebGL2 evidence belongs to its fixed old manifest. First invisible-member camera clipping failure and host-only near/far/half-height correction remain. Original5Curves+5Surfaces/localbuffers/nativeUV differ from derived root display poses. Native owned32destroyonce/caller0 is not current Root or Pixi8/packed/device proof. [Current follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6092061974).
+
+Assigned CAD Editor/Loader and Planner received exact notices after both commits. Tools accepted IDs; no new read acknowledgment or current Root build/UI/file/recovery was inferred. Inherited render/kiosk hashes remain unchanged. No workspace registration, publication or monitor change followed.
+
+Next existing candidate: open #990, complete expanded native assets in selected Three document displays. Its exact native range and current dependencies require the next bounded audit. Current1062 can implement from its actual merged dependencies. No new or duplicate Issue was created.
 
 ### Additional completed-copy cleanup — 2026-10-10
 
