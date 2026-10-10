@@ -1,3 +1,41 @@
+## Current #1358 native implementation complete; exact adoption separate
+
+[Qualified native receipt6099748336](https://github.com/barocss/barocss/issues/1358#issuecomment-6099748336). Immutable `a26559909fb767fafea7ebf9a7019222ef74346e`, direct parent `eb00c34c`. Four example paths105 insertions/9 deletions. Exact BEFORE-code6099516981/Wikibb5763f and actual old-host repro precede implementation.
+
+Strict RGB-first/full current tree ref+whole Source0/Model/Face qualification, Object.is no-op/signed-zero behavior, one public whole-scene parent RGB admission, source/tree contextual actions and internal summary full-Face scope are implemented. Original native inspection survives display color; changed-only ephemerals clear. Source/compiled INITIAL clients and current provider/fixture hashes unchanged.
+
+Executed source main first result recording exceeded the unchanged4MiB limit. Original first script/413log retained; no first full completion inferred. Recording-only compact retry passed33 refusals/copy/no-op/2+6 original Models/recoverable faults/actual held URL policy with exact in-memory comparisons. FIRST compiled physical five actions preserve18 nonnull reports per selected-node stage, focus/filter/draft/current hidden parent; same RGB keeps screen reports and no admission, changed RGB clears ephemerals without new sample/pick. FIRST source+compiled loss and FIRST compiled exact recoverable cause plus proper ordered double recovery failure pass. Live unavailable is distinct from actual hardware loss; CPU retains, GPU/color including no-op refuses, fatal pixels are not read. Normal/live Dispose seven0/GL0, TWO actual CLI consoles0; all2 own browsers and3 server executions closed. `evidence-1358-viewer/native/finalaudit.json` preserves full chronology and limits. No package/provider build, old campaign replay or product repair.
+
+#1358 remains OPEN for independent exact serial adoption under1254/674. Current Root numeric/UI/file/recovery/release and old1080 anomaly remain separate.
+
+## Next prepared bounded requirement #1365
+
+[#1365](https://github.com/barocss/barocss/issues/1365) [[Viewer-Qualified-Face-Tree-Iso-Curve]]: original current Surface parameter iso-Curve properties and finite native observation table. Existing public extraction source/emitted API and bounded CPU source/compiled controls are available; no mounted GPU Curve/trace promise. PLANNED/contract preparation only. Exact helper/host/DTO/lifetime/path/actual freeze before code from immutable1358 parent. Root+three useful native helper lanes; no Root approval/assignment/current integratedUI wait.
+
+---
+
+## Qualified native implementation: current Face tree parent appearance
+
+Native commit: `a26559909fb767fafea7ebf9a7019222ef74346e` (four paths,105 insertions/9 deletions). Immutable parent `eb00c34c9d00d7a5df077dc9251e7996d3981901`. Exact BEFORE-code contract [6099516981](https://github.com/barocss/barocss/issues/1358#issuecomment-6099516981), Wiki `bb5763f`. Four example paths only: new `tree-face-appearance.js`, additive app, HTML and README.
+
+Implemented strict RGB-first `applyQualifiedTreeFaceColor(viewer,ref,rgb)`, current full Source0/all-five-Model/whole-Face qualification, copied DTO, Object.is no-op including signed-zero policy, and one existing public whole-scene admission changing only the parent RGB. Source and current Surface/Curve tree actions keep native inspection and original pins; successful changes clear only ephemeral screen inspection/sample. Current camera, original source bytes, other colors, filters, focus and drafts retain their existing scope. The ordinary summary now stores internal full-Face scope so real source changes still invalidate it.
+
+Executed old-host repro before implementation proved original Apply color cleared only point-pair and ordinary summary, not all eight reports. Pure example client compilation used ordinary source216/0dist and all actual publish maps0source/177dist, original configurations and fresh current GPU/Viewer provider fingerprints. No new package build claim.
+
+New source main evidence recording first exceeded the unchanged 4MiB result limit. Original script and413log remain preserved; no first full gate completion was inferred. Same-page read-only observation saw disposed/seven resources zero. A recording-only compact retry kept exact in-memory Object.is assertions and passed33 refusals, copies, RGB no-op/signed-zero/2+6 full original models, actual Texture failure and recoverable blit, genuine source invalidation, and real held native URL policy: no-op allows acceptance, successful changed color supersedes it. Product bytes stayed identical to INITIAL before both recordings.
+
+FIRST compiled physical five bounded Surface/Curve actions passed: existing source action independently targets A while the tree selection stays F; same RGB performs no admission and retains nonnull screen reports; changed Curve/Surface RGB keeps connected focus, filters, raw parameter draft and18 nonnull manual/tree/picked reports per selected-node baseline. Changed-only ephemerals clear with zero new sample/pick calls. Hidden current Curve remains eligible with explicit parent hint; CSS resize draws0; parent frame and failed Source candidate retain reports; genuine F source edit invalidates old summary, point pair and current selection. Help screenshot was visually checked.
+
+FIRST source and publish-map compiled actual WebGL loss/caller restore retain complete CPU scene, camera, ordinary summary, point pair, area and tree point. CPU queries remain exact; color actions including equal-RGB no-op refuse before load/GPU writes, labels hide. FIRST compiled short recoverable one-blit gate records2 attempts/1 fault, exact original cause identity and unchanged CPU/reports/byte-pixels/resources. FIRST proper Face two-blit recovery failure records both actual errors and ordered identities before assertion: Aggregate [GPU wrapper whose cause is original fault1, raw recovery fault2], same public error rethrown; unavailable with actual GL loss false, CPU retained, fatal pixel reads0 and subsequent color blocked. Live-context Dispose clears all7 resource classes with GL0.
+
+Both actual CLI consoles have0 messages/errors/warnings. Both own browser sessions and all3 server executions (before-code repro plus final source/compiled pair) are closed. Normal per-page one context/seven resource classes0/GL0. INITIAL product/client/provider entries/types/original nine fixtures/server hashes remain identical. Lost explicit deletion0 is not claimed.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1358-viewer/native/`. Scoped adoption is separate under #1254/#674. No current shared-head numeric/UI/file/recovery, release, history certificate or old1080 anomaly fix is claimed.
+
+
+---
+Historical BEFORE-code contract and preparation:
+
 # #1358 exact BEFORE CODE contract
 
 Parent immutable eb00c34c9d00d7a5df077dc9251e7996d3981901. FOUR qualified Face example paths ONLY: NEW tree-face-appearance.js, app.js, index.html, README.md. Root owns README/freeze/actual; helper core owns new module; host owns app/HTML; third owns private actual drivers. No SDK/provider/config/manifest/server/fixture edits or product publication.
