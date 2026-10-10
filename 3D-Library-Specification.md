@@ -1,5 +1,10 @@
 # Own 3D library specification
 
+## #1089 final before-code contract frozen
+
+[Full contract](Loader-Section-Uniform-Curve-Three), actualparenta2c647e3be7c46862775e3e277114dd0e71a7de5,19ownedpaths/fiveunalteredoriginals. Newoptional ./three-uniform-curve plainBaroCADUniformCurveLoader/parse/boundedloadAsync/fullnative+Group+Line+dispose; expose existingnativeoption snapshot aspublicvalidateBaroCadUniformCurveSourceOptions andupdate oldexactexportfixture (preserve1078history). Full1069builder/wholevalidator/coldSurfaceModel3+PlaneModel1/worldModel1/dualUVdimensionless contexts retained CPU/readout; onlyworldCurve drawn. Fixed129samples/.001once/900x640camera eye(.005,.040,.025),target(.005,.003,.0108)/identity poses/cyanLine. Planned16native/core/example+5actualtransportrefusals, original→coldwholecontext/frame→doublecleanup/2accepted+1partialpairs/actualpeak2/caller0. Sourcebeforedist/newfocusedruntime/affectedCAD+interopbuild/newcompiledentry+strictpublishedtypes/oneheadedHTTPWebGL2flow; actualfirstfailures retained. Contractprecedesproductcode; all1089productgates unrun. No unrelatedpaths/APIdefault changes; root/lock/policysoleIntegration.801held/no productpush/PR/npm/release.
+
+
 ## Current Loader preparation — #1089 / 2026-10-10
 
 Existing1089 selected after1131nativecomplete. Actual clean mergedparent **a2c647e3be7c46862775e3e277114dd0e71a7de5**, managedsection-uniform-three-1089/branchcodex/issue-1089-section-uniform-three.1069+1078actualcode available; fivegenuinepolynomial artifacts byte/SHA unchanged. Node22offline frozeninstall0/clean tree/ownCAD+interopdistabsent/protectedroot-lock-policybaseline fixed. Whole1069originalparents/nativebuilder proof andtwo dimensionlessUV associations, optionalThreeuniform public/result/transport/lifetime andexact camera/refusal contract are being refined beforecode. This is preparation, no1089functional/browser/compiled acceptance yet. [Contract page](Loader-Section-Uniform-Curve-Three).801held; Integrationsole sharedwriter; no productpush/PR/npm/release.
