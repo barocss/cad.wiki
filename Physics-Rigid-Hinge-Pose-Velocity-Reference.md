@@ -1,0 +1,108 @@
+# Detached hinge pose and velocity momentum reference — planned #1349
+
+## 힌지 자세 보정의 실제 한계와 다음 계약 — 2026-10-11
+
+**#1309는 수치 기준 NO-GO다.** 기준 `63d20195` → 초기 `3e59cb9c` → 타입 선언 수정 `f4ea88a6` → 측정 `830a911d` → 네이티브 `1381164c5752671c7f1197f27d8a8894537b01d9`다. 새 파일 59개와 커밋 4개만 추가했다. 원래 파일 11,023개는 유지했다. [실제 결과](https://github.com/barocss/barocss/issues/1309#issuecomment-6098964295)와 [Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6098964743)에 증거·원시 비트·범위를 남겼다. 정확한 통합은 아직 확인하지 않았다.
+
+- 세 경로에서 72개 후보 출력을 측정했다. 경로마다 양성 입력 15개와 원래 보관 입력 8개는 통과했고, 마지막 유효 입력에서 각운동량 기준을 넘었다. 원래 보관 기록 24개는 모두 비교했다.
+- 실패 입력의 앵커 간격은 `0.015787801199422996 m`에서 0이 됐다. COM·선운동량과 속도·각속도 비트는 유지됐다. 하지만 총 각운동량은 `0.2`에서 `0.18421219880057702 kg·m²/s`가 됐다. 변화량 `0.015787801199422996`은 고정 허용값 `1e-7`보다 크다. 원시·정규화 관찰 모두 같은 실패다.
+- 이 입력은 실제 허용 입력이다. 앵커가 일치하는 입력만 새로 허용하거나, 실패 입력을 참조 계산에만 두거나, 속도를 몰래 바꿔 GO로 처리하지 않았다. 첫 실패 후 동일한 실행 구간만 다른 두 경로에서 비교했다.
+- 첫 타입 검사의 TS2304와 다음 TS2345를 원래 소스·해시·로그와 함께 보관했다. 표준 복사 함수의 타입 선언과 이미 검증한 설정의 타입 좁히기만 수정했다. 실제 알고리즘·속도·허용값은 바꾸지 않았다. 수정 타입 검사와 한 번의 수치 실행은 종료 코드 0이며, 실행 종료 코드가 물리 GO를 뜻하지 않는다.
+- 소스·외부 기록 해시 417개, 실제 빌드 파일 514개를 확인했다. 원래 #1279 기록 275개 소스 해시와 26개 증거, #1294의 286개 소스 해시와 27개 증거도 유지했다. 각 경로의 전후 4992 B 원시 자료가 일치하고, 모든 속도·각속도 비트와 음의 0을 보존했다.
+
+**다음 #1349는 계획 상태다.** [힌지 자세·속도·운동량 계약](Physics-Rigid-Hinge-Pose-Velocity-Reference)은 같은 실제 실패 입력을 첫 소비자로 사용한다. 자세를 한 번 보정한 뒤 12개 속도 변수를 가중 투영해 이전 P/L, 최종 앵커 속도와 힌지 한계 조건을 함께 검사하는 제안이다. 아직 실행하지 않았다. 랭크·스케일·수치·오류·참조와 정확한 #1309 통합을 확인하기 전에는 구현하지 않는다.
+
+이 결과는 실제 월드·모터·반력·공개 엔진·Viewer·비용·발행 검증을 대신하지 않는다. #1179/#660의 3D 엔진 목표와 원래 #1279 실패는 계속 열린 상태다. Planner에는 #1349 번호와 제목만 알렸다. #1344는 별도의 분리 간격 모델 계획이며, 각 부모 코드의 정확한 통합과 새 계약 고정 뒤 시작한다.
+
+
+## Complete contract
+
+# PHYS-ENGINE-JOINT-03: Qualify detached hinge pose and velocity momentum coupling
+
+**Status: PLANNED.** Actual #1309 momentum NO-GO is retained. Exact #1309 adoption and complete new API/model/numeric/rank/error/source/reference freeze are required before code or trials. This is not an immediate patch or a world/motor repair.
+
+## Actual reason and selected scope
+
+Parent1309native **1381164c5752671c7f1197f27d8a8894537b01d9**, measured830a911d, manifestSHA **b7f8ed96b71c2a14e976ff37423e01dee18027b94485e2fabeee74a3d977cbe0**, [actual result6098964295](https://github.com/barocss/barocss/issues/1309#issuecomment-6098964295). The admitted counterexample is actually measured: anchor gap .015787801199422996m→0 but totalLz **.2→.18421219880057702kg*m²/s**, change **.015787801199422996 >1e-7**, in all3graphs. No velocity/spin bit changed; COM/P unchanged. This is model failure, not unresolved reference. All24 original archive cases preceded it and matched; no coherence input restriction was added.
+
+Root selects the proposed detached one-pose/one-bounded-velocity-projection question. Keep originalequal1kg/.1spheres,+Z hinge,±.1anchors/±.8limits/restmetadata/dt1/120. Reuse exact1309pose algebra ONCE; then minimize physical H-weighted velocity change over12DOF using BEFORE P and totalorbital+spinL targets, finalanchorvelocity3/transversehingerate2 equalities and an explicitlyeligibleupper/loweroutward-rate stop inequality. No motor/World/oldprojection/reaction/forcecalibration. All changed v/omega components and pose changes are reported, never hiddenasunchangedmetadata.
+
+Gates selectedbeforeimplementation: retain pose/COM/P/L/raw/normalized/Decimal gates from1309; add anchorrelativevelocity <=1e-9m/s, transversehingerate <=1e-9rad/s, eligiblestopoutwardrate <=1e-9rad/s. Firstphysicalfailure retained, sameprefixparity; no generalenergyconservationclaim. Identityfeasiblebranch preserves signed-zero bits; correctedcases intentionallychange velocities.
+
+Exactactive-stopeligibility,dimensionlessrowbasis/scaling,rank/pivot/conditioning/admission/refusal messages,finite dense output/KKT/certificate/unknown-error precedence mustbe frozen BEFOREcode. Currentdraft proposes exactclampedtargets only/noangleslop orfutureprediction; anyunderdetermined/inconsistent/unsafe solve refuses. No pseudoinverse/regularization/droppedrows/adaptiveretry/tuning isauthorized. If modelcannotmeettheseinterfaces, refinecontractexplicitly BEFOREtrial rather than silentlyweaken gates.
+
+Firstactualconsumerorder: SAMEgenuineorbital-loss input first, thenoriginal24archive196/197 private/canonicalrecords andfrozenpositive/negativeP/L/anchor/limitopening-closing/sign/Z controls. Candidateoutputisnotoracleinitial. ExactindependentFractionbinarylinearcoefficients andseparateDecimal80/120geometry/objective/kinematics, scalartranscendental limits declared. Purelinear rank/inertia guards arelabelledguards, notnewphysicalscenes. One originalaffectedbuild/stricttypes, source/error/control/referencefreeze androotpublishedactualemittedledger beforeONEsource/repeat/genuinecompiledflow.
+
+OnlyNEW examples/physics-rigid-hinge-velocity-reference/** in isolatedPhysicslane; splitmodel/rows/solver/observer/controls/harness. Parents/publicpackages/root/lock/Integration untouched. Current674/1254UI/file/recovery isseparatecodeavailabilitydebt. Exact1309nativeNO-GO+adoption+1294/1279archive/helperproof required. GOonlydetachedPoseVelocityMomentumGO; actualWorld/motor/reactions/networks/10s/Viewer/cost/publicengine/release needsseparatecontract. No productpush/PR/deploy/npm/release.
+
+Duplicateall-statehelperchecks hinge11/joint34/coupled12/momentum11/velocity39 andfreshspecific searchesfoundnocompetingdetached12DOFimplementationcard;1179/660areparentgoals,939/823/832/1073oldscopes preserved. RootownsIssue/Wiki; Planner receivesonlynewnumber/title.
+
+## Complete model proposal (unmeasured)
+
+# Proposed PHYS-ENGINE-JOINT-03: detached hinge pose and velocity momentum coupling
+
+Status: SOURCE-ONLY PLAN. No new candidate, solver, oracle, control or trial has run.
+Root reviews this draft after the actual #1309 outcome. It is not implementation permission.
+
+## Duplicate search and dependency
+
+ALL-state GitHub title/body searches: hinge11, joint34, coupled12, momentum11, velocity39 results; none reached the1000-result limit.
+Closest Issues: #1309 pose-only law; #1294 archived measurement; #1279 two-pair world; closed #939 original offset hinge and #823 dynamic joints; #1073 centred-hinge Viewer stop; #832 robotics discovery; #1179 rigid engine target.
+No existing Issue owns this detached12DOF velocity projection. Reuse these parents; do not duplicate their world, motor or Viewer tasks.
+Before code: require #1309 actual retained NO-GO, sealed native evidence, exact sole adoption and unchanged complete original archive/helper proof.
+Then freeze the new API, model, row basis/scaling, numeric/rank rules, independent reference, literals, errors, source graph and first consumer. Root owns Issue/Wiki/freeze/adoption.
+Only NEW examples/physics-rigid-hinge-velocity-reference/** in a new isolated lane. No package/root/lock/old example/Integration edits.
+
+## Smallest gap — prediction is not measurement
+
+The genuine admitted #1309 counterexample starts at centres[-.1,0,0]/[.1,0,0], relative twist+.8, velocities[0,-1,0]/[0,1,0] and zero spin.
+Its BEFORE total Lz is.2kg*m²/s. The pose-only anchor closure predicts Lz=.2*cos(.4)=.18421219880057702kg*m²/s with unchanged velocities.
+This is a source-derived algebraic prediction before the #1309 trial. Replace or supplement it with the actual retained numbers after that trial; do not call it new measured evidence.
+The admitted inconsistent anchors must remain a real candidate input. No new coherence admission, tolerance change or silent velocity reset can avoid its gate.
+Question: can a single detached pose correction plus a stated velocity projection satisfy final hinge kinematics and preserve BEFORE P and total orbital+spin L?
+
+## Proposed bounded law — unmeasured
+
+Keep the same original two1kg/.1m spheres, rest metadata, +Z axis,±.1anchors,±.8limits, motor metadata and dt1/120. No motor is called.
+Use the frozen #1309 pose algebra once, preserving mass COM and holding its corrected quaternions. Freeze an API composition that can read that pose result before applying its rejected fixed-velocity momentum gate; never suppress unknown errors or rerun the old projection.
+Let x=(vA,omegaA,vB,omegaB) contain12scalar DOF. Let x0 be the exact BEFORE velocities, not velocities fabricated from pose displacements/dt.
+Let H=diag(mA*I3,IA*I3,mB*I3,IB*I3); original solid-sphere IA=IB=0.4*1*.1**2kg*m² (approximately.004), retaining the original binary operation order. These are spherical physical inertias, not inverse masses alone.
+Choose x* minimizing .5*(x-x0)^T*H*(x-x0) subject to the following final-pose linear constraints:
+1. mA*vA+mB*vB = original BEFORE P, three rows in kg*m/s.
+2. sum((p_i_prime-origin) cross m_i*v_i + I_i*omega_i) = original BEFORE total L, three rows in kg*m²/s. Use the unchanged original pair origin consistently.
+3. vA+omegaA cross rA_prime = vB+omegaB cross rB_prime, three anchor-velocity rows in m/s.
+4. (omegaB-omegaA).x=(omegaB-omegaA).y=0, two hinge transverse rows in rad/s. This retains the stated +Z hinge rather than allowing other internal rotational DOF.
+At the exact clamped upper target, also require (omegaB-omegaA).z<=0; at the exact lower target require its negative<=0. Interior targets have no stop row.
+This is active-limit braking with zero restitution, not a motor or target-position controller. Do not use an angle slop or predicted future step to select the row.
+Solve the11-row equality minimum first. If the eligible stop inequality is violated, solve once with its zero-rate equality; check the active multiplier sign and all constraints. There is at most one stop row and two declared active choices, not a convergence loop.
+For a selected full-rank row matrix A and target b: x*=x0+H^-1*A^T*lambda, (A*H^-1*A^T)*lambda=b-A*x0. For the upper row D*x=omegaBz-omegaAz<=0 (lower row has the opposite sign), the formula above uses an active equality multiplier lambdaD=-mu<=0, with conventional inequality multiplier mu>=0. Freeze this sign and complementarity explicitly.
+Nondimensionalize before native rank/numeric checks: m0=1kg,r0=.1m,v0=1m/s,omega0=v0/r0=10rad/s; P0=1kg*m/s,L0=.1kg*m²/s; scale anchor and angular rows by v0 and omega0. The physical objective remains in joules.
+Full-rank exact11/12-row matrices, numerical conditioning, pivot order and feasibility tolerances are DESIGN GATES before code, not tested facts. No regularization, dropped rows, pseudoinverse fallback or retuning is authorized.
+Exact dependence with an inconsistent target must refuse. A finite but numerically unsafe solve must refuse with a frozen NUMERIC_LIMIT receipt; never publish partial output or a reset state.
+Positive masses/inertias, finite dense data and original bounds are admission requirements. Unknown exceptions retain identity. Freeze new profile/raw/rank/result errors and their precedence before code.
+
+## API and proof to freeze
+
+Proposed projectHingePoseVelocityReference(config,state,dt) returns detached copied bodies, poseReport and diagnostics. Original rest parsing then exact raw13 restoration remain.
+Output diagnostics separate pose deltas(m/rad), velocity deltas(m/s/rad/s), BEFORE/AFTER P/L, final anchor velocity, relative hinge rates, active row/rank/residual, objective and energy change(J).
+Do not call KKT multipliers calibrated reactions or motor impulses. World reaction caps, motor work and transactions are not supplied by this detached projection.
+When all constraints already hold and no stop closes, define a literal identity branch retaining v/omega signed-zero bits; corrected cases intentionally change those fields and report every changed raw component.
+Require final pose gates from #1309, COM change<=1e-12m, P change<=1e-7kg*m/s and total orbital+spin L change<=1e-7kg*m²/s.
+Proposed new residual gates: anchor relative speed<=1e-9m/s, transverse hinge rate<=1e-9rad/s, eligible outward stop rate<=1e-9rad/s. Root must freeze these units and literal controls before implementation.
+Require all output values finite and within original body bounds; energy finite/nonnegative. Record energy difference and the projection objective. No general energy-conservation or dynamic consistency claim.
+Independent Python computes poses, rows and objective from original input only. Use exact Fraction checks on independently authored binary linear coefficients and separate Decimal80/120 geometry/algebra; declare scalar transcendental limits. Candidate output never becomes oracle initial input.
+
+## One first detached consumer
+
+Freeze order: genuine admitted orbital-loss counterexample first; same24 #1294 archived196/197 private/canonical records; then declared literal P/L, coherent/inconsistent anchors, common velocity, opposite spin, orbital+spin, sign/Z and upper/lower opening/closing/interior cases.
+Controls must prove nonzero BEFORE targets, final anchor velocity, active/inactive KKT choice, zero-rate boundary, identity signed zeros, input/output isolation, IDs/dense/null/nonfinite/cursor errors, original bounds, zero/unsafe inertia, and rank/inconsistent linear-system refusals.
+Do not admit arbitrary masses/axes or add worlds merely to exercise pure linear rank controls. Such controls are labelled algebra guards, not physical scene evidence.
+Freeze immutable #1309/#1294/#1279 metadata and raw hashes plus current complete sources. Build original CAD/Physics and strict types; post actual emitted hashes before ONE source/distinct-repeat/genuine-compiled consumer.
+Require live and raw-byte source parity under frozen changed-field rules; independent pose/velocity/constraint/objective agreement and exact certificate checks. Preserve first physical failure and stop; repeat only that same prefix. Unknown/archive/reference/harness failures are execution failures.
+No tolerance, row, coefficient, inertia, retry, velocity cap or additional pose pass changes after the first trial.
+
+## Later work remains separate
+
+A detached GO plus exact adoption may support a separately created world contract. It does not authorize world integration, old motor/reaction composition,10s replay, arbitrary joint networks or a public engine claim.
+A later world law must explicitly freeze velocity integration, active-limit braking, motor work, reaction units/caps, command routing and transactional state before any world call. Preserve #1279 physical NO-GO and #1294 diagnostic scope.
+No Viewer/cost/refinement/product push/PR/deploy/npm/release. #1179/#660 remain open.

@@ -1,3 +1,44 @@
+## Current dependency availability
+
+CAD #1328 exact scoped adoption is available: **7e96b959746a3fee957644fd1b5ccaf79c992c6c → ed5084bcb443e4844524b21bb3ddd315366b2c97**. Root checked immutable native source and current exports without functional replay. The three saved whole-validator calls and dedicated strict 12MiB/4M codec measurements remain UNRUN. Current composed #1254/#674 validation is separate.
+
+```json
+{
+  "native": "d0f84deb63fc087838abe20d1c6e6d15456c6cc8",
+  "adoption": "ed5084bcb443e4844524b21bb3ddd315366b2c97",
+  "parent": "7e96b959746a3fee957644fd1b5ccaf79c992c6c",
+  "exactFivePaths": [
+    "examples/cad-nurbs/translated-strip-interval-boolean-demo.mjs",
+    "packages/barocss-cad/README.md",
+    "packages/barocss-cad/src/index.ts",
+    "packages/barocss-cad/src/translated-strip-interval-boolean-construction-internal.ts",
+    "packages/barocss-cad/src/translated-strip-interval-boolean.ts"
+  ],
+  "threeNewBlobs": [
+    {
+      "path": "examples/cad-nurbs/translated-strip-interval-boolean-demo.mjs",
+      "blob": "1bf71f092c4826e3433e81ac21cde42a412999de",
+      "nativeEqualsAdoption": true
+    },
+    {
+      "path": "packages/barocss-cad/src/translated-strip-interval-boolean-construction-internal.ts",
+      "blob": "bc9427342a47683ed2f745fc9c9af8bb3d054b00",
+      "nativeEqualsAdoption": true
+    },
+    {
+      "path": "packages/barocss-cad/src/translated-strip-interval-boolean.ts",
+      "blob": "14eba4206de25e2f4423061d71eec2147639e6fc",
+      "nativeEqualsAdoption": true
+    }
+  ],
+  "currentCADIndexPrefixPreserved": true,
+  "indexAddition": "\nexport { buildTranslatedStripIntervalBoolean, validateTranslatedStripIntervalBoolean, TranslatedStripIntervalBooleanError, TranslatedStripIntervalBooleanDiagnosticCode } from './translated-strip-interval-boolean.js';\nexport type { TranslatedStripIntervalBooleanOptions, TranslatedStripIntervalBooleanOutput, TranslatedStripIntervalBooleanReport, TranslatedStripIntervalBooleanResult } from './translated-strip-interval-boolean.js';\n",
+  "functionalCalls": 0,
+  "codecAndLoaderReadiness": "UNRUN"
+}
+
+```
+
 Issue [#1345](https://github.com/barocss/barocss/issues/1345), PLANNED/provideradoption+codecpreconditionspending.
 
 # Complete restricted translated-strip interval Boolean result ingestion
