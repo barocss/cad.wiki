@@ -1,3 +1,9 @@
+## Selected #1313 measured implementation contract
+
+#1313 Babylon private prerequisites passed at immutable012455ec: actual183source0dist CPU/80whole native observations/13refusals/threeCPUsets; actualChrome155WebGL2/bothoriginals/537actualNDCcamera/2GPUsetsdisposedonce/caller0/7GL0/threephotos saved+viewed. Exact30paths and Root mandatoryfirst product13+5/cold/source+emitted gates are frozen before code in [Issue receipt](https://github.com/barocss/barocss/issues/1313#issuecomment-6097882193) and [detailed contract](Loader-Exact-Lower-Strip-Face-Babylon). Sharedfive transport remain distinct product acceptance, not inherited from privateGPU. Threehelpers may implement disjoint native/data/controller vs targethostpaths after this publication; Root owns README/gates/commits. #1314 private target/refusal preparation continues independently. No product acceptance/adoption yet; composed1254/674 pending/#801held.
+
+---
+
 ## Current completed Loader implementations and active preparation
 
 - #1299 is CLOSED after exact local adoption `012455ec1b06c48d5a86e13a62ffbae5ab4d3db4`, actual parent `ee87676c7b08e675dcbe426e9fc9ca9b72ff0939`. Root checked29new native blobs/all35maps/current fullREADME+exact24-line suffix, exactly30owned paths.
