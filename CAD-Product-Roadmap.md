@@ -684,4 +684,4 @@ The human-authorized CAD2 replacement owns the next CAD scope; old CAD checkpoin
 
 ## Concrete native reliability gap: constant-coordinate reproduction
 
-The actual #1212 V6→6.000000000000001 domain refusal requires a bounded own-evaluator repair, separately from active #1215 material classification. [Functional defect contract](CAD-Native-Constant-Coordinate-Reproduction) preserves original input/domain, genuine outside-domain refusals, actual C0 behavior and prior evidence. The author chooses ready order and freezes D1/compatibility details before code. No broad numerical campaign or tested fix is claimed.
+The actual #1212 V6→6.000000000000001 domain refusal is tracked by [#1217](https://github.com/barocss/barocss/issues/1217), a bounded own-evaluator repair separately from active #1215 material classification. [Functional defect contract](CAD-Native-Constant-Coordinate-Reproduction) preserves original input/domain, genuine outside-domain refusals, actual C0 behavior and prior evidence. The author chooses ready order and freezes D1/compatibility details before code. No broad numerical campaign or tested fix is claimed.

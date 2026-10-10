@@ -1,5 +1,7 @@
 # Native constant-coordinate reproduction
 
+Issue [#1217](https://github.com/barocss/barocss/issues/1217).
+
 Status: planned concrete defect repair; final native parent and D1/ownership/compatibility contract must be frozen by Execute CAD2 before implementation. Parent product requirements #503/#535. This does not reorder active #1215 multi-span stored-UV classification.
 
 ## Actual failure and scope
