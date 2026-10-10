@@ -131,3 +131,21 @@ Planner candidate1373 full-source knot-aligned3-section Loft remains preserved f
 Read-only review found that the draft demo incremented work mainly at Fraction construction. GCD modulus and cross-product comparisons were not counted, and large intermediate sums/products could cancel before the bit guard. Its object-count limit also did not enforce the frozen5000-character Fraction integer strings. No build/API/runtime had run.
 
 The SAME demo owner applied a narrow correction: count primitive BigInt addition/multiplication/negation/division/modulus/comparison, check EVERY intermediate integer before cancellation against8192bits, and check emitted Fraction numerator/denominator strings against5000characters. The unchanged20M/8192/5000 frozen budget now measures the actual independent proof work. This changes no native API, data schema, root geometry, positive fixture or provider limit. Root rational work stays0. Reviewer will verify the repair statically; actual proof-budget fit remains for the primary FIRST gate. No preliminary execution or hidden failed native checkpoint.
+
+
+#1378 FIRST success preserved; narrow demo eligibility correction
+
+FIRST clean e659a724e04e05ed5a62c70a308fc542e3f038b7 library build and ONE source/API/file/cold/owned/public flow passed0/0. Its complete runtime/logs/source/output remain at checkpoint.initial.json/demo-output/native-emitted.initial. No native failure occurred.
+
+A late read-only finding identified a demo-only schedule mismatch: stationOracle checked width/midpoint for spans wholly outside the proper interval, while frozen/native code correctly skips them before arithmetic. The SAME demo owner repaired exactly that predicate, a>=effectiveEnd OR b<=effectiveStart, before width/midpoint assertions. No public/native geometry/schema/positive fixture or limit changed.
+
+Primary made a separate clean demo-only commit and is repeating the SAME bounded flow in distinct retry1 output. This is a concrete oracle correction, not a broad campaign or a relabelled first failure. Initial success and pending final success remain separate receipts; final qualified head will be recorded from actual exits.
+
+
+## Native completion 2026-10-11
+
+Native-qualified final clean2e8c683447e9aae289008061d1e2b57b4d35c335 from413df48a5b9f5fe13f949115261d97221a512050. First-success e659a724e04e05ed5a62c70a308fc542e3f038b7 and final demo-only eligible-span repair both affected build/ONE same source/API/file/cold/owned/public flow0/0; no native failure. Both runtime copies/logs/full outputs retained. Exactly four owned paths, immutable blobs/checkpoints/hashes at /Users/user/.barocss-ai/v3/evidence-source-curve-interval-cad2/native-handoff.json and output-manifest.json. [Completion receipt](https://github.com/barocss/barocss/issues/1378#issuecomment-6100335960).
+
+Four cases,292 D0/292 D1attempts (160evaluated/132refused), sixcut witnesses/threehelper calls/14insertions. Ideal65cells/580coefficients differs from actual rounded MAIN; otherthree stored cases exact. Exact proof10,197,495primitive operations;8192bits is limit, not observedmaximum.38refusals/16nonnoopOwned/getter0; actual1134retainedgeneratedpole0 edit and ONE current compiledMAIN eight-name replay.39output artifacts/186sourceinputs/374emitted files; largest request2838/result96382UTF8 bytes. No second-only overflow fabricated: first-fit implies second-fit.
+
+Integration and Planner handoff tools accepted once; recipient read, local adoption and consumer/current-root checks remain separate. Next native candidate #1373 complete-source three-section knot-aligned Loft is under bounded source/demo/math planning. No topology/Solid/globalerror/smoothness/editor/manufacturing/publication claim.
