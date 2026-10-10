@@ -1,3 +1,15 @@
+## Selected parallel private preparation — #1333
+
+Actualimmutableintegrated4ccbb8101024a485158b13a3430db37b07d75aab, cleanmanaged /Users/user/.codex/worktrees/world-points-native-1333/barocss/branchcodex/issue-1333-world-points-native. Sameactualparent independentlyadoptedCAD1319/source +1321strictcodec; no1330/unmergednative dependency. Baseline11103trackedSHA/36maps/easylogic/Node22offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. AGENTSsameactualblob asread1330/currentsoleIntegrationowner rules;HANDOFFabsent. Separateisolatedbranch permitsparallelownedpreparation whileRoot1330gatesrun.
+
+Privateprerequisite ONLY/no1333productwrites/build/gates/browser/producerreplay. Exact3completeWorldpointResults+oracle1660764B fromplannedIssuepins. OneactualpublicsourceCADwholevalidateTranslatedSurfaceStripWorldPointClassification onceeach3unchangedchosencompleteResults; fullsixfields/reportonly/independentcopy/source1287volume/proof/represented-0/oldsameXYZoutside→newinside/zeroL1inside2outside4boundary/independentoracle preserved. No classifybuilder/newsourcecompile/16batch141query replay. Fourfreshgenuinewhole mutations selectedandrecordedexactpaths BEFOREexecution: classificationstatus, actualroot-or-remainder/sign witness, originalsourcecoefficient/qualification, falseBody/Solidqualityclaim. ActualexpectedwholeOWNED measured, not assumed/relabelled. SourceclosurezeroownDIST/enginepeers/firstactualNode22stdoutstderr preserved.
+
+SeparatereusedfixedinteropcodecsourceONLY/0CAD:strictdecode/independentcopy positive3originals/perpasswork/rawUTF8UTF16/canonical-0newline/fullbits/fileSHA/mutablealiases/sourceText. Familyaccepted1MiB caps checkedBEFOREnativework;sharedhelpertransient2MiB distinguished/nofalseearlyallocationclaim. Privatefamilybudget controls rawUTF16over1MiB,rawUTF8over1MiB andcanonicalcopiedbudget>1MiB≤2MiB; theseareprivateguards, notpublicproductacceptance. No inheritedBody13field/Models16+2/trueBodyprofileclaims. Rootmeasuredfinalninepath/API/errors/nativecause/frame/limits/map/README/sourceemittedfilecheckpoint freezeBEFOREproductcode;untilthenPRODUCTUNRUN.
+
+RootownsFIRSTgates/manifestREADME/nativecommit/IssueWiki;parallelhelpers externalprivateevidenceonly. Planned1330Loftcurrentproductrunning separately/#1325trueboundedtrimmedproviderunavailable/#801HELD/currentcomposed1254/674UNRUN/no productpushPRnpmrelease/Plannernumbersmajorresultnoticeonly.
+
+---
+
 [Issue #1333](https://github.com/barocss/barocss/issues/1333).
 
 # Planned Loader #1333 — complete translated-strip World XYZ classification ingestion
