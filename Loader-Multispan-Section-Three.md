@@ -1,5 +1,14 @@
 # Original multi-span Surface Plane sections in Three
 
+## #1213 private original admission passed — 2026-10-10
+
+[Preparation6095948463](https://github.com/barocss/barocss/issues/1213#issuecomment-6095948463), [fullcontract/input/start](Loader-Multispan-Section-Three). Actualfixed29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 managedcodex/issue-1213-multispan-section-three/9839baselinefiles35maps unchanged/bothowndistabsent/no productwrites. Actual1201merge0f404ec6ancestor/currentpublicproviderexact03d28blob.14unchangedoriginalfiles222356bytes matchpins. Node22andactualChrome155/Three186/WebGL2 bothwholeoriginalvalidators accept2savedresults;freshwhole source/request/Models/World/dualUV/proof/observations/report exact. Existinguniform129Worlddegree4/17poles/domains[0,4],[-3,9] and publicSurface-onlycompleteMixedparent admission pass without siblingstrip/newportablecontract.
+
+Private optionssourceVersion0/.001/countU17/countV9/nocurveDisplay/noextraCapacity eachSurface153vertices256triangles; originalCurve siblings nativeCPU/unrenderedCurveIds retained. Warped3parentSurfaceMeshes+1WorldLine=4independentgeometry/materialpairs; nonuniform2+1=3pairs;3adapterGroupsperfamily. ExtraSurface remains shown/owned. Triangle normals are approximateD0display normals; originalWorld/dualUV/SupportC0D1refusals3each andPlane17evaluated retained. Actualfixedorthographiccamera/matrices/transparentparentpreviews/WorlddepthTestfalse/realgreen3DSphere captured. ActualWorldon/off372pixels each/caller83greenpixels/frames2556219737vs713970754. Twofamilyprivate7pairs eachgeometry/materialdispose1/doublecleanup/nativeCPU/callerretained/7GL0/runtime0/solefavicon404;actualtwoWorldscreens+wholeparentreadouts+cleanup viewed;ownprocessesclosed/sourcegraph178ownsrc0dist. FirstexternalprobeunrenderedCurves typo/firstscriptbundlemetaexit1 retained;actualunrenderedCurveIds correctedprivately, actualCPU0. Source/SDK/provider/artifacts unchanged.
+
+Next finalbeforecodeIssue/Wiki22path/error/transport/cold/resourcecontract freeze, thenisolatedimplementation. Theseprivate2families7pairs are not productnegative/transport/cold/3admissions10pairs/emitted/type gates; thoseunrun. RootdirectWiki/roadmap;Plannermajorresults only;801held/unpublished.
+
+
 ## Actual #1201 adoption and #1200 owned completion — 2026-10-10
 
 Actual provider1201 merge **0f404ec671d120384200d47eb340af770b35e022**, parents584d742dce9f0d1a173a5960740367ea62fe1bdb/03d28fbfe580d31fdfd1d32fea9c568b53c19fc4, independently read from localGit. Planner auditedall4exactproviderblobs and delivered availability; root will verify the actual chosen clean parent and current public module before private preparation. Provider nativeNode24build/5families73slots51refusals/169JS remains preserved; currentintegratedNode22build/runtime/consumer checks unrun. Merged availability permits preparation without waiting for integratedUI approval.

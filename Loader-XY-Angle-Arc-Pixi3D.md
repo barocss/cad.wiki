@@ -1,5 +1,12 @@
 # Original XY Arc artifacts in Pixi3D
 
+## #1200 exact local adoption — 2026-10-10
+
+Actual merge **2abb1e7e1da29e52501ae6a1cd5997c102a0a936**, parents29bef5c458d036e8dbbd0d49d02b8b47aefb2b94/native dd6e0cbd6311c94795e1cbbde032c1119492fbcd. Root independently verified47exact newnativeblobs, complete previousREADME plus exact33-line nativeappend, unchanged manifests/35maps and actualArc artifact/strict/Pixiuniform/neutraluniform/transport provider blobs. [Adoptionack6095899514](https://github.com/barocss/barocss/issues/1200#issuecomment-6095899514); ONE674handoff6095852505 now includes adoption. Native actualsource+emitted evidence/firstfailures and inheritedCADlint20errors14unchangedfiles remain preserved.
+
+**Merged; currentbuild/browser/consumer/screen/file/recovery UNRUN; integration validation pending; Issue1200 OPEN/unpublished.** No optional replay/adoption-onlyclosure/productpush/PR/npm/deploy/release. Next1213privateoriginaladmission at already fixedactual29bef parent proceeds independently;1200example is not a runtime dependency.
+
+
 ## #1200 native completion — 2026-10-10
 
 Exact parent4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4 → clean native **dd6e0cbd6311c94795e1cbbde032c1119492fbcd**, one easylogic commit/48interop paths/811insertions; README+7examplemodules+40originalfiles124357bytes. Baseline9739tracked/9738unownedunchanged;35maps unchanged; final48hashes exact. [Full native receipt6095848863](https://github.com/barocss/barocss/issues/1200#issuecomment-6095848863), [ONE674handoff6095852505](https://github.com/barocss/barocss/issues/674#issuecomment-6095852505). Native complete; adoption/current integrated checks pending; Issue OPEN/unpublished.

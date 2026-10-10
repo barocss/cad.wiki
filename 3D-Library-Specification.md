@@ -1,5 +1,20 @@
 ## Current Arc consumers and next section roadmap - 2026-10-10
 
+## #1200 exact local adoption — 2026-10-10
+
+Actual merge **2abb1e7e1da29e52501ae6a1cd5997c102a0a936**, parents29bef5c458d036e8dbbd0d49d02b8b47aefb2b94/native dd6e0cbd6311c94795e1cbbde032c1119492fbcd. Root independently verified47exact newnativeblobs, complete previousREADME plus exact33-line nativeappend, unchanged manifests/35maps and actualArc artifact/strict/Pixiuniform/neutraluniform/transport provider blobs. [Adoptionack6095899514](https://github.com/barocss/barocss/issues/1200#issuecomment-6095899514); ONE674handoff6095852505 now includes adoption. Native actualsource+emitted evidence/firstfailures and inheritedCADlint20errors14unchangedfiles remain preserved.
+
+**Merged; currentbuild/browser/consumer/screen/file/recovery UNRUN; integration validation pending; Issue1200 OPEN/unpublished.** No optional replay/adoption-onlyclosure/productpush/PR/npm/deploy/release. Next1213privateoriginaladmission at already fixedactual29bef parent proceeds independently;1200example is not a runtime dependency.
+
+## #1213 private original admission passed — 2026-10-10
+
+[Preparation6095948463](https://github.com/barocss/barocss/issues/1213#issuecomment-6095948463), [fullcontract/input/start](Loader-Multispan-Section-Three). Actualfixed29bef5c458d036e8dbbd0d49d02b8b47aefb2b94 managedcodex/issue-1213-multispan-section-three/9839baselinefiles35maps unchanged/bothowndistabsent/no productwrites. Actual1201merge0f404ec6ancestor/currentpublicproviderexact03d28blob.14unchangedoriginalfiles222356bytes matchpins. Node22andactualChrome155/Three186/WebGL2 bothwholeoriginalvalidators accept2savedresults;freshwhole source/request/Models/World/dualUV/proof/observations/report exact. Existinguniform129Worlddegree4/17poles/domains[0,4],[-3,9] and publicSurface-onlycompleteMixedparent admission pass without siblingstrip/newportablecontract.
+
+Private optionssourceVersion0/.001/countU17/countV9/nocurveDisplay/noextraCapacity eachSurface153vertices256triangles; originalCurve siblings nativeCPU/unrenderedCurveIds retained. Warped3parentSurfaceMeshes+1WorldLine=4independentgeometry/materialpairs; nonuniform2+1=3pairs;3adapterGroupsperfamily. ExtraSurface remains shown/owned. Triangle normals are approximateD0display normals; originalWorld/dualUV/SupportC0D1refusals3each andPlane17evaluated retained. Actualfixedorthographiccamera/matrices/transparentparentpreviews/WorlddepthTestfalse/realgreen3DSphere captured. ActualWorldon/off372pixels each/caller83greenpixels/frames2556219737vs713970754. Twofamilyprivate7pairs eachgeometry/materialdispose1/doublecleanup/nativeCPU/callerretained/7GL0/runtime0/solefavicon404;actualtwoWorldscreens+wholeparentreadouts+cleanup viewed;ownprocessesclosed/sourcegraph178ownsrc0dist. FirstexternalprobeunrenderedCurves typo/firstscriptbundlemetaexit1 retained;actualunrenderedCurveIds correctedprivately, actualCPU0. Source/SDK/provider/artifacts unchanged.
+
+Next finalbeforecodeIssue/Wiki22path/error/transport/cold/resourcecontract freeze, thenisolatedimplementation. Theseprivate2families7pairs are not productnegative/transport/cold/3admissions10pairs/emitted/type gates; thoseunrun. RootdirectWiki/roadmap;Plannermajorresults only;801held/unpublished.
+
+
 ## #1200 native completion — 2026-10-10
 
 Exact parent4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4 → clean native **dd6e0cbd6311c94795e1cbbde032c1119492fbcd**, one easylogic commit/48interop paths/811insertions; README+7examplemodules+40originalfiles124357bytes. Baseline9739tracked/9738unownedunchanged;35maps unchanged; final48hashes exact. [Full native receipt6095848863](https://github.com/barocss/barocss/issues/1200#issuecomment-6095848863), [ONE674handoff6095852505](https://github.com/barocss/barocss/issues/674#issuecomment-6095852505). Native complete; adoption/current integrated checks pending; Issue OPEN/unpublished.
