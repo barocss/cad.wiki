@@ -1,5 +1,20 @@
 ## 실제 월드 NO-GO와 다음 CPU 솔버 — 2026-10-11
 
+## 2026-10-11: #1399 시작 검증 통과, 월드 검증은 저장 오류로 미완료
+
+첫 네이티브 CAD/Physics 빌드는 통과했다. 최초 private TypeScript 검증의 TS2345를 원본 소스·로그와 함께 보존하고, 런타임에 남지 않는 readonly string[] 타입 표기만 수정했다. 타입 재검증은 통과했다. 수치 규칙·입력·오류 메시지·계산 한도는 바꾸지 않았다. 실제 산출물 542개와 소스 핀 726개를 첫 계산 전에 확인했다. [산출물 영수증](https://github.com/barocss/barocss/issues/1399#issuecomment-6101637940).
+
+**9행 시작 검증은 통과했다.** 원본 ALIGNED153 PRE raw936B에서 새 b6/b7 행을 계산했다. Native basis8/DOF24/10iterations, 독립 cold LP7/QP7 및 512개 mask 교차 검사에서 해와 objective가 일치했다. 최대 u 차이2.7755575615628914e-17m, objective 차이2.904997802690733e-18kg*m², 독립 exact KKT0. Source controls는 policy51/World39/reference81이며, 짧은 World49step(25accepted/24refused)은 main과 구분한다. 일부 거부 후 보존·객체 identity 증거는 실행된 assertion 결과이며, 독립 재계산 가능한 두 raw snapshot은 아니다.
+
+**월드 전체는 아직 통과하지 않았다.** Source ALIGNED의 완전한 gzip 기록은 initial+851step까지 있다. 그 기록에는 수치 실패가 없다. 소비자 wrapper가 ENOSPC로 exit receipt를 저장하지 못했다. Consumer 자체의 exitcode와 종료 원인은 완전히 확보되지 않았다. 마지막 완전한 기록을 전체1200step 성공이나 수치 NO-GO로 확대 해석하지 않는다. Offset/Yaw와 repeat/compiled main은 실행하지 못했다. [미완료 결과와 저장 오류](https://github.com/barocss/barocss/issues/1399#issuecomment-6103348424).
+
+전체 최초 로그·542산출물 ledger·source9행/control·raw851prefix·감사 자료를 로컬 **533ac85faaf5b09c3ae0a394a6e9a8a10cc3cdbf**에 보존했다. Partial manifest SHA256 `876fb6450fa913681eba45a79512340b8991a2e3af6bbc833ae9dcf7102493fd`, 자료24개/50,260,269B. 원본 출력은 하드링크로 보존됐으므로 다시 쓰거나 같은 경로에서 실행하지 않는다. #1399는 OPEN이며 Native handoff/전체World/Viewer/publicengine/release 검증을 주장하지 않는다.
+
+사용자의 미사용 워크트리 정리 요청을 원래 Integration userMessage `01a12824-ca5d-7c51-9837-b52cffd75e08`에서 확인했다. 채택 완료·깨끗함·현재 미사용을 확인한 #1344/#1298 managed checkout을 복구 가능한 archive로 보관 처리했다. 원래 branch ref와 필요했던 ignored 산출물 524/514개 및 외부 영수증을 하드링크+byte/SHA 검사로 보존했다. 현재1399 재사용 경로, 필요한 원본1279 입력, 기존 preview, dirty 및 다른 소유자 경로는 보존한다. 다른 작성자의 동시 정리도 진행됐으므로 전체 디스크 여유 증가를 Physics 삭제 결과로 단독 계산하지 않는다.
+
+다음은 같은 #1399의 미완료 월드 검증이다. 통과한 sourcecontrols/9행 검증은 보존한다. 새 출력 경로와 충분한 저장 공간, 동일한 물리 소스·입력·규칙·수치 한도·검증 기준, 누락 없는 증거/정확한 커밋 관계를 고정한 뒤 환경 오류로 끝나지 못한 흐름을 이어간다. 저장 문제를 해결하기 위해 물리 허용 오차나 계산 한도를 바꾸지 않는다.
+
+
 ## 2026-10-11: #1399 구현 소스 고정, 첫 검증 시작
 
 에이전트 3개가 계산 커널, 월드/위치 단계, 독립 참조 코드를 나눠 작성했다. Root는 실제 소스와 연결 계약을 검토하고 하네스를 작성했다. [확정된 구현 계약](Physics-Full-Pair-CPU-Position-Solver-Contract)은 코드 작성 전 `3537a684`에서 고정했다. 실제 소스 `3d7aca44` → 전체 소스 고정 `dea22d31`이며, 기준 `1614fdf9`에서 새 경로 34개만 추가했다. 소스·입력·오류·참조 핀 725개, SHA256 `06cb587957ce6fb8d6dd232b3d800ce5236c3eacb143e516d3f5e4a29d07222a`. [실제 소스 영수증](https://github.com/barocss/barocss/issues/1399#issuecomment-6101587443).
