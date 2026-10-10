@@ -263,3 +263,9 @@ Root ordinarysource beforeownDIST→affectedCAD/interop builds/types/lint→actu
 ## Completion and later dependencies
 
 Done requires one bounded renderer-free public source/emitted/file/owned copy flow, strict selected declarations, affected author builds/types/lint, exact native parent→child receipt and ONE live674 record; Integration alone adopts to localdevelop. Named Three/Babylon/Pixi3D display is a later distinct consumer only after actual named native/target capacity and camera measurements; current reader does not certify shape equivalence from samples. Shared maps retain all current entries plus only the measured new leaf. #801HELD/current1254/674/release acceptance separate. No product remote push/PR/npm/deployment/release.
+
+## Completed worktree archive — 2026-10-11
+
+The completed managed checkout `/Users/user/.codex/worktrees/source-curve-knot-loader-1362/barocss` was archived after exact native adoption and closure. Its path is no longer a live directory. The app keeps a recoverable Git snapshot; use the managed restore_worktree tool with that exact root if needed. All existing external FIRST logs, full signed files, photos and source/emitted/adoption audits remain.
+
+Ignored generated CAD/interop output was preserved in `/Users/user/.barocss-ai/v3/evidence-loader-knot-plan/native-compiled-output.tar.gz`, SHA256 `f71557492eddbc96ed3eb79d27ac79c101a274e96a94110afe48d4828e1f9c40`. Root extracted it into a fresh owned temporary directory and verified all 466 original generated file byte hashes before removing that temporary copy. Detailed recovery command and every hash: `/Users/user/.barocss-ai/v3/evidence-loader-knot-plan/compiled-output-archive-audit.json`. This was an exact archive/recovery audit, with no native JSON reserialization or provider/consumer replay. No other owner checkout or shared WIP was removed. The native/adopted scope and pending composed #1254/#674 acceptance are unchanged.
