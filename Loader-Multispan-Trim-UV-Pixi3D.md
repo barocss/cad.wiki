@@ -1,3 +1,17 @@
+## Completed implementation leaf — #1289
+
+Actual native `3da163887198cc2f835e578dfd5e0814f0b107aa` → `9e30c9c6e3904c6568902d733395e343346afc73` was adopted exactly once at local develop `0016425c85db1429ce339a878899557f8e103bbe` (actual parent `5334d108f3508fa92a8a15bce34e5941303e74a9`). Root checked all23 new native blob IDs, all35 public export maps and the **full current README plus the exact26line native suffix**, preserving earlier author blocks.
+
+This is a scoped local adoption commit with one parent, not native Git ancestry: the native SHA is not an ancestor. Native immutable commits are preserved; exact owned bytes are the adoption evidence. No author flow/provider replay or current composed Root acceptance was executed by this receipt.
+
+Native source/affected build/type/lint/emitted public CPU/selected declarations and actual headed author evidence remain in the existing native receipts, including original first failures, repairs and support limits. Current composed Root build/browser, file Save/Open and recovery remain UNRUN and tracked in #1254/#674. Native implementation, scoped local code adoption and unrun integrated acceptance are separate.
+
+Close this completed implementation leaf under the current merge-first owner lifecycle. Preserve its ONE #674 live receipt and all historical successful/failed native evidence. #801 remains held. No product remote push/PR/npm/deployment/release.
+
+[Assigned closure receipt](https://github.com/barocss/barocss/issues/1289#issuecomment-6097482949).
+
+---
+
 ## Native handoff #1289: original multi-span trim UV in Pixi3D
 
 **Native implementation and author gates complete; local serial adoption pending.** Issue stays OPEN until its exact adoption receipt. Current composed Root/browser/file/recovery acceptance remains #1254/#674.
