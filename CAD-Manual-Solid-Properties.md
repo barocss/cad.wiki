@@ -121,3 +121,10 @@ Results retain mass/options/measure/posed/proof/report in independent copies. Pa
 Frozen limits32logical final/error conversions,2048search steps, centroid components<=1e7mm and unchanged private rational200koperations/200kGCD/8192bits/fraction5000characters. Nonempty counts16+16, empty1+1; exact zero performs no float search. Direct new native D0/D1/source-compilation calls0 apart from inherited parent owned validation work.
 
 [Native receipt](https://github.com/barocss/barocss/issues/1125#issuecomment-6092429679) records clean `d8a49733bf96382b4724b198ce06469e53c20f3a`, FIRST build/newflow0,33cases/61refusals/all24proper rotations/getters0/source155/JS156/public8. Independent exact dense matrix/parallel-axis/nearest/upward/PD audit, signed-zero JSON/cold/compiled and atomic prior-file retention passed. Native implementation is complete and handed to Integration; local merge and integrated checks remain separate. This API does not bake posed geometry, bind a whole-Solid assembly instance or certify arbitrary-angle/general curved Boolean, physical dynamics, material/manufacturing/rendering.
+
+
+## Local signed-axis frame code availability — #1125
+
+Native `d8a49733bf96382b4724b198ce06469e53c20f3a` is adopted at local develop `402e7922a67e65c78d0fab371c9e7c79e9dd5b02`. The first-parent delta contains exactly the four owned paths, and every adopted file blob matches the native child. Status: **merged; integration validation pending**.
+
+The native FIRST Node24 build/newflow33cases/61refusals/all24proper rotations/getters0 remains preserved. This update checks Git/source adoption only. No new integrated build, screen, Save/Open, recovery, whole-Solid assembly, physical pose or renderer check is claimed. Explicit signed-axis properties are available for dependent implementation; arbitrary rotated/curved/cylindrical Boolean remains open. Existing [#1129](https://github.com/barocss/barocss/issues/1129) remains selected for authored source/dimension/operation regeneration; contract preparation only.

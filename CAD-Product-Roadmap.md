@@ -401,3 +401,10 @@ Native complete; handed once to Integration. No local merge or integrated screen
 BREP-05 is partly implemented. Current #1101/#1108 supports union/intersection/difference of two actual integer axis-aligned boxes, including containment, rectangular holes/cavities, disconnected material and face contact. It is an actual native3D boundary/material result. Edge/corner-only union refuses CONTACT because its boundary is nonmanifold. Native checks passed; local merges and pending integrated checks remain recorded separately above.
 
 A separate authored plate circular-through-hole candidate generator exists, but its report declares geometricValidity not-certified, topologyCertified:false and solid:false. That specialized family is not a general cylinder-subtraction Solid Boolean. Remaining BREP-05 work includes floating/rotated/cylindrical/freeform operands and general intersection/trim/sewing/tolerance authority. #1129 closes authored parameter/revision/source-regeneration intent for the current box family; it does not claim those geometric requirements complete.
+
+
+## Local signed-axis frame code availability — #1125
+
+Native `d8a49733bf96382b4724b198ce06469e53c20f3a` is adopted at local develop `402e7922a67e65c78d0fab371c9e7c79e9dd5b02`. The first-parent delta contains exactly the four owned paths, and every adopted file blob matches the native child. Status: **merged; integration validation pending**.
+
+The native FIRST Node24 build/newflow33cases/61refusals/all24proper rotations/getters0 remains preserved. This update checks Git/source adoption only. No new integrated build, screen, Save/Open, recovery, whole-Solid assembly, physical pose or renderer check is claimed. Explicit signed-axis properties are available for dependent implementation; arbitrary rotated/curved/cylindrical Boolean remains open. Existing [#1129](https://github.com/barocss/barocss/issues/1129) remains selected for authored source/dimension/operation regeneration; contract preparation only.
