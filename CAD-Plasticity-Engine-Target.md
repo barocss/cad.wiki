@@ -119,3 +119,10 @@ See [full cap contract and receipt](CAD-Paired-Section-Plane-Cap). All129 requir
 Seven positive families, 168 root endpoint D0 slots with observed gap0, 45 genuine refusals and getters0 passed. Volume is520mm3 for the main family,92.5mm3 single span and650mm3 after real18-pole SourceY+1. Full complete parents, sources, signed zero and flags are retained. Real Models[16,2] cover all18 geometry objects without widening Model16. Largest complete result2,044,025 UTF16/UTF8, within the pre-frozen2MiB family cap. Root exact work reaches61,649 operations/25bits/zero float conversions.
 
 See [full Body contract and receipt](CAD-Qualified-Translated-Strip-Body). Native qualification is complete; exact local adoption and integrated screen/file/recovery are separate, with later checks tracked in#1254/#674. General Boolean, arbitrary curved Solid, membership, global C1/binary64, manufacturing and commercial parity remain open. Next ready independent native child is exact WorldXYZ membership for the qualified1287 source-defined occupied region. It must retain that region's semantics and not borrow Body flags. All129 requirements and eight stages remain.
+
+
+## Exact local adoption — #1301
+
+Integration adopted native `3ab8b83cab24a875381888b4ef8100769539bcdf → 51821d21c7880edbdb54ad7f2688b848ae56bde2` once at local develop `ded1ef68b9877de2b487721bc7228e37daed2865`. All five adopted file blobs exactly match the qualified native child; no additive composition was necessary. Status: **merged; integration validation pending**. This receipt checks local Git/source only. Native first build/new Body flow remains preserved. Current-root Node22, consumer, screen, Save/Open and recovery checks remain pending in#1254/#674. Dependent native implementation may use this actual merged restricted Body provider.
+
+Next author work #1319 is independently implementing exact WorldXYZ point membership of the complete1287 source-defined region. Its frozen contract is [World XYZ region queries](CAD-Translated-Strip-World-Points). Membership does not borrow Body/BRep flags; no deferred integrated check is an author gate.
