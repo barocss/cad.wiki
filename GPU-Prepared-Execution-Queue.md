@@ -162,3 +162,8 @@ After native1144 Curveconsumer and1146smoothstep grammar, [1149](https://github.
 ## Smoothstep1146 code adopted
 
 [Exact1146 adoption](GPU-Material-Smoothstep#exact-local-code-adoption--integration-validation-pending) is confirmed at24577d901532a715afd6b82b9e6f9919d4d9b2aa with all three native child blobs equal. Stage merged; integration validation pending. Native CPU evidence is preserved without replay;1152 child adoption and CAD1147 availability for1149 remain independently tracked.
+
+
+## Smoothstep1146 integrated CPU gate complete
+
+[Integration receipt6093747729](https://github.com/barocss/barocss/issues/1146#issuecomment-6093747729) closes1146 at24577d90 after its first current Root build and ONE CPU/compiler/file flow:22accepted36refusals/getter0/54exports/actualGL:false. This supersedes its earlier integration-validation-pending stage for that CPU gate. No GL/editor/publication or1152/CAD1147 adoption is inferred.
