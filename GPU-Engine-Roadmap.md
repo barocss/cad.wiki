@@ -680,3 +680,21 @@ Five isolated GPU paths: root admission/export/manual/final gates; independent b
 ## Cylinder code adopted — exact reconciliation
 
 [Receipt6101079301](https://github.com/barocss/barocss/issues/1396#issuecomment-6101079301): sole Integration adopted #1396 atccc7eba04ea8612530a38d8abf23afa7918f051b, actual parenta833201e3b5d03f07dc9a46bb7ef407619e2de0b. Five paths pass fixed-SHA checks: three exact new blobs and full current index/README plus native suffix. TriangleGeometry/EngineScene/ray source files are unchanged. No inspection failure or old gate replay; current Root build/flow and GL/renderer/consumer/publication remain pending. Original first build ENOSPC and same-build recovery are preserved; GPU did not merge or claim closure. Next independent Cone #1400 implementation proceeds in parallel.
+
+
+## Native Cone CPU authoring complete — #1400
+
+[Receipt6101117914](https://github.com/barocss/barocss/issues/1400#issuecomment-6101117914): clean bef852311db5c7ba1b894ded68d8be546f892f75 ->8dbbff137e461e8489e82e217723d4b3965a0d0b, five isolated GPU paths. Root public admission/manual/exports/final gates; parallel worker builder, worker one-flow and private math. FIRST affected build0/891.5KiB/syntax0/ONE actual source-emitted-DTS-Scene/ray-original-file-cold Node22 flow0:117 exports,14 admissions,48 refusals,get0/reflection2. No first failure or repair. SHA256fd7fdedd166200acc4b8c7e60b663e9f962a20c34adfd67874a3d4bd91336025.
+
+Control15V/8tri/528B; maximum16770V/32768tri/733248B. Copied seams, split sector apex, hard base and angular full diskUV pass. Original half-height/slope guards precede generation; actual later original/F32 errors/copies retained. Shared Scene base ray1.5/side ray2.5, actual authored/interpolated normals, original source/mesh files and real cold providers pass. Generic always-closed Y Cone only; no nativeCAD/SDF/ideal enclosure/raster/GL/lifetime/performance/parity/publication. Immutable handoff delivered once to sole Integration; adoption/currentRoot/consumer/publication separate.
+
+Next useful owned preparation reuses #1375 with actual Viewer #1369 CPU output adopted880e2373: exact complete-frame factory selection, visible/empty/material/accepted-state boundary. Original graphics denial and #1390 PLANNED raw-file contract remain genuine missing gates; no old flow replay or speculative new primitive/grammar cards.
+
+
+## Actual Viewer appearance boundary prepared — #1375 / #1369
+
+[Detailed contract](GPU-Viewer-Appearance-Complete-Mount-Boundary) uses actual adopted Viewer880e2373 CPU provider and isolated GPU complete-factory code28618c1d. Input1/output0/frame0/scene2 and ten qualified native pins stay distinct. Factories must revalidate `.prepared.frame`, never trust mutable prepared buffers. Materials target visible candidate Surfaces only; genuine all-hidden output has entries[]/materials[]/bounds:null.
+
+Proposed caller policy: use mountPrimitiveViewportFrame consistently for its 0..4-visible runtime, including nonempty first mount, so later hide-all is same-backend updateFrame. Nonempty-only V2 is a separate valid profile; do not remount a second factory on an already claimed canvas. Host commits authored accepted authority after actual mount/update success; failed fresh mount has no accepted-frame rollback guarantee. No Viewer code or GPU API changed.
+
+One bounded future original-target flow is PLANNED/UNRUN: authentic two-Surface material/camera/light candidate -> direct complete Viewport first presentation -> same-instance hide-all/background update -> one malformed visible-material refusal retaining accepted state -> owned ordinary disposal/live-console. Exact graph/head/target ownership and policy restoration must precede run. Broader failure/loss/file/source-emitted graphics/currentRoot/publication stages remain separate. Existing denial and user-owned port/server are preserved. This is useful preparation from an actual new consumer receipt; no duplicate Issue, timer retry or invented availability.
