@@ -1,3 +1,29 @@
+## #1189 BEFORECODE frozen contract — whole qualified Face display fit
+
+Stage CONTRACT FROZEN before implementation. Parent immutable1174 `1a6c29f87298cf23b084206a318fb258bfff056f`; independent child branch `codex/issue-1189-qualified-face-fit`. Actual required1174 adoption ae42ad7871c7d4d6dc04ea70bb2836891a32da72 and publicGPU1072 current code verified; latest shared3cf97bb7 retains inherited render/kiosk WIP. Later integrated validation remains pending; no closure/publication.
+
+### Exact API and current display authority
+
+Extend existing `Viewer.fit():void` in qualified Face mode. No new public DTO/API/state field or standalone selection fit. New INTERNAL `qualifiedFaceDisplayBounds(scene)` in `src/qualified-face-fit.ts` returns `{min,max}` XYZ Scene triples. Validate owned current complete QualifiedFaceSceneV0 via PUBLIC prepareQualifiedFaceScene; for EVERY admitted2..6 asset find original Face Surface, PUBLIC tessellateSurface(countU,countV,revision0), PUBLIC prepareMesh(camera,mmToSceneUnit,translate,background,color). Union actual returned Float32 positions, not packet.bounds/native control hulls/unshown Curves/private buffers. NativeMM*scale THEN translate Scene once. All grid vertices are part of filled triangles. Public counts2..17: at most1734 vertices/3072 triangles; reconstruction cost not latency certificate. No new provider API/profile/fixture.
+
+### Exact existing camera policy
+
+Reuse unchanged cameraForBounds(low,high,backingWidth,backingHeight). target[i]=(low[i]+high[i])/2; radius=max(.01,hypot(high-target)); h=45*pi/360; distance=radius*1.3/sin(atan(tan(h)*min(1,width/height))). Require distance+2*radius<10000. eye=target+unit([1,1,1])*distance, up=[0,1,0], FOV45, near=max(.0001,distance-2*radius), far=distance+2*radius. Existing PUBLIC validateMeshCamera enforces finite eye/target±1000, separation>=1e-4, finite up norm>=1e-6/FOV10..100/near>=1e-4/far<=10000 and existing F32 camera conditioning/clip/axes guards. Actual backing aspect is also validated by complete scene update. No extra clamp/epsilon/fallback; current admitted geometry may yield an illegal fit camera and then refuse. Degenerate display radius uses existing .01 floor, not a native geometry assertion. Bounds are sampled filled display bounds; not Surface extrema, native/BRep/Solid/union/centre-of-mass/global accuracy.
+
+### Atomic state and lifecycle
+
+GPU-live guard first; derive entire candidate without CPU writes; checked `setView(camera)` prepares complete source-owned Face scene then public renderer.updateScene structured result before committing qualifiedFaceScene/camera. No publicrender/privateTarget. Fit changes ONLY accepted camera/embeddedscene camera; source bytes/Models/IDs/colors/counts/translate/native eight CPU reports remain. No requestGeneration advance or URL abort: setView has neither. Failed validation preserves prior CPU camera/source/pixels/resources/current screen row; recoverable GPU failure retains accepted CPU/old presentation; failed public recovery marks sticky unavailable with CPU authority retained, no pixel rollback promise or actual context-loss assertion. Loss/unavailable/sticky restored/Dispose refuses fit; CPU metrics retain their own scope. fitGeometry/selection/visibility/motion/material/layers remain unsupported; other old fit branches unchanged.
+
+Host #frame-all-faces “Frame all Faces” calls `frameAllFaces()`→changeView(()=>viewer.fit()); status only after success. Available current Face only; success invalidates screen row and reprojects native labels, failed recoverable call retains row/reports. CPU actions are independent. Clear/mode/loss/unavailable/Dispose disables action. Existing proof's obsolete whole-fit refusal replaced with individual fitGeometry refusal. No SDK generation/history certificate.
+
+### Exact ownership and own actual acceptance
+
+Core helper owns NEW packages/barocss-viewer/src/qualified-face-fit.ts and narrow index.ts only. Host owns existing examples/viewer-qualified-face-scene/app.js/index.html only. Root owns package README/exampleREADME and final diff/build/actual. Six exact paths; no provider/root/config/manifest/fixtures. Helpers not alone; preserve others.
+
+FIRST affected Node22 Viewer build/originalconfigs; source publicTS vs ALL actualtransitivepublishConfig compiled0ownsrc. Actual HTTPChromiumWebGL2 original2/6 sources/nonunit.12 and.03+translate/landscape-portrait; independent min/max and preparedF32camera clip containment ALL displayed vertices, source/native MM unchanged; genuine complete authored coarse curved Face distinguishes sampled display from control hull/unshown Curve. Physical Frame/current row invalidation/eight reports retained/projected labels/view-resize. Actual admitted near-bound geometry whose fittedeye exceeds1000 refuses priorstate-pixels-resources. Consumed allocation failure records original/recovery errors and CPU/pixels/resources separately; persistent failed recovery truthful unavailable. Held HTTP URL remains winner through camera-only fit. Source and compiled real loss→callerrestore stickyFit refusal/CPUretain/Dispose. Normalonecontext GL0 sevenownedresourceclasses0 actualCLI messages-errors-warnings0. Preserve first scripts/results/failures; close own sessions/servers. No FPS/GPUtime/wholeEditorSaveOpen/history/release. Prior1080 Mixed→Face Buffer3 anomaly remains unconfirmed and separate.
+
+
+## Original preparation
 # [#1189](https://github.com/barocss/barocss/issues/1189)
 
 # Viewer roadmap — frame all current qualified Face display triangles

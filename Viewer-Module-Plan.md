@@ -1,3 +1,7 @@
+## Current1189 BEFORECODE contract
+
+Existing whole `fit()` will frame all current qualified Face F32 display vertices through unchanged cameraForBounds and checked setView. Exact contract/limits/lifecycle/6 owned paths frozen in [[Viewer-Qualified-Face-Display-Fit]]. No implementation/actualFit proof yet. Immutable1174 retained; integrated checks pending.
+
 # Viewer Module Plan
 
 ## Current delivery roadmap — 2026-10-10

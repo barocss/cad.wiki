@@ -1,3 +1,7 @@
+## Current1189 BEFORECODE contract
+
+Existing whole `fit()` will frame all current qualified Face F32 display vertices through unchanged cameraForBounds and checked setView. Exact contract/limits/lifecycle/6 owned paths frozen in [[Viewer-Qualified-Face-Display-Fit]]. No implementation/actualFit proof yet. Immutable1174 retained; integrated checks pending.
+
 # Viewer v0 contract and issue map
 
 Status checked 2026-10-09 against local `develop` merge `260d7c3733e89ae90233af08db172b8181898629` for #844 and [spec issue #697](https://github.com/barocss/barocss/issues/697). “Locally integrated” means code is in local `develop`; it does not mean full validation or npm publication.
