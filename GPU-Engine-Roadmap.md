@@ -13,7 +13,7 @@ Existing own CAD/GPU/Physics kernels remain the foundation. Three.js documentati
 | Hierarchical shared-resource scene #1182 | 44fc758b; build0; final same flow12/86/getters0; both actual failures and repairs retained | 3a9627b, exact four blobs/current ancestry checked | Actual GL, integrated functional/consumer/publication separate |
 | Original-world ray selection #1187 | 27042b72; first build0;28/46/getters0; no executed failure | 6625eafc, exact four blobs/current ancestry checked | CPU source-space selection; integrated/consumer/pixel/publication separate |
 | General own WebGL2 renderer #1183 | Isolated code e8bdb209; first build0; ONE source/emitted import/admission check0, refusals10/getters0; future actual browser fixture9f08b4e6 prepared, native completion pending | Not adopted; no qualified handoff | Actual GL/pixel/resource/lifecycle flow BLOCKED by SAME original browser3/iab/127.0.0.1:52215 administrator-policy refusal6094863823 |
-| UV material texture #1184 | Prepared dependency card | Not adopted | Requires actual1183 material/resource seam and browser gate |
+| UV material texture #1184 | CPU source native1cde4b44; first build0; ONE source/emitted/file flow16accepted/98refused/getters0; texture backend next | Independent CPU delta handed once; adoption pending | Renderer/shader/sample-pixel/resource/lifetime acceptance remains separate |
 
 Current core receipts are CPU/source/API/file proof. A coherent rendered general engine and Three.js-level feature/quality acceptance remain product targets. No publication/release is implied.
 
@@ -130,3 +130,8 @@ Next selected #1183 general renderer specification is detailed in [GPU Engine Re
 ## Selected renderer implementation-first stage — #1183
 
 Owned renderer/shader source is now concrete at clean e8bdb209 (parent27042b72), before final browser access restoration. First affected build and ONE actual source/emitted public-module import/admission/file flow passed; [receipt](https://github.com/barocss/barocss/issues/1183#issuecomment-6095124612). This proves code/build/exports and pre-canvas admission only. Native renderer completion, GL pixels/resources/rollback/loss/cleanup, qualified Integration handoff, consumer adoption and publication remain pending. Current real same-target denial is retained. No mock/alternate access, no filler Issue or other lane code. #1184 preparation remains available while its actual graphics/provider gate is unresolved.
+
+
+## Owner no-wait continuation — actual texture source stage
+
+The direct own-engine target now advances #1184 CPU source preparation independently of blocked renderer graphics. [Native texture source receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6095597662) and [next shared runtime/resource implementation](GPU-Engine-Textures#next-owned-implementation-shared-renderer-core-and-texture-resources) record real code/results and the next substantive texture-rendering seam. CPU1cde4b44 is qualified and handed once; whole texture/ordinary graphics remains unrun. Continue owned backend code from actual immutable source inputs without treating another lane's validation queue as an implementation gate. Preserve the actual denied-target evidence; no rendered parity or publication is inferred.
