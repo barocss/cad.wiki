@@ -1,4 +1,4 @@
-# Status: native complete; integration adoption/validation pending
+# Status: native complete; locally merged9b439af8; integration validation pending
 
 # Exact original Surface binding for stored multi-span section Curves
 
@@ -55,3 +55,8 @@ Actual compiled public entry use and all eight new runtime/type names passed for
 Scope: exact coefficient-model position binding of this new actual pcurve to the original Surface and unchanged stored World Curve. It does not certify Surface embedding, a trimmed Face, Body sewing, manifold/Solid, outward orientation, material, Boolean, global floating evaluation, manufacturing, Plasticity parity or publication. Whole owned reconstruction checks all six result fields. All129 requirements and eight stages remain.
 
 Integration can adopt THIS exact parent-to-child aggregate once. The parent is already adopted and must not be reapplied. Current-root, Node22, consumer, UI, Save/Open and recovery checks remain separate and pending. The next geometry task is an exact original-Surface lower-strip Face. It will consume this binding, an original natural boundary and two real side Lines, with a restricted X(U)/Z(V) projection embedding theorem. It cannot be a cast of1212. Integrated replay is not an author wait.
+
+
+## Exact local adoption
+
+Integration adopted the exact four-path aggregate at `9b439af896ac707c0fa23c5d2f8b749d2d62c92f`. All final file blobs match the immutable native ledger. Status: **merged; integration validation pending**. No new Root Node22, consumer or UI check is claimed. Native authors can consume the available exact binding without waiting on those deferred checks.
