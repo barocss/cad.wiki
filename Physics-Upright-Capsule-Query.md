@@ -1,6 +1,6 @@
 # Physics upright capsule query contract
 
-Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: native implementation in progress.** Both required code dependencies are actually adopted at Integration8a751f55. Public names/types below are being implemented in an isolated Physics candidate; native public acceptance and adoption are still pending.
+Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: native complete; exact query adoption pending.** Both required prior code dependencies are adopted at Integration8a751f55. The isolated Physics candidate implements the names/types below and passes native public acceptance. That candidate is not yet available on Integration or published.
 
 ## Outcome and start condition
 
@@ -157,3 +157,18 @@ If a public gate fails, retain the first data and repair the demonstrated cause 
 Planning review verified the 31-case counts, 28 cost cases and two added error codes. Before any package implementation, it clarified compound failure precedence and per-provider-graph constructor identity. This is a reviewed contract, not executed public behavior.
 
 The first new compiled invalid-factory flow exposed a duplicate constructor from nested runtime types imports (ownsrc0/dist2, root instanceoffalse). Its actual result is retained. The narrow pre-edit addendum adds only the root error bridge; no build command or manifest change. Native public source/compiled/browser gates must still qualify this repair; no completed implementation claim follows from the planning page.
+
+
+## Executed native public acceptance
+
+[Native receipt6092219861](https://github.com/barocss/barocss/issues/1062#issuecomment-6092219861): exact isolated `8a751f550e67bb251e717537cb1a160e112eba0f` → `dd8ff3399c280a5e4db44daa561ccaddc269ab74`, three commits/82owned paths (11Physics package/71newexample). Clean measured library source `4c1f74125028d53faee787254df904e9d3274f35`; all later package src blobs remain identical. Existing build/manifest/maps/dependencies/root/lock/providers unchanged. Internal root error bridge follows its explicit pre-edit addendum.
+
+Original affected Physics build and actual source/explicit emitted declaration consumers pass. Existing six compiled JS/type pairs are audited; runtime published-map consumer is separate. Source own206src/0dist, compiled0src/173dist. Node22.22.0 and actual Chrome155 source/compiled graphs each pass31named numerical cases (20hits/8clear/3overlap refusals),34actual caller refusals, per-graph canonical error identity, original copies/precedence/signedzero/quaternion/tie/exclusion/dispose/fresh flows and two complete repeats. No wrong-family own input or source alias/custom condition.
+
+All28accepted public cost cases use one full warmup then3serial100query trials; everyp95<=2ms in all four environments. Overall maxima: Node source1.108208ms/compiled1.113958ms, Chrome source0.799999997ms/compiled0.800000012ms. Browser positive clock incrementabout0.1ms, so small values are quantized. Full public admission/scalar/copied output and reference field adapter are included; constructor/oracle/hash/IO excluded. Named crowded translations do not promise arbitrary32geometry latency or GPU/FPS.
+
+Original25,672LEbytes match selected private22+9data exactly across all environments. SHA input23,416bytes `48345c9f5512d61f97468f1d31e58a8566b27150299df4d5f25a1faf87886ec6`; output2,256bytes `d750103a0f45f47a0c9f9d4b2714474bd9d4b06aa6bb8ef2625ad8c9c39457b1`. Independent full31case decoder verifies names/scenes/queries/hits/actual public error mapping/SHA/repeat/complete consumption; four environment runs and two saved-path replays pass. Actual browser31row tables were inspected with console errors/warnings0 and Node observation/byte equality. Own pages/server/browser close with exit0. This is a query table, not a Viewer/controller scene.
+
+First prototype defects and controls are retained: caller-thrown error reflection mapping, tuple-edit TS failure, actual compiled duplicate constructor, wrong near-unit test w>1 and its correct input refusal. Public fields/kernel/input31/gates remained unchanged. First duplicate result/resolution/buildlogs are saved; first emitted bundle text was not saved. Final bridge/class gates pass. Optional-tool import cleanup was repaired after the normal measured browser flow; actual missing-tool path exits1 promptly before server bind, without mathematical changes or unnecessary numeric replay. Genuine public NUMERIC_LIMIT/cap64ITERATION_LIMIT were not observed; guard source and original private small-cap evidence are explicitly separate.
+
+Current Integration1713840d does not contain this native query child or Viewer980. #1062 stays OPEN until sole Integration adopts exact8a→dd8once. Native proof is complete for the selected contract, not a current Root check/publication claim. After actual merge, #1064 can use these fields with its own movement/ground/step model GO; #1065actual host later. Latest674 pending integrated screen/Save/Open/recovery alone is not a code or CLOSED gate.
