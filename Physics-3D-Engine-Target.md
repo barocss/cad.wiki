@@ -1,5 +1,11 @@
 # Physics 3D engine target
 
+## All three successor code dependencies available — 2026-10-10
+
+Exactadoptions1280=b8d4fb1f,1264=41d3bf35,1294=63d20195a9d980a31930c682ed56e8be87d5a11f areverifiedbyRoot.1294actualparent18a30a46,44/44nativeownedmodes/blobs from6bd3376d→4e4f3070exactandadoptedHEADancestryretained. Original1279archiveisstillpreservedat /Users/user/.codex/worktrees/physics-multi-hinge/barocss HEAD0de27c51574e2da6b09966c7ef0c28435d9c9592; itisnotcopiedintosharedRoot. The1294historicalrunnerrequiresits originalexternalparentHEAD; nocurrentRootselfcontainedreplayclaimed. OldwholeCADindexpinischangedcurrentindex, notrewritten.
+
+#1298 isIMPLEMENTING withthreehelpers atb8d4fb1. #1308 and#1309 have actualcodedependencyavailable; eachstillrequiresits ownbeforecodecontractselection/fullsource-input-error-referencefreezebeforeexecution. Detailedoriginalconsumer/numeric/copy/errorownershipplansarealreadyinWiki/Issues. Thisisnotanotherparenttrialrequestorintegratedscreenwait. #1264physicalNO-GO/#1279physicalNO-GO/#1294diagnosticGOonly remain. No publicengine/fullCCD/jointrepair/cost/Viewer/releaseGO. Currentcomposedvalidation remains**merged; integration validation pending**674/1254.
+
 Updated: 2026-10-10. Owner steering: compare our Physics direction with [Box3D](https://box2d.org/posts/2026/06/announcing-box3d/) and make the goal explicit. Parent [#660](https://github.com/barocss/barocss/issues/660); first core qualification [PHYS-ENGINE-00 #1179](https://github.com/barocss/barocss/issues/1179). This page refines the [canonical roadmap](Physics-Product-Roadmap). It does not declare feature parity, a tested performance result or release acceptance.
 
 ## Current core delivery checkpoint
