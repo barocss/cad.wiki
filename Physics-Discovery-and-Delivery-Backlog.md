@@ -2,6 +2,10 @@
 
 Updated 2026-10-10. Canonical order and accepted receipts: [Physics Product Roadmap](Physics-Product-Roadmap). This page records advance specification work requested by the owner. Every numerical threshold below is a proposed product/test target unless an executed receipt is linked. No new solver/API or real display is claimed by this page.
 
+## Current core delivery checkpoint
+
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+
 ## Work states and ownership
 
 - **Ready discovery preparation:** an existing parent can define references, fixtures and the current-capability test while a display dependency awaits. Freeze exact experiment parameters and norms before code.
@@ -875,3 +879,7 @@ Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, cap
 | [#1280](Physics-Rigid-Capsule-CCD-Reference) | Originalcapsulesize and100m/s selectednegative-XfaceTOI/remainingtimeGO. 24oraclecontrols,10cases/58receipts pergraph;raw4664bytesexact. Initialcompilerfailurepreserved, compiler/guard-only repair beforeONE numericaltrial. | 43ea7abcb83475b3beee1ceafbb40e45c94c2551; soleadoptionpending. FullworldCCD/angular/frictionremainunmeasured. |
 
 [Serialnativehandoff6097250045](https://github.com/barocss/barocss/issues/674#issuecomment-6097250045). At currentactual Integration8a744dadf52cd941303463df405d9da315f24c8c, neither nativeisancestor and all41/46newpaths areabsent. Sharedrender/kiosk WIP remainsuntouched. Scopednativecompletion isnotadoption/fullquality/publication. #1263 detachedpositionGO and #1264 actualinterface/fullworldgatesstayseparate; #1179/#660remainOPEN.
+
+## #1298 planned capsule world transaction consumer
+
+[#1298 contract](Physics-Rigid-Capsule-Face-World-Reference) is the next CCD step after1280selectedfaceGO. It preserves original.1/.2m capsule,100m/s, finite.002mwall, onefullstep/twohalfsteps and acceptedcopy/error/time/CCD/contactfields. Exact1280adoption and source-difference/API/errorfreeze precede implementation. It is independent of contact1264 and hinge1294. General/angular/frictionCCD,10s/Viewer/cost/publicAPI remainseparate gates. No newworldresult is claimed.

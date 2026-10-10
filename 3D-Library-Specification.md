@@ -1,3 +1,103 @@
+## Current Loader delivery and next parallel lanes — 2026-10-10
+
+| Issue | Current exact state | Next step / dependency |
+| --- | --- | --- |
+| #1251 | Native Three complete at 30791936cc58b79a2d11b8e74e7c4f8c4e07db0f. | Await exact serial adoption; no replay or publication gate. |
+| #1288 | Native Babylon complete at 033305aa7bc180848ac4fcda195f7bd526d1523d. | Integration serial adoption from parent3da163887198cc2f835e578dfd5e0814f0b107aa. |
+| #1289 | Native Pixi3D complete at 9e30c9c6e3904c6568902d733395e343346afc73. | Same immutable parent; independent target and exact README suffix. |
+| #1299 | New planned [Three exact Face consumer](Loader-Exact-Lower-Strip-Face-Three). Actual adopted CAD1253/1261 and public Surface-only Three API available. | Privately qualify low_wall/high_wall22 originals, native whole/certificate observations and actual Three target/camera/errors; freeze final30path contract before any product write. |
+| #1300 | New planned [Babylon complete-source URL replacement](Loader-Host-Replacement-Babylon). Public abortable/Curve display/nativeCapacity and exact original819/822byte A/B available. | Privately measure five actual Lines/automatic materials/staging/camera and real delayed HTTP events; freeze final8path contract before product write. |
+| #1254 / #674 | Current composed Root/browser/file/recovery acceptance pending unless a scope-specific execution receipt exists. | Exact adoption makes code available; it does not certify unrun integrated acceptance. |
+| #801 | Explicitly held packed consumer. | Preserve hold; no equivalent replacement install card. |
+
+### Product sequence and parallel ownership
+
+External apps must load whole native files, retain native identity/authority, inspect certified native results, choose current results after asynchronous transport, and release only owned renderer resources. #1299 covers exact Face inspection and #1300 covers reusable external Babylon file loading. These are independent unmet requirements; neither waits for the other's example or unmerged translated-base/volume provider. ALL-state duplicate checks distinguish old section/UV consumers, fixed Babylon SDK host1007, Three replacement991 and selected Curve edit1160.
+
+Use the current available maximum four active slots: Root and three transient helpers. Separate worktrees and module/data prefixes permit concurrent preparation and implementation. Root serializes interop README appends, Wiki/Issue mutations, native commits and first functional gates inside each lane; independent builds across different isolated trees may overlap. Integration alone writes shared develop/root/lock/policy and serial adoption. Helpers have explicit private versus product ownership and stop at the assigned boundary. No new permanent Work, model or monitor change follows.
+
+For #1299, real inputs are two complete original eleven-file states (684264bytes), low forward and high reverse Face, full Model.version0/oneSupport/fourCurves and whole parent bindings. The preview remains the whole untrimmed Support; exact Face certificates never imply Solid or clipped fill. For #1300, actual original same-ID five rational Curves change spacing2→3mm. The host owns generations: real progress cancellation retains A; current B replaces A; older successful A arriving later is staged and disposed; 404 retains B; double cleanup preserves the caller. Exact counter expectations come from private execution, not planning guesses.
+
+Each final contract must record actual immutable integrated parent, input pins, paths, public options/errors/ownership, camera and one short source-before-dist→emitted flow before code. Source and emitted actual whole native data/readout/buffers/camera/full frame must be compared separately per target; no borrowed target evidence. Preserve first failures and repairs in assigned Issue plus one live #674 handoff, then record exact native child and later actual merge. Complete implementation leaves may close after exact adoption under the current owner lifecycle; deferred integrated gates remain explicit. Root directly manages these pages and informs Planner only of new cards and major results. No product push/PR/npm/deploy/release.
+
+## Native handoff #1288: original multi-span trim UV in Babylon
+
+**Native implementation and author gates complete; local serial adoption pending.** Issue stays OPEN until its exact adoption receipt. Current composed Root/browser/file/recovery acceptance remains #1254/#674.
+
+| Item | Exact evidence |
+| --- | --- |
+| Parent | `3da163887198cc2f835e578dfd5e0814f0b107aa` |
+| Native child | `033305aa7bc180848ac4fcda195f7bd526d1523d` |
+| Branch | `codex/issue-1288-multispan-trim-uv-babylon` |
+| Managed tree | `/Users/user/.codex/worktrees/multispan-trim-uv-babylon-1288/barocss` |
+| Owned scope | 24 paths; 23 new files plus a 26-line README suffix. Original README prefix retained. |
+| Preserved baseline | 10,396 unowned tracked files and all 35 published export maps unchanged. Git tree clean. Identity easylogic. |
+| Local emitted snapshot | 430 actual CAD/interop emitted files hashed in native-handoff.json. No product push, PR, npm, deployment or release. |
+
+### Actual native and display scope
+
+Sixteen unchanged originals, 1,040,567 bytes. Saved whole validators and fresh recursive Object.is equality preserve four exact, four original-join and one cap-zero query, complete parent trim/section proof, seven dimensionless UV sidecars, seven Edges/two loops/two qualified Faces, both original Models and full Model.version0 with one Support/seven Curve siblings. The cap-zero result succeeds as uncertain/iteration-cap with zero steps and bracket [0,1]; original lower-span choices at internal joins remain unchanged.
+
+Default Surface-only source0 profile: sceneUnitsPerMillimeter .001, countU17/countV9, no Curve display or nativeCapacity. Actual 153 vertices/256 triangles, 459 Float32 positions and normals, 306 native CAD UV metadata values and 768 Uint16 indices. The visible Support is untrimmed. No UV-to-world Lines, clipped fill, trim mesh, Body, Solid or Boolean claim.
+
+### First author gates, executed by Root
+
+1. Source public CPU verifier before any own CAD/interop dist: exit0, empty stderr; whole nine queries, 11 genuine input/binding/option refusals plus five transport refusals, getter0, four real local HTTP requests and fresh 12-file cold admission. The actual public Babylon NullEngine host executed four Mesh/Geometry/Material sets, peak two, final zero, five callbacks, disposal once per resource and caller zero.
+2. FIRST genuine headed Chrome155/Babylon/WebGL2 source whole flow: exact → 11 input refusals → five transport refusals → joins → cap-zero → fresh original cold files/public whole-source loadAbortable URL → double cleanup. Actual source HTTP 180, own dist HTTP0. All 28 byte/SHA/header observations and 32 original HTTP requests checked. Refusal deltas [0,1,1,1,0], exact caller Error identity/getter0, accepted references/buffer bits/camera/Scene/caller/full RGBA retained.
+3. FIRST affected CAD library build/type-check and interop library build/type-check/lint: each exit0, empty stderr. Independent isolated engine trees ran concurrently.
+4. FIRST emitted public CPU verifier and strict selected published declaration check: exit0, empty stderr, TypeScript5.9.3 strict/noEmit/NodeNext/skipLibCheck, 170 own declarations/2830 peer declarations, diagnostics0/source fallback0, maps35→35. Actual emitted CPU graph 180 JS/0 own source; browser bundle graph 180 actual emitted JS/0 own source. These are selected-entry checks, not an all-peer package certificate.
+5. FIRST headed emitted same whole flow: exit0. Raw seven-phase native/readout/actual attributes/camera/full RGBA compare exactly to source, including signed zero; normalize only random actual renderer resource IDs. Four distinct target sets, peak2/final0, callback5, every owned disposal/destroy once, caller disposal/removal0, native CPU retained. Each page 43 GL checks all zero/runtime0. Visible Support85382 pixels; caller114; visible frame2089065041, hidden/cleanup1601309621. Six photographs saved and viewed (source/emitted original, uncertain and cleanup). Both pages have only the favicon404 console error, no warnings.
+
+**First failures:** all product source, build/type/lint, emitted declaration/CPU and headed product gates passed first execution; no product repair. No private runtime repair. The preparation camera receipt was clarified: 153 Support NDC sites were projected; the caller was observed through 114 pixels. No independent Sphere vertex NDC certificate. Own servers intentionally stopped with SIGINT130 after browser sessions closed.
+
+### Evidence and Integration instructions
+
+Evidence folder `/Users/user/.barocss-ai/v3/evidence-1288-loader` contains exact execution.json commands/exits/timing/stdout/stderr; source-first/compiled-first graphs, whole summaries and declaration resolution records; source-browser-first/compiled-browser-first complete CLI traces, snapshots, requests, console and six viewed photographs; source/emitted equality; before-first-functional/before-native-commit/native-handoff hashes. Preparation is `/Users/user/.barocss-ai/v3/evidence-1288-loader-plan`. No borrowed engine proof or replayed provider claim.
+
+Integration alone reconciles this immutable parent→child once. All 23 new paths are unique to this target; preserve the exact README suffix while appending it to the current full README with other authors' additions intact. Record the real merge SHA and actual compatibility scope immediately. An exact adoption can close this finished implementation leaf under the current owner lifecycle; unrun current composed Root/browser/file/recovery checks stay in #1254/#674. #801 remains explicitly held. No broader suite, provider replay, publication or registry gate.
+
+Assigned [native receipt](https://github.com/barocss/barocss/issues/1288#issuecomment-6097345831); [ONE #674 live handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6097345956).
+
+## Native handoff #1289: original multi-span trim UV in Pixi3D
+
+**Native implementation and author gates complete; local serial adoption pending.** Issue stays OPEN until its exact adoption receipt. Current composed Root/browser/file/recovery acceptance remains #1254/#674.
+
+| Item | Exact evidence |
+| --- | --- |
+| Parent | `3da163887198cc2f835e578dfd5e0814f0b107aa` |
+| Native child | `9e30c9c6e3904c6568902d733395e343346afc73` |
+| Branch | `codex/issue-1289-multispan-trim-uv-pixi3d` |
+| Managed tree | `/Users/user/.codex/worktrees/multispan-trim-uv-pixi3d-1289/barocss` |
+| Owned scope | 24 paths; 23 new files plus a 26-line README suffix. Original README prefix retained. |
+| Preserved baseline | 10,396 unowned tracked files and all 35 published export maps unchanged. Git tree clean. Identity easylogic. |
+| Local emitted snapshot | 430 actual CAD/interop emitted files hashed in native-handoff.json. No product push, PR, npm, deployment or release. |
+
+### Actual native and display scope
+
+Sixteen unchanged originals, 1,040,567 bytes. Saved whole validators and fresh recursive Object.is equality preserve four exact, four original-join and one cap-zero query, complete parent trim/section proof, seven dimensionless UV sidecars, seven Edges/two loops/two qualified Faces, both original Models and full Model.version0 with one Support/seven Curve siblings. The cap-zero result succeeds as uncertain/iteration-cap with zero steps and bracket [0,1]; original lower-span choices at internal joins remain unchanged.
+
+Default Surface-only source0 profile: sceneUnitsPerMillimeter .001, countU17/countV9, no Curve display or nativeCapacity. Actual 153 vertices/256 triangles, 459 Float32 positions and normals, 306 native CAD UV metadata values and 768 Uint16 indices. The visible Support is untrimmed. No UV-to-world Lines, clipped fill, trim mesh, Body, Solid or Boolean claim.
+
+### First author gates, executed by Root
+
+1. Source public CPU verifier before any own CAD/interop dist: exit0, empty stderr; whole nine queries, 11 genuine input/binding/option refusals plus five transport refusals, getter0, four real local HTTP requests and fresh 12-file cold admission. Node executed actual public CAD/native neutral data and transport only: four original data admissions. It did not initialize Pixi3D, emulate a DOM, or certify Pixi target disposal. The actual headed browser below executed the target.
+2. FIRST genuine headed Chrome155/Pixi3D/WebGL2 source whole flow: exact → 11 input refusals → five transport refusals → joins → cap-zero → fresh original cold files/public whole-source loadAbortable URL → double cleanup. Actual source HTTP 179, own dist HTTP0. All 28 byte/SHA/header observations and 32 original HTTP requests checked. Refusal deltas [0,1,1,1,0], exact caller Error identity/getter0, accepted references/buffer bits/camera/Scene/caller/full RGBA retained.
+3. FIRST affected CAD library build/type-check and interop library build/type-check/lint: each exit0, empty stderr. Independent isolated engine trees ran concurrently.
+4. FIRST emitted public CPU verifier and strict selected published declaration check: exit0, empty stderr, TypeScript5.9.3 strict/noEmit/NodeNext/skipLibCheck, 169 own declarations/307 peer declarations, diagnostics0/source fallback0, maps35→35. Actual emitted CPU graph 178 JS/0 own source; browser bundle graph 179 actual emitted JS/0 own source. These are selected-entry checks, not an all-peer package certificate.
+5. FIRST headed emitted same whole flow: exit0. Raw seven-phase native/readout/actual attributes/camera/full RGBA compare exactly to source, including signed zero; normalize only random actual renderer resource IDs. Four distinct target sets, peak2/final0, callback5, every owned disposal/destroy once, caller disposal/removal0, native CPU retained. Each page 47 GL checks all zero/runtime0. Visible Support85382 pixels; caller108; visible frame1357611485, hidden/cleanup1758816309. Six photographs saved and viewed (source/emitted original, uncertain and cleanup). Both pages have zero console errors and warnings.
+
+**First failures:** all product source, build/type/lint, emitted declaration/CPU and headed product gates passed first execution; no product repair. Private preparation preserved two first external harness failures: wrong installed Pixi3D alias and shader observation after caching. Only the external resolver and observation timing were repaired. SDK/native/camera/material were unchanged. Own servers intentionally stopped with SIGINT130 after browser sessions closed.
+
+### Evidence and Integration instructions
+
+Evidence folder `/Users/user/.barocss-ai/v3/evidence-1289-loader` contains exact execution.json commands/exits/timing/stdout/stderr; source-first/compiled-first graphs, whole summaries and declaration resolution records; source-browser-first/compiled-browser-first complete CLI traces, snapshots, requests, console and six viewed photographs; source/emitted equality; before-first-functional/before-native-commit/native-handoff hashes. Preparation is `/Users/user/.barocss-ai/v3/evidence-1289-loader-plan`. No borrowed engine proof or replayed provider claim.
+
+Integration alone reconciles this immutable parent→child once. All 23 new paths are unique to this target; preserve the exact README suffix while appending it to the current full README with other authors' additions intact. Record the real merge SHA and actual compatibility scope immediately. An exact adoption can close this finished implementation leaf under the current owner lifecycle; unrun current composed Root/browser/file/recovery checks stay in #1254/#674. #801 remains explicitly held. No broader suite, provider replay, publication or registry gate.
+
+Assigned [native receipt](https://github.com/barocss/barocss/issues/1289#issuecomment-6097346102); [ONE #674 live handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6097346199).
+
+---
+
 ## Final before-code contract #1289 — independent pixi3d original multi-span UV host
 
 Actual immutable mergedparent **3da163887198cc2f835e578dfd5e0814f0b107aa**, cleanmanaged `/Users/user/.codex/worktrees/multispan-trim-uv-pixi3d-1289/barocss`, branch`codex/issue-1289-multispan-trim-uv-pixi3d`. All10397trackedbaselines/35maps/provider/root/lock/policy unchanged/ownCADinteropdistabsent; Node22offlinefrozeninstall0. Gitidentityeasylogic<cyberuls@gmail.com>. Posted BEFORE productwrite; #1251example is not dependency. Original1212/1215/currentpublictargetproviders available. No Plannerassignment/approvalwait.

@@ -2,7 +2,7 @@
 
 Issue [#1264](https://github.com/barocss/barocss/issues/1264).
 
-## Status: PLANNED — do not implement before #1263 GO and actual adopted interfaces
+## Current status: implementation authorized — adopted dependencies verified
 
 Parents #1263 detached coupled-position reference, #1234 feature-aware world physical NO-GO, #1252 residual diagnosis; engine#1179/family#660 remain OPEN. Duplicate searches found no coupled-position world consumer. This card is conditional preparation, not a claim that the reference or world passes.
 
@@ -74,3 +74,15 @@ Expected linear PROFILE_LIMIT/INVALID_INPUT/INFEASIBLE and nonfinite/unsafe copi
 Literal detached controls cover0/1/8 rows,9-row refusal, unknown/duplicate body IDs, nonunit normal, mass/depth bounds, opposing infeasible constraints, static/static positive-depth infeasibility, nonfinite result, phase order and copy isolation. Private world control injects a typed coupled-stage refusal and proves full prior state/cache/global/warm/coupled stats and cursor retained. Original world controls remain. Freeze injection ownership and supported profile before implementation.
 
 Actual consumer preserves original ALIGNED/OFFSET/YAW inputs and 1200-step/10-second quality gates. Persist both pre-coupled working poses/row problem/certificate and accepted final raw poses per attempted step. This allows a failed future state to be diagnosed without inferring historical cache from the final state. Record first failure and all accepted states; no successful detached state is world completion. Source/repeat/genuine compiled-original graph equality remains mandatory. Refinement/cost/Chrome only follow their original priorGO gates.
+
+## READY: exact code adoption and scoped closure confirmed
+
+#1234 native55879d8f is second parent of mergef2c96057 (52NEWpaths), #1252 native86d10516 second parent of merge98010f83 (42NEWpaths), #1263 nativee68e7ad8 second parent of merge20168168 (53NEWpaths). All final modes/blobs and ancestor relationships match actual Integration6825189972fc21c015fe5c1cf2ccf708e2ffbb21. All three scoped Issues now CLOSED; their negative/private-only limits remain. Current#674/#1254 integration validation pending does not delay this code dependency.
+
+Start NEW isolatedbranchcodex/physics-coupled-world-1264 at exact201681689d398f8b2a9e3472579076c8f4fa43af. Only NEWexamples/physics-rigid-coupled-position-world/**. Existing phase/API/error contract6097111953 remains unchanged. Full source/control freeze precedes build/types/ONE original-model campaign. No gate widening, hidden row dropping, extra projection or parameter sweep. #1179/#660 remainOPEN.
+
+## Pre-code private diagnostic injection boundary
+
+New owned candidate exposes createCandidateWorld(config, privateOptions?) for controlled tests only. This never changes original/public PhysicsWorld or PhysicsWorldConfig. Optional solver callback has the unchanged adopted solvePosition(problem) input/result contract; the default is that exact adopted implementation. Optional attempt observer receives deep copies of prephase bodies, all36pair results/problem and result/certificate. It cannot mutate working state; any unexpected observer error propagates and commits nothing. Accepted private diagnostic getter receives only deep copies; failedattempt records are external consumer evidence, never acceptedstate.
+
+Fresh row inspection completes all36 sortedpairs includingzero-depth hits before the <=8rowprofiledecision. Allphasecertificate/translation bounds are checked before applying positions. Only after successful fullworld validation do bodies/cache/events/stats/time and accepteddiagnosticrecords commit together. Control injection tests are frozen before actualexecution and do not replace the production solver in physicalcampaigns. Original64velocity and all originalquality/cap/modelgates remain.

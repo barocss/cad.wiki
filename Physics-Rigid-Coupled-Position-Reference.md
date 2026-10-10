@@ -2,7 +2,7 @@
 
 Issue [#1263](https://github.com/barocss/barocss/issues/1263).
 
-## Status: READY for a bounded detached-position reference; full source freeze before execution
+## Current status: CLOSED scoped native task — merged; integration validation pending
 
 Parents #1252 (measured accepted-state diagnostic), #1234 (physical NO-GO), #1233 (geometry GO); engine #1179 / family #660 remain OPEN. Duplicate search for coupled position and positional constraints found no existing rigid issue for this archive and question.
 
@@ -57,3 +57,11 @@ Float64와 정확한 유리수 참조의 최대 위치 차이는1.38777878078144
 **통과 범위는 기록된 세 상태의 독립 위치 참조다.** #1234월드 품질NO-GO는 유지한다. 10초 안정성·정착·시간 간격·비용·Chrome·Viewer·공개 엔진은 아직 통과하지 않았다. 다음#1264의 수학 참조 조건은 충족했다. 실제 인터페이스 병합과 별도 월드 계약 고정 후 구현한다. 현재#674/#1254의 화면·파일 검증은 따로 추적한다. #1179/#660은OPEN이다.
 
 사용자 지시에 따라 독립 강체 작업을 병렬로 준비한다. 두 분리 동적 힌지 쌍과 빠른 캡슐은#1179에서 실제 입력 거부가 확인된 다른 요구사항이다. 각각 기존 이슈 중복·현재API·독립 검증 기준을 확인하고, 개별 이슈와 소유 경로를 고정한 뒤 별도 작업 공간에서 구현한다. 이 준비는 모델 통과나 구현 완료를 뜻하지 않는다.
+
+## Scoped native completion and exact local adoption confirmed
+
+Native `e68e7ad8d293113b7a9b9d8034b462b7029f0057` is second parent of local merge `201681689d398f8b2a9e3472579076c8f4fa43af`. Both merges/ancestors and all 53 owned final modes/blobs were checked against actual Integration `6825189972fc21c015fe5c1cf2ccf708e2ffbb21`; they match. Base `86d10516858410906482397450a3b265c1a8b096` is the original native delta parent. No product push or PR.
+
+Detached reference GO applies only to the three recorded failed states. All 36 pair geometry and exact certificates passed; multipliers are not forces. No 10 s world quality claim.
+
+Status: **merged; integration validation pending**. Required composed screen, Save/Open and recovery follow-ups remain in #674/#1254. This closes only the stated native experiment/diagnostic scope under the current owner policy. #1179/#660 remain OPEN. Next #1264 now has the adopted code dependencies; it requires its own frozen source and original full world quality gates.

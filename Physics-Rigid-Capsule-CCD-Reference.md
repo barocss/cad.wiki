@@ -1,6 +1,6 @@
 # Original-size capsule head-on face CCD reference
 
-Issue [#1280](https://github.com/barocss/barocss/issues/1280). Status: implementation authorized in an isolated lane; no trial result yet.
+Issue [#1280](https://github.com/barocss/barocss/issues/1280). Current status: native selected-face GO; exact adoption pending. Historical preparation and both trial freezes remain below.
 
 ## Status: READY for one bounded private face-sweep reference; freeze before code/trials
 
@@ -90,3 +90,7 @@ MaxTOIerror6.314441035056315e-19s,fraction7.67774732679527e-17,contactcentre6.31
 Source13src0dist/compiled0src13dist; exact4664byteFloat64raw/source-repeat-compiled reports/controls/oraclematch, SHAfa99ecd2d5bdc456a03b9b8b4d61cb88aab020bbf0a694f9fa679ea2970b8baa. Root verified all276sourcepins and28artifacthashes. Native manifestaa80b2a2c3dee24f9af44d6c9ac6baf364786f09a98914a4cb6c03098d1b6302.
 
 **GO only private selected negative-X face sweep and fixed-orientation remaining-time response.** No PhysicsWorld created/stepped; fullWorldCCDGO=false,rigidAngularResponseMeasured=false,contactFrictionMeasured=false. Exact soleIntegration adoption pending. #1179/#660 stayOPEN; currentintegratedscreen/file/recovery remainsseparate#674. No public support expansion/Viewer/cost/release.
+
+## Planned next world consumer
+
+[#1298](Physics-Rigid-Capsule-Face-World-Reference) carries the exact original capsule/thinwall fixture into a copied staged private world. Code starts only after exact1280adoption and privateAPI/source-difference/errorfreeze. Numeric/nativeworldGO remainsUNMEASURED. SelectedfaceGO is not general/angular/frictionCCD.

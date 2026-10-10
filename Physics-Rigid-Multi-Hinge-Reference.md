@@ -1,6 +1,6 @@
 # Two separated dynamic hinge pairs
 
-Issue [#1279](https://github.com/barocss/barocss/issues/1279). Status: implementation authorized in an isolated lane; no trial result yet.
+Issue [#1279](https://github.com/barocss/barocss/issues/1279). Current status: native complete with 197-step physical NO-GO; exact adoption pending. Historical preparation remains below.
 
 # RIGID ENGINE-03: bounded reference for two separated dynamic hinge pairs
 

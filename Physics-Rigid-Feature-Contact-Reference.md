@@ -2,7 +2,7 @@
 
 Issue [#1234](https://github.com/barocss/barocss/issues/1234).
 
-## Current status: NATIVE COMPLETE / PHYSICAL NO-GO — exact adoption pending
+## Current status: CLOSED scoped native task — merged; integration validation pending
 
 The original planned contract below is retained. The latest receipt at the end records actual adoption and the current source-freeze gate.
 
@@ -76,3 +76,11 @@ Consumer/sourcehashes stillUNFROZEN andnewmodelUNMEASURED. Fulloriginalninebody3
 자료는evidence/native-665aa5ae/**의39개 파일·38개 해시로 고정했다. manifest SHA256는c2f5ae3946aa06e41584f3ed2e89d39f5e5a65bc59a334b64b3bab61780268f6다. 원시 상태, 보고서, 검사, 소스 그래프와 실제 로그를 포함한다. 원래 소스39개와 실제 출력 의존성19개의 해시도 기록했다. [통합 인계6096660027](https://github.com/barocss/barocss/issues/674#issuecomment-6096660027). 현재 통합 화면·저장·열기·복구와 발행 상태는 별도다.
 
 다음 작업은 [#1252: 수용 상태의 침투 실패 분석](Physics-Rigid-Feature-Penetration-Diagnostic)이다. 중복 이슈를 확인하고 새 이슈를 만들었다. 기존 자료에서 마지막 통과 상태와 첫 실패 상태만 분석한다.18개 기록 상태의648개 쌍을 원래 검출기와 독립 Decimal80/120으로 비교한다. 새 월드·추가 위치 보정·솔버 조정 없이 잔여 침투 쌍과 SAT 축을 찾는다. 전체 원시 자료 검증과 새 소스 고정 후 시작한다. 기록된 상태만으로 이전 계산 단계의 원인을 단정하지 않는다. Planner에는 새 번호와 제목만 보냈다.
+
+## Scoped native completion and exact local adoption confirmed
+
+Native `55879d8f9ee3c1c6031a00ffe0cbf9e1fecd4ccb` is second parent of local merge `f2c9605702e542b5be302cd6bc78ba46230f68d1`. Both merges/ancestors and all 52 owned final modes/blobs were checked against actual Integration `6825189972fc21c015fe5c1cf2ccf708e2ffbb21`; they match. Base `4885bd13c1117afa4cc209c164293cdd5ec1d67b` is the original native delta parent. No product push or PR.
+
+Native quality experiment is complete with physical NO-GO; first 2 mm penetration failures ALIGNED81/OFFSET54/YAW65 remain. No refinement/cost/Chrome/public engine GO.
+
+Status: **merged; integration validation pending**. Required composed screen, Save/Open and recovery follow-ups remain in #674/#1254. This closes only the stated native experiment/diagnostic scope under the current owner policy. #1179/#660 remain OPEN. Next #1264 now has the adopted code dependencies; it requires its own frozen source and original full world quality gates.

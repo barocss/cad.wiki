@@ -2,6 +2,10 @@
 
 Updated: 2026-10-10. Owner steering: compare our Physics direction with [Box3D](https://box2d.org/posts/2026/06/announcing-box3d/) and make the goal explicit. Parent [#660](https://github.com/barocss/barocss/issues/660); first core qualification [PHYS-ENGINE-00 #1179](https://github.com/barocss/barocss/issues/1179). This page refines the [canonical roadmap](Physics-Product-Roadmap). It does not declare feature parity, a tested performance result or release acceptance.
 
+## Current core delivery checkpoint
+
+#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+
 ## Product goal
 
 Build our own, independently usable, renderer-neutral **3D rigid-body engine** for interactive scenes and assembly simulation. A developer must be able to configure different admitted scenes through one coherent public world API. Reliable contacts, joints and fast-body handling must work together in the supported combinations. The engine must handle declared limits and failures predictably, without scene-specific hidden rules.
@@ -282,3 +286,7 @@ Fouravailableagents wereused: primarydelivery, separatedhingeimplementation, cap
 | [#1280](Physics-Rigid-Capsule-CCD-Reference) | Originalcapsulesize and100m/s selectednegative-XfaceTOI/remainingtimeGO. 24oraclecontrols,10cases/58receipts pergraph;raw4664bytesexact. Initialcompilerfailurepreserved, compiler/guard-only repair beforeONE numericaltrial. | 43ea7abcb83475b3beee1ceafbb40e45c94c2551; soleadoptionpending. FullworldCCD/angular/frictionremainunmeasured. |
 
 [Serialnativehandoff6097250045](https://github.com/barocss/barocss/issues/674#issuecomment-6097250045). At currentactual Integration8a744dadf52cd941303463df405d9da315f24c8c, neither nativeisancestor and all41/46newpaths areabsent. Sharedrender/kiosk WIP remainsuntouched. Scopednativecompletion isnotadoption/fullquality/publication. #1263 detachedpositionGO and #1264 actualinterface/fullworldgatesstayseparate; #1179/#660remainOPEN.
+
+## #1298 planned capsule world transaction consumer
+
+[#1298 contract](Physics-Rigid-Capsule-Face-World-Reference) is the next CCD step after1280selectedfaceGO. It preserves original.1/.2m capsule,100m/s, finite.002mwall, onefullstep/twohalfsteps and acceptedcopy/error/time/CCD/contactfields. Exact1280adoption and source-difference/API/errorfreeze precede implementation. It is independent of contact1264 and hinge1294. General/angular/frictionCCD,10s/Viewer/cost/publicAPI remainseparate gates. No newworldresult is claimed.
