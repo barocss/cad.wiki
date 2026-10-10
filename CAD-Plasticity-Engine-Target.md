@@ -69,3 +69,14 @@ The current prototype gate remains an affected build and one actual scoped opera
 ## Immediate child
 
 [#1177](https://github.com/barocss/barocss/issues/1177), the [restricted stored-rational plate-hole Solid qualifier](CAD-Stored-Plate-Hole-Solid), is the next source-backed foundation. Native complete at8b330536: FIRST affected build/new actual flow4cases59refusals/getter0. Original parent flags are preserved; the separately named certificate qualifies one narrow stored geometry family. Integration/consumer execution remain separate. Next material classification is under preparation. It proves only that admitted family's stored geometry and material boundary. It does not supply general plate-minus-cylinder Boolean, arbitrary chart tolerance, exact ideal-circle mass, commercial fillets or Plasticity parity. Use its result to prepare subsequent actual material and Boolean providers.
+
+
+## Latest native CAD2 continuation (2026-10-10)
+
+All129 requirement IDs and eight roadmap stages remain unchanged. #535 and commercial parity are incomplete. Restricted plate-hole qualifier #1177 and stored-family material query #1190 retain their narrow authority; neither completes general subtraction.
+
+[#1201](https://github.com/barocss/barocss/issues/1201) is native complete at `03d28fbf`, locally merged at `0f404ec6` with integration validation pending. It extends actual original Surface–Plane section construction to four admitted V-linear U spans and retains exact dual-UV coefficient-model gaps.
+
+[#1212](https://github.com/barocss/barocss/issues/1212) is native complete at `75dfdd49` and handed once to sole Integration. [Multi-span trim candidates](CAD-Multispan-VLinear-Plane-Trim) construct two stored-UV graph regions on the original Support, opposite shared-cut uses and whole edge coefficient-model bounds. Final affected build and actual source/API/file/cold/public-emitted flow passed after preserving a genuine first native chart-domain refusal. This is a useful intersection/trim foundation, not physical Surface embedding, manifold/Solid or general Boolean completion.
+
+Next source-backed native gap: classify original multi-span storedUV regions (existing #1098 remains the completed single-span family), then actual oriented caps, embedding/material admission and operand-family Boolean. Do not infer arbitrary-position modeling or ideal-plane sides from exact stored-graph classification. Continue native implementation without waiting for integrated screen/file/recovery campaigns; sole Integration owns shared adoption and records its checks separately.
