@@ -23,7 +23,7 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 공개 계약 고정, 3명 병렬 작성 | 전체 원본·정렬 Source 3개와 child insertion/Loft/binding/report | 실제eecc 격리부모/current43maps/14paths/원본8파일689136B. SDKcodec·typeDATA·verifier 작성 완료, 독립리뷰 중. Public FIRST 및 실제새PID child3 reopen UNRUN |
+| 1 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | native 구현·첫 검증 완료, 정확 채택 대기 | 전체 원본·정렬 Source 3개와 child insertion/Loft/binding/report | native eecc8583→0f9937e3/14paths/43→44maps. source·emitted FIRST 각12성공16거부/새PID3read/183DTS/5gates/순수파일감사 통과. Integration 정확채택 대기 |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | private FIRST 통과, 공개 계약 준비 | 전체 degree1..5 interval 결과4개·actual1134 DATA | actualCAD1378 adopt0f17/2MiB1M/14paths/원본8파일203603B. 새공개 계약과 actual부모 먼저고정 |
@@ -161,3 +161,36 @@ Opencanonical loader title조회14=7feature+7test; source/emittedNode rawsummary
 [상세 전체 IGES 결과 명세](Loader-Complete-IGES-Import-Result-Plan)를 직접 작성했다. 실제 CAD1403 native6d60a508→7ec31c6c와 Integration b63a851f의 exact leaf를 확인했다. 공개 reader는 아직 실행하지 않았다. 생성된 Source0는 기존 geometry loader가 읽을 수 있다. 이번 Issue는 raw IGES 재파싱이 아닌 전체 저장 결과 6필드의 복사·검증이다. metadata와 Directory/Parameter mapping, 원본 파일, native report를 유지한다. request.iges만 1MiB, 다른 string은256KiB인 strict codec을 먼저 측정한다. 잘못된 경로에 예외를 허용하지 않는다. 원본9파일과 실제 edit→reedit→coldModel DATA 체인을 명세에 고정했다.
 
 현재 #1390 코드 작성과 독립 검토, #1397 공개 계약 준비, 종료된 자체 작업 폴더의 ignored compiled 증거 보존을 병렬 처리한다. Root가 실제 첫 검증·공유 metadata·Git 기록을 순서대로 처리한다. 다음 작업의 구체적 의존성과 시작 조건을 사전 Issue에 기록한다. #801 HELD, 제품 원격 push·PR·npm·release 없음.
+
+
+## #1390 public native implementation complete; exact adoption pending
+
+Before-code freeze: [Issue6101674679](https://github.com/barocss/barocss/issues/1390#issuecomment-6101674679), Wiki ebd9c1fb930467a500614f6fad52ff33c5e61fd8. Three disjoint helpers authored SDK+codec2, verifier1, strict typed contract+original DATA9. Independent source review finished before Root actual FIRST. Root owns metadata2 and actual execution.
+
+Exact native range **eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → 0f9937e3c1d10b4b70c9fd80eb44b91f6d5fbd3b**, branch **codex/issue-1390-source-knot-aligned-loft-public**, clean own managed checkout. Exact14owned paths/572adds, all12,045 unowned tracked SHA unchanged. Prior ALL43 development/published maps preserved plus optional source-knot-aligned-loft entry =44; whole README prefix retained +1425B suffix SHA13a579d9a41f22612f2bff626c49bbf419bf693e302e2e2aa1ad9a3d751099c3. Identity easylogic <cyberuls@gmail.com>. No CAD/kernel/oldcodec/barrel/root/lock/policy edits, no product push/PR/npm/release.
+
+API optional @barocss/cad-interop/source-knot-aligned-loft; parseBaroCadSourceKnotAlignedLoft and readBaroCadSourceKnotAlignedLoft. Exact complete native8fields/independent actual validationReport/profile/sourceText. Dedicated codec actual16MiB/4M, direct family errors, four native OWNED causes retained; one static matching whole-validator callsite for each eligible attempted admission. Internal reconstruction work is not zero-kernel telemetry.
+
+### Actual FIRST checks
+
+- Source FIRST exit0 before own builds:193 own source/0dist/0peer, two ABS primary/child public consumers. Each mode9 primary +3 actual distinctPID child =12successful public reads,16refusals,28attempts/16eligible. Source PIDs57442→57631; emitted69512→75155, actual child argv/ppid/exit/rawlogs preserved.
+- Five affected FIRST gates exit0: CAD build/type, interop build/type/lint.
+- Emitted FIRST exit0:0ownsrc/193 actualpublishedJS, all44 published file pairs exist, selected strict NodeNext/noEmit/skipLibCheck183ownDTS/0diagnostics/0sourcefallback.
+- All36primary+3child recorded mutable reference intersections0, getter calls0. Entire accepted data/values/signs/references/pins retained after every refusal. These are39 intra-process runtime pair witnesses, not66cross-process comparisons.
+- Original8files689136B, savednative3 per mode byte/SHA exact. main/edited/capacity numeric minuszero108/54/1056. Whole original/aligned Models3, constructionModel4, child8field receipts/UTF16 AST3/branch chains/LoftD1 12evaluated+3refused retained. Actual1134 edit pair is DATA, no editor/oracle replay.
+- Root pure artifact audit FIRST exit0: 61012 Object.is compared values/1237 numeric minuszero comparisons; entire source/emitted semantic summary equal. Original/native/report/profile/sourceText/actualfreshchild digests/coldpin/refusalcause/DATA/type/graph evidence checked. No functions/build/type subprocess replay.
+
+### First failures and bounded scope
+
+No public function, build, type or pure artifact FIRST failure occurred. Earlier private preparation resolution/inspection history stays recorded separately. Pre-code Root planning wrong codec filename ENOENT and helper shell-temp ENOSPC occurred before product functional execution; preserved. Independent external receipt formatter NameError was corrected before file write. Own ignored completed-body proof was losslessly compressed with complete byte/SHA recovery to recover disk space; no provider replays. Wiki1415 first push rejected after concurrent remote advance; only own unpublished commit rebased then normalpush succeeded. github.com easylogic auth confirmed; unrelated enterprise auth endpoint timed out. Tool delivery acceptance is not recipient read/ack.
+
+Artifacts: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-source-first/, public-emitted-first/, public-affected-gates/, public-artifact-audit-first/, public-final-git-audit.json and public-native-handoff.json (494compiledfile pins). All exact raw first outputs and signed normative data retained.
+
+Sole Integration reconciles ONLY exact14path native delta. Current local44maps already include Babylon1382; keep all current paths and add Loft once→45, preserve complete README with exact suffix. Actual adoption is **pending**, Issue remains OPEN until bounded exact adoption record. Current composed #1254/#674 UI/SaveOpen/recovery is UNRUN/pending separately. Renderer-free CPU reader has no browser claim; no general Loft/Solid/global-shape certificate or publication claim.
+
+Next independent existing #1397 Curve interval public reader: actual clean parent0f49268ae9be87debb3a8c290c34ab6189b8f762/current44maps/12102trackedSHA/Node22offlinefrozeninstall0/newmanagedbranch prepared. Public contract and independent review precede code; no duplicate Issue. #1415 complete saved IGES result planned with detailed Wiki. #801 HELD.
+
+
+## 완료된 자체 작업 폴더 보관
+
+#1340/#1321/#1330/#1333은 clean/native/adopt/CLOSED와 실행중 의존성 없음 확인 후 앱 archive_worktree로 복구 가능한 보관을 마쳤다. active #1390 재사용 폴더와 신규 #1397 폴더는 유지했다. ignored compiled1,794파일16,808,758B를 외부tar.gz3,971,987B로 보존하고 EVERY복구path/byte/SHA 일치를 검증했다. 각 native branch, 원본실행·실패·채택 증거는 유지했다. summary와 Root완료영수증은 evidence-loader-forward-plans/completed-worktree-archives/ 및 completed-worktree-root-archive-completion.json이다. free10,816,065,536→14,212,186,112B를 관찰했다. 동시 타소유자 작업도 포함하므로 이 증가를 전부 자체정리 효과로 주장하지 않는다. tool queued 후1333 cleanup전 최초 exists검사는 실패했고, 다음검사에서4개 원래경로 모두 없어짐과 archived attachment를 확인했다. 제품함수 재실행 없음.

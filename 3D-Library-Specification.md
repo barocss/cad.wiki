@@ -2195,3 +2195,31 @@ Root exactclosure comment6103292032; currentcomposed1254/674UNRUN.
 Canonical [#1415](https://github.com/barocss/barocss/issues/1415), [detailed contract](Loader-Complete-IGES-Import-Result-Plan). Native CAD1403 is locally adopted at b63a851fb3aa3decb921ec6c80538d7c18d485d3, exact iges-import.ts blob bb4e519ae91f97e5716c3d9a768fa2ff5e20c5da. This records available code, not Loader acceptance. Optional renderer-free reader admits the complete SAVED six fields request/source/model/metadata/entities/report and returns independent native/validationReport/profile/sourceText. Existing Source0 consumers remain the geometry path. No raw-file parser or export is duplicated.
 
 Planned15owned paths/nine authentic originals80,368B/two full positives; raw3/editor3/coldModel1 are DATA. Strict dedicated4MiB/1M codec requires an exact request.iges-only1MiB string exception; all other string paths retain256KiB. Native80-column ASCII writer-profile open126/128/mm limits and irreversible author/history/zero-sign loss remain explicit. Actual chained edits and stored D/P/Hollerith mapping are retained. Author parent, measured cause/codec controls and final executable contract must be selected before code. Public source/emitted/strictDTS/fresh-process reader proof UNRUN; current composed1254/674 and release remain separate.
+
+
+## #1390 public native implementation complete; exact adoption pending
+
+Before-code freeze: [Issue6101674679](https://github.com/barocss/barocss/issues/1390#issuecomment-6101674679), Wiki ebd9c1fb930467a500614f6fad52ff33c5e61fd8. Three disjoint helpers authored SDK+codec2, verifier1, strict typed contract+original DATA9. Independent source review finished before Root actual FIRST. Root owns metadata2 and actual execution.
+
+Exact native range **eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → 0f9937e3c1d10b4b70c9fd80eb44b91f6d5fbd3b**, branch **codex/issue-1390-source-knot-aligned-loft-public**, clean own managed checkout. Exact14owned paths/572adds, all12,045 unowned tracked SHA unchanged. Prior ALL43 development/published maps preserved plus optional source-knot-aligned-loft entry =44; whole README prefix retained +1425B suffix SHA13a579d9a41f22612f2bff626c49bbf419bf693e302e2e2aa1ad9a3d751099c3. Identity easylogic <cyberuls@gmail.com>. No CAD/kernel/oldcodec/barrel/root/lock/policy edits, no product push/PR/npm/release.
+
+API optional @barocss/cad-interop/source-knot-aligned-loft; parseBaroCadSourceKnotAlignedLoft and readBaroCadSourceKnotAlignedLoft. Exact complete native8fields/independent actual validationReport/profile/sourceText. Dedicated codec actual16MiB/4M, direct family errors, four native OWNED causes retained; one static matching whole-validator callsite for each eligible attempted admission. Internal reconstruction work is not zero-kernel telemetry.
+
+### Actual FIRST checks
+
+- Source FIRST exit0 before own builds:193 own source/0dist/0peer, two ABS primary/child public consumers. Each mode9 primary +3 actual distinctPID child =12successful public reads,16refusals,28attempts/16eligible. Source PIDs57442→57631; emitted69512→75155, actual child argv/ppid/exit/rawlogs preserved.
+- Five affected FIRST gates exit0: CAD build/type, interop build/type/lint.
+- Emitted FIRST exit0:0ownsrc/193 actualpublishedJS, all44 published file pairs exist, selected strict NodeNext/noEmit/skipLibCheck183ownDTS/0diagnostics/0sourcefallback.
+- All36primary+3child recorded mutable reference intersections0, getter calls0. Entire accepted data/values/signs/references/pins retained after every refusal. These are39 intra-process runtime pair witnesses, not66cross-process comparisons.
+- Original8files689136B, savednative3 per mode byte/SHA exact. main/edited/capacity numeric minuszero108/54/1056. Whole original/aligned Models3, constructionModel4, child8field receipts/UTF16 AST3/branch chains/LoftD1 12evaluated+3refused retained. Actual1134 edit pair is DATA, no editor/oracle replay.
+- Root pure artifact audit FIRST exit0: 61012 Object.is compared values/1237 numeric minuszero comparisons; entire source/emitted semantic summary equal. Original/native/report/profile/sourceText/actualfreshchild digests/coldpin/refusalcause/DATA/type/graph evidence checked. No functions/build/type subprocess replay.
+
+### First failures and bounded scope
+
+No public function, build, type or pure artifact FIRST failure occurred. Earlier private preparation resolution/inspection history stays recorded separately. Pre-code Root planning wrong codec filename ENOENT and helper shell-temp ENOSPC occurred before product functional execution; preserved. Independent external receipt formatter NameError was corrected before file write. Own ignored completed-body proof was losslessly compressed with complete byte/SHA recovery to recover disk space; no provider replays. Wiki1415 first push rejected after concurrent remote advance; only own unpublished commit rebased then normalpush succeeded. github.com easylogic auth confirmed; unrelated enterprise auth endpoint timed out. Tool delivery acceptance is not recipient read/ack.
+
+Artifacts: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-source-first/, public-emitted-first/, public-affected-gates/, public-artifact-audit-first/, public-final-git-audit.json and public-native-handoff.json (494compiledfile pins). All exact raw first outputs and signed normative data retained.
+
+Sole Integration reconciles ONLY exact14path native delta. Current local44maps already include Babylon1382; keep all current paths and add Loft once→45, preserve complete README with exact suffix. Actual adoption is **pending**, Issue remains OPEN until bounded exact adoption record. Current composed #1254/#674 UI/SaveOpen/recovery is UNRUN/pending separately. Renderer-free CPU reader has no browser claim; no general Loft/Solid/global-shape certificate or publication claim.
+
+Next independent existing #1397 Curve interval public reader: actual clean parent0f49268ae9be87debb3a8c290c34ab6189b8f762/current44maps/12102trackedSHA/Node22offlinefrozeninstall0/newmanagedbranch prepared. Public contract and independent review precede code; no duplicate Issue. #1415 complete saved IGES result planned with detailed Wiki. #801 HELD.
