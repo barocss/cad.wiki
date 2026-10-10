@@ -1,3 +1,38 @@
+## Native owner completion — #1321; exact adoption pending
+
+Immutable integrated parent **2cb2f890d19cfb628c899be10b5b77eec0e25bd4** → native **57dec18694252b418765a4a8de308c0864591205**, single clean managed branch `codex/issue-1321-qualified-body-native`. Exactly nine owned paths/490 additions under packages/barocss-cad-interop; all11050 unowned tracked hashes unchanged. Actual444 own CAD/interop generated hashes retained, all35 old development/published maps unchanged, ONE additive36th `./qualified-body` map. Root exact53lineREADME suffix/current parent prefix preserved. No shared root/lock/policy/SDK/dependency edits.
+
+Published before-code contract Issue6098244373 / Wiki2360154e5030940ca59afd5ee9298c281f595a63 preceded all product writes. Three disjoint helpers implemented wrapper1/codec1/file-verifier+typedconsumer+3literaldata5 paths concurrently; helpers STATIC ONLY then STOP. Root manifest+README/FIRST functional+build/emitted+native commit. No permanent chats or setting changes.
+
+Public `@barocss/cad-interop/qualified-body`: synchronous text parse and owned-data read through actual CAD whole validator; EXACTnative/independent validationReport/deeply frozen profile/exact sourceText. Complete13fields/Models[16,2]/6Faces12Edges8Vertices24Uses8links/material/source-qualified refs preserved, authoredXYZ/mm/mm3/dimensionlessUV. Raw2MiBUTF8/UTF16 and per-pass native work ceilings are explicitly separate from unchanged legacy262144 Source0. Native restricted Body authority retained; generic Solid/Boolean/world point/renderer/URL/bytes/public serializer/manufacturing/exchange unsupported.
+
+### Actual Root gates
+
+FIRST source CPU before own dist: Node22 exit0/empty stderr/23.9609077s, ordinary public entry graph180 own source/0 compiled/no engine peers. Three unchanged full donors6057119B (main2001336/edited2011758/nonuni2044025) each text→owned-copy→private exact signed-native file save/reopen, plus actual aliasedwholeUse admission: **10 success/26 public API attempts/16 genuine refusals/getter0**. WholeObject.is data/report/profile/sourceText/60 numeric-0 each/native graph; input/native/report/cross-call mutable intersections0 (45 admission pairs), aliased source Use copied into distinct occurrences, local mutations preserve other accepted values. Each private re-saved file SHA/bytes EXACT literaloriginal; writer example-private, not public serializer.
+
+Frozen16 refusals actual INPUT/JSON/BUDGET/OWNED/SCHEMA and four whole source/material/ref/unsupported-quality mutations NATIVE/cause actual CADOWNED. Every refusal retains whole accepted values, original references and -0; no fake dynamic native telemetry (one actual source validator callsite/public attempt ledger distinguished).
+
+Root CADbuild/type and interopbuild/type/lint all exit0/empty stderr. FIRST actual emitted CPU sameflow exit0/empty stderr/24.0731409s,180 own JS/0 own-source fallback/no peers. Selected TS5.9.3 strictNodeNext/noEmit/skipLibCheck actual emitted172 ownDTS/diagnostics0/fallback0; all36 actualJS+DTS maps exist, previous35 full maps unchanged.
+
+Raw signed-JSON source/emitted **whole summary Object.is** comparison:523350 value visits/**180 numeric-0**; each original file bytes/SHA equal. No metadata/numeric/ID normalization. Separate static review strengthened verifier to unconditional deeplyFrozen(profile); actual wrapper already frozen and FIRST source exercised that branch. No FIRST product gate failure/SDK repair. Private prerequisite Python launcher failure remains separately retained, not product failure.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1321-loader`: source-first and compiled-first raw summaries/bundles/metafiles/graphs/stdout/stderr/executions, selected published-types, comparison.json, before-first-functional/before-native-commit snapshots, review-strengthening.md, native-handoff.json. This flow is CPU/file only; browser/renderer execution deliberately outside this leaf. Current composed Root/build/browser/fileSaveOpen/recovery #1254/#674 remains UNRUN. Native completion awaits exact scoped local adoption; no product push/PR/npm/deploy/release. #801 HELD. #1325 planned trimmed-boundary profile remains real-provider dependent; independent next cards audited in parallel.
+
+Integration: adopt exactly these nine paths; seven new files exact blob IDs, additive own qualified-body maps preserving actual current manifest, actual CURRENT FULL README plus exact53line suffix once. Preserve native commit/author history, later sibling changes, current composed scope. Root will inspect actual adoption parent and full exact bytes before closure.
+
+Owned paths:
+- `packages/barocss-cad-interop/README.md`
+- `packages/barocss-cad-interop/examples/qualified-body-native-contract.ts`
+- `packages/barocss-cad-interop/examples/qualified-body-native-data/bodymain.owned-body.json`
+- `packages/barocss-cad-interop/examples/qualified-body-native-data/edited.owned-body.json`
+- `packages/barocss-cad-interop/examples/qualified-body-native-data/nonuni.owned-body.json`
+- `packages/barocss-cad-interop/examples/qualified-body-native-verify.mjs`
+- `packages/barocss-cad-interop/package.json`
+- `packages/barocss-cad-interop/src/qualified-body-json.ts`
+- `packages/barocss-cad-interop/src/qualified-body.ts`
+
+---
+
 ## FINAL measured before-code contract — #1321 native qualified Body ingestion
 
 ### Immutable availability and private results
