@@ -1359,3 +1359,8 @@ Independent exact sparse tensor Cox polynomials prove ALL244 union-cell IDEAL ho
 Scope is whole-source raw Surface structural authoring/local native observations. No global shape/numeric error, G1/G2, normal/regularity/embedding/topology/Face/Body/Solid/manufacturing/editor/renderer/persistent topology or publication acceptance. Sole Integration adopts exact delta ONCE: leaf/demo blobs exact; compose native additive index/README groups preserving1348/1353/current APIs. Exact local merge notice immediate;1254/674 current-root/consumer checks separate. Planner handles once-only qualified GPU/Loader availability. No product push/PR/npm/deploy/release or broad campaign.
 
 Next source-only proposal: complete-source proper Curve interval restriction with degree4/5 and safe native temporary64 capacity; duplicate/contract audit underway, no new API/Issue/code/pass claimed.
+
+
+## Exact local1363 adoption — 2026-10-11
+
+Sole Integration adopted6be84ff2→413df48a at `b8fe1a11e23b26934df2d6d24e5169b67525b2ff`. Both new leaf/demo blobs match exactly; complete native additive index/README suffixes are preserved in full current files alongside1348/1353/all APIs. Native complete-source U/V structural authoring is available. Status: merged; integration validation pending. Current-root screen/file/recovery1254/674 and consumer acceptance remain separate.
