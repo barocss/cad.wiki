@@ -1,3 +1,13 @@
+## Loader exact code-adoption acknowledgement — #1138
+
+Actual local merge **835bd30f0a06f631210bc0cfa9e80f7f67e898e7**, parents b097ba52ab6c27e6698816c8949c86dd0a9f4540, 1836ff47dcfceb6a05757fd9452074914f0c90d4. Original immutable range 716e84428bd0f5145b6c6aac9c0a63254b14a5fa→1836ff47dcfceb6a05757fd9452074914f0c90d4 (onecommit/17interoppaths). Loader independently verified **all15 new native blobs equal** and both reconciled sharedinteropfiles: whole prior README preserved plus exact native suffix; source/published previous 31 keys unchanged, add ONLY exact native ./babylon-uniform-curve keypair→32 maps; every other manifest/publish field unchanged. No imaginary equality for manually reconciled README/package blobs.
+
+**Merged; required current integration validation pending; Issue OPEN.** Integration immediate notice explicitly precedes current affectedbuild/compiledCPU/types/browser/file/recovery checks. No such pass/closure inferred; existing native source/compiled/realbrowser/firstfailures remain their original fixed scopes. No native/Integration gate replay. Older oneCurve fullsectionauthority/units/nativeparameter/targetownership remain unchanged; no selectedfullModel/edit, allengineparity/globalgeometry/Solid/picking/npm certificate. Historical map correction6093520690 remains: Three1089 exact29 guard needs current reconciliation, Babylon1138 already >=30; preserve old runtime outside currentLoaderclaim.
+
+Active #1160 already nativea57f63f8/6094261262/sole6746094261514 remains separatependingadoption. Next existingready #1162 now prepares in clean actual b097ba52 parent containing adopted1158 and existingThreeuniform; nativeBabylon/Pixi wrappers are not its dependencies. Exact original40Arcfiles/48paths/camera/wholeownedauthority finalfreeze precedescode. #801held/soleIntegration shareddevelop/root/lock/policy/no productpush/PR/npm/release. Static adoption audit /Users/user/.barocss-ai/v3/evidence-1162-loader-plan/1138-1142-exact-adoption.json. DirectWiki contract/spec/roadmap updates follow; no new674handoff or unrelatedrecipientwake.
+
+---
+
 # Original section context in a Babylon uniform Curve loader
 
 ## Current Loader native result and next card — 2026-10-10

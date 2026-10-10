@@ -1,3 +1,10 @@
+a57f63f80d286c4402797671bf6ea6ee9a5d76f2/36paths/6094261262/sole6746094261514 complete; ownadoption+currentvalidationpending. Next existingready #1162 is now under preparation in cleanactual mergedparent **b097ba52ab6c27e6698816c8949c86dd0a9f4540**, managedxy-angle-arc-three-1162/barocss/branchcodex/issue-1162-xy-angle-arc-three. Actual1158cb9a06c2 adopted/existingThreeuniformentrypresent, offlinefrozenNode22installfirst0/5.3s/owndistabsent. Two independentprivatehelperpreps: wholeactualArcprovider/request/owned/source/witness/neutral+ThreeCPU and genuinefixedcamera/hulls/lifetime. No productcodeyet; finalactualAPI/camera/errors/48paths/40unchangedfiles124357bytes/commands freeze followspreparation. No dependencieson1138/1142/1160newtarget andno nativebranchcomposition/Plannerapproval. Actual current1161mixedcode adopted2ffb259f66f1a9351fab2b308d60559256d8c314; fullintent/worldCurve/centre/seam authority separatefutureconsumer, no automaticuniformauthoring/topology acceptance. #801held/soleIntegrationsharedwriter/no productpush/PR/npm/release.
+
+---
+
+
+---
+
 ## Exact #1158 code availability; #1162 ready after active #1160
 
 Actual local #1158 merge **cb9a06c27cba9d4681c30edbcedfe75d64e42718**, parents e27d8699caad720a50d30217ec6a16a87aadedab and native4dde61ac74b0a76cea81b0297956438a14e4ccd6. Loader independently compared all four native module/index/README/demo final blobs for e9d03e79→4dde61ac; each matches this exact adopted merge. Public XYAngleArc provider is real code-available. Integration immediate notice explicitly precedes current library/runtime/file checks; **current required integration validation pending**, native first build/flow receipt6093882265 remains separate. No provider replay/whole validator/target/browser pass inferred by Loader from adoption.
