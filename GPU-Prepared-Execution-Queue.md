@@ -630,3 +630,13 @@ Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatic
 ## Next periodic mesh authoring proposal
 
 [Generic Torus preparation](GPU-Torus-Geometry-Preparation), PLANNED specification. Actual static nofactory/noequivalentcard is recorded; source-level parameter/manual probe and frozen Issue/parent/paths must precede implementation. Critical seam/winding/SDF-versus-mesh coefficient distinction and exact caps/future one flow are prepared. No existing graphics/provider receipt replay or availability fiction.
+
+
+## Plane code adopted — exact reconciliation
+
+Sole Integration adopted1376 at472429d3f3bcd6dfc264959d8bdc772a7a34988c from actualbase88f5c33a753f29f334fd3237251425521e23fe26. Read-only fixed-SHA checks confirm exactfivepaths, three native new blobs and complete actual index/manual base plus exact native suffix. No failed inspection or gate replay. Code availability is distinct from current1254/674/UI/GL/consumer/publication. Native c34c56ba and first qualifier failure/repair remain immutable. Sphere1379 separate native2449de36 awaits adoption receipt.
+
+
+## Current source-knot consumer preparation
+
+Actual Curve1353/Surface1363 adopted availability is reconciled without provider replay. Existing selected Curve preview and Surface tessellation plus prepareMesh can compose saved MAIN originals; no new GPU kernel/API is needed. Loader1362 exact ownedCurve ingestion is complete; Loader1374 remains its separate codec-measurement/contract work. GPU knot-to-preview example is PLANNED until actual caller selection and exact original-source/report/preview retention freeze. Curve64KiB/4-Model-object caps remain narrower than nativeSource262144/Model16. NativeC0 D1 refusals remain independent of D0 preview geometry/derived triangle normals; no analytic-normal certificate. Private actual compatibility note retained at evidence-plane-geometry-gpu/next-knot-current-compatibility.md. No speculative duplicateIssue, runtime/build/browser replay or invented consumer readiness.

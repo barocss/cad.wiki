@@ -559,3 +559,8 @@ Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatic
 ## Next generic Torus authoring preparation
 
 [Concrete next contract preparation](GPU-Torus-Geometry-Preparation) records a distinct periodic-ring mesh source gap from the engine goal. Static all-state checks find no equivalent API/card; existing597SDF radius-coefficient rules are separate from sampled triangle execution. Exact proposed double seam copies, outward cell winding[a,d,b,a,c,d], radius relation, UV/normal/copy/cap and one futureScene/ray/file flow are maintained. PLANNED until one actual capability probe and Issue/exactparent/path freeze; no API/implementation or graphics claim. This preparation follows substantive Plane1376/Sphere1379 native delivery rather than timer backlog. Existing engine transforms/rays/frustum/material/source/resource-sharingCPU capabilities already work; no duplicate wrapper selected.
+
+
+## Plane code adopted — exact reconciliation
+
+Sole Integration adopted1376 at472429d3f3bcd6dfc264959d8bdc772a7a34988c from actualbase88f5c33a753f29f334fd3237251425521e23fe26. Read-only fixed-SHA checks confirm exactfivepaths, three native new blobs and complete actual index/manual base plus exact native suffix. No failed inspection or gate replay. Code availability is distinct from current1254/674/UI/GL/consumer/publication. Native c34c56ba and first qualifier failure/repair remain immutable. Sphere1379 separate native2449de36 awaits adoption receipt.
