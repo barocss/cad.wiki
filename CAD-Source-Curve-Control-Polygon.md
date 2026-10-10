@@ -1,6 +1,6 @@
 # Complete Original Source Curve Coefficient Editing
 
-Status: prepared native CAD authoring candidate; not implemented. Keep selected #1129 and CAD-owned work order. Parent #537/#503/#660 and the full original-geometry authoring target.
+Status: #1134 native contract frozen; implementation in progress. #1129 CPU/API/file integration is complete in its recorded scope; #1139 remains queued. Parent #537/#503/#660 and the full original-geometry authoring target.
 
 ## Real gap and admitted kernel
 
@@ -39,3 +39,12 @@ General Curve construction/refinement/fitting, arbitrary topology/Curve boundary
 
 
 Tracking: [#1134](https://github.com/barocss/barocss/issues/1134). Source/math capability audit and scoped definition are published; implementation and consumer adoption remain unrun.
+
+
+## SourceCurve native contract frozen — #1134
+
+[Before-code contract](https://github.com/barocss/barocss/issues/1134#issuecomment-6093142000) freezes native parent `dbd7d3892785a640461cf9d096a71a430fa18c22`, exactly four CAD/example paths, runtime4/type4 and complete original Source0 scalar editing. Selected Curve uses the actual degree1..5/2..64poles/knots<=70/coordinate1e6/weights1e-6..1e6 kernel. Up to64unique pole edits/256fields preserve degree/knots/domain/ID/order/otherCurve+Surface/metadata and every untouched source span. Original/candidate wholeSource compiles once each; one actual new edited-Curve validation. No olddegree3/Wide/profile-source cast or provider change.
+
+Every requested scalar binds actual AST/IR/native coefficient and exclusiveUTF16source range, including no-op. Only Object.is changed literals use existing decimal emission and private patches, then full candidateModel comparison. Exact result retains request/originalModel/model/source/editedCurve/provenance/patches/report. Whole owned reconstruction compares complete bits. Source262144UTF16/UTF8/model16/copy1M/depth64/field256 caps are frozen. Noop retains unusual literal spelling and original source; realzero-sign edits are changes.
+
+Exactly three represented original parameters left/left-half+right-half/right use actual D0before/after6calls and D1before/after6ATTEMPTS. Narrow-domain duplicate parameters are preserved/disclosed, not perturbed. D0arithmetic refusal is atomic NATIVE. D1 actual C0/arithmetic refusal stays a labelled union with real bounded error message and no fabricated derivative; native-valid edits may retain such refusal. Observed changes are not global geometry/error/regularity certification. One affected build/new genuine mixed-source/request/file/cold/owned/compiled/declaration flow includes4/5degree,rational,two-pole,64pole/256field,UnicodeCRLF,signedzero,C0/arithmetic cases. Implementation in progress; no new native pass claimed. Future commits explicitly pin and verify real owner author/committer email.
