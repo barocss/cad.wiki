@@ -475,3 +475,10 @@ The ONE future graphics workflow has21 named controls and remains prepared only.
 ## Source2 source leaf adopted and closed — 2026-10-10
 
 [Exact reconciliation6097699864](https://github.com/barocss/barocss/issues/1286#issuecomment-6097699864): sole Integration adopted f424169bcaf416f442dcf3e6a5f6d1dc9ea9798f at actual base438dbc291f48a21add285b593d8da6866eae22af. FIVE native parent/base and native final/adopted blobs match; index/manual preserve complete current base plus exact native suffix with1272/1274. Renderer/camera/kernels unchanged; currentRoot ancestry valid. No old flow replay or inspection failure. Source leaf already CLOSED at the close command; GPU did not claim first closure. Combined103 is static, unrun after this adoption. Source2 renderer1297 remains separate implementation/admission with actual graphics blocked;1095/currentRoot/consumer/publication remain unqualified where recorded.
+
+
+## Current consumer requirements and next gates — 2026-10-10 12:55 UTC continuation
+
+[Current Source2 consumer/gate reconciliation](GPU-Source-Affine-Renderer#current-consumer-requirements-and-next-gates--2026-10-10-1255-utc-continuation) records newly CLOSED/adopted Render #1276 and #1290, with their dimension and Source1-only scope intact. New Render #1315 duplication reuses existing source/session/history services and requires no GPU change. Manual #1305 examples use existing functions; no rejected new grammar request was found.
+
+Root and THREE transient helpers assessed actual geometry/source, scalar composition and consumer requirements. No new READY bounded CPU/compiler need was established. Existing #1297 code/build/source admission remains preserved; genuine original IAB access and coordinated user-owned port 52215 release precede its frozen ONE actual graphics flow. Other owned graphics and producer/caller dependency gates remain explicit. No compiler/build/browser replay, speculative Issue, unqualified handoff or publication.
