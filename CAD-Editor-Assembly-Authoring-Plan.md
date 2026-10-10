@@ -4,7 +4,7 @@
 
 Edit the local pose and parent of existing assembly instances while retaining shared part identity and complete original part documents. Undo/Redo, save the authored assembly, open it in a fresh session and continue editing.
 
-Planned CE-A01 child of #538/#1029. Fresh all-state assembly/editor searches found no matching editor leaf; native #863/#876/#1015, Viewer #997 and Loader #1033 cover different stages. Preserve active #1361 Loft standard views and all completed editor work. The owner chooses ready order.
+Planned CE-A01 child [#1364](https://github.com/barocss/barocss/issues/1364) of #538/#1029. Fresh all-state assembly/editor searches found no matching editor leaf; native #863/#876/#1015, Viewer #997 and Loader #1033 cover different stages. Preserve active #1361 Loft standard views and all completed editor work. The owner chooses ready order.
 
 This first assembly authoring branch uses actual native geometry references admitted by the current Viewer. It does not add mates, instance creation, shared-part replacement, Solid union or general topology. CE-A02 part replacement remains separate and uses #1015 with explicit reference repairs. Wider assemblies and commercial quality stay in the roadmap.
 
