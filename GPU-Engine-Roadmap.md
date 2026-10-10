@@ -526,3 +526,10 @@ READYcleande93ee6eparent; rootownspublicadmission/index/manual/finalgates,geomet
 ## Parallel1359genericGeometry nativecomplete
 
 [Receipt6099596974](https://github.com/barocss/barocss/issues/1359#issuecomment-6099596974): cleande93ee6e ->8ac645da,FIVEownedpaths; FIRSTbuild0/860.5KiB/syntax0/ONEsource-emitted-DTS-Scene-file-coldflow0:111namespaces12accepted60refusals/getter0/reflection4/earlybudgetenum0. RootpublicAPI/admission/manual/finalgates andTHREEdisjointreusedhelper scopes implemented inparallel. Actual24vertices12tris840B/source-paramversusF32copies/flatUVseams andtwoSceneinstances pass; no nativeSDF/CAD/GLparityclaim. QualifiedimmutablehandoffsoleIntegrationONCE; actualadoptionpending. DirectenginecoreimplementationcontinuesdespiteindependentSource1policygate. Newactual1353source-knotproducer nowhasboundednextcompatibility preparation, notassumedGPUdegree5supportornewconsumerAPI.
+
+
+## Generic Plane authoring — #1376
+
+[Issue1376](https://github.com/barocss/barocss/issues/1376) and [exact contract](GPU-Plane-Geometry) freeze a READY CPU authoring leaf: original sizeXY and bounded subdivisions to generic TriangleGeometry and existing EngineScene/raycast. Actual clean618d9dca source accepts the manual2x1 grid (6 vertices,4 triangles,216 bytes), rejects parameter-only INPUT and has no preparePlaneGeometry. Existing CAD Plane, SDF primitives, Box1359 and normal generation1272 keep their separate authority. All-state GPU plane/grid/PlaneGeometry searches found no duplicate.
+
+Root implements public admission/barrel/manual and final gates; two workers own distinct lattice and actual-flow files, third private math/budget observations. Segment cap1..128, original operation order, CCW +Z, UV, copies/errors and ONE source/emitted/file/cold/scene/ray acceptance are frozen before code. No renderer/CAD dependency or fake browser acceptance. Native, serial adoption, consumers and publication remain separate. Existing graphics denials remain evidence; no alternate-target bypass.
