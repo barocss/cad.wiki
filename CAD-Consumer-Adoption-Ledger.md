@@ -13,9 +13,10 @@ The first #1212 flow at8da2d687 failed because original V6 evaluated as6.0000000
 | #1201 native notice | Delivered once | Delivered once |
 | #1201 exact merged availability | Delivered once after local merge/blob inspection | Delivered once; [#1213 availability correction](https://github.com/barocss/barocss/issues/1213#issuecomment-6095817500) records code dependency ready |
 | #1212 native75dfdd49 | Delivered once | Delivered once |
-| #1212 merge / actual operation-specific adoption | Pending observed exact receipt | Pending observed exact receipt; #1213 consumes sections, not trim candidates |
+| #1212 exact merged availability | Delivered once atc17ebf7154bef55247cc75b098b57c9025309b91; current execution pending | Delivered once at the same exact merge; #1213 consumes sections, not trim candidates |
+| #1212 actual operation-specific adoption | Unverified | Unverified |
 
-Delivery acceptance is separate from recipient acknowledgment and executed adoption. Active author claims and module-selected order continue. Loader #1200 remains active; planned #1213 requires genuine complete-parent/degree4 Three profile and camera/resource admission. General CAD B-Rep/intersections/trims/material operations and commercial-editor quality remain unfinished.
+After native completion, sole Integration adopted #1212 at `c17ebf7154bef55247cc75b098b57c9025309b91`. Planner checked both merge parents and four final native blobs and sent one merged notice to each consumer. Current Root Node22 build/runtime/consumer checks were not run. Delivery acceptance is separate from recipient acknowledgment and executed adoption. Active author claims and module-selected order continue. Loader #1200 remains active; planned #1213 requires genuine complete-parent/degree4 Three profile and camera/resource admission. General CAD B-Rep/intersections/trims/material operations and commercial-editor quality remain unfinished.
 
 ## Exact stored material-query availability — #1190
 

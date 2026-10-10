@@ -7,7 +7,7 @@ Observed shared code `4fd862b85ee7108d61c62ec78fedc0ab67af3d38` includes #1201 s
 | Module | Actual current Issue | Current evidence boundary |
 |---|---|---|
 | GPU | #1183 general renderer / #1184 textured resources | CPU geometry/scene/ray/texture code adopted. Isolated renderer61d68692 build/import/file passed; genuine shader/pixel/resource/lifetime acceptance remains blocked by original IAB policy denial. |
-| CAD2 | #1212 original multi-span UV trim candidates | Native75dfdd49 actual build/source/API/file/emitted flow passed after retained domain-refusal failure; merged availability and consumers are separate. #1201 section code is adopted0f404ec6. |
+| CAD2 | #1212 original multi-span UV trim candidates | Native75dfdd49 actual build/source/API/file/emitted flow passed after retained domain-refusal failure; adoptedc17ebf71 with current integration/consumer checks pending. #1201 section code is adopted0f404ec6. |
 | Loader | #1200 original Arc Pixi consumption; planned #1213 original multi-span Three section | #1200 actual source-browser dependency loading failure is being repaired; completion not claimed. #1213's provider code wait is released, actual whole-parent/degree4/target admission still required. |
 | Canvas2D | #1207 sampled-source RGB alpha mask | Own schema/effect/hit/lifecycle contract frozen; affected build/type error repaired, real pixel/hit run active. No final acceptance yet. |
 | Viewer | #1211 two Face selections → original-mm chord | #1203 approximate UV/native evaluation is locally adopted; actual chord host flow remains a distinct consumer task. |
