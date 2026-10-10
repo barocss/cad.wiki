@@ -1,3 +1,7 @@
+## #1244 BEFORECODE frozen contract
+
+[[Viewer-Qualified-Face-Object-Tree]] freezes originalsource→Face→5geometry hierarchy/strictcopiedfullcontentnodeRefs/nativeproperties/explicitdomainpointquery/DOM-onlyselection/focus/view-lifetime/CPUloss-GPUframepolicy/FOURownedpaths/FIRST actual. No code or proof yet. RetainedauthorpublicAPIready; no integratedUIwaitgate.
+
 ## #1239 native complete / next #1244 preparation
 
 #1239 native d5d66558603c72ece79372a35ff7aaf64dce7a54 from immutable1229 cc49f9c9, FOURexamplepaths91/9. [[Viewer-Qualified-Face-Picked-Normal-Angle]] records two picked parameter normals/current fullSourceFace pins/UNCHANGEDoriginalD1-angle reuse/noD2gate. Own FIRST sixmain controls/tenrefusals/physicaltwo clicks/sourcecompiled loss/unavailable ALLpassed/no test-productrepair; genuineC1D1angle90whileD2CONTINUITY refuses. Physicalobserved2publicsamplecalls/2clicks ALLfive modes/manual8+pickedcurvature/chord/pointangle independent. NormalONEcontextGL0seven0/actualconsoles0/all2browsers2serversclosed. Native6096503445; OPEN separateexactadoptionpending/notRootcurrentacceptance/publication. Providersunchanged/CAD1217notconsumed.
