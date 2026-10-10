@@ -1,3 +1,9 @@
+## #1178 exact adoption; current verification pending — 2026-10-10
+
+[Independent exact code audit6094955794](https://github.com/barocss/barocss/issues/1178#issuecomment-6094955794): actualmerge61e14d8db80619153a94adba40bdefe757639a1d/parents6625eafcc59885536fcde43166a35ec8d577067e+native7cecc3ecaad11ffceea4f5e549da8d9f4fdf6b8c. All34newnativeblobs exact; wholepriorREADME+native suffix exact; prior34development/published maps preserved/addonlyPixiselectedpair→35/allothermanifestfields unchanged. Selectedneutral/transport/CAD1134actualsource-curve-control-polygon.ts providerblobs unchanged. Auditfirstguessednonexistenteditorfilename failed→actualrgfoundfilename/privatecorrected audit0/noproductrepair. Native6094899211/fullsource+compiled actualPixiflow retained separately. **Merged; current build/data/types/source+emittedPixi/browser/file/lifetime/recovery verification unrun; Issue OPEN; unpublished.** No second674nativehandoff or replay. Directnextexisting1162contract follows actualprovider1176availability.
+
+---
+
 ## #1178 native selected Curve/Pixi3D completed — 2026-10-10
 
 [Native receipt](https://github.com/barocss/barocss/issues/1178#issuecomment-6094899211), [sole native674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6094899412). Actual isolated **9e76d317b3eaaf18014c4503c8603bbb3c40334a → 7cecc3ecaad11ffceea4f5e549da8d9f4fdf6b8c**, ONE easylogic commit/clean codex/issue-1178-source-curve-selected-pixi3d,36interop paths/1140adds. Issue6094755764/Wiki de33035 preceded code. One additive `@barocss/cad-interop/pixi3d-selected-uniform-curve` retains33prior entries/addone34. Original24CAD1134filebytes116232/SHA/CRLF/Unicode/-0/fullModel3/Curveordinal1/sibling Curve+Surface/rawdomains/nativeD0/D1wholeeditorauthority unchanged. Root/lock/policy/othertrackedpaths protected; final36hashes stable across all gates.
