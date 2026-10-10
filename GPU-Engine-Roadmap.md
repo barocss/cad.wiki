@@ -1,0 +1,55 @@
+# Own GPU engine roadmap — Three.js capability horizon
+
+Owner: Execute GPU. Direct owner correction, 2026-10-10: the own GPU engine must grow to Three.js level. This is the product target. Current delivery is a bounded CAD/native preview renderer with an authored material compiler; it is not yet a general engine of that scope. New priority is substantive engine capability: Scene, Geometry, Material, renderer, resources and executable applications. Small grammar conveniences such as pi() are secondary unless they block a real engine flow.
+
+Existing own CAD/GPU/Physics kernels remain the foundation. Three.js documentation supplies a capability reference; no external renderer replaces the own backend. Editor applications consume the public library. Native/source/F64/control/UV/IDs remain separate from generic authored mesh data and derived Float32/buffers/poses. User hosts, paused629, denied1095/1119 and Release0.12.2 remain preserved. GPU owns isolated GPU paths; sole Integration adopts and owns shared manifests/root/policy. No publishing authority is implied.
+
+## Capability map and concrete missing seams
+
+| Engine area | Official reference capability | Actual local own GPU foundation | Next deliverable and acceptance |
+|---|---|---|---|
+| Geometry | [BufferGeometry](https://threejs.org/docs/pages/BufferGeometry.html): vertex/index/normal/UV attributes | Surface PreviewPacket0, vertex4096, Uint16; native Curve/Boolean derived buffers | Independent authored indexed triangle geometry, F64 source plus F32 attributes, Uint16/Uint32, own copies/bounds/errors. CPU/API/file proof first. |
+| Scene graph | [Object3D](https://threejs.org/docs/pages/Object3D.html): hierarchy and local/world transforms | Flat native MeshScene1..4 and per-entry display poses; source primitives and qualified native IDs | Versioned general node/geometry/material references, parent-cycle checks, effective visibility, original local poses/world matrices, genuine empty and atomic CPU frame plan. |
+| Renderer | [WebGLRenderer](https://threejs.org/docs/pages/WebGLRenderer.html): scene/camera render and resource lifetime | Own WebGL2 SDF/indexed/native common depth, camera, loss/disposal and accepted-frame staging | General scene render with shared geometry resources, 16/32 index types, material binding, common depth, camera/resize, late failure/context loss and cleanup. Actual authorized browser flow required. |
+| Materials | [Material](https://threejs.org/docs/pages/Material.html): appearance, side/depth/blend controls | Opaque RGB, bounded directional lighting, source→IR→trusted shader; no general material catalog | Identified materials and meshes; preserve current opaque compatibility. Later separate transparency/sorting/alpha-test and physically based lighting contracts. |
+| Textures | [Texture](https://threejs.org/docs/pages/Texture.html): sampled images/UV configuration | Internal framebuffer attachments; no public material texture input | Caller-owned image/data bytes, explicit UV origin/color semantics/samplers, budgets/cache/dispose; checkerboard source/API/pixel proof. |
+| Picking/culling | [Raycaster](https://threejs.org/docs/pages/Raycaster.html) and scene visibility | Source1 pixel query native1095 blocked on actual browser policy; Viewer owns selected CPU native queries | General scene object ray/triangle/barycentric/UV result and frustum admission, identity/visibility and accuracy limits. Existing Viewer query is not reimplemented. |
+| Assets | [GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html): general asset loading | Native CAD/Loader adapters and declared exchange subsets | Loader/interop owns actual glTF/GLB inputs; GPU owns admitted mesh/material/texture resources. Preserve original asset identities and declared unsupported extensions. |
+| Animation | [AnimationMixer](https://threejs.org/docs/pages/AnimationMixer.html): clips and time evaluation | Explicit material time and derived simulation layers; independent Motion retired750 | GPU scene pose tracks with explicit caller seconds; later skin/morph buffers. Original native/source assets never become simulated/animated coefficients. No new Motion package. |
+| Scale/quality | Draw/resource behavior across general scenes | Bounded functional fixtures; no general-engine performance certificate | Instancing/LOD/streaming/postprocess/WebGPU are later measured stages. Functional/source/resource gates precede any fixed-hardware performance campaign. |
+
+References were checked from official current documentation. This table is a product design map, not a statement of current parity, API equivalence, external code reuse, hardware quality or publication.
+
+## Ordered engine delivery phases
+
+### E0 — generic geometry authority and buffers: READY implementation
+
+Actual public before-code probe has no prepareTriangleGeometry and rejects an independently authored three-vertex mesh through prepareMesh with RangeError 'Packet has missing or unsupported fields'. Existing Surface packet also caps4096vertices and always emitsUint16. Fake surfaceId/native UV/source wrappers cannot establish general mesh authority. [Exact geometry specification](GPU-Triangle-Geometry) defines one additive owned public preparation leaf, source/unit/frame/copy/representation budgets and ONE actual triangle/quad/32bit/file flow. No CAD provider or browser is needed for this CPU foundation.
+
+### E1 — scene hierarchy and resource references: prepared card
+
+Depends on exact E0 geometry public code and source receipt. Proposed general scene0 contains identified group/mesh nodes, explicit parent IDs and local translation/quaternion/positive scale, geometry/material catalogs and camera. Root/child identity and references are unique, parents acyclic, nesting/work/draw/aggregate buffer limits finite. Preserve original local geometry/pose and derive world matrices/bounds/visibility; no native source edits. Start with opaque materials and genuine empty scenes. One CPU/source/file flow uses two nested groups and two meshes sharing one geometry, independently expected world points/normals/bounds, bad parent/cycle/reference/scale refusal and accepted-state retention. Freeze exact DTO/API/units/copies/caps/errors before code; this is not current runtime support.
+
+### E2 — general own WebGL2 scene renderer: prepared card
+
+Depends on E0 and E1, actual camera/material source contracts and valid same-target browser access. Reuse own camera/shader/resource machinery; add a distinct generic mesh path with world/normal matrices and real UNSIGNED_SHORT/UNSIGNED_INT dispatch. Share geometry buffers by exact resource identity/version; do not upload each identical instance as an unrelated native Surface. Keep old APIs/packets/source profiles intact. Exact steady/candidate peak handles/bytes, program/cache ownership, material/geometry invalidation, draw order, context loss and caller/owned canvas lifetime are frozen before code. ONE actual source/API/browser flow must draw triangle and uint32 mesh with two instances, camera/resize/update/refusal/pixels and zero owned handles after disposal. Current old browser denial is preserved; no alternative tool/browser/origin/port is a bypass. CPU code availability alone is not rendered acceptance.
+
+### E3 — UV texture-backed material: prepared card
+
+Depends on E0 UV data and E2 exact material/resource seam. Caller supplies bounded decoded image/data bytes, no hidden transport. Declare row origin, flip, color space/legacy gamma boundary, sampler/filter/mipmap behavior, texture IDs/versions and source-versus-derived data. One checkerboard pixel/UV/update/late failure/dispose flow; original geometry/UV/IDs retained. Internal framebuffer color attachments are not this capability. Transparency/alpha sorting is a separate subsequent card.
+
+### E4 — scene service maturity
+
+After E2: distinct material side/depth/alpha modes, transparent queue order and ties, frustum culling, generic scene raycasting and material lighting expansion. Exact object/ray/barycentric/UV identity and numerical ambiguity rules precede code. Shadows/environment/PBR require original unit/color/light contracts and real pixel evidence. Reuse existing camera/query/math seams; no copied Viewer ownership.
+
+### E5 — assets and dynamic scenes
+
+After geometry/scene/material references: real Loader/interop glTF/GLB subset into admitted own engine, instancing, explicit-time pose clips, then skeleton/morph and large resource updates. Derivation and original document/source/native identity remain distinct. Each unsupported feature is declared, not silently flattened. GPU does not claim Loader or editor adoption from its own leaf.
+
+### E6 — measured engine acceptance
+
+A coherent independently runnable own-engine scene application must exercise public scene/geometry/material/camera/resource contracts, texture and selection, save/reload, late failure/recovery and clean disposal. Current examples/library builds are not this completed product. Performance targets require pinned scenes, hardware/driver and measured draw/memory/frame results after the functional gates; broad campaigns are currently deferred. WebGPU/backend portability and postprocessing receive their own actual contracts. Publication/release remains specific owner authority.
+
+## Stage ledger and autonomous work rules
+
+Every card records PLANNED/READY, exact immutable native parent/head, native build/ONE actual flow/first failures/repairs/support limits, sole Integration code adoption, current integrated target evidence, named consumer adoption and publication separately. Choose ready owned work without Planner order approval; create bounded missing cards after actual capability/duplicate checks. Planner receives new numbers/titles only. Dependency waits advance detailed next-phase preparation, while independent core implementation continues. No timer backlog or repeat of completed fixtures.

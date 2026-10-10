@@ -6,6 +6,10 @@ The product outcome is a reusable own GPU library that can compile bounded sourc
 
 Read the [family specification](3D-Library-Specification), [capability map](3D-Capability-Issue-Map), [product vision](3D-Library-Product-Vision), [GPU manual](GPU-Manual), [compiler pipeline](GPU-Compiler-Pipeline) and each exact Issue contract together. Historical local gallery URLs, older sole-GPU integration rules and older pending statuses are retained history. Exact later receipts establish current stages.
 
+## Owner target update — 2026-10-10: a general own GPU engine
+
+The owner explicitly requires Three.js-level GPU engine capability. [Detailed engine roadmap](GPU-Engine-Roadmap) now orders general Geometry, Scene hierarchy/material references, ownrenderer/resources, textures/lighting/selection/assets/animation and eventualmeasuredquality. Native-specific CPUexamples and smallgrammar conveniences are foundations; they do not complete this engine target. E0[generictrianglegeometry](GPU-Triangle-Geometry) is ready from an actual publicAPIrefusal and existinghelper reuse. Each later capability gets a bounded card and original/native-vs-derived authority, exact contracts/oneacceptance/stageledger. GPU continues substantive implementation and retains allownedkernel/consumer/publication boundaries.
+
 ## 1. Current evidence and stage ledger
 
 | Capability | Native implementation and functional evidence | Local Integration | Consumer and publication boundary |
