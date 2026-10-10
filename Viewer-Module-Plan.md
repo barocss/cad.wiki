@@ -1,3 +1,11 @@
+## #1343 adapted keyboard adoption independently qualified
+
+SoleIntegration commit `b8c79f17b708970924f0aa88125734a8cb440e73` adopts the exact native keyboard helper and callback block onto Root's older Face host. Independent review checked current four adopted file blobs, exact underlying whole/parent frame and accepted-view scope routines, default-prevention/error semantics, canvas focus, and disposal before Viewer. The app/HTML/README are adapted; their whole native child blobs are not equal. Absent #1268–#1318 features remain unclaimed. Evidence: `evidence-1358-viewer/adopted-1343-semantic-qualification.json`.
+
+[#1343 independent qualified receipt](https://github.com/barocss/barocss/issues/1343#issuecomment-6099644137). The Issue was already scoped CLOSED by parallel Integration; no reopen or repeated close was performed. Native `5a3b3288` /6099044486 source/compiled flows and first TEST failure plus only-remaining correction remain immutable. Current composed-head build and numeric/UI/file/recovery checks are separate and unrun under #1254/#674; no release acceptance.
+
+---
+
 ## Current exact adoption receipt: #1322 and #1337 scoped implementation closed
 
 This receipt supersedes older adoption-pending status only for these two native increments. SoleIntegration adopted #1322 at `22a2600375062735fd7eabe07ef42bd4b0ba2e9f` (native `3cc3669f` to `6f346e5f`) and #1337 at `3b333c766ea5ef25221b030d20c2ca3ca929d3b8` (native `6f346e5f` to `80c83c70`). Every native parent and child blob in each four-path delta was independently checked. Evidence: `evidence-1358-viewer/adopted-1322-1337.json`.
