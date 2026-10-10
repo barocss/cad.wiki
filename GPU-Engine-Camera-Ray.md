@@ -38,3 +38,10 @@ Record exact clean parent/head, FIRST failures/repairs/build/flow/support limits
 pnpm_config_verify_deps_before_run=false pnpm --filter @barocss/gpu build:library
 node examples/gpu-scene/engine-camera-ray-flow.mjs --output <fresh-owned-directory>
 ```
+
+
+## Native CPU completion — original camera ray
+
+[Native receipt](https://github.com/barocss/barocss/issues/1216#issuecomment-6095962220): clean `1cde4b440fdb54efa6fe6dc98f606ba90bd8e6e6` -> `687273f308960f1c98f74ef5009fa6d003886309`, ONE commit / FOUR exact claimed paths. FIRST GPU build0/756.7KiB, FIRST syntax0, FIRST ONE Node22 ordinary-source/emitted/public API/file/cold flow0:32accepted,68typed refusals,getters0,4proxy reflections,69matching exports,actualGL:false. No executed failure or repair. Independent centre/corner/nonsquare/translated/rolled/huge-finite-up vectors and perpendicular clip checks compose actual original-scene hit/null/identity/barycentrics/UV/normal. Saved complete original camera/request/scene re-derives after cold open; original sign bits/copies and accepted results/files survive genuine refusals. Off-axis far10000 refuses the inherited ray distance cap without clamping. Result SHA25686934d1a4e383f94867caab7ea46eb1430f8c0fcabf5bbaf3e74015d8a34cfc3.
+
+Immutable CPU delta delivered once to sole Integration; tool accepted delivery, recipient read/ack and adoption are not inferred. This is native CPU source/API/file completion. Current-root consumer acceptance, Float32/raster/GL/native CAD picking and publication remain separate. Preserved1183/1184 renderer branches and original-target policy denial stay unchanged. GPU immediately assesses the next substantive owned engine deliverable.
