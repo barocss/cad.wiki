@@ -51,6 +51,8 @@ Depends on E0 and E1, actual camera/material source contracts and valid same-tar
 
 Depends on E0 UV data and E2 exact material/resource seam. Caller supplies bounded decoded image/data bytes, no hidden transport. Declare row origin, flip, color space/legacy gamma boundary, sampler/filter/mipmap behavior, texture IDs/versions and source-versus-derived data. One checkerboard pixel/UV/update/late failure/dispose flow; original geometry/UV/IDs retained. Internal framebuffer color attachments are not this capability. Transparency/alpha sorting is a separate subsequent card.
 
+Detailed [planned texture companion and acceptance contract](GPU-Engine-Textures) now connects material IDs, original UVs, explicit raw RGBA8 source, tint/colour conversion, bounded shared texture resources and an actual checkerboard flow. It reuses #1184 and remains PLANNED until the real #1183 resource seam and authorized browser gate exist. No scene0 profile or material grammar is changed by this preparation.
+
 ### E4 — scene service maturity
 
 After E2: distinct material side/depth/alpha modes, transparent queue order and ties, frustum culling, generic scene raycasting and material lighting expansion. Exact object/ray/barycentric/UV identity and numerical ambiguity rules precede code. Shadows/environment/PBR require original unit/color/light contracts and real pixel evidence. Reuse existing camera/query/math seams; no copied Viewer ownership.
