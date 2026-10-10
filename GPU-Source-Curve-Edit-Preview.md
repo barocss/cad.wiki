@@ -36,3 +36,9 @@ In the same flow, retain a real no-op source spelling and signed zero, and refus
 Record exact first failures/repairs, parent/head, affected build, flow results, provider/file hashes and limitations. Native completion, shared Integration adoption, rendered/editor/Loader adoption and publication remain separate. Actual GL:false. No broad suites/campaign, paused629 restart, release or deployment.
 
 Canonical Wiki: https://github.com/barocss/barocss/wiki/GPU-Source-Curve-Edit-Preview
+
+## Actual fixture preparation — 2026-10-10
+
+[1144 preparation6093269057](https://github.com/barocss/barocss/issues/1144#issuecomment-6093269057) pins original/request/candidate SHA256 for four actual1134 saved fixtures: quartic_rational_nonzero_domain, quintic_actual_native_profile, actual_64_poles_all_256_fields_changed and exact_noop_unusual_decimal_minus_zero. Original sizes687/697/2517/697bytes and exact request keys/target_curve selector were read directly. The future flow must verify pinned hashes, retain original complete sources and copied native models, and refuse stale/mixed fixture inputs rather than replaying the producer suite. Source contents remain private evidence.
+
+Counts9/9/129/9 and cold quartic-candidate re-edit target_curve/pole0/xMM0.125 are fixed. Two consumer-boundary sources are prepared in the future example: genuine mixed quartic plus two separately named spare Curves for5objects, and a bounded inert ASCII comment above65536 but below262144source units/bytes. Actual CAD edit must accept them before GPU PROFILE/BUDGET is expected; a native refusal remains the first fixture failure and needs explicit repair. Current shared716e8442 still lacks1134child436f8d29. No new product code/build/producer replay/consumer success occurred;1144 stays PLANNED until exact shared availability and clean claim.
