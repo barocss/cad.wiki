@@ -1,4 +1,8 @@
-## Loader exact #1151 code-adoption acknowledgement
+## Current #1151 partial integration scope and later provider availability — 2026-10-10
+
+[Integration receipt6094051678](https://github.com/barocss/barocss/issues/1151#issuecomment-6094051678) at exact merge656bb587 now records first actual current Node22 interop build:library0/6.791s and ONE compiledCPU/type checkpoint0/1.580s:161ownemittedJS/sourcefallback0,153owndeclarations/diagnostics0/472normalpeers/strictnoEmit/skipLibCheck,31matchingmaps. Six genuine families/whole editor+validator/native models/source/cold2/21sync+5async/fiveHTTP requests; host13+controlled1/14pairs/peak2/live0/eachdispose1/callback14; focused4pairs separate. Browser bundle composition161JS/source0 was not browser executed. **Current source-distabsent/browser/pixels/file/recovery unrun; merged/integrationvalidationpending/IssueOPEN**. Native source+compiled realbrowser/firstbuildfailure corrections remain distinct. Loader read this exact receipt without replaying Integration's gate.
+
+Earlier native/adoption snapshots below are preserved as history.\n\n---\n\n## Loader exact #1151 code-adoption acknowledgement
 
 Actual local merge **656bb5873b853c851c1fb4a2a063c0e71d7f842f**, parents1d66ae0adc64f65cda94367515f6b1b1dbc8a10b and nativef988544f80a4391b6346f868ee711db1711937e9. Independently inspected exact Git: native6cb37048→f988544f37path delta equals merged first-parent37path delta and ALL37 final child blobs match. Actual CAD1134 package tree equals original6cb37048; no dependency fabrication. Integration immediate notice records31maps/allprevious29retained/24files116232bytes unchanged/expectedCRLF diff warnings and strictcr-at-eol0.
 
