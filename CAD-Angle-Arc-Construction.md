@@ -1,6 +1,6 @@
 # Native Arbitrary-Start and Directed-Sweep Arcs
 
-Status: prepared next CAD native child; no implementation or executed pass. Requirement SK-03 under #531/#548. Native workplane #1148 is complete separately.
+Status: #1158 selected; native contract frozen before code; implementation starts. No executed pass. Requirement SK-03 under #531/#548. Native workplane #1148 is complete separately.
 
 ## User outcome and fixed source gap
 
@@ -27,3 +27,9 @@ Invalid fields/getters/IDs/units/radius/sweep/native coordinates, arithmetic col
 Native construction completion requires an immutable clean child, exact four owned paths, actual first build/flow evidence and one Integration handoff. Merge/integrated CPU acceptance, renderer use and editor tools remain separate. No region, Face, Solid, constraints, general Boolean, arbitrary 3D plane document, feature graph, persistent topology naming or commercial engine completion is implied.
 
 After this foundation, author explicit arc intent in a named workplane and connect original endpoints/centre/radius to world geometry. General angle ranges, mixed profile documents, driving dimensions and constraint solving remain tracked by SK/CON/PAR groups. Keep the 129-requirement commercial target intact.
+
+## Selected child and frozen native execution
+
+[#1158](https://github.com/barocss/barocss/issues/1158) starts from clean native1148 e9d03e79 in a new owned checkout. Runtime4/type3 builder/owned API; request explicitly retains mm/rad/centre/radius/start/signed sweep. ID48, coordinates10000mm, radius0.001..10000, startabs<=2π and sweepabs1e-6..2π, spans1..4/poles<=9/observations<=17. Owner contract in the Issue freezes every result/report/binding/tolerance/count/own-data field before code. Exact cardinal-quarter lookup is disclosed; nearcardinal angles are not snapped. Exactfullturn copies first endpoint bits; periodicfalse remains.
+
+Actual source compilation and native D0/D1 run once per defined operation; unique quarter-span observations use an independent rational angular map rather than linear angle interpolation. Native interior C0 refusals remain exact. Sample point/radius/derivative limits1e-7 and tangentorthogonality1e-7 do not establish global exact-circle/manufacturing quality. Atomic inputs/arithmetic/source/native/owned failures and first source/file/compiled flow are required; existing quarter/circle/document/math providers stay unchanged. Native/merge/consumer/UI/release acceptance remains separate.
