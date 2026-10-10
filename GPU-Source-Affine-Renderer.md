@@ -61,3 +61,14 @@ ONE new focused flow script has two explicit stages, not two completed browser c
 
 
 Canonical Issue: [#1297](https://github.com/barocss/barocss/issues/1297).
+
+
+## Implementation/source-admission stage — #1297, 2026-10-10
+
+[Implementation receipt6097688895](https://github.com/barocss/barocss/issues/1297#issuecomment-6097688895): clean `9f2a445dcc8643bbd784b854a0dca6c68985c020` -> `e8f0fb3b69da70e8cfb3d3d839132c98cad28098`, one commit/seven frozen isolated GPU/example paths. Root implemented common backend/legacy delegation/public manual; THREE workers owned separate new affine facade, admission module and future browser driver. FIRST build2: root extraction accidentally replaced GPUError's constructor prefix and omitted the generic backend declaration. First full error log retained; one backend header/field repair restored original GPUError and separate class. Repaired Node22 build0/827.3 KiB, FIRST two script syntax checks0 and FIRST actual focused admission0: **101 source/emitted exports,8 source-admitted/target-refused,6 source refusals,target reads0**. Result SHA256 `ebc71798d0a29f8b0b0da0d85d871cdd61e0631439aa355fcdb051565d864384`.
+
+CODE_IMPLEMENTED / BUILD_AND_SOURCE_ADMISSION_PASS / GRAPHICS_ACCEPTANCE_BLOCKED. Real public constructor/null-target/source-error/file/cold boundaries passed; no mocked DOM/GL. Native renderer completion, linked shader/pixel/actual update rollback/readback/resource/loss/disposal and legacy runtime acceptance remain UNRUN. No qualified graphics handoff/adoption or Source2 consumer availability is claimed. Legacy signatures/defaults/options and six shape kernels remain; original1095 picking checkout/history is preserved and later serial backend reconciliation is required.
+
+The ONE future graphics workflow has21 named controls and remains prepared only. It preserves six original1286 IDs/colors/dimensions in separate moderate authored quality documents; scene/file labels remain quality_* and explicit quality translation[.2,-.1,.3]/moderate poses are not a silent mutation of original range source. Sphere is oblique, torusX90; remaining quality poses unrotated. Full plan and sources save before Start. Actual named pixels/lifecycle are not inferred from API descriptors, constructor rejection or ideal math.
+
+[Current original-target refusal6097689099](https://github.com/barocss/barocss/issues/1095#issuecomment-6097689099): owner confirmed restoration and server issue. Actual PID53235 is already serving original1095 on52215. The single original IAB retry still refused BEFORE access with admin-policy verification unavailable. No handle/console/GL/pixels or alternate browser/tool/origin/port/CLI/proxy. The already-running user/other-session server was not stopped/replaced. Server availability is confirmed separately from current browser policy refusal. No further retry until actual security verification recovers. Source/runtime implementation continued without a blanket idle reason.
