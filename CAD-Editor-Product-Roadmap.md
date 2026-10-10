@@ -1012,3 +1012,10 @@ Bounded verification: capture actual currentparent ordinary1440x960 andcompact10
 
 Direct human refinement while #1208 is active: the sidebar still contains excess information. Remove repeated Editable Curve/Surface, read-only kind captions and Focused Curve sublabels from object rows. Keep actual object name/type icon/selected state/visibility checkboxes and handlers. Remove repeated sidebar filename, BODIES subheader, Units/Axes/control-grid metadata and instructional footer; Objects heading with count is sufficient. Current filename/view/focus/units remain in existing header/viewport/inspector/footer. Actual read-only/profile causes remain contextual in Inspector/Help, not hidden as fake editability. This expands touched paths by apps/cad-editor/src/app.tsx only; no Root/capability/native transaction/API change. New short UI flow must assert no Editable Curve/Surface text in the object browser and verify all named selection/visibility controls still work, with actual source/scene preservation. Original parent/baseline remains01b7ccd2. All other density/native verification/ownership terms remain.
 
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1198](https://github.com/barocss/barocss/issues/1198#issuecomment-6095638201): `009fbf7d6a2869237d0d31ab3a7b9ada051bf96d`, exact `6f424cdd50502042ee729438f68030db69a75a80` → `01b7ccd2770da475b64d375a8f160f9170d40c29`, 1 commits/6 owned paths. One-axis Curve/Surface movement and displacement-relative snap. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.

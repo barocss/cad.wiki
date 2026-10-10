@@ -135,3 +135,10 @@ Owned renderer/shader source is now concrete at clean e8bdb209 (parent27042b72),
 ## Owner no-wait continuation — actual texture source stage
 
 The direct own-engine target now advances #1184 CPU source preparation independently of blocked renderer graphics. [Native texture source receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6095597662) and [next shared runtime/resource implementation](GPU-Engine-Textures#next-owned-implementation-shared-renderer-core-and-texture-resources) record real code/results and the next substantive texture-rendering seam. CPU1cde4b44 is qualified and handed once; whole texture/ordinary graphics remains unrun. Continue owned backend code from actual immutable source inputs without treating another lane's validation queue as an implementation gate. Preserve the actual denied-target evidence; no rendered parity or publication is inferred.
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1184](https://github.com/barocss/barocss/issues/1184#issuecomment-6095638396): `b09ed33bc43b20f38dea59809e52b0fc92c2d2bb`, exact `63aeed09c67ffdbc481756bd727d687007993c2a` → `1cde4b440fdb54efa6fe6dc98f606ba90bd8e6e6`, 2 commits/4 owned paths. Independent CPU texture companion0 only; full renderer acceptance OPEN. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
