@@ -1,3 +1,11 @@
+## #1293 adapted Curve curvature adoption independently qualified
+
+SoleIntegration `773daccc430aa97d26579ab4f7cb17e12a714724` adopts native1281→1293. Independent read-only review verifies all FOUR native delta sets, exact13-line helper/curvature functions, native D2 error and regular-zero/null-radius semantics, explicit original TreeT and current full Source/FiveModel/Face guards. Current keyboard/length/area controls remain. App/HTML/README are guarded compositions, not whole native child equality. [Qualified receipt6100221283](https://github.com/barocss/barocss/issues/1293#issuecomment-6100221283); `evidence-1369-viewer/adopted-1293-semantic-qualification.json`. Scoped implementation CLOSED under1254/674 after native functions/author client compile/meaningful actual+adoption qualification.
+
+Original blank startup before queries/same permittedURL correction, FIRST13 controls22refusals/compiled physical/loss/unavailable receipts remain unchanged. No author replay/first-failure rewrite/currentRoot1217 numericUI/global curvature/release claim. CurrentRoot deferred checks and later1302–1318 adoption remain separate.
+
+---
+
 ## #1281 adapted Surface-area adoption independently qualified
 
 SoleIntegration `14582c6e68fa3ac7d239b277d1e1cdb853250f15` adopted native1268→1281. Independent review verifies all FOUR native added/removed line sets, exact54-line helper and area lifecycle functions, full original-domain midpoint anchor even for partial helper regions, preserved #1268 length/#1343 keyboard and current scoped code. App/HTML/README whole native child blobs are adapted, not equal. [Independent receipt6100169374](https://github.com/barocss/barocss/issues/1281#issuecomment-6100169374); `evidence-1369-viewer/adopted-1281-semantic-qualification.json`.
