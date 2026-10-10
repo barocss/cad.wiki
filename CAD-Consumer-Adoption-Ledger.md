@@ -42,14 +42,30 @@ Retained native execution: affected CAD build and Node24 source / Node22 emitted
 |---|---|---|
 | New native availability | One notice; delivery accepted | One notice; delivery accepted |
 | Later exact merge availability | One notice; delivery accepted | One notice; delivery accepted |
-| Recipient acknowledgment/adoption | Not yet observed | Loader acknowledges exact `be6a902f` and has amended #1162's original-artifact contract; final consumer adoption is not complete |
-| Actual target/current integrated flow | Not yet observed | Provider-code wait released; private Node preparation passed, while public source/emitted Three/file/frame/lifetime acceptance remains pending |
+| Recipient acknowledgment/adoption | Operation-specific adoption not observed | Actual Arc consumers #1162 Three, #1193 Babylon and #1200 Pixi now have separate native target receipts; shared adoption stages remain distinct |
+| Actual target/current integrated flow | Not yet observed | Bounded source/emitted target flows completed by Loader; current integration screen/file/recovery remains separate and pending |
 
 Status: **merged; integration validation pending**. Keep current claims, the original 40 files, separate original/portable reports and earlier failures. General mixed/driving Sketch portability, exact-circle/manufacturing claims and publication are not established. No duplicate consumer Issue or producer replay is required to communicate this availability.
 
 [Separate coverage correction](https://github.com/barocss/barocss/issues/1176#issuecomment-6094911362): the original first flow stays ten originals / 36 negative controls. The author corrected an overly broad individual-case list, then executed seven separate metadata/seam refusals through real Node22 and Chrome source/emitted APIs on the same immutable product. Original files and product code stayed unchanged. These seven controls are not retroactively counted in the first 36. Both consumers received this evidence clarification once; it is not another native/adoption delta or renderer acceptance.
 
-[Loader #1162 amended contract](https://github.com/barocss/barocss/issues/1162#issuecomment-6094971210), Wiki `955eb1e`: the owner selected a fresh isolated `be6a902f` parent, retains all 40 original files and separates the unchanged artifact from the new portable report. Private Node22 preparation accepted ten originals and nine new authority refusals with zero getters; source whitespace acceptance was observed and is not mislabeled as a refusal. This is preparation. Helpers are implementing the SDK/example; the actual Three source/emitted target and lifetime/file flow remain unrun.
+Earlier [Loader #1162 preparation](https://github.com/barocss/barocss/issues/1162#issuecomment-6094971210), Wiki955eb1e, retained all40 originals and a separate portable report. Its preparation-only status is superseded by the following actual consumer receipts; old preparation and first failures remain evidence.
+
+## Actual original Arc consumption — Loader #1200 Pixi checkpoint
+
+[#1200 native receipt](https://github.com/barocss/barocss/issues/1200#issuecomment-6095848863): immutable parent `4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4` → native `dd6e0cbd6311c94795e1cbbde032c1119492fbcd`, one commit/48 interop-owned paths. Planner inspected saved native-commit/actual-summary JSON, Git range and clean checkout; no repeated run. Actual Chrome155/PixiJS7.2.4/Pixi3D2.5/WebGL2 source flow ran before own builds, followed by emitted public code with zero own-source fallback. Forty original Arc files/124357bytes remain unchanged; accepted artifact and separate association report retain original domains, sign bits and genuine C0 D1 refusals.
+
+Each actual browser completed10 originals plus cold reopen,16 synchronous and5 transport refusals,11 captured owned resource sets/peak2/live0,12callbacks,65GL checks/0GL errors/0runtime errors. Cold complete data/derived attributes/fullRGBA match; each captured root/mesh/geometry/material is destroyed once while caller application/camera/lighting/2D marker survives. The196green caller pixels are a2D marker, not3D line proof; saved visible-line counts and seven screenshots establish the distinct actual3D target result. Favicon404 is retained separately.
+
+Affected CAD/interop builds, selected compiled public declarations and actual source/emitted CPU/target/file/lifetime flows passed. Inherited CAD lint did fail:20 errors in14 unchanged parent CAD files; no Loader path or provider repair is claimed. First product source boot failed because owned config prebundled defaultpixi3d instead of actualpixi3d/pixi7; only that owned config changed before fresh successful flows. All first errors and logs remain.
+
+| Consumer of the portable original Arc API | Native actual target evidence | Local adoption / current validation |
+|---|---|---|
+| #1162 Three | Actual original source/emitted Three/file/lifetime proof is preserved in [#1162](https://github.com/barocss/barocss/issues/1162) | Code adopted73a979d8; current integrated target checks separate |
+| #1193 Babylon | Actual original source/emitted Babylon receipt6095569728 | Code adopteda04cb166; current integrated target checks separate |
+| #1200 Pixi3D | Native dd6e0cbd and receipt6095848863; inspected saved summary | Code adopted2abb1e7e1da29e52501ae6a1cd5997c102a0a936; Planner checked47 new exact blobs and native README suffix; current integration screen/file/recovery unrun |
+
+These are declared adapter examples consuming the own CAD engine, not external CAD kernels or complete Three/Babylon/Pixi compatibility. No publication or performance/manufacturing certificate follows. Loader continues existing #1213 original multi-span section consumption with available #1201 code; the Arc association validator is not reused as section/trim authority.
 
 ## Stored plate-hole certificate: availability versus adoption — 2026-10-10
 
