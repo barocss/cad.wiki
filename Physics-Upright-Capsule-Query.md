@@ -1,6 +1,6 @@
 # Physics upright capsule query contract
 
-Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: contract prepared; implementation PLANNED.** Names and types below are the selected first delivery contract. They are not available exports yet.
+Updated: 2026-10-10. Owner: Physics. Delivery: [CHARACTER-01 #1062](https://github.com/barocss/barocss/issues/1062), parent [#830](https://github.com/barocss/barocss/issues/830). **Stage: native implementation in progress.** Both required code dependencies are actually adopted at Integration8a751f55. Public names/types below are being implemented in an isolated Physics candidate; native public acceptance and adoption are still pending.
 
 ## Outcome and start condition
 
@@ -8,7 +8,7 @@ A developer copies a small static box scene, then asks whether the fixed upright
 
 The selected private reference has passed [original22 exact-query cases](https://github.com/barocss/barocss/issues/830#issuecomment-6087042633) and [nine distinct translation cases](https://github.com/barocss/barocss/issues/830#issuecomment-6087433805). Required actual code adoption ends at `800f77f1fe0b00c5b957753caf9212ec00e10e54`, retaining its exact source and native receipts. [#1022](https://github.com/barocss/barocss/issues/1022) compiled PhysicsError identity at `37ab94e0cc60b57bcdae2ad016b9507ad5dd4336` must also be present before the public compiled consumer qualifies. Pending current Integration screen/Save/Open/recovery alone is a follow-up under latest [#674](https://github.com/barocss/barocss/issues/674), not a code dependency. Actual code, model and ownership remain required.
 
-No public package code starts before these exact dependencies are available. Do not substitute an OPEN/CLOSED label, a planned export or an unrun browser driver for actual adoption. The first implementation must state its exact Integration parent and isolated candidate branch before code.
+Both dependencies are now available: #1022 native37ab was merged at2f3fca83, then the unadopted #830 bc38→800f aggregate once at8a751f55. All17 and117 native changed blobs respectively match their exact merge trees. Current integrated validation is pending. [Implementation start6090890555](https://github.com/barocss/barocss/issues/1062#issuecomment-6090890555) records isolated branch codex/physics-capsule-query-1062 and exact parent8a751f55 before code. Do not substitute an OPEN/CLOSED label, a planned export or an unrun browser driver for actual adoption. The first implementation must state its exact Integration parent and isolated candidate branch before code.
 
 ## First profile and units
 
@@ -120,6 +120,7 @@ Only Physics-owned paths:
 | Path | Responsibility |
 |---|---|
 | src/capsule-query.ts | Small public facade/factory export |
+| src/capsule-query-error.ts | Internal canonical root error bridge, frozen in [addendum6091979050](https://github.com/barocss/barocss/issues/1062#issuecomment-6091979050); preserves existing literal build external |
 | src/capsule-query/types.ts | New DTOs and interface |
 | src/capsule-query/profile.ts | Fixed profile limits and constants |
 | src/capsule-query/admission.ts | Record/array/value checks and copies |
@@ -154,3 +155,5 @@ All src paths are under packages/barocss-physics. Product modules never import e
 If a public gate fails, retain the first data and repair the demonstrated cause in this Issue. A new numerical model, parameter search or wider profile requires its own pre-code parent question. Do not claim the public API, controller, actual Viewer acceptance or publication from this planning page. Actual adopted Viewer980 gives cloth host981 product priority before this delivery.
 
 Planning review verified the 31-case counts, 28 cost cases and two added error codes. Before any package implementation, it clarified compound failure precedence and per-provider-graph constructor identity. This is a reviewed contract, not executed public behavior.
+
+The first new compiled invalid-factory flow exposed a duplicate constructor from nested runtime types imports (ownsrc0/dist2, root instanceoffalse). Its actual result is retained. The narrow pre-edit addendum adds only the root error bridge; no build command or manifest change. Native public source/compiled/browser gates must still qualify this repair; no completed implementation claim follows from the planning page.
