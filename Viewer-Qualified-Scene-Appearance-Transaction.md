@@ -1,0 +1,39 @@
+# Viewer: one qualified native scene and appearance transaction
+
+## Product requirement and missing provider
+
+Render Editor #1048/#1049 needs to apply or open complete native geometry, authored opaque Surface materials, display poses/visibility, camera and lighting as one accepted scene. A fixed Surface material preview is useful but does not implement that whole-scene requirement.
+
+Existing #1061 is CLOSED for native scene replacement with poses, visibility and camera. It clears materials and uses constructor lighting. Public setSurfaceMaterial and setView are separate transactions; there is no public lighting setter. GPU PrimitiveViewport.updateFrame already accepts scene/options/materials in one candidate frame. All-state searches found #868/#869/#880/#885 and #1018 for related, different scopes; no matching combined Viewer provider.
+
+Planned new Viewer-owned dependency linked to #1048/#1049/#1061/#1029/#660. Existing source1, Shell, general EngineScene and larger-scene work retain their separate requirements. This is not a reinterpretation of the old V0 contract.
+
+## Proposed public contract — freeze before code
+
+Proposed ViewerNativeSceneReplacementV1 and a named public operation. Exact name, supported native input families, full fields, result/status, budgets and version semantics are owner-frozen before implementation. Preserve V0 signatures and behavior.
+
+Prepare a complete actual native source/model or canonical document through its real public validator. Material targets require genuinely qualified visible native Surface references in the candidate; do not cast an unqualified source or previous-scene ref into qualification. If one existing source family cannot supply those references, explicitly refuse material bindings for it or freeze a real supported qualified input route. Do not add SDF, Shell or whole six-Face Body admission by assertion.
+
+Start with the actual existing1..4 Surface/Curve PrimitiveV2/Viewport profile. Preserve original full sources, IDs, revisions, native geometry/units/ownership and declared display basis. Materials use actual MeshMaterialBinding and source-reconstructing opaque shader validation; exact family/UV/light/camera options follow actual GPU providers. No new parser, shader kernel, mesher, cap widening or external CAD runtime.
+
+The request stages native scene, poses, visibility, camera, explicit lighting and Surface bindings. Validate and own-copy the entire candidate before any accepted CPU mutation or GPU presentation. Validate binding references against the new candidate, not current IDs alone. Freeze selection/highlight policy: material-target Surface cannot also carry incompatible selection highlighting. Keep visual shader values separate from CAD occupied-material certificates.
+
+## Presentation, rollback and authority
+
+Use one genuine complete GPU candidate update, not sequential public geometry/material/view setters. Commit Viewer CPU native authority, camera, materials, lighting and accepted generation only after success. Freeze sceneRequest/async-load eligibility: a refusal must not cancel or retag previously eligible requests as if a new scene succeeded.
+
+Pre-GPU source/ref/binding/light/camera/refusal retains prior CPU scene, all appearance, request eligibility and resources with zero presentation. A late candidate presentation failure with successful accepted-frame recovery retains prior pixels/resources and original error. Failed recovery preserves both causes through the public1334 error, reports unavailable presentation while hardware loss remains a separate fact, and keeps CPU/native provenance. It makes no pixel-retention promise after fatal recovery.
+
+Expose the actual accepted light/appearance state for serialization and read-only inspection; do not only mutate constructor options or an opaque GPU cache. Later camera/pose/scene operations must use the accepted light under the frozen version semantics. Define initial mount, empty scene and backend switches explicitly. Unsupported switches may refuse before work; do not invent a cross-backend rollback guarantee.
+
+## Ownership
+
+Viewer owns narrow package SDK/types/index/README and a bounded new native scene appearance example. Primary combines shared index/state fields and actual provider alignment; helpers own disjoint parser/candidate preparation, example and actual-flow files. GPU changes require its own linked claim only if an actual provider gap is found. Render Editor owns its subsequent scene/material document and UI consumer. Integration alone writes shared/root/lock and serially reconciles exact deltas.
+
+Freeze immutable parent, exact paths, copied values/bytes/depth/arrays, actual material/source limits, file/reference eligibility and resource lifecycle before code. Keep old native and material limits unchanged unless a separately declared new wrapper envelope is actually required and measured.
+
+## One observable completion flow
+
+Load a genuine complete canonical multi-asset document within the admitted profile. Replace original geometry/poses/camera, two Surface shaders and light together; prove one candidate presentation and the new accepted CPU state. Include a malformed binding/refusal before GPU and one late presentation fault with prior-generation retention. A remaining fatal recovery control uses the actual public cause/status behavior without a whole old-backend campaign.
+
+Save original native sources and authored shader/uniform/reference/pose/camera/light intent; fresh Open reconstructs IR/buffers and the accepted frame, then re-edit. The Viewer flow proves the provider; Render Editor's real consumer has its own scope/receipt. Affected build and one source/emitted/native browser/file/lifecycle flow, first failures and clean SHAs suffice for this prototype checkpoint. CurrentRoot1254/674, broader backends/targets/packed/performance/release stay separate.
