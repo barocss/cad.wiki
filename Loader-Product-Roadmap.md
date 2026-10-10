@@ -1949,3 +1949,67 @@ Managed `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, 
 Status: **active before-code preparation**, not an implementation or functional/browser/build receipt. No product files changed. Next bind exact public errors/native result fields and actual original bounds to a viable fixed camera, selection transitions and measured resource lifecycle; publish final refined contract in this Issue and Wiki before example code. Preserve density/fullmass/selectedmeasure/units/null/nonunique axes authority. Product1114native proof6092340921 is separate and fixed; it is not a runtime prerequisite or parent composition.
 
 Private `/Users/user/.barocss-ai/v3/evidence-loader-mass-principal-plan/`: issue-draft, queue-audit,51original-pins,59planned-owned-paths, clean-parent-baseline and actual install outputs/exit. #1089 waits actual1078core while1069alreadyavailable;801held. No Planner order/approval request, shareddevelop/root/lock/policy edits or productpush/PR/npm/deploy/release.
+
+
+## Final before-code contract — #1131 complete Solid property / Three host
+
+Actual clean merged parent **1b8707a887c29ca5bd007fe3e190f1f834aad78d**, managed `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, branch `codex/issue-1131-solid-mass-principal-three`. CurrentAGENTS/HANDOFF/identity checked; Node22 offline frozen install0/clean tree/ownCAD+interopdist absent/protected root-lock-policy hashes fixed. Actual1108/1112/1118 are ancestors. OriginalIssue planning51 byte/SHA pins and59ownedpaths remain fixed; no unmerged1114imports/composedparent. #1089waits1078;801held.
+
+Private pre-code public source consumer reproduced allsix complete mass/principal results through exact public whole validators and matching full requests/owned results;15 genuine public refusal paths/getters0. Actual161src=154CAD+7interop/0dist. First private probe mistakenly passed Three settings to parse instead of constructor; its three TypeErrors are wrong-usage observations and rawlogs remain. Corrected `new BaroCADLoader(settings).parse(source)` yielded actual RangeError/RangeError/BaroCadSourceError SYNTAX, correctedprobe0. Private concisecluster field was omitted under a wrong label; correct original/full-validated field is **report.observedDegenerateClusters**. No product/provider repair or browser acceptance follows from those observations.
+
+One private actual source/Three CPUcamera preparation passed51originalpins/24distinct actualSurfacepairs/fullpanelModels5/operandModels7/nativeUV/identity/.001once/disposal1/CPUreadable,161src0dist. Allverticesfit (maxXY .722077); minimumprojectedpanelarea149.02pixels² andprojecteddisjointgap28.53pixels are **CPU projection**, not executed browserpixels. First raw metadata inspection2D-controlnet IndexError is preserved; actualsourceCPUfirstgate0/empty stderr. Stop optionalpreparation tests now.
+
+### Final fixed display and actual sequential state
+
+One caller Scene/camera/renderer/canvas/shareddepth.900x640/pixelRatio1/antialiasfalse/preserveDrawingBuffer. Fixed OrthographicCamera **eye(.025,.060,.115),target(.005,.010,.015),upY,h±.030937499999999996,v±.022,near.0001/far1**. Caller green sphere center(.018,-.004,.004),radius.0004/8x6. Rectbounds[0,10]x[0,20]x[0,30]mm; disjointwhole[0,10]^3/twoBodies[0,4]^3+[8,10]^3; cube[0,6]^3; emptynone. OriginalXYZ/identityposes/.001mm scale once/default MeshNormalMaterial DoubleSide/no lights. All completepanels remain root→BodyGroup→ShellGroup→original result.group→Mesh. EachoneSurface4v2tri/Model0fiveobjects/fournativeCurves retained withoutLines. Nativeopts sourceVersion0/countU2/countV2/unitsPerMillimeter.001/nativeCapacity{version:1,maximumObjects:16},curveDisplayomitted.
+
+Actual plannedbuttons: recttotal →17refusals →disjointtotal→Body0→Body1 →cubenonunique →emptynull →cold disjointtotal→Body0→Body1 →dispose twice. **Five geometry collections /nine native readout states /four successful selection updates**. Total/Body selection independently reconstructs and validates full native mass/principal first, then changes only current principal/readout, preserving same accepted collection/root/proof/targetreferences/buffers/all12panels/fullRGBA; no target allocation/disposal onselection. Every actual readout state retains full principal including original fullmass/Boolean/selectedmeasure/exact/conversion/PD proof, reportclusters/residuals/axesUnique/nullunits. Historical nine full readout states remain CPU readable. Empty accepted originalrecord/rootnull/results0/fullnativeproof/mass0/centroid-tensor-principal-axes-uniqueness null. No fake numericaxes or physicaldisplaypose.
+
+One detached whole candidate and acceptedcollection only; full requests/nativeproof/bindings/coldModels/neutralbuffers before allocation and attach. Onsuccess attach/updateacceptednative/readout/dispose allprior targets beforecallback/render. Candidatefailure cleans only owncandidate; acceptedstate/source/native/readout/Scene/buffer identities/data/fixedcamera/fullRGBA retained. Geometry collections rect6+disjoint12+cube6+empty0+cold disjoint12=**36acceptedresults**, controlledpartial2=**38actualpairs** expected; actualpeak18 (rect6+candidate12 or12+candidate6). **41attempted publictargetparsecalls** includes3genuine refusals separately. theoretical72/144limits are not executed capacity/performance. Eachactualdistinctgeometry/materialdispose1 afterdoubleownedcalls/callerdisposals0/markeractualpixels/nativeCPUreadable/acceptednull. Geometrycallbacks5+selectioncallbacks4+cleanupcallback1=10; each callback observes accepted state after prior resultdisposal. All24 distinct originals separately yield actualpixels at fixed unchangedpose and wholevisibilityrestored; cold12 panelbuffers/fullModels/fullnative+fullRGBA exact. ActualsourceURL/0dist/console/GL checks counted; no drawquery required for this property-readout slice.
+
+### Frozen seventeen actual refusal recipes
+
+First12 use actual public CAD mass/principal API, next3 use public Three constructor/parse, final2 explicitly example-only guards. Retain accepted rect state/fullRGBA through every refusal; do not use Bodyselection to hide geometry. Full original disjointmass may be supplied to genuine nonconvergence refusal even while rect is accepted.
+
+| Recipe | Actual error | Cause |
+|---|---|---|
+| density0 | AxisBoxSolidMassError / INPUT | none |
+| maximumCells0 | AxisBoxSolidMassError / BUDGET | none |
+| massGetter | AxisBoxSolidMassError / INPUT | none |
+| massBadBoolean | AxisBoxSolidMassError / BOOLEAN | AxisBoxSolidBooleanError/OWNED |
+| directBadMass | AxisBoxSolidMassError / OWNED | none |
+| unknownBody | AxisBoxSolidPrincipalInertiaError / SELECTION | none |
+| nonconvergedRotations0 | AxisBoxSolidPrincipalInertiaError / BUDGET | none |
+| principalGetter | AxisBoxSolidPrincipalInertiaError / INPUT | none |
+| principalBadMass | AxisBoxSolidPrincipalInertiaError / MASS | AxisBoxSolidMassError/OWNED |
+| badSelectedMeasure | AxisBoxSolidPrincipalInertiaError / OWNED | none |
+| badStoredAxis | AxisBoxSolidPrincipalInertiaError / OWNED | none |
+| badObservedUniqueness | AxisBoxSolidPrincipalInertiaError / OWNED | none |
+| countU1 | RangeError / no code | none |
+| capacity15 | RangeError / no code | none |
+| syntax | BaroCadSourceError / diagnosticSYNTAX | none |
+| genuine rectpanel1source passed as selectedrectpanel0 after coldvalidModel5 | example-only LoaderMassPrincipalThreeHostError/SOURCE_BINDING | none/no targetallocation |
+| controlled candidate refusal after two successfully prepared rectpanels | example-only LoaderMassPrincipalThreeHostError/STAGED_PREPARATION_REFUSAL | release exactly2genuine detachedpairs once; no actualGLallocation failure |
+
+Exact native mutations are preserved in private correctedconsumer: density0;maximumCells0;own enumerable densitygetter;full Boolean.report.panelCount+1;mass.total.massKG+1; unknownBodymissing_body;actualdisjointoptions maximumRotations0;own principalmaximumRotationsgetter;same corruptedmass throughanalyzer;owned.measure.massKG+1;owned.principal.axesXYZ[0].directionXYZ[0]=1;owned.report.axesUnique flipped. Two getter counters0. Target settings countU1/capacity15/source`@model {`. Successful finite original result values/repeatedclusters/null data are not refusals.
+
+### Agreed example interfaces / exact ownership
+
+59paths =interopREADME +sevennewsolid-mass-principal-three modules +51originaldatafileallowlist. No runtime/kernel/adapter/API/export/dependency/root/lock/policy writes. Private planned-owned-paths.json is exactsortedlist.
+
+Fixtureexports GEOMETRY_KEYS[rect,disjoint,cube,empty], CASE_KEYS[six original prefixes],PINS,loadGeometry,proveGeometry,provePrincipal,createNativeOptions,assertNative,assertBuffer,coldModel,panelQualification. loadGeometry returnsasset{key,boolean,booleanRequest,panelSourcesMap(panelId→{panelId,sourceId,source,model}),operandSources,principalInputsMap(caseKey→{request,owned})}. proveGeometry returnsproof{boolean,mass,operandModels,panelModels[{panelId,sourceId,source,model,qualification}]};provePrincipal(asset,caseKey) returns actualcomplete principalresult after publicreconstruction/wholevalidators. Qualification preserves panelId/sourceId/bodyId/shellId/emptyRegionId/shellRole/localFaceId/surfaceId.
+
+createMassPrincipalThreeHost({scene,onChange}) exposesload(asset),select(caseKey),coldReopen(disjointAsset),runRefusals(rectAsset,disjointAsset),dispose(),accepted/records/updates/allResources/events/targetParseCalls/peakLivePairs/counts. Record{assetKey,state,asset,proof,caseKey,principal,readout,root,results,resources}. Same geometryrecord/proof/root/resources preservedonselection; actual principal/readoutupdatedonlyafterfullpublicvalidation. updates recordsninewhole native readouts; stateoriginal/cold-reopen keptseparatefrom readout soequaloriginal/coldnativeviewcompares exact. Surfaceobserverrows actualobject/qualification/result/geometry/material/position-normal-UV-index values andactualdisposal counters; groupshave nodisposeAPI. Publicresult.dispose repeatedtwice, priorrootclear/detach. No publicnewloaderAPI.
+
+Transienthelperownershipdisjoint: fixture/checkpoint/51originals53files; browsermjs/html/observer3files; PrimaryREADME/config/verifier3files plusfirstgates/reviews/repairs afterhelpersstop. No sharedfileedits. Productcode starts onlyafterthis Issue+Wikifreeze ispublished.
+
+### First exact commands and proof boundary
+
+Node22:
+`node packages/barocss-cad-interop/examples/solid-mass-principal-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1131-loader/node-first`
+
+Three affected ordinarypublic-source/write:false preparations(consumer/browser/config),observe actual161src0dist,51diskpins/sixpublicnativewholeoutputs/fulloperandModel7/panelModel5/bits/qualifiedUV/actualbuffers andactualfivecollections/nineupdates/17refusals/38pairs/peak18/41calls/doublecleanup/caller0. This is scopedpreparation,notfullbuild/compiled/packed/allpeertypes. Preservefirstlogs/firstfailure/repair withoutoverwriting.
+
+OwnViteport**5231** strict,correctpackageURL `/packages/barocss-cad-interop/examples/solid-mass-principal-three.html`, headedChrome session**loader1131**. Actual51HTTP200pins/31CSStext/plain+Content-Length/streamed2MiBbound/per-fileSHA;900x640fixedcamera. UIactions onlythroughobservedbuttons; readonlywindow.loader1131.snapshot for proof. Actualnative readout/dom andbodyselection/frame/Scene/resource retention,allpanelpixels/frame-restoration/coldRGBA/GLconsole andscreenshots visuallyobserved, ownedcleanup+marker survivingpixels. Closeonlyownbrowser/server.
+
+Record exactclean parent→child/59committedhashes withfirstNode/browser scope inIssue+sole674handoff;nativecompletion alonekeepsIssueopen. LoaderdirectWiki/manual/3Dspec/roadmapupdates+Plannermajorresultnotice;Integrationsolewriter/exactmerge+laterintegratedverificationseparate. No broad/provider-demo/integratedreplay/editorSaveOpen/recovery/otherengine/physical-axis/generalSolid/manufacturing/packed801/registryproof. No productpush/PR/npm/deploy/release.

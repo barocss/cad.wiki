@@ -716,3 +716,7 @@ Loader directly owns this roadmap/spec/Issue upkeep; Planner receivesmajorresult
 ## #1114 actual Interior observation boundary
 
 [Before-first-gate amendment](https://github.com/barocss/barocss/issues/1114#issuecomment-6092269114): defaultnormalmaterial canalias inner/outer RGBA; zeroallowedremovaldelta. GenuineperinstanceANY_SAMPLES_PASSED onactualfullsceneinnerdraws, actualcounts/not-drawnrows/deletiononce/callbackrestoration/noactivequeries, inner-onlypixels/restoredRGBA. Sameparent183paths/options/geometry/frustum/cameras/nativeauthority; firstfunctionalproductgatesstillunrun.
+
+## Loader1131 final before-code profile
+
+[Exactbefore-codecontract](Loader-Solid-Mass-Principal-Three), actualcleanparent1b8707a887c29ca5bd007fe3e190f1f834aad78d/59paths/51originals; six wholemass/principal nativeoutputs/private15publicnegatives/getters0 and24actualSurfaceCPUcamera pairs proved viablebeforecode. CorrectThreeconstructoroptions/properreport.observedDegenerateClusters; firstprivatewrongusage/metadataobserveroutputs preserved. FinalfixedOrtho900x640/identity/.001once/curveDisplayomitted/allBodygeometry retained. Fivegeometrycollections/ninefullnativepropertyreadouts/fourselectionupdates/17refusals/expected38pairspeak18/41attemptedparsecalls frozen; samegeometry/readoutselection keepsresourcesandfullRGBA. Productfirstfunctional/HTTP/browsergateunrun; contractispreparation,notacceptance. Codeonlyownedinteropmodules;801held/no publication.
