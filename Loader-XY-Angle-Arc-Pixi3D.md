@@ -1,6 +1,6 @@
 # Original XY Arc artifacts in Pixi3D
 
-Planned [Issue1200](https://github.com/barocss/barocss/issues/1200). Private target preparation and final before-code freeze are pending.
+Planned [Issue1200](https://github.com/barocss/barocss/issues/1200). Native predecessor1193 is complete at35c748307f1fec150077a20033098046ed3290fe ([receipt](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728)). Existing1176/1142 code permits the next private target preparation. Final before-code freeze remains pending.
 
 ## User outcome
 
