@@ -195,3 +195,8 @@ Next independent E5 assessment: original caller-time quaternion rotation tracks.
 - [#1221](https://github.com/barocss/barocss/issues/1221#issuecomment-6096114330): `193ea203c054565c2d1b243dfd3b0eefdef81c3f`, exact `687273f308960f1c98f74ef5009fa6d003886309` → `b1085b34ed0de9a0c901e29c33917d242e1a469b`, 1 commits/4 owned paths. CPU local translation clip frame sampler; native GLfalse. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
 
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+
+## READY E5 local quaternion authoring — #1227
+
+[Issue1227](https://github.com/barocss/barocss/issues/1227), [exact source grammar/API/numerical/work/diagnostic/acceptance contract](GPU-Engine-Rotation-Clips). Actual clean6f242adf literal source rotation works and selected halfturnworld1700 is refused; public bounded sampler absent. All-state990 duplicate/current Viewer source checks preserve translation1221 and retiredMotion/nativeViewer/CAD-editor ownership. Exact source0 has10fields/XYWZ order explicitly XYZW, shortest-path-nlerp, caller0..3600seconds,32tracks/32keys/512aggregate and literalendpointsignbits; original/candidate actualscene providers remain. FOURownedpaths, source/API/file flow, no GL/currentRoot/unrelatedconsumer wait. Root core+final evidence/helpernewexampleonly. Planner informed only new1227 number/title once. Implementation READY now; no code/runtime availability claimed from this contract.
