@@ -1,3 +1,72 @@
+## FINAL measured before-code contract — #1330
+
+### Actual parent and prerequisite evidence
+
+Immutable integrated parent **4ccbb8101024a485158b13a3430db37b07d75aab**, managed /Users/user/.codex/worktrees/loft-graph-native-1330/barocss, branchcodex/issue-1330-loft-graph-native. ActualCAD1316adoption7b4341ea andLoader1321adoption4cc are present; native1321exactscopedRootclosure6098434326 independently confirmed9paths/7blobs/fullCURRENTREADME+53suffix/36maps/177CADmoduleblobs. Currentcomposed1254/674UNRUN. Baseline11103trackedSHA/36maps/easylogic/Node22offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. No laterdevelopadvance/unmergedparent.
+
+Private FIRSTpublicsource180CAD0interop0dist/nopeers:4actualwholepositivecalls(1Graph+3Updates) and4genuinemutationcalls, allpositivewholevalues/-0/reportaliases0/originalpinsretained; all4mutations actualNurbsSourceLoftFeatureGraphError OWNED/no nativecause. No evaluate/update/authoredparse/directproducer/donor replay. Suppressed Loftnull/currentreceiptcounts3 vsselectiveactualsourceEdit0/Loft0; actualsemanticnooptrue preserved. Privatecopy FIRSTNode22exit0emptystderr/~1210.46ms, ONLY1adoptedinteropcodecsource0CAD0dist/nopeers, strictparse4/copy8/fullObject.is/nativefilebits/originalpins/copystate. Perpassvalues4083/4239/2611/4239, depths10/11/11/11,recordmax33,array15/15/12/15,string1566; -0paths301/302/200/302;canonical-0newlinebytes52312/56753/40743/56766 EXACToriginals. Authoredfifth2927B onlymetadata/provenance, no authoredparser replay. Actualprivateproof separate from PRODUCTUNRUN below. Evidence evidence-1330-loader-plan/public-preflight andcodec-preflight; firsterrorsnone, no productwrite/build.
+
+### Final public API and role authority
+
+Oneoptionalentry **@barocss/cad-interop/nurbs-source-loft-feature-graph**, ONEadditivemap37 retainingallactualold36/rootbarrel/transport/codec behavior. Functions:
+- parseBaroCadNurbsSourceLoftFeatureGraph(text:string):BaroCadNurbsSourceLoftFeatureGraphRead
+- readBaroCadNurbsSourceLoftFeatureGraph(input:unknown):BaroCadNurbsSourceLoftFeatureGraphRead
+- parseBaroCadNurbsSourceLoftFeatureGraphUpdate(text:string):BaroCadNurbsSourceLoftFeatureGraphUpdateRead
+- readBaroCadNurbsSourceLoftFeatureGraphUpdate(input:unknown):BaroCadNurbsSourceLoftFeatureGraphUpdateRead
+
+EXACTreturnedfields native/validationReport/profile/sourceText. Native iscompleteindependentlycopiedmutableactualCADGraphResult orUpdateResult; validationReport isactualmatchingwholevalidatorreportrecopiedindependently (GraphReport orTransactionReport). No input/native/report/crossread mutablealias. ExacttextsourceTextincludingUnicodeCRLFformatnewline;ownednull. Profilealone immutabledeeplyfrozenandshareable; CPUcopiesGCowned/no disposalAPI.
+
+Graph EXACTsevenrootfields document/options/originalSources/evaluatedNodes/loft/bindings/report;discriminator report.schema='barocss-nurbs-source-loft-feature-graph'/version0. Update EXACTresult/transaction; transaction EXACTrequest/report, request EXACTpreviousDocument/options/edits; transaction.report.schema='barocss-nurbs-source-loft-feature-graph-transaction'/version0, andresult completeGraphrole/schema. No inventednativeformat. GraphcallsactualvalidateNurbsSourceLoftFeatureGraph; UpdatecallsactualvalidateNurbsSourceLoftFeatureGraphUpdate, not merelynestedGraphvalidator. ONEmatchingpublicwholevalidatorcallsite pereligibleadmission; no runtimecounterclaim. Actualcompletecandidate remains afterreportonlyvalidator/reconstruction; matchingreport independent ofnative.report/native.transaction.report andotherreads.
+
+Profile: schema='barocss-nurbs-source-loft-feature-graph-ingestion',version0,packetRole='graph'|'update',nativeSchema matchingGraph ortransaction schema,nativeVersion0,sourceFrame='authored-xyz-no-axis-conversion',lengthUnit='mm',ownership='independent-copied-cpu-data-gc',limits eightbelow,capabilities{graph:true,updateReceipt:role==='update',renderer:false,url:false,byteInput:false,smoothLoft:false,topology:false,solid:false,boolean:false,manufacturing:false,publication:false}. ProfileONLYoutside native; no fabricatedBody/UV/work/sizefields. FullSource0/models/siblings/comments/UnicodeCRLFlexemes/-0,writeredits/patches/receipts/selectedCurves/independentweights/stations/namespaces/qualifiedbindings/currentreports/previousintent/selectivetransaction preserved. GraphreceiptCounts are retainedreceipts; transactiondirectCounts actualwrappercalls withoriginalscope, notLoadertelemetry. ActiveLoftnewModel4, suppressednull, genuineNoOp unchanged, Vdegree1/piecewiseC0 andunsupportedG1G2/topology/Solid false staynative.
+
+Public BaroCadNurbsSourceLoftReadError message≤1024 and BaroCadNurbsSourceLoftDiagnosticCode const+union ONLY INPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE. PrimitivewrongAPIkindINPUT; adoptedstrictgrammar/decodedduplicate/scalarUnicode/nonfiniteJSON JSON; owngetters/cycles/symbol/hidden/foreign/sparse/unsupportednumber OWNED; anyquotaBUDGET; wrongpacketshape/schema/version SCHEMA. ActualwholevalidatorfailureNATIVE with EXACTactualCADerrorcause. Reusedprivatecodec errors mapped to thisnewpublicclass/samecode, retainingactualcause; no publicBodyerror leak asprimary/newgenericcodec API. Object/nativeerrorcoercion andassertionweakening forbidden.
+
+### Same fixed strict helper and limits
+
+Reuseadopted qualified-body-json.ts READONLY/private imports; no edits/newpubliccodec. Actualhelperblob7a92d67aac827b078d2fa8d0a4a9ac1634bf90f5/SHA451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683. Limits utf8Bytes2097152,utf16Units2097152,values1048576,depth64,recordFields64,arrayElements8192,stringUnits262144,keyUnits128. RawUTF8/UTF16capsbeforeparse; strictfiniteJSON preservesrepresentednumbers/-0, noBOM/comments/trailing/decodedduplicates/lonesurrogates/nonfinite. No safeinteger/fraction-rounded/globaldecimalpolicy. Quotas EACHdecode/copypass, notcombinednativeinternalwork. Descriptor/prototype/keyguardbeforevalueaccess/no getters/plainObject/nullproto/denseArray; acyclicaliasesindependentlycopiedandchargedperoccurrence. Canonicalvalidatedprimitiveescaping/-0newline≤2MiB separatelyfromrawformat, no callerJSON.stringify/toJSONcopy. ReflectionProxytrapuniversalsideeffectguarantee excluded. Native authored1MiB/aggregateSource262144/Model16/nativecomplexityremainunchanged; currentreaderdoesnotredoauthoredparse. NativefileSizes/workscope unchanged/profile excluded.
+
+### Exact ten owned paths and ONE product checkpoint
+
+ONLYpackages/barocss-cad-interop:
+1.src/nurbs-source-loft-feature-graph.ts
+2.package.json ONEmap37 actualsource/publishedJS+DTS
+3.README.md exactRoot50lineappend/currentparentprefix
+4.examples/nurbs-source-loft-feature-graph-native-verify.mjs
+5.examples/nurbs-source-loft-feature-graph-native-contract.ts
+6–10.examples/nurbs-source-loft-feature-graph-native-data/ plus exactfivefilenames below.
+
+No CAD/SDK/GPU/Viewer/sharedroot/lock/policy/dependency/oldentry/rootbarrel/transport/oldexampleimports; baseline11101unownedtrackedSHA retained. SharedIntegrationsolewriter. Threehelpers disjoint wrapper1/verifier1/typedconsumer+fiveunchangedfiles6; RootmanifestREADME/FIRSTfunctional/build/emitted/commit/IssueWiki. Helpers afterproductwritesNode22STATICONLY thenSTOPhashes; nofirstfunctional/build/provider/browser/server/commit. No permanentchat/model/schedulechanges.
+
+FIRSTsourcepublicCPU/file before ownCADinteropdist:4completeoriginals Graph→middleupdate→suppressedupdate→noopupdate, eachtextparse→ownedread→private-0native-onlysavedfile/reopen=12successes. Authoredfifth ONLYcomparewholeintent/provenance toGraph.document, not13thadmission. WholeObject.is completenative+matchingreport/profile/sourceText/-0counts/receiptvsdirectcounts/null/noop/source/Curve/Loft/bindings. Mutableinput/native/report/crosscallintersections0(66pairs), localcaller/native/reportmutations preserveotheraccepted/reopenedvalues. Eachre-savedfilebytes/SHA EXACToriginalliteral, privatewriteralreadyadmittednativeonly/no publicserializer/no lossyclone.
+
+Frozen16genuinerefusals/28publicattempts: wronggraphtextprimitiveINPUT;wrongupdatetextprimitiveINPUT;malformedJSON JSON;decodedescapedduplicateJSON;wronggraphownedprimitiveINPUT;wrongupdateownedprimitiveINPUT;GraphwrongschemaSCHEMA;UpdatewrongtransactionversionSCHEMA;GraphowngetterOWNED/getter0;UpdateowncycleOWNED;rawUTF16over2MiBBUDGET;rawUTF8over2MiBBUDGET;fourfreshwholemutations→NATIVE/causeCADOWNED:
+- Graph originalSources[0].source appendASCIIspace;
+- Graph evaluatedNodes[1].evaluation.curve.controlPoints[0][2] actual1→2;
+- Graph bindings.nodes[1].revision actual0→1;
+- middleUpdate transaction.report.directCounts.sourceEditEvaluationCount actual1→2.
+Aftereveryrefusal acceptedwholenative/report/references/-0 unchanged. Publicattemptledger/actualerrorscause recorded; no dynamicnativecounterfiction/no old68negativecampaign/directproducerreplay.
+
+RootFIRSTsourceflow→ownCADbuild/type+interopbuild/type/lint→FIRSTactualemittedpublicJS closure/noownsourcefallback+selectedstrictTS5.9.3NodeNext/noEmit/skipLibCheck actualemittedDTS/all37mapspreserving36→same12+16file/copyflow. Compareentire signedrawsource/emittedsummaryObject.is, exact4filebytes/SHA, noID/number/metadata normalization. Measureactualgraph/generatedcounts aftergates, do notcopyoldcounts. Snapshottenpathhashes/all11101unowned/all36maps/50README;preservetruefirstfailures/narrowownedrepairs/cleanparent→child/actualfilesandone674nativehandoff. CPUonlyno browser/renderer/URL/byte/dispose/publicserializer/globalG1G2/generalSolid/Boolean/manufacturing/registry/currentcomposedclaim. #1254/#674 UNRUN/#801HELD/no productpushPRnpmrelease. #1333WorldXYZ1MiBfamilyplannedindependent;#1325trueboundedtrimmedproviderstillmissing.
+
+### Immutable originals
+
+
+Source directory: `/Users/user/.barocss-ai/v3/evidence-nurbs-source-loft-feature-cad2/demo-output.retry1/`. Total **209501 bytes**. Pins were checked by byte reading/SHA and static metadata decoding; no new native call was made for this draft.
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| main-revision0.authored.json | 2927 | c2504c0e257860b092145c804345471fa0c4079cb6bdb85af6319b222a3f09ed |
+| main-revision0.whole-graph-result.json | 52312 | f6285395c97bdb4bf14cc271a15589810aa68fe311386f61e3950158a9116dba |
+| main-revision1-middle-z-weight.whole-update-wrapper.json | 56753 | d114b02b3dbf9337eea812c6062a8fdd1b718d41b2805205ba40006ceaf62b4a |
+| main-revision2-suppressed.whole-update-wrapper.json | 40743 | c9ff6cca9344d27d32b9135b55ded0224912413bb3c6241657f13023b05f1ebc |
+| main-revision5-semantic-noop.whole-update-wrapper.json | 56766 | 7e080eb7c8626096537af15fcd941c12ae4d6c93bceaa7c3e25f9966b1f1f42b |
+
+Decoded numeric negative-zero counts are respectively 1/301/302/200/302. Every saved Graph retains source_main1566 code units/Model4. Active derived construction source is971 or975 units/Model4. No reduced donor, regenerated positive or producer rerun is allowed. The authored file is provenance compared with initial Graph.document, not a complete-result parse input.
+
+
+---
+
 ## Selected private preparation — #1330
 
 Actual immutable integrated parent4ccbb8101024a485158b13a3430db37b07d75aab, clean managed /Users/user/.codex/worktrees/loft-graph-native-1330/barocss branchcodex/issue-1330-loft-graph-native. ActualCAD1316adoption7b4341ea and actualLoader1321adoption4ccbb810 are present. Baseline11103trackedSHA/36maps/easylogic Node22/offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. AGENTSlatestmerge-first/soleIntegration/currentowner rules read;HANDOFFabsent. No laterdevelopadvance/unmergednativecomposition.
