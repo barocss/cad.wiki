@@ -1673,3 +1673,145 @@ Verification SHA256 97ae25d2297c6dbf1a43bfe21e0eff839b9d6b78940ac7784a5836d2e661
 Sole Integration should apply this exact six-path delta once, preserve canonical app/Inspector/styling and record the unresolved fresh-gesture boundary under later1254/674 checks. Implementation leaf stays open until actual serial adoption; currentRoot numeric/UI/OSIME/GPUallocation/recovery/commercial/release acceptance remains separate. No product push/PR/publication.
 
 Next actual Solid dependency is existing #1119 whole integer-axis-box renderer. Native #1129 has restricted closed-Solid/volume/boundary proof, but CPU prepared buffers alone do not qualify Canvas rendering. Its GPU-owned administrator-policy gate is not restored or bypassed by this existing Feature WebGL acceptance. Existing #1341 native section/Loft editor candidate is available for independent readiness selection; no invented Solid bridge or cast into this Boolean feature session.
+# Original NURBS sections and dependent loft editor
+
+**PRE-CODE FREEZE for existing #1341.** Selected after1329 nativecompletion+actual0dd569e6 adoption. Provider and actualpublicViewer degree2 prototypes passed before code. Exact immutable parent0dd569e64ca27e9368e4f39c0490eb430f16d432, reusedattached checkoutcad-editor-inspector-compact/barocss. Branchcodex/cad-editor-nurbs-loft. Thirteen ownedpaths are final, no reduction/addition without explicit pre-edit contract correction.
+
+Exact clean parent: **0dd569e64ca27e9368e4f39c0490eb430f16d432**, attached `/Users/user/.codex/worktrees/cad-editor-inspector-compact/barocss`, branch `codex/cad-editor-loft-readiness`. This combined native cut includes CAD1316, interop1330 and editor1329. Do not equate it with current shared-root acceptance1254/674 or publication. Preserve every previous native branch, first failure and handoff.
+
+## Readiness that exists
+
+Native Session-owner prototypes passed whole evaluate/update/validate/update-validate, authored serialization/parse, suppression/resume and the provider's revision-advancing no-op behavior. The first complete original Model has five objects. Its native readiness remains valid, but the actual selected-uniform-Curve display route refused that whole five-object input. Preserve that genuine first PROFILE failure. No sibling removal, source extraction or provider widening follows.
+
+A separately authored, supported fixture now has THREE complete source namespaces, with Model object counts1/3/1. The middle Model retains its selected section, an unrelated Curve, an unrelated Surface, comments, numeric spelling and signed zero. This is a new complete fixture, not a stripped version of the failed five-object source.
+
+- External native fixture: `degree2-supported.authored-graph.json`, SHA256 `5a49eb50684f78306d7221417305e25af0fa4ee6f363a105f425cfffb5a36ab2`.
+- Graph `loft_supported_graph`; sources `source_first/source_middle/source_last`; Models `loft_original_first/loft_original_middle/loft_original_last`.
+- Nodes `edit_first/edit_middle/edit_last`; selected Curve IDs `section_first/section_middle/section_last`; generated node `loft_feature`, output `source_generated_loft`, Model `loft_generated_model`, Surface `loft_surface`.
+- Exact common U degree2, three poles, original knots `[-0,-0,-0,2,2,2]`; stations `[2,4,8]`; V degree1/C0. Independent positive section weights remain native data.
+
+Bridge's separate actual browser prototype passed six observations: complete generated Source0 with three construction Curves and one Surface; middle XYZ/weight native regeneration followed by new physical RGBA and retained camera; complete middle original Source0/Model3 through selected-uniform65 preview; return to the exact generated source; native suppressed evaluationnull through actual `Viewer.clear` and background-only physical frame; resume through the current binding and exact restored pixels. Its receipt `browser-supported-probe.json` SHA256 is `30ab9968a97e951ed67633b93cb95f0accd470c80edb583d721a20139596d6ad`.
+
+These are native/provider/display READINESS proofs. There is no new editor session, UI, history, file-reedit or source/compiled editor acceptance yet.
+
+## Native authority and unchanged limits
+
+Use only the actual public native family:
+
+- `evaluateNurbsSourceLoftFeatureGraph`, `validateNurbsSourceLoftFeatureGraph`.
+- `updateNurbsSourceLoftFeatureGraph`, `validateNurbsSourceLoftFeatureGraphUpdate`.
+- `serializeNurbsSourceLoftFeatureGraph`, `parseNurbsSourceLoftFeatureGraph`.
+- Fixed options `{maximumSources:3, maximumSourceEdits:3, maximumFeatureEvaluations:4, maximumLoftSections:3}`.
+
+V0 format is `barocss-nurbs-source-loft-feature-graph`, with mm and `authored-xyz-no-axis-conversion`;1..3 complete sources, exactly three source-curve-edit nodes and one piecewise-rational-loft node. A source node retains `{id,kind,input:{sourceId,previousNodeId},curveId,edits}`. A loft retains its outputSourceId, three explicit source/node/Curve refs, original stations, suppression and fixed native loft options15/16/87/87.
+
+Native selected U degree1..5/poles2..16 requires exact degree/count/knot Object.is equality. Three selected Curve IDs and the Surface ID are distinct. Coordinates stay within±1000000mm and weights0.000001..1000000. Native original Models allow16objects; complete aggregate original Source0 text is at most262144 UTF16 units and UTF8 bytes. IDs are ASCII at most48characters; revisions0..1000000000 without minus zero. Authored codec is at most1MiB; complete native result/update wrappers are at most2MiB. Node recipes allow64pole edits/256requested fields; the three-node wrapper allows192/768. A selected index also remains below its actual native pole count.
+
+Actual selected-source focus is narrower: complete Model at most four objects and complete source at most65536UTF8 bytes/code units, with65uniform derived samples and existing selected-uniform scene-coordinate admission. Actual generated output in this acceptance is U2/V1 and four objects. Native wider degree5/16object/256K support is not proof of generated degree5 display. No source extraction or hidden fallback is allowed.
+
+Keep native flags smooth/G1/G2/topology/solid/manufacturing/global numeric certification false. Do not cast the native graph/result into BooleanExtrusionFeatureGraph, CadDocument, their sessions or their body/reference types.
+
+## Proposed minimum public session seam
+
+Names below are frozen; the exact typed seam at the end controls any ambiguity. Keep one first-class family, with no general feature-graph framework.
+
+`createCadEditorLoftSession(initialDocument:NurbsSourceLoftFeatureGraphV0, options:CadEditorLoftSessionOptions):CadEditorLoftSession`, where options contains only the fixed native graph options and an optional explicitly qualified initial view.
+
+Proposed exported types:
+
+- `CadEditorLoftView = {kind:'loft'} | {kind:'section';nodeId:string}`.
+- `CadEditorLoftPoleSelection = {nodeId:string;index:number;binding?:NurbsSourceLoftFeatureGraphResult['bindings']['nodes'][number]}`. If a caller supplies a binding, validate every field against the current graph; do not repair a stale/foreign binding silently.
+- `CadEditorLoftSelectedPole` contains the current copied node binding, logical node/index, original Curve pole count and accepted XYZ/weight. Rebind it from current `bindings.nodes` and actual evaluated Curve after acceptance; never retain a stale graph revision.
+- `CadEditorLoftPending` contains one bound logical target and its raw XYZ/weight fields. Each string uses the existing128character decimal/exponent policy. Complete accepted node recipes are separate authority; pending is not a replacement native recipe.
+- `CadEditorLoftCandidate` has copied token/baseGeneration/baseDisplayGeneration, kind apply/suppress/open/undo/redo/view, complete native result, optional native transaction report, intended controlled view and logical post-selection. Keep the real candidate, transaction and native result private; mutating returned copies cannot alter acceptance.
+- `CadEditorLoftSnapshot` has copied accepted native result, current view/selection, pending/candidate, native generation/displayGeneration, bounded history/dirty/download/disposed and last accepted native transaction. It has no canonical body/document or Boolean output fiction.
+
+Frozen session methods: `getSnapshot`, `subscribe`, `selectPole`, `stagePoleField`, `discardPending`, `prepareApply`, `prepareSuppression`, `prepareView`, `prepareOpen`, `prepareUndo`, `prepareRedo`, `acceptCandidate`, `cancelCandidate`, `serializeAccepted`, `markDownloaded`, `dispose`.
+
+Selection is logical and source-qualified. A different node/index requires resolved draft/candidate; it does not silently discard corrective values. `prepareView` is an actual display transaction. Focusing a section selects that node with a valid retained/default index only after complete source admission; returning to generated Loft keeps the logical original section/index. Same-target pole selection does not mutate source/view/history. Initial Open resets stale logical selection and binds a valid initial view; no automatic fallback from unsupported complete source to an extracted Curve.
+
+## Whole-recipe staging and no-op
+
+Native update REPLACES each requested node's entire `edits` recipe. Editor Apply must copy the complete accepted recipe, merge the selected pole's requested fields by index, and preserve every other retained index/field/node, source/input/predecessor/Curve ref, original source and loft station/ID/option. Do not forward a partial XYZ/weight patch as a replacement recipe. Parse bounded raw numbers without clamping; preserve Object.is signed-zero distinctions.
+
+Call native update with `{expectedRevision:accepted.document.revision, revision:previous+1, nodeEdits:[{nodeId,edits:wholeMergedRecipe}], loftSuppressed:null}` and validate its complete update result. Native reports expose affected/reused source nodes and loftAction; preserve those actual records without inventing regeneration counts.
+
+True UI no-op retains old accepted revision, source/file text, native/display generations, view/history/dirty and clears only its owned equal draft. Native `transaction.report.noOp:true` still returns provider revisionprevious+1: never adopt that result as an editor edit. Also detect staged values Object.is-equal to the current accepted pole before adding a redundant recipe field. Do not mistake a source writer's no-op relative to original input for an editor no-op relative to a previously edited accepted result.
+
+Suppression uses `loftSuppressed:boolean` with unchanged complete node recipes. Require resolved draft and no active candidate. Repeating the current suppression value is a true no-op.
+
+## Admission, history and file rules
+
+Native prepare alone is not accepted UI state. Candidate graph/output/source/source-focus qualification, actual Viewer load/clear, current physical RGBA and fresh receipt must all succeed before reusable editor calls `acceptCandidate`. Recheck both private generations and token after native/display work; canceled/stale native or display work cannot replace the accepted graph. On failure restore the actual old scene/camera, retain old source/view/history/selection and corrective raw. Session API knows no DOM/GPU guarantee; the reusable editor owns the genuine display gate.
+
+Native edits/open/history/suppression advance native generation only after acceptance. View-only focus/return advances only displayGeneration after actual display admission, without graph revision/history/source/dirty changes. Preserve actual camera when reloading the same graph view family; explicit Fit follows the existing native Viewer recipe and can change orientation. Open may reset to its qualified initial view/camera. Do not claim suppressed/empty pixels are a rendered Surface.
+
+Proposed private history bounds:20authored document states and8MiB aggregate serialized authored bytes, using the actual native codec1MiB per state; copied runtime native results still obey native2MiB. Freeze these values explicitly rather than borrowing Boolean session internals. Undo/Redo evaluates the full saved authored graph with current revision+1, preserves original sources/recipes and rebinds logical selection/current legal view to fresh native bindings. Source/apply/suppress are one history entry each; views and true no-op are none. Check overflow before replacing accepted state.
+
+Serialize accepted AUTHORED graph with the matching native codec, not generated Source0, a Model/mesh or a result/update packet. Open uses its matching authored parser; packet ingestion1330 remains a separate proven native capability. Download captures only accepted generation and permits pending fields to remain; later native mutation invalidates the capture. No gesture/camera/ghost/draft/private history enters the file. FileRead helper's global2MiB does not widen loft1MiB: the new host/session enforces this family's native authored limit. No new recovery/storage controller.
+
+## Controlled viewport and minimal UI
+
+Separate route `#/lofts/<graphId>` and one New NURBS loft File action. Preserve visited/mounted Direct and Boolean families; use a separate `LoftApp` and `CadEditorNurbsLoftEditor`, never a Boolean session cast.
+
+The reusable editor has actual generated-surface view and explicit complete-original-section focus. Generated active view loads the exact native independent generated Source0/Model and the four current construction refs. Section focus uses complete evaluated node Source0/Model and the original selected Curve with65derived samples. Both actual Viewer states keep documentnull/documentBodies[]; use native `bindings.loft` or `bindings.nodes` as separate receipt authority. Returning to Loft loads the current exact generated source. Preserve source bytes, qualified IDs and camera. Do not claim generated construction copies are the original mixed source authority.
+
+Native suppress has `loft.evaluation:null`. In generated Loft view use actual public `Viewer.clear`, publish a background-only physical frame/nonBackgroundPixels0 and current suppressed binding. Resume reconstructs and admits the actual regenerated model. Suppression initiated from section focus visibly returns to generated Loft/blank only as an explicit frozen policy; never leave an old Surface labeled suppressed. Selecting a supported original section later may focus its real Curve while native Loft remains suppressed.
+
+Private proposed display receipt: controlled view, current native graph/node/loft binding, actual Viewer.getState, exact presented complete source/model where applicable, original65preview receipt for section focus, real pixel hash/count/dimensions/read index, camera and lifecycle. No fake CadGeometryReferenceV0, canonical CadDocument, body binding or solid certificate. Props expose copied onDisplay/onError/onAccepted callbacks and existing Fit/read requests only as needed; no public DOM-capture relay.
+
+UI left list only Section1/2/3 and Loft; right inspector only current Point/XYZ(mm)/Weight/Apply/Discard. Add accessible original-pole handles/control polygon for the selected original section, not sampled vertices or generated Surface poles. Reuse pure existing CurvePoleProjection camera-plane math with a new loft-bound handle; do not cast CadEditorSession-typed old handles. Captured gesture freezes source/node/Curve binding/index/generations/view/camera/size/accepted coefficients and exact owned raw. Three-pixel threshold, Escape/cancel/lostcapture/stale interleaving and one final prepareApply follow existing discipline. Accepted generated Surface/Curve frame remains old while a ghost shows pending original coefficients.
+
+Use existing Button/Input/Dialog/styles and compact header/history/Fit/view commands. Root host and reusable editor guard actual observed DOM capture before raw, candidate/pending/disposed/readiness/dialog/menu/hidden bounds/file-read state; update user controls after the event turn and retain exact owned raw only. No source/debug cards: affected/reused/source limits are collapsed Details or Help. No unrelated measurements, Solid, assembly, stations/knot editor or arbitrary modeling tools.
+
+## Proposed owned paths and disjoint lanes
+
+Exactly thirteen owned paths:
+
+1. New `packages/barocss-cad-editor/src/loft-types.ts`.
+2. New `packages/barocss-cad-editor/src/loft-session.ts`.
+3. `packages/barocss-cad-editor/src/index.ts` (scoped public types/session exports).
+4. `packages/barocss-cad-editor/README.md` (native family/API/display limits only).
+5. New `packages/barocss-cad-editor/src/react/nurbs-loft-editor.tsx`.
+6. New `packages/barocss-cad-editor/src/react/loft-section-handles.tsx`.
+7. `packages/barocss-cad-editor/src/react/index.tsx` (one reusable editor/prop type export).
+8. `packages/barocss-cad-editor/src/styles.css` (minimal scoped loft overlay/compact mode).
+9. `apps/cad-editor/src/app.tsx` (third-family route/New item only).
+10. New `apps/cad-editor/src/loft-app.tsx`.
+11. `apps/cad-editor/src/file-actions.ts` (truthful loft-session union typing only if needed).
+12. New `apps/cad-editor/fixtures/nurbs-loft-sections.authored-graph.json` (the complete supported native fixture).
+13. New `apps/cad-editor/flows/nurbs-loft-flow.mjs`.
+
+Suggested four-slot ownership: Session helper owns paths1–2; React helper owns5–6; flow helper owns12–13; primary owns3–4/7–11 and aggregate build/adoption evidence. Do not edit the same file concurrently. No helper commit/browser/build/remote unless explicitly delegated after freeze. Native CAD/GPU/Viewer/interop, existing Boolean/direct sessions, other app files, old flows/checkpoint, root/manifests/lock/deps/AGENTS stay protected. No installs, product push/PR/release or new Work.
+
+## One bounded actual acceptance flow
+
+After writer STOP and one clean exact aggregate commit, run affected editor type-check/build:library and app build, then one headed source and one full public compiled headless flow on that SAME child. Primary freezes checked free ports and literal commands. The existing compiled checkpoint must consume actual new public JS/declarations; add a narrow external new-family declaration consumer if needed, with no source runtime fallback or old-suite campaign.
+
+1. Genuine Open of the THREE complete-source degree2 fixture. Verify original sources/whole Models/IDs, graph/node/loft bindings, exact common U bits and stations, actual generated4object preview and physical RGBA. Explicit middle-section focus verifies complete3object Model, original Curve65preview, null document/body receipts and actual qualified source binding.
+2. Real original middle pole XYZ Canvas drag, no weight mutation, ghost/raw while accepted graph/source/frame/history remain old. Release admits one actual native update and Loft regeneration; subsequent Weight field Apply tests merged WHOLE retained recipes, including an existing different-index edit. Exact original source bytes/unrelated siblings/other node recipes persist. Inspect actual affected middle/reused first+last/loft rebuilt receipt. Independently evaluate the native updated section and generated Surface; do not use the new gesture inverse as its own oracle.
+3. Return to actual generated loft, native suppress to evaluationnull/real blank, resume to actual current generated Model. Undo/Redo retain authored sources/recipes and monotonic fresh revisions/bindings, one history per accepted native action, same camera/session/Canvas lifecycle. True no-op does not adopt the provider's artificial revision+1. Exercise actual capture before raw, invalid coordinate/weight, Escape/cancel and resize/foreign raw with honest scheduling/IME qualifications.
+4. Invalid revision, incompatible exact U/stations and source-mismatch native requests/files refuse with accepted graph/frame/history/corrective draft retained. A genuine unsupported complete focus (first broader5object Model) or generated/display profile refusal stays a refusal, without extraction/fallback. Preserve all first failed receipts, including pre-code prototypes, separately from final editor evidence.
+5. Native authored Download, actual fresh file picker Open and cold middle-pole/weight re-edit regenerate the same family. Save complete original sources plus retained authored recipes; no Model/mesh-only substitute. Verify1440×960 and1000×700 Canvas/field/handle bounds, actual physical RGBA, viewer identity/camera qualifications and source/compiled public access. No new recovery/storage/OS input, generic graph, smooth/G1/G2 loft, topology/Solid, assembly or publication claim.
+
+Native completion, exact serial adoption, current shared-root validation1254/674 and release remain separate. Existing1341 is claimed bythisfinalprecodefreeze. NativeNode source/history/display authority and all described refusals remain required.
+
+
+## Exact public seam and dispatch policies
+
+Names: createCadEditorLoftSession, CadEditorLoftSessionOptions, CadEditorLoftView, CadEditorLoftPoleField, CadEditorLoftNodeBinding, CadEditorLoftPoleSelection, CadEditorLoftSelectedPole, CadEditorLoftPending, CadEditorLoftCandidate, CadEditorLoftSnapshot, CadEditorLoftSession. Reusable React name CadEditorNurbsLoftEditor and CadEditorNurbsLoftProps/CadEditorLoftDisplayReceipt.
+
+- Field union 'xMM'|'yMM'|'zMM'|'weight'. NodeBinding is indexed exact native result.bindings.nodes[number], not a new reference schema. View is {kind:'loft'}|{kind:'section';nodeId:string}; uniform count fixed65. Options {native:exactNativeOptions;initialView?:View}; initial default loft.
+- PoleSelection {nodeId:string;index:number;binding?:NodeBinding}. SelectedPole {nodeId,index,binding,poleCount:number,accepted:Record<Field,number>}. Pending {target:PoleSelection|null;fields:Partial<Record<Field,string>>}; suppression is an immediate prepared action, no suppression draft or hidden stage method.
+- Candidate {token,baseGeneration,baseDisplayGeneration:number;kind:'apply'|'suppress'|'open'|'undo'|'redo'|'view';result:NativeGraphResult;transaction:NativeUpdateResult['transaction']|null;view:View;selectionTarget:{nodeId:string;index:number}|null}. Mutating copied fields never changes private prepared state.
+- Snapshot {mode:'nurbs-source-loft';accepted:NativeGraphResult;generation,displayGeneration:number;view:View;selection:SelectedPole|null;pending:Pending;candidate:Candidate|null;history:{count,index,bytes:number;canUndo,canRedo:boolean};dirty:boolean;downloadStatus:'Not downloaded'|'Download started';disposed:boolean;lastTransaction:Candidate['transaction']}. No canonical/Boolean aliases.
+- Methods getSnapshot():Snapshot;subscribe(listener:(snapshot:Snapshot)=>void):()=>void;selectPole(input:PoleSelection):Snapshot;stagePoleField(field:Field,raw:string):Snapshot;discardPending():Snapshot;prepareApply():Candidate|null;prepareSuppression(suppressed:boolean):Candidate|null;prepareView(view:View):Candidate|null;prepareOpen(authoredText:string):Candidate;prepareUndo()/prepareRedo():Candidate;acceptCandidate(token:string):Snapshot;cancelCandidate(token:string):void;serializeAccepted():{token:string;text:string;suggestedFilename:string};markDownloaded(token:string):void;dispose():void. Factory requires Options.native (fixed3/3/4/3), optional initialView.
+- Initial loft view has selectionnull; explicit section view chooses that node's retained index or0 and rebinds after actual display. Return toloft retains logical pole. selectPole requires currentsection node or selectedlogicalnode fromvalidcurrentresult; differentnode/index cannot bypassunresolvedpending/candidate. No new selection-transition dialog/API. Native Open resets selection accordingtoqualifiedinitialview; no fallback for missingnode.
+- displayGeneration increases only when view kind/sectionnode changes, or explicit Open reset. Native apply/history increments nativegeneration only except actual viewretarget; source regeneration alone is not a display-only operation. Suppress/Resume is anexplicit authoredaction that returns to loftview/actualblank orrealgeneratedsource; iffromsectionview this also advancesdisplaygeneration. Repeatingview/suppression isnull true-noop.
+- Readonly summarynumbers mayformat6decimalplaces/titlefullprecision, but rawfields/nativefiles/fullSource retainallprecision/signedzero. Stage fields Object.is-equal toacceptedcoef clearonlythatownfield; ifnoactualpendingsemanticchange prepareApply returnsnull anddoesnotadopt nativeartificialnoOp revision+1.
+- React props {session:Session;displayOptions?:{viewer:ViewerOptions;native:NonNullable<Parameters<Viewer['loadNative']>[1]>};onDisplay?:(receipt:Receipt)=>void;onError?:(error:CadEditorError)=>void;onAccepted?:(snapshot:Snapshot,candidate:Candidate)=>void;fitRequest?:number;readRequest?:number}. Receipt {view;binding:NativeNodeBinding|NativeLoftBinding;generation,displayGeneration:number;source:string|null;preview:SelectedUniformCurvePreview|null;state:ViewerState;pixelHash:string;nonBackgroundPixels,width,height,readIndex:number;lifecycle:{mounts,disposals:number}}. Types come fromactualpublicCAD/Viewer, not manuallyrestatedfakeModel. Defaultnative sourceVersion0/countU17/countV17 and boundedcurveDisplay; defaultviewer mmToSceneUnit.01/backgroundsameeditor.
+- LoftApp separately protects acceptedunsaved Open/New with existingDialog/Download/Continue/Cancel concepts and exact generation/displaygeneration/nativeauthored/view/selection anchor; cancellation leavesaccepted+draft/history/frame. Read helper staysglobally2MiB butenforcesnativeLoft1MiB beforetargetqueue. No recovery controller/newstorage/canonicalreplacementcast. MainApp visitedDirect/Boolean/Loft remainsmounted andotherfamilySource survivesnavigation.
+- Frozenfirstfixture is exact degree2-supported.authored-graph.json SHA5a49eb... copiedintoownedfixture. Do notquietly replace broader5objectfixture ordeclare itsfocusaccepted. App/flowprofile onlyactualsupported3completeSource namespaces/1-3-1objects; nativewidergraphs remainvalid butactualViewrefusal retainsoldacceptedstate.
+- Checked acceptanceports52110headedsource/52112fullpubliccompiledheadless. Existingcompiledcheckpoint unmodified; external/newflow declaration consumer mayverifynewLoftfactory/types/React throughactualcompiledpublicmaps. FullnativeInterop reader prototype alreadyseparate; do notaddunsupportedpubentryloaderfallback. No extraRoot/deps/scripts/fixtures/otherfamilies.
+
+1329 adoption locally verified at0dd569e64ca27e9368e4f39c0490eb430f16d432: all six nativeb5779c9b blobs exact. Scoped leafclosedbyRoot; source002 fresh-capture/raw-staging timeout remains UNRESOLVED and retained1254/674; later source004/compiled001 do not prove cause/fix. No new currentRoot runtime pass. Native CAD1316/interop1330 and1329 are actuallyavailable at chosen1341 cleanbase0dd569e6. Readiness native/provider+actualdegree2Viewer prototypes passed; broaderfull5objectfocus stillfails genuine4cap, preserved; supportedfixture3completeSource namespaces1/3/1 hasnewactualPASS6, no sibling extraction/profilewidening. #1341 thirteenpaths/publicseam frozen beforeproductcode; standaloneoriginalSource+surface authoring, no Bool/CadDoc casts orSolid1119gate bypass.

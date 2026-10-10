@@ -1,5 +1,9 @@
 # Signed separation-row reference — planned #1344
 
+## 시작 조건 갱신 — 2026-10-11
+
+부모 #1308의 실제 통합과 원래 증거를 확인했고 범위 이슈는 CLOSED다. 기존 #1344는 OPEN이다. 화면·저장·복구 검증과 코드 준비 상태를 구분한다. 새 모델·API·수치·오류·입력·참조 계약 고정은 계속 필수이며, 아직 새 구현이나 실행 결과는 없다.
+
 ## 분리 간격 진단 완료와 다음 계약 — 2026-10-11
 
 **#1308 진단 검증을 통과했다.** 기준 `63d20195` → 측정 `3f66079c` → 네이티브 `5f9444606dac11dc8087c3073c42cfb574a831a5`다. 로컬 커밋 2개와 새 파일 58개다. [실제 결과](https://github.com/barocss/barocss/issues/1308#issuecomment-6098751069)와 [Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6098751497)에 증거와 정확한 범위를 기록했다. 정확한 통합은 아직 확인하지 않았다.
