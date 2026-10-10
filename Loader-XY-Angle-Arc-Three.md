@@ -1,3 +1,22 @@
+## Actual independent preparation recorded — 2026-10-10
+
+[Issue evidence](https://github.com/barocss/barocss/issues/1162#issuecomment-6093970434).
+
+## Independent existing-neutral Arc compatibility preparation
+
+Source-only preparation passed its first actual Node22 execution, exit0/empty child stderr: ordinary public existing @barocss/cad-interop/native-uniform-curve import from clean native1151 checkout f988544f, esbuild write:false **158 own source inputs / zero own dist / zero selected-entry imports**. No producer buildXYAngleArc/validateXYAngleArc/demo/build, new SDK or target rendering was executed. This result tests the unchanged existing neutral entry, not adoption of unmerged1151.
+
+All **ten genuine original Source0 files** accepted with exact full original one-Curve Model.version0/mm/degree2, native domains [0,1]/[0,3]/[0,4], original 3/7/9 controlPoints. Actual direct existing compiler/curveDomain/sampleCurve match the public neutral result. Explicit count129/.001scale yields129 strictly ordered native parameters/128 intervals/387 F32 entries, every adjacent segment nonzero. Both positive/negative full turns retain copied native endpoint bits and equal sampled MM/F32 endpoints while periodic:false stays separate. Original startAngleRad=-0 and first controlPoint Y=-0 retain their bits. All40 original pins/124,357 bytes match the planned table.
+
+Saved producer owned/witness records are preserved, including nativeParameterIsAngle:false, signed sweeps and a maximum recorded nonlinear rational-vs-linear angular gap .015740060157513835rad across this input set (the notice's ±.009000643420457255rad concerns its specific single-span quarter samples). Original owned D1 unions total80evaluated/10native-refused with actual C0 Error reason; those values were READ, not re-evaluated or authenticated by the absent provider whole validator in this probe. Neutral quality remains approximate display/no adaptive bound/no global geometry/topology/Solid certification. Endpoint equality does not prove periodic continuity.
+
+Evidence /Users/user/.barocss-ai/v3/evidence-1160-loader-plan/angle-arc-probe/: actual command/cwd/execution/first.stdout/first.stderr/first.exit/ordinary source graph/metafile/private bundle/full bit-faithful summary/40pins/findings.md. A prior read-only witness metadata inspection mistakenly treated an Array as an object and raised AttributeError; inspection-first.stderr preserves it. The first real neutral execution passed without source/provider repair. Root's separate preliminary metadata print used nonexistent Curve.poles (actual controlPoints); its pin table was already complete and source bytes unchanged. These inspection mistakes are not product runtime failures.
+
+**No new Loader SDK admission gap was found.** #1162 correctly plans existing public Three uniform entry plus whole authored/native proof/readout/cold target acceptance. Current shared develop75d6469a still lacks native1158 provider and native1151 selector; exact provider adoption and final clean consumer parent/API/camera/refusal/command contract remain required. Source-only neutral compatibility is not whole owned provider validation, public emitted consumer/type, external-engine screen/file/lifetime or npm acceptance. #1160 stays next; Integration alone shared product adoption, #801 held/no product push/PR/npm/deploy/release.
+
+
+---
+
 # Loader: authored signed-sweep XY arcs in Three
 
 Issue [#1162](https://github.com/barocss/barocss/issues/1162). Loader owns this prepared example contract.
