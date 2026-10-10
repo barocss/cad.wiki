@@ -1,3 +1,16 @@
+## Current original Arc consumer roadmap - 2026-10-10
+
+| Step | Product result | Status and next action |
+| --- | --- | --- |
+| CAD1176 | Admit an unchanged original artifact with a separate portable report | Code merged at be6a902f. Original strict validator unchanged. Current integration checks remain separate. |
+| Three1162 | Read original mm/rad intent, native Curve observations and approximate line | Native source/emitted browser flow passed. Code merged at73a979d8; current validation pending. |
+| Babylon1193 | The same original artifact scenario in a real right handed Scene | Contract6095275380 and Wiki beb3d45 fixed before code. Real private ten-curve WebGL2 preparation passed. Two disjoint helpers implement the48ownedpaths. Product source/cold/emitted gates pending. |
+| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 completion precedes preparation; exact real Pixi camera/target/refusal counts need private proof and final before-code freeze. |
+
+All three engine consumers use the same40originalfiles/124357bytes and keep saved construction data separate from portable numerical association. Engine resources and real browser acceptance are proved separately. Code availability permits progress while Integration records current UI/file/recovery in existing674. #801 packed consumer remains held; no npm/publication claim.
+
+---
+
 ## 2026-10-10 - #1193 before-code contract fixed
 
 [#1193](https://github.com/barocss/barocss/issues/1193#issuecomment-6095275380) has fixed actual merged parent61e14d8d/35maps/48ownedpaths. Private realBabylon9.29/Chrome155/WebGL2 preparation rendered all10unchanged originals with separate portable authority,129vertices/256pairedArrayindices/identityline/nullquaternion and actualfixedRHSorthographic camera. Tenprivatecapturedtriples destroyedonce/caller0/31GL0/97green3Dmarker. Product11/16sync5async/cold/emitted UNRUN. Implementation follows thisfreeze in isolated1193branch. See [detailed contract](Loader-XY-Angle-Arc-Babylon). #1162/#1178 adopted/currentverificationpending; #801held.
