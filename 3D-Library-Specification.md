@@ -2150,3 +2150,8 @@ Next ready independent #1397 private implementation selected before-code61012913
 #1382 public contract before code
 
 Actual clean parent eecc8583c61046e6dd60887f35a7a91d1f7a74b9,12047 hashes and43preserved maps+oneoptionalBabylonentry. Issue6101425904 + detailed Babylon plan fixes actualScene/own-original release, sevenearly guards and separate postproofdisposedScene guard, fourpublicSDK admissions and publicborrowedpointer Node/realWebGL2/source-emitted+DTS gates. Original privateGPU proof remains scoped evidence; all newpublic gates UNRUN. Three distinct writer scopes proceed concurrently; Root executes and records actual evidence. Existing1408 whole current/update nativegraph reader remains a separate planned family.
+
+
+#1397 actual private acceptance
+
+Beforecode6101291320/Wiki21a3619; RootFIRST0/no retry and built-inartifactauditFIRST0. Fourfullnative8/twoModel3/3AST/fullstagesmaps/D1/+0→-0/C0nulls, actual matching7=4+3/codec7/getter0/8decode19copy/fourbyteexactcold/0coldnative. Wholeoracle/edit filesDATA/no math. Old11827/41baselineunchanged/source189CAD/0Interop0DIST0peers. PublicSDK/source-emitted/DTS/freshprocessUNRUN. Existing1408 has measured fivecurrent/updatepins570875B; allcode/runtimeacceptanceplanned, authoredGPU1405separate.

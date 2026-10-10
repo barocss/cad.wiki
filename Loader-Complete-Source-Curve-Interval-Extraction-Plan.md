@@ -230,3 +230,29 @@ All executable writes wait for Root Issue/Wiki before-code marker. Proposed dire
 Start requires clean fixed parent with equal native/adopted leaf+helper/barrel closure, literal8pins, installedNode22/no ownDIST and immutable codec template hash; Root published selected mutation/control/API/count/ownership contract first. Writers Node grammar/transforms only thenSTOP. Root FIRST functions after independent static review.
 
 Done is measured source-only4whole-positive/3unchanged-request mutations/7codec controls/actual directcounts/copy/decode/cold/isolation/error/sign/pins/0dist/0peers. Report first failure and exact unknown scope. Publicparse/ownedread/cold extra eligible calls, public error/profile/types/currentmap addition/source-emitted acceptance remain future UNRUN. No producer/helpers/math/oracles/nativecampaign/browser/GPU/sharedadoption/release/#801 unhold.
+
+
+# #1397 actual private FIRST and pure artifact audit complete
+
+Before-code Issue6101291320 / Wiki21a3619. Immutable installed native parent dc133251f835bd4e432586cc580971b440331afd, leaf73de3b68683f740c04eec3f47ec68fc18c765f28, external codec59bd289915d3f9fe13297d876d401b04edccfc69cfa97f01ef54604e11544f78. Actual FIRST runner/child0 and stderr0; no functional retry. Pure built-in artifact audit FIRST0/stderr0 afterward, no provider/codec/flow replay.
+
+## Actual scope
+
+Four authentic complete-native8 positives main/quartic/c0/capacity; each retained request/fullSource/twoModels each3objects/selectedCurve/unselectedsiblings/threeexclusiveASTpatches/fullcutstages/maps/witnesses/report. Actual whole public validator returns report only; native and returned report independently owned. Three fixed MAIN source/patch1 controlpoints range416..574/falseglobalShape mutants all actual CAD SourceCurveIntervalExtractionError/OWNED with exact selected message/no fabricatedcause. Direct matching attempts7=4positive+3negative; internal source/coefficient/evaluator reconstruction is real, not zero kernel work.
+
+Seven codec controls all refused: rawUTF16/rawUTF8/decodedduplicate/enumerablegetter/cycle/alias-expansioncombinedbudget/canonicalbudget. Getter0. Successful decode8/copy19; all attempts decode11/copy23. Four byteexact signed-original nativecold files, same-process strictdecode+copy/zero cold-native replay. Fresh-process/publicSDK/emitted/declarations/build/GPU remain UNRUN.
+
+Full negative-zero native paths18/197/117/1069, quartic requested+0→effective-domainendpoint-0, C0originalD1 refusal/outputD1 evaluation and nullable derivative difference retained. Native CurveD1 value exactpoint/derivative. Main poles8→7/quartic5→5/C011→6/capacity64→62. Full MAINideal48zero versus stored42nonzero/false and C0ideal24zero/stored0nonzero/true, plus actual1134request/edit are original DATA, no math/editor recompute or fifth admission. Stored author134observations/D0,D1attempt292/160evaluated132refused remain DATA, not consumerkerneltelemetry.
+
+Every refusal preserved accepted fullnative/report/cold value signs/references/Source/Models/stages/maps/inputbytepins. Original8pins203603B unchanged. Work RECORD reached actual 'Owned canonical JSON plus newline budget exceeded'; combined occurrence-or-canonical control, no occurrence-only quota claim. Four signednativecold originalbyteSHAexact.
+
+Actual ordinary publicCADsource graph189 modules, exactABSexternalcodec, no aliases/Interop/ownDIST/enginepeers/oldexamples. Pre/post full11827 tracked hashes/current41devpublishedmaps unchanged, clean, easylogic identity, ownCAD/InteropDIST absent. Root pureaudit fulloriginal8pins/native/report/Models/AST/stages/D1/oracle-editDATA/signs/files/10rawerrors/fixedFIRST8SHA/baseline equality passed. Mutable identities are actual FIRST witnesses, not recovered JSON identities.
+
+## Retained evidence and next step
+
+External curve-interval-private-first/{summary.json,first.stdout,first.stderr,first.exit,first-execution.json,before.json,after.json,source-graph.json,source-metafile.json,telemetry.json,native-refusal-first-*.json,codec-refusal-first-*.json,4nativefiles}; summarySHA 410dc2b6e15692a9740ebff1089507b8bea82f7880ffc910d91185a0c25c2f3e. Pure audit curve-interval-private-artifact-audit-first/artifact-audit.json. Independent staticreview f585a7536bf790b72b41fd33dbeeb9098afdaedc78c8d6666d4082f9729d7d86; consumer c7d8dc0ad19ac997ba69458357832a8851347617690c5b101b0be4d9cc5172a8/runner30167667b4e85811fa4650789f99dc1f04afd29ead51c3c0a15ae2aaabe4a4d3. No actual FIRST failure occurred. All raw retained.
+
+After recorded postconditions Root retained dc133 branch and switched the same OWN clean managed author to separate eecc publicBabylon branch; historical private input/source and recorded baseline remain pinned. This Issue stays OPEN until selected public contract/implementation/nativehandoff/adoption gates are complete. #801HELD and currentcomposed1254/674UNRUN separate; no productpush/PR/npm/deploy/release.
+
+Issue: https://github.com/barocss/barocss/issues/1397#issuecomment-6101447124
+ONE674: https://github.com/barocss/barocss/issues/674#issuecomment-6101447351
