@@ -1,5 +1,13 @@
 # CAD native and consumer adoption ledger
 
+## Original multi-span storedUV material predicate — #1215
+
+[#1215 native receipt](https://github.com/barocss/barocss/issues/1215#issuecomment-6095961744): immutable75dfdd49 → `662e8486154667fe98bb796839bb8bb331c990ea`, one commit/fourownedpaths. Planner inspected the actual Git range and saved native handoff/command-exit JSON. FIRST Node24 affected build and dedicated source/API/file/cold/owned/public-emitted flow passed sevenparentfamilies/19groups/62queries/47refusals/getters0,171JS+171declarations/342hashes. Prior native evaluator/section/trim/single-span classifier remain unchanged.
+
+Public classifyMultiSpanVLinearSurfacePlaneTrimUV and wholevalidator/Error/DiagnosticCode/Query/Options/Report/Result retain complete original section/trim/source/models/siblings/signbits. Exact actual localspan hull/root brackets use original coordinates, notqueryU asCurveparameter. Internaljoin selects precedingupperendpoint. One tofourqueries and explicitmaxSubdivisions0..16 can return successfuluncertain; no forced material answer. Observed newrootmax25708operations/105bits/zeroFloatConversions is a measuredflowcount, notuniversalworst-case cost. Inheritedwork is separate. This is storedUV candidate material membership, notembeddedSupport/Solid/generalBoolean/idealPlaneside ormanufacturing certification.
+
+One exact native availability notice was delivered to each GPU and Loader. Delivery acceptance is not acknowledgment or executed operation adoption. Exact merge/current integration and consumers remain separate. CAD2 continues existing #1217 concreteconstant-coordinate repair; original V6 runtime failure and all prior receipts stayimmutable.
+
 ## Multi-span original sections and trim candidates — 2026-10-10
 
 [#1201](https://github.com/barocss/barocss/issues/1201): immutable parent `96e9c260de6687cce587b3b6a57f04de53a26e8c` → native `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4`, sole merge `0f404ec671d120384200d47eb340af770b35e022`. Planner checked both merge parents and all four final native blobs. Preserved native Node24 first affected build and source/API/file/emitted flow passed five families, 73 observations and 51 refusals/getters0. The transfer checked 169 emitted JS hashes; declaration evidence is separately recorded. Current integrated Node22 and consumer runs are pending. Public original section build/validator exports are available.
