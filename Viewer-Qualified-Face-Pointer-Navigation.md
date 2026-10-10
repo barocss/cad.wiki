@@ -1,5 +1,46 @@
 # Viewer qualified Face pointer navigation — #1318
 
+NATIVE COMPLETE / ownboundedactualpassed / exactserialadoptionpending. [6098071111](https://github.com/barocss/barocss/issues/1318#issuecomment-6098071111).
+
+# #1318 qualified immutable native handoff — native complete / exact serial adoption pending
+
+NATIVE COMPLETE / own bounded actual passed. CLEAN own `/Users/user/.codex/worktrees/viewer-object-tree-935/barocss`, branch `codex/issue-1318-qualified-face-pointer-navigation`, immutable native **3cc3669f1cdae5917724304f15ec9fb1dab8eebc**, direct immutable1312 parent **e49aa736fd1a502402f57cc3ac19542b41c9bcb5**. ExactlyFOURexamplepaths156 insertions/6 deletions: NEW pointer-navigation.js105lines/app.js/index.html/README.md. Git author/committer/GitHub easylogic/cyberuls verified. BEFORE CODE6097893348/Wiki5d611460 precedes code. No SDK/provider/root/config/manifest/fixture changes/nativepush-PR-publication.
+
+## Delivered frozen functions / caller lifecycle
+
+`createQualifiedFacePointerNavigation(viewer,canvas,{onViewChange,onError})` strictplainownexact2callbackfunctions/getter0; copied snapshot{enabled,attached,disposed,status} and setEnabled(explicitboolean)/sync/dispose(idempotent). Public attachPointerControls onlysupportedonError, original camera math unchanged. Opt-in NavigateviewOFF/primarydrag-orbit/Shiftdrag-pan/wheel0-1-2 modes; no solver/newkeyboardmap/private renderer/globalpolling/newobserver. Accepted full non-cameraScene (camera excluded)+backing/CSSrect scope changes cancel/rebind oldgesture; camera-only movement keepsgesture. Capturephaseguards detectobservableSDK changes beforeoldadapter; observers registeredAFTERpublicadapter on EVERYrebind; latestactualpubliccamera assignedBEFOREcallbackavoidsrender→sync recursion. Acceptedmotion hostread-onlyrender refreshes ephemeralFaceInspect/nativeSample/current viewepoch whileoriginal source-pinned manual/tree/pickedreportsretain. Native source/geometry/poses/selection unchanged. Touch-action caller value+priority restoredonOFF/detach/Dispose; canceledactive>3CSS drag suppressesoneorphanclick/nextfreshpointerdownclears; normalSDKdrag-click policy unchanged. Source/Clear/mode/loss-unavailable detaches; callerCPUqueries remainavailable; controllerDisposeBEFOREViewerDispose.
+
+## Build and pre-execution source review chronology
+
+FIRSTNode22helper-hostsyntax/diff/clientbundles0/originalconfigs/publicnames. Narrowsource review BEFORE anybrowserflow moved ONE canceledClick assignment aftersync onfreshpointerdown so a just-detected oldscope cancellation cannot re-set newclicksuppression. Original firstsyntax and separate source-review-correction syntax retained; original INITIALpre-reviewsourcecompiled clients/audits/fixtures retained whileinitialserversalive. Finalstableclients rebuilt SAMEports/settings and capturedbeforeFIRSTactual. TWOinitial+TWOfinalserverexecutions, no browserflow onpre-reviewcode/no interface-math-provider change.
+
+Actualsource216ownsrc/0owndist; ALL actualtransitivepublishConfig compiled0ownsrc/177owndist. Originalninefixtures/providerpublicentry-types fingerprints unchanged; no newpackagebuildclaim for example-only. Own CAD984/GPUfc0-249 baseline not laterRootCAD1217/GPUguards/currentRootconsumeracceptance.
+
+## FIRST source partial / remaining-only TEST correction
+
+FIRSTsource main SEVEN actualcases +SIX controllerinputrefusals PASSED THEN TEST exactcamera expectation attwoFace failed. PassedOFFphysicaldrag/camera-pixelsretain; ONrealprimaryorbit independentcamera+pixelschange/allfiveModels-originalscopekeep; Shiftphysicalpan independentcommoneye-targettranslation+distancekeep; realwheel independentlyexpectedzoomfactor; OFFmidcapturestop/restoredpan-x!important; CSSsizechangeoldgesturestop; genuineFSourcechangeoldgesturestop. Null-undefinedenable/nullcallbackoptions/type-extra/getter0refusals retainedCPU-pixels-resources-controllerstate/getters0/privatecontrollercopiedsnapshot+idempotentdispose passed.
+
+Immutablemain-first.js/main-first-failed.json/CLIlog+first-failure-observation preserved. FailedTEST used requested20/7CSS displacement ratherthan actual DOM pointer coordinates. ONLYremaining SAMEretained2Face sourcepage resetpubliccamera, recorded actualdown/move/up, observeddelta **20 / 6.9999847412109375**. Independentcamerausingreceivedevents matchedactualcamera **EXACTdifference0** underunchanged1e−9criterion/all2completefiveModels/sourceScope+actualpixels passed. No arbitrarytoleranceloosen/productrepair/replayofsevenpassedcontrols. Then ONLYremaining publiceye1001boundrefusal keptCPU-pixels-resources; Cleardetach/Dispose normalONEcontextGL0sevenresources0. Firstfailedcleanup-zero NOTclaimed. Requestedvsreceived coordinate difference is observed; no global browserdtype/native precision claim.
+
+## FIRST compiled physical / loss / pointer onError
+
+FIRSTcompiledphysical ALLpassed: realdrag withALL5FaceInspect-NativeSample-Chord-PointAngle-NormalAngle opt-ins produced **sample0/pick0**/noadoption; genuineclick **ONEsharedpublicsample +ONEseparateFacepick** withcurrentreports. NottotaloneCADcall. Manual8/currenttreepoint+NONNULLsameFtreeSurfaceArea-SurfaceCurvature/retainedtreeTangentNormalpairs/picked4 retain acrosscameragestures; genuineclick updatespickedcycles underexistingpolicy. RealShiftdrag/wheel camera changes/pinskeep; ephemeralFaceInspect/nativeSample clears onacceptedmotion. SAMEconnectedtreefocus/expandednodes/filters/params; CSS320x240observerGPUdraw0/controlsrebind; WHOLEparentFrame andfailedPREadmissionSource keepcurrentnativecontexts; Help+qualified-face-pointer-navigation.png visuallychecked; OFFphysicaldragcamera-retains/Dispose0. No claimedextra freshnativecalculation or original844broadcampaign.
+
+FIRSTsource AND compiled actualWEBGLloss→callerRestore retainwholeCPUScene/camera/currenthiddenSurfacepoint/area-curvature/nativeTangentNormalpairs. CPUqueries+storedremeasure same/currentfullrefs; ALLprojectionlabels hide/Frameblocked; navdetach/newenable refuses/stickycallerRestore cannotresumenav; detachedREALdragcamera unchanged; DisposeCPUauthorityclear. Lostexplicitdelete0 NOTclaimed.
+
+FIRSTseparatecompiledunavailable REALpage.mouse.wheel throughpublicattachPointerControls.onError (TESTpubliccallbackwrapper forwards): TWO actualblitfaults, **onError exactly1**, structuredQualifiedFaceSceneErrorCONTEXT/Aggregate originalGPUfault1+recoveryfault2 retained/readablestatus/unavailableactualContextLostfalse/controllerdetached. WholeoldCPUreports/query/remeasure retain; detachedphysicaldragcamerakeep/unavailableDispose7zeroGL0. Public-orbit unavailabledraft preserved but UNEXECUTED; loss-onlydriver executedsource+compiled withoutthatbranch. NoPixelRollbackclaim.
+
+TWOactualCLI consolesmessages-errors-warnings0. ALL2ownbrowsersFOURserverexecutions CLOSED/cliartifactsoutsidecheckout. Finalproducthashes SAMEas finalbeforeflowclients; no productrepair afteractualTESTfailure. Evidence `/Users/user/.barocss-ai/v3/evidence-1318-viewer/native/`: firstsyntax+source-review-correction/INITIALpre-review+FINALbeforeflowclients-audits-fixtures/main-first-failed7partial6refusals/receivedcoordinate-remaining-passed/physical-first-passed/source-loss-passed/compiled-loss-passed/unavailable-passed/privateimmutablefirstdrivers-CLIlogs/public-call-counts/source-call-order-audit/unchangedfingerprints/actualconsoles/screenshot/final-evidence-audit.json. NoFPS-GPUtime/globalaccuracy/editorSaveOpen-history-release/currentRoot1217acceptance/1080Mixed→FaceBuffer3fix claim.
+
+## Qualified serial adoption / continuation
+
+Reconcile ONLY immutablee49aa736fd1a502402f57cc3ac19542b41c9bcb5→3cc3669f1cdae5917724304f15ec9fb1dab8eebc FOURpathdelta once; no parent/providerreplay/sharedWIPoverlap. Exactserialadoptionunverified so leafOPEN; scopedclosureafterindependentallbase-childblobadoption per1254/674/currentintegratednumeric/UI-files-recovery trackedseparately/notrelease. SoleIntegrationsharedwriter/root-lock-render-kiosk-otherWIPpreserved. Root+THREEboundedtransienthelpersdisjointcore-host-privateactual/rootfinalactual. ONEqualifiedimmutableIssuehandoffbefore nextcard; noRootassignment/approvalwait/taskreply/integratedUIwait. NextpreparedrealUI01 localoriginalSource0fileopen usesexistingnativeparse/atomicreplaceAPI, no Face topology fabrication/newprovider gate; rootselectsafterthishandoff.
+
+
+## Historical beforecode contract
+
+# Viewer qualified Face pointer navigation — #1318
+
 BEFORE CODE exactfreeze [6097893348](https://github.com/barocss/barocss/issues/1318#issuecomment-6097893348). Childimmutable1312e49aa736.
 
 # #1318 exact BEFORE CODE contract — qualified Face pointer camera navigation
