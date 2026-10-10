@@ -344,7 +344,7 @@ At density1000kg/m3, the10x20x30mm analytical box gives0.006kg, centre[5,10,15]m
 
 Only occupied cells contribute. Uniform density is declared, not physically certified. Raw/central moments and exact integer SI conversion produce per-Body and total results. Largest observed new exact work was56757operations/9416GCD steps; actual float conversions up to42. Existing Boolean/Point/prism/principal/rational/math/compiler providers remain unchanged. This is exact restricted coefficient-model mass computation, not general curved/manufacturing/physical pose/principal-axis acceptance. Native and integrated consumer states remain separate. See [Solid Properties Manual](CAD-Manual-Solid-Properties) for the public contract.
 
-CAD created and selected [#1118](https://github.com/barocss/barocss/issues/1118), principal inertia and axes for this actual owned mass family. The old principal API accepts only a normal-prism mass DTO. The new child must retain exact moments/conversion-error authority, analyze the stored tensor with bounded iterations/residuals, return sorted moments/right-handed axes and disclose nonunique repeated-eigenvalue clusters. Contract preparation only; no1118 code or native pass is claimed.
+CAD created and selected [#1118](https://github.com/barocss/barocss/issues/1118), principal inertia and axes for this actual owned mass family. The old principal API accepts only a normal-prism mass DTO. The new child must retain exact moments/conversion-error authority, analyze the stored tensor with bounded iterations/residuals, return sorted moments/right-handed axes and disclose nonunique repeated-eigenvalue clusters. The exact contract is now frozen and implementation is active; no1118 native pass is claimed.
 
 ## Local code availability — #1112
 
@@ -353,3 +353,11 @@ Native `3d765753fffc1b7ab74f98b8dad36030b6cc46b7` is adopted at local develop `3
 The native first build and new source/API/file/compiled flow passed11measures/28refusals/getters0. Actual observed float conversions reached42; the separate logical final/error conversion ceiling is60. Exact/stored tensor PD and conversion-error witnesses remain preserved. Empty mass0/null centre/tensor carries no PD claim. Declared density is not physically certified.
 
 This update verifies Git/source adoption only. No new integrated build, screen, Save/Open, recovery, physics-pose or renderer check is claimed. Dependent native work may use the actual merged provider. [#1118](https://github.com/barocss/barocss/issues/1118) remains selected for principal analysis; no implementation or native pass is claimed.
+
+## Stored Solid tensor principal analysis: frozen contract — #1118
+
+[Contract](https://github.com/barocss/barocss/issues/1118#issuecomment-6092071388) freezes clean native base3d765753fffc1b7ab74f98b8dad36030b6cc46b7 and four owned CAD/example paths. `analyzeAxisBoxSolidPrincipalInertia` validates the complete owned1112mass once, selects total or an explicit Body, and retains the exact moments/conversion errors/PD proof plus the complete selected measure. The old normal-prism principal API remains unchanged.
+
+Numerical authority is the selected STORED symmetric kg*m2 tensor. Bounded Jacobi rotations retain actual pivots, raw annihilation/similarity/residual traces and reconstruction checks. Limits are64rotations and disclosed residual/cluster tolerances. Sorted moments and canonical right-handed unit axes keep an explicit sign policy; repeated/near-repeated moment clusters indicate nonunique local representatives. Empty total material returns no eigensystem. Exact-geometry eigenvectors/global floating error/manufacturing/physical pose remain unclaimed.
+
+Implementation is active. One affected build and one NEW source/API/file/cold/owned/compiled flow will check analytical diagonal, actual off-diagonal, Body selection, disconnected total, repeated and near-repeated clusters, density scaling/translation/empty and real iteration-budget failure. No1118 native pass is claimed.
