@@ -1,3 +1,173 @@
+# #1345 FINAL public product contract — before code
+
+Root fixes actual integrated parent **d9a4a6203b5c9f4f2114b7fb329a1a024083551a** in clean managed interval-boolean-loader-1345/barocss branch codex/issue-1345-interval-boolean-ingestion-compatible. All11458baseline hashes/current38development+publishedmaps/oldcodec451ea4/ownDISTabsence remain unchanged after private FIRST. Native1328actualadopted provider leaf14eba420/helperbc942 available. Private actual receipt6100324976/ONE6746100325176/pure1571968Object.is+720numeric-0 retained. Two disjoint product writers, one independentThree private writer. Root alone metadata/FIRST/gates/commit; Integration alone scoped adoption/shared root-lock-policy. No ordinary approval gate.
+
+The following public contract is now FIXED, replacing draft labels below. All public outcomes are UNRUN until Root executes. Exactly12ownedpaths, optional translated-strip-interval-boolean map current38+one39 on this immutable authorparent. Root metadata preserves FULLparentmanifest allfields/maps andFULLREADME+exact product-readme-suffix.txt32lines once. Integration later reconciles intoits thenCURRENTmap count; author38isnot currentdevelop40.
+
+Exact publicfunctions/types/error/codec/profile/limits/guardrecipes and9successes+19refusals=28publicattempts/13eligiblewholecalls are fixed bythe detailed sections below. The SEVEN publiccodecguard recordenvelopes are frozen beforeexecution; arrays directpublicAPI are not substituted. Full Report is independently copied using the newfixedcodec; matchingnativevalidatorcalledONCEpereligible admission. Primaryfamilyclass BaroCadTranslatedStripIntervalBooleanReadError and sixcodeDiagnosticCode from dedicatedproductcodec; preserve originalnativeError as exactcause. Codec helpernameslimits/metrics matchingdetailedsection are internalonly. No oldBodycodec importer or new genericframework.
+
+WorkerA owns ONLY src/translated-strip-interval-boolean-json.ts and src/translated-strip-interval-boolean.ts. Codec is measuredprivatealgorithm renamedONLYtypes/functions/familyconstants/message labels; limitvalues unchanged12MiB4M. WorkerB owns ONLY verify.mjs+contract.ts+SIXliteraldata undernamedexamplepaths below. Root alone package.json+README. Neitherwriter runs product/privatecodec/provider/import/bundle/build/test/type/browser/commit; only Node--check/esbuild.transformgrammar/staticdiff thenSTOP. No editsoutsideownership. No rootlockpolicy/CAD/otherengine writes.
+
+ONE independentlyrunnable verifier CLI --mode source|compiled --output ABSnew: firstordinarypublicsource beforeownCAD/interopDIST, actualcurrentnewmap/publicError/reader imports; standaloneabsolutevirtualstdin selfentry, noaliases/oldexamples/enginepeers. Publishedmode resolves actualpublishConfigJS/CADcompiled modules viaordinarymanifest map, imports NOownsrc and nofallback. Both modes actual same9reads+19refusals/whole-report-copy/sign/nativefile/oracle/ref retention flow. Runner writes realmetafile/graph/firststdoutstderrstatus/commands tooutput and records metrics separately from normative signedresultsummary.
+
+For everycase retain onefullnative+actualreport+fullprofile+originalsourceText in normative signedsummary; all9admission values/roles/signs are directlyObject.is comparedto literal and respective full report before and aftereach refusal, with actual36cross-read referencepairs0 and input/report/crosscallisolation evidence. Avoid redundantnine fullnative dumps or timing in normative comparison. Capture realtimes/RSS to separatetelemetry.json andrawFIRST. Savedthreefullnativefiles exactlyoriginalbytesSHA; compiled/source complete normativepayloads Object.is/-0 equal, no normalizationofnativeIDs/source/numbers/flags. ExistingBodycodec/all11456unowned paths retained. Heap4096MiB/childwatchdog240000ms/stdout4MiB; diskreserve128MiB beforeFIRST, no runtime guarantee.
+
+Root gates: FIRSTsource→affectedCADbuild/type andinteropbuild/type/lint→actualcompiledsameflow→strictselectedpublishedDTS/currentall39maps/noownsourcefallback→fullsignedcomparison/filepins/baseline/commit. No source fixtureCampaign/browser/currentRoot acceptance for thisCPUreader. Firstfailurespreserved thenboundedrepair ifnecessary. Full finalcontract/readmesuffix codehashes recordedbeforefirstfunctions; productcommitexactparent→child/nativehandoffONE674updatedinplace. #1381privateThree sourceobjects continuesseparately; #1374Surfaceprovideravailable; #801HELD/current1254/674UNRUN/no productpushPRnpmrelease.
+
+---
+
+# Detailed fixed contract
+
+This detailed contract was prepared statically from Root actual private receipts. Its public names and exact recipes are fixed by Root above; public outcomes remain UNRUN.
+
+## Actual Root private FIRST receipt
+
+Root-reported actual FIRST exit0/empty stderr: ordinary public source186CAD/0interop/0ownDIST/0peers. Exactly3positive+4native ownership attempts=7 direct public calls;7codec controls/getter0;6successful decode/17copy including report/cold/negative preparations/small alias. Three signed native cold files reproduce exact original SHA; all six pins17,957,399B retained.
+Four native errors were actually OWNED. Operand source chain: TranslatedStripIntervalBooleanError/OWNED → same-family PARENT → QualifiedTranslatedStripBodyError/OWNED. Other three are direct same-family OWNED. Final public wrapper must preserve each original cause object and complete actual message; copy no guessed chain into another slot.
+Codec measured outcomes in frozen order: BUDGET/BUDGET/JSON/OWNED/OWNED/BUDGET/BUDGET. Copy occurrences698093/523704/349245; canonical bytes7983259/5981493/3982395. Root measured whole validations10577.82/7347.60/4625.38ms, whole flow68131.69ms/final RSS1627176960. These are private measurements, not performance guarantees/public outcomes. Root may use240000ms operational child watchdog for the later13eligible public calls; limits remain unchanged.
+
+## Role, input authority and API
+
+ONE optional entry: `@barocss/cad-interop/translated-strip-interval-boolean`.
+Proposed public functions:
+
+- `parseBaroCadTranslatedStripIntervalBoolean(text:string):BaroCadTranslatedStripIntervalBooleanRead`
+- `readBaroCadTranslatedStripIntervalBoolean(input:unknown):BaroCadTranslatedStripIntervalBooleanRead`
+
+Exactly `{native,validationReport,profile,sourceText}`:
+
+- native is an independently copied complete mutable CAD `TranslatedStripIntervalBooleanResult` with EXACT seven fields a/b/options/proof/outputs/total/report. Preserve both complete operand Bodies, all actual output Bodies0..2, all source Models/IDs/endpoint qualifications/recipes/common map/ties/slabs/material/proofs/accounting/flags. Empty result is a successful complete role with operands/proof/report and zero volume, not an error.
+- validationReport is the actual public `validateTranslatedStripIntervalBoolean` REPORT-only return, recopied independently and whole Object.is equal to native.report. It is not the native wrapper. Call the matching public validator ONCE per eligible admission; retain the supplied complete candidate separately.
+- sourceText is exact admitted immutable JSON text for parse, including whitespace/newline; null for own-data read. No inferred serializer output.
+- profile is deeply frozen metadata below. Only this metadata may share; it never changes the native report.
+
+Native types remain actual `TranslatedStripIntervalBooleanOptions`, `TranslatedStripIntervalBooleanOutput`, `TranslatedStripIntervalBooleanReport`, `TranslatedStripIntervalBooleanResult`. No builder/evaluator/Boolean operation, renderer, byte or URL API is added. There are no cached mutable admission tokens, unchecked projection readers or native schema aliases.
+
+## Guard order and source of errors
+
+1. API kind: parse requires string; read requires an own-data record candidate, not a primitive/Array. Wrong top API kind INPUT.
+2. Parse checks raw UTF16 then valid scalar UTF8 size, then strict grammar. Raw formatting may not be compacted to bypass its cap. Own-data handling uses descriptor-safe copy and canonical-0/newline/per-pass quota before dispatch; getters/toJSON/coercions are never invoked. No universal Proxy guarantee.
+3. Require EXACT seven root fields after safe copying. Require report to be a record with schema=`barocss-translated-strip-interval-boolean` and version0. Missing/extra root fields, wrong report schema/version or parsed valid primitive are SCHEMA; there is no outer schema/version. Do not add guessed shape checks for every native Body/proof field.
+4. Call exactly one actual public whole validator. It performs real internal reconstruction/Body producer work; there is no direct outer positive builder/evaluator replay. A native failure becomes NATIVE and retains the EXACT actual native error object/cause chain.
+5. Independently copy the actual report and return the complete native+report+frozenprofile+sourceText. No mutable input/native/report/cross-read/profile intersection. This report-copy work is measured separately from native inherited reconstruction.
+
+Proposed public runtime class `BaroCadTranslatedStripIntervalBooleanReadError`; same-name const/type union `BaroCadTranslatedStripIntervalBooleanDiagnosticCode` with EXACT INPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE. Message≤1024. Dedicated codec errors keep their actual code and exact codec cause when remapped, with no primary old Body-family error leak. Native errors keep actual `TranslatedStripIntervalBooleanError` name/code/message and every deeper Error or plain diagnostic cause. Do not label all malformed caller data nativeOWNED or guess the operand-source nested chain before Root measures it.
+
+## Dedicated codec and limits
+
+New private product leaf `src/translated-strip-interval-boolean-json.ts` is the measured external private-json.ts algorithm, ONLY family/type/function names adapted after Root actual pass. Old qualified-body-json.ts stays byte-identical SHA451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683 with2MiB/1Mlimits.
+
+Proposed product internal names:
+
+- `TRANSLATED_STRIP_INTERVAL_BOOLEAN_LIMITS`
+- `BaroCadTranslatedStripIntervalBooleanReadError` / `BaroCadTranslatedStripIntervalBooleanDiagnosticCode`
+- `parseTranslatedStripIntervalBooleanJson`, `copyTranslatedStripIntervalBooleanOwnData`, `scalarUtf8Bytes`
+- `TranslatedStripIntervalBooleanJsonMetrics`, `TranslatedStripIntervalBooleanOwnCopyMetrics`, `TranslatedStripIntervalBooleanJsonDecoded`, `TranslatedStripIntervalBooleanOwnDataCopy`
+
+These codec helpers are NOT optional-entry public parse/read APIs. Do not export them from the root barrel or add a generic family dispatcher.
+
+Frozen proposed limits: UTF8Bytes12582912/UTF16Units12582912/values4194304/depth64/recordFields64/arrayElements8192/stringUnits262144/keyUnits128. Raw and canonical native JSON plus exactly one newline are separately bounded. Finite binary64/-0/scalarUnicode/decodedduplicates/dense ordinary arrays/plain-or-null records/descriptors/hidden-symbol-foreign-unsupported/cycles/per-occurrence alias expansion/error order are retained. Do not preserve mutable aliases via clone memoization. No safe-integer policy or fraction normalization is added.
+
+Native per-Body2MiB, request6MiB and Source0256KiB caps remain enforced by the actual authority. A12MiB wrapper is not a12MiB individual Body/source permission. Expanded trusted private audit output is not run through this native cap.
+
+## Proposed exact frozen profile
+
+Fields/labels remain proposed until Root's measured final publication:
+
+```text
+schema: 'barocss-translated-strip-interval-boolean-ingestion'
+version: 0
+nativeSchema: 'barocss-translated-strip-interval-boolean'
+nativeVersion: 0
+sourceFrame: 'authored-xyz-no-axis-conversion'
+lengthUnit: 'mm'
+volumeUnit: 'mm3'
+uvLengthUnit: 'dimensionless'
+ownership: 'independent-copied-cpu-data-gc'
+limits: {utf8Bytes:12582912,utf16Units:12582912,values:4194304,depth:64,recordFields:64,arrayElements:8192,stringUnits:262144,keyUnits:128}
+capabilities: {nativeIntervalBoolean:true,copiedWholeReceipt:true,renderer:false,url:false,byteInput:false,publicSerializer:false,dispose:false,genericBoolean:false,arbitraryCurvedSolid:false,globalC1:false,globalBinary64:false,manufacturing:false,publication:false}
+```
+
+limits/capabilities are readonly and deeply frozen; native/report remain independently mutable CPU data with GC ownership. Native restrictedIntervalBooleanCertified/regularizedMaterialCertified/actualOutputBodiesQualified/fullOperandsRetained/parentFlagsUnchanged/originalEndpointBitsPreserved are retained native claims, not new reader geometry certification. genericBoolean/arbitraryCurvedSolidCertified/globalC1/globalBinary64EvaluationErrorCertified/manufacturingToleranceCertified/publication stay nativefalse even though profile declares ingestion capability. No mesh, filled Body or renderer acceptance is inferred.
+
+## Exact twelve planned product paths
+
+Under packages/barocss-cad-interop:
+
+1. src/translated-strip-interval-boolean-json.ts
+2. src/translated-strip-interval-boolean.ts
+3. package.json — ONE additive optional development/published map.
+4. README.md — full selected parent prefix plus exact Root-frozen measured suffix once.
+5. examples/translated-strip-interval-boolean-native-verify.mjs
+6. examples/translated-strip-interval-boolean-native-contract.ts
+7–12. examples/translated-strip-interval-boolean-native-data/ with the SIX unchanged selected originals below.
+
+Development leaf maps src/translated-strip-interval-boolean.ts; published JS/DTS maps dist/translated-strip-interval-boolean.js and .d.ts. Preserve ALL maps present in the selected final product parent; private parent had38, but do not freeze a stale product count before Root chooses that parent. No root barrel/CAD/kernel/GPU/Viewer/transport/sharedroot/lock/policy or old codec changes.
+
+Original donor registry remains sixfiles17,957,399B: disjoint-union.full-result.json + oracle; partial-intersection.full-result.json + oracle; equal-independent-sources-difference.full-result.json + oracle. All literal bytes/SHA from pins.json stay unchanged. Full result sizes7983259/5981493/3982395; outputs2/1/0; slabs3/3/1; negative-zero counts320/240/160. Fourteen-field substitutes, reduced Bodies or positive source regeneration are forbidden.
+
+## ONE public file/copy flow — nine successes
+
+For union→intersection→empty difference, each original text goes publicparse→publicownedread→private native-only signed save/reopen publicparse. **9 successes/9 eligible matching whole-validator admissions** per source/emitted flow. Every saved native file must reproduce exact original bytes/SHA using numeric-0+newline; there is no public serializer. The public cold read IS an eligible validator call, unlike the native-free private prerequisite cold comparison.
+
+Retain whole seven fields, exact source/model/proof/report/sign state, independent reports, sourceText role and frozen profile. Compare input/native/report/cross-read mutable reference intersections0 across36 admission pairs, including caller mutations that leave the other admission/original/sourceText/report unchanged.
+
+All three oracles remain independent comparison data, not extra native calls. oracle.intervals equals the WHOLE proof.plan.outputs (indices, donor endpoints, slabs and intervals), not only intervals. endpointGroups/slabs/checks/accounting match their full native counterparts. commonArea130/1 and exact totals1040/1,260/1,0/1 are retained as literal rational fields; no interval/volume proof reconstruction or D0/D1 math is introduced.
+
+Stored native directCounts exclude inherited reconstruction. Public attempt ledger and static one matching callsite/guard-order evidence are truthful; do not invent dynamic kernel counters or report zero total native execution.
+
+## Bounded proposed public refusal set
+
+The actual private receipts above now establish the four native and seven codec outcomes. The following PUBLIC forms/envelopes remain UNRUN. Root pins their exact actions/outcomes/counts before product code.
+
+### Four native controls from the private freeze
+
+Fresh whole original union copies: operand a.models[0].source+' '; proof.plan.slabs[0].selected true→false; outputs[0].body.models[0].source+' '; report.quality.genericBoolean false→true. Public proposed phaseNATIVE; exact native OWNED names/messages/cause chains are now measured in the private receipts and must be preserved. Do not use assumptions to overwrite deeper causes. Proposed eligible public validator attempts=9successes+4native controls=13.
+
+### Seven dedicated codec controls, public envelopes stated explicitly
+
+1. parse rawUTF16 ASCII spaces12582913.
+2. parse raw scalarUTF8 `é` repeated6291457.
+3. parse duplicate decoded x/escaped-x key.
+4. read a small plain record with one enumerable getter; getter0.
+5. read a small plain record whose own field references its root; cycle.
+6. read `{padding:Array(8192).fill(Array(512).fill(0))}` for per-occurrence work quota.
+7. read `{padding:Array(49).fill('x'.repeat(262144))}` for canonical byte quota.
+
+The private work/canonical controls were ROOT ARRAYS. Passing those arrays straight to the public read would hit top-kind INPUT, not test the codec quota. The explicitly proposed record envelopes preserve the measured workload while reaching own-copy before SCHEMA; these public forms are UNRUN and must be fixed before the product gate. Do not quietly reinterpret an INPUT outcome as BUDGET. The small alias-positive passed PRIVATE codec measurement; it is not a tenth public/native admission or extra family operation.
+
+### Eight bounded early public controls
+
+parse0 INPUT; read0 INPUT; malformed `{` JSON; escaped lone surrogate JSON; nonfinite1e400 JSON; complete plain wrong root shape SCHEMA; fresh whole report.schema='unknown' SCHEMA; fresh whole report.version1 SCHEMA. Together with the4+7 above this proposes **19 refusals/28 public attempts**,13 eligible validator attempts, not a final measured public count. No canonical random matrix, Body mutation campaign, native15case53negative replay or additional positives.
+
+After EACH refusal compare all accepted whole native/report/sourceText/profile values/signs/refs and original/saved file pins. Stop unexpected acceptance or phase/error difference, preserve FIRST raw stdout/stderr and partial signed receipt before a narrow repair; do not search alternate mutations or relax guards.
+
+## Root acceptance and separation
+
+The private3+4/7+alias passed. Root next publishes exact product parent/API/profile/error causes/refusal envelopes/path pins/README/maps and one flow BEFORE code. Then Root FIRST source-only public file flow before own CAD/interop dist, ordinary package imports/absolute virtual self entry/no aliases/oldexamples/renderer peers. Affected five package build/type/lint gates follow, then actual publishConfig emittedJS and strict selected NodeNext/noEmit/skipLibCheck DTS/no ownsrcfallback/all current maps. Repeat identical9+19 proposed flow and compare whole signed source/emitted data/reports/profiles/error causes/fileSHA/-0 with Object.is, never ID/number/certificate normalization.
+
+Private elapsed/memory/work are measurements, not runtime guarantees. Native handoff/exact scoped adoption/current1254/674/release remain separate. #801 held. No productpush/PR/npm/deploy/release.
+
+STOP: only this external DESIGN draft was written. Actual private outcomes are identified as Root-reported receipts; no public product outcome is asserted.
+
+
+## Loader #1345 live owned-work receipt — private FIRST passed; product UNRUN
+
+Actual clean compatibleparent **d9a4a6203b5c9f4f2114b7fb329a1a024083551a**,11458tracked/current38maps/ownCAD+interopDISTabsent, frozenofflineinstall0/easylogic. Rootcontract6100193327/Wiki0961766 before executablewrites; two independent private writers plus staticpeer, RootFIRST. Sourcegraph186actualCADsource/0interop/0ownDIST/0peers/noaliases. Dedicatedprivate12MiB4Mcodec SHA d38e108b31411644439d4e39e3f36efa0d2f39578fd4638115d572a74c52cbe1 is an exact names/caps adaptation; old2MiB1Mcodec SHA451ea4 unchanged.
+
+FIRST0/emptystderr. Exactly3unchanged fullsevenfield positives +4genuine mutations=7directpublicwholevalidatorattempts; no direct builder/evaluator/oracle/producer campaign. Nativewhole validator performs real inherited reconstruction. Union2Bodies/3slabs,intersection1/3,equaldifference0/1 all pass. Empty stillretainsboth completeoperands/proof/report. Full reports/rationaloracle associations/sources/Models16+2/FaceIDs/material/qualityflags retained. Whole timings10577.82/7347.60/4625.38ms. Totalprivate68131.69ms/finalRSS1627176960B; these local observations are not a performance guarantee.
+
+Four actual native OWNED refusals: operand source, selectedslab, outputBody source, falsegenericcertificate. Operanderror retains OWNED→PARENT→QualifiedBodyOWNED exactchain; remainingOWNED expectedcandidate mismatch. Seven codeccontrols actualBUDGET/BUDGET/JSON/OWNED/OWNED/BUDGET/BUDGET forrawUTF16/rawUTF8/decodedduplicates/getter0/cycle/per-occurrencework/canonicalbytes. One smallaliaspositive expandsindependently. Getter0, original/acceptedfullbits/refs/pins retained aftereveryattempt. Sixsuccessfuldecode/17copy passes distinguishA/B6/report3/cold3/negativeprep4/alias1.
+
+Three native-only signed compactJSON+newline saved/coldfiles exactly reproduce original7983259/5981493/3982395bytes/SHA. Cold adds0native replay. Fullsixoriginalpins17957399B unchanged; negativezeros320/240/160 retained. Actual originalcopy work698093/523704/349245 andcanonicalfilebytes equaloriginal. Rootpureartifact/fullnative-report-oracleObject.is audit1571968visits/720numeric-0passed withoutfunctionalreplay. All11458tracked hashes/maps/oldcodec andownDISTabsence remainunchanged.
+
+Initialbb6f installfailed ERR_PNPM_OUTDATED_LOCKFILE beforeproduct/provider; raw firstlogs retained. Integration laterregistered missingappworkspace links c7e7a596; currentsharedinstall isUNRUN. This private flow uses verifiedcompatibleisolatedparent anddoesnotchange sharedroot/lock/policy. No privatefunctionfailure/retry/repair. Productpublic12paths/source-emitted/type/build/nativecommit stillUNRUN; Root finalcontract followsmeasuredfacts. #1381ThreeNode privateprep proceedsindependently/#1382Babylon/#1383Pixi plannedtargetcards published. #1374actualSurfaceprovideravailable. #801HELD/current1254/674UNRUN/no productpushPRnpmrelease.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-loader-interval-boolean-plan/`: private-first/raw sourcebundle/metafile/summary/signed3files/firststdoutstderrstatus/postconditions, private-command.*, private-artifact-audit.json, beforecode/private scripts+staticpeer/6pins/baseline/install failure+compatibleinstall. This is the ONE Loader1345 owned-work674 record; update in place through nativehandoff/adoption.
+
+
+---
+
 # #1345 Root private prerequisite contract — before any executable write
 
 Actual parent d9a4a6203b5c9f4f2114b7fb329a1a024083551a. Managed tree /Users/user/.codex/worktrees/interval-boolean-loader-1345/barocss; branch codex/issue-1345-interval-boolean-ingestion-compatible. Identity easylogic <cyberuls@gmail.com>, Node22.22.0/pnpm10.11, offline frozen install0,11458tracked hashes/current38dev+publishedmaps/ownCAD+interopDIST absent in baseline.json. CAD1328 actualadopt7e96b959→ed5084bc; leaf14eba4206de25e2f4423061d71eec2147639e6fc/helperbc9427342a47683ed2f745fc9c9af8bb3d054b00 available. Initial clean bb6f234b FIRST frozen install failed ERR_PNPM_OUTDATED_LOCKFILE; exact logs retained, no product/provider executed. Integration later registered missing app links atc7e7a596; current install UNRUN. Compatible isolated parent remains fixed; no shared root/lock/policy change.

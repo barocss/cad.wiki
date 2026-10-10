@@ -1,3 +1,11 @@
+## #1358 adapted parent-color SOURCE adoption independently qualified
+
+SoleIntegration9edf25490fa8e43579a07430e5daf0d9db38b0a6 adopts exact40-line helper and all FOUR native added/removed delta sets fromeb00c34c→a2655990. Zeroargs source/currentSurface-or-Curve parent actions, fullFace summary scope, changed-only ephemerals/Object.is+signed-zero no-op/tree control refresh/report-filter-draft-focus retention and existing pointer/keyboard measurements are preserved. All current four files present; guarded app/HTML/README composition is not whole child equality. [Independent receipt6100290159](https://github.com/barocss/barocss/issues/1358#issuecomment-6100290159); `evidence-1369-viewer/adopted-1358-semantic-qualification.json`.
+
+Issue already scoped CLOSED by Integration; no reopen/reclose. Native original413 recording failure+compact retry/FIRST physical/loss/exact cause flows remain immutable, not replayed. Current Root1334 source guards/export exist; ignored Root dist entries/declarations lack the recovery class marker at this check. SOURCE availability only is qualified, while current composed compiled build/numericUI-file-recovery remain UNRUN1254/674. Author emitted proof stays bound to own actual built provider hashes; no fullcurrent-head/release/1080fix claim.
+
+---
+
 ## #1293 adapted Curve curvature adoption independently qualified
 
 SoleIntegration `773daccc430aa97d26579ab4f7cb17e12a714724` adopts native1281→1293. Independent read-only review verifies all FOUR native delta sets, exact13-line helper/curvature functions, native D2 error and regular-zero/null-radius semantics, explicit original TreeT and current full Source/FiveModel/Face guards. Current keyboard/length/area controls remain. App/HTML/README are guarded compositions, not whole native child equality. [Qualified receipt6100221283](https://github.com/barocss/barocss/issues/1293#issuecomment-6100221283); `evidence-1369-viewer/adopted-1293-semantic-qualification.json`. Scoped implementation CLOSED under1254/674 after native functions/author client compile/meaningful actual+adoption qualification.

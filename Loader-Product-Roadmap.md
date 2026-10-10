@@ -1,3 +1,9 @@
+## Current #1345 product implementation freeze
+
+Private FIRST passed:3unchanged whole results+4native refusals+7codec guards/getter0, signed nativefiles exactlyoriginalSHA, wholecopiednative/report/oracles Object.is1571968visits/720numeric-0. Public [contract6100350816](https://github.com/barocss/barocss/issues/1345#issuecomment-6100350816) fixes clean compatible d9a4parent/current38maps/exact12paths/new12MiB4Mfamily, four-field reader, nine reads+19refusals/13eligible. Two disjoint product writers own codec+SDK and verifier+type+sixdata; Root serially owns metadata/FIRST/gates/commit. Public outcomes UNRUN. Third writer prepares1381actualpublicneutral+Three objects independently.
+
+---
+
 ## Current independent Three preparation — #1381
 
 Root fixed [private contract6100268432](https://github.com/barocss/barocss/issues/1381#issuecomment-6100268432) before executable writes. Clean managed0f4ae421/11591tracked/current40maps/offlinefrozeninstall0/ownDISTabsent; actualneutral1325reader available. One helper prepares private actualpublicneutral+Three Node resource/copy/file flow. Two other helpers implement and inspect #1345 private codec/consumer. Root runs FIRST functions. Three Nodeobjects do not certify its later public adapter or shader/browser acceptance. Private1325 WebGL2 evidence remains separately recorded.
