@@ -43,3 +43,8 @@ Native receipt: https://github.com/barocss/barocss/issues/1152#issuecomment-6093
 ## Exact local code adoption — integration validation pending
 
 Integration's immediate notice is confirmed at `1d66ae0adc64f65cda94367515f6b1b1dbc8a10b`, parents `4fe222481207afac1a2c2725f3b329e041498602` and native `92c0907b729acd07201201c599929e26cdbee606`. Native1152 range774f5c18→92c0907b contains exactly the compiler/README/new flow; all three adopted blobs equal the native child. Parent1146 is an ancestor. Stage **merged; integration validation pending**. No native build/flow replay, completed current-head checks, GL/UI/material-consumer or publication is inferred. Existing native first fixture nesting failure and example-only repair remain separate evidence.
+
+
+## Integrated CPU/compiler/file acceptance complete
+
+[Integration6094008752](https://github.com/barocss/barocss/issues/1152#issuecomment-6094008752) closes1152 at1d66ae0: FIRST current Node22 GPUbuild0/705.1KiB and ONE current ordinary-source/emitted/cold flow0,26accepted22refusals/getters0/54exports/actualGL:false. Exact native compiler and unchanged5026-byte declarations checked. Native first parser-nesting fixture failure/example-only repair remain historical. This bounded acceptance does not certify GL/UI/editor/pixels/performance/release. Next independent1164 authoring freezes its own parent and flow.

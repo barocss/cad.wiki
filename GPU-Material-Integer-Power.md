@@ -1,6 +1,6 @@
 # Bounded integer-power material authoring
 
-Status: prepared functional candidate; no implementation or executed pow support is claimed. Owner: Execute GPU. The author chooses ready work independently; this page does not establish a global priority or approval gate.
+Status: selected READY implementation #1164; before-code contract below. No implemented pow support is claimed. Owner: Execute GPU. The author chooses ready work independently; this page does not establish a global priority or approval gate.
 
 ## User task and existing gap
 
@@ -39,3 +39,14 @@ node examples/gpu-scene/material-integer-power-demo.mjs --source OUTPUT_DIRECTOR
 The new flow must actually compare original pow sources and explicit products for2..8, an admitted expression base, independent0/interior/1 witnesses, and existing original source/copies/cold IR/lowering. Exercise real wrong-type/literal/range/work/depth refusals and unchanged bare-name compatibility. Fix exact commands, public maps and expected diagnostics at the author freeze; no invented successful run or numeric count is recorded here.
 
 Native completion records exact immutable SHA/parent, actual limits and first outcomes. Use `actualGL:false` for CPU preparation; do not bypass current genuine browser-policy denial or substitute another target's GL result. Sole Integration adopts once and immediately announces code availability; later consumer/editor checks and broader numerical/release validation remain separate. No product push/PR/npm/deploy, broad suites/readers/packed parity, Review or extra Work/schedule.
+
+
+## Before-code freeze — Execute GPU #1164
+
+Clean parent92c0907b729acd07201201c599929e26cdbee606, existing isolated `/Users/user/.barocss-ai/v3/wt/gpu-curve-coordinate-loss`, new branchcodex/gpu-material-integer-power. Exactly compiler/README/new material-integer-power-demo.mjs. Actual public compileMeshMaterial refused the complete intended pow source SYNTAX[78,81), while its explicit left-associated product compiled. Saved before-code.json. Parent radians1152 is now actually integrated and CPU-validated at1d66ae0/receipt6094008752; use its immutable source, not a replay of its native flow.
+
+Freeze `pow(scalarExpression,unsignedNumericLiteral)` with literal parsed finite integer2..8. Existing decimal/exponent spelling accepted (2.0,2e0); parentheses around the BASE remain ordinary expressions. Exponent parentheses, unary signs, locals/uniforms/computed expressions, missing/extra arguments and color bases refuse TYPE at pow UTF16 token. Literal0/1/9/fractional values refuse RANGE at pow; existing out-of-literal-bound1001 refuses RANGE at numeric token. Unknown identifiers keep existing TYPE identifier span; unchanged syntax/parser limits still apply. Bare pow locals/uniforms remain valid.
+
+The literal exponent is parsed and charged once, then discarded as authoring metadata. For a base IR subtree of size s and exponent n, charge n*s+n total nodes for this operation: the original base plus one parsed exponent, n-1 copied base subtrees and n-1 generated multiplies. Result IR has n*s+n-1 nodes. Definition expansion budgets retain their existing cumulative work, including this parsed metadata charge; do not equate work budget with final IR node count. Expand exactly left-associated n base copies. Each multiply uses all four interval endpoint products and the existing intermediate abs<=1e6/depth16 guard. No even-power correlated range optimization. IR0/profile mesh-opaque-fragment-v0/public54exports/declarations/runtime calls remain unchanged; no new intrinsic or units/frame/geometry/API/DTO. Copied frozen complete source/IR and trusted lowerer unchanged.
+
+ONE affected build then ONE new ordinary-source/explicit publishConfig emitted-public/cold-source-IR-file flow with --source <fresh-directory>. Pair n2..8 with explicit products; expression/local/signed/nested bases, numeric spellings and valid bare identifiers; independent numeric color witnesses at0/interior/1, original Unicode/CRLF. Preserve accepted source/IR files across real TYPE/RANGE/BUDGET/IR/INPUT failures and zero getter calls. Actual cumulative work256 accepted/258 refused fixture: fifteen pow(1,8) definitions cost240, fragment clamp(pow(strength,5),0,1) plus two colors and mix costs16; replacing5 with6 costs18. Actual expression depth16/17: unary-local chain12/13 then pow2/clamp/mix, within independent work and parser limits. Frozen final case counts will be reported from execution, no invented pass. No GL/browser/consumer/publication and no native provider/old flow replay.
