@@ -49,3 +49,12 @@ In this SAME flow: unchanged material ID opacity update; all1 opaque compatibili
 3. Exact accepted parent/current runtime option/error/state/handle contracts and fixed projected acceptance windows reconciled once.
 
 Until these arrive, this is useful owned specification preparation, not an implemented provider, handed-off delta, consumer adoption or publication. Continue another actually ready source/compiler need if a concrete gap is demonstrated; do not invent a box factory caller or replay completed TRS/material grammar receipts.
+
+
+## Authored-mesh consumer requirement received — #1236
+
+Current canonical [Render Editor #1236](https://github.com/barocss/barocss/issues/1236) now prepares persisted original TriangleGeometryV0/EngineSceneV0 mesh editing, supported materials and caller-time clips. This is a concrete PLANNED generic mesh consumer, superseding the earlier audit that only #1210 Source1 SDF was selected; it does not establish an implemented generic mesh editor or a missing box factory. The consumer reuses existing isolated mountEngineScene/EngineSceneRenderer and mountTexturedEngineScene/shared EngineSceneRuntime under #1183/#1184. Their native graphics acceptance remains unqualified; absence from shared Root exports was reconciled as adoption status, not absent implementation. No duplicate renderer or browser workaround is selected.
+
+Render owns a distinct document discriminator/version/source entry, original geometry edits, history/selection/files and app/module paths. GPU retains backend/shader/resource/provider ownership. Existing document0/sourceVersion1 SDF, mixed document1 and #1228 source camera contracts remain unchanged. CPU scene/ray/frustum/TRS admission is available with its exact profile; raster visibility, rendered animation and future opacity support remain separate.
+
+For #1237, the consumer has not selected a transparent material UI or opacity persistence contract. Keep that open decision explicit: which full original scene and opacity-binding records its new document version stores, how source edits reference material IDs, and how retained versus unavailable graphics appears in history/save/open. Its generic materials request does not broaden this card beyond proposed untextured scalar opacity or promise PBR/textured alpha. Existing E4 source/depth/blend/work/resource/ONE flow contract and actual native graphics/access gates remain. No new GPU Issue, implementation claim transfer, schema patch or priority gate follows this notice.
