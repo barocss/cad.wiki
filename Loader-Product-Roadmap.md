@@ -2372,3 +2372,7 @@ Actual1151/1138/1142 code is adopted. Source/published maps33 retain all previou
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1160 selectedBabylon adopted with source/publishedmaps34.1162Arc browserOWNED mismatch64fields is real portability blocker; no completehandoff/forcedtolerance. Currenttarget/types pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1178 selected Pixi code adopted with35 source/published maps;1162 now has1176 API but no completed amended Three consumer. Original artifact/report and native/Node/browser scopes remain distinct. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).

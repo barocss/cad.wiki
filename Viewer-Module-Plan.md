@@ -518,3 +518,7 @@ Clean1166parent4610e0fc → native1a6c29f87298cf23b084206a318fb258bfff056f, eigh
 Actual1174localcode adopted ae42ad7871c7d4d6dc04ea70bb2836891a32da72; all8nativechildblobs independently verified, featureONLY/no parent-provider replay. Native6094882892 keeps authorhead1a6c29f8. Currentintegratedbuild-runtime-sourceemitted-browser-file-guard-recovery UNRUN/pending; notfullvalidation/closure/publication.
 
 After allstatefocusedduplicate search created [#1189](https://github.com/barocss/barocss/issues/1189): real529UI02 wholecurrent2..6Face displayFrame gap; primitive/documentfit cards differ. PubliccurrentFaceScene/tessellateSurface/prepareMesh actualF32Scene positionbounds andexisting cameraForBounds/checkedsetView sufficient; no provider/privateboundsAPI. Display sampledtrianglesonly/unshownCurvesexcluded/non-nativebboxcertificate/cameralimitrefusal/atomiccamera-only/lifecycle/actualsourcecompiled gates. PLANNED/CONTRACT PREPARATION, exactAPI/math/paths stillfreeze BEFOREcode fromimmutable1174native1a6c29f8. [Detailed roadmap](Viewer-Qualified-Face-Display-Fit). PlannerreceivedONLY1189title-number-link, no completion/status/replies. Prior1080 anomaly unconfirmed;1001/1005/1041provider-modelgates unchanged.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1174 source-qualified screen inspection/helper extraction code adopted; exact native pixel picking and current runtime/GL not certified. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).

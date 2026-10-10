@@ -628,3 +628,7 @@ Integration reports first-pass Node22.22.0 affected CAD library build0 at08fd747
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plate certificate adopted. Parent false certification report remains. Current numerical/file/consumer checks pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1176 portable original-artifact API adopted; old strict rules/failures and original40 files preserved. First36 negative scope correction is explicit; consumer1162 still pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).

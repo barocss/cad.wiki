@@ -551,3 +551,7 @@ The engine target stays a reusable, renderer-neutral 3D rigid-body library. Curr
 All9trials retain7snapshots each. Independent Decimal80/120 geometry resolves all63raw-decoded states;65analytic controls pass and432reported contacts pass finite/ID/unitnormal/nonnegativeimpulse checks. No below-floor escape or footprint loss at the first failure. Contact force accuracy remains unqualified. Ten-second stability, settling, refinement, CPUcost and Chrome/Viewer gates are UNRUN because base-quality failure stops them. This is a measured failure, not a precision refusal or public solver extension.
 
 Native1185 reference/evidence awaits exact sole Integration adoption. #1185 remainsOPEN until scoped adoption/disposition; full goal1179 and family660 stayOPEN. [Next1188](https://github.com/barocss/barocss/issues/1188), [solver-phase plan](Physics-Rigid-Contact-Diagnostic), is PLANNED: unchanged six-step phase/pair traces must retain exact original final raw fields before any causal conclusion. The cause is not proven yet. Exact1185adoption and pre-code trace/source freeze are required; no public/GPU/Viewer implementation before a separately qualified physical model and interface.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1185 exact private eight-box bounded NO-GO reference adopted; public engine caps/stability not improved or certified by this result. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
