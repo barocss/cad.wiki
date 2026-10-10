@@ -1,6 +1,6 @@
 # Physics character movement model
 
-Updated2026-10-10. Physics-owned private discovery in existing [#830](https://github.com/barocss/barocss/issues/830), before public [#1064](https://github.com/barocss/barocss/issues/1064). **Stage: selected first question drafted; UNMEASURED; no controller GO.** Actual query code is available at Integration49372f48; [query adoption](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328) is a code dependency, not movement evidence.
+Updated2026-10-10. Physics-owned private discovery in existing [#830](https://github.com/barocss/barocss/issues/830), before public [#1064](https://github.com/barocss/barocss/issues/1064). **Current stage: first private model executed; NO-GO. Public controller1064 remains PLANNED.** Actual query code is available at Integration49372f48; [query adoption](https://github.com/barocss/barocss/issues/1062#issuecomment-6092454328) is a code dependency, not movement evidence.
 
 ## Question and ownership
 
@@ -10,7 +10,7 @@ After a pre-code freeze in830, write only NEW examples/physics-character-control
 
 ## Fixed first profile
 
-| Parameter | Proposed first value, UNMEASURED |
+| Parameter | Frozen first value, now measured |
 |---|---|
 | Capsule/basis | r0.15m, centreline half-length0.35m, totalheight1m, uprightworldY/XYZ; quaternionidentity |
 | Time | Exactlydt1/120s,240acceptedsteps; no automaticwallclock |
@@ -74,3 +74,34 @@ Read-only review found no contradiction in the selected ceiling/high-step geomet
 - **REST and gravity:** source initialY0.505m stays exact atstate0. After first accepted walkable snap, Y=0.502m within1e-6m on the flatfloor; every REST X/Z drift<=1e-12m. Before support/assist changes the candidate, log the free-gravity predictor fallNext=fallPrev-9.81dt, deltaY=fallNext×dt and compare with an independent scalar recurrence. Snap is explicitly a separate gameplaymovement, not relabelled gravity acceleration.
 
 All these constants/rules and the exact scene formulas must enter the parent830freeze before code. The source hierarchy owns query only; a private model candidate adds no public controller API until full behavioral/numeric proof.
+
+## Executed first model — native NO-GO
+
+[Clean native receipt](https://github.com/barocss/barocss/issues/830#issuecomment-6092917982) records exact parent `dc6f5006a4603ff9729c867deae341cc9b087b13` → child `0d8c580407e33f0ff90a6333039d9acac6e03415`, measured clean source `923828e3e6c2cdb4074d83a40772239b97cafbf7`. Only29 NEW paths in examples/physics-character-controller-reference. Query dependency is actually adopted; no public controller/package/provider/root changes. Exact first pre-code freezes6092634930/6092671506 and proof-only6092784749 remain authoritative. Draft language above describes that first profile, not an unmeasured present result.
+
+| Scene | Actual native result |
+|---|---|
+| REST | PASS; settledY0.502m, no X/Zdrift |
+| FLAT | PASS; progress~2m |
+| STEP10 | PASS; progress~2m, rise0.10m,13 assisted frames |
+| SLOPE15 | PASS; peak positiveX0.00877757707666782m |
+| HEADROOM | PASS; blocked, no assist/overlap |
+| TOO_HIGH15 | PASS; blocked, no assist/overlap |
+| WALL_SLIDE | FAIL; firstframe180 X0.29903810567665556m >0.298001m |
+| SPAWN_OVERLAP | Expected genuine INITIAL_OVERLAP before accepted state |
+
+All seven accepted scenes complete240steps, and two full runs repeat exact poses and original raw bits. Independent all-frame geometry/trajectory/request/gravity/support/budget proof passes except the named wallskin bound. No overlap and Zprogress~1m do not erase this failure. Actual Node22.22.0/esbuild source flow resolves29 owned source/0dist; all private modules pass syntax checks. No product source/build change occurred. Twelve actual/private-labelled refusal controls pass, along with complete accepted-state retention, separate rejected attempts, copies, getter0, step241, disposal and fresh reconstruction. Private cap/fault tests are not genuine public64scalarcap failures.
+
+Decoder imports no candidate. It independently reconstructs all original input bits/formulas, replays1687 accepted-state records and2364 actual hit witnesses and consumes819000LEbytes. Input1488bytes SHA256 feda47adb6facf25db155ea6ae7d25451d3bc6f2c214b21b94e71c8fc6c1b1ad; output817512bytes SHA256 ee25acf34dfece215992eca012e8abaf54b8feea24184799983a0bc0b4f84b74. Raw matches retained working run. First dirty failure remains; full canonical report is lossless gzip with separate-temp replay documented in native README.
+
+At180 the actual requested sweep is clear; full movement commits with wallgap0.0009618943233444m. At181 hitfraction0.1332839871635743/normal[-1,0,0] makes skin subtraction clamp travel0, preserving that too-small gap. **Inference:** subtracting skin only at collision cannot reserve skin before a preceding clear endpoint. This is a policy gap, not evidence of penetration or a query contract failure.
+
+**OverallNO-GO.** Combined CPU costUNMEASURED; conditional browserNOTRUN; actual ViewerNOTRUN; public controllerNOTIMPLEMENTED. No selective passing-subset measurement or relaxation of the original target. Latest observed Integration b92dae929e687db4cbbdb620e680fe5ca16d8b98 has querydd8 ancestry but lacks this new range and Viewer980/049a. Native evidence is ready for adoption once; failed model adoption does not establish controllerGO. Prior adopted code remains merged; integration validation pending under674.
+
+## Next question — bounded lookahead, PLANNED and UNMEASURED
+
+Keep the first model immutable. Next existing830 question: can an extra same-ray public query detect an upcoming contact early enough to reserve2mm skin without adding requested horizontal displacement? The first consumer stays the same developer walk/step preview. Public1064 and actual Viewer1065 remain downstream of full modelGO. Existing Issues already cover these boundaries; do not create a duplicate.
+
+Before any successor code, freeze a distinct additive examples/physics-character-lookahead-reference/** path, exact adopted parent, algorithm and input/output/trace/error proof in830. Reuse original8fixture bits, all240step behavior/geometry/request/gravity controls, query32/slide4/assist20 caps, exact8.33ms conditional cost and full raw decoding. No scalar kernel override, new public query contract, authored wallplane shortcut, backward depenetration or teleport. The proposed lookahead extends a nonzero slide request by a fixed0.02m along its unit direction; it is inspection only. Convert actual hit fraction/normal into travel distance, subtract normal skin, clamp committed distance to the original request, and slide only the remaining original request. A clear probe never commits the extension. Every committed prefix remains proved by a same-origin actual query.
+
+The exact rule for contact outside the request, zero/tangent closing, query-bound/error rollback and unchanged step-assist interaction must be frozen before implementation. The reference must reconstruct prefix/query evidence independently and keep the old firstwallfailure alongside its new results. No universal oblique-contact2mm guarantee is assumed from a0.02m lookahead. If any unchanged scene/control fails, record newNO-GO and do not run conditional cost/browser or public1064implementation. This proposed algorithm has not run.
