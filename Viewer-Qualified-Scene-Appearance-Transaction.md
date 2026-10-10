@@ -1,3 +1,43 @@
+## #1369 first-mount API code available; required graphics still blocked
+
+## Independent mounted source adoption — 2026-10-11
+
+- Actual Integration `0c2bfb5faac797e97f728609a5d29a4b6b24330b` adopts native `d59e3773` -> `2181c03e` from actual parent `e43885c9`.
+- ALL SEVEN native/adopted base and child blobs, added/removed line multisets and ordered sequences match. Current fixed shared source retains all seven blobs. No adapted mismatch.
+- Scope remains existing V2/nonempty or Viewport/empty-or-nonempty: one complete update, then accepted original document/TEN/material/light/source generation commit. No first mount or arbitrary switch.
+- Host File intent invalidates before admission; accepted File/inspection cleanup occurs only on success. Current summaries and Dispose order remain exact.
+- GPU backend blob `03d38aad82b796f4bc651de50e38349161aaf1ed`, barrel and README are unchanged before/after adoption. Root Curve scaling/F32 guards are preserved; GPU history is not replayed.
+- Current ignored Root JS and DTS lack `replaceNativeSceneAppearance`. This is source adoption only, not current build/runtime/UI/file/recovery qualification.
+- Original native FIRST source PARTIAL/allhidden oracle error and same-page remaining tail, FIRST compiled proof, setup/npm failures, loss/fatal/physical evidence retain their original provider epoch. No campaign replay or promotion to current Root acceptance.
+- GPU28618c1d complete-mount public code exists; required first graphics remain blocked under original IAB3/52215 denial. Full1369/1375 remain OPEN. No product publication or protected shared WIP changes.
+- Private proof: `evidence-1369-viewer/native/mounted/adopted-1369-mounted-{delta.json,core.md,host.md}` plus root/emitted/provider-isolation observations. Current Root qualification and release remain separate.
+
+[Independent source/code-stage check6101438725](https://github.com/barocss/barocss/issues/1369#issuecomment-6101438725) verifies clean GPU author **28618c1d2f0af8a703287ef593133d9bf0b3a297**, actual source/emitted declarations for `mountPrimitiveSceneFrame` and `mountPrimitiveViewportFrame`, ALL FIVE stage blobs and original API/file result SHA2d71b76af53f0871921028ff5d309976e5c1d8c0cbc6e85795b773decdab5a7c. Earlier783b0e72 remains a separate CPU-only checkout. [GPU receipt6100567808](https://github.com/barocss/barocss/issues/1375#issuecomment-6100567808) is CODE_BUILD_API_FILE_PASS / REQUIRED_GRAPHICS_BLOCKED: actualGL=false, rendererInstances=0. Missing-export statements below are historical at their exact inspected heads.
+
+No provider flow/build replay, first-target retry or product alignment occurred. Original IAB3/52215 denial persists. First material pixels/shader compile/late failure/loss/resources/disposal and arbitrary backend switches remain unqualified. Full1369/1375 stays OPEN;2181 mounted update proof remains unchanged, its exact shared adoption/currentRoot runtime/quality/release is separate.
+
+Private `native/mounted/next-first-mount-root-choices.md` prepares the actual renderer-null Viewer route: constructor mounts no backend, complete Viewport can cover empty/nonempty visible frames, one factory before accepted CPU/light/request commit. This is NOT a before-code freeze or implemented route. Other existing-backend transitions require separate ownership/recovery choices; CPU/refusal proof cannot establish first presentation or rollback.
+
+[Render1049 context rule6101122230](https://github.com/barocss/barocss/issues/1049#issuecomment-6101122230) requires comparing saved scale AND background with actual mounted constructor context before presentation/file/session commit. The four-field mounted Viewer request has no saved-file context override; no silent rescale, codec or fresh renderedOpen claim. No new Issue/Planner notice, external task reply, permanent Work/model/supervisor/cadence or product push/PR/publication.
+
+---
+
+## #1369 mounted-only replacement native complete — full first mount remains OPEN
+
+[Qualified mounted receipt](https://github.com/barocss/barocss/issues/1369#issuecomment-6101338549) binds native **2181c03e4f97178a642862cd5e09b9fc14794af1**, direct CPU parentd59e3773. BEFORE-code6100931262/Wiki97835e62 preceded SEVEN paths301insertions/20deletions/root+THREE disjoint transient lanes. Same-author pure dependency verified before code; actual sharedCPU adoption880e2373 independently ALL5native deltas/wholechild verified when received. Own GPU epoch/native actual is separate from stricter currentRoot guards/build/consumer acceptance.
+
+Public `replaceNativeSceneAppearance(existingdocV1):void` now updates ALREADY accepted V2(nonempty) or Viewport(empty/nonempty) with ONE actual updateFrame. Full originalDoc/Models/TEN/hidden native geometry stays authority; canonical candidate material/light metadata is owned before GPU and all source/pose/visibility/camera/material/light/SDKURL generation adopts only after success. Unsupported/no backend/V2empty refuses preGPU; no firstmount/switch/bootstrap. Existing1334 recovery identity/orderedcauses/unavailability unchanged. Accepted light and new full-inventory palette persist through frozen later routes; separate successful Mixed/Face loads reset their diagnostic override, preserving their own provider policy. Existing constructor ownership unchanged.
+
+FIRST Node22 Viewer library0/source219 ownsrc0dist/ALLpublished0src179dist. All7product27provider9Face+7native original input hashes and raw served source/compiled client bytes INITIAL=FINAL. FIRSTsource saved3normal10refusals+no-backend+2URL then TEST wrongEMPTY expectation for retained allhidden native inventory. Existing Viewerstatus correctlyREADY; original rawoktrue-with-error/tailmissing is PARTIAL, not complete/firstfailedcleanup0. ONLY failed/unrun SAMEpage tail passed: retainedCPUquery/newnonemptyViewport/V1guard/Dispose, no earlier3normal10refs2URLs replay/productrepair. FIRSTcompiled wholemain passed after private corrections BEFOREfirst execution.
+
+SourceANDcompiled FIRST realLoss/callerrestore retainedfullCPU/TEN/nativequery/light/materials, stickyGPUblock/no newuploads; lost deletion0 notclaimed. FIRST BOTH actual2blitfaults yielded exact publicCONTEXT class/frozen orderedrawfaultpair/same returnederror, hardwarefalse/unavailable/CPUkeep/fatalpixelreads0/liveDispose7zeroGL0; no fatalpixelrollbackpromise. Normal actualTextureconsumedafteruploads+singleblit recovery keptactual pixelBYTES/CPU/resources. Actualalternate-light-only changed pixels and observednormalizednonnullshaderuniforms; hiddenearlierdefaultSurface/Curve palette kept bytes acrossview.
+
+FIRSTcompiledphysical183015bytes5cases passed: realbutton/preset/drafts/ONEblit/nativeSourceTENoracle/signedzero/selection+TWO actualnonnullSDKreports clear (notall4 initialized), invaliddraft/realheld643byteFile stalereadNULL, FileOpenqualifiedV2 followedbyexplicitSAMEsource legacyloadNative forrealV1preGPUrefusal/provenancekeep, checkbox/Help/0materialallhiddenREADY/Viewportretry/currentnativequery/Dispose. Screenshotoriginaldetail visuallyinspected. TWO actualCLI consoles messages/errors/warnings0; ALL2ownedbrowsers2serversclosed/ports53123-53124no listener. Firstnpmwrapperlauncher+readonlymetadata-probe errors preserved beforefeature; sameexistingCLI/Chrome/runtime/ports/noinstall/no originalpolicydenyretry. Original testdraft review fixes/partialerror chronology unchanged.
+
+Evidence `evidence-1369-viewer/native/mounted/finalaudit.json` +final-evidence-review/immutableFIRSTscripts/results/partialremaining/audits/screenshot/consoles. Pure CPU helper and original server/fixtures/provider/config/root/WIP unchanged. Whole1369/1375 remains OPEN forcomplete firstmaterialmount/no-backend/arbitraryswitch/renderedfresh authoredOpen. Actualadoption of this new mountedincrement/currentRootnumericUI-file-recovery/release unverified; no productpush/PR/packagepublication/newWork/model/supervisor/cadence/external taskreply.
+
+---
+
 # #1369 mounted-only BEFORE-code freeze
 
 [Exact issue freeze](https://github.com/barocss/barocss/issues/1369#issuecomment-6100931262). This next increment is FROZEN after Issue/Wiki publication. Same-author qualified CPU parentd59e3773 is available in ownsource/emitted; shared CPU adoption absent at checked3867f274 is recorded separately. Full1375 firstmount remains unavailable.
