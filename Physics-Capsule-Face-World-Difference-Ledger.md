@@ -1,5 +1,13 @@
 # #1298 proposed source difference ledger
 
+## Execution started after exact CCD-00 adoption — 2026-10-10
+
+Actual local adoption #1280 is **b8d4fb1f74e977fe25fa3a7093fa807943f207e6**, parentded1ef68. Root compared all46native/adopted modes and blobs from native6bd3376d→43ea7abc:exact46/46. Native selectednegative-Xface GO and manifestaa80b2a2 remain; original firstTS18048/guardrepair retained. This does not establish fullWorldCCD/angular/friction/publicengineGO. Current composed checks stay **merged; integration validation pending**674/1254. Historical wholeCADindex freeze is not silently rewritten or replayed.
+
+**#1298 is implementing** in managed physics-capsule-world-1298 atb8d4fb1. [Before-code contract6097948886](https://github.com/barocss/barocss/issues/1298#issuecomment-6097948886) selects complete difference ledger and exacterrors. Three helper owners separate candidateparser/CCD/stagedworld, consumer/buildgraph/controls and independentreference. Onlynew examples/physics-rigid-capsule-face-world-reference/**; publicPhysics/root/lock/originalexamples untouched. Fullsourcefreeze/measurementcommit, affectedbuild/stricttypes, actualemittedfreeze precede ONE source/repeat/compiled-helper consumer. No numerictrial run yet.
+
+Exactliteralbox[0,0,0]/half[.001,1,1], identity orYyaw.2; halfdt1/240 admitted besideoriginal1/120; empty/absentjoints equivalent. Preserveoriginal eightdiscretepasses afterCCD. Any actualnonzerospin/orientationchange is immediate physicalNO-GO, no reset/clamp. Full/half compare finalbody/time/firstabsoluteepisodehit withowncursors1/2, notwholelaststate. Diagnosticsnullclear andzero-timehit remain distinct. Unknownexceptions propagate; copiedobserver failures preserveacceptedstate. Nextcontact/hinge cards1308/1309 still followtheir own actualdependency availability.
+
 Status: SOURCE-ONLY DESIGN. No candidate source, world, build or trial is created by this ledger. Implementation waits for exact #1280 adoption and the selected new base. Root must freeze this ledger, private interfaces, precedence, inputs, errors and diagnostic conventions before code.
 
 ## Immutable sources and start boundary
