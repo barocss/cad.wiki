@@ -332,3 +332,8 @@ The owner now explicitly asks concurrent independent implementation. Root comple
 ## READY parallel geometry authoring — #1272
 
 [Original indexed triangle normal generation](GPU-Triangle-Normal-Generation) freezes one new module and one new flow, separate source profile, original Number area-weighted indexed sums and ONE actual existing geometry provider. Existing admission refuses missing normals; fixed cloth and CAD providers have different authority. Independent geometry worker owns only these two new files in an isolated checkout, root retains public exports/manual/final gates. CPU work is READY; browser/renderer/consumer/publication stages remain separate. New Issue1272 number/title sent Planner once.
+
+
+## READY parallel atomic scene authoring — #1274
+
+[Atomic complete local TRS sampling](GPU-Engine-Atomic-Transform-Clips) freezes a complete local translation/quaternion/scale key and one caller-time sampler. Actual existing single-channel samples reject both +/-2000 intermediate worlds, while the simultaneous complete selected frame is valid at world0. A separate scene worker owns only a new module and flow in another isolated checkout. Root retains public exports/manual/final evidence; geometry1272 runs independently. Existing sparse clips/source0/kernels remain unchanged; no neutral-source workaround. CPU work is READY; graphics, consumer and publication stages remain separate. Planner receives only new1274 number/title.
