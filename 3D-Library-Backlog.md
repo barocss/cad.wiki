@@ -1,5 +1,13 @@
 # 3D library backlog and readiness
 
+## Current uniform Curve availability and next implementation — 2026-10-10
+
+#1089 merged at `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`; integration validation remains pending and Issue open. [Loader acknowledgment6093011203](https://github.com/barocss/barocss/issues/1089#issuecomment-6093011203). Exact native range `a2c647e3be7c46862775e3e277114dd0e71a7de5` → `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`,19 paths/18 child-equal blobs. The additive README conflict preserves the complete current SDK/#1114/#1131 content plus the exact native section. Actual maps29 and public neutral option validator confirmed by Loader. Reported Integration byte/SHA19 and syntax8 are adoption checks; affected build is in progress, not claimed passed. Native source/compiled/types/Three browser evidence remains separate.
+
+Existing #1138 code dependency is now available. Its final contract is frozen before product writes at the same actual clean parent716e8442, managed section-uniform-babylon-1138/branchcodex/issue-1138-section-uniform-babylon. [Final Issue freeze6093072766](https://github.com/barocss/barocss/issues/1138#issuecomment-6093072766), [complete Babylon contract](Loader-Section-Uniform-Curve-Babylon). Exactly17 paths/five unchanged originals, optional plain public adapter/full native result plus disabled Scene-registered LinesMesh, explicit owned color ShaderMaterial, right-handed caller Scene, exact camera, full original parents/dualUV authority,17sync+5transport refusals, source-before-dist/compiled/types/actual HTTP WebGL2/cold/lifetime flow. Helpers have disjoint7/4paths; primary6paths and all first gates. **Implementation starts after this Issue/Wiki freeze; no #1138 product gate or browser acceptance yet.**
+
+#1114 and #1131 are merged with their required integrated checks pending; their own original sources and receipts stay separate. #1129 authored feature availability is independent and does not expand #1138. After owned Babylon completion, audit the existing Pixi3D uniform roadmap slot against actual APIs/inputs before creating its bounded card. #801 remains held. Integration alone writes shared develop/root/lock/policy. No product push/PR/npm/deploy/release. Earlier availability/preparation text below is retained as history.
+
 ## Current #1114 local adoption — 2026-10-10
 
 **Merged; integration validation pending; Issue remains open.** Exact merge `95670728f65356ecfe829504a71314344fde3da3` has parents `b92dae929e687db4cbbdb620e680fe5ca16d8b98` and native child `6ffe31275841f2864334382829cc5d3407b1f46c`. Immutable native range: `1713840d7d0b34239580dbcac29aab3635b79ee0` → `6ffe31275841f2864334382829cc5d3407b1f46c`.
