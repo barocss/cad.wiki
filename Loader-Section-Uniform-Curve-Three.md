@@ -205,3 +205,7 @@ Worlddegree4/wholeoriginaloneCurve source0/mm remains separated from originalSur
 4. One headedHTTP/WebGL2worldline andfull CPUcontext/readout/cold reopen/refusalretention/disposal/callersurvival.
 5. Exactclean nativeparent→child/firstfailures/sole674handoff; Integrationmergedcode andlaterverification trackedseparately.
 6. Externalnpm/packed acceptance remains separatelyauthorized;801held.
+
+## Current Root compiled checkpoint — 2026-10-10
+
+Exact local adoption **716e84428bd0f5145b6c6aac9c0a63254b14a5fa** makes the optional loader and public option validator available for1138. [Root receipt](https://github.com/barocss/barocss/issues/1089#issuecomment-6093142941), [remaining source/browser checks](https://github.com/barocss/barocss/issues/674#issuecomment-6093142945). Current Node22 affected build and one existing compiled whole-section/HTTP/CPU-disposal/type checkpoint passed first:159 emitted own JS/sourcefallback0,151 own declarations/diagnostics0, matching maps29 and actual target presence. Host3pairs/peak2/live0/caller0/16sync+5async refusals/HTTP4/progress3 are separate from two focused runtime pairs. Full original5 files/parents/dual dimensionless UV and whole native proof matched. Native source158/dist0/browser pixels/GL proof remains historical; current source/browser checks remain pending. No full parent/UV visualization, physicalGPU/constructor allocation fault/all-entry runtime/packed/release claim follows.
