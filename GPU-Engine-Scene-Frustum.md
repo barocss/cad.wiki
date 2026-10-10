@@ -54,3 +54,8 @@ Support: inward unit plane intervals of original Number world AABBs against orig
 Ready for sole Integration's serial adoption of this exact immutable delta. Native completion does not close required integrated validation. Next own E5 implementation assessment proceeds immediately: original caller-time quaternion rotation keys, using working literal source rotation and actual complete-scene FRAME refusal controls; no waiting on unrelated consumers.
 
 Native Issue receipt: [6096176405](https://github.com/barocss/barocss/issues/1223#issuecomment-6096176405). Immutable sole Integration handoff delivered once; delivery acceptance does not mean read/adoption.
+
+
+## Exact local code adoption — integration validation pending
+
+Sole Integration delivered merge5964c276c90c8537df246def5d6346ce55006c05 for exactnativeb1085b34->6f242adf. GPU independently checked native ancestry and all FOUR final module/index/manual/example blobs equal. Stage **merged; integration validation pending** under674. No native receipt replay; actual currentRoot/consumer/GL/publication remain UNRUN. Rotation1227 proceeds from its own fixed clean parent.
