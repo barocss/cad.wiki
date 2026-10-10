@@ -28,7 +28,7 @@ Under `packages/barocss-cad-interop/` only:
 5. `examples/source-curve-knot-insertion-native-contract.ts`.
 6–13. `examples/source-curve-knot-insertion-native-data/` with the eight exact filenames below.
 
-Root owns manifest/README/first gates/commit/Issue/Wiki. SDK writer owns one file; verifier writer owns one; typed consumer/data writer owns nine. All are on the same isolated immutable parent and must not revert others. Writers run static syntax/diff only, then STOP. No root barrel/CAD/SDK renderer/transport/old codec/lock/policy/dependency/old example changes. Root freezes the exact40-line suffix SHA5c7be67d7cf34b124f0f1ff434b4e5e5f7a69ca0107b13d44744b1bba69d34f5; original full parent README is preserved.
+Root owns manifest/README/first gates/commit/Issue/Wiki. SDK writer owns one file; verifier writer owns one; typed consumer/data writer owns nine. All are on the same isolated immutable parent and must not revert others. Writers run static syntax/diff only, then STOP. No root barrel/CAD/SDK renderer/transport/old codec/lock/policy/dependency/old example changes. Root freezes the exact40-line suffix SHA0448eda99859e5243ab9d1bdf1230c56dcae4cce2c3373e164a54fdca01027bb; original full parent README is preserved.
 
 ## Exact two functions and four output fields
 
@@ -130,6 +130,8 @@ Root freezes13 paths, full parent README plus exact suffix, current38 maps plus 
 Product/native completion, exact scoped local adoption and current composed #1254/#674/SaveOpen/recovery/release remain distinct. Root commits exact clean parent→child/13 paths and posts ONE live674 native handoff. Integration alone adopts current full README suffix/new optional map while preserving later entries; close only after exact scoped adoption under current lifecycle. #801 HELD; no product push/PR/npm/deploy/release.
 
 Publication baseline: no product code written or function/build gate executed. Writers may now implement only their assigned paths, Node22 syntax/transform/diff ONLY then STOP. Root owns FIRST functions and all semantic gates.
+
+Before-product-write documentation correction: the same40-line README suffix now describes the fixed optional reader and example; draft/proposed wording removed. Initial draft SHA5c7be67d remains in preserved external draft. Final suffix SHA0448eda99859e5243ab9d1bdf1230c56dcae4cce2c3373e164a54fdca01027bb. Public functions remain UNRUN before code.
 
 [Before-code freeze](https://github.com/barocss/barocss/issues/1362#issuecomment-6099974655).
 
