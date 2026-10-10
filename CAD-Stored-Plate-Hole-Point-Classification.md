@@ -1,0 +1,31 @@
+# Stored-Rational Plate-Hole Solid XYZ Material Classification
+
+Status: next source-backed child after native-complete1176/1177. No new Issue, implementation or executed query yet. Roadmap BREP-05/07/09 under535 and product503. This prepares curved material predicates for actualBoolean, notgeneralBoolean completion.
+
+## User outcome and actual gap
+
+Given the real qualified stored-rational plate-hole Solid and a finiteoriginalXYZpoint, return inside, outside or boundary of its actual MATERIAL. A point inside the through-hole is outside material even on a cap plane. Ring/wall/cap/outerplane contact must use actualnativeidentity. Preserve the entire original Solid/bundle/parentreport/source and certificate.
+
+Native1177 qualifies one stored curved boundary family. Existing1105 integer-cell pointclassifier requires an AxisBoxSolidBoolean parent;1098 works in V-linear originalUV trims. Existing650 admits onlystrictconvexdegree1Lineouter/innerloops. ExistingclassifyXYCirclePlanarFacePoint uses Math.hypot against authoredradius with1e-7 boundary/plane tolerance; it neither classifies1177XYZmaterial norcertifiesits storedrationalring. These unchangedproviderscannotreplace the newpredicate. Scopedsource/Issueaudit found no storedplateholeXYZclassifier.
+
+## Exact stored-ring predicate
+
+Read actualbottom ring fromqualifiedcertificate and retainedCurve, notanalyticradius ormesh. Storedright/left/top/bottom cardinalcoordinates yield separateexactrx+/rx−/ry+/ry−. Selectquadrant byexactquery-minus-storedcentre signs. Decode finitebinary64 values to exactfractions using unchangedrequest-localSectionRationalContext. Normalize nonnegativeX/Y by the selected storedaxisradius. No iteration/nativeD0/ray/epsilon/snap.
+
+If X>1 orY>1, pointisoutsidehole. If X+Y<1, itisinsidehole. On X+Y=1 onlycardinal(1,0)/(0,1) areringboundary; otherpointsareinsidehole. For X+Y>1 use positive-branchconic
+
+F=(X+Y−1)^2−4*w^2*(1−X)*(1−Y).
+
+With storedpositiveweightw, F<0/0/>0 meansinsidehole/ringboundary/outsidehole. Derivation: rationalquadraticbarycentrics lambda0=1−Y,lambda1=X+Y−1,lambda2=1−X; positivebranchlambda1^2=4*w^2*lambda0*lambda2. Its strictmonotonicity separates the actualcurve. Do not useX^2+Y^2=1: storedw is dyadic, notexactsqrt(.5). NoncardinalD0roundedcoordinates neednotlieexactlyonthestoredconic.
+
+## Product material and boundary provenance
+
+Outside rectangle orZslab0..T meansoutside. Withinclosedrectangle/slab, holeINTERIORmeansoutsideincludingZ0/T apertures. Ringmeansboundaryin theslab; atZ0/T includeactualcap/wall junction. RemainingXY ismaterial: outerplanes/capsmeanboundary, otherwiseinside. UseactualnativeFace/Surface/sourcecontext IDs; preservewallseam andselfloopidentities. Freeze whetherCurve/Vertexboundaryprovenance isreturned beforecode; donotclaim a projection/nearestpoint orgeometryparameters werecomputed.
+
+## Prepared input/work/ownership and verification
+
+Candidateprofile<=8finiteXYZqueries withboundedexplicitIDs, no coordinate conversion. Fast exactbboxexit permitsfarfinitepointswithoutfloatarithmeticoverflow. OriginalPoint/-0bits retained. ReturnfullqualifiedSolid/request/queries/proof/classifications/counts, andvalidate byactualparent once plusexactqueryreplay. No fakeAxisBox report oroldqualityflagmutation. FreezeexactAPI, fields/options/limits/error/fraction/file/identity/boundary/workcontract beforecode. Snapshot/getter0/strictdata/atomicfailure followsexistingownedpolicy; reuseunchanged200000operation/200000GCD/8192bit arithmeticlimits.
+
+OneaffectedCADbuild/newactualsource/wholeSolid/request/queries/independentrationalproof/file/cold/owned/publiccompiledflow atcleanimmutableHEAD. Independentcontrols: allfourcardinals; centreapertureoncap; cap/ringjunction; rectanglecorners/outerplanes; lowerchord; strictlyinside/outsidecurvedbranches; positiveheightends; signedzero/farMAX; actualroundednativeD0query withnonzeroEXACTF so itisnotfalselyboundary. NativeD0 isonlya separatefixturewitness, notqueryauthority. Source/report/query/implicitfraction/provenance/count/germ tamper andlimits refuseatomically; priorfiles unchanged. WholeJSONmustpreserveoriginalcoefficientandquerysignbits. This ispreparedfeasibility, notexecutedproof.
+
+Ownnewnativeleaf/additiveindexREADME/newcad-nurbsdemo inownedimmutableparentcheckout; existing1177/section/oldclassifiers unchanged. SoleIntegration adoption/execution andconsumer/render/STEP acceptance remainseparate. Afterwardsproceedtoactualcurvedoperandintersections/trims/materialBoolean perPlasticity roadmap; classifyingonefamily doesnotimplementplate-minus-cylinder.
