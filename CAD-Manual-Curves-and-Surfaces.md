@@ -1333,3 +1333,8 @@ The actual newly generated MAIN pole2 is edited through unchanged1134 and cold c
 Scope is complete-source structural authoring and local native observation. No global shape/binary64 error, G1/G2, topology/Solid/manufacturing/editor/renderer/persistent topology or publication acceptance. Sole Integration adopts this exact delta once: two new leaf/demo blobs exact, compose additive index/README preserving mesh1348 if needed. Notify exact local merge immediately;1254/674 current-root and consumer checks separate. Planner handles once-only qualified GPU/Loader availability. No product push/PR/npm/deploy/release or broad campaign.
 
 Next independent source-only candidate is complete-source degree4/5 Surface U/V knot insertion under537, reusing the same admitted strip kernel. Source/flow/math plans are being prepared; no Surface Issue/API/code/native pass is claimed yet.
+
+
+## Exact local1353 adoption — 2026-10-11
+
+Sole Integration adopted ed5084bc→6be84ff2 at `d9a4a6203b5c9f4f2114b7fb329a1a024083551a`. Two new leaf/demo blobs match exactly; native additive index/README groups are preserved in the full current files alongside1348/all existing APIs. Status: merged; integration validation pending. Complete-source Curve structural authoring is available; actual consumer and current-root screen/file/recovery1254/674 acceptance remain separate.

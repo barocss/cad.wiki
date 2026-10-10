@@ -1,3 +1,13 @@
+## Current exact adoption receipt: #1322 and #1337 scoped implementation closed
+
+This receipt supersedes older adoption-pending status only for these two native increments. SoleIntegration adopted #1322 at `22a2600375062735fd7eabe07ef42bd4b0ba2e9f` (native `3cc3669f` to `6f346e5f`) and #1337 at `3b333c766ea5ef25221b030d20c2ca3ca929d3b8` (native `6f346e5f` to `80c83c70`). Every native parent and child blob in each four-path delta was independently checked. Evidence: `evidence-1358-viewer/adopted-1322-1337.json`.
+
+[#1322 qualified closure](https://github.com/barocss/barocss/issues/1322#issuecomment-6099544751) and [#1337 qualified closure](https://github.com/barocss/barocss/issues/1337#issuecomment-6099545155) follow #1254/#674. #1322 retains its composite native receipt6099319762: original File implementation and normal flows plus the later qualified GPU/Viewer recovery fix. The original failed recovery counter was not saved; its first logs and separate cleanup remain unchanged. #1337 retains its original saved-byte proof and first filename-test failure plus same-page remaining checks. No author campaign was replayed for adoption.
+
+Current shared-head numeric, UI, file recovery, and release checks remain separate and unrun. #1343 adapted adoption is under bounded semantic review; this receipt does not claim all four native child blobs equal for #1343.
+
+---
+
 # Viewer original source download — #1337
 
 BEFORE CODE freeze [6098657328](https://github.com/barocss/barocss/issues/1337#issuecomment-6098657328). Latesthuman asksparallelimplementation. Parent1322PARTIAL6f346e5f, itsrequired1334GPUgate remainsopen; no false1322completion/nativehandoff.

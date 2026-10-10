@@ -1,3 +1,11 @@
+## #1343 adapted keyboard adoption independently qualified
+
+SoleIntegration commit `b8c79f17b708970924f0aa88125734a8cb440e73` adopts the exact native keyboard helper and callback block onto Root's older Face host. Independent review checked current four adopted file blobs, exact underlying whole/parent frame and accepted-view scope routines, default-prevention/error semantics, canvas focus, and disposal before Viewer. The app/HTML/README are adapted; their whole native child blobs are not equal. Absent #1268–#1318 features remain unclaimed. Evidence: `evidence-1358-viewer/adopted-1343-semantic-qualification.json`.
+
+[#1343 independent qualified receipt](https://github.com/barocss/barocss/issues/1343#issuecomment-6099644137). The Issue was already scoped CLOSED by parallel Integration; no reopen or repeated close was performed. Native `5a3b3288` /6099044486 source/compiled flows and first TEST failure plus only-remaining correction remain immutable. Current composed-head build and numeric/UI/file/recovery checks are separate and unrun under #1254/#674; no release acceptance.
+
+---
+
 # Qualified Face focused keyboard framing — exact BEFORE CODE contract
 
 READY independent implementation. Latest direct human explicitly requests parallel implementation. New qualified Face paths are disjoint from1337 NativeReplacement paths. Root has immutable author1337 checkpoint80c83c70b6ff9aaf4c663b39a056da48dbdbe378/directPARTIAL1322parent6f346e5f.1337source main+physical passed; remaining newdownload loss/failure checks pending in a separate helper lane. Neither1337nor1322 is claimed fully complete here.1322required1334primitive recovery failure remainsOPEN. This Face target never substitutes for the failed native path.

@@ -1,3 +1,43 @@
+## #1365 exact BEFORE-code freeze
+
+Exact Issue contract published before product code: `Viewer-Qualified-Face-Tree-Iso-Curve`. Immutable parent1358 `a26559909fb767fafea7ebf9a7019222ef74346e`. Four example paths; one public original Surface extraction after explicit native axis/parameter/fullSource+five-Model+Face qualification. Whole copied CPU Curve/result and finite native observation table; no marker/trace or Curve GPU layer. Separate core helper, host app/HTML and private actual driver lanes run together. Existing provider source/emitted API and CPU readiness available; current sharedUI is not an approval gate. Actual helper/UI/loss acceptance remains unrun until stable clients and INITIAL fingerprints.
+
+---
+
+## Current #1358 native implementation complete; exact adoption separate
+
+[Qualified native receipt6099748336](https://github.com/barocss/barocss/issues/1358#issuecomment-6099748336). Immutable `a26559909fb767fafea7ebf9a7019222ef74346e`, direct parent `eb00c34c`. Four example paths105 insertions/9 deletions. Exact BEFORE-code6099516981/Wikibb5763f and actual old-host repro precede implementation.
+
+Strict RGB-first/full current tree ref+whole Source0/Model/Face qualification, Object.is no-op/signed-zero behavior, one public whole-scene parent RGB admission, source/tree contextual actions and internal summary full-Face scope are implemented. Original native inspection survives display color; changed-only ephemerals clear. Source/compiled INITIAL clients and current provider/fixture hashes unchanged.
+
+Executed source main first result recording exceeded the unchanged4MiB limit. Original first script/413log retained; no first full completion inferred. Recording-only compact retry passed33 refusals/copy/no-op/2+6 original Models/recoverable faults/actual held URL policy with exact in-memory comparisons. FIRST compiled physical five actions preserve18 nonnull reports per selected-node stage, focus/filter/draft/current hidden parent; same RGB keeps screen reports and no admission, changed RGB clears ephemerals without new sample/pick. FIRST source+compiled loss and FIRST compiled exact recoverable cause plus proper ordered double recovery failure pass. Live unavailable is distinct from actual hardware loss; CPU retains, GPU/color including no-op refuses, fatal pixels are not read. Normal/live Dispose seven0/GL0, TWO actual CLI consoles0; all2 own browsers and3 server executions closed. `evidence-1358-viewer/native/finalaudit.json` preserves full chronology and limits. No package/provider build, old campaign replay or product repair.
+
+#1358 remains OPEN for independent exact serial adoption under1254/674. Current Root numeric/UI/file/recovery/release and old1080 anomaly remain separate.
+
+## Next prepared bounded requirement #1365
+
+[#1365](https://github.com/barocss/barocss/issues/1365) [[Viewer-Qualified-Face-Tree-Iso-Curve]]: original current Surface parameter iso-Curve properties and finite native observation table. Existing public extraction source/emitted API and bounded CPU source/compiled controls are available; no mounted GPU Curve/trace promise. PLANNED/contract preparation only. Exact helper/host/DTO/lifetime/path/actual freeze before code from immutable1358 parent. Root+three useful native helper lanes; no Root approval/assignment/current integratedUI wait.
+
+---
+
+## #1343 adapted keyboard adoption independently qualified
+
+SoleIntegration commit `b8c79f17b708970924f0aa88125734a8cb440e73` adopts the exact native keyboard helper and callback block onto Root's older Face host. Independent review checked current four adopted file blobs, exact underlying whole/parent frame and accepted-view scope routines, default-prevention/error semantics, canvas focus, and disposal before Viewer. The app/HTML/README are adapted; their whole native child blobs are not equal. Absent #1268–#1318 features remain unclaimed. Evidence: `evidence-1358-viewer/adopted-1343-semantic-qualification.json`.
+
+[#1343 independent qualified receipt](https://github.com/barocss/barocss/issues/1343#issuecomment-6099644137). The Issue was already scoped CLOSED by parallel Integration; no reopen or repeated close was performed. Native `5a3b3288` /6099044486 source/compiled flows and first TEST failure plus only-remaining correction remain immutable. Current composed-head build and numeric/UI/file/recovery checks are separate and unrun under #1254/#674; no release acceptance.
+
+---
+
+## Current exact adoption receipt: #1322 and #1337 scoped implementation closed
+
+This receipt supersedes older adoption-pending status only for these two native increments. SoleIntegration adopted #1322 at `22a2600375062735fd7eabe07ef42bd4b0ba2e9f` (native `3cc3669f` to `6f346e5f`) and #1337 at `3b333c766ea5ef25221b030d20c2ca3ca929d3b8` (native `6f346e5f` to `80c83c70`). Every native parent and child blob in each four-path delta was independently checked. Evidence: `evidence-1358-viewer/adopted-1322-1337.json`.
+
+[#1322 qualified closure](https://github.com/barocss/barocss/issues/1322#issuecomment-6099544751) and [#1337 qualified closure](https://github.com/barocss/barocss/issues/1337#issuecomment-6099545155) follow #1254/#674. #1322 retains its composite native receipt6099319762: original File implementation and normal flows plus the later qualified GPU/Viewer recovery fix. The original failed recovery counter was not saved; its first logs and separate cleanup remain unchanged. #1337 retains its original saved-byte proof and first filename-test failure plus same-page remaining checks. No author campaign was replayed for adoption.
+
+Current shared-head numeric, UI, file recovery, and release checks remain separate and unrun. #1343 adapted adoption is under bounded semantic review; this receipt does not claim all four native child blobs equal for #1343.
+
+---
+
 ## Parallel readyimplementation1337 /1322actualprovider1334 separate
 
 Latesthuman explicitlyrequestsparallelIMPLEMENTATION. [1337freeze6098657328](https://github.com/barocss/barocss/issues/1337#issuecomment-6098657328) [[Viewer-Original-Source-Download]] fourNativeReplacementexamplepaths acceptedOriginalSourceCPUbytes/hash/Filedownload+actualhealthyreopen/publicAPIready/root+3helpers/parent1322PARTIAL6f346e5f. Thisoverridesolderone-feature/completed1322handoff sequencing onlyforindependentcode. #1322 recoverygate#1334 remainsFAILED/OPEN; no phantomfatalGPUAPI/statusfabrication/altmodeacceptance/nativecomplete/Rootapprovalwait. Eachincrementstatus/actual/handoff separate; source-nativebyteportabilitynotprojectSaveAs/history/release.

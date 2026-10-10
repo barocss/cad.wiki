@@ -1,3 +1,141 @@
+# #1325 FINAL neutral product before-code contract
+
+Root final public-product contract; actual private A/B passed6099622620/Wiki38b0b66. PrivateThree LaneC is separate readiness in progress under6099648420 and is NOT a public neutral SDK dependency. Product/API/source-emitted/DTS/build acceptance remains UNRUN at publication. This authorizes exactly12 isolated owned paths below; no renderer SDK widening. Three static writers can finish their private files and then own disjoint public SDK codec/reader/verifier paths. Root owns package map/README/FIRST all product functions/builds/types/commit/handoff/IssueWiki; no Planner approval.
+
+## Fixed immutable baseline and authentic inputs
+
+Clean native parent **aa25a3653922cd50637d5564a7604b2e635a2b44**, branchcodex/issue-1325-qualified-body-mesh, managed `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`; native1348 adoptiond6b552f9→aa25 exact5blobs. Node22offlinefrozeninstall0/empty stderr, easylogic,11362trackedSHA/current38development+publishedmaps/ownCAD+interopDISTabsent. New product leaf adds39thmap, no rootindex/CAD/GPU/sharedroot/lock/policy changes. Root beforeproduct gates checks11360unowned(the38mapmanifest+READMEtwoownedexistingfiles)/alloldmaps/new12frozenpaths/exactREADME suffix/sixpins; source gates before ownDIST. Other module develop advancement does not alter this parent.
+
+Six authentic disk inputs remain exactly6099370117/6099622620 main/edited/single.mesh-request/result.json under native author demo-output; total11288189B. Main/edited result2783390/2806407B exceed old2MiB Body codec; single986547B. Requests retain full body/options provenance; results EXACT8fields body/options/packet/edgePaths/faceSamples/renderChunks/proof/report. Both fullModels[16,2]/18originalobjects/sources/topology/6Faces12Edges/globalauthority/Usepcurve/material/nativeC0null retained. No input regeneration or reduced donor. Edited18individualY+1/XZunchanged.
+
+## Exact12ownedpaths, writer partition
+
+Under packages/barocss-cad-interop:
+1 src/qualified-body-boundary-mesh-json.ts — codecwriteronly.
+2 src/qualified-body-boundary-mesh.ts — reader/types/projectionwriteronly.
+3 package.json — RootonlyONEadditiveoptional development+publishedmap.
+4 README.md — RootonlyFULLcurrentprefix+EXACT suffix fromexternalproduct-readme-suffix.txt, no rewrite.
+5 examples/qualified-body-boundary-mesh-verify.mjs — verifierwriteronly.
+6 examples/qualified-body-boundary-mesh-contract.ts — sameverifierwriter.
+7..12 examples/qualified-body-boundary-mesh-data/{main,edited,single}.{mesh-request,mesh-result}.json — verifierwriterliteralbytecopyonly.
+
+Oldqualified-body-json.ts READONLY immutableSHA451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683. No new engine, adapter, dispatcher, transport, public serializer, nativecompiler/cap increase or oldexampleimport. Worker Node22--check/esbuild.transform syntax/diffONLY thenSTOP; no exportinvocation/provider/build/browser/source/emitted/gate calls. Root owns FIRST. Allsamebranch/pathsdisjoint; do not revertothers.
+
+## Public API and roles
+
+Optional import `@barocss/cad-interop/qualified-body-boundary-mesh`; developmenttypes+import ./src/qualified-body-boundary-mesh.ts, publishedtypes ./dist/qualified-body-boundary-mesh.d.ts/import ./dist/qualified-body-boundary-mesh.js; rootbarrel unchanged. Exactly two functions:
+
+`parseBaroCadQualifiedBodyBoundaryMesh(text:string,options:BaroCadQualifiedBodyBoundaryMeshOptions):BaroCadQualifiedBodyBoundaryMeshRead`
+`readBaroCadQualifiedBodyBoundaryMesh(input:unknown,options:BaroCadQualifiedBodyBoundaryMeshOptions):BaroCadQualifiedBodyBoundaryMeshRead`
+`BaroCadQualifiedBodyBoundaryMeshOptions = {unitsPerMillimeter:0.001}` required explicit. Safe own descriptor-copied options must have exactly ONE unitsPerMillimeter literal .001 before expensive native work. Missing/wrongkind/wrongscale/unknown keys INPUT; getters/hidden/symbol/foreignprototype/cycle ownfailOWNED/BUDGET accordingactualdedicatedcodec. No variablepositive-scale promise.
+
+Result EXACT5fields `{native,validationReport,profile,sourceText,projection}`. Native is independently copied completeactualCAD QualifiedTranslatedStripBodyMeshResult; actual public whole `validateQualifiedTranslatedStripBodyMesh` returns reportONLY once per eligible call. Retain separateactualreportcopy equalnative.report, exactsourceText parse ornullowned. No trusted mutable read token or separate unchecked projection export. Independently copied native completepacket/edgePaths/fullFaceSamples/proof retains parentrestrictedBodycertificate andnativefalseLoader/renderer/newSolid/globalerror/manufacturingflags.
+
+Deepfrozenprofile schema `barocss-qualified-body-boundary-mesh-ingestion` version0, nativepacket/report discriminators `barocss-qualified-translated-strip-body-mesh`/`barocss-qualified-translated-strip-body-mesh-report` v0; unitsPerMillimeter.001/authoredXYZ/noaxisconversion/native mm/native UVdimensionless/facetnormalsapproximate/independentCPUdataGC; readonlynestedlimits/capabilities. Capabilities ownqualifiedmeshtrue/rendererneutralprojectiontrue butrenderer/url/byteinput/publicserializer/dispose/genericSolid/Boolean/globalError/meshEmbedding/newSolid/manufacturing/exchange/publication false. Nativepublicqualityfields are unchanged; profile is outside native.
+
+Projection EXACT3fields `{unitsPerMillimeter,chunks,measurements}`. All6chunks exactFaceorder/id/role/orientation/supportRef(independent). Chunk fields `{faceId,role,orientation,supportRef,positions,normals,nativeUV,indices,authorityIndices,faceSampleIndices,triangleIndices,nativeQuantizationGapsMM,conversionMeasurements,metadata}`; F32positionsfrom alreadyquantizednativepositionsMM*.001/F32unchangedfacetnormals/F64originalUV/U32local-and-remapindices/F64nativegap. Metadata declaresauthoredXYZ/rendererunits/native mm/.001/dimensionlessUV/actualchunknormalSource/approximatefacets. Full authority, samples/cache/proof stayinnative; no duplicatefullnativewrapper inprojection. Perchunk conversionMeasurements contains independent percornerextraScaleUploadGapsMM,totalDisplayToAuthorityGapsMM,normalUploadGaps; maxima fornative/extra/total/normal plus trianglearea/winding observations retained. Aggregate sixFacecount/cornercount/trianglecount/maxseparate gaps/nativeD1counts/providerCalls0/nativeD1Calls0/noresampleweld/no globalcert. CPUproducer telemetry is notnative storedreportcounts.
+
+No mutableinput/native/report/projection/crosscall referenceintersection; onlydeepfrozenprofile may share. Newly owned typedbuffers, supportRef/maps/metadata/gaps notborrowedfrom outputnative. Mutatingone result/native/report/typedbuffer cannotchangeanother or literalinputs. Every projectedposition finite; nonzerof32 underflow/trianglecollapse/winding/Face association refused. Orientation/indices notflipped; no weld/resample/normalrepair/D1 call. Do not inherit native1e-7 limit for additionaluploadgap. Measured selecteddonor gaps6099622620 main2.3510330389849488e-6/edited2.3276357876976297e-6/single1.0042818860861344e-6mm, nativequant0/normalupload0; these are observations only, nogeneralerrorbound.
+
+## Dedicated strict family, errors and passwork
+
+Codec algorithmexactmeasuredprivatemesh-json.ts with ONLY family/publictype/errornames adapted; separatefrozenLIMITS4194304UTF8/UTF16/canonicalnative+newline/values4194304/depth64/record64/array8192/string262144/key128. Compactnativecanonical includes -0+newline; nativeinput/resultcapdoesnotconstrainexpandedpublicprojectionDTOor5.5MiBprivateaudit. Descriptor-before-value/densearray/plain/nullrecord/getters0/no symbols-hidden-cycle-unsupported-nonfinite/validscalars/decodedduplicate/-0/peroccurrenceacycliccopy, nouniversalProxypromise. OldBody2MiB1Munchanged, nativeparentBody2MiB/sourceboundsunchanged. Nativewholevalidation/internal rebuildwork is distinct fromonecodecpass.
+
+Public `BaroCadQualifiedBodyBoundaryMeshReadError`/DiagnosticCode exactlyINPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE, boundedmessage<=1024; exactnativeorowncause. TopkindINPUT, codecactualcodes, exact8shape/packet+reportschema/versionSCHEMA; actualproviderownedrefusalswrappedNATIVE originalOWNED/BODY/OWNED causeidentity. Publicprojectionerror `BaroCadQualifiedBodyBoundaryMeshProjectionError`, codeSCALE/FLOAT32/ASSOCIATION/TRIANGLE pluspath<=1024, measuredprivateguardsunchanged. Fixedoptionswrongscale mapsINPUTbefore native, not an invented actual unsafe-provider refusal. No unsafe valid .001negative control is currentlymeasured; report this honestly; do not manufacture one or run native31negativecampaign.
+
+## ONE bounded product flow and exact ledger
+
+Main→edited→single, each EXACToriginalresult publictextparse→publicownedread→private signednativeonlysave/reopen publictextparse =9successes/9directmatchingwholevalidators per source/emittedmode. Request6pinsbindsamewholebody/options; privatefiles reproduceEXACT3originalnativebytes/SHA using-0+newline; no publicserializerAPI. Allwhole8fields/report/nativeD1Union/UV/Face6/typedbuffers/projectiongaps/bitpaths/copyrefs/profilefreeze/inputSHA/sourceText checked; all3admissionspercaseindependent. First actualfunctions areRootonly; no extra initialnativewhole calls. No engine imports in neutral ordinarypublicgraph.
+
+Exactly16productrefusals, acceptednative/report/projection/value/reference/signstate retained aftereach:1parsewrongkindINPUT;2readwrongkindINPUT;3optionsscale1INPUT;4optionsgetterOWNED/getter0;5malformedJSON;6decodedduplicatekeyJSON;7rawUTF16>4MiB;8rawUTF8>4MiBwithinUTF16;9wholeenumerablegetterOWNED/getter0;10wholeancestorcycleOWNED;11packetwrongSchemaSCHEMA;12reportversion1SCHEMA;13authorityremap toexistingdifferentvertexNATIVE;14missing6thchunkNATIVE;15C0reason appendchangedNATIVE;16Body sourceappendspaceNATIVE exactcausechain. Last4usefreshmainresult+oneproviderattempt each; exactly13directnativeattempts=9success+4refusal per mode. WrongAPI/options/codec/schema guardshave0nativecalls; ledgerlabelsactualguardphase/precondition, notinventednative counters. Retain trueFIRSTfailure/refusal, one narrow verifier repairifneeded; stopunexpectedcandidateacceptance ratherthansearchmany mutations.
+
+Root beforeownDIST sourcegraph ordinarypublicimports/noaliases/nooldexamples/exportmap39/peer0; actualCPU/nativefileflow source0dist thenaffectedCADbuild/type+interopbuild/type/lintfivegates; actualemittedpublishedJS zeroownsourcefallback andstrictselectedDTS(no tsx/transpile fallback) matching newfunctions/options/result/chunktypedvectors/nativeMesh types. Source/emittedfullsignedJSON Object.is comparisons/native9publicresults/projections/actualreports/fileSHA/-0/originalmodelsource/immutablelimits have0mismatch; no nativeID/numeric/certnormalization. Typegateincludes literalwrongscale compile-time error andruntime actualINPUTwrongscale. Avoid fullrepo/producer/testcampaign. Nativeauthor scope/currentcomposed1254/674/release separate. Record exact12paths/parent→child/allunownedoldmaps unchanged/generatedevidence FIRSTgates/Issue+ONE674; sendcleanimmutablehandofftoIntegration preserveCURRENTFULLREADME+exactsuffix/allcurrentmaps. Integration onlywritesdevelop; closeonlyafterexactadoptionunderexistingpolicy. #801HELD; no productpushPRnpmdeployrelease.
+
+[Actual before-product-code freeze](https://github.com/barocss/barocss/issues/1325#issuecomment-6099713101).
+
+### Exact additive README suffix
+
+```md
+
+## Qualified translated-strip Body boundary mesh
+
+The optional `@barocss/cad-interop/qualified-body-boundary-mesh` entry reads complete native mesh results and prepares six independent CPU display chunks.
+It uses the native whole-result validator. It retains the complete Body, original source Models, authority packet, Edge paths, Face samples, proof and report.
+
+```ts
+import { parseBaroCadQualifiedBodyBoundaryMesh, readBaroCadQualifiedBodyBoundaryMesh } from '@barocss/cad-interop/qualified-body-boundary-mesh';
+const read = parseBaroCadQualifiedBodyBoundaryMesh(text, { unitsPerMillimeter: 0.001 });
+const copied = readBaroCadQualifiedBodyBoundaryMesh(read.native, { unitsPerMillimeter: 0.001 });
+```
+
+Both functions require the explicit fixed `0.001` scale. Other scales are refused.
+The result contains `native`, an independent `validationReport`, a deeply frozen `profile`, exact `sourceText` (or `null` for owned input), and `projection`.
+Each projection retains the original Face ID, role, orientation and qualified support reference.
+Position and facet-normal arrays are Float32; original native UV is Float64; local and authority/sample/triangle indices are UInt32.
+Native quantization, additional scale/upload and total display-to-authority gaps are separate observed values in mm.
+Facet normals describe approximate triangles. Native evaluated and refused-C0 derivative states remain unchanged.
+
+Strict JSON and safe own-data copies use separate 4 MiB UTF8/UTF16/canonical-native budgets and 4,194,304 values per pass.
+Duplicate decoded keys, nonfinite numbers, invalid scalar Unicode, getters, cycles and unsupported own data are refused; numeric `-0` is retained.
+The older qualified Body reader keeps its separate 2 MiB limits.
+All mutable returned data is independently owned. Only frozen profile metadata is shared.
+This entry has no renderer, URL/byte loader, serializer or disposal API.
+It does not certify global geometric error, mesh embedding, a new Solid, manufacturing or publication.
+
+`examples/qualified-body-boundary-mesh-verify.mjs` checks the three original complete files, copies, private signed-file round trips and scoped refusals.
+`examples/qualified-body-boundary-mesh-contract.ts` checks the public reader and typed projection declarations.
+```
+
+---
+
+## Private target lifetime arithmetic clarification — before FIRST functions
+
+Published6099648420 requires staging all six candidate target sets before releasing the previous six. Thus replacements can temporarily have12 live geometry/material pairs. The draft's plannedpeak6 was conditional on actual measurement; it is not an acceptance assertion. Retain the actual stage-before-release semantics and exact ledger; measure peak rather than force6. Three successful admissions can yield3Groups18pairs, but actual create/dispose events decide. No target/native buffer/camera/Face data/public API or cap change. External writers remain STATICONLYthenSTOP; Root FIRST renderer/browser functions UNRUN. Existing previous accepted target remains until complete new staging; disposal then attach/render. Caller events0/owned18once/doublecleanup measured separately.
+
+[Before-FIRST clarification](https://github.com/barocss/barocss/issues/1325#issuecomment-6099677565).
+
+---
+
+## #1325 Root PRIVATE LaneC before-code target contract
+
+Root A/B FIRST receipts passed [6099622620](https://github.com/barocss/barocss/issues/1325#issuecomment-6099622620)/Wiki38b0b66. Immutable clean managed aa25a365/11362tracked/current38maps/ownDISTabsent. This scope authorizes ONLY disjoint external private Three files, not public SDK/renderer API/product code/build/provider calls. Three workers STATIC Node22 --check/esbuild syntax ONLY then STOP; Root owns FIRST config launch/actual Chrome/manual UI/visible frame/save/read/fullsigned evidence/cleanup. Preserve first failures and actual scope.
+
+External folder `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/private-readiness/three/`. WorkerA fixture.mjs+checkpoint.mjs; WorkerB host.mjs+index.html+vite.config.mjs; WorkerC observer.mjs+verify.mjs. No writer invokes any export or starts a server/browser/function/provider. No old host imports, source aliases, package export changes or dependency install. Three uses actual managed peer `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss/node_modules/three/build/three.module.js`. Existing private codec/project imports stay unchanged and independent.
+
+Six unchanged original request/result files remain exactly pinned per6099370117; raw endpoints `/loader1325-data/{main,edited,single}.mesh-{request,result}.json` serve authentic disk bytes from evidence-qualified-strip-body-mesh-cad2/demo-output with exact Content-Length,application/json/no-store; GET/HEAD allowlist only. RawHTTP request ledger exposed separately. Browser strict signed decode and copy uses unchanged private mesh-json.ts and projectMesh; request.body/options versus result.body/options Object.is and original SHA/bytes checked before projection. Already Root whole-validator admitted EXACToriginal pinned candidates: browser has ZERO provider/whole-validator/D1 calls. Preserve full8fields/wholeBody18objects/source/proof/report/C0null/UV/globalpacket/remaps beside all6actual target sets. No native4MiB promise is assigned to duplicated5.5MiB derived projection audit.
+
+Actual authoritative packet all-three bounds mm: x[0,40],y[0,46.5625],z[0,4.5]; mainYmax45.5625,single12.5625. Frozen proposed genuine camera and caller setup:900×640 renderer,pixelRatio1,noAA,preserveDrawingBuffer; WebGL2 only; authoredXYZ/.001,no object transform. Orthographic left/right±.05,bottom/top±(.05*640/900),near.001,far.5; eye[.095,.070,.085],target[.020,.02328125,.00225],up[0,1,0]. Camera projection/quaternion measured and frozen at FIRST launch; all original/global authority plus caller marker projected finite/inside≤.95NDC required or preserve FIRSTfailure and stop for narrow camera change. Do not fit/move during flow. Caller green MeshBasic Sphere radius.001,width16,height12 at[-.008,-.005,.005],background0x101820,callerScene/camera/markerGeometry/markerMaterial/renderer/canvas retained and disposecounts0 before teardown.
+
+Each projected chunk creates actual BufferGeometry/Mesh plus its own opaque DoubleSide MeshNormalMaterial (approximate faceted display policy). Position/normal actual independentFloat32 arrays, UInt32 local index, original binary64 UV retained as CPU nativeUV (do not upload a lossy UV attribute), userData full Face association and source/support/remaps. One Group with6identitychildren per case; stage all6sets before release/attach. Native D1 evaluated/refused is retained data and is not the facet normal input. Record all actual geometry/material dispose listeners and buffers before Group clears; no fake Group.dispose. Planned3Groups18pairs/peak6 applies only if actual measurement matches. Release previous owned set before render; owned doublecleanup idempotent; caller unchanged. No callbacks or transport refusal campaign is added to this private target lane.
+
+User flow: click Prepare main → Prepare edited → Prepare single → Cleanup owned → Cleanup owned. Each admittedphase records native signedJSON,request/projection measurements/full CPU retained readout/6attribute-index references+bytes/names/Face bindings/camera/renderRGBA hash/GL/network/lifetime. Native arrays/CPU data remain readable after actual disposal. Capture before first main emptycallerframe too. Full main→edited RGBA must genuinely change while frozen camera and caller remain; no image generation/edit. Isolate each actual child at the SAMEcamera, others hidden; measure actual changedpixels versus emptycallerframe, projectedvertex extents and facing; permit documented edge-on0 but never count0asvisible. Restore all6originalvisibility and render the full phase; restore RGBA byte-exact. Combined opaque occlusion is stated; all6allocation/buffer/association is independent of actual pixelvisibility. Full Cleanup frame equals initial caller-only frame; caller green pixels visible. Actual perFace alpha/RGBA resource/key/shape fields measured; no guessedcounts.
+
+Shared interface: fixture exports CASE_KEYS, INPUT_PINS, CAMERA, loadCase(key), serializeSigned(value), sameData(a,b); loadCase→{key,request,native,projection,pins}, memoization allowed. checkpoint exports captureCPU(caseData)→full signed-safe structured readout (do not mutate). observer exports observeTarget(group,caseData), captureTarget(rows), disposeTarget(group,rows), createCallerLedger(resources), captureCaller(ledger), captureFrame(renderer,scene,camera), inspectFaces({renderer,scene,camera,group,rows,emptyRGBA}); captureFrame→{width,height,rgba:Array,hash,glErrors}; inspectFaces→{faces,restoredFrame}. host owns rendering/UI/manual transitions and `globalThis.__loader1325Private` with read-only snapshot/exportEvidence; no hidden observer apply. verify.mjs exports verifySnapshot(snapshot), consumes actual pure captured evidence, no renderer/provider/executablecampaign at import. Runtime keeps full phase records, fatal error/code/path and `document.body.dataset.state` for deterministic readiness. HTML labels realbuttons and canvascontainer `Actual qualified Body Three view`.
+
+Unique loopbackport **41925** (Root read-only lsof no listener); actualbrowser session **loader1325-private-three**; explicit HTML `/index.html`. Root runs actual managed ViteCLI with this external config, uses playwright CLI actualheaded session, fresh snapshots/click refs/canvasphotos and saves complete signed JSON via read-only exportEvidence. Expected nativecamera/quaternion/typedindices/winding inspected from actual setup; rendererdeviceDPR is separately recorded (pixelRatio1 does not claim browserDPR1). Close ONLY thisowned session/server, record real exits. SourceURL graph has actual private modules+existingThreepeer/zeroownCAD orinteropDIST; this private projection/profile is not public sourceSDK/emitted acceptance. No source-normal-basis-geometry correction on genuinefailure. FIRST records preserved.
+
+Done: actual original6pins/http,wholebits/-0/full6chunk associations/typedreferences, actual combined editedpixelchange, eachFace actual isolated counts and exactfullrestore, fixedcamera/caller, realWebGL2/GL/console/runtime, allactual owned disposalonce/caller0/doublecleanup, saved/viewedphotos. PrivateA/B/C readiness does not close #1325 product implementation; final measured neutral-only SDK contract/API/paths/errors/maps/public-source-emitted/DTS/build must be separately published before productcode. CurrentRoot1254/674UNRUN/#801HELD/no productpushPRnpmrelease.
+
+[Actual before-private-code publication](https://github.com/barocss/barocss/issues/1325#issuecomment-6099648420).
+
+---
+
+## Root FIRST private A/B readiness passed — product and target UNRUN
+
+Immutable clean parent **aa25a3653922cd50637d5564a7604b2e635a2b44** in managed `codex/issue-1325-qualified-body-mesh`; actual1348adoption **d6b552f98f4a509611ffce42a65080db063fdda0 → aa25a3653922cd50637d5564a7604b2e635a2b44**. Root private before-code contract [6099370117](https://github.com/barocss/barocss/issues/1325#issuecomment-6099370117)/Wiki03fd9a4 fixed before three external workers. All11362 tracked hashes/current38 maps/privatefourmodule hashes unchanged after first functions; ownCAD/interopDIST absent; easylogic/Node22. No product edit, build, direct tessellator, producer campaign or renderer call.
+
+Root FIRST LaneA exit0/18.650640726s/empty stderr. Actual ordinary public source graph185CADsrc/0interop/0ownDIST/0engine peers. Exactly3 unchanged complete eight-field positives through public report-only validateQualifiedTranslatedStripBodyMesh, then4 predeclared genuine native refusals and5 codec guards. Seven direct whole-validator calls; native stored attempts are separate reconstruction scope. First three mutations (authority remap, missing sixth chunk, retained C0 reason) yielded actual native OWNED errors; source-space mutation yielded nested OWNED/BODY/OWNED cause chain. Actual getterCalls0; all9refusals retained accepted full native/report/reference/sign state. No first failure or mutation search.
+
+Dedicated private4MiB UTF8/UTF16/4M-values codec left original2MiB Body codec unchanged. Main/edited each257553 values,depth16,42fields,1728array,75050 unique objects and255numeric-negative-zeros; single90959values,depth16,42fields,576array,25438objects and1010negative-zeros. Cross-copy aliases0; exact independently copied actual reports. Three signed saved whole native files remain byte/SHA identical to authentic2783390/2806407/986547B inputs; cold reread without native replay. Six original request/result pins11288189B unchanged. Eighteen edited upper Y coefficients retain individual +1 changes; X/Z/source parents/topology/siblings remain.
+
+Root FIRST LaneB exit0/0.961031914s/empty stderr, providerCalls0/nativeD1Calls0. Each whole candidate projects all6Face chunks at unitsPerMillimeter=.001, XYZ identity, actual Float32 positions/facet normals, original Float64 UV and UInt32 local indices/remaps; no resample/weld. Main/edited1728displayvertices576triangles; single576/192. Full global authority/cache/proof/source/models/345evaluated+45C0refused states (single150+0) retained, null native C0 normal fields preserved separately from facet display normals.
+
+Actual maximum original native quantization gap is0 for these donors. Additional scale/upload and total display-to-binary64-authority gaps in mm are main **0.0000023510330389849488**, edited **0.0000023276357876976297**, single **0.0000010042818860861344**. Normal-upload gap0. Finite/collapse/winding/Face association checks passed. These are observed target conversions, not native global approximation or new Solid/embedding certificates. Separate GPU1351 scale1/swizzle evidence does not certify this .001 projection.
+
+External evidence `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/neutral-first/` and `projection-first/`, actual first raw logs/status/sourcegraph and after-first-private-functional.json. Signed private derived projection audits5455299/5511040/1878270B duplicate observations and are NOT native4MiB export files or public serializers. Genuine Three LaneC remains START-PENDING on separately frozen actual camera/session/port. Public SDK API/source-emitted/DTS/build/product native commit remain UNRUN until a final measured Issue/Wiki product contract. Current composed1254/674 and publication UNRUN; #801HELD.
+
+---
+
 ## Root immutable preparation baseline
 
 Actual managed parent **aa25a3653922cd50637d5564a7604b2e635a2b44**, clean `/Users/user/.codex/worktrees/qualified-body-mesh-1325/barocss`, branch `codex/issue-1325-qualified-body-mesh`; easylogic identity; Node22 offline frozen install0/empty stderr; tracked11362 hashes and all38 development/published maps pinned; own CAD/interop DIST absent. Native1348 exact five blobs adopted from84b7389c; adoption actual parent d6b552f98f4a509611ffce42a65080db063fdda0. No author/provider ancestry inference.
