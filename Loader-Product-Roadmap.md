@@ -25,7 +25,6 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node 통과, WebGL2 계약 고정 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
-| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 네이티브 구현 완료, 실제 통합 영수증 대기 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. actual a002 부모·42→43·14경로·source/emitted12success18refusal 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
 
 | 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 상세 준비 계획 완료, 아직 실행 전 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 원본8파일689136B·16MiB/4M·3+4 matching 준비 흐름 제안. literal edit branch0와 Loft D1 nested union 확인. actual fresh-process 완료 조건은 별도 유지 |
@@ -98,3 +97,8 @@ Exact installed parent dc133; external codec and consumer writers proceed in par
 ## #1374 native reader complete
 
 Native a0022425→86dc1a3e;14ownedpaths/479adds. Source and actualpublishedJS each12success18refusals, five affected gates0,193modulegraphs/183strictDTS/43maps. Exact adopted receipt pending; composed1254/674UNRUN. Next #1390 external codec and consumer prepared in parallel, RootFIRST pending. Babylon1382 original resolution failure retained; one importer repair, actual headed MAIN now succeeded with six positive isolated Face pixel contributions. Full control flow pending.
+
+
+## #1374 native closure
+
+Exact Integration572ca35d→eecc8583 matches nativea002→86dc1a3e,14paths/new12blobs/ALLCURRENT42→43maps/fullREADME27suffix; Rootpureadoptaudit done. Author actual source/publishedJS+strictDTS+5gates accepted. Currentcomposed1254/674UNRUN, separate from closedbounded nativeleaf. Next existing1390 privatecodec9d4432fc+consumer a15bcb01/run4dbd10f2/static independentreview; actualFIRSTpending. Babylon1382 genuineheadedflow complete4admissions4guards24sets/original18Facespositive, publicSDKcontractdraft separate.
