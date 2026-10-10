@@ -425,3 +425,26 @@ Exactly one native/API/limit/proof notice was sent to each GPU and Loader. At in
 Sole Integration adopted native `6cb37048`→`f988544f` once at **656bb5873b853c851c1fb4a2a063c0e71d7f842f**, from1d66ae0a. Planner verified the two actual parents and all37 exact native interop blobs. Selected full-source Curve CPU and optional Three entries are code available; all29 old maps are retained with two additions. Earlier original24-file/native source/compiled target proof and no-op-build/missing-dist first failures remain separate. Current affected build/compiled CPU-type checks and later current target UI/file/recovery are still independent acceptance scopes.
 
 Loader's actual thread acknowledged this merge and began existing **#1160 Babylon** contract work; no duplicate wakeup or another selector implementation was requested. Existing #1162 Arc consumer still requires exact native1158 adoption. This availability supersedes the earlier fixed1d66ae0a pending snapshot without relabeling it or claiming npm/target parity/editor/whole commercial acceptance.
+
+
+## Latest exact CAD code availability and mixed Sketch native proof — 2026-10-10
+
+This checkpoint supersedes earlier fixed-root pending snapshots for code availability only. Sole Integration reconciled each exact native range once. Planner checked actual parents and all final native blobs; no product/runtime flow was rerun by Planner.
+
+| CAD operation | Exact local merge | Native delta checked | Current scope |
+|---|---|---|---|
+| #1139 independently weighted piecewise rational loft | `17848126ca0ab8d39b60cd714031df56f2fd2b91` | `436f8d29`→`9e97d402`,4paths | Code available; current integration validation pending. NEW Model construction remains distinct from mixed source editing/smooth/Solid support |
+| #1147 full-source wide Surface edit | `d090c20a32661d112f80b54182cbd81e2b2b1823` | `9e97d402`→`a37f02e3`,4paths | Code available; GPU #1149 writer prerequisite resolved. Current CPU/file/target acceptance remains separate |
+| #1148 authored linear workplane Sketch | `e27d8699caad720a50d30217ec6a16a87aadedab` | `a37f02e3`→`e9d03e79`,4paths | Code available; GPU #1159 prerequisite resolved. Preserve its frozen linear payload and native proper-frame tolerance |
+| #1158 directed XY Arc | `cb9a06c27cba9d4681c30edbcedfe75d64e42718` | `e9d03e79`→`4dde61ac`,4paths | Code available; Loader #1162 prerequisite resolved. Original parameter is not angle; fullturn remains nonperiodic |
+| #1161 mixed authored workplane Sketch | `2ffb259f66f1a9351fab2b308d60559256d8c314` | `4dde61ac`→`88a37ea3`,7paths | New mixed envelope code available; current integration and actual GPU/Loader/editor adoption remain separate |
+
+For every row, BOTH GPU and Loader received exactly one later merged availability notice after their native notice. The three1147/1148/1158 notices were batched in one message per consumer to preserve active work. Tool delivery acceptance is recorded; it is not a consumer execution result. Consumers continue from genuinely available code and retained native proof, without waiting only on deferred post-merge screen checks. Their actual profile/copy/source/pixel limits remain binding.
+
+### #1161 native evidence and limits
+
+[Native receipt6094104060](https://github.com/barocss/barocss/issues/1161#issuecomment-6094104060): immutable4dde61ac→88a37ea3,three easylogic commits/sevenpaths,330added13deleted. Saved first affected build and first new actual source/authored-file/cold/owned/compiled flow both0:12accepted/79mixedrefusals/getter0/source163/JS164/runtime7+types5. Public evaluate/update/validate/serialize/parseMixedWorkplaneSketchDocument plus Error/DiagnosticCode and five DTO types. Planner inspected Git identities/range/public barrel and saved checkpoint/summary, not a replay.
+
+New explicit envelope combines original Line/Polyline/Rectangle and directed Arc intent, <=8profiles/128TOTALauthoredpoints. Actual interleaved five profiles retain15authoredpoints/14nativepointbindings/two construction centres/29affine+22originalArc observations. Rectangle keeps its closing pole4/parameter4 mapping; a fullturn Arc keeps distinct endpoint IDs/parameters0and4 despite bit-equal endpoint coefficients. Centre/radius are separate construction roles; no fake Curve poles or parameters. Combined edits/plane-only/no-op/partial-full-partial/file/cold/lifecycle-binding repair/empty/Arc-only passed. Actual128totalpoint boundary passed;129refused. Original old1148 whole-result hash and reflection error match preserved first-native bytes. Private frame/map helpers are not public root exports.
+
+This is native CPU/API/file proof and now exact code availability. No automatic widening of #1159's old linear payload, rendered/parametric editor/constraint solver/region/Face/Solid/general geometry/manufacturing/publication acceptance is inferred. Current required integration checks stay open under the existing operation Issues/#674; full commercial roadmap remains open.
