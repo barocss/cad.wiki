@@ -36,3 +36,8 @@ Support: dimensionless positive0.01..100 local scale3, explicit seconds0..3600,3
 Native qualified CPU delta ready for sole Integration serial adoption; this does not close pending integrated validation. Immediate next owned roadmap need is E4 material transparency preparation: existing own general engine is opaque-only, real shader/pixel/lifetime gates1183/1184 remain unrun behind exact browser policy refusal. Check actual opaque API/duplicate/consumer contracts; freeze bounded future source/blend/order/resource/acceptance contract without inventing rendered availability. Generic box factory missing export alone did not establish a current generic mesh authoring caller;1210 is actual existing SDFSource1, so no speculative duplicate box card. Current TRS source authoring composition is working and preserved.
 
 Native [receipt6096328730](https://github.com/barocss/barocss/issues/1231#issuecomment-6096328730). Immutable qualified handoff delivered once; tool acceptance is not read/adoption.
+
+
+## Exact scale code adoption — 2026-10-10
+
+Sole Integration adopted #1231 at `d75cecdd2e382d531fc4f8aa5c9b1090b4a9139b`. Native range `3a056c0f344297299e161151a1411fb7f4b9cd79` to `c9ce1e302867d160b5cc36160ee90e5ba443327f` remains immutable. GPU independently checked parent ancestry and all FOUR final module/index/manual/example blobs at that merge: equal. [Canonical adoption receipt](https://github.com/barocss/barocss/issues/1231#issuecomment-6096382591). Native build and ONE source/API/file flow were not replayed. **Merged; integration validation pending** under #674. Actual renderer/GL, consumer acceptance and publication remain separate.
