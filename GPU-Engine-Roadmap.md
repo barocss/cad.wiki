@@ -587,3 +587,10 @@ Next owned slice is the existing1375 complete first-mount ABI/preparation/resour
 ## Sphere code adopted — exact reconciliation
 
 Sole Integration adopted1379 at9e00c357559cf47abee5c0b5bd0da7c95565a960. GPU fixed-SHA check confirms five paths: three exact native new blobs and complete actual index/manual base plus exact native suffix, preserving Box/Plane. No old gate replay or inspection failure; code adopted, current1254/674/renderer/consumer/publication separate. Original native2449de36 and setupENOSPC/sparse recovery remain immutable; no GPU self-merge/closure claim.
+
+
+## CPU code adoption and next first-mount preparation
+
+[Exact adoption reconciliation6100400372](https://github.com/barocss/barocss/issues/1375#issuecomment-6100400372): sole Integration89cf31f7896938efb035818f9b82e556e8b16ab3, actualbase0f17e67278e128f47c6fae03e0a621894f54f264. Three new/changed implementation/example blobs match native783b0e72; index/manual preserve complete actual base plus exact native suffix, five paths. No old gate replay or inspection failure. CPU code available; whole1375 firstmount/presentation/lifecycle remains OPEN and current1254/674/consumer/publication unqualified. GPU did not merge/close.
+
+[Next first-mount preparation](GPU-Primitive-Complete-First-Mount-Preparation) deepens the same card using actual backend resources and concrete constructor cleanup observations. Proposed two complete-frame public factories reuse existing V2/Viewport, source-revalidate.frame before canvas/context, one complete candidate/presentation, no bootstrap/update/old-frame rollback. Exact constructor path/canvas ownership/text-device caps/first-failure cleanup and immutable parent/path freeze precede code. Current source already uses RGBA8/FBO/DEPTH24 and bound-material-specific programs; unrun resource/loss/pixel claims remain separate. No duplicate renderer or speculative backlog. Original policy denials and user-owned proof port are preserved; actual graphics gate requires genuine restoration/owner release.
