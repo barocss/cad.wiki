@@ -12,7 +12,7 @@ Can the unchanged original fast upright capsule reach a selected finite static b
 
 The current public `createUprightCapsuleQuery` fixes radius at **0.15 m** and centreline half length at **0.35 m**. It exposes no dimension or capsule-orientation input. The original fixture is radius **0.1 m**, half length **0.2 m**, upright and zero-spin. It cannot be represented by that public profile. Do not resize the fixture, change the public marker/constants, or claim the public query's hit is rigid-world CCD acceptance.
 
-Original world CCD admission still requires a dynamic sphere for static-box CCD and refuses this capsule with `INVALID_CONFIG / static-box CCD requires a dynamic sphere`. That measured refusal is retained. This issue constructs no PhysicsWorld and steps no world.
+The retained original world admission evidence refuses this capsule at validation.ts96 with `INVALID_CONFIG / ccd is supported for dynamic spheres or boxes only and must be true` (engine evidence summary83/source4822/compiled4785). The later ccd.ts38 sphere-only branch is not the observed first refusal. Preserve the recorded refusal. This issue constructs no PhysicsWorld and steps no world.
 
 Minimum new work is a PRIVATE selected head-on face sweep and a separate fixed-orientation translational response consumer. It uses the original dimensions and existing original math/detector/error helpers. It does not need a general capsule sweep, rotating-capsule law, manifold, angular response or a new public API.
 
