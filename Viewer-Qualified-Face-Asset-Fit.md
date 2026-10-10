@@ -1,0 +1,25 @@
+# [#1195](https://github.com/barocss/barocss/issues/1195)
+
+# Viewer roadmap — frame one current source-pinned qualified Face
+
+Stage PLANNED / CONTRACT PREPARATION. No final method/DTO/math/owned paths frozen, implementation or actual single-Face fit proof.
+
+## Actual requirement and duplicate boundary
+
+CAD529 UI-02 explicitly requires frame selection, with UI-05 current object/part tree.1189 frames ALL currently drawn qualified Faces.1080 supports independent2..6 complete original assets with duplicate local Model/Face/Curve IDs, and1174 identifies a current source row. A user needs to frame that one current original Face from its row or current screen association. Existing primitive737 fitGeometry and document987 body-set fit have different authority and cannot disambiguate these sourceIds; current Face fitGeometry correctly refuses. Focused all-state Viewer Face frame/fit/qualified framing and Wiki source searches found only1189 whole-scene card. Reuse existing providers; no duplicate whole fit issue.
+
+## Ready authority and proposed operation
+
+Continue own immutable1189native29591a76393a19d7155715090e73f98a62d52eb4. Existing adoptedGPU1072/current fullSource-owned Face APIs and retained own helper sufficient; no new provider bounds getter/private target/renderer. External consumers need actual adopted new method/current exports; own author continuation is not SDK publication. Later unrun integrated UI alone is not a code gate under674/6085589830 after required code exists.
+
+Prefer a separately named view operation, proposed `fitQualifiedFace(pin)` only, NOT final frozen API. Mandatory current sourceId/exactexpectedSource/FaceID/ModelID/FaceSurfaceID pin can match1174 copied fullref. Validate plain own data/getter0/Proxy/current full source association BEFORE GPU writes. Duplicate local IDs qualified by sourceId; no aliases/primitive retag/global union/fabricated version/history certificate. Validate WHOLE current2..6 scene through publicprepareQualifiedFaceScene before selecting one current asset. Do not filter to a one-asset GPU scene or duplicate an asset to bypass public capacity. Rebuild that original Surface with current grid/publictessellate/prepareMesh and union its actual returned F32positions/nativeMMscale THEN SceneTranslate once. Whole current Scene/allother assets remain drawn and retained; only targetasset determines camera. Other assets may move offscreen; this is intentional framing scope, not hiding/deleting/selection/highlight.
+
+## Freeze BEFORE code
+
+Exact name/ref DTO/current validation/budgets/copied-state/query epoch/API error policy/helper split/ownedpaths must freeze. Existing cameraForBounds convention likely reused unchanged centreTarget/[1,1,1]/FOV45/radiusfloor.01/padding1.3/backingaspect, with actual representability/eye-target/far/F32 guard audit. Same display-only/native-control-unshownCurve exclusion as1189; no native extrema/BRep bounds certificate. Admitted display may not yield legal camera; refuse without clamp/fake success. Full publicrenderer.updateScene candidate and checkedsetView presentation-beforeCPUcommit; current2..6Scene retained. Recoverablefailure retains currentcamera/source/row/reports; failedrecoverytruthfulunavailable/CPUretain/noPixelRollback promise. Camera-only operation should not advancecontent/request/abortURL; verify actual code. Clear/mode/loss/unavailable/stickyRestore/Dispose refuses view operation while retained CPU query scope remains separate.
+
+Host “Frame this Face” current row/detachedcallbackguard/sourcepin from1174; successfulview clears old screeninspection and reprojects native labels. Eight native CPU reports remain unchanged if their authority still current. Failed pin/preparation retains accepted row/report/camera. No selection model/highlight/motion/visibility/multi-selection/edge/vertex fit added; does not complete529.
+
+## Actual acceptance to freeze
+
+Six original files/duplicateModel-Face-Curve IDs; frame A versusF distinctly with allsource inventories unchanged; actual original2/6 capacity and reversal invariant; F edit invalidates old pin/newcurrentpin succeeds; copies/strict/getter0/Proxy/wrongsourceID-Source-Face-Model-Surface/null refusals/noGPUwrite onvalidation. Independent currentF32bounds and preparedcamera containment of EVERY target display vertex, nonunit.12/.03+SceneTranslate/landscapeportrait; otherassets intentionallynotguaranteedcontained. Physical currentrow Frame this Face, screenrowqualification/detachedcallback/metric8retain/labelreproject. Camera-bound refusal/consumedlatealloc/recoveryerrors recorded CPU/pixels/resources separately, heldURLcamera-onlywinner, Clear/mode/lossunavail/stickyDispose. Original sourceTS and ALL actualtransitivepublishdist compiled0ownsrc, originalconfigs/affectedbuild/normalonecontextGL0sevenresources0actualCLI0/ownclosedprocesses/firstfailure preservation. NoGPUtime-FPS/globalnativeaccuracy/editorSaveOpen/history/release. Prior1080Mixed→FaceBuffer3 anomaly remains separate/unconfirmed. Core/helper+host disjoint/rootfinalactual; exactnarrowViewer/examplepaths frozen before implementation. No provider/root/config/fixtures.
