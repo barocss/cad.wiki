@@ -35,7 +35,7 @@ Primary local audit paths: `packages/barocss-physics/README.md`, `src/types.ts`,
 
 | Order | Outcome | Completion condition | Current status |
 | --- | --- | --- | --- |
-| ENGINE-00 | Freeze first reusable-world consumer and compatibility matrix | Exact scenes/units/inputs/errors/thresholds/runtime; supported/refused/unmeasured matrix; next smallest measured gap | [#1179](https://github.com/barocss/barocss/issues/1179): actual admission-stage native complete atdeebb4e5; exact adoption pending. Five actual input refusals; full numerical/Viewer/cost qualification unrun |
+| ENGINE-00 | Freeze first reusable-world consumer and compatibility matrix | Exact scenes/units/inputs/errors/thresholds/runtime; supported/refused/unmeasured matrix; next smallest measured gap | [#1179](https://github.com/barocss/barocss/issues/1179): actual admission-stage native deebb4e5 adopted at38cab8067; retained native proof available. Five actual input refusals; full numerical/Viewer/cost qualification unrun |
 | ENGINE-01 | Reliable primitive rigid world | Different admitted drop/stack/rotation/joint/fast-body scenes use one contract; contact quality, state retention and actual Viewer controls pass | Planned; narrow child Issues follow ENGINE-00, reuse existing #769/#820/#821/#823/#824/#864/#939 evidence |
 | ENGINE-02 | Useful collision geometry | Selected convex/compound/static triangle mesh/heightfield inputs, complete pair matrix, bounds/cooking/invalid-input/refusal tests and observed proxy improvement | Planned after concrete consumer and gap; old #822 no-go remains valid for its original case |
 | ENGINE-03 | Robust articulated and fast scenes | Declared multi-joint network and simultaneous collision/CCD scenes pass anchor/axis/contact/energy and independent sweep checks | Planned; one bounded hinge is not this milestone |
@@ -75,4 +75,21 @@ A count of closed Issues or passing fixed demonstrations cannot establish this r
 
 Four inputs construct and pass one-step/copy/bad-step-retention/disposal controls:16-box drop, original two-box persistent contact, basic eight-box stack, original single offset hinge. Five actual inputs refuse INVALID_CONFIG: aligned and rotated eight-box persistent stacks (four-body cap), persistent contact in large mode, two separated dynamic hinge pairs, capsule CCD. Admission is not physical quality; full10s/numerical/refinement/cost/Viewer gates remain unrun. This is actual consumer evidence of missing combinations, not inference from feature names.
 
-Decision: NO-GO for current public profiles meeting the reusable-world combination goal. GO only to prepare selected private contact discovery [PHYS-ENGINE-CONTACT-00 #1185](https://github.com/barocss/barocss/issues/1185). It is PLANNED until exact1179 admission-reference adoption/retained proof plus candidate/hash/math freeze. First proposed private change4->9 admits caller-defined eight-box stacks; existing manifold/response/materials/order remain fixed. Numerical failure, if any, must drive a separate minimum solver change. No public cap edit or modelGO yet. #1179 remains OPEN; #660 remains OPEN; pending integrated current checks under674 are not reported as passed.
+Decision: NO-GO for current public profiles meeting the reusable-world combination goal. GO only to prepare selected private contact discovery [PHYS-ENGINE-CONTACT-00 #1185](https://github.com/barocss/barocss/issues/1185). That historical start gate is now satisfied at38cab; actual private1185result is NO-GO, as recorded below. First proposed private change4->9 admits caller-defined eight-box stacks; existing manifold/response/materials/order remain fixed. Numerical failure, if any, must drive a separate minimum solver change. No public cap edit or modelGO yet. #1179 remains OPEN; #660 remains OPEN; pending integrated current checks under674 are not reported as passed.
+
+
+## Current rigid-core result — 2026-10-10
+
+The engine target stays a reusable, renderer-neutral 3D rigid-body library. Current public fixed profiles have not met that target. Parent1179 admission reference was actually adopted at **38cab806709d99568ec2b64e70b39ffbe1900ff6** with retained native proof. Local Integration later advanced to405997eb; inherited render/kiosk changes are preserved. The actual parent merge makes code available. Current integrated screens/file/recovery remain **merged; integration validation pending**, tracked in674.
+
+[1185 native evidence](https://github.com/barocss/barocss/issues/1185#issuecomment-6094863704) now answers the first contact question: private admission cap4->9 alone is **model NO-GO**. Exact base38cab -> native4fdb3f1c, measured source9c4192e7, five commits/38NEW example-only paths. Original Physics build passes. Source, unchanged repeat and compiled-dependency runs agree on raw fields and first failure. The private world stays source in both modes; this is not a compiled public candidate export.
+
+| Original frozen scene | First failing accepted step/time | Independent maximum pair penetration | Frozen ceiling |
+| --- | --- | --- | --- |
+| ALIGNED | 6 /0.05s | 2.110962872mm | 2mm |
+| OFFSET | 6 /0.05s | 2.240780274mm | 2mm |
+| YAW | 6 /0.05s | 2.246556736mm | 2mm |
+
+All9trials retain7snapshots each. Independent Decimal80/120 geometry resolves all63raw-decoded states;65analytic controls pass and432reported contacts pass finite/ID/unitnormal/nonnegativeimpulse checks. No below-floor escape or footprint loss at the first failure. Contact force accuracy remains unqualified. Ten-second stability, settling, refinement, CPUcost and Chrome/Viewer gates are UNRUN because base-quality failure stops them. This is a measured failure, not a precision refusal or public solver extension.
+
+Native1185 reference/evidence awaits exact sole Integration adoption. #1185 remainsOPEN until scoped adoption/disposition; full goal1179 and family660 stayOPEN. [Next1188](https://github.com/barocss/barocss/issues/1188), [solver-phase plan](Physics-Rigid-Contact-Diagnostic), is PLANNED: unchanged six-step phase/pair traces must retain exact original final raw fields before any causal conclusion. The cause is not proven yet. Exact1185adoption and pre-code trace/source freeze are required; no public/GPU/Viewer implementation before a separately qualified physical model and interface.
