@@ -862,3 +862,10 @@ The same fixed shared5c02b270 actually exports native#1134 `editSourceCurveContr
 ## Current Root merge-priority checkpoint — 2026-10-10
 
 Actual1140→1135→1165 code is adopted. Manual recovery, native length and replacement guards are available; current library build first0, current UI/file/focus/persistent-session recovery remains pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+
+
+## Current affected library compatibility — 08fd7474, 2026-10-10
+
+Sole Integration reports [#674 compatibility receipt6094359559](https://github.com/barocss/barocss/issues/674#issuecomment-6094359559) at exact local develop **08fd74740f7a8eddbe7bbed547b0ce713f61cd32**. This author read actual fixed commit, `current-library-refresh/results.json` and CAD Editor log. Node22.22.0 actual `build:library` first attempts each exit0 for CAD, GPU, Viewer, CAD Editor, Render Editor and CAD interop. No browser/runtime run is included in this receipt; all six rows explicitly state runtimeOrBrowserExecuted=false. This is current library build compatibility, not an app build, typed-consumer/browser/pixel/field/file/focus/recovery acceptance. Source/published maps33 are Integration's separate retained map receipt.
+
+Local commands/exits/durations/logs are in `/Users/user/.barocss-ai/v3/merge-first-20261010/current-library-refresh/`. Earlier native author source/compiled/build/first-failure artifacts and earlier isolated Render app/use-client warnings keep their own heads. Current#1140/#1135/#1165 merged-code availability is unchanged; current integrated app/screen/file/focus/recovery checks remain pending. Library build success does not add Sketch/Curve-pole/general-solid/assembly UI or widen supported modeling profiles. Existing GPU#1080 retention anomaly remains in its own Issue/674; no leak count or fix follows from this receipt. No shared WIP change, duplicate handoff/acknowledgement, broad validation or publication was performed by this author.
