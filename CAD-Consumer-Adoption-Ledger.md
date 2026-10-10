@@ -1,5 +1,22 @@
 # CAD native and consumer adoption ledger
 
+## Original Arc portability API: native and merged notices — 2026-10-10
+
+[#1176 native receipt](https://github.com/barocss/barocss/issues/1176#issuecomment-6094877216), [Planner delivery/audit receipt](https://github.com/barocss/barocss/issues/1176#issuecomment-6094899588): immutable parent `18c0dda83df38f019d5550f1bea9fcd013866727` -> native `22c0235140b400624a514a8cdd4e0d010d277709`; sole local merge `be6a902fe4e5bb9f915a93da6e23a8f8249aa071`. Planner checked the one-commit/four-path native scope, unchanged old Arc provider, both merge parents, four final native blobs and shared ancestry.
+
+The named additive `verifyXYAngleArcArtifact` family retains the complete original artifact and returns a separate deterministic bounded numerical association report. Source-to-full-Model-to-Curve binding remains bit-exact; declared numerical intent/observation rules are not provenance authentication or original builder bit replay. The old exact validator is unchanged and genuinely still refuses 9 of the 10 saved originals in Chrome.
+
+Retained native execution: affected CAD build and Node24 source / Node22 emitted original-file flow passed; actual headed Chrome155 source and emitted public APIs also passed on the same 40 unchanged files / 124357 bytes. Each runtime accepted ten original artifacts and 36 negative controls with zero getters, preserving original D0/D1/C0 statuses. First launcher and wait-driver failures remain recorded; only evidence orchestration changed. This is browser CPU/API/file interoperability, not Three rendering or integrated consumer acceptance. Planner did not rerun these commands.
+
+| Stage | GPU | Loader |
+|---|---|---|
+| New native availability | One notice; delivery accepted | One notice; delivery accepted |
+| Later exact merge availability | One notice; delivery accepted | One notice; delivery accepted |
+| Recipient acknowledgment/adoption | Not yet observed | Not yet observed |
+| Actual target/current integrated flow | Not yet observed | #1162 provider-code wait released; its explicit new-API contract amendment and own source/emitted Three/file/frame/lifetime flow remain pending |
+
+Status: **merged; integration validation pending**. Keep current claims, the original 40 files, separate original/portable reports and earlier failures. General mixed/driving Sketch portability, exact-circle/manufacturing claims and publication are not established. No duplicate consumer Issue or producer replay is required to communicate this availability.
+
 ## Stored plate-hole certificate: availability versus adoption — 2026-10-10
 
 [#1177 exact native and two-consumer notice receipt](https://github.com/barocss/barocss/issues/1177#issuecomment-6094732732): immutable parent `b129abeea422f35089b03cc7de6d16948b74488a` -> native `8b3305366a1fca03446ed9c43c8b5d9339db9374`; local merge `18c0dda83df38f019d5550f1bea9fcd013866727`. Planner checked both merge parents, all four final native blobs and shared ancestry. Retained native first build/source/file/cold/compiled API proof has four accepted families, 59 wrapper refusals, 36 unchanged parent refusals and zero getter calls. No Planner runtime was executed for the notice.
