@@ -438,3 +438,9 @@ Source and emitted package validation are separate from publication.
 This optional entry adds no URL loader or byte transport.
 Examples require Node.js 22.
 ```
+
+## #1381 parallel writer allocation update before verifier code
+
+The exact14 paths, public API, input pins, limits, flow, camera, routes and acceptance stay fixed by contract6100535994. To shorten implementation time, the consumer writer has stopped writing the still-unwritten `examples/qualified-body-boundary-mesh-three-verify.mjs`. A second consumer writer now owns ONLY that verifier. The first consumer writer owns runtime/observer/config/HTML and six data files (ten paths). The SDK writer's one leaf is STATIC STOP and that agent prepares independent #1382 prerequisites. Root owns package/README, independent complete static review, actual FIRST/gates/browser and commit. There is no shared file writer or new path. Prior static SDK and contract peer reviews remain preserved.
+
+The verifier imports the stable own observer contract, runs actual source CPU before own dist, actual published CPU/strictDTS/browser bundle after builds, and never launches a browser. Root uses the existing headed playwright-cli. Both writers perform syntax/static checks only, then STOP. No API or value normalization change follows.

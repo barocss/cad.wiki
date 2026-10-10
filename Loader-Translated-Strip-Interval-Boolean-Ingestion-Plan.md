@@ -466,4 +466,3 @@ ONE owned6746100325176 updated in place. Exact native handoff sent to Integratio
 ## Loader #1345 CLOSED — exact author and scoped adoption complete
 
 [Root closure6100512553](https://github.com/barocss/barocss/issues/1345#issuecomment-6100512553). Native d9a4a620→b3943a9a; exact Integration527a4407207e32a801365f1b59c071469948aa19→26822dfe7e76334e5d726e0d45de5de09b89aff1. Twelve paths/ten new exact blobs/FULL CURRENT40→41 maps/FULL CURRENT README+32suffix/oldcodec-readers-lock unchanged/six literal pins exact. Author source+emitted FIRST/five gates/178strictDTS/fullsignedfiles already passed. Root adoption audit is immutable Git/bytes only; no currentRoot functional replay. Bounded CPU reader Issue is closed; composed1254/674 remains UNRUN, no publication. ONE6746100325176 updated in place.
-
