@@ -44,3 +44,14 @@ After this section provider, proceed to actual original UV trims, split Faces, o
 ## Selected child
 
 #1201 was created after Wiki-first99a5b7e and the fresh961-Issue audit. The owned checkout starts at adopted96e9c260de6687cce587b3b6a57f04de53a26e8c on codex/multispan-vlinear-section-1201. Next: freeze the precise public API, original piecewise basis, shared endpoint/weight policy and actual flow before product code. Integration validation is tracked separately and is not a wait gate.
+
+
+## Frozen original-domain construction contract
+
+[Exact API/proof/native/ownership/work contract](https://github.com/barocss/barocss/issues/1201#issuecomment-6095427276) is published before code. Runtime names are buildMultiSpanVLinearSurfacePlaneSection, validateMultiSpanVLinearSurfacePlaneSection and the named Error/diagnostic codes; four public types describe assets, options, report and result. Root owns one new leaf/index/README and one helper authors the dedicated source/file flow statically. The other helper reviews the mathematics statically. Only root runs the clean committed affected build and actual flow.
+
+Original U degree1..2/V degree1, one through four Bezier intervals, at most9x2 selected Surface poles; output World/PlaneUV degree4/17 poles and SurfaceUV degree3/13 poles. One request-local exact context handles all spans. Equal shared homogeneous endpoints, stored poles and weights are checked before assembly; original interval bits and complete source contexts are preserved. Local SurfaceUV hulls remain within their actual original intervals. Global model bounds are exact maxima of the per-span whole bounds.
+
+Derived weights use unchanged exactFloat policy. Memoized identical reduced-rational conversions have at most512 entries and call the unchanged utility on cache miss. Cartesian poles use nearest-even; exact bound errors and upward rounding remain explicit. Global arithmetic limits stay200000 operations/GCD steps and8192 bits. Up to17 original-domain observation slots record actual D0/D1 and each provider's actual C0 evaluated/refused union. A rounded mapped U beside a knot can give a different Surface D1 state; no forced refusal or synthetic derivative is inserted.
+
+Mixed signed-zero copies in a knot block refuse; there is no silent representative choice. Original assets/Model/Surface/World/UV/proof/observations/counters are reconstructed in owned validation. Static findings are repaired before execution; native/shared/consumer completion remains separate. No build, section, error-bound or runtime pass is claimed by this contract paragraph.
