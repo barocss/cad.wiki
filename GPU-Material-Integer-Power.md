@@ -67,3 +67,10 @@ Compiler SHA256280a82930343a9279a478653539439a1597ac74f556119596c67af1ed2290dfe;
 One immutable handoff to sole Integration was delivered. Native compiler/source/CPU/file completion does not establish Integration validation, GL/pixels/editor/material-consumer, general GLSL/WGSL pow, global numerical error, performance or publication. No actual dependent material consumer is newly identified by this authoring slice, so no unsolicited broadcast.
 
 Immediate next availability check at Root656bb5873b853c851c1fb4a2a063c0e71d7f842f confirms nativeCAD1147 and1148 are not ancestors. Prepared1149 and1159 remain PLANNED until those exact provider deltas are available. Denied1095/1119 and unavailable999/dynamic1003 claims remain intact. The independent source gap1164 was implemented during those waits; completed radians/smoothstep and old producer/browser flows were not repeated. No further bounded ready source gap or new preparation was established by this completion, so no timer backlog is created.
+
+
+## Exact local code adoption — integration validation pending
+
+Integration's immediate notice was independently checked at `30f1a55a838564e8389008e994f99d6939228203`, parents `06106f028b08fdb8141c10a96b729d58f311b3e2` and native `a8a47ac09f217a5b8ff3377808e9e835c2b630ed`. Native92c0907b→a8a47ac0 changes exactly three owned paths. Adopted compiler blob19faaefb624334bcef1273f5c9232e9890db11ff, README9b51a50ba4abc62bd1e69bdd6edaba7b4283c5df and newflowdeefe23bfffe212960716d3fadfb31f14a753f23 all equal native child blobs. Native1152 parent is available and has its separate bounded integrated CPU receipt.
+
+Stage **merged; integration validation pending**. Integration announced code before its current affected build/ONE frozen CPU/compiler/file flow. GPU did not replay its completed native44accepted44refusals proof or claim those current checks passed. Source/work/depth/interval/type/copies/IR/export semantics remain unchanged. No GL/UI/pixels/editor/general pow/performance/publication claim follows. Shared inherited render/kiosk WIP stays under Integration ownership.
