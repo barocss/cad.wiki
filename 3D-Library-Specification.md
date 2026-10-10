@@ -1,3 +1,7 @@
+## Preplanned CPU complete interval Boolean reader — #1345
+
+[Issue1345](https://github.com/barocss/barocss/issues/1345)/[Detailed12MiBfamilyplan](Loader-Translated-Strip-Interval-Boolean-Ingestion-Plan). Actualnative1328d0f84deb exists, currentadoptionpending. Exact3completewrappersunion2/intersection1/difference0+3oracles/6pins17957399B/7fields/reportSchema-v0/320-240-160numeric-0. ActualResult12MiB/request6MiB/everyBody2MiB/own4Mvalues, largest7983259B;oldfixed2MiB/1Mcodec cannotadmiteven3982395Bemptywrapper. Dedicatedprivatefamilycodec+whole3validator/oracles/boundedcopymetrics/genuineerrors mustbemeasuredBEFORERootfinal12pathcontract/productimplementation. Preserveoldcodec/Body/Loft/World/maps/transport;no newrenderer/generalBoolean/filledBody. Active1340readinesspassed/1342provideradoptedreadyforprivatepreparation/1325realtrimmedprovidermissing/#801HELD/composed1254/674UNRUN.
+
 ## #1340 actual PRIVATE readiness — product implementation UNRUN
 
 Fixed clean managed actuald96315f0/11124trackedSHA/37maps/Node22offlinefrozeninstall/easylogic/ownCADinteropDISTabsent. Three helpers measured independent native-neutral, actualThree/camera, static contracts/pins and real native refusals; no productwrites/builds.
