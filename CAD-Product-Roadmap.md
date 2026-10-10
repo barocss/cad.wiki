@@ -424,3 +424,27 @@ Before code, CAD must freeze exact DTO/API, exclusive UTF-16 scalar spans and or
 Build uses real fullSource compiles and all12Face/48derivedBoundaryCurve/twoShell/Solid children plus actual nativeBoolean. Editing first validates the whole authored parent once; then actual source-preserving1071 scalar edits privately stage changed coordinates, regenerate ALL6Faces/24derivedCurve/Shell/Solid of each changed operand and one newBoolean for a genuine change. Width-only fixture must confirm5source-edit calls/12scalarpatches. Limits12sourceedits/144scalarpatches/27cells/72panels and unchanged source/native bounds; new direct work and inherited child/base work separate. Stable authored IDs do not certify persistent generated topology naming.
 
 No-op retains exact document/source/revision; genuine dimension/origin zero-bit or operation changes increment revision1. Stale/invalid/contact/native failure publishes no partial source/document/geometry. Bit-faithful authored-only serializer preserves -0; parser cold-evaluates real sources. Owned validator reconstructs full original request/edit/proofs/children. One root affected build and one new actual source/request/file/cold/owned/compiled/declaration flow at clean committed head; helpers static only. Implementation in progress; no native/integrated/rendering acceptance claimed. #1134 remains queued.
+
+
+## Native completion and actual file flow — #1129
+
+[Receipt](https://github.com/barocss/barocss/issues/1129#issuecomment-6092905527) records clean `dbd7d3892785a640461cf9d096a71a430fa18c22`, exact four-path range from `d8a49733bf96382b4724b198ce06469e53c20f3a`,302added lines. FIRST affected Node24 build and FIRST new actual source/API/request/full-source/authored-file/cold/owned/publishConfig compiled-export/declaration flow passed15cases/62refusals/getters0, source156/runtimeJS157/public12. No repair/retry or old producer replay. Existing providers/compiler/math/manifests unchanged.
+
+| Actual authored operation | New source-edit calls | Changed scalar patches | New Faces | New derived Curves | Result |
+|---|---:|---:|---:|---:|---|
+| Width4→6mm |5|12|6|24|Changed actual material/current boundaries; second asset exact unchanged |
+| Cold file re-edit |5|12|6|24|Revision2 with rebuilt current geometry |
+| One origin move |6|72|6|24|All affected original coordinate fields updated |
+| Both origin/side plus intersection |12|96|12|48|Volume18mm3 |
+| Both translated[1,1,1], reversed edit-ID order |12|144|12|48|Full frozen cap; canonical document-order staging; union120mm3 |
+| Operation-only difference |0|0|0|0|New Boolean volume56mm3 |
+| Genuine no-op |0|0|0|0|Exact source/document/revision/baseBoolean retained |
+
+Each changed operand also rebuilds one Shell and validates one Solid. A genuine change evaluates one new Boolean; one whole original authored evaluation precedes an edit. Direct counts exclude inherited parent and SourceSurface/Face/Shell/Solid/Boolean work; all child reports remain retained. They are not a global performance guarantee.
+
+Unicode/CRLF/comments/Model metadata/order/IDs/unuseddegree5Curve and unedited source-zero bits survive the full source patch chain. Independent actual native support/derived-Curve D0/D1 and fresh Face/Shell comparisons agree. Numeric initial zero-sign mismatch is legal: changing authored−0 to+0 can increment revision/rebuild6Faces with0patches when source is already desired. Width-only retains unedited lowerplanezero bits and stays5/12. A source-zero mismatch is never normalized merely because an axis dimension changes elsewhere.
+
+Disjoint twoBodies/face-contact128/cavity208withtwoShells/empty and actual WorldXYZ material probes pass. Bit-faithful owned/request/authored files, semantic serializer/cold parser and compiled public rebuild/re-edit agree. Real Source0 expression SYNTAX diagnostics, Face/Shell distinct-ID failures, staged1071→619coordinate bound and BooleanCONTACT retain actual causes. Stale/options/copy/file/owned tampering refusals preserve previous inputs/results/file bytes; caller replacement remains unchanged on failure. Wrapper initial bounds refusal is separate from native executed failures.
+
+
+Current public authored API and file/revision rules are documented in [Authored Box Boolean Manual](CAD-Authored-Box-Boolean-Feature-Document). Next existing#1134 is selected for contract preparation; no new Issue or completed general curved/rotated Boolean is inferred.

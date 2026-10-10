@@ -1,8 +1,8 @@
 # Authored Integer-Box Boolean Feature Document
 
-Status: prepared native CAD candidate under #503/#551/#533 and PART-06/PART-10/PAR-04/PAR-06/PAR-08. Not implemented. Preserve current #1125; CAD chooses its ready order.
+Status: native complete at `dbd7d3892785a640461cf9d096a71a430fa18c22`; [receipt](https://github.com/barocss/barocss/issues/1129#issuecomment-6092905527). Local Integration adoption and integrated checks remain separate. Bounded authored integer-box family under #503/#551/#533 and PART-06/PART-10/PAR-04/PAR-06/PAR-08. Next existing candidate selected: #1134 contract preparation, no implementation claim.
 
-## User result and actual gap
+## User result and original gap
 
 Open two complete original Source0 box-support assets, edit an integer origin/side or the Boolean operation, recompute actual native material/boundaries atomically, save authored intent, cold-rebuild and edit again. Existing #1101/#1108 computes a real restricted integer-cell Solid result; it is not an authored parameter-edit/file/revision contract. Existing #903/#915/#922/#927 is a different planar-region/extrusion feature graph. Do not relabel either as this feature.
 
@@ -27,7 +27,7 @@ Initial build must prove declared dimensions match the real original supports. O
 
 For a width-only edit at fixed origin, the current canonical supports require5source-edit calls/12changedcoordinate literals,6Face builds/24internallyderived Curves,1Shell build,1restrictedSolid validation and1Boolean evaluation. These are direct orchestration observations to confirm in the actual selected fixture, not a global work bound; inherited validations count separately. All origin/side edits require a separately frozen bounded call schedule. Whole original Model names, object order, comments, unused geometry and untouched signed-zero/source spans remain.
 
-CAD owns new package helper/types/barrel/README and one new native example. No old provider/math/compiler/manifest/root/consumer edits. Proposed names `buildAxisBoxSolidFeatureDocument`, `editAxisBoxSolidFeatureDocument`, `serializeAxisBoxSolidFeatureDocument` and owned validator are not existing exports; primary freezes the final names before code.
+CAD owns new package helper/types/barrel/README and one new native example. No old provider/math/compiler/manifest/root/consumer edits. The original proposed names are superseded by the exact frozen contract below. The current native public API is build/edit/validate/serialize/parseAxisBoxSolidFeatureDocument plus its Error/DiagnosticCode and five types; see the current API and receipt below.
 
 ## One actual implementation-first flow
 
@@ -48,3 +48,45 @@ Tracking: [#1129](https://github.com/barocss/barocss/issues/1129); native CAD ow
 Build uses real fullSource compiles and all12Face/48derivedBoundaryCurve/twoShell/Solid children plus actual nativeBoolean. Editing first validates the whole authored parent once; then actual source-preserving1071 scalar edits privately stage changed coordinates, regenerate ALL6Faces/24derivedCurve/Shell/Solid of each changed operand and one newBoolean for a genuine change. Width-only fixture must confirm5source-edit calls/12scalarpatches. Limits12sourceedits/144scalarpatches/27cells/72panels and unchanged source/native bounds; new direct work and inherited child/base work separate. Stable authored IDs do not certify persistent generated topology naming.
 
 No-op retains exact document/source/revision; genuine dimension/origin zero-bit or operation changes increment revision1. Stale/invalid/contact/native failure publishes no partial source/document/geometry. Bit-faithful authored-only serializer preserves -0; parser cold-evaluates real sources. Owned validator reconstructs full original request/edit/proofs/children. One root affected build and one new actual source/request/file/cold/owned/compiled/declaration flow at clean committed head; helpers static only. Implementation in progress; no native/integrated/rendering acceptance claimed. #1134 remains queued.
+
+
+## Native completion and actual file flow — #1129
+
+[Receipt](https://github.com/barocss/barocss/issues/1129#issuecomment-6092905527) records clean `dbd7d3892785a640461cf9d096a71a430fa18c22`, exact four-path range from `d8a49733bf96382b4724b198ce06469e53c20f3a`,302added lines. FIRST affected Node24 build and FIRST new actual source/API/request/full-source/authored-file/cold/owned/publishConfig compiled-export/declaration flow passed15cases/62refusals/getters0, source156/runtimeJS157/public12. No repair/retry or old producer replay. Existing providers/compiler/math/manifests unchanged.
+
+| Actual authored operation | New source-edit calls | Changed scalar patches | New Faces | New derived Curves | Result |
+|---|---:|---:|---:|---:|---|
+| Width4→6mm |5|12|6|24|Changed actual material/current boundaries; second asset exact unchanged |
+| Cold file re-edit |5|12|6|24|Revision2 with rebuilt current geometry |
+| One origin move |6|72|6|24|All affected original coordinate fields updated |
+| Both origin/side plus intersection |12|96|12|48|Volume18mm3 |
+| Both translated[1,1,1], reversed edit-ID order |12|144|12|48|Full frozen cap; canonical document-order staging; union120mm3 |
+| Operation-only difference |0|0|0|0|New Boolean volume56mm3 |
+| Genuine no-op |0|0|0|0|Exact source/document/revision/baseBoolean retained |
+
+Each changed operand also rebuilds one Shell and validates one Solid. A genuine change evaluates one new Boolean; one whole original authored evaluation precedes an edit. Direct counts exclude inherited parent and SourceSurface/Face/Shell/Solid/Boolean work; all child reports remain retained. They are not a global performance guarantee.
+
+Unicode/CRLF/comments/Model metadata/order/IDs/unuseddegree5Curve and unedited source-zero bits survive the full source patch chain. Independent actual native support/derived-Curve D0/D1 and fresh Face/Shell comparisons agree. Numeric initial zero-sign mismatch is legal: changing authored−0 to+0 can increment revision/rebuild6Faces with0patches when source is already desired. Width-only retains unedited lowerplanezero bits and stays5/12. A source-zero mismatch is never normalized merely because an axis dimension changes elsewhere.
+
+Disjoint twoBodies/face-contact128/cavity208withtwoShells/empty and actual WorldXYZ material probes pass. Bit-faithful owned/request/authored files, semantic serializer/cold parser and compiled public rebuild/re-edit agree. Real Source0 expression SYNTAX diagnostics, Face/Shell distinct-ID failures, staged1071→619coordinate bound and BooleanCONTACT retain actual causes. Stale/options/copy/file/owned tampering refusals preserve previous inputs/results/file bytes; caller replacement remains unchanged on failure. Wrapper initial bounds refusal is separate from native executed failures.
+
+## Current API and authored authority
+
+Document exact fields schema/version/documentId/revision/operands/feature/limits. Each operand retains complete sourceId/sourceVersion0/source, originMM/sidesMM, six explicit supportIds, six real FaceIds and actual ShellIds. Feature has featureId/operation/evaluationId/resultIdPrefix. Fixed limits sourceEdits12/scalarpatches144/cells27/panels72. Revision0..1e6, two operands, actual literal2x2unit-weight degree1supports; sides1..10000/corners±10000, wholeSource262144UTF16/UTF8/model16 and authoredfile1048576 remain explicit. IDs are source-qualified; no coordinate/name boundary inference.
+
+```js
+const first = cad.buildAxisBoxSolidFeatureDocument(authored);
+const edited = cad.editAxisBoxSolidFeatureDocument(first.document, {
+  expectedRevision: first.document.revision,
+  operandEdits: [{sourceId: first.document.operands[0].sourceId,
+    originMM: null, sidesMM: [6, 4, 4]}],
+  operation: null,
+});
+const ownedReport = cad.validateAxisBoxSolidFeatureDocument(edited);
+const text = cad.serializeAxisBoxSolidFeatureDocument(edited.document);
+const cold = cad.parseAxisBoxSolidFeatureDocument(text);
+```
+
+Edit may replace complete origin/side triples for0..2unique existing source IDs and/or operation. Null keeps a field. Genuine no-op retains exact authored state; changed intent increments revision1. Expected revision is checked against caller document, not a live concurrent-session store. serialize validates and writes authored intent only; parse cold-evaluates actual sources. Both retain literal-0. Full request/finaldocument/source-edit proofs/operands/Boolean/report remain independently copied in the separately saved owned result; its validator reconstructs the complete original request and every native child. API has no filesystem side effects.
+
+Native complete, handed once to Integration. No local merge or integrated UI/SaveOpen/recovery success is claimed in this receipt. Stable authored IDs are not persistent generated topology naming. General rotated/cylindrical/freeform Boolean, arbitrary sourceCurve topology rebinding, live sessions, assemblies/rendering/manufacturing/release remain open. Next existing [#1134](https://github.com/barocss/barocss/issues/1134) original Curve source writer is selected for contract preparation.
