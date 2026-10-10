@@ -1,6 +1,6 @@
 # Restricted Stored-Rational Plate-Hole Solid Qualification
 
-Status: next native child [#1177](https://github.com/barocss/barocss/issues/1177) created after #1168. Implementation active in the owned native checkout; no executed certificate yet. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
+Status: next native child [#1177](https://github.com/barocss/barocss/issues/1177) created after #1168. Native complete at8b330536; handed once to Integration. Shared execution and rendering remain separate. Roadmap BREP-01/06/07/09 under #535 and product #503. General curved/cylindrical Solid Boolean remains open.
 
 ## Plasticity target relationship
 
@@ -50,3 +50,14 @@ This certificate would prepare one curved-boundary family for further native mat
 Public functions: qualifyStoredPlateHoleSolid(bundle), validateStoredPlateHoleSolid(result), serializeStoredPlateHoleSolid(result), parseStoredPlateHoleSolid(text), with named Error and diagnostic codes. Result contains the unchanged original bundle, complete parentReport and separately named certificate. Authored file stores schema/version0/original request; actual parent construction and new qualification rebuild all native source/geometry/proof on open. Owned validation reconstructs and compares the entire result. Fixed family is7Faces/10Vertices/15Edges/9Loops/30uses/7Source0Models; all26planaruses have66 exact stored-pole chart compositions. Certificate includes ten three-germ link cycles, all30actual corners, weightedEuler0, original ring derivative-numerator fractions and request-local arithmetic counts.
 
 This is an active implementation contract. No affected build, actual flow, accepted certificate, integration or rendering receipt is claimed by this paragraph.
+
+
+## Native checkpoint — 2026-10-10
+
+[Actual first build/flow receipt](https://github.com/barocss/barocss/issues/1177#issuecomment-6094641206): immutable parentb129abee → clean native8b3305366a1fca03446ed9c43c8b5d9339db9374, fourpaths/285additions/onecommit with verified easylogic cyberuls@gmail.com Author AND Committer. FIRST affected CADbuild and FIRST new source/native/request/result/wholebundle/owned/Source0/authoredfile/cold/publiccompiled flow passed4accepted families/59newwrapper refusals/getter0, plus36unchanged actual nativeC0D1 refusals.165sourceinputs/166compiledJS, runtime6+type5 names.
+
+Accepted8x8x2,80x40x8,offcentre dyadic andactual radius5→2.5 rebuild. The new certificate proves all26planaruses/66stored-pole compositions, fourpositive-weight monotone quadrants/Jordan containment, exact product wall/seam, ten3germ cycles/30cornerarcs, connected oriented boundary and weightedEuler0/genus1/onematerial. Original7Source0Models/bundle/parentreport remain unchanged and independently saved/compiled. Actual parent still says solid:false. New owned certificate contains exact fraction witnesses and actual work counts:25120..25427operations/2283..2590GCDsteps/max55bits/zero float conversions or searches.
+
+Width81 is actualoldparent-valid but newexactchart-invalid; independent rational difference is retained. Parent geometry/source/UV/weight/knot/use mutations refuse via the real parent first with native cause. New owned proof/germ/Euler/counter/signbit/source/report tamper, getter/data/file/depth/duplicate/version capacities and atomic previous-result/file preservation were executed. Native C0 semantics are unchanged. No exactidealCircle/globalbinary64/manufacturing/pi-volume/STEP/generalBoolean/renderer/Plasticity parity certificate is implied.
+
+Native complete and handed once to sole Integration. No shared adoption/current-head flow or consumer display is claimed here. Next actual curved material XYZ classification is under source-backed preparation; no implementation/pass yet.
