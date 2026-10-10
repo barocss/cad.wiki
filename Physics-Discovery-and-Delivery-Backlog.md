@@ -697,3 +697,20 @@ The owner named Box3D and required a clear engine goal. [Physics-3D-Engine-Targe
 ## Cloth/capsule exact host adoption; next core preparation
 
 981scopedCLOSED afterba443963/20626afe/3293native modes+blobs;1065scopedCLOSED afterdeff1d1b/c9083c71/955native modes+blobs. Native own allgates retained; current integrated validationpending674/currentFlowExecutedfalse. No new build/runtime proof from Git audit.1179nativeadoptionpending,1185planned; [independent contact reference preparation](Physics-Rigid-Contact-Reference) states geometry/copy/import/precision boundaries with unmeasured algebraic controls, not a candidate implementation or new modelGO.
+
+
+## Current rigid-core result — 2026-10-10
+
+The engine target stays a reusable, renderer-neutral 3D rigid-body library. Current public fixed profiles have not met that target. Parent1179 admission reference was actually adopted at **38cab806709d99568ec2b64e70b39ffbe1900ff6** with retained native proof. Local Integration later advanced to405997eb; inherited render/kiosk changes are preserved. The actual parent merge makes code available. Current integrated screens/file/recovery remain **merged; integration validation pending**, tracked in674.
+
+[1185 native evidence](https://github.com/barocss/barocss/issues/1185#issuecomment-6094863704) now answers the first contact question: private admission cap4->9 alone is **model NO-GO**. Exact base38cab -> native4fdb3f1c, measured source9c4192e7, five commits/38NEW example-only paths. Original Physics build passes. Source, unchanged repeat and compiled-dependency runs agree on raw fields and first failure. The private world stays source in both modes; this is not a compiled public candidate export.
+
+| Original frozen scene | First failing accepted step/time | Independent maximum pair penetration | Frozen ceiling |
+| --- | --- | --- | --- |
+| ALIGNED | 6 /0.05s | 2.110962872mm | 2mm |
+| OFFSET | 6 /0.05s | 2.240780274mm | 2mm |
+| YAW | 6 /0.05s | 2.246556736mm | 2mm |
+
+All9trials retain7snapshots each. Independent Decimal80/120 geometry resolves all63raw-decoded states;65analytic controls pass and432reported contacts pass finite/ID/unitnormal/nonnegativeimpulse checks. No below-floor escape or footprint loss at the first failure. Contact force accuracy remains unqualified. Ten-second stability, settling, refinement, CPUcost and Chrome/Viewer gates are UNRUN because base-quality failure stops them. This is a measured failure, not a precision refusal or public solver extension.
+
+Native1185 reference/evidence awaits exact sole Integration adoption. #1185 remainsOPEN until scoped adoption/disposition; full goal1179 and family660 stayOPEN. [Next1188](https://github.com/barocss/barocss/issues/1188), [solver-phase plan](Physics-Rigid-Contact-Diagnostic), is PLANNED: unchanged six-step phase/pair traces must retain exact original final raw fields before any causal conclusion. The cause is not proven yet. Exact1185adoption and pre-code trace/source freeze are required; no public/GPU/Viewer implementation before a separately qualified physical model and interface.

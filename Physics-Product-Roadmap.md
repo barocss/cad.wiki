@@ -14,7 +14,7 @@ The completed first target was **bounded interactive assembly preview**, followe
 
 ## Current core priority — 2026-10-10
 
-The owner asked whether Physics is developing toward Box3D-level capability. Current fixed profiles do not establish that result: default 32 bodies, large-v1 64 with joints/CCD/persistent contact excluded, persistent box contact limited to four bodies, and selected CCD/joint fixtures. ENGINE-00 #1179 has an [actual public admission-stage receipt](https://github.com/barocss/barocss/issues/1179#issuecomment-6094677172) atdeebb4e5: source/compiled agree; four inputs admit with one-step controls and five combinations refuse. Full physical quality/cost/Viewer validation remains unrun. Next [ENGINE-CONTACT-00 #1185](https://github.com/barocss/barocss/issues/1185) is planned private eight-box contact discovery after exact1179 reference adoption/retained proof and candidate freeze; it does not change the public cap yet. The earlier breadth table below is an extension/evidence ledger, not the priority order. Hosts #981/#1065 are scoped CLOSED after exactba443963/deff1d1b adoption and retained native own proof; current integrated validation remains pending674; the proposed #826 work-budget experiment stays planned while this core target is qualified. No previous GO/NO-GO result is relabelled.
+The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence awaits adoption. Next1188phase diagnostic is planned behind that exact adoption and a trace freeze. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
 
 ## Roadmap checkpoint and extension ledger
 
@@ -534,3 +534,20 @@ Host981 exactec20329c->20626afe mergedba443963; all3293NEW owned modes/blobs mat
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual830privateaggregate/981clothhost/1065controllerhost/1179limitedrigidadmission adopted. OldNO-GO/selectedGO/nativehostGO separate; current runtime/numeric/cost/3D pending,not globalstability. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+
+## Current rigid-core result — 2026-10-10
+
+The engine target stays a reusable, renderer-neutral 3D rigid-body library. Current public fixed profiles have not met that target. Parent1179 admission reference was actually adopted at **38cab806709d99568ec2b64e70b39ffbe1900ff6** with retained native proof. Local Integration later advanced to405997eb; inherited render/kiosk changes are preserved. The actual parent merge makes code available. Current integrated screens/file/recovery remain **merged; integration validation pending**, tracked in674.
+
+[1185 native evidence](https://github.com/barocss/barocss/issues/1185#issuecomment-6094863704) now answers the first contact question: private admission cap4->9 alone is **model NO-GO**. Exact base38cab -> native4fdb3f1c, measured source9c4192e7, five commits/38NEW example-only paths. Original Physics build passes. Source, unchanged repeat and compiled-dependency runs agree on raw fields and first failure. The private world stays source in both modes; this is not a compiled public candidate export.
+
+| Original frozen scene | First failing accepted step/time | Independent maximum pair penetration | Frozen ceiling |
+| --- | --- | --- | --- |
+| ALIGNED | 6 /0.05s | 2.110962872mm | 2mm |
+| OFFSET | 6 /0.05s | 2.240780274mm | 2mm |
+| YAW | 6 /0.05s | 2.246556736mm | 2mm |
+
+All9trials retain7snapshots each. Independent Decimal80/120 geometry resolves all63raw-decoded states;65analytic controls pass and432reported contacts pass finite/ID/unitnormal/nonnegativeimpulse checks. No below-floor escape or footprint loss at the first failure. Contact force accuracy remains unqualified. Ten-second stability, settling, refinement, CPUcost and Chrome/Viewer gates are UNRUN because base-quality failure stops them. This is a measured failure, not a precision refusal or public solver extension.
+
+Native1185 reference/evidence awaits exact sole Integration adoption. #1185 remainsOPEN until scoped adoption/disposition; full goal1179 and family660 stayOPEN. [Next1188](https://github.com/barocss/barocss/issues/1188), [solver-phase plan](Physics-Rigid-Contact-Diagnostic), is PLANNED: unchanged six-step phase/pair traces must retain exact original final raw fields before any causal conclusion. The cause is not proven yet. Exact1185adoption and pre-code trace/source freeze are required; no public/GPU/Viewer implementation before a separately qualified physical model and interface.

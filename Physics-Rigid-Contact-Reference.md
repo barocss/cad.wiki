@@ -1,10 +1,10 @@
-# Physics rigid contact reference preparation
+# Physics rigid contact reference and first numerical failure
 
-Updated: 2026-10-10. [Core target](Physics-3D-Engine-Target), parent [#1179](https://github.com/barocss/barocss/issues/1179), selected planned discovery [#1185](https://github.com/barocss/barocss/issues/1185).
+Updated: 2026-10-10. [Core target](Physics-3D-Engine-Target), parent [#1179](https://github.com/barocss/barocss/issues/1179), selected discovery [#1185](https://github.com/barocss/barocss/issues/1185).
 
 ## Status and start gate
 
-Independent mathematical/source preparation only. No candidate implementation, numerical run, quality result, Viewer screen or cost was measured for this page. #1179 admission-reference native deebb4e5 is not yet adopted at the checked Integration deff1d1b. Keep #1185 PLANNED until that exact adoption and retained native proof, then finish candidate/source/precision freeze before implementation. Current integrated screen/file/recovery checks alone are not a code wait after actual adoption. No public cap extension or solver API GO.
+The private1185candidate has now run. All three scenes fail the2mm pair penetration gate atstep6/0.05s. Native evidence4fdb3f1c awaits adoption; measured source9c4192e7 is immutable. Parent1179code was adopted at38cab with native proof. Current integrated screens/file/recovery remain pending674. No public cap extension or physical modelGO. Earlier mathematical preparation below is preserved; the current measured result and successor gate are at the end.
 
 The selected question is whether the existing box-face manifold and response can support caller-configured eight-box stacks if ONLY the private persistent-body cap changes4->9. Actual public refusal remains evidence. Existing #820/#821 limits are not silently changed. Candidate inputs/order/materials/quality/refinement/cost thresholds remain in1185. Private state stays derived and experimental.
 
@@ -34,7 +34,7 @@ P is the minimum isolated-pair relative translation depth at fixed orientation. 
 
 Touch classification tolerance is1e-10m: s*<-eps separated, abs(s*)<=eps touching band, s*>eps penetrating. Retain raw signed depth and P; do not zero a positive raw depth merely because it is in the touching band. The quality ceiling stays.002m.
 
-Exactly zero cross products are redundant. Every nonzero cross product must be evaluated; silently dropping small cross axes or padding support radii is not an exact reference. Near-parallel norm below1e-12 requires a separately frozen high-precision evaluation policy and analytical controls. If its sign/depth cannot be evaluated reliably, mark reference unresolved and do not pass GO. A reference precision failure is not automatically a producer collision failure. That precision-policy implementation remains unrun and must be frozen before the candidate campaign.
+Exactly zero cross products are redundant. Every nonzero cross product must be evaluated; silently dropping small cross axes or padding support radii is not an exact reference. Near-parallel norm below1e-12 requires a separately frozen high-precision evaluation policy and analytical controls. If its sign/depth cannot be evaluated reliably, mark reference unresolved and do not pass GO. A reference precision failure is not automatically a producer collision failure. The policy was frozen before code at6094764546: independent Decimal80/120 with Float64-exact conversion and agreement within1e-12. All65analytic controls and63saved numerical states now pass reference resolution.
 
 ## Floor, footprint, tilt and contact reporting
 
@@ -44,7 +44,7 @@ F measures forbidden half-space y<0, not penetration into the finite slab. It re
 
 Report producer pair IDs/contact normals/manifold count separately. A geometric overlap absent from producer contacts is a diagnostic; final missed-contact/impulse reference thresholds still require pre-code freeze. No contact-force/material-load accuracy is established by this geometry metric.
 
-## Analytical controls to execute later — expected, not measured
+## Analytical controls — expected values and now executed checks
 
 | Synthetic control | Exact expected result |
 | --- | --- |
@@ -61,7 +61,7 @@ Report producer pair IDs/contact normals/manifold count separately. A geometric 
 | Sign-reversed valid quaternion | All metrics unchanged |
 | Nearly parallel nonzero axes | Reliable high-precision result or explicit unresolved; no silent exactness claim |
 
-All three initial eight-box fixtures analytically have seven adjacent touching pairs, other pairs separated, floor intrusion0 and upright tilt0; yaw leaves vertical support unchanged. These are algebraic expectations, not executed numerical measurements. Only executed reference checks can establish them as validated results.
+All three initial eight-box fixtures analytically have seven adjacent touching pairs, other pairs separated, floor intrusion0 and upright tilt0; yaw leaves vertical support unchanged. These algebraic expectations were then checked by the65executed analytic controls; they all pass. This establishes reference controls, not physical stability of the candidate.
 
 ## Remaining freeze and acceptance
 
@@ -92,3 +92,20 @@ Before code: exact private candidate hash/import mapping; high-precision/roundin
 | packages/barocss-physics/src/broadphase.ts | b0cf2d8f2095a47707ac5dd5ac556b69db9084f774f9a97e41bb28180aac4cba |
 | packages/barocss-physics/src/scene-profile.ts | 6db4a7e3a5e4485d2b4b1d2b8870ebbdb425a0c336f2d8ce1286352d539de39f |
 | packages/barocss-physics/src/sleep.ts | bea9308d3f8dcff5d9bebf20ea3de47251bd9c86c7e245430e5919356534b104 |
+
+
+## Current rigid-core result — 2026-10-10
+
+The engine target stays a reusable, renderer-neutral 3D rigid-body library. Current public fixed profiles have not met that target. Parent1179 admission reference was actually adopted at **38cab806709d99568ec2b64e70b39ffbe1900ff6** with retained native proof. Local Integration later advanced to405997eb; inherited render/kiosk changes are preserved. The actual parent merge makes code available. Current integrated screens/file/recovery remain **merged; integration validation pending**, tracked in674.
+
+[1185 native evidence](https://github.com/barocss/barocss/issues/1185#issuecomment-6094863704) now answers the first contact question: private admission cap4->9 alone is **model NO-GO**. Exact base38cab -> native4fdb3f1c, measured source9c4192e7, five commits/38NEW example-only paths. Original Physics build passes. Source, unchanged repeat and compiled-dependency runs agree on raw fields and first failure. The private world stays source in both modes; this is not a compiled public candidate export.
+
+| Original frozen scene | First failing accepted step/time | Independent maximum pair penetration | Frozen ceiling |
+| --- | --- | --- | --- |
+| ALIGNED | 6 /0.05s | 2.110962872mm | 2mm |
+| OFFSET | 6 /0.05s | 2.240780274mm | 2mm |
+| YAW | 6 /0.05s | 2.246556736mm | 2mm |
+
+All9trials retain7snapshots each. Independent Decimal80/120 geometry resolves all63raw-decoded states;65analytic controls pass and432reported contacts pass finite/ID/unitnormal/nonnegativeimpulse checks. No below-floor escape or footprint loss at the first failure. Contact force accuracy remains unqualified. Ten-second stability, settling, refinement, CPUcost and Chrome/Viewer gates are UNRUN because base-quality failure stops them. This is a measured failure, not a precision refusal or public solver extension.
+
+Native1185 reference/evidence awaits exact sole Integration adoption. #1185 remainsOPEN until scoped adoption/disposition; full goal1179 and family660 stayOPEN. [Next1188](https://github.com/barocss/barocss/issues/1188), [solver-phase plan](Physics-Rigid-Contact-Diagnostic), is PLANNED: unchanged six-step phase/pair traces must retain exact original final raw fields before any causal conclusion. The cause is not proven yet. Exact1185adoption and pre-code trace/source freeze are required; no public/GPU/Viewer implementation before a separately qualified physical model and interface.
