@@ -1,4 +1,8 @@
 # Physics character Viewer host — native actual 3D GO
+
+## Current exact adoption — 2026-10-10
+
+[Scoped completion1065](https://github.com/barocss/barocss/issues/1065#issuecomment-6094719564): original nativec9083c71 actually merged at **deff1d1baaa17b8fdbd4f8ce2b6b64aef73b6df1**. ALL955native owned modes/blobs and current ancestry match. Original own native proof remains; Issue1065CLOSED. Status **merged; integration validation pending**; OPEN674 tracks current integrated host/sourcecompiled/screen/file/context/lifetime/cost. No new runtime run, arbitrary-terrain/full-engine or publication claim. Earlier native/planned entries below remain historical.
 ## Current native result — 2026-10-10
 
 [Author receipt6094492409](https://github.com/barocss/barocss/issues/1065#issuecomment-6094492409): exactactual b097ba52→**c9083c717d15643e2f2a989146cb54b50c4de465**, cleanmeasured **b65b6c750ec90d5c4aa8f4df35664f9890c20712**, supplemental rawreadback **a07a6692dc0ca1a0933fd67305ddcaa04ea651f9**. Sixcommits/955NEWpaths onlyexamples/physics-character-viewer/**. App/controller/clock/frame/geometry/camera/source unchanged throughfinal; supplementalTESTcapture/driver/decoder and finalsavedproof/docs only. Public1064exactec adoption is consumed. Stage **nativecomplete; exact Integration adoptionpending;1065OPEN**. Current Root/editor Save/Open/recovery and publication are separate.

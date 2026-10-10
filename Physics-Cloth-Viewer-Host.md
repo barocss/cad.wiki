@@ -1,5 +1,9 @@
 # Physics cloth Viewer host — actual native delivery
 
+## Current exact adoption — 2026-10-10
+
+[Scoped completion981](https://github.com/barocss/barocss/issues/981#issuecomment-6094719198): original native20626afe actually merged at **ba443963406774afd447f45cc2bf6019cc0d16a4**. ALL3293native owned modes/blobs and current ancestry match. Original own native proof remains; Issue981CLOSED. Status **merged; integration validation pending**; OPEN674 tracks current integrated host/sourcecompiled/screen/file/context/lifetime/cost. No new runtime run or full-engine/publication claim. Earlier native/planned entries below remain historical.
+
 Updated2026-10-10. [Existing #981 native receipt](https://github.com/barocss/barocss/issues/981#issuecomment-6094230974). Stage: **native real3Dhost GO; exact Integration adoption pending**. Source/compiled numerical/browser/playback/lifecycle qualify. No currentRoot screen/file/recovery or publication claim.
 
 ## Pre-code actual cloth host contract — public dependencies available
