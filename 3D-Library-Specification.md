@@ -1,5 +1,12 @@
 # Own 3D library specification
 
+## Current Loader preparation — #1089 / 2026-10-10
+
+Existing1089 selected after1131nativecomplete. Actual clean mergedparent **a2c647e3be7c46862775e3e277114dd0e71a7de5**, managedsection-uniform-three-1089/branchcodex/issue-1089-section-uniform-three.1069+1078actualcode available; fivegenuinepolynomial artifacts byte/SHA unchanged. Node22offline frozeninstall0/clean tree/ownCAD+interopdistabsent/protectedroot-lock-policybaseline fixed. Whole1069originalparents/nativebuilder proof andtwo dimensionlessUV associations, optionalThreeuniform public/result/transport/lifetime andexact camera/refusal contract are being refined beforecode. This is preparation, no1089functional/browser/compiled acceptance yet. [Contract page](Loader-Section-Uniform-Curve-Three).801held; Integrationsole sharedwriter; no productpush/PR/npm/release.
+
+Current1017compatibilityfollowup **402e7922a67e65c78d0fab371c9e7c79e9dd5b02 →a2c647e3be7c46862775e3e277114dd0e71a7de5** changes onlyREADME+sdk-entry-checkpoint-verify. [Integration receipt6092536844](https://github.com/barocss/barocss/issues/1017#issuecomment-6092536844) records Node22CAD/interopbuild0 andactualcompiled/publicdeclarationfirst1(peer413declarationsmisclassified) then0:28currentmatchingmaps/162ownJS(155CAD+7interop)/152owndeclarations/ownsourcefallback0/typediagnostics0/native5pairsdispose5. Required baseline27+native-uniform-curve andallmatchingkeys/exactfiles allow legitimateadditionalentries withoutfixedcount. Loaderread exacttwofiledelta/currentguard, didnotrerunthischeckpoint. CurrentRootCPUcompatibilityverified; otherRootsource/browser/editor/file/recovery remainpending. Historical native1017/1078results remain unchanged; no packed/allentryruntime/browser claim.
+
+
 ## Current Loader native completion — #1131 / 2026-10-10
 
 [Native receipt](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092559527), [full contract and evidence](Loader-Solid-Mass-Principal-Three). Actual merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d → clean native child667bcac1a8b01e498c239e841c925f1ca5e429af,59paths/1226insertions. **Native complete; own merge and integration validation pending; Issue open.** Supersedes preserved active/unrun1131 history below.
