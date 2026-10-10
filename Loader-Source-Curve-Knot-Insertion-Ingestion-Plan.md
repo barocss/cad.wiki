@@ -1,3 +1,19 @@
+# Private readiness actual receipt
+
+## Root first private readiness passed; public product remains UNRUN
+
+Frozen contract6099826097/Wikid92d9b6. Actual isolated parent `d9a4a6203b5c9f4f2114b7fb329a1a024083551a` contains adopted1353 native ed508→6be84ff2. Node22.22.0 Root run, all11458 baseline hashes/current38maps/old codec451ea4 unchanged/ownDIST absent before functions. Ordinary public source graph186CAD+1 existing2MiB/1M codec/0ownDIST/0enginepeer/noaliases/no old examples.
+
+Four unchanged main/quartic/c0/capacity whole eight-field results admitted once each through matching public report-only validator. Four frozen changes (candidate source, replacement patch, selected coefficient, exact C0 refusal reason) all genuine SourceCurveKnotInsertionError OWNED. Five codec guards BUDGET/BUDGET/JSON/OWNED/OWNED; getter0. Exactly8 whole calls, no direct insertion or D0/D1 evaluator. FIRST exit0/empty stderr,255.313ms measured consumer time/RSS104349696B. Four signed native-only cold files retain literal bytes/SHA without native replay; all8 inputs259171B preserved.
+
+Entire sources/Models/provenance/three AST patches/coefficients/full observations/native report preserved;147 stored stations including original+refined union and capacity128. Stored294D0+294D1/170evaluated124C0refused describe native author work, not new direct evaluator calls. Ideal homogeneous identity true for all four; actual stored exactness FALSE for main and true for quartic/c0/capacity. Do not turn rounded coefficient observations into an exact/global certificate. Negative zero and independent mutable copies retained; original C0 reason and null values retained.
+
+Actual artifacts `/Users/user/.barocss-ai/v3/evidence-loader-knot-plan/private-first/`, raw first logs/status, graph/metafile/full signed summaries/four files. No first private failure or retry. Three external preparation files STATIC STOP before Root execution. Public13paths/API/profile/exact refusal ledger will be frozen in Issue/Wiki before implementation. No public SDK/source-emitted/DTS/build/browser/commit acceptance yet; no product push/PR/npm/release. #801 HELD/current composed#1254/#674 UNRUN.
+
+[Actual Issue receipt](https://github.com/barocss/barocss/issues/1362#issuecomment-6099914711).
+
+---
+
 ## #1362 Root PRIVATE readiness before-code contract
 
 Existing1362 is PLANNED complete-source knot insertion ingestion, actual1353codeavailable. Root keeps1325 SDK implementation active; one free helper can prepare this independent renderer-free family externally. Product1362 code/SDK/build/DTS/emitted/browser UNRUN and forbidden until final measured contract. Root owns FIRSTfunctions; helperSTATICONLYthenSTOP, no provider/evaluator/build/browser/codec invocation. No duplicateIssue orPlannerapproval.

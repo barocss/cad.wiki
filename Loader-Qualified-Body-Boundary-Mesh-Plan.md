@@ -1,3 +1,21 @@
+# Private Three actual receipt
+
+## Root private Three readiness passed; public SDK gates remain separate
+
+Immutable native parent `aa25a3653922cd50637d5564a7604b2e635a2b44`. Actual contracts:6099648420/ed76207; actual lifetime clarification6099677565/560f0c1. Seven frozen external files; no public SDK imported. Root ran one headed Chrome session with real Three/WebGL2 at900×640/pixelRatio1/deviceDPR2. Original six HTTP files11288189B all200/closed and exact bytes/SHA. No native provider or D1 calls.
+
+Actual main→edited→single→cleanup→cleanup-again:18 Faces all contributed pixels; edited changed2575 pixels under bit-identical camera. Main/edited/single frame hashes2057690375/3018972396/2116168693. Three Groups/eighteen Mesh+geometry+material pairs, measured staged peak12, each eighteen geometry/material disposal events exactly once, live0. Caller disposal/removal0; caller Sphere246 actual RGBA pixels survived, double cleanup restored initial caller-only RGBA/hash2792697189 exactly. All GL error codes0/runtimeErrors0/CLI Errors0 Warnings0. Whole native/request Object.is1013950 visits/2427 numeric negative zeros unchanged. Original binary64 UV stays CPU metadata; actual F32 positions/facet normals/U32 indices are independent uploads. This remains approximate facet rendering with observed conversion gaps, no global geometry certificate.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1325-loader-plan/private-three-first/`: browser-signed.json254135725B, browser-audit.json, http-ledger.json, actual CLI snapshots and logs. Root completed pure verifySnapshot and original literal comparisons. Three screenshots edited/single/cleanup1800×1282 inspected; PNG pixel audit962 green display pixels each. Main screenshot did not save: an absent aria-label locator timed out; changed later capture to observed `#view canvas`. Original main full RGBA remains. This is a screenshot operation failure, not a renderer/provider failure. First console.log export produced no CLI Result; returning signed string preserved raw numeric -0. Outer transport string only decoded, native never reserialized with Python.
+
+Static repair BEFORE functions: final verifier moved after actual busy=false, verifier still asserts busy=false. No executed functional LaneC failure. Browser owned session closed0; owned Vite stopped with intentional Ctrl-C130 after capture. No other process stopped.
+
+Public SDK first bundling subsequently failed before functions because a relative virtual sourcefile was doubled against examples resolveDir. Preserve product-source-command.stderr/exit1. Exact one-field repair makes sourcefile absolute; strict exact-self guard unchanged. Repaired source functional flow is running in a fresh evidence directory. No product push/PR/npm/release. Current composed #1254/#674 remains UNRUN; #801 HELD.
+
+[Actual Issue receipt](https://github.com/barocss/barocss/issues/1325#issuecomment-6099914538).
+
+---
+
 # #1325 FINAL neutral product before-code contract
 
 Root final public-product contract; actual private A/B passed6099622620/Wiki38b0b66. PrivateThree LaneC is separate readiness in progress under6099648420 and is NOT a public neutral SDK dependency. Product/API/source-emitted/DTS/build acceptance remains UNRUN at publication. This authorizes exactly12 isolated owned paths below; no renderer SDK widening. Three static writers can finish their private files and then own disjoint public SDK codec/reader/verifier paths. Root owns package map/README/FIRST all product functions/builds/types/commit/handoff/IssueWiki; no Planner approval.
