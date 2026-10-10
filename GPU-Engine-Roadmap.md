@@ -274,3 +274,8 @@ Immediate next owned E4 need after qualified handoff: [#1243 general ambient/dir
 CPU opacity companion/source ordering adopted once at `4f464d1aaf7b43348a369c850df3ad3568bd30f0`, exact `c9ce1e30` → `46f66a17`, one commit/four paths. [Receipt](https://github.com/barocss/barocss/issues/1237#issuecomment-6096495381). Native first build/flow0,22accepted/70refused/getters0/84exports/actualGLfalse retains its source/emitted/file/cold scope. Stable original Number world-AABB-centre camera depth order and original opacity literals are code available. **Merged; integration validation pending.** Existing renderer does not consume companion; full graphics stage PLANNED/open, original #1183/#1184 gates preserved. Immediate GPU/Planner notices accepted; Render #1236 received explicit dependency limits. Continue E4 preparation independently.
 
 GPU independently checked original native parent ancestry and all FOUR final committed blobs at4f464d1a; equal. No affected build/native flow replay. Actual composed integration/consumer/GL acceptance remains pending.
+
+
+## READY independent light-source admission — #1243
+
+The [before-code source stage](GPU-Engine-Lighting) now fixes the independently useful lighting companion, actual existing717 validation, original direction versus robust normalized Number uniforms and complete-source material references. It proceeds from actual46f66a17/source/normals/ray providers without waiting for unrelated consumers or unrun graphics. FOUR isolated paths/ONE source-emitted-ray-file-coldflow preserve oldnativegamma/sceneunlit/defaults andrealLIGHTING/SCENEcauses. Full Lambert shader/pixel/resource/lifetime stage remains PLANNED under actual1183/1184/originalpolicygates; source completion is separate.
