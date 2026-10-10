@@ -33,3 +33,11 @@ Record one affected editor build, short actual source/emitted/API/browser/file f
 ## Later branches
 
 Broader profile editing and nonlinear constraints stay under #532/#549/#550. Structural knot features and Loft graph evolution belong under #533/#537 and must not be represented as scalar edit support. Assembly creation/mates remain beyond #1364 pose/hierarchy editing. No new package or permanent Work is needed for this leaf.
+
+## Verified selected-profile display route — planned consumer, available APIs
+
+At actual Integration `0f4ae421`, reuse the selected `result.target.profiles` item's full `profile.affine.source` and `profile.worldCurveId` through public `prepareSelectedUniformCurvePreview` (count65), then `viewer.loadSelectedUniformCurvePreview` with `basis:'authored-xyz-matches-rhyup'`. Compare the complete preview Model with affine.model and selected Curve with affine.geometry before presentation. Preserve the entire two-object local-plus-World source, not a standalone solver Line. Existing #1055/#1090/#1341 supply this route.
+
+One selected-profile canvas focus retains the full eight-profile intent/results. Existing preview admission is source<=65536 UTF8 bytes and UTF16 units, Model1..4, samples2..129. Preserve profile/world IDs (native World ID<=48 characters), full generated Model and editor generation; do not truncate IDs. World points already contain the workplane mapping in authored XYZ/mm; only declared Viewer mmToSceneUnit follows, with finite coordinates within +/-1000 scene units. Native D0 display does not fabricate C0 tangents.
+
+The native driven document has no revision field. The session uses its own actual generation/eligibility guard. Freeze actual public call completion, candidate presentation and restoration errors before accepting history or claiming pixels retained. Save complete seed/constraints via the native serializer; Open parses then evaluates. No new canonical wrapper, serializer or display API is needed for this profile, and no #1377 execution is claimed yet.
