@@ -590,3 +590,7 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 ## Current Root merge-priority checkpoint — 2026-10-10
 
 1152 and1164 bounded CPU/compiler/file acceptance passed at their recorded exact heads;1164 is CLOSED. Actual1144/1149/1159 code is adopted;1159 count suffix preserves full key equality. Current GPU library build first0; current example flows/GL/UI remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+
+## Three completed examples now code adopted
+
+Exact1144 at75086fbe,1149 at6c2a356b and final1159 aggregate at08fd7474 are independently confirmed with matching sole adopted example blobs. Each stage is merged; integration validation pending, requiring current source-matched emitted artifacts. Native first results/failures remain separate; no current Root/API/file/GL/editor/publish result is invented. [Curve](GPU-Source-Curve-Edit-Preview), [Surface](GPU-Native-Surface-Edit-Mesh), [linear workplane](GPU-Workplane-World-Curve-Preview) receipts and this new1172 mixed target are independent.
