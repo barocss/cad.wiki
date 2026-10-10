@@ -1,5 +1,14 @@
 # Physics product roadmap
 
+## Current outcome and public scope — 2026-10-11
+
+#1309 has a measured pose-only momentum **NO-GO**, native `1381164c5752671c7f1197f27d8a8894537b01d9`, [actual receipt6098964295](https://github.com/barocss/barocss/issues/1309#issuecomment-6098964295). Total Lz changes from0.2 to0.18421219880057702kg·m²/s; loss0.015787801199422996 exceeds the fixed1e-7 threshold in all three graphs. Anchor closure alone is insufficient. Original TS2304/TS2345 and compiler-only repairs remain. Process exit0 records a completed experiment, not a physically accepted model.
+
+Existing #1349 is a separate, unmeasured detached pose-plus-velocity contract requiring exact parent adoption and its own rank/scaling/error/reference freeze. #1344 is an independent archived signed-separation reference with retrospective pair selection; neither is a public world repair, motor/reaction result or full engine GO. Public Physics remains renderer-neutral metres/kg/seconds, right-handed world poses and copied states; original CAD source, collision proxies and display data retain separate authority.
+
+The earlier pre-execution predictions below remain dated historical evidence. The current measured result above supersedes their status, not their original source/threshold records.
+
+
 ## 힌지 자세 보정의 실제 한계와 다음 계약 — 2026-10-11
 
 **#1309는 수치 기준 NO-GO다.** 기준 `63d20195` → 초기 `3e59cb9c` → 타입 선언 수정 `f4ea88a6` → 측정 `830a911d` → 네이티브 `1381164c5752671c7f1197f27d8a8894537b01d9`다. 새 파일 59개와 커밋 4개만 추가했다. 원래 파일 11,023개는 유지했다. [실제 결과](https://github.com/barocss/barocss/issues/1309#issuecomment-6098964295)와 [Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6098964743)에 증거·원시 비트·범위를 남겼다. 정확한 통합은 아직 확인하지 않았다.
