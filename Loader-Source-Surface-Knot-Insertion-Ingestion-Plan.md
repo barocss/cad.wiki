@@ -376,3 +376,20 @@ Normative rawsource/emitted fullnative/report/profile/sourceText/errorcauses/sig
 STOP: one external design document only. Root private/public outcomes remain UNRUN here until actual receipt is supplied.
 
 Final before-code Issue: https://github.com/barocss/barocss/issues/1374#issuecomment-6101044702
+
+
+## #1374 native complete; exact scoped adoption requested
+
+Native parent `a00224258c15e00d0dee04ba82312db207648a92` → child `86dc1a3e6e372c877580fa33b72e17cb0abc8726`; branch `codex/issue-1374-source-surface-knot-reader`, managed tree `/Users/user/.codex/worktrees/source-surface-knot-loader-1374/barocss`. Clean identity easylogic <cyberuls@gmail.com>. Exact14 paths/479 additions under packages/barocss-cad-interop only. No shared root/lock/policy, remote product push, PR, publication or release.
+
+Selected before-code Issue6101044702/Wikibf49a48. Optional `@barocss/cad-interop/source-surface-knot-insertion`; parseBaroCadSourceSurfaceKnotInsertion(text), readBaroCadSourceSurfaceKnotInsertion(record); exact4 Read fields native/validationReport/profile/sourceText. Full supplied native8 retained independently, actual REPORT-ONLY validateSourceSurfaceKnotInsertion called once per eligible admission, actual report independently copied. Same family codec errors propagate directly, NATIVE preserves actual CAD OWNED cause. Dedicated4MiB/1M codec byteexact measured private codec d3873433; old codecs unchanged. Native/report mutable and disjoint; profile deeply frozen; exact text vs owned null; renderer/global/solid/manufacturing/publication flags false.
+
+Root actual FIRST source and actual published emitted JS each passed:30 public attempts,12 admissions,18 fixed refusals,15 eligible matching-validator attempts (actual outcome plus one callsite arithmetic, not kernel telemetry); getter0;66 mutable Read pairs intersections0; all refusal accepted whole/sign/refs/pins retained. Four full normative Read records,12 compact witnesses, four original native saved/reopened files byteSHA exact and four original tensor comparison artifacts retained. Signed numeric -0/C0 null reasons/full complete-source mixedModel3/three AST replacements/native strips retained. No native provider construction/evaluator/oracle campaign or renderer was added. Stored author work1108 observations/2216D0/2216D1 attempts/858 evaluated/1358 refused/32 strips stays stored DATA; tensor nonzero820/936/21/0 does not become a new stored-exact certificate.
+
+Affected FIRST gates all0: CADbuild/type, Interopbuild/type/lint. Ordinary source graph193 own modules/noDIST; actual published compiled graph193/noownsourcefallback/noalias/otherexamples/enginepeers. Strict selected NodeNext/noEmit/skipLibCheck compiled declarations183, diagnostics0/sourcefallback0. Actual meaningful readonly and mutable canaries passed. FULL old42 dev and published maps preserved→43, FULL parent README prefix +27line/1252B suffix SHA0b63cadd87d2e86d69fc3a8934140c6b861672d54911245fa8c6b79c10f6751b. Eight original pins810965B unchanged.
+
+Root pure audit additionally confirmed source↔emitted entire summary and native/report/original/tensor/file bits:219816 value visits/14225 numeric -0;11914 unowned tracked baselines unchanged. Actual public flow/build/DTS FIRST failures0; pre-FIRST private static D1 field repair and earlier private receipts are preserved separately.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-loader-surface-knot-plan/`: public-source-first, public-compiled-first, affected-gates/receipts.json, public-artifact-audit.json, product-independent-static-review.json, all raw stdout/stderr/exits/graphs/full signed summaries. Exact native saved files retained.
+
+Integration alone adopts native owned delta. For metadata reconcile ONE entry against FULL CURRENT maps, preserve exact43 baseline and future siblings; for README preserve FULL CURRENT prefix and exact27line suffix (not stale whole parent replacement). Current composed #1254/#674 UI/Save/Open/recovery acceptance UNRUN. No renderer claim from this CPU reader; #801 HELD. Issue closure awaits exact scoped adoption receipt and Root audit; integrated composed validation is separately pending.

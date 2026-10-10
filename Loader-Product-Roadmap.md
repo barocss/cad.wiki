@@ -25,7 +25,7 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private Node 통과, WebGL2 계약 고정 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
-| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 공개 계약 고정, 작성 준비 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. actual a002 부모·42→43·14경로·source/emitted12success18refusal 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
+| 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 네이티브 구현 완료, 실제 통합 영수증 대기 | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 원본4·변조3·codec7 첫 검증 통과. actual a002 부모·42→43·14경로·source/emitted12success18refusal 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
 
 | 6 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | 상세 준비 계획 완료, 아직 실행 전 | 원본·정렬 Source 3개와 전체 child insertion/Loft/binding/report | CAD1373의 실제 dc133 채택을 포함한 부모 필요. 원본8파일689136B·16MiB/4M·3+4 matching 준비 흐름 제안. literal edit branch0와 Loft D1 nested union 확인. actual fresh-process 완료 조건은 별도 유지 |
@@ -50,7 +50,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 #1382 Node 준비는 원본3·거부4·자원18세트 통과했다. NullEngine is32Bits=false는 실제 관찰값이다. GPU index 지원을 뜻하지 않는다. 실제 WebGL2 준비 계약을 Issue6100985223에 먼저 고정했다.
 
-#1374 준비는 원본4·whole 변조3·codec7·getter0·signed cold4 통과했다. 실제 일곱 matching validator 시도다. 공개 reader 계약을 고정했다. actual a002 부모/current42·14경로·원본8파일·새 codec 4MiB/1M을 사용한다. 공개 실행은 아직 전이다.
+#1374 준비는 원본4·whole 변조3·codec7·getter0·signed cold4 통과했다. 실제 일곱 matching validator 시도다. 공개 reader 계약을 고정했다. actual a002 부모/current42·14경로·원본8파일·새 codec 4MiB/1M을 사용한다. 공개 source/emitted 실제 첫 실행 모두 통과했다.
 
 ## 최근 완료 영수증
 
@@ -93,3 +93,8 @@ CAD1373·1378·1385의 실제 반영을 확인했다. 기존 #1390을 유지하�
 ## Parallel preparation: #1390 selected private contract
 
 Exact installed parent dc133; external codec and consumer writers proceed in parallel after before-code record. Root alone runs FIRST after independent static review. Actual private3positive+4whole+7codec+alias and public/compiled/fresh-process gates remain UNRUN. Existing1374 sourceFIRST passed; Babylon1382 headedFIRST has ordinary resolution failure, raw retained and narrow repair next. Product and shared paths remain separate.
+
+
+## #1374 native reader complete
+
+Native a0022425→86dc1a3e;14ownedpaths/479adds. Source and actualpublishedJS each12success18refusals, five affected gates0,193modulegraphs/183strictDTS/43maps. Exact adopted receipt pending; composed1254/674UNRUN. Next #1390 external codec and consumer prepared in parallel, RootFIRST pending. Babylon1382 original resolution failure retained; one importer repair, actual headed MAIN now succeeded with six positive isolated Face pixel contributions. Full control flow pending.
