@@ -2020,3 +2020,16 @@ Loader directly owns this roadmap/spec/Issue upkeep; Planner receivesmajorresult
 ## Loader1131 final before-code profile
 
 [Exactbefore-codecontract](Loader-Solid-Mass-Principal-Three), actualcleanparent1b8707a887c29ca5bd007fe3e190f1f834aad78d/59paths/51originals; six wholemass/principal nativeoutputs/private15publicnegatives/getters0 and24actualSurfaceCPUcamera pairs proved viablebeforecode. CorrectThreeconstructoroptions/properreport.observedDegenerateClusters; firstprivatewrongusage/metadataobserveroutputs preserved. FinalfixedOrtho900x640/identity/.001once/curveDisplayomitted/allBodygeometry retained. Fivegeometrycollections/ninefullnativepropertyreadouts/fourselectionupdates/17refusals/expected38pairspeak18/41attemptedparsecalls frozen; samegeometry/readoutselection keepsresourcesandfullRGBA. Productfirstfunctional/HTTP/browsergateunrun; contractispreparation,notacceptance. Codeonlyownedinteropmodules;801held/no publication.
+
+## Inspected identity and frame authority boundaries — 2026-10-11 KST
+
+Narrow source audit of adopted interop/native Render1380 and GPU1375 found no mismatch in the inspected contracts; this is source evidence, not executed whole-render acceptance.
+
+| Data family | Retained authority | Consumer boundary |
+|---|---|---|
+| Canonical native asset | Complete original source, asset IDs/revisions, original Model name and mm coordinates | Interop derives display namespace from asset.id while binding.modelId retains original Model name; Render resolves GPU refs from actual entry.ref, never guesses them by concatenation or renames original source. |
+| Primitive Surface material | Candidate-qualified modelId/geometryId and original shader/uniform intent | Bind only the candidate Surface and preserve native identities separately from display namespace. |
+| Authored Box/Plane/Sphere | Declared scene-unit original parameters, EngineScene IDs/poses | Generated Number triangles and F32/U16 are derived; do not present them as native CAD geometry or millimetres. Engine materials use sceneId/materialId, a different family. |
+| Pure primitive frame DTO | Copied frozen frame plus separately owned mutable execution arrays | Re-admit .frame before later presentation; mutable views are not an opaque trusted backend token and CPU admission is not a pixel/resource guarantee. |
+
+#1236 authored geometry CPU stage is not a fully published consumer freeze yet. Viewer1369 is aligning the adopted pure provider; first mount/renderedOpen remains separate. CurrentRoot compiled outputs and acceptance are tracked674/1254.

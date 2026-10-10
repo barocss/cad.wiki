@@ -33,3 +33,9 @@ KKT 승수 전체를 모터 임펄스로 복사하지 않는다. P 행 승수는
 5. 화면·파일·복구 #674/#1254는 별도 추적하며, 그 미실행만을 코드 대기 사유로 삼지 않는다.
 
 이는 준비 문서다. 새 월드·모터 계산이나 원래 월드 재실행은 하지 않았다. Viewer·공개 엔진·발행은 별도다.
+
+## Adopted detached provider availability — not World acceptance
+
+1349 is now locally adopted at527a4407207e32a801365f1b59c071469948aa19, immutable d6b552f9->0e296d1e. Its native93 detached pose/velocity/momentum outputs and original TS2345/REFERENCE_INPUT and historical1279/1309 physicalNO-GO remain. Exact external archive paths are not claimed embedded in currentRoot. No new replay/build/publicWorld qualification follows.
+
+Separately1344 is adopted1a4278a8fc4a1e84cbf73591027f55e591678571, native2ef09ad2 retrospective signed rows. Owner-created1384 uses that actual code after fully freezing its live closure contract. Hinge/motor integration here remains a different planned consumer.
