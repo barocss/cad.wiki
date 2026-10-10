@@ -1,5 +1,39 @@
 # Loader product roadmap
 
+## Current Loader result and next card — 2026-10-10
+
+### #1089 native complete; local adoption pending
+
+[Native receipt](https://github.com/barocss/barocss/issues/1089#issuecomment-6092744643), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092744823), [complete contract and evidence](Loader-Section-Uniform-Curve-Three).
+
+Actual merged parent `a2c647e3be7c46862775e3e277114dd0e71a7de5` → clean native child `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`. One local commit, 19 owned paths. The optional `./three-uniform-curve` entry provides `BaroCADUniformCurveLoader`, `parse`, bounded `loadAsync`, the complete native uniform result and an owned Three Group/Line. The existing neutral entry adds the descriptor-safe public option validator. Prior export maps remain compatible.
+
+All first source, affected build, compiled entry, strict published declaration, type-check and lint gates passed. Source graph: 158 own source modules, zero own dist. Compiled graph: 158 own emitted JS modules, zero own source fallback. All 29 current public/published maps matched; 150 own declarations and zero type diagnostics. Peer declarations were counted separately.
+
+The actual headed Chrome/Three/WebGL2 flow displayed the original quartic Curve. It retained full Surface and Plane parent Models, both dimensionless UV charts and all original native observations. All 16 synchronous and five actual transport refusals retained the accepted data, resources, camera and full frame. Cold reopening matched complete native context and frame. Initial and cold line each contributed 692 pixels. The host created three distinct owned geometry/material pairs, peak two; double cleanup disposed each once and retained 192 caller marker pixels. All 12 GL checks were zero. Product runtime errors and warnings were zero; the actual favicon 404 is recorded separately.
+
+**Native complete; own merge and integrated validation pending; Issue remains open.** No integration, Save/Open, recovery, packed consumer, all-engine or npm acceptance follows from this native result. #1131 also remains native complete at `667bcac1a8b01e498c239e841c925f1ca5e429af`, with its own immutable receipt and pending adoption. Historical preparation sections below are preserved and superseded by this current status.
+
+### Next card: #1138 Babylon uniform Curve
+
+Created [#1138](https://github.com/barocss/barocss/issues/1138), [detailed contract](Loader-Section-Uniform-Curve-Babylon), after targeted open/closed duplicate checks. **Planned; actual merged #1089 public option validator is the remaining code dependency.** Current observed develop is `dc6f5006a4603ff9729c867deae341cc9b087b13`; no unmerged #1089 branch composition.
+
+The card fixes five genuine original files, 31,991 bytes and complete SHA pins; full #1069 section authority; world-only 129-sample display with original XYZ and one .001 conversion; right-handed Babylon caller Scene; 17 planned interop-owned paths; additive optional public entry; native data retention; real HTTP/WebGL2/refusal/cold/disposal evidence. Exact API, material ownership, camera, staging, errors and commands must be frozen against the actual clean integrated parent before code. No target implementation or Babylon verification is claimed yet.
+
+Loader owns the Issue, Wiki specification and order. Planner receives the new card and major results. Integration alone writes shared develop/root/lock/policy. #801 stays held; product push, PR, npm, deploy and release stay outside these cards.
+
+## Ordered uniform Curve delivery plan
+
+| Stage | Deliverable | Start condition | Exit evidence |
+| --- | --- | --- | --- |
+| Shared source core (#1078) | Native degree 1–5 uniform Curve sampling; preserved coefficients/domain/intervals/quality | Actual compiler and sampleCurve API | Already merged at `2b5a4d3b04882b04013dfeb4efa1445ed6f3395d`; integrated validation tracked separately |
+| Three (#1089) | Optional public loader and complete original section context | Actual #1069/#1078 integrated code | Native `a2e251cb` verified; exact own merge and required integrated follow-up remain pending |
+| Babylon (#1138) | Optional right-handed world Curve loader and complete original section context | Exact merged #1089 option validator; clean parent and final target freeze | New source/compiled/types and actual HTTP/WebGL2/refusal/cold/resource flow; native then integration recorded separately |
+| Pixi3D follow-up | Equivalent uniform original-context consumer | Audit duplicates and actual neutral API, Pixi line/camera/lifetime support | Create a bounded Issue with real inputs and exact target contract before implementation |
+| Distribution follow-up | npm consumer and supported target matrix | Actual accepted target exports plus user-authorized publication scope | Explicit package/peer/runtime/type consumer evidence; #801 remains held until its stated conditions change |
+
+During a code dependency wait, update existing readiness and these concrete contracts. Choose independent ready Loader work if it exists. Do not duplicate native-complete cards or replay their providers. No issue is closed from a native result or a merge alone when required follow-up remains unrun.
+
 ## #1089 final before-code contract frozen
 
 [Full contract](Loader-Section-Uniform-Curve-Three), actualparenta2c647e3be7c46862775e3e277114dd0e71a7de5,19ownedpaths/fiveunalteredoriginals. Newoptional ./three-uniform-curve plainBaroCADUniformCurveLoader/parse/boundedloadAsync/fullnative+Group+Line+dispose; expose existingnativeoption snapshot aspublicvalidateBaroCadUniformCurveSourceOptions andupdate oldexactexportfixture (preserve1078history). Full1069builder/wholevalidator/coldSurfaceModel3+PlaneModel1/worldModel1/dualUVdimensionless contexts retained CPU/readout; onlyworldCurve drawn. Fixed129samples/.001once/900x640camera eye(.005,.040,.025),target(.005,.003,.0108)/identity poses/cyanLine. Planned16native/core/example+5actualtransportrefusals, original→coldwholecontext/frame→doublecleanup/2accepted+1partialpairs/actualpeak2/caller0. Sourcebeforedist/newfocusedruntime/affectedCAD+interopbuild/newcompiledentry+strictpublishedtypes/oneheadedHTTPWebGL2flow; actualfirstfailures retained. Contractprecedesproductcode; all1089productgates unrun. No unrelatedpaths/APIdefault changes; root/lock/policysoleIntegration.801held/no productpush/PR/npm/release.
@@ -100,11 +134,12 @@ Three's GLTFLoader reads glTF/GLB. FBXLoader reads FBX. These are separate input
 | [#1084 original Surface curvature Pixi3D](https://github.com/barocss/barocss/issues/1084#issuecomment-6086168644) | Native-complete0f6f6c53/14paths | Pending exact merge notice/integrationfollowups | Real154src0dist/Pixi4projectedqueries/8refusals/5roots9resourcesonce |
 | [#1094 complete Source0 Surface literal edits](https://github.com/barocss/barocss/issues/1094#issuecomment-6090026438) | Native complete915839eb;33 paths | Own merge/validation pending | First159src/0dist,25HTTPpins,5families/45native sites/16refusals/11results/20resource pairs once; actual Three pixels |
 | [#1078 bounded uniform Curve source core](https://github.com/barocss/barocss/issues/1078#issuecomment-6087319123) | Native complete `6a64aa81`;11 paths | Own merge pending | 151src/0dist,151distJS/0src,143emitted declarations;5pins/12controls/42refusals/getter0 |
-| [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089) | Final19path/API/flowcontract frozena2c647e3 | Actual1078core+1069builder available; owntarget/compiled/browserunrun | OriginalworldCurve +wholeparentSourceModels/two dimensionlessUVcharts; noopaque-pinpromotion |
+| [#1089 Three uniform section context](https://github.com/barocss/barocss/issues/1089#issuecomment-6092744643) | Native complete `a2e251cb`; 19 paths | Own merge and integration validation pending | Whole original context; first source/compiled/types and actual headed HTTP/Three flow passed |
+| [#1138 Babylon uniform section context](https://github.com/barocss/barocss/issues/1138) | Planned; 17 paths, five pinned originals | Wait exact merged #1089 public option validator | Full parent/dual-UV authority, world Curve only; freeze actual target contract before code |
 | [#1100 Curve conversion loss](https://github.com/barocss/barocss/issues/1100#issuecomment-6087261817) | Native complete `be147177`; three paths | Merged `4fffd5c22568f450a0822b70276273b36fa012f1`; integration validation pending | Exact native blobs retained; public source/Three CPU16 refusals/12 controls and builds remain author proof |
 | [#1106 stored trim UV / Three Support](https://github.com/barocss/barocss/issues/1106#issuecomment-6092117041) | Native-complete a018543f /44paths | Own merge/integration validation pending |36pins/9UVqueries+2controls/12refusals/4pairs/actualheadedThree/coldRGBA/caller0 |
 | [#1114 complete integer Boolean / Three](https://github.com/barocss/barocss/issues/1114#issuecomment-6092340921) | Native complete clean child `6ffe3127`;183 paths | Own merge and integration validation pending; Issue open |175pins/146panels/23queries/13refusals/208pairs/peak102; actual first Node+headed WebGL2 passed |
-| [#1131 native Solid mass / stored principal / Three](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342) | Native complete667bcac1;59paths/51originals | Own merge and integration validation pending | Six full outputs/nine readouts/four geometry-retained selections/17refusals/38pairs; existing1089next |
+| [#1131 native Solid mass / stored principal / Three](https://github.com/barocss/barocss/issues/1131#issuecomment-6092559342) | Native complete667bcac1;59paths/51originals | Own merge and integration validation pending | Six full outputs/nine readouts/four geometry-retained selections/17refusals/38pairs; 1089 native complete; 1138 next planned |
 | Registry release | No registry publication from this work | Separate release authority | Public package configuration and local compiled exports exist; an npm release is not yet established |
 
 Native CAD source0 permits sixteen declarations. The legacy Loader display profile permits at most four objects when Curve display is enabled, or four Surfaces without it. #982 now supplies the locally integrated bounded opt-in whole-source profile; #966/#973 pair projection proofs remain historical compositions. The next concrete product gap is concise reusable public SDK guidance and minimal declared-export host examples.

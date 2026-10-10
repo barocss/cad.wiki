@@ -1,5 +1,27 @@
 # 3D library backlog and readiness
 
+## Current Loader result and next card — 2026-10-10
+
+### #1089 native complete; local adoption pending
+
+[Native receipt](https://github.com/barocss/barocss/issues/1089#issuecomment-6092744643), [sole Integration handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6092744823), [complete contract and evidence](Loader-Section-Uniform-Curve-Three).
+
+Actual merged parent `a2c647e3be7c46862775e3e277114dd0e71a7de5` → clean native child `a2e251cb19f7646fd50b1946a2c91c1e22b9ec83`. One local commit, 19 owned paths. The optional `./three-uniform-curve` entry provides `BaroCADUniformCurveLoader`, `parse`, bounded `loadAsync`, the complete native uniform result and an owned Three Group/Line. The existing neutral entry adds the descriptor-safe public option validator. Prior export maps remain compatible.
+
+All first source, affected build, compiled entry, strict published declaration, type-check and lint gates passed. Source graph: 158 own source modules, zero own dist. Compiled graph: 158 own emitted JS modules, zero own source fallback. All 29 current public/published maps matched; 150 own declarations and zero type diagnostics. Peer declarations were counted separately.
+
+The actual headed Chrome/Three/WebGL2 flow displayed the original quartic Curve. It retained full Surface and Plane parent Models, both dimensionless UV charts and all original native observations. All 16 synchronous and five actual transport refusals retained the accepted data, resources, camera and full frame. Cold reopening matched complete native context and frame. Initial and cold line each contributed 692 pixels. The host created three distinct owned geometry/material pairs, peak two; double cleanup disposed each once and retained 192 caller marker pixels. All 12 GL checks were zero. Product runtime errors and warnings were zero; the actual favicon 404 is recorded separately.
+
+**Native complete; own merge and integrated validation pending; Issue remains open.** No integration, Save/Open, recovery, packed consumer, all-engine or npm acceptance follows from this native result. #1131 also remains native complete at `667bcac1a8b01e498c239e841c925f1ca5e429af`, with its own immutable receipt and pending adoption. Historical preparation sections below are preserved and superseded by this current status.
+
+### Next card: #1138 Babylon uniform Curve
+
+Created [#1138](https://github.com/barocss/barocss/issues/1138), [detailed contract](Loader-Section-Uniform-Curve-Babylon), after targeted open/closed duplicate checks. **Planned; actual merged #1089 public option validator is the remaining code dependency.** Current observed develop is `dc6f5006a4603ff9729c867deae341cc9b087b13`; no unmerged #1089 branch composition.
+
+The card fixes five genuine original files, 31,991 bytes and complete SHA pins; full #1069 section authority; world-only 129-sample display with original XYZ and one .001 conversion; right-handed Babylon caller Scene; 17 planned interop-owned paths; additive optional public entry; native data retention; real HTTP/WebGL2/refusal/cold/disposal evidence. Exact API, material ownership, camera, staging, errors and commands must be frozen against the actual clean integrated parent before code. No target implementation or Babylon verification is claimed yet.
+
+Loader owns the Issue, Wiki specification and order. Planner receives the new card and major results. Integration alone writes shared develop/root/lock/policy. #801 stays held; product push, PR, npm, deploy and release stay outside these cards.
+
 ## #1089 final before-code contract frozen
 
 [Full contract](Loader-Section-Uniform-Curve-Three), actualparenta2c647e3be7c46862775e3e277114dd0e71a7de5,19ownedpaths/fiveunalteredoriginals. Newoptional ./three-uniform-curve plainBaroCADUniformCurveLoader/parse/boundedloadAsync/fullnative+Group+Line+dispose; expose existingnativeoption snapshot aspublicvalidateBaroCadUniformCurveSourceOptions andupdate oldexactexportfixture (preserve1078history). Full1069builder/wholevalidator/coldSurfaceModel3+PlaneModel1/worldModel1/dualUVdimensionless contexts retained CPU/readout; onlyworldCurve drawn. Fixed129samples/.001once/900x640camera eye(.005,.040,.025),target(.005,.003,.0108)/identity poses/cyanLine. Planned16native/core/example+5actualtransportrefusals, original→coldwholecontext/frame→doublecleanup/2accepted+1partialpairs/actualpeak2/caller0. Sourcebeforedist/newfocusedruntime/affectedCAD+interopbuild/newcompiledentry+strictpublishedtypes/oneheadedHTTPWebGL2flow; actualfirstfailures retained. Contractprecedesproductcode; all1089productgates unrun. No unrelatedpaths/APIdefault changes; root/lock/policysoleIntegration.801held/no productpush/PR/npm/release.
