@@ -2,6 +2,20 @@
 
 [CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
+## Current commercial dependency milestones — 2026-10-11
+
+All129 requirements remain intact. Current source and Issue audits identify these next capability milestones, without replacing active #1395 or planned #1401 with a fixed order.
+
+| Parent branch | Actual next capability dependency | Current evidence boundary |
+| --- | --- | --- |
+| #535 intersections/trims | General Surface–Surface trace with both original UV maps, contact/tangency and bounded uncertainty | Restricted Surface–Plane #1201/#1253/#1327 is not this provider. |
+| #534/#535 curved construction/Boolean | Curved-wire caps, shared topology, split/classified Faces and rebuilt whole occupied material | Existing open/capped constructions and restricted #1301/#1328 Bodies cover different profiles. |
+| #536 detail operations | Native offset representation/accuracy, then self-intersection/trim repair and closure | D1/D2/curvature evaluation is not Offset/Fillet/Chamfer/Thicken. |
+| #538 assemblies | Authored mates, native solve, DOF/conflict report and atomic changes | Instances/hierarchy/replacement #863/#876/#1015/editor1364 do not implement mates. |
+| #539 exchange | [Native IGES geometry import](CAD-Native-IGES-Geometry-Import-Plan): actual126/128 bytes→native geometry→edit→Source0 cold reopen | Export500/editor1121 exist; no matching import leaf found. STEP527 research is not a product importer/writer or editable Solid round-trip. |
+
+Each new executable child must name real providers, source/identity/ownership contracts, limits and ONE actual build/run outcome. General topology, robust exchange, numerical/performance quality and release remain broader required branches. Prototype completion never closes the commercial pillar.
+
 ## Current native geometry checkpoint — 2026-10-09
 
 This checkpoint supersedes older pending notes for #931/#934/#943/#946/#947/#949/#952. CAD #931 is integrated at `6288af61eed5d2d634ececeeaf3b4523a7755e57` ([actual receipt](https://github.com/barocss/barocss/issues/931#issuecomment-6074144289)): bounded construction volume/geometric centroid, not mass/inertia/general Solid.
