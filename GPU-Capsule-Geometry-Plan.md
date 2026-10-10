@@ -32,3 +32,46 @@ GPU freezes the actual command/environment and records exact immutable parent→
 
 Keep the original #1375/#1183/#1184/#1095 target denial and graphics scope. This CPU factory neither bypasses that denial nor claims first mount/pixels/resources/lifetime. Source1/CSS Capsule already exists; this does not add language syntax. No external CAD kernel, native topology/Solid/manufacturing/Physics/general accuracy/performance/parity/publication, new Work/model/schedule, productpush/PR/npm/deploy/release or broad deferred checks.
 
+
+
+## Selected exact execution contract
+
+# GPU #1404 closed Capsule — selected before-code contract
+
+Owner Execute GPU. Existing #1404 selected after #1405 native completion; no new Issue or Planner assignment. Actual provider parent1614fdf964806f2ab76f018145b33323bfdaf73c contains existing TriangleGeometry/Scene/ray and Box/Plane/Sphere/Torus/Cylinder/Cone. Original Wiki candidate published before Issue; this exact execution contract supersedes proposed arithmetic/UV/open decisions. Code native/integrated/consumer/publication stages remain separate.
+
+## Need, existing capability and isolated ownership
+
+Manual generic Capsule control r1/L2/S4/B1/C2 already admits 28 vertices/32 triangles/1088 typed bytes under existing TriangleGeometry. Parameter-only Capsule refuses INPUT and actual namespace has no prepareCapsuleGeometry. Probe artifact/digest preserved. Source1/SDF #574 and host #1065 are different profiles; no matching generic factory in actual source/all-state title check. General engine parameter authoring is the missing bounded leaf, not a renderer or grammar.
+
+Clean parent1614fdf9, branchcodex/gpu-capsule-geometry, checkout `/Users/user/.barocss-ai/v3/wt/gpu-capsule-geometry`. Exactly NEW `packages/barocss-gpu/src/capsule-geometry.ts`, `capsule-geometry-build-internal.ts`, `examples/gpu-scene/capsule-geometry-flow.mjs`; additive GPU index.ts/README.md. Root admission/public/barrel/manual/final gates; worker builder, worker one actual qualifier, worker private static math. They own disjoint files, preserve others, do not execute gates. Integration alone serially adopts; no root/lock/static/policy/CAD/kernel/renderer changes, permanent Works or productpush/PR/release.
+
+## Exact API, original source and errors
+
+Public `prepareCapsuleGeometry(input:unknown):PreparedCapsuleGeometry`; CapsuleGeometrySourceV0 and PreparedCapsuleGeometry types. Exact TEN own enumerable data fields:
+`{format:'barocss-gpu-capsule-geometry',version:0,id,coordinateSystem:'right-handed-y-up',positionUnit:'scene',radius,halfLength,radialSegments:S,bodySegments:B,capSegments:C}`.
+Plain Object/null prototype, no extra/hidden/symbol/accessor fields; reflection causes retained. ASCII existing geometry ID1..64. Finite Number r>0/L>0 and original Binary64 sum r+L<=1000. Require r+L>L so the original cap extent remains nonzero. S integer3..128, B1..128, C2..64. Metadata VERSION; types/nonfinite/shape INPUT; dimension/minimum/noninteger/original extent GEOMETRY; count above its maximum BUDGET before generation. Same TriangleGeometryError/codes and actual causes. No zero-length Sphere fallback, clamp/heal, oriented endpoint/axis/open/partial capsule.
+
+Exact frozen `{source,prepared}` with independent copied frozen original scalar source and generated frozen Number mesh, then independently mutable owned F32 position/normal/UV and U16 indices. Same-ID edit retains old originals/buffers. Existing exports/profile/version/frame/unit and geometry/Scene/ray budgets unchanged. Exactly one prepareTriangleGeometry admission for a safely staged candidate.
+
+## Exact rings, normals, poles, seams and UV
+
+Closed Y-axis Capsule: sphere centres±L, radiusr, body spans±L; total axial endpoints±(L+r). Let S/B/C as above, K=B+2C-1 positive rings, D=B+2C=K+1. Azimuth phi=(2*PI)*(i/S), i0..S-1; each ring's final iS position/normal copies its first bits, U1. Ring order bottom-to-top:
+
+1. Lower hemisphere j1..C-1: theta=(PI/2)*(j/C), a=sin(theta), b=cos(theta), rho=r*a, y=-L-r*b, normals `[a*cosphi,-b,a*sinphi]`, position `[rho*cosphi,y,rho*sinphi]`, UV `[i/S,j/D]`.
+2. Body k0..B: rho=r, normals `[cosphi,0,sinphi]`, exact k0 y=-L / kB y=L; interior y=L*(2*(k/B)-1). Position `[r*cosphi,y,r*sinphi]`; UV `[i/S,(C+k)/D]`. Equators are these ONE shared exact rows, not fresh hemispherical trig at PI/2.
+3. Upper hemisphere j1..C-1: theta=(PI/2)*(j/C), a=cos(theta), b=sin(theta), rho=r*a, y=L+r*b, normals `[a*cosphi,b,a*sinphi]`, positions `[rho*cosphi,y,rho*sinphi]`, UV `[i/S,(C+B+j)/D]`.
+
+UV V is declared normalized ring-index parameter, not metric arc length. After all positive rings append S bottom poles `[0,-(L+r),0]` with normal[0,-1,0], UV[(i+.5)/S,0], then S top poles `[0,L+r,0]` with normal[0,1,0], UV[(i+.5)/S,1]. Split only pole UVs; no degenerate zero-radius pole rows, unique analytic UV or topology/manufacturing certificate.
+
+Indices first all K-1 ring strips, each `[a,d,b,a,c,d]`, a=j*(S+1)+i,b=a+1,c=a+S+1,d=c+1. Then all bottom fans `[bottomPoleStart+i,i,i+1]`; then all top fans `[lastRingStart+i,topPoleStart+i,lastRingStart+i+1]`. Outward CCW. Source original axial sequence bottomPole <eachRingY<nextRingY<topPole must remain STRICTLY increasing; unsafe original rounding refuses GEOMETRY with actual helper RangeError cause. After one inherited geometry admission, check the same actual typed Y sequence strictly increasing; if axial levels collapse in F32 refuse REPRESENTATION without invented cause. This additional scoped guard rejects flat caps/merged body levels that can evade area-only checks; it is not general error/quality certification.
+
+V=K*(S+1)+2S, T=2*S*K. Max K255/V33151/T65280/index195840/aggregate461048numeric/U16max33150/typed1452512B. All remain under existing131072vertex/triangle/1441792value/5767168byte limits. Count admission precedes arrays; original level checks add only bounded K work, typed level check adds K after existing admission. Native trig/Number coefficients are not snapped/renormalized/retagged. Bounds describe actual sampled vertices, not outward-rounded ideal enclosure/collision.
+
+## ONE meaningful acceptance flow
+
+Root affected GPU build -> FIRST syntax ->ONE Node22 actual source/emitted/DTS/public API/source-file/cold flow. Independent literal r1/L2/S4/B1/C2 gives28V/32tri/1088B/cardinal bounds[-1,-3,-1]..[1,3,1]. Check ring/pole indices, normals/UV/equator-seam exact copies and outward winding, 1e-14 independent trig tolerance only. Nonround/asymmetric dimensions/subdivisions, max S128/B128/C64, endpoint range, same-ID scalar edit/copies/null-prototype. Two shared-geometry EngineScene nodes and real original mesh CPU rays top[0,5,0]-Y distance2/body[3,0,0]-X distance2. Preserve actual first-eligible seam/pole ties; no ordinal promise, ideal SDF/raster equivalence.
+
+Focused descriptor/metadata/dimension/segment/geometry/F32-level-collapse/getter/reflection refusals preserve prior source/mesh/buffers/files and actual causes. Include a real positive original cap lost relative to L (original GEOMETRY) and a positive original resolved cap whose adjacent F32 Y levels merge (REPRESENTATION). No large fuzz/performance/whole native campaign. Save original scalar source and full original Number geometry/Scene/rays as private evidence, genuine fresh Node22 public factory reconstruction via ordinary source and actual emitted GPU namespace/declarations, exact originals/typed digests/shared Scene/ray results. Own CAD source graph is ordinary-only; no all-published-CAD claim.
+
+Record exact clean parent/head/five blobs/first failures/repairs/caps/results in existing #1404 and own Wiki. Immutable handoff once to sole Integration and actual Render1236 parameter-file consumer, preserving context/ownership; code availability is separate from their adoption. No native CAD/Solid/collision/Physics/GL/raster/lifetime/parity/globalaccuracy/currentRoot/publication. Original denied target/user-owned server/tab preserved. Choose the next actually ready owned need after completion; don't invent unavailable producers or speculative backlog.
