@@ -71,3 +71,11 @@ These cards were created after actualcapability/duplicate checks, not on a timer
 [Material-to-texture seam under #1184](https://github.com/barocss/barocss/issues/1184#issuecomment-6094749388): current material binding holds IR and numeric uniforms. Freeze an explicit texture reference/material profile and UV/shader binding while preserving the existing opaque profile. Internal FBO attachments are not public material texture support.
 
 These refinements keep #1181 independent and add no duplicate Issue or execution gate. The audit was read-only; no runtime support or parity is proved by this section.
+
+## Native geometry completed — 2026-10-10
+
+#1181 clean parent 9e76d317b3eaaf18014c4503c8603bbb3c40334a -> native 233b0e39cf340e7b14f1bbe8442678b1bdaec564. First Node22 GPU library build exit0 (716.3KiB). ONE first actual source/emitted/cold/file flow exit0: 10 accepted, 62 refused, getters0, public namespace57. Actual 65535/65536 referenced index boundary, original signed zero/copies, all-position bounds and failure retention passed. No executed first failure or repair. [Native receipt](https://github.com/barocss/barocss/issues/1181#issuecomment-6094736512). Immutable delta handed once to sole Integration; code adoption/current integrated checks, consumers and publication remain separate. CPU geometry is complete; full engine/GL/Three.js parity is unclaimed. GPU immediately selects #1182 from this real immutable public geometry dependency.
+
+## E1 selected and frozen
+
+#1182 is READY from actual native #1181; exact [engine scene0 contract](GPU-Engine-Scene) freezes hierarchical shared-resource preparation and ONE CPU/file flow before implementation. E2/GL requires its actual browser gate.
