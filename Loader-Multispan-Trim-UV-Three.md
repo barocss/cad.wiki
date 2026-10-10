@@ -1,3 +1,53 @@
+# Current #1251 native completion and parallel engine roadmaps
+
+[Native receipt6097180717](https://github.com/barocss/barocss/issues/1251#issuecomment-6097180717), [ONE674handoff6097180890](https://github.com/barocss/barocss/issues/674#issuecomment-6097180890).
+
+## Native completion — #1251 original multi-span trim UV / Three
+
+**Native implementation complete; serial adoption pending.** Actual immutable parent **7523e4a30802009b56c686bbe194ae4e2d79bdbe → child 30791936cc58b79a2d11b8e74e7c4f8c4e07db0f**, one clean local easylogic commit/24paths/608additions. Branch `codex/issue-1251-multispan-trim-uv-three`, managed `/Users/user/.codex/worktrees/multispan-trim-uv-three-1251/barocss`. Three helpers concurrently owned19fixture/verifier/config/data,2checkpoint/observer,3README/html/browser; Root froze contract6097102317/Wikib31cc149 BEFORE all product writes, ran all first functional gates and committed once. Native tree clean/all10265unownedbaselinefiles/35maps/provider/root/lock/policy retained, README original165249B prefix+26line suffix,428actual emitted file hashes. No productpush/PR/npm/deploy/release.
+
+### Original authority and actual flow
+
+Sixteen unchanged original1040567bytes from CAD1212/1215 source, existing exactpins. Whole original Model8/oneSupport+sevenCurve siblings, twooriginalparentModels1+1, full section/proof/world/seven dimensionless pcurves/sevenedges/twoloops/twoqualifiedFaces retained. Savedwhole validators and freshlyreconstructed complete recursiveObject.is-exact classifications/all9 originalqueries pass source and emitted. Exact4queries/3actualsubdivisions; internaljoins4queries/u1,u2,u3 loweroriginalspan0,1,2 originalupperendpoints/0subdivisions; cap0 one successfuluncertain/iteration-cap/zero steps/original[0,1] bracket/twoFaceuncertain. No replacement/regeneration/normalization/UVWorld/clippedfill/trimmesh/Body/Solid.
+
+Parent sourceVersion0/.001/countU17/countV9, curveDisplay/nativeCapacity omitted. Existing public BaroCADLoader displays original untrimmed opaqueDoubleSideMeshNormalMaterialSupport:153v/256triangles/459F32positions+normals/306F32native_CAD_UV/768Uint16indices. OriginalsevenCurve IDs retainedunrendered/sourceorder; positionnormalUVactualBufferAttributes/nativebits and identitytransforms exact. No provider/SDK/runtime/export change.
+
+FIRST source Node22 publicCPU179ownsrc0dist BEFORE ownlibrarybuilds passes original16pins/9queries/fullsavedfresh/11 genuineinput+5 realsharedtransport/getters0/localHTTP4/coldfresh12files/fouractualThreeGeoMat+Groups/peak2/final0/callback5/eachdispose1/caller0. Actual publiccompiledCPU179actualJS0ownsrc passes same flow. Three CPU publicobjects, no simulatedengine/DOM; renderer proof separate.
+
+Actual headed Chrome155/Three186/WebGL2 FIRST source page179ownsourceHTTP0dist and FIRST compiledpublishedbundle from179actualJS graph0sourcefallback run complete UI order: exact→11source refusals→5transport→joins→cap0→freshcoldcap0→doublecleanup. Perpage28HTTPstatus/byte/SHA/content-length/MIME observations (initial16+fresh12),32originalHTTP (three refusedprogress requests+oneactual publiccoldparent URL), requestdeltas0/1/1/1/0,standingcallerErroridentity/getter0. Every genuine refusal retains fullnative/source/readout/actualresource+attributes/Scene/camera/fullRGBA/callbacks; noacceptedreplacement. Bothcold freshwholeoriginal/native/readout/buffers/camera/fullRGBA exact withnewownedidentities. FourdistinctMeshGeometryMaterial/Groups,peak2;old geometry/materialdisposed1 beforecallback/render,final0/callback5;eachGeometryMaterialdisposeevent1 afterdoublecleanup/groupsdetach+clear. CallerScene/camera/renderer/canvas/Sphere geometry/material retained,dispose/removal0/nativeCPUaftercleanupreadable. CapturedCPUafterdispose is not GPUliveness.
+
+Actual Surface85382pixels/caller103green allcases, visibleframe437819605/calleronly464950757; restoredfullRGBA eachpreview. Seven rawsignedzero/native/readout/attrs/camera/history/resourcecount/frame phases exactlymatchsource/emitted afterremovingonlyrandomUUIDs; no force/rebase of native inputs.42GL0 perpage/runtime0/solefavicon404/warn0. Sixscreenshots savedandvisuallyviewed: initialSupport/cap0uncertain/calleraftercleanup ineachmode. Whole Surface remainsvisiblyuntrimmed, cap0readout explicitlysuccessfuluncertain.
+
+FIRST affected Node22 CADbuild/type/interopbuild/type/lint all0/emptystderr. FIRST compiledCPU0 but selectedstrictTS FAILED2459: privatevirtualconsumer imported BaroCadLoadTransportOptions fromthree, where it is onlylocalimport. Actualnative publicentry alreadyexportsit. Root repairedONLY verifier's virtualtypeconsumer import to native; provider/runtime/23otherproductpaths/browserbundleunchanged. Original failure/stdout/stderr/diagnostic retained in compiled-first. Repairedmonolithiccompiledverifier0/emptystderr; strict NodeNext/noEmit/skipLibCheck TS5.9.3 selectedpublishedconsumer169ownDts/472normalpeerDts/0diagnostics/0ownsourcefallback/all35unchangedmaps. This is selectedtypeproof, notallentrypeerqualification. No needrerun source/browser/builds fortype-onlyrepair; originalsource-firsthashes and exactsingleverifierdelta recorded. Compiledbrowserbundlefirst/repaired hashes identical.
+
+### First errors and executed commands
+
+Root first CLI invocation omitted command open after evidence label; actualCLIexit1/UnknowncommandURL BEFOREnavigation. Corrected externalrunner passed withunchangedproducthashes; firstrawkept. No failed source page relabeled. Private bundledViteoptionaldevtoolsresolutionwarning preserved separately; finalplainproductconfig hasnoViteimport, actualready source/emittedserver. Source/compiled firstwholeproductCPU/browser/corebuild gates otherwise pass. OwnedserverSIGINT exit130 isintentionalteardown, notbuildfailure. Browser/server closed.
+
+From `/Users/user/.codex/worktrees/multispan-trim-uv-three-1251/barocss` with Node22:
+
+```sh
+node packages/barocss-cad-interop/examples/multispan-trim-uv-three-verify.mjs --mode source --output <fresh-source>
+pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-trim-uv-three.config.mjs
+pnpm --filter @barocss/cad build:library
+pnpm --filter @barocss/cad type-check
+pnpm --filter @barocss/cad-interop build:library
+pnpm --filter @barocss/cad-interop type-check
+pnpm --filter @barocss/cad-interop lint
+node packages/barocss-cad-interop/examples/multispan-trim-uv-three-verify.mjs --mode compiled --output <fresh-compiled>
+LOADER1251_COMPILED_BUNDLE=<fresh-compiled>/browser.bundle.mjs pnpm exec vite --config packages/barocss-cad-interop/examples/multispan-trim-uv-three.config.mjs
+```
+
+ActualURL http://127.0.0.1:5298/packages/barocss-cad-interop/examples/multispan-trim-uv-three.html; HTTPledger /loader1251-request-log.json. Evidence `/Users/user/.barocss-ai/v3/evidence-1251-loader`: chronological execution.json/rawstdout/stderr, actualgraphs/metafiles/wholeproofs/firsttypesrepair/publishedtypes/rawsignedzeroCLI+sevenRGBAphasecompare/sixviewedphotos/24hashes/428emitted/nativehandoff. Privatepreconditions evidence-1251-loader-plan retained.
+
+### Serial adoption and parallel next cards
+
+Integration alone adopts exactlythis24pathdelta once, keepingcompletecurrentREADME+exactnative26linesuffix. Currentcomposed Rootbuild/renderer/browser/fileSaveOpen/recovery/contextloss/publication unrun; native delivery scope distinct. After exactadoption closeimplementation under currentowner lifecycle; explicitlydeferredacceptance #1254/#674 remains. #801held. No broadtests/otherengine/releasecertificate.
+
+Next independent preparedcards #1288Babylon/#1289Pixi3D, duplicatesauditedALLstate11queries/16actualpins/9queries/24ownedpathseach. Detailed WikiRoadmap/3D/cards publishedf6f1507 before futureproductcode. Actualisolatedparent3da163887198cc2f835e578dfd5e0814f0b107aa; twohelpers privatelypreparegenuine enginecamera/lifetime+sourceoriginalproof andthirdhelperexternalindependentfixturecandidates whileRoot finishes1251. Productimplementationawaitseachtarget'sactualprivateproof/finalIssueWiki contract, no#1251code orPlannerapprovaldependency. Plannernewcards/majorresults only.
+
+---
+
 # Current #1251 frozen parallel implementation contract
 
 ## Final before-code contract #1251 — parallel implementation, Root functional gates

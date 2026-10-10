@@ -72,3 +72,8 @@ After root creates the Issue/Wiki scope and freezes complete private/reused sour
 ### Disposition
 
 GO means only the selected original-size fixed-orientation face sweep/remaining-time contract passed its analytic, distance, bit/copy/error and graph gates. `fullWorldCCDGO=false`, `rigidAngularResponseMeasured=false`, `contactFrictionMeasured=false`. A public configurable capsule sweep or world CCD admission/response requires a separately frozen interface and actual qualification. Preserve original #1179 capsule refusal and contact NO-GOs. Root owns Issue/Wiki and exact sole adoption; no product push/PR/release/publication.
+
+
+## Pre-trial interface clarification
+
+Pre-trial interface clarification from static review: snapshot declares selectedFace=negative-x (original fixture and frozen yaw control approach that face). Positive-side clear approach explicitly refuses INVALID_QUERY. No-hit response tHit=0 / remaining=dt; response validates same movement/overlap/face and received TOI/witnesses before translating. Unexpected execution/control failures are recorded separately from independent numerical NO-GO. Sources and controls still await full trial freeze; no parameter or gate retuning.

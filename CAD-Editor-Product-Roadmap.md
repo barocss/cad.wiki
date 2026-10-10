@@ -1307,3 +1307,88 @@ Worker inspector_compact owns ONLY packages/barocss-cad-editor/src/react/inspect
 
 Flow: ordinary1440 and compact1000 default closed with query controls hidden; native inputs visible. Native click and focused summary Space/Enter opens/closes, same analysis DOM/query raw/mode/results/callback values and full SessionSnapshot, camera, Canvas identity/lifecycle. Invalid native draft retained across collapse/reopen; actual valid Apply/read/UndoRedo and query invalidation continue. Genuine Download/fresh-context picker reopens supported source, default closed, native re-edit works. Reuse immutable accepted Recovery receipt without claiming a new storage check if unnecessary. Keep source/display/numeric limits honest. Same clean exact child source/compiled evidence, protected providers/root/lock unchanged, immutable manifest and one completed aggregate to sole Integration. Native completion separate from actual serial adoption; keep leaf open until adoption. Later integrated checks1254/674 do not gate other parallel work.
 
+
+
+## Native completion: parallel panel widths #1265
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1265#issuecomment-6097134345).
+
+Native implementation complete: the Objects and Properties panel boundaries now support real pointer capture and drag resizing, keyboard Left/Right in8px steps, and Home to restore responsive defaults. Hiding panels and F8 focus retain custom widths. Objects136–320px, Properties208–400px; actual Canvas stays at least360px at supported1000px+ workspace. Escape, pointer cancellation, capture loss and stale host size restore the original nullable widths. This changes UI widths only.
+
+Exact native parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → dded7ddb1ffd28ded60fcc3133fd1ed59dd9666e**, branch `codex/cad-editor-panel-resize`. Five owned app paths only. Final app tsc/Vite build002 passed. Headed source003 and full-public compiled/headless002 both passed all5 stages at this same clean child, pageErrors empty. Actual CSS/physical RGBA, unchanged full SessionSnapshot, camera, same Canvas/session identity and Viewer mount/disposal counters checked. No GPU allocation claim.
+
+Actual Surface raw1e308 and1.1 survived resize/hide/focus/cancel; valid native Scale Apply plus Undo/Redo passed. Own UI capture blocks conflicting native/history/Fit commands. Four real native captures before raw, actual candidate/decision/Help guards and labeled synthetic scheduling/IME boundaries passed. Focused Curve kept full source/65 samples/null document/empty documentBodies across resizing. Genuine Download/fresh picker reset UI widths to responsive defaults and supported native re-edit; accepted Recovery retained only its existing8 keys, without widths/layout.
+
+First source001 failed a held-drag state assertion; same exact ade96fe8 code passed source002, so that transient cause remains unresolved and the original JSON/log/after-cancel screen is preserved. First compiled001 timed out awaiting `lostpointercapture` before sending the next real pointer event. The test now sends a trusted same-position mouse move, records actual trusted capture loss, then checks restoration; final product4blobs are unchanged from ade96fe8. Both final flows passed without relaxing product assertions. Original failures remain preserved.
+
+Protected complete editor-library/CAD/GPU/Viewer/interop/root/lock trees remain unchanged. No install/shared-root edits/publication/PR/release. Sole Integration receives the immutable native aggregate once. Keep implementation leaf open until exact serial adoption; later current integrated UI/file/recovery checks stay in1254/674 and do not block the independent1271/1282 implementations.
+
+Immutable manifest `/Users/user/.barocss-ai/v3/evidence-cad-editor-panel-resize/handoff-1265-dded7ddb.json`, SHA256 **fd65084e3706619b4431408b18322912dd70d8869d4dedd95b197c8abad9b6a1**. External verification1265 SHA25609ab7527d6645184f8fec99d2429f56fdba28397474246a77a6e69201ccdbd74.
+
+Sole Integration delivery accepted once; recipient read/adoption remains separate.
+
+
+## Native completion: parallel view navigator #1271
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1271#issuecomment-6097137735).
+
+Native implementation complete: compact viewport navigator now offers Front, Back, Right, Left, Top, Bottom and Isometric. Every button changes the actual Viewer camera and reads the current camera for orientation/pressed state. Perspective, target, distance, field of view and near/far are retained. Custom orbit reads Custom; the control occupies two compact rows without changing Canvas layout.
+
+Exact parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → 72c64631cac754eabe07017c5dcd127b04d17e16**, isolated branch `codex/cad-editor-view-navigator`. Four owned paths only. Affected editor-library and app builds passed. Headed source001 and full-public compiled/headless001 passed all5 stages at the same clean child, pageErrors empty. Actual native camera directions/up/target/distance/clip, fresh RGBA and unchanged full SessionSnapshot/source/Canvas identity/Viewer lifecycle verified. Existing Front/Right/Top/Iso test IDs retained.
+
+Real native axis, rotation, scale, free Surface and orbit captures before raw refuse view changes through the live capture guard. Existing pending/candidate/selection decisions remain guarded; source guards also include unavailable/disposed states; synthetic same-event scheduling and keyboard boundaries are labeled. Focused quintic Curve preserved complete source/65 samples/null document/empty documentBodies across all7 views. Ordinary/compact screenshots and bounds inspected. Genuine native Download/fresh picker/focused Curve re-edit passed; camera orientation is not added to file or Recovery schema. Accepted Recovery evidence is reused without a new storage check claim.
+
+No kernel/provider/Root/public API/schema/profile/dependency changes. No install/shared-root edits/product push/PR/release. Sole Integration receives this immutable native aggregate once; exact serial adoption and current integrated checks remain separate in1254/674. Keep the leaf open until actual adoption. Independent1265/1282 continue without an integration validation wait.
+
+Immutable manifest `/Users/user/.barocss-ai/v3/evidence-cad-editor-view-navigator/manifest.json` SHA256 **b7f4c9bee4bf830cd50b7e23bf2774494a19c1a4dae7b1f870001406bf8d36d4**.
+
+Sole Integration delivery accepted once; recipient read/adoption remains separate.
+
+
+## Native completion: parallel compact Analysis #1282
+
+[Completion receipt](https://github.com/barocss/barocss/issues/1282#issuecomment-6097147230).
+
+Native implementation complete: secondary Analysis is collapsed by default. Native coordinate/weight and transform fields remain primary. The accessible native details/summary supports click, Tab, Space and Enter. GeometryAnalysis stays mounted while hidden, preserving query raw/mode/results/errors and host callbacks without changing native source/history/dirty/camera/Canvas.
+
+Exact parent **9d8fd5e674cee0f73a25f31b6d4a930c1c4cb32a → 809e8fedc85da7de579798b85332d14c718c76b8**, branch `codex/cad-editor-inspector-disclosure`, isolated attached checkout. Exactly2 owned paths: inspector.tsx and new inspector-disclosure-flow.mjs. Four commits: one small product wrapper plus three runner corrections. Final affected library and app builds passed. Same clean headed source004 and full-public compiled/headless001 passed all5 stages, pageErrors empty.
+
+Actual compact1000/ordinary1440 default presentation and keyboard/tab behavior verified. Full SessionSnapshot, camera, Canvas identity/lifecycle retained on disclosure. Native query/refusal/raw/results/callback retention, real corrective coordinate Apply while closed, Undo/Redo query invalidation, Curve length callback and genuine Download/fresh context picker/native re-edit passed. Fresh context/new mount defaults closed; same-mounted file Open does not promise a disclosure reset. No new Recovery/storage acceptance claim.
+
+All3 first source failures remain preserved: the new runner initially compared monotonic asset revisions during Undo, assumed selected geometry DOM in a fresh unselected session, and omitted the existing dirty fixture replacement confirmation. Runner assertions/sequence were corrected with those native semantics qualified; no product fix beyond the details wrapper. Final two flows passed without relaxing source/geometry/identity assertions. Existing old analysis flow is historical and assumes initially visible controls; new actual flow explicitly opens the disclosure.
+
+Immutable `/Users/user/.barocss-ai/v3/evidence-cad-editor-inspector-disclosure/handoff-1282-809e8fed.json` SHA256 **462096186e592bedffbac0c110c7c004eb16c865a61ba18b204e14ae14236ca7**. Source004 SHA256e2b4251413ce0fcafee94ef548be97abf1c0855dbe4a00dcb7786dadcfd16b1b; compiled001 SHA2565b30a8eabc94fd9f960271b31b90ae2f1a2242dcb9511f4a0c1f9826db401e6e. Providers/styles/viewport/geometry-analysis/Root/manifests/lock/docs/oldflows unchanged. No install/shared edits/publication/PR/release. One completed aggregate to sole Integration; keep leaf open until actual serial adoption, current integrated checks remain separate1254/674.
+
+Sole Integration delivery accepted once. All3 parallel native functions are complete independently; shared serialadoption and latercurrentchecks remain separate.
+
+
+## Parallel continuation freeze — #1291
+
+[Implementation](https://github.com/barocss/barocss/issues/1291). Directhuman keepgoing/maxagents, disjointownedscope/currentparents, nointegratedwait. Beforecode:
+
+Human asks continued professional CAD implementation using all4 transient slots without integrated-wait gate. Independent native app command palette from exact dded7ddb1ffd28ded60fcc3133fd1ed59dd9666e (#1265 nativecomplete, integratedunverified), reused attached clean checkout /Users/user/.codex/worktrees/cad-editor-inspector-compact/barocss, newbranch codex/cad-editor-command-palette. Previous #1282 branch/head/immutable receipts remain preserved. No duplicate command-palette leaf found. No library/kernel/publicAPI/schema/capability/dependency changes.
+
+Use existing shadcn Dialog/Button and accessible native searchinput (app has no owned Input component) and icon-sized header Command button, existing utility CSS only. Search9 real commands: Controlpoint/Move/Rotate/Scale via existing session.setEditTarget; Fitdocument/Fitselected through existing request setters; Objects/Properties/Canvasfocus via existing layout toggles. Display current/disabled status and commandshortcut. Filter and Up/Down/Enter/Escape/nativeclick, keyboardfocus and openerfocusrestore; no fake/file/history/export command. Empty results accessible. Search is private UI, no document/recovery/storage field, freshcontext closed.
+
+Viewport-only Ctrl/Cmd+K (exactone primary modifier, noalt/shift/repeat/IME229/composition/defaultPrevented/input/select/textarea/contenteditable/menu/otherDialog), headerclick same liveguard. Observe actual captures across viewport and hostdividers beforeRaw, actualready DOM/canonical receipt, nativecandidate/decision/disposed, file/recovery in-flight/project/unmounted. Use existing actualcapture guard architecture, no pending-clearing. Palette closes and actualownedDialog unmounts BEFORE dispatch, re-checkcurrentliveguard/commandcapability theninvoke SAME existingmethod. Do not bypass layoutdialogguard. Native modes requireemptypending+supportededitable/matchingselecteddisplayed source; Fitselected requiresdisplayedselectedbody/matchingCurvefocus. Layoutcommands keepexistingpendingraw unchanged. Changing modes/settings/UI never edits source/history/dirty/file. Fit changesactualcamera only throughexistingactualviewporteffects; do notclaimcameraunchanged onFit.
+
+Owned3paths ONLY apps/cad-editor/src/app.tsx,newcommand-palette.tsx,newflows/command-palette-flow.mjs. Workerinspector_compact owns2productpaths; workersession ownsONLYnewflow inSAMEisolatedcheckout. Not alone/norevert/no samefileconcurrency, neither commits until both stopwrites; primary commits/builds/tests exactcleanaggregate. Independent react_bridge contexttools owns library paths inothercheckout. No Root/styles/manifest/lock/deps/oldflow/docs/provider changes/install/remote/Wiki/push/PR/release byhelpers.
+
+Acceptance: finalsamecleanchild affectedapp tsc/Vite build; oneheadedsource/fullpubliccompiledheadless meaningfulflow atcheckedownfree52070/52072. Actual search/filter/emptylist/disabled selection/keyboard/escape/focusreturn;9realcommands with fullSessionSnapshot/source/history/selection/nativegeneration preservation exceptactualexplicitmode value, realcameraFit andreadyfreshRGBA, actualCSS/physicalCanvas/lifecycle/panel restoration. Pending1e308 retainsraw; actualcaptures beforeRaw axis/freepoint/orbit/divider, selectiondecision/candidate/openfiledialog blockopeningorcommands. Synthetic scheduling/IME boundaries labelednotnaturalfailure/OSIME. Realvalidnativeedit afterpaletteMode withproof/UndoRedo. Compact1000 header/dialogbounds/screenshot, matchingfocusedCurve fullsource/samples/nullDoc/body[] iftested; genuineDownload/freshpicker/defaultclosed/native reedit. Preservefirstfailures, noheldscreens, immutablemanifest, one soleIntegrationcompletedaggregate, leafopenuntilactualserialadoption; currentintegratedchecks1254/674 separate.
+
+
+
+## Parallel continuation freeze — #1292
+
+[Implementation](https://github.com/barocss/barocss/issues/1292). Directhuman keepgoing/maxagents, disjointownedscope/currentparents, nointegratedwait. Beforecode:
+
+Continue human-authorized professional compact CAD editor inparallel with native appcommandpalette1291. Exact clean native parent72c64631cac754eabe07017c5dcd127b04d17e16 (native1271 sixsides complete, sharedadoption/currentRootunverified), reused attached /Users/user/.codex/worktrees/cad-editor-view-navigator/barocss branchcodex/cad-editor-context-tools. Preserve prior1271 branch/manifest/receipts. Native parentdependency explicit, no reapplyingpriorrange. No duplicate contextual-control leaf;1208 density and1241 QWER remain immutable.
+
+Compact mode-specific bottomCanvas palette: remove redundant Target selector because nativeQWER toolbar alreadyprovides actualmode switching; keeprealtoolbar/currentRootmode/capability guards. Rotation worldXYZ and Scale All/XYZ become compact accessible namedbutton groups using existing Root setRotationAxis/setScaleAxis, actualpressed state, liveemptydraft/candidate/decision/disposed/readiness and ANYactualviewportcapture beforeRaw guards. Pointer orkeyboardbutton action dispatchsame setter, no newnativeAPI. Keep snap mode-specifictoggle; showStep onlywhenenabled, retainmountedStepinput/localraw whilehidden. Existing boundsmm(.001..1000)/angle(.001..180)/factor(.001..1), validators/errors remain exactlynative semantics. Remove redundantidleinstructionprose; retainconcise active/pending/refused/offscreen status+errors where actionable, no UIparameter/Kernelslimit change. Usercanstilldrag actualaxis/ring/scalegrips with realnativeapply; no cosmeticfakehandle.
+
+Librarystyles compactmatchingexistingdarkeditor: smallrows/segmentedaxes/snapping, no additionalCanvascolumn/remount. ActualCanvasCSSunchanged; measurepalettebounds/pixelarea reduction versusexactparent ordinary+compact with selectedSurface/Curve. No settings/file/recoverypersist. Hiddenstepsretainrawwhenoff/reopen andmodechange. Invalidraw1e308 nativepending retained; toggles/buttons guard withoutclearing. No globalnewshortcuts/toolbarshortcutchange/no numberscrubber or orthographic/parity claim. ExistingoldflowsusingremovedTarget/axisselect are historical; newactualflow explicitlyusesQWERtoolbar+namedaxisbuttons, no editingoldreceipts.
+
+Workerreact_bridge ownsONLY packages/barocss-cad-editor/src/react/pole-axis-gizmo.tsx,src/styles.css,src/react/inspector.tsx (narrow Help copy only),NEW apps/cad-editor/flows/context-tools-flow.mjs. Inspector Help references to removed Target selector must match the actual QWERtoolbar/axisbuttons; no Inspectorbehavior/layout/disclosure changes. No viewport/app/Root/providers/types/kernel/manifests/lock/deps/docs/oldflow changes. Worker maycommitexactownedrange/buildaffectededitorlibrary+app andoneheadedsource/fullpubliccompiledheadless flow atcheckedownfree52074/52076; identityeasylogic. Not alone/norevert/no samefileconcurrency, parallelappworker+runner inothercheckout; no install/remote/Wiki/push/PR/release.
+
+Actualflow acceptance finalsamecleanhead: defaultpole/object compactpalette, noTargetduplicate;7nativeaxisbuttonsrotationXYZ/scaleAllXYZ changeonlynativeaxisstate, modeQWERtoolbar remains; snapstep actualtogglehiddenmountedsameDOM/raw/error/keyboard/limits. RealSurface rotation/scale/translation/pole drag orkeyboard acceptedaffine/sourceproof+onehistory/UndoRedo; actualcapturebeforeRaw/pending/candidate/decision refuseaxis/snapcontrols. Escape/DOMcancel restoresonlyownedgesture, rawretain/refusal semantics original. MatchingfocusedquinticCurve complete source/65samples/nullDoc/body[] acrossmodeaxiscommands+actualsupportedreedit. Ordinary1440/compact1000 renderedbounds/Canvasidentity/lifecycle/paletteheightareaactualparentcomparison (boundedtemporaryparentserver allowed; no oldflowcampaign). GenuineDownload/freshpicker/defaultlocalsteps/native reedit; Recoveryreusesexistingreceipt/no newstorageclaim. No heldscreens, preserveallfirstfailures/manifest, one completedsoleIntegrationaggregate; leafopenuntilactualserialadoption. Currentintegratedchecks1254/674 separate/no waitgate.
+
