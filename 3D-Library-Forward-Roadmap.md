@@ -1,3 +1,11 @@
+## #1374 availability and exactness clarification
+
+Read-only immutable audit proves native413df48a and adoptb8fe1a11/current0f4ae421 leaf+demo exactbytes. FullCURRENTCADbarrel/README retain oldprefix+onlynewexports/13line suffix. Source API dependency is available. Eightliteral810965B pins and staticnegative-zero counts32/46/61/4273 are unchanged.
+
+The original tensor-oracle data has **no actualStoredExact field**. It retains wholeIdealTensorIdentity and storedNonzero counts820/936/21/0. Saying main/secondary/C0 are nonexact and capacity is exact is a derived statement from those stored coefficient residuals. Do not fabricate a stored boolean or change native data. Actual C0 refinedD1 refusal at index6/u=-0/v0 preserves value and both relative differences null. Private4MiB1Mcodec/4wholepositives/fewAST-C0errors remainUNRUN; Root will separately freeze the future execution. Read-only artifacts: evidence-loader-surface-knot-plan/adoption-availability-audit.json and private-readiness.draft.md.
+
+---
+
 ## External engine roadmap — three independent target modules
 
 The neutral Body mesh reader is complete in #1325. The next product result is a public API that creates actual engine objects from its six qualified Face chunks. Each engine uses its own optional entry. Existing Source0 loaders remain separate.

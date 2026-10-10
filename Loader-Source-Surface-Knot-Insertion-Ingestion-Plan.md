@@ -1,3 +1,11 @@
+## #1374 availability and exactness clarification
+
+Read-only immutable audit proves native413df48a and adoptb8fe1a11/current0f4ae421 leaf+demo exactbytes. FullCURRENTCADbarrel/README retain oldprefix+onlynewexports/13line suffix. Source API dependency is available. Eightliteral810965B pins and staticnegative-zero counts32/46/61/4273 are unchanged.
+
+The original tensor-oracle data has **no actualStoredExact field**. It retains wholeIdealTensorIdentity and storedNonzero counts820/936/21/0. Saying main/secondary/C0 are nonexact and capacity is exact is a derived statement from those stored coefficient residuals. Do not fabricate a stored boolean or change native data. Actual C0 refinedD1 refusal at index6/u=-0/v0 preserves value and both relative differences null. Private4MiB1Mcodec/4wholepositives/fewAST-C0errors remainUNRUN; Root will separately freeze the future execution. Read-only artifacts: evidence-loader-surface-knot-plan/adoption-availability-audit.json and private-readiness.draft.md.
+
+---
+
 ## Actual dependency available; private and product reader UNRUN
 
 CAD1363 exact native6be84ff2b70be94298412e1efac8cebd33364ad6→413df48a5b9f5fe13f949115261d97221a512050 is adopted at618d9dca3ce5b87df6f3ca57ff33a37f3bbee9fb→b8fe1a11e23b26934df2d6d24e5169b67525b2ff. Four exactCADpaths/publicwholeREPORTONLY API available. Native author firstflow is retained separately; currentcomposed1254/674UNRUN. #1374 remains planned and ready for a separately frozen clean parent/private4MiB1Mcodec/whole8fields/fourtensorreceipts; no provider/browser run follows from this availability notice. Current #1345 private preparation proceeds independently.

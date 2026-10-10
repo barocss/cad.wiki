@@ -149,3 +149,8 @@ Native-qualified final clean2e8c683447e9aae289008061d1e2b57b4d35c335 from413df48
 Four cases,292 D0/292 D1attempts (160evaluated/132refused), sixcut witnesses/threehelper calls/14insertions. Ideal65cells/580coefficients differs from actual rounded MAIN; otherthree stored cases exact. Exact proof10,197,495primitive operations;8192bits is limit, not observedmaximum.38refusals/16nonnoopOwned/getter0; actual1134retainedgeneratedpole0 edit and ONE current compiledMAIN eight-name replay.39output artifacts/186sourceinputs/374emitted files; largest request2838/result96382UTF8 bytes. No second-only overflow fabricated: first-fit implies second-fit.
 
 Integration and Planner handoff tools accepted once; recipient read, local adoption and consumer/current-root checks remain separate. Next native candidate #1373 complete-source three-section knot-aligned Loft is under bounded source/demo/math planning. No topology/Solid/globalerror/smoothness/editor/manufacturing/publication claim.
+
+
+## Verified local adoption
+
+Integration acknowledged develop0f17e67278e128f47c6fae03e0a621894f54f264. Local Git verifies native leaf/demo exact and complete index/README additions preserved. [Adoption receipt](https://github.com/barocss/barocss/issues/1378#issuecomment-6100357776). Status merged; integration validation pending. Current-root build/flow and integrated screen/file/recovery are unrun. Preserved both native successful checkpoints. Validated adoption notice tools accepted once to Integration and Planner; consumer notice/read are separate.
