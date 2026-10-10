@@ -1,5 +1,7 @@
 # Loader: ingest a complete source knot-aligned Loft result
 
+Tracked candidate: [#1390](https://github.com/barocss/barocss/issues/1390). Planned; exact owner freeze before code.
+
 ## Actual gap and native dependency
 
 Planned consumer under #660/#537. CAD1373 is actually adopted at dc133251f835bd4e432586cc580971b440331afd, native2e8c6834->8bcb69dc. Actual validateSourceKnotAlignedLoft is available. All-state aligned-Loft consumer searches found no match; old1330 is a scalar graph/update reader, not this result. Preserve current1381/1382/1383 and1374 work and owner-selected order.

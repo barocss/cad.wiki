@@ -24,7 +24,7 @@ flowchart LR
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
 | 1 | [#1381 Three](https://github.com/barocss/barocss/issues/1381) | 구현 중 | #1325의 전체 Body mesh 결과 → 6개 Face Mesh와 독립 CPU 데이터 | Node 준비 검증 통과. 공개 SDK, source/emitted, 파일, 실제 WebGL2, 타입, 자원 해제 검증 후 정확한 로컬 반영 |
-| 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | 독립 준비 중 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
+| 2 | [#1382 Babylon](https://github.com/barocss/barocss/issues/1382) | private 계약 고정, 작성 중 | 같은 결과 → 호출자의 right-handed Scene에 소유 Mesh | 실제 Babylon 배열·index·geometry·material 수명 확인. NullEngine 준비 결과와 실제 WebGL2를 구분 |
 | 3 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | 같은 결과 → Container3D와 Uint32 Mesh | 실제 index 지원, Camera/Lighting 환경, 자원 수명부터 확인. Uint16 변환이나 가짜 GPU 결과 금지 |
 | 4 | [#1374 Surface knot reader](https://github.com/barocss/barocss/issues/1374) | 의존 코드 사용 가능, reader UNRUN | #1363의 전체 U/V knot 결과와 원본 tensor evidence → 독립 전체 Read | 전용 4MiB/1M codec와 실제 whole validator를 준비 검증한 뒤 계약 고정. 저장 잔차와 이상적 항등식을 구분 |
 | 5 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof와 원본 Surface/Curve → 기존 uniform Curve 경로와 Face 표시 | degree4 경계는 기존 count129 uniform entry 사용. 전체 Model5/proof를 유지. 실제 화면은 UNRUN |
