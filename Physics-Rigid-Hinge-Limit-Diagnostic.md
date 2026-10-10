@@ -2,7 +2,7 @@
 
 Issue [#1294](https://github.com/barocss/barocss/issues/1294).
 
-## Status: READY for isolated archived-state diagnostic preparation
+## Current status: isolated implementation preparation; full source freeze before execution
 
 Parents #1279 numerical NO-GO, engine #1179/family #660. Exact source/archive/full-control freeze precedes any execution. Duplicate search for hinge angle found original joint/robot cards but no final accepted-angle diagnostic. This is a separate question; do not rerun or tune #1279.
 
