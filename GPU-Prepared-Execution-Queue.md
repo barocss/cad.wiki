@@ -823,3 +823,37 @@ Baseline+edited public-authored Save and real freshNode22 Open reconstruct WHOLE
 ## Exact code adoption reconciled
 
 Sole Integration adopted native `f6b9f4351933c9024613e79dc4736f1e883322cb` at `e43885c90a922db3e9ea0aa1178d51a52a3adb44`, actual parent `58b281b27c0f4f0b1355c07c32823e6cbc9c13bf`. Fixed-SHA read-only checks pass for exactly two new example blobs. Relevant graph/preflight source providers are unchanged; this is not a blanket entire CAD-tree equality claim. No inspection failure or native gate replay. Native first build/syntax/ONE authored-file CPU flow0/9outer admissions10refusals/4cold rows remain immutable. Actual renderer/GL, raw-current1390/1391, current Root and publication remain separate. GPU did not merge or claim closure. Next independent #1404 implementation is active.
+
+
+## Native Capsule CPU authoring complete — #1404
+
+[Receipt6101490614](https://github.com/barocss/barocss/issues/1404#issuecomment-6101490614): clean1614fdf964806f2ab76f018145b33323bfdaf73c ->36420a7e95e624c10a9ac8ef3d9daac0c6cd10f9, five claimed GPU paths. Root admission/API/export/manual/gates; disjoint builder/qualifier/private-math workers. FIRST GPU build0/898.2KiB/syntax0/ONE source/emitted/DTS/Scene-ray/original-file/cold flow0:118exports/14admissions48refusals/get0/reflection2, no failure/repair. SHA256444ed0dafc23d19044a95ee3c27fee757ed4c114a69e1aea17c92adc1b818355.
+
+Actual28V/32tri/1088B and max33151V/65280tri/1452512B pass. Exact shared equators/copy seams/split pole UV/ring-indexV/CCW, nonround/edit/copies, sharedScene top/body rays distance2 and real cold files pass. Three genuine unsafe-positive stages remain distinct: original extent loss ->direct GEOMETRY; original adjacentY collapse ->GEOMETRY/actualRangeError; originalY survives butF32merges ->scoped REPRESENTATION. Existing budgets/provider/codes retained; no clamp or Sphere fallback.
+
+Native generic sampled Y Capsule complete; immutable delta delivered once to sole Integration and actual Render1236 parameter-file consumer. Current Render has six source variants, so explicit Capsule schema/type/dispatch/document/session/file adoption is still theirs. Tool delivery is separate from recipient read/adoption. No renderer/GL/nativeCAD/Solid/collision/Physics/performance/globalaccuracy/parity/currentRoot/publication claim. Next useful owned work records1390 private prerequisite pass under existing1391, not fake public raw reader availability.
+
+
+## Loader private prerequisite passed; public raw-file gate still missing — #1391
+
+[Actual1390 receipt6101321919](https://github.com/barocss/barocss/issues/1390#issuecomment-6101321919) records FIRST private runner/child0 with whole3positives/4OWNED mutations/7codec refusals/get0/alias,7direct whole validators/6decodes/17copies and dedicated16MiB/4M caps. This updates prior PLANNED/UNRUN preparation. [Exact GPU transition](GPU-Aligned-Loft-Raw-File-Readiness) retains all8 result fields/original namespaces/selected+sibling Models/constructedModel4/plan/bindings/nestedLoft, separate independent report and actual different derivative union schemas.
+
+1391 stage is now PRIVATE_LOADER_PREREQUISITE_PASS, PUBLIC_RAW_FILE_API_PENDING. Public names/signatures/profile/sourceText/ownederror/manifest/declarations/source-emitted/build/nativecommit/adoption and genuine fresh-process public Open are still missing. Private same-process raw redecodes do not qualify fresh-process or SDK support. Never import the private codec or impose old2MiB current limit. Read-only reader does not imply writer support; raw original Save can copy preserved authentic sourceText, while a NEW generated raw result requires a real writer contract.
+
+MeasuredLoaderedit+.25 donor is separate from1391's+.125 source-builder edit. #1405 is a genuinely available DIFFERENT public AUTHORED graph codec, whole7-field result/revision/recipes, authored2MiB/current16MiB/update32MiB, already nativecomplete/adopted. It does not supply1390rawterminalreader; extracted terminal cannot replace wholegraph authority. Original completed sources and refusals were not replayed. Whole1391 graphics/currentRoot/publication remain separate. This is useful owned preparation from a new actual provider receipt, not a fake ready code candidate.
+
+
+## Exact Capsule code adoption reconciled
+
+Sole Integration adopted native `36420a7e95e624c10a9ac8ef3d9daac0c6cd10f9` at `6d159650af09cafe31f853cc0e23726817b94bdc`, actual parent `0c2bfb5faac797e97f728609a5d29a4b6b24330b`. Fixed-SHA read-only comparison passes exactly five paths: three exact new blobs and complete actual index/README base plus native suffix. TriangleGeometry/EngineScene/ray source providers are unchanged. No inspection failure or old native gate replay. Original first build/syntax/ONE flow0,14admissions48refusals/getter0/reflection2/118exports and original-versus-F32 refusals stay immutable. Current Root build/flow, actual graphics and Render1236 document/session/schema/dispatch/file adoption remain separate. GPU did not merge or claim closure; completed immutable delta was already delivered once to actual Render consumer, and sole Integration owns its code-availability notice.
+
+
+## Mounted Viewer consumer code available; fresh mount remains separate
+
+[Integration1369 receipt6101487367](https://github.com/barocss/barocss/issues/1369#issuecomment-6101487367) records native d59e3773 ->2181c03e and adoption0c2bfb5faac797e97f728609a5d29a4b6b24330b. This supersedes earlier WIP/absent-current-Root wording for replaceNativeSceneAppearance. The exact mounted helper/index code was read from that checkpoint; it stages original document authority through the pure provider plus matching Interop TEN-pin/inventory rebuild. No GPU implementation delta is required for this caller.
+
+Public method supports ONLY already-accepted PrimitiveSceneRendererV2 nonempty or PrimitiveViewport empty/nonempty. One actual updateFrame must succeed before original native document/pins/palette/materials/light/camera/selection/reports/URL generation commit. It cannot qualify a fresh complete first mount, other backend or context switch. Original Curve sample0/1 remain its accepted family; general TriangleGeometry or selected-uniform sample3 adoption is not inferred. Constructor context remains host-owned; saved-context mismatch protection in1049 still applies, without private/unexported getter assumptions.
+
+Native consumer proof preserves its first all-hidden status-oracle failure (oktrue butPARTIAL/scopeCompletefalse), same-page remaining-tail repair and compiledfirstscopecomplete. Its original source/emitted/native SDK2 physical file/cleanup receipts are external consumer evidence, not GPU's denied52215 flow or current stricterRoot acceptance. No completed1369 producer/browser flow was replayed. GPU1375 fresh factories remain CODE_BUILD_API_FILE_PASS/actualGLUNRUN; original access denial and user-owned server/tab remain intact. Whole1369/1375 and current1254/674/publication remain separate.
+
+Existing0..4 Viewport recommendation and one bounded future original-target first-presentation/hide-all/context-refusal/disposal flow remain PLANNED. Late loss/failure/file campaigns are not expanded. No new Issue or GPU API is needed; this is useful exact preparation from a newly adopted actual consumer.

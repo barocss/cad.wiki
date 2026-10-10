@@ -724,3 +724,17 @@ Baseline+edited public-authored Save and real freshNode22 Open reconstruct WHOLE
 ## READY selected Capsule execution — #1404
 
 [Exact execution contract](GPU-Capsule-Geometry-Plan#selected-exact-execution-contract) supersedes candidate UV/arithmetic/open decisions. Actual manualcontrol28V/32tri/1088B admits; parameter-onlyINPUT/no factory. Five isolated GPU paths from1614fdf9. Root admission/export/manual/gates, worker builder and qualifier, private math. Original ten fields, positive r/L/sum<=1000, countsS128/B128/C64, copied seams/shared exact equators/split pole UV, fixed ring-index V, CCW; max33151V/65280tri/1452512B. Original and actualF32 axial levels must stay distinct; no clamps/fallback. One source/emitted/DTS/Scene-ray/original-file/cold flow before immutable handoff. This is independent of1390rawcodec and graphics blocks, preservescompleted1405wholegraph native evidence.
+
+
+## Native Capsule CPU authoring complete — #1404
+
+[Receipt6101490614](https://github.com/barocss/barocss/issues/1404#issuecomment-6101490614): clean1614fdf964806f2ab76f018145b33323bfdaf73c ->36420a7e95e624c10a9ac8ef3d9daac0c6cd10f9, five claimed GPU paths. Root admission/API/export/manual/gates; disjoint builder/qualifier/private-math workers. FIRST GPU build0/898.2KiB/syntax0/ONE source/emitted/DTS/Scene-ray/original-file/cold flow0:118exports/14admissions48refusals/get0/reflection2, no failure/repair. SHA256444ed0dafc23d19044a95ee3c27fee757ed4c114a69e1aea17c92adc1b818355.
+
+Actual28V/32tri/1088B and max33151V/65280tri/1452512B pass. Exact shared equators/copy seams/split pole UV/ring-indexV/CCW, nonround/edit/copies, sharedScene top/body rays distance2 and real cold files pass. Three genuine unsafe-positive stages remain distinct: original extent loss ->direct GEOMETRY; original adjacentY collapse ->GEOMETRY/actualRangeError; originalY survives butF32merges ->scoped REPRESENTATION. Existing budgets/provider/codes retained; no clamp or Sphere fallback.
+
+Native generic sampled Y Capsule complete; immutable delta delivered once to sole Integration and actual Render1236 parameter-file consumer. Current Render has six source variants, so explicit Capsule schema/type/dispatch/document/session/file adoption is still theirs. Tool delivery is separate from recipient read/adoption. No renderer/GL/nativeCAD/Solid/collision/Physics/performance/globalaccuracy/parity/currentRoot/publication claim. Next useful owned work records1390 private prerequisite pass under existing1391, not fake public raw reader availability.
+
+
+## Exact Capsule code adoption reconciled
+
+Sole Integration adopted native `36420a7e95e624c10a9ac8ef3d9daac0c6cd10f9` at `6d159650af09cafe31f853cc0e23726817b94bdc`, actual parent `0c2bfb5faac797e97f728609a5d29a4b6b24330b`. Fixed-SHA read-only comparison passes exactly five paths: three exact new blobs and complete actual index/README base plus native suffix. TriangleGeometry/EngineScene/ray source providers are unchanged. No inspection failure or old native gate replay. Original first build/syntax/ONE flow0,14admissions48refusals/getter0/reflection2/118exports and original-versus-F32 refusals stay immutable. Current Root build/flow, actual graphics and Render1236 document/session/schema/dispatch/file adoption remain separate. GPU did not merge or claim closure; completed immutable delta was already delivered once to actual Render consumer, and sole Integration owns its code-availability notice.
