@@ -1,3 +1,7 @@
+## Current1195 BEFORECODE freeze
+
+fitQualifiedFace(strictfivefieldcurrentSource-Face-Model-Surfacepin):void will frame one asset from complete current2..6scene/F32displaybounds/unchanged camera-setView policy. Exact [[Viewer-Qualified-Face-Asset-Fit]] contract/5ownedpaths/actualcriteria frozen BEFORE implementation. Requiredcodeavailable; integratedUIwait notgate. No1195implementation/proof yet.
+
 ## Current1189 actual code adoption — integrated validation pending
 
 Exact native1174→1189 delta adopted once at `9ffa2208d6bd3a9fea80668b0c58901d6b003249`. Read-only verified all SIX native child blobs and matching existing bases; new helper is a new path. No parent/provider replay. Current observed sharedHEAD1220a073 retains fit branch/public code and inherited dirty render package/kiosk recordings. SoleIntegration notice and actual Git object independently verified; own audit `evidence-1189-viewer/native/adopted-1189.json`, Root record `merge-first-20261010/1189/merge.json`.

@@ -1,3 +1,29 @@
+## #1195 BEFORECODE frozen contract — frame one current original qualified Face
+
+Parent immutable1189 `29591a76393a19d7155715090e73f98a62d52eb4`; new author branch `codex/issue-1195-qualified-face-asset-fit`. Required publicGPU1072/current1189 code is available through actual9ffa2208 adoption; own retained parent/provider code verified. Integrated UI/build checks remain pending and are not a code gate674/6085589830. No code/actual1195 proof yet.
+
+### Exact public API and strict current authority
+
+Export `ViewerQualifiedFaceFitInput` exact five string fields `{sourceId,expectedSource,faceId,modelId,surfaceId}`. Add `Viewer.fitQualifiedFace(input:ViewerQualifiedFaceFitInput):void`. No default/undefined/null selector, no positional sourceId shortcut. Exactly plain Object.prototype/own enumerable DATA fields/no extras/symbols/accessors. IDs lengths1..48sourceId and1..128others; expectedSource1..65536UTF8bytes andcodeunits. Exact current strings/no trimming/alias. Descriptor checks do not invoke ordinary getters; structuredClone refuses Proxy (traps not certifiedzero). Mode/GPU lifecycle guards precede operation; strict pin validated before whole Scene reconstruction/GPUwrites. Require allfive exact matches against one current source-owned asset. Stale/foreign Source/Face/Model/currentFaceSurface refuse. Pin fields are declared current content identity, not revision/history certificate.
+
+Internal `qualifiedFaceAssetDisplayBounds(scene,pin)` in existing qualified-face-fit.ts validates pin then publicprepareQualifiedFaceScene of WHOLE2..6currentassets/completeSource0/fullfiveModelbits/forwardFaces. Select only after wholevalidation; no oneasset GPUscene/duplicateassetcapacitybypass/primitive retag. Share existing private bounds accumulation with whole1189fit, preserving its previous semantics. Tessellate chosen original Surface(currentcountU,V/revision0), publicprepareMesh(actualcamera,scale,translate,background,color). Bound actual Float32 positions only, nativeMM*scale THEN SceneTranslate once. Targetmax289vertices/512triangles while wholevalidationstill2..6assets/maxaggregate393216sourcebytes; no latencycertificate. Allotheradmittedassets still drawn and retained; they may be offscreen after view action. Unshown Curves/control hull/native extrema/BRep/Solid/union not camera authority.
+
+### Exact camera and atomic policy
+
+Reuse unchangedcameraForBounds + checkedsetView. centre=(min+max)/2; radius=max(.01,hypot(max-centre)); distance=radius*1.3/sin(atan(tan(45*pi/360)*min(1,backingWidth/backingHeight))); require distance+2radius<10000. eye=centre+unit([1,1,1])*distance/upY/FOV45/near=max(.0001,distance-2radius)/far=distance+2radius. Publiccamera validation/F32conditioning/eye-target±1000/clipping existingguards unchanged. No epsilon/clamp/fallback. Full qualified GPUscene candidate renders before CPUcamera/embeddedscene camera commit; source/native8reports/selectionempty/allinventory unchanged. No requestGeneration advance or heldURL abort. Recoverablefailure retainsCPU/pixels/resources/currentrow; failedrecovery structuredCONTEXT/unavailableCPUretain/noPixelRollbackpromise/actualcontextloss notinferred. GPUloss/stickycallerrestore/unavailable/Dispose refuses action; CPUmetric authority separate. Wholefit unchanged; fitGeometry/selection/visibility/motion/layers remain unsupported.
+
+### Host and ownership
+
+Each CURRENTsource row gains “Frame this Face”, aria-label “Frame original Face A..F”. Strict fivefieldpin from currentFaceRef/1174pickref passed to SDK. Available readyFace only, notrunning/disposed/lost/unavailable. Callback checks captured hostepoch/scope/currentfullref/isConnected BEFORE framing. Successful frame callschangeView, clears oldscreenrow/reprojectslabels/status aftersuccess. Failedpin/prep/GPUrecoverable retains accepted row/reports/camera; render current controls. Hook `frameFace(pin)` for explicit currentref; no stale sourceId convenience API. Olddetachedcallbacks refuse; identical unseen externalreload not SDKepochcertificate. Eight native panels independent.
+
+Core owns existing qualified-face-fit.ts/narrowindex.ts. Host owns existing app.js ONLY (rowDOMcreated there; HTML unnecessary). Root owns packageREADME/exampleREADME and final diff/build/actual. FIVEownedpaths; no provider/root/config/manifest/fixture edits. Helpers not alone, preserve others.
+
+### Own actual acceptance
+
+First affectedNode22Viewerbuild/originalconfigs; ordinarypublicsourceTS andALLactualtransitivepublishConfigcompiled0ownsrc. OriginalA/F different targets despite repeatedModel/Face/localIDs; allsource/assets/5Models/counts/colors/translate unchanged; original2/6/reversedorder/currentauthenticFedit oldpinrefusal/newpinfit. Independent F32targetbounds/formula and preparedF32clipcontainment EVERYtarget vertex/nonunit.12/.03/SceneTranslate/landscapeportrait. Otherassetsnotguaranteedframed; nohide/deletion. Copies/13+malformed-stale-type-length-null-extra-symbol-getter0-Proxy/validationdraw-upload-resource-pixelreadonly. Physicalcurrentrow Frame and screenrowinvalidates/EIGHTCPUreportsretain/projectedlabels; detachedcallbacksourcechange/failedcallbackretention. LegalcurrentScene but computedcameraeye limitrefusal; consumedlateBuffer allocation record CPU/pixels/resources/originalerror separately, two actualcandidate/recoveryblitfaults truthfulunavailable. HeldHTTP URL camera-onlywinner. Source+compiledreal loss→callerrestoreCPUcopies/CPUqueries retained/Fitstickyrefused/disabled/Disposeclear; normalonecontextGL0seven0actualCLI0/ownprocessesclosed. Preservefirstfailures. No broad1195 campaignreplay/FPS-GPUtime/nativeglobalaccuracy/editorSaveOpen/history/release. Prior1080Mixed→FaceBuffer3 anomaly separate/unconfirmed.
+
+
+## Original preparation
 # [#1195](https://github.com/barocss/barocss/issues/1195)
 
 # Viewer roadmap — frame one current source-pinned qualified Face
