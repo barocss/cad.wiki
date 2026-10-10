@@ -1,5 +1,7 @@
 # CAD: knot-align complete original sections before a rational Loft
 
+Tracked implementation: [#1373](https://github.com/barocss/barocss/issues/1373). Planned scope and actual implementation receipts remain separate.
+
 ## Functional gap and actual dependencies
 
 Construct a Loft from three original sections with unlike knot bases while preserving their complete source assets. Existing #1014 aligns only two degree1..3 native sections. #1139 admits independently weighted sections but requires common exact degree/count/knot/domain and U poles<=16. #1316/#1341 scalar edit graphs do not perform structural refinement. Fresh all-state alignment/Loft searches found no matching complete-source three-section leaf.
