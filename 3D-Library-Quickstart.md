@@ -1,3 +1,11 @@
+## Current native Pixi uniform Curve entry — #1142
+
+Native branch codex/issue-1142-section-uniform-pixi3d at d505a134370769d03f98eba0a657d871fc83173e supplies optional `@barocss/cad-interop/pixi3d-uniform-curve`. Import `BaroCADUniformCurvePixi3DLoader`, construct with count/sceneUnitsPerMM options, parse original Source0 or loadAsync actual URL. Result retains native source/model/curve/uniform samples and adds detached Container3D root/oneMesh3D/dispose. Bind real caller material.camera/lightingEnvironment before renderer drawing; attach only after caller whole section/source association checks. Keep original Surface/Plane parents and dimensionless UVs in CPU context. Dispose captures originally owned fourobjects, preserves caller replacements/children (detached). Detailed [contract and actual source/compiled browser flow](Loader-Section-Uniform-Curve-Pixi3D).
+
+Native complete; exact shared adoption and required integration validation pending; Issue1142 open. No npm-published entry claim. Next planned [whole-source selection/edit consumer1151](Loader-Source-Curve-Control-Polygon-Three) is not implemented yet. Existing oneCurve uniform entry cannot accept provider1134 fullModel3 by extracting a newprofile.
+
+---
+
 # Own 3D libraries: start with a compiled consumer
 
 Current public import navigation: [complete Loader entry map](3D-Library-Package-Entries) lists all27 compiled JS/type declarations, qualified native property versus display mesh routes and exact target peers. This documentation does not rerun all examples or certify packed npm.
