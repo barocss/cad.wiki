@@ -1,5 +1,86 @@
 # Complete Integer Boolean Adoption in Three
 
+Current final before-code freeze: https://github.com/barocss/barocss/issues/1114#issuecomment-6092200120.183ownedpaths/175pins/clean actual1713840d; product code has not started.
+
+## Final before-code contract — #1114 complete Boolean Three consumer
+
+Actual clean merged parent **1713840d7d0b34239580dbcac29aab3635b79ee0**, managed `/Users/user/.codex/worktrees/axis-box-boolean-three-1114/barocss`, branch `codex/issue-1114-axis-box-boolean-three`. This final contract plus [175input pins/183owned paths6092138061](https://github.com/barocss/barocss/issues/1114#issuecomment-6092138061) and [Loader Boolean Wiki](https://github.com/barocss/barocss/wiki/Loader-Axis-Box-Boolean-Three-Adoption) is frozen before product code. Actual1101/1105 APIs are merged; pending integration validation alone is not a start gate. No unmerged author-branch composition. Identity easylogic <cyberuls@gmail.com>; current AGENTS/HANDOFF inspected; Node22 offline frozen install0/tree clean/own dist absent/sharedbaseline unchanged. Native1106 completed6092117041/sole6746092117342; no duplicate1114 card.
+
+### Exact input and API corrections
+
+Use only coherent1105 originals under evidence-axis-box-point-cad/demo-output.175pins/5,256,300bytes/maxfile638,486bytes;146panel CSS+20requests/results+9wholeoperand CSS. Byte/SHA table from selection is unchanged. **request.boolean, owned.boolean and separately saved actualBoolean match**; selection comment's ownedClassification.parent field name was incorrect. Whole original operands Model.version0/seven objects each; every complete panel Model.version0/oneSurface+fourCurves. Original classification schemas/options/IDs/order/bits/reports retained. Union42panels/8queries; cavity60/3; through32/4; sever12/4; empty0/4 =146panels/23original queries. Cavity54outer+6inner; sever6+6 across twoBodies. Empty full proof/native query outside remains accepted original data, with no fake Mesh.
+
+Exact public imports: `classifyAxisBoxSolidBooleanPoints(boolean,queries,{evaluationId,maximumQueries})`, `validateAxisBoxSolidBooleanPointClassification(owned)`, `validateAxisBoxSolidBoolean(boolean)` and `compileCadModel(source,{sourceVersion:0})` from @barocss/cad; neutral parse from @barocss/cad-interop/native; `BaroCADLoader` from @barocss/cad-interop/three. Native query pointMM is represented original XYZ/mm, maximumQueries1..8. `Number.MAX_VALUE` is genuine finite outside data, not a refusal or screen projection. Original5saved direct report counts62incidentchecks/692paneltests are a sum of those reports, not runtime totals across cold/revalidation/refusals; per-call caps64checks/576tests stay separate.
+
+Options `{sourceVersion:0,countU:2,countV:2,unitsPerMillimeter:.001,nativeCapacity:{version:1,maximumObjects:16}}`, **curveDisplay omitted**. Four Curves/panel retainedunrendered, no Lines allocated. One Surface pair/fourvertices/twotriangles/panel. Neutral/actual position/normal/_CAD_UV/index exact; original XYZ/identity poses/.001scale once/MeshNormalMaterial DoubleSide/no lights. Qualified root→BodyGroup→ShellGroup→originalresult.group→Mesh; never move Mesh out of result.group. Retain panelId/sourceId/bodyId/shellId/emptyRegionId/shellRole/localFaceId/surfaceId, complete sources/ownedproofs and local open FaceBundle solid:false distinct from restricted nonempty aggregate solid:true.
+
+### Actual private preparation, not product acceptance
+
+Private public-source API probe reproduced23original queries and11public negative paths/getter0 plus one real Surface pair. First private observer accessed neutral surfaces[0].mesh.geometry instead of actual Group child geometry; rawexit1 preserved, readonly observation corrected/repaired0. Private scope collector's prior159 hardcode/stdin-label inclusion assertion was corrected against actual current160src=153CAD+7interop/0dist. No provider/product repair or browser gate.
+
+Separate first private camera probe0 copied no product files: all175pins/all146actualThreeSurfacepairs/wholeModel5/nativeCurves4/buffersUV/doubleowneddisposal once/CPUreadable. Actual current160src/0dist. This confirms viable options/cameras; native product build/collection controller/refusal-retention/HTTP/browser proof remains unrun. Preserve evidence-1114-loader-plan/api-probe-* and camera-* raw/metafiles/results. Stop optional preparation tests now.
+
+### Fixed caller cameras / real frame observations
+
+900x640/pixelRatio1/antialiasfalse/preserveDrawingBuffer, one caller Scene/renderer/canvas/depth; no geometry movement/refit. Three caller camera objects, upY, same original coordinate frame:
+
+| Preset | Exact parameters |
+|---|---|
+| Exterior orthographic | eye(.015,.014,.018),target(.003,.003,.003),horizontal±.008,vertical±.005688888888888889,near.0001/far1 |
+| Front orthographic | eye(.003,.003,.018),same target,horizontal±.006328125,vertical±.0045,near.0001/far1 |
+| Cavity interior perspective | eye(.003,.003,.003),target(.004,.004,.004),FOV75,aspect900/640,near.00001/far1 |
+
+Caller green sphere center(.007,-.0005,.001),radius.00018/8x6. It fits Exterior/Front; naturally outside Interior. Explicitly return Exterior before cleanup and assert actual surviving green pixels. Full original panel vertices fit Exterior/Front (private maxXY .825956/.666667); Interior naturally clips/occludes some exterior geometry. All60remain attached; do not claim simultaneous independent visibility. Actual interior contribution by cavity_sh1 versus genuine full scene must be observed; additional native control `{queryId:'loader_cavity_eye',pointMM:[3,3,3]}` / `{evaluationId:'loader_cavity_eye_classification',maximumQueries:1}` returns outside-material/cavity_void1. Treat camera-only target rays/Float32 pixels separately from native classification.
+
+Every complete nonempty collection is rendered at Exterior with all native panels present; observe per-panel contribution by temporarily isolating one actual display Mesh at Exterior and restoring complete visibility. Observe cavity inner-shell full scene at Interior. Front view exposes through-hole center versus material, and sever gap versus two genuine Body regions; record actual complete frames/screenshots/pixels without native picking authority. No simplified overlay/recenter/extra fill or omitted panels.
+
+### Detached whole collection / exact sequential lifecycle
+
+All requests/owned native/whole parents/complete sources/coldModels/qualified bindings/neutralbuffers verified before attach. Only one candidate and one accepted collection live. On success attach/update acceptednative/readout, dispose all prior targetresults before callback/render. Source/report/readout stays original authority. Host Groups have no dispose API; actual public result.dispose twice per panel, then host root clear/detach. Failures retain accepted native proof/readout/scene/cameras/buffer identities/data/fullRGBA; clean only staged candidate resources.
+
+Actual product UI flow: initialunion →13refusalactions →cavityExterior →cavityInterior →Exterior →throughExterior/Front →severExterior/Front →emptyExterior →cold completecavityExterior/Interior/Exterior →doublecleanup. Empty acceptedrecord retains its actual empty native proof/queries but no owned displayroot/targetresult. Cold reopen reads and recompiles all60completecavitysources/wholeoperands and reproduces the whole native result/query/buffers/frame. Use fixed preset selection only; caller camera object identities survive.
+
+Six accepted native collections (five originals including empty plus coldcavity), **206accepted panel targetresults**, controlledpartial refusal adds2genuine detached targetresults =**208actual geometry/material pairs** expected. Distinct pairs/events counted, eachdispose1. Expected actual peak102 (union42+candidatecavity60); theoretical≤72pairs/collection/≤144prior+candidate,288vertices144triangles percollection. Actual largestfixture60; never claim72executed/GPU memory/performance capacity. Candidate extras and camera renders do not become extra accepted native collections. Public target parse calls include genuine failing options/source calls separately; no resource allocation is inferred from an attempted parse.
+
+### Thirteen frozen actual refusal recipes
+
+| Action | Genuine expected error / scope |
+|---|---|
+| union optionsmaximumQueries9 | AxisBoxSolidBooleanPointError/BUDGET |
+| union query0xNaN | same/INPUT |
+| query0ID=actual first Surface union_sf0 | same/IDENTITY |
+| enumerable optionsmaximumQueriesgetter | same/INPUT,gettercalls0 |
+| fullBoolean report.panelCount+1 through classifier | same/BOOLEAN,causeAxisBoxSolidBooleanError/OWNED |
+| same fullBoolean through whole Boolean validator | AxisBoxSolidBooleanError/OWNED |
+| savedclassification1boundaryPanels0shellId=foreign_shell | AxisBoxSolidBooleanPointError/OWNED |
+| ownedqueries1pointMM.x=4+2**-20 retainingoldboundaryproof | same/OWNED |
+| publicThree countU1/originalpanel0 | RangeError/no code |
+| publicThree capacitymaximum15 | RangeError/no code |
+| publicThree source `@model {` | BaroCadSourceError/no code,diagnosticSYNTAX |
+| genuine validpanel1source passed as selectedpanel0 | example-only LoaderBooleanThreeHostError/SOURCE_BINDING, coldvalidModel5 first, no targetallocation |
+| controlled failAfterPrepared2 real unionpanels | example-only same/STAGED_PREPARATION_REFUSAL; two genuine successful detached pairs disposed once/acceptedunchanged |
+
+First11 publicpaths executed in private probe, final product CPU/browser will run them with actual accepted-state/resource/frame observations. Lasttwo are explicitly host-only safeguards, no publicCADAPI/code or real GL allocation failure. Keep old source/native/readout/references/camera unchanged across all13, allsuccessfulpair counters unchanged except2clearly labelled partialcandidateextras. Preserve cause and actual diagnostic names. No false classifier BINDING promise, fake native result or sign-only zero corruption test.
+
+### Exact paths / gates / serial handoff
+
+183ownedpaths: interop README.md; seven examples/axis-box-boolean-three{.html,.mjs,.config.mjs,-fixture.mjs,-checkpoint.mjs,-observer.mjs,-verify.mjs}; examples/axis-box-boolean-three-data/ exactly175unchanged filenames in6092138061pin table. Private planned-owned-paths.json is the exact sorted allowlist. No runtime/kernel/adapter/API/export/dependency/root/lock/policy writes.
+
+First scoped gate Node22:
+`node packages/barocss-cad-interop/examples/axis-box-boolean-three-verify.mjs --output /Users/user/.barocss-ai/v3/evidence-1114-loader/node-first`
+
+Affected write:false preparations: ordinary public source Node consumer, browserentry, Viteconfig; no alias/customcondition/prebuild/emittedJS/packed proof. Actual source graph observed against fixed current160src/0dist, not copied from1106historical159. Verify175diskpins, alloriginalqueries/wholeproofs/wholeModel7/5/bits/qualifiedlinks/targetbuffers, sixcollections+13actualrefusals/208pairs/expectedpeak102/doublecleanup/caller0/coldwholecavity and record firstactualfailures/repairs.
+
+Owned Node22 Vite: `pnpm exec vite --config packages/barocss-cad-interop/examples/axis-box-boolean-three.config.mjs --host 127.0.0.1 --port 5214 --strictPort`. Private permitted Chrome sessionloader1114 at /packages/barocss-cad-interop/examples/axis-box-boolean-three.html. HTTP perfilemax2MiB/totalactual5,256,300bytes; read all175responses with exactbyte/SHA and155CSS text/plain+Content-Length (146panels+9operands), no JSON source rewriting. Actual UIbuttons/readonlysnapshots, deterministicready marker, actualWebGL2/fullframe/nativequerytable/perpanelrestoredvisibility/nativecameraeye/innerShell/refusalRGBA/coldRGBA/resourceevents/GL/console; visuallyinspect realcompleteexterior/interior/front/empty/cleanup screenshots. Closeonlyownedbrowser/server, main Playwright/inheritedfiles untouched.
+
+Native completion exact cleanparent→child183paths/actualfiles/firstfailures/repairs in Issue+sole674handoff. Integration alone merges serially, README reconciles newer owned sections, exactmergecodeavailability versus pendingintegratedchecks recorded. Issue closure awaits required actual evidence; no editorSave/Open/recovery/alltarget/generalSolid/manufacturing/registry claim. NoGPU1111/Viewer/contact1108/mass1112/1078dependency. Future optionalconsumer cards require genuine new inputs/scope. Loader directly owns roadmap/spec/Issue; Plannermajorresults only.801held; no productpush/PR/npm/deploy/release.
+
+---
+
+## Preserved selection, complete pin table and earlier preparation
+
+# Complete Integer Boolean Adoption in Three
+
 [Current Loader selection/refinement](https://github.com/barocss/barocss/issues/1114#issuecomment-6092138061). Final API/camera/error/command freeze is pending; no product code has started.
 
 ## Selected #1114 — whole integer Boolean / Three preparation
@@ -10,7 +91,7 @@ Status: **selected; final before-code preparation, product code not started**. L
 
 Actual clean merged parent **1713840d7d0b34239580dbcac29aab3635b79ee0**, managed `/Users/user/.codex/worktrees/axis-box-boolean-three-1114/barocss`, isolated `codex/issue-1114-axis-box-boolean-three`. Node22 offline frozen install0/tree clean/own CAD+interop dist absent/shared root-lock-policy baseline retained. Public CAD1101 merge059891face3efa449cebe06bf4d674c6f3467315 and1105 merge9ab76c4fd846ef75760b2615936f9ca4b4cf1f38 are ancestors; audited native/Three/Boolean/query source blobs are unchanged from8a751f audit. Their integrated validation is pending, which does not block available native code.1078/1094 native children are absent at observed1713840d; this card requires neither.1089 still waits actual1078;801held.
 
-Use the **coherent complete1105 original input set** `/Users/user/.barocss-ai/v3/evidence-axis-box-point-cad/demo-output/`: each case authored-point request, complete owned classification, actual Boolean, authored Boolean request, all actual panel Source0 files and exactly matching whole operand sources. Nested request.boolean, ownedClassification.parent, separateactualBoolean and all panel sources match.1105 regenerated full parents are not byte/data-identical to same-name1101 originals: original/source/Boolean/qualification IDs differ. Never mix newer query proofs with older same-name Boolean payloads; preserve both producer histories.
+Use the **coherent complete1105 original input set** `/Users/user/.barocss-ai/v3/evidence-axis-box-point-cad/demo-output/`: each case authored-point request, complete owned classification, actual Boolean, authored Boolean request, all actual panel Source0 files and exactly matching whole operand sources. Nested request.boolean, ownedClassification.boolean, separateactualBoolean and all panel sources match.1105 regenerated full parents are not byte/data-identical to same-name1101 originals: original/source/Boolean/qualification IDs differ. Never mix newer query proofs with older same-name Boolean payloads; preserve both producer histories.
 
 175 genuine files=146panel CSS+20request/result JSON+9unique whole operand CSS. Whole operands retain Model.version0/seven native objects each, including unshown original geometry. Each panel source retains Model.version0/five objects=one Surface/four Curves. Full Body/Shell/void/nativeFace/Surface/qualified source associations remain original data. This is not schema5, a flattened360object Model or a six-FaceSolid DTO.
 
@@ -267,3 +348,6 @@ Preserve first failures and distinguish native consumer, exact serial merge/code
 ## Tracked execution candidate
 
 [Issue #1114](https://github.com/barocss/barocss/issues/1114) was created after this Wiki contract was published at0694c64199a35de5d296c527d0b5ba9d3cf23d38. Exact scope/dependencies/observable flow are in the Issue. One handoff to the existing responsible Execute is recorded; implementation and target completion are not inferred from creation.
+
+
+Exact input field correction: stored owned classification embeds its full Boolean under `owned.boolean`; earlier selection comment named it `parent`. Private public API preparation confirmed all five complete requests/results match,23queries/11reachable public refusals/getter0/one genuine Surface pair. Current actual private graph160src=153CAD+7interop/0dist. Private first observer failure was corrected from neutral mesh data to actual Group Mesh geometry; rawfirstexit1/repaired0 preserved. This is private pre-code feasibility, not product/browser acceptance. Final camera/lifecycle/command freeze follows before product code.
