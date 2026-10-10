@@ -1,6 +1,6 @@
 # Original Multi-Span V-Linear Surface–Plane Sections
 
-Status: native complete at `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4` for [#1201](https://github.com/barocss/barocss/issues/1201). CAD2 verified the exact legacy checkpoint and sent one native handoff to sole Integration. Shared adoption, current-root validation, degree4 consumer support and publication are separate. Original before-code scope and history below are retained.
+Status: native complete at `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4` for [#1201](https://github.com/barocss/barocss/issues/1201). CAD2 verified the exact legacy checkpoint and sent one native handoff to sole Integration. Local merge is `0f404ec671d120384200d47eb340af770b35e022`; integration validation pending. Current-root validation, degree4 consumer support and publication are separate. Original before-code scope and history below are retained.
 
 ## Existing providers and unique gap
 
@@ -61,7 +61,7 @@ Mixed signed-zero copies in a knot block refuse; there is no silent representati
 
 [Takeover and reconciled receipt](https://github.com/barocss/barocss/issues/1201#issuecomment-6095682788). Exact immutable parent `96e9c260de6687cce587b3b6a57f04de53a26e8c` → native `03d28fbfe580d31fdfd1d32fea9c568b53c19fc4`. One commit, four owned paths, clean checkouts, verified author/committer easylogic. Legacy checkout is preserved read-only; CAD2 owns `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`.
 
-FIRST affected build and FIRST actual new source/API/whole-original/request/World/dualUV/polynomial/exact-proof/file/cold/owned/public-emitted flow both exited 0 at that exact SHA before transfer. CAD2 reconciled all four Git blobs, exit files, empty stderr, actual summary and SHA256 of all 169 emitted files. Exact-head reuse avoids a duplicate transfer run. No native first failure occurred.
+FIRST affected build and FIRST actual new source/API/whole-original/request/World/dualUV/polynomial/exact-proof/file/cold/owned/public-emitted flow both exited 0 at that exact SHA before transfer. CAD2 reconciled all four Git blobs, exit files, empty stderr, actual summary and SHA256 of all 169 emitted JS files (public declarations checked by the actual prior demo). Exact-head reuse avoids a duplicate transfer run. No native first failure occurred.
 
 ```sh
 pnpm --filter @barocss/cad build:library
@@ -77,3 +77,8 @@ Public runtime API: `buildMultiSpanVLinearSurfacePlaneSection`, `validateMultiSp
 Admission requires Udegree1..2/Vdegree1, one through four original Bezier intervals, internal multiplicity equal to degree, strict opposite plane-side signs, complete chart membership and exactly representable positive derived weights. Tangency, coincidence, partial/zero-sign crossings and unrepresentable products refuse. Work margin for wider weights is limited. Output degree4 requires separately established consumer support. Global binary64 evaluation error, regularity, topology, trimmed Face/Solid, Surface–Surface or general Boolean, STEP/manufacturing and Plasticity parity are unclaimed.
 
 Next native order: source-backed original UV trim and split-Face continuation, then oriented caps and material Boolean. Sole Integration adopts once and reports exact local availability; integrated screen/file/recovery validation is tracked afterward, not a wait gate.
+
+
+## Next native trim foundation
+
+[#1212](https://github.com/barocss/barocss/issues/1212) now supplies [original multi-span trim Face candidates](CAD-Multispan-VLinear-Plane-Trim), native complete at `75dfdd49`. It retains this exact section and constructs two stored-UV cycles and seven coefficient-model edge bounds. Native trim handoff, local adoption and consumer validation remain separate; general material/Solid Boolean is still open.
