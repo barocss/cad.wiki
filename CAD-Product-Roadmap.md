@@ -2,6 +2,19 @@
 
 ## Owner target: Plasticity-level CAD engine — 2026-10-10
 
+Current owner check: the sequence still targets Plasticity-level solid and surface modeling. [#1190](https://github.com/barocss/barocss/issues/1190) is native complete at9030c619: FIRST build/new actual flow8batches/57points/67refusals/getter0. It establishes restricted stored curved material classification after1177 embedded-Solid qualification. General curved Boolean and commercial modeling remain incomplete. Next work must advance curved operand intersection, original UV trimming, split Faces and material operations.
+
+| Plasticity target outcome | Current checkpoint | Remaining completion condition |
+|---|---|---|
+| Valid curved material |1177 restricted embedded plate-hole family;1190 exact XYZ predicates | Broader supports, ordinary chart tolerances, embedding and self-intersection policy |
+| Useful general Boolean | Planar linear and integer axis-box operations | Curved/rotated operands, intersections/UV trims, split/classified Faces, contact/cavity cases and rebuilt valid bodies |
+| Part details | Existing bounded constructions | Fillet/chamfer corners, hollow/thicken/offset, draft and repaired neighboring topology |
+| Direct Face editing | Geometry/source edits | Push/pull/delete/replace Face with valid trim and Body regeneration |
+| Surface quality | NURBS derivatives, curvature and bounded loft/sweep | Guide/transport/caps, blend/extension and whole-boundary G1/G2 checks |
+| Editable delivery | Scoped native files;1176 actual Arc Node/browser verification | Persistent naming, mixed feature rebuild, STEP Solid round trip and actual consumer flows |
+
+A small child passing is progress within its declared family. It does not satisfy an entire row above. Preserve all129 requirement IDs and the eight stages. Keep native completion, shared execution, display and product quality receipts separate.
+
 The owner requires a CAD engine at the level of [Plasticity](https://www.plasticity.xyz/). Current native capabilities remain restricted foundations; general curved Solid Boolean and commercial part/surface operations are incomplete. [Capability gaps, execution order and acceptance scenarios](CAD-Plasticity-Engine-Target) now guide this roadmap.
 
 Prioritize curved embedded material, intersections/trims/classification, general Solid Boolean, then fillet/chamfer/hollow/thicken and direct Face edits. Surface quality, persistent naming, editable exchange and actual consumer inspection remain required outcomes. Preserve all 129 requirements and all eight stages. A closed child or attractive mesh does not complete the engine target. [#1177](https://github.com/barocss/barocss/issues/1177), [stored-rational plate-hole Solid qualification](CAD-Stored-Plate-Hole-Solid), is native complete at8b330536 (first build/flow4cases59refusals/getter0); shared execution remains separate. It is merged at18c0dda8 with integration validation pending. [#1176](https://github.com/barocss/barocss/issues/1176), [original Arc artifact portability](CAD-XY-Angle-Arc-Portability), is native complete and merged atbe6a902f with integration validation pending: actualNode24/Node22/Chrome155 source/emitted all10originals pass with40fileSHAs unchanged. Next is [#1190](https://github.com/barocss/barocss/issues/1190), [stored curved Solid XYZ classification](CAD-Stored-Plate-Hole-Point-Classification), created after the Wiki-first specification. The owned checkout is ready for contract preparation.

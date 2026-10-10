@@ -1,6 +1,6 @@
 # Stored-Rational Plate-Hole Solid XYZ Material Classification
 
-Status: [#1190](https://github.com/barocss/barocss/issues/1190) created after native-complete #1176 and #1177. Contract preparation; no implementation or executed query yet. Roadmap BREP-05/07/09 under535 and product503. This prepares curved material predicates for actualBoolean, notgeneralBoolean completion.
+Status: [#1190](https://github.com/barocss/barocss/issues/1190) created after native-complete #1176 and #1177. Native complete at9030c619; handed once to Integration. Shared execution remains separate. Roadmap BREP-05/07/09 under535 and product503. This prepares curved material predicates for actualBoolean, notgeneralBoolean completion.
 
 ## User outcome and actual gap
 
@@ -43,3 +43,14 @@ The owned checkout starts at adopted be6a902fe4e5bb9f915a93da6e23a8f8249aa071 on
 [Before-code API and proof contract](https://github.com/barocss/barocss/issues/1190#issuecomment-6095130012) fixes four owned paths, six public runtime names, six types, eight finite queries, full parent/source retention, exact stored conic branches and native boundary provenance. The implementation is active; no build or accepted query is claimed yet.
 
 The owner again required Plasticity-level capability and continuous roadmap checks. This child fills a real material-classification gap for the curved family. It does not close BREP-05. The next selected gap must advance curved operand intersections, original UV trims and split-face/material Boolean. Fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain required. Keep all129 requirements; do not use a narrow child or mesh display as product completion.
+
+
+## Native checkpoint — #1190
+
+[Actual first build and flow receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095213399): parentbe6a902f→clean9030c619884c14788dcd5f3e2495adf7992f3f6a, four paths/244 additions/one commit with verified easylogic cyberuls@gmail.com Author and Committer. FIRST affected CAD build and FIRST new source/parent/query/proof/provenance/whole-file/cold/owned/public-compiled flow passed. Eight batches/57 points/67 refusals/getters0,167 source inputs/168 compiled JS files, runtime6+type6 names.
+
+The actual result preserves all four constructed parent Solids and all seven Source0 Models. Four quadrants, cardinals, cap apertures, native seam/self-loop endpoints, outer corners, chord, radius edit, far finite values, subnormal values and signed zero were checked against independent exact rational controls. Boundary batch reaches the actual56/120/80 Face/Edge/Vertex test caps. Actual arithmetic ranges1499..7327 operations/227..1362 GCD steps/max1078 bits; no float conversion or search. New predicates make zero direct D0/D1/source-compilation calls; the unchanged owned Solid validator is called once.
+
+One rounded native D0 fixture has a NONZERO exact conic predicate and is correctly not boundary. Native evaluation is only a separate fixture witness. Full source/certificate/query/fraction/provenance/count/quality/codec negatives and previous-result/file preservation passed. Parent candidate solid:false and uncertified pi formulas remain unchanged. This does not certify general Boolean, ideal-circle accuracy, manufacturing, STEP or renderer picking.
+
+Native complete; exact sole Integration adoption and current shared checks remain separate. Next source-backed task is being checked for actual multi-span curved Surface/Plane intersection and original UV correspondence. No new intersection operation or pass is claimed here.
