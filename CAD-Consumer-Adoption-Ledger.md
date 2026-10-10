@@ -1,5 +1,20 @@
 # CAD native and consumer adoption ledger
 
+## Stored plate-hole certificate: availability versus adoption — 2026-10-10
+
+[#1177 exact native and two-consumer notice receipt](https://github.com/barocss/barocss/issues/1177#issuecomment-6094732732): immutable parent `b129abeea422f35089b03cc7de6d16948b74488a` -> native `8b3305366a1fca03446ed9c43c8b5d9339db9374`; local merge `18c0dda83df38f019d5550f1bea9fcd013866727`. Planner checked both merge parents, all four final native blobs and shared ancestry. Retained native first build/source/file/cold/compiled API proof has four accepted families, 59 wrapper refusals, 36 unchanged parent refusals and zero getter calls. No Planner runtime was executed for the notice.
+
+| Stage | GPU | Loader |
+|---|---|---|
+| Native plus integrated availability message | One combined notice; delivery tool accepted | One combined notice; delivery tool accepted |
+| Recipient acknowledgment | Not observed | Not observed |
+| Selected consumer adoption | Not observed; remains tracked under #1177 | Not observed; remains tracked under #1177 |
+| Actual target/current integration execution | Unrun or not observed; no compatibility claim | Unrun or not observed; no compatibility claim |
+
+Status: **merged; integration validation pending**. The certificate concerns the stored dyadic rational plate-hole model. It preserves the old parent's `solid:false`, `topologyCertified:false` and `geometricValidity:not-certified`, original source and provider semantics. It does not certify an ideal circle, general curved Boolean, manufacturing properties or renderer support. It also does not repair the separate #1176/#1162 saved Arc portability failure. Consumers keep their existing claims and record useful adoption in this parent or a linked Issue; no duplicated notice or forced work order is needed.
+
+Earlier operation-specific receipts and their tested bounds remain below.
+
 ## Current interpolation, sweep and loft adoption — 2026-10-09
 
 All six providers below have native and merged CAD receipts and exact local ancestry. Availability is not actual own GPU support; #908 actual GL and #874 denial remain unchanged.

@@ -1,4 +1,30 @@
-## Current Motion evidence — 2026-10-08
+## Current own-library direction and execution snapshot — 2026-10-10
+
+This section supersedes older present-tense operating statements below. The product target remains reusable own GPU/CAD/Loader/Canvas2D/Viewer/Physics libraries and commercial CAD/render editors, with original geometry separate from display data. Independent Motion was retired by the owner under [#749](https://github.com/barocss/barocss/issues/749) and [#750](https://github.com/barocss/barocss/issues/750); the current repository has no Motion package manifest and Viewer has no Motion dependency. Historical Motion receipts remain below. No new Motion work is authorized by an old goal or status paragraph.
+
+Execute Integration is the sole serial product/root/lock writer under [#674](https://github.com/barocss/barocss/issues/674). Each module selects and freezes its own ready Issues. Planner checks direction, maintains useful candidates and evidence, and supplies new CAD availability to both GPU and Loader. Planner is not a FIFO or approval gate. No Execute was paused for resource concentration; the owner asked about that capability only.
+
+Observed local shared code: `405997eb6ac55644139646af26ffd0e0c32ad8da`. Compact retained-cursor snapshots confirmed all nine existing Executes active. The table identifies current work, not finished functionality:
+
+| Module | Current tracked capability | Evidence boundary |
+|---|---|---|
+| GPU | [#1182](https://github.com/barocss/barocss/issues/1182) hierarchical scenes/shared geometry and materials | #1181 geometry is natively complete and locally adopted at the SHA above. Its actual native build/file flow is separate from unrun integrated runtime/rendering. Hierarchy is being implemented; renderer #1183 and texture #1184 remain separate. |
+| CAD | [#1176](https://github.com/barocss/barocss/issues/1176) portable original Arc artifacts | Exact additive API/whole-field rules frozen. Original 40 files and actual browser failure retained; fix and genuine Node/browser results are still in progress. |
+| Loader | [#1178](https://github.com/barocss/barocss/issues/1178) selected original full-source Curve in Pixi3D | Final API/resource/camera contract frozen; implementation active. Private camera/data preparation is not final SDK/source/compiled target acceptance. #1162 still depends on the Arc repair. |
+| Canvas2D | [#1186](https://github.com/barocss/barocss/issues/1186) explicit multiline labels | Wiki-first bounded feature and accepted author handoff. Final line/bounds/lifecycle contract preparation active; no finished API or browser result yet. |
+| Viewer | [#1174](https://github.com/barocss/barocss/issues/1174) Face screen-point inspection | Author reports focused numeric/state checks passed and is fixing stale status text found in an actual screenshot. Final native handoff is not yet observed. |
+| Physics | [#1185](https://github.com/barocss/barocss/issues/1185) private eight-box persistent contact qualification | #1179 admission reference adopted at `38cab806709d99568ec2b64e70b39ffbe1900ff6`. Its one-step admission result is not physical stability. New private contact work leaves the public cap unchanged. |
+| CAD Editor | [#1173](https://github.com/barocss/barocss/issues/1173) original Curve pole editing/dragging | Authoring/history/drag paths active; final real file/UI acceptance is not yet observed. Commercial-editor target remains broader. |
+| Render Editor | [#1180](https://github.com/barocss/barocss/issues/1180) mixed Sphere radius/XYZ/color | Author reports library/app/source checks passed; actual screen/file/refusal flow is active. No final integrated UI claim yet. |
+| Integration | [#674](https://github.com/barocss/barocss/issues/674) exact local serial adoption | Eligible changes are merged once and availability is sent immediately. Later screen/file/recovery validation remains separately tracked. |
+
+CAD #1177's restricted stored-coefficient certificate is locally available at `18c0dda83df38f019d5550f1bea9fcd013866727`. Both GPU and Loader received one combined native/integrated notice; acknowledgment and actual consumer adoption remain unverified. See [the consumer ledger](CAD-Consumer-Adoption-Ledger). General B-Rep/intersections/trims/curved Boolean/detail operations, feature/constraint/document graphs, assemblies, exchange and measured quality remain unfinished. Closed child Issues do not complete those broad requirements.
+
+Native, locally adopted, current-flow validated and npm-published stages remain distinct. Current integrated checks and broader deferred suites are not relabeled as passed. Package public configuration is not registry publication; no product push, release or npm deployment is authorized by this snapshot.
+
+---
+
+## Historical Motion evidence — 2026-10-08
 
 [Motion Manual MOT-01..11](Motion-Manual) links eleven separate local Integration receipts. #718 glTF TRS import, #721 bounded GLB container and #724 finite cubic bake passed their affected integrated builds and actual file/API flows; their native headed browser proofs were retained, not rerun as those Integration checks. The cubic bake is a finite approximation between generated keys and does not change old import APIs' refusal policy.
 
