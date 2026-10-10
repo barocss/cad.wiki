@@ -1,3 +1,37 @@
+## Native owner completion — #1330
+
+Immutable actual integrated **4ccbb8101024a485158b13a3430db37b07d75aab →36706731849bef755cf132cfd7feec849e9092a0**, single clean branchcodex/issue-1330-loft-graph-native in/Users/user/.codex/worktrees/loft-graph-native-1330/barocss. EXACT10ownedpaths, sameall10hashes FIRSTsource→beforecommit,11101unownedtracked unchanged/450actualownCADinteropgeneratedhashes pinned. RootFULLparentREADME+EXACT50suffix, wholemanifestONLYoptionalnurbs-source-loft-feature-graph37map/all36olddevelopment+publishedmaps preserved. NativeCAD1316 andadopted1321fixedprivatecodec available; no unmergedprovider or laterparentadvance. Sharedroot/lock/policy/dependency/CAD/SDK/GPU/Viewer untouched.
+
+FINALIssue6098484056/Wikib003ca7 publishedBEFOREcode. Threehelpers implemented wrapper1/verifier1/typedconsumer+5literaldata6paths concurrently (Node22STATICONLY/STOPhashes); Root2paths andFIRSTgates/nativecommit. Staticreview foundnoactionabledefect; unconditionalfrozenprofiles/exactmatchingroles/readonlycanaries/countscope confirmed.
+
+PublicoptionalentryfourexplicitGraph-vs-Update parse/read functions. Exactnative/independentmatchingvalidationReport/deepfrozenprofile/sourceText; Graphsevenfields versusUpdatewholecomplete-nextGraph+transactionpreviousintent/options/edits; actualwholematchingvalidatorONCEpereligiblewrappercallsite. GraphretainedreceiptCounts andtransactionactualselectiveproducerdirectCounts nativeworkscope preserved, notLoadertelemetry. SuppressedLoftnull/noopTRUE andcompleteSource0/models/siblings/UnicodeCRLFlexemes/-0/edits/Curves/weights/stations/bindings preserved. Read-onlyfixedstrictJSON/copyhelper; raw+canonical2MiB/perpass1Mvalues/depth64/field64/array8192/string262144/key128;nativeauthored1MiB/aggregateSource262144/Model16 unchanged. Vdegree1/C0 notG1G2/Solid/Boolean/manufacturing/renderer claim.
+
+### Actual Root source/emitted/file gates
+
+FIRSTsourceBEFOREownDIST exit0/emptystderr/1.5713191s,182actualownsource0compiled/noenginepeers. Fiveunchangedoriginals209501B (fourcompleteGraph/update206574B +authored2927B provenance-only). Fourwhole packets eachtext→ownedread→private signed-nativefile save/reopen:12success/16genuine refusals/28publicattempts/getter0,66crossadmissionmutableintersectionpairs0 plusinput/native/reportseparation. Authoredwholeintent matchesinitialGraph.document, not13thadmission. Localinput/native/reportmutationisolated; allnative/report/sourceText/profiles/301,302,200,302 -0paths/originalsizes/materialreports/nativecounts/null/noop retained. PrivatewriterONLYalreadyadmittednative-0newline, fourwrittenfilesEXACToriginalbytes/SHA.
+
+Sixteenfrozenrefusals actualINPUT/JSON/OWNED/BUDGET/SCHEMA andfouractualsource/selectedCurveZ/bindingrevision/transactiondirectCount mutations→NATIVE/causeexactCADNurbsSourceLoftFeatureGraphError OWNED. Everyrefusalretainsacceptedwholevalues/references/-0; source staticcallsite1+1 andpublicledgerdistinct/no inventednativecounter.
+
+Root5affectedgates CADbuild/type+interopbuild/type/lint all0/emptystderr. FIRSTemitted exit0/emptystderr/1.92208195s,182actualownJS0ownsourcefallback/noenginepeers;same12+16flow. TS5.9.3strictNodeNext/noEmit/skipLibCheck173actualemittedownDTS/diagnostics0/fallback0, all37JS+DTSmaps exist/old36fullmapsunchanged. Raw signedJSON whole source/emitted Object.is17540values/**1106numeric-0** (includingauthoredprovenance1), fourexactfilebytes/SHA; no ID/number/metadata normalization. Alltenproducthashes unchanged sinceFIRSTsource; no FIRSTproductgatefailure, repair orweakenedassertion.
+
+External evidence /Users/user/.barocss-ai/v3/evidence-1330-loader: source-first/compiled-first rawcomplete summaries/bundles/metafiles/graphs/firstexitsstdoutstderr;actualpublished-types.json;comparison.json;parent/tenpath/11101unowned/450generated/37map/50README snapshots/native-handoff.json. Separatenative+codecPRIVATEprerequisite proofs remain evidence-1330-loader-plan, notproductacceptance.
+
+Nativecomplete/exactscopedlocaladoptionpending. IntegrationadoptEXACT8newblobs +currentwholepackageoneownmap/currentFULLREADME+exact50suffixonce, preservinglaterothermaps/suffixes andnativehistory. NativeauthorCPU/filegates do notestablishcurrentcomposedRoot/build/browser/fileSaveOpen/recovery1254/674; thoseUNRUN. No browser/renderer/URL/bytes/publicserializer/G1G2/generalSolid/Boolean/registry guarantee. #801HELD/#1325realboundedtrimmedproviderpending/#1333independentactual4ccprivatefamily1MiBpreparationparallel/no productpushPRnpmrelease. RootdirectIssueWiki/nextselection; Plannermajornoticeonly.
+
+Owned paths:
+- `packages/barocss-cad-interop/README.md`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-contract.ts`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-data/main-revision0.authored.json`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-data/main-revision0.whole-graph-result.json`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-data/main-revision1-middle-z-weight.whole-update-wrapper.json`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-data/main-revision2-suppressed.whole-update-wrapper.json`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-data/main-revision5-semantic-noop.whole-update-wrapper.json`
+- `packages/barocss-cad-interop/examples/nurbs-source-loft-feature-graph-native-verify.mjs`
+- `packages/barocss-cad-interop/package.json`
+- `packages/barocss-cad-interop/src/nurbs-source-loft-feature-graph.ts`
+
+---
+
 ## Next implementation #1330 frozen; planned independent #1333 created
 
 #1330 actualimmutable4ccbb810/11103tracked36maps/ownCADinteropdistabsent. Privatewhole4positive+4genuineOWNEDtamper source180CAD0dist0peers passed; privatecopymoduleONLY1interop0CAD0dist/4parse8copies/values4083,4239,2611,4239/depth≤11/record33/array≤15/string1566/-0counts301,302,200,302/canonicalfileSHA/fullcopy passed. Completefourreceipts206574B plusauthored2927B=5pins209501B. Those prerequisitecalls are not product acceptance. [Final contract](Loader-NURBS-Source-Loft-Graph-Ingestion-Plan) fixes10paths, newoptionalmap37/old36 preserved, exact50README, fourparse/readAPI/currentGraphvsselectiveUpdateauthority/independentreport/profile/2MiB+perpasslimits/12positive16refusalonefileflow. Rootand3disjointhelpersmayimplementONLYafterthispublication; RootFIRSTordinarysource-beforebuild/emittedJS+DTS/nativegates.

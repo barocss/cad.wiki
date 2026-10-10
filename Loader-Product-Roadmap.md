@@ -1,3 +1,13 @@
+## Current native delivery and independent World XYZ implementation
+
+#1330 native4ccbb810→36706731849bef755cf132cfd7feec849e9092a0 NATIVE COMPLETE/exactadoptionpending.10paths544additions/8newblobs/optionalmap37old36preserved/50README/11101unowned450generated pinned. RootFIRSTsource1820dist/emitted182JS0fallback each12success16actualrefusals28attempts66copyPairs/getter0;wholesigned17540values1106-0/fourexactfiles/all5gates0/173emittedDTS0diag0fallback. SamealltenproducthashesFIRST→commit, noFIRSTproductfailure/repair/staticreviewnoactionabledefect. [Native6098590582](https://github.com/barocss/barocss/issues/1330#issuecomment-6098590582)/[ONE6746098590876](https://github.com/barocss/barocss/issues/674#issuecomment-6098590876)/[details](Loader-NURBS-Source-Loft-Graph-Ingestion-Plan). Integrationexact8newblobs/currentwholemap+ownaddition/currentFULLREADME+50suffix handedonce; currentcomposed1254/674UNRUN.
+
+#1333 independentactual4ccparent/private3wholevalidators+4actualOWNEDtamper/native180source0dist+same3strictfiles/copy6/-0each24/canonicalSHA/1MiBrawandownprivateguards passed.4pins1660764B/9actualqueries/outside→inside/zeroL1inside2outside4boundary/originaloracle14constantwitnesses/fivenullirrationalU retained. New[FROZENdetailedcontract](Loader-Translated-Strip-World-Points-Ingestion-Plan) ninepaths/map37old36/45README/twoparse-readAPI/full6fields/wholevalidator/1MiBfamilyvs2MiBtransient guard/9success17refusal26attempts/sourceemittedfileflow fixedBEFORE1333productwrites. Root+3disjointhelpers mayimplementafterthispublication while1330adoptionwaits; no dependencyonunmerged1330. Nativeproof/privateproduct/currentadoption/composedacceptance distinct.
+
+#1321CLOSEDexact4cc/#1313/#1314CLOSED; #1325realtrimmedproviderdependencyPLANNED/#801HELD/no productpushPRnpmrelease. RootownsWiki/roadmap/cards andfirstgates;Plannernumbersmajorresults only.
+
+---
+
 ## Selected parallel private preparation — #1333
 
 Actualimmutableintegrated4ccbb8101024a485158b13a3430db37b07d75aab, cleanmanaged /Users/user/.codex/worktrees/world-points-native-1333/barocss/branchcodex/issue-1333-world-points-native. Sameactualparent independentlyadoptedCAD1319/source +1321strictcodec; no1330/unmergednative dependency. Baseline11103trackedSHA/36maps/easylogic/Node22offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. AGENTSsameactualblob asread1330/currentsoleIntegrationowner rules;HANDOFFabsent. Separateisolatedbranch permitsparallelownedpreparation whileRoot1330gatesrun.

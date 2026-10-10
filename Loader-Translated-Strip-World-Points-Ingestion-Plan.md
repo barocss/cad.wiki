@@ -1,3 +1,83 @@
+## FINAL measured before-code contract — #1333
+
+### Independent actual integrated parent and private results
+
+Immutableactualintegrated **4ccbb8101024a485158b13a3430db37b07d75aab**, managed /Users/user/.codex/worktrees/world-points-native-1333/barocss, branchcodex/issue-1333-world-points-native. ActualCAD1319adoptioned8c545b andLoader1321adoption4cc available; no1330/unmergeddependency. Baseline11103trackedSHA/36maps/easylogic/Node22offlinefrozeninstall0emptystderr/ownCADinteropdistabsent/currentAGENTSsameactualblob. No laterdevelopadvance.
+
+Private FIRSTNode22/publicCADsource180CAD0interop0dist/noenginepeers: EXACT3wholepositivecalls+4genuinefreshmutationcalls, no classify/parentbuilder/producerreplay. Complete3results+oracle4pins1660764B/9queries/-0paths24each/reportsmutablealiases0/entirewholeoriginalObject.is+pinnedbytes retained. SameXYZ[10,6.75,1] mm originaloutside→editedinside. zeroLinside1/outside2/boundary4 equalsretainedindependentoracle source/classifications/report mapping,14constant-remainder witnesses/exactKsign,5null tExact/nativeUExact preserved (no irrationalU manufactured). FourfreshzeroLchanges classificationboundary→inside, lowerresultSign0→1, originalxBernsteinnumerator3→4, falseSolid→true allactualTranslatedSurfaceStripWorldPointError OWNED/no cause. MutationplanfixedBEFOREexecution. Exit0/emptystderr/firstfailureNONE.
+
+Separate privatecodec FIRST0/empty stderr/~458.64ms, ONLY1adoptedinteropcodec0CAD0dist/nopeers. strictparse3/copyA+B6/fullObject.is/source/report/-0/canonical-0newlinefileSHA/copystate passed. Perpassvalues59377/59375/22603,depth15,recordmax36,array40/40/16,string1701/1706/854,24-0each. Privatefamilyguard controls rawUTF16over/rawUTF8over rejectBEFOREdecoder; copiedfreshwhole+paddense5x80000 candidate canonical1094357B≤shared2MiB but>family1MiB rejectsafterONEactualcopy/no nativecall. Candidate/originals unchanged. Acceptedfamilycap≠transientsharedallocationguard. All11103baselines clean. ThesePRIVATEcalls do not establish PRODUCTacceptance below. Evidence evidence-1333-loader-plan/public-preflight andcodec-preflight.
+
+### Exact public API and native role
+
+Optionalentry **@barocss/cad-interop/translated-strip-world-points**, oneadditivemap37 retainingallactualold36/rootbarrel/transport/codec unchanged. Functions:
+- parseBaroCadTranslatedSurfaceStripWorldPointClassification(text:string):BaroCadTranslatedStripWorldPointRead
+- readBaroCadTranslatedSurfaceStripWorldPointClassification(input:unknown):BaroCadTranslatedStripWorldPointRead
+
+EXACToutput native/validationReport/profile/sourceText. Native completeindependentmutableactualCADTranslatedSurfaceStripWorldPointResult; actualwholevalidatorreport safelyindependentlyrecopiedasTranslatedSurfaceStripWorldPointReport; no input/native/report/crosscallmutablealias. SourceText exactadmittedtextincludingnewline/format/Unicode; own-data null. Immutableprofiledeepfrozen/shareableonly. NativeCPUgcowned/no disposalAPI.
+
+NativeEXACTsixfieldsvolume/queries/options/classifications/proof/report; discriminator report.schema='barocss-translated-surface-strip-world-points'/version0. Strictsafe copy, familycanonicalguard, shape/schema thenactualpublicvalidateTranslatedSurfaceStripWorldPointClassification ONEcallsite/eligibleadmission. WholevalidatorreturnsREPORTONLY; retaincompletecopiedcandidate/actualindependentreport, no freshreplacementignoresincomingproof. Wholeoriginal1287volume/parentSources/Models/siblings/oldnewUV/nativecoefficients/domains/rootselectors/rationalremainders/signs/queryIDs/options/counters/sizefields/quality preserved. NativeSourceRegiontrue andBody/BRep/Solid/manufacturingfalse remainexact; neverreuseBody13fields/Models16+2/trueBodyclaims. OriginalrepresentedXYZ/mm/UVdimensionless/noaxesconversion/no approximate irrationalU or floating certificate.
+
+Profile exactschema='barocss-translated-strip-world-point-ingestion',version0,nativeSchema='barocss-translated-surface-strip-world-points',nativeVersion0,sourceFrame='authored-xyz-no-axis-conversion',lengthUnit='mm',uvLengthUnit='dimensionless',ownership='independent-copied-cpu-data-gc',limits eightacceptedfamilycaps below,capabilities{sourceRegion:true,worldPoints:true,body:false,brep:false,solid:false,renderer:false,picking:false,url:false,byteInput:false,boolean:false,manufacturing:false,exchange:false,publication:false}. No metadatainside native/report/counters.
+
+Public BaroCadTranslatedStripWorldPointReadError message≤1024 and BaroCadTranslatedStripWorldPointDiagnosticCode const+unionONLY INPUT/JSON/OWNED/BUDGET/SCHEMA/NATIVE. WrongprimitiveAPIkindINPUT; strictJSONdecodedduplicates/scalarUnicode/nonfiniteJSON JSON; owndescriptor/getter/cycle/foreign/symbol/hidden/sparse/unsupportednumberOWNED; anyquotaBUDGET; wrongpacketshape/schema/versionSCHEMA; actualwholevalidatorfailureNATIVE withEXACTactualCADerrorcause. Privatecodec errors mapped to newprimaryclass/samecode/exactcodec cause, Bodyerrornotprimaryleak. No errorcoercion/assertionweakening/Proxytrapuniversalsideeffectpromise.
+
+### Family 1MiB guard and fixed shared helper
+
+Acceptedlimits utf8Bytes1048576,utf16Units1048576,values1048576,depth64,recordFields64,arrayElements8192,stringUnits262144,keyUnits128. Rawstringtype/UTF16 before scalarUTF8 BEFOREprivateJSONdecode; finite strictsamegrammar/-0/noBOM/comments/trailingdata/decodedduplicates/lonesurrogates/nonfinite. No compaction rescues rawovercap or invented safeinteger/decimalrules.
+
+Privatefixedqualified-body-json.ts READONLY blob7a92d67aac827b078d2fa8d0a4a9ac1634bf90f5/SHA451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683. UseactualscalarUtf8Bytes,parseQualifiedBodyJson,copyQualifiedBodyOwnData/.metrics. CopiedcandidatecanonicalUtf8Bytes ANDcanonicalUtf16Units must≤1048576 BEFOREshape/nativevalidator. Canonicalvalidatedprimitives/-0+newline, no callerJSON.stringify/toJSONcopy. Sharedhelpertransient2MiBcopyguard staysunchanged; familyaccepts1MiB afterboundedcopy, notclaimallocationstopped1MiB. Allparse/copypasses actualsharedperpass1Mvalues/depth64/record64/etc, notcombinednativeinternalwork. Sameperoccurrencealiasduplication/prototype/keyguardbeforedescriptors/no getters/densearrays/plainObject/nullproto/cycleforbidden. Actualreturnedreport copiedlikewise/familycanonicalchecked. NativeSource0caps/nativewhole1MiBselfsize/reportnativework includingparentexclusion unchanged; nativeworkzeroD0/sourcecompile is notLoaderfreework.
+
+### Exact nine owned paths and ONE product flow
+
+ONLYpackages/barocss-cad-interop:
+1.src/translated-strip-world-points.ts
+2.package.json oneadditivemap37source+publishedJS/DTS
+3.README.md exactRoot45lineappend/currentparentprefix
+4.examples/translated-strip-world-points-native-verify.mjs
+5.examples/translated-strip-world-points-native-contract.ts
+6–9.examples/translated-strip-world-points-native-data/ plus EXACTfourfilenames below.
+
+RootmanifestREADME/FIRSTgates/commit/IssueWiki. Threehelpers wrapper1/verifier1/typedconsumer+fourliteraldata5paths; productwrites thenNode22STATICONLY/STOPhashes/noFIRSTfunctional/semanticbuild/provider/browser/commit. Notalone/preserveothers. All11101unownedtrackedSHA/sharedcodec/actualold36maps/rootbarrel/legacytransport unchanged; no CAD/SDK/GPU/Viewer/deps/sharedrootlockpolicy/newcodec/oldexampleimport. Integrationsoleadoptionwriter. No permanentchat/model/schedulechanges.
+
+FIRSTsourcepublicbeforeownCADinteropDIST: exactthreecompleteResultfiles old→new→zeroL; eachtextparse→ownedread→privatealreadyadmittednativeonly -0newlinefilewrite/reopen=9successes. Fourthoriginaloracle ONLYwholeactualsource/classifications/reportmapping/14constantwitnesses/exactKsign/fivenullirrationalparams, not10thadmission. Compareentire6nativefields/actualindependentreport/frozenprofile/sourceText/native24-0paths/querypoints/mm/volumeparent/proof/flags/counts/metadata; input/native/report/crossreadmutableintersections0(36pairs). Caller/native/reportlocalmutationscannotalterotheraccepted/reopenedvalues. Exact3resavedfilebytes/SHA sameunchangedliteraloriginal.
+
+Frozen17genuinerefusals/26publicattempts: wrongtextprimitiveINPUT;wrongownprimitiveINPUT;malformedJSON JSON;decodedescapedduplicateJSON;escapedlonesurrogateJSON;nonfiniteJSON JSON;rawUTF16over1MiB BUDGET;rawUTF8over1MiB BUDGET;owncanonicalover1MiB≤2MiB BUDGET (freshzeroLpaddingdense5x80000ASCIIstrings);owngetterOWNED/getter0;owncycleOWNED;wrongschemaSCHEMA;wrongversionSCHEMA; fourfreshzeroLwholemutations→NATIVE/causeactualCADOWNED:
+- classifications[0].status boundary→inside;
+- proof.queries[0].lower.resultSign 0→1;
+- proof.source.spans[0].xBernstein[1].numerator '3'→'4';
+- report.quality.solid false→true.
+Everyrefusal prioracceptedwholevalues/references/-0 retained. Oneactualnativecallsite/staticguardordering/publicattemptledger/genuineerrorcause separate; no fabricatedruntimecounter, old64refusal/141query/16batchcampaign or extra nativeproducer.
+
+Rootsourcefullflow→ownCADbuild/type+interopbuild/type/lint→FIRSTactualemittedpublicJS/no ownsourcefallback+selectedTS5.9.3strictNodeNext/noEmit/skipLibCheck actualDTS/all37entriesretaining36→same9+17file/copy/oracleflow. Entire rawsignedsource/emittedsummaryObject.is and3nativefilebytes/SHA exact/no ID/number/metadatanormalization. Measureactualgraphs/generatedcount (don'tcopy1330), EXACTninepathSHA/11101unowned/36oldmaps/45README beforecommit; recordtruefirstfailure/narrowownedrepair/cleanparent→child/actualfiles/ONE674receipt. CPUonly/no browser/picking/collision/URL/bytes/publicserializer/Body/genericSolid/Boolean/manufacturing/publication/currentcomposedclaim. #1254/#674UNRUN/#801HELD/no productpushPRnpmrelease. Independent1330native4cc→36706731 alreadycompletedhandoff; optionalmapmerges preserveactualothers. #1325trimmedsixFaceproviderstillmissing.
+
+### Exact immutable input pins
+
+
+Folder:
+`/Users/user/.barocss-ai/v3/evidence-translated-strip-world-points-cad2/demo-output/`.
+
+| File | Bytes | SHA256 |
+|---|---:|---|
+| `oldedit_0.point-result.json` | 694318 | `a58f6696312fa5753bfb77cd44ff91fa0508116f5eb049a2a0ed807dd9dc3634` |
+| `newedit_0.point-result.json` | 694695 | `4112d69d5d50bbc105ee6d57cfedb83a023dd622e3daf891a7d188ed8d392ac2` |
+| `zeroL_0.point-result.json` | 266018 | `9099a5b0e1c62c9553ab29db47d2936719893275f5b7c9ebada7d864297ece7f` |
+| `zeroL_0.independent-oracle.json` | 5733 | `e85b6f78cf01778743ad269b4ec66fe76294d482419eb0a5090a8574dbdb2768` |
+
+Exactly four retained files/1660764bytes; each complete native result is below
+the native1MiB cap. No producer regeneration, reduced parent, partial DTO or
+alternate source replaces them.
+
+The original edit pair has the same represented XYZ point `[10,6.75,1]` in mm:
+outside before the actual eighteen-pole wide source Y edit h4→5, inside after.
+The seven-query zeroL batch has inside1/outside2/boundary4 and fourteen exact
+constant-remainder comparisons, including exact irrational-root boundary states.
+Its independent no-square-root oracle is retained. Total chosen native queries9;
+the full author141-query/64-refusal campaign is not the planned Loader gate.
+
+
+---
+
 ## Selected parallel private preparation — #1333
 
 Actualimmutableintegrated4ccbb8101024a485158b13a3430db37b07d75aab, cleanmanaged /Users/user/.codex/worktrees/world-points-native-1333/barocss/branchcodex/issue-1333-world-points-native. Sameactualparent independentlyadoptedCAD1319/source +1321strictcodec; no1330/unmergednative dependency. Baseline11103trackedSHA/36maps/easylogic/Node22offlinefrozeninstall0emptystderr/ownCADinteropdistabsent. AGENTSsameactualblob asread1330/currentsoleIntegrationowner rules;HANDOFFabsent. Separateisolatedbranch permitsparallelownedpreparation whileRoot1330gatesrun.
