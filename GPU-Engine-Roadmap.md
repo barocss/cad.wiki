@@ -212,3 +212,15 @@ Sole Integration delivered merge5964c276c90c8537df246def5d6346ce55006c05 for exa
 - [#1223](https://github.com/barocss/barocss/issues/1223#issuecomment-6096229589): `5964c276c90c8537df246def5d6346ce55006c05`, exact `b1085b34ed0de9a0c901e29c33917d242e1a469b` → `6f242adf1df2a4bc259e8da02b23a17a042e53b2`, 1 commits/4 owned paths. CPU original worldAABB frustum classification; no automatic culling/GL. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
 
 Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
+
+
+## Quaternion rotation native complete; positive local scale next — 2026-10-10
+
+#1227 clean6f242adf->3a056c0f, ONEcommit/FOURownedpaths; FIRST build0/778.8KiB/syntax0/ONE source-public-fileflow0,44accepted/94refused/getters0/proxyreflections2/78exports/GLfalse. [Exact native receipt6096259985](https://github.com/barocss/barocss/issues/1227#issuecomment-6096259985), [contract](GPU-Engine-Rotation-Clips). Original coefficients/keys/-0/nearunit vs derived nlerp/signpolicy/worldbounds/actualrayUV/coldfiles and explicit translation composition provenance pass; validoriginal900/-800 selectedhalfturn FRAMErealTRANSFORMworld1700 retained. Unsampledworldinvalid key notcertified/pre-rejected. Sole Integration handoff delivered once; merged/currentRoot/consumer/GL/publication separate.
+
+Immediate next E5 authoring need: positive local-scale keys. Actual clean3a056c0f manualnonuniformparent[2,3,4] yieldschildX4 fromoriginalX2, originalsource retained/publicsamplerabsent. ValidchildX11 ->parentscale100 actuallyrefusesTRANSFORMworldX1100. All-state995card check:1107nativeacceptedposeunderflow repair appliesoldnative0.001mm displaypath,957Vieweruniform nativebodypose/643nativeeditor/917signedCanvas2D/retiredMotion distinct. Engine scene0 has0.01..100 positive dimensionless locals, no key sampler. Prepare bounded own clip0 plus unchanged complete-scene matrix/normal/Float32 guards, one nonuniformnormal/rayUV/coldfile flow; source geometry never baked/scaled. No unrelatedconsumer/GLwait.
+
+
+## READY E5 positive scale source implementation — #1231
+
+[Owned Issue1231](https://github.com/barocss/barocss/issues/1231), [exact scale grammar/API/ranges/work/diagnostics/ONE flow](GPU-Engine-Scale-Clips). Clean3a056c0f actual source control confirms existing nonuniform scene transforms, originalretention/missing sampler and actual selectedworld1100 refusal. All-state995/1107actualnativeadoption checks keep oldnative mm display/Viewer/CADeditor/signedCanvas2D/Motion ownership separate. Local dimensionless positive0.01..100 linear scale keys, unchanged scene0/world/normal/Float32 validators, TWO bounded providers and original+derived+cold provenance. FOUR isolated paths; rootcore/final receipts/helpernewexampleonly. Planner informed only new1231 number/title once. Root continues implementation immediately; runtime/native completion not yet claimed.
