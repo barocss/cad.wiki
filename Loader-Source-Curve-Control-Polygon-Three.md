@@ -1,3 +1,11 @@
+## Example inspection checkpoints after the first complete source flow
+
+First source CPU/bundle0 and first full real source WebGL2 flow passed with exact37 stable hashes:161src/0dist,13admissions/21sync+5transport/32pins/37actualrequests/14pairs/peak2/dispose1/caller0/78GL0. Whole cold readout/buffers/RGBA were actually checked twice. Its single edit-flow button finished every family too quickly to capture a separate intermediate cold UI screenshot; original/finaledited/readout/cleanup evidence is saved, but no intermediate cold UI image is claimed for that first run.
+
+Change two example paths only (.html/.mjs): separate existing positive sequence into “Apply quartic and cold reopen”, “Re-edit saved candidate and cold reopen”, and “Run remaining source edits”. Expose the two existing cold checkpoints for actual visual inspection before continuing. Positive13admissions,14pairs,callback14,21+5refusals,24originals/32pins/37requests/SDK/host/fixture/core/types and all37paths are unchanged. No new target operation, allocation, source or camera change. Final corrected source-before-dist bundle/whole gate and a fresh actual source browser establish final code and inspect both cold states; compiled public-bundle browser repeats that same final sequence. Keep successful first source/browser and exact first content hashes as history, not relabeled final revised content.
+
+---
+
 ## Before-first-gate host input amendment — use the saved genuine re-edit request
 
 Example-only `host.runRefusals(asset,afterRefusal=()=>{},staleRequest)` now takes the loaded `cold_candidate_reedit` asset.request as its third argument. Browser and Node pass that actual parsed unchanged provider DTO from their asset Map. The stale-source recipe checks its candidate-based request.source against the initial accepted quartic original and refuses SOURCE_BINDING before editor/target allocation. Avoid rebuilding a same-looking request, adding global fixture caches or importing an extra request outside the actual pin reader. All21recipes/error scopes/14pairs/37ownedpaths/24pins/37browser original requests remain unchanged. New public SDK API/options/profile/flow are unchanged. Amendment precedes this host method implementation and every first product gate.
