@@ -1,5 +1,15 @@
 # Babylon original XY Arc consumer - #1193
 
+## Current adoption and next private preparation - 2026-10-10
+
+#1193 actual local merge **a04cb166c1420f8ad873f886524d5e050cd3d2fb**, parents4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4/native35c748307f1fec150077a20033098046ed3290fe. Root independently verified47exact new native blobs, complete previous README plus exact native append, unchanged manifests/35maps and actual Arc artifact/strict/Babylonuniform/neutraluniform/transport provider blobs. [Exact adoption acknowledgment6095607937](https://github.com/barocss/barocss/issues/1193#issuecomment-6095607937). ONE674 nativehandoff6095573144 now includes later adoption; native source/emitted proof and first failures stay separate. **Merged; current build/browser/consumer/screen/file/recovery UNRUN; integration validation pending; Issue OPEN/unpublished.** No adoption-only closure.
+
+#1200 private preparation has started: [receipt6095601959](https://github.com/barocss/barocss/issues/1200#issuecomment-6095601959), clean managed codex/issue-1200-xy-angle-arc-pixi3d at fixed actual merged4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4;9739baselinefiles/35maps/owndistabsent/no productwrites. Prerequisite1176be6/1142e642 are actual ancestors. Original40files124357bytes/10cases/currentpublicportable+wholevalidator/neutral129parameters387F32positions/128intervals/wholeoriginalObject.is/witness/sourcebinding proof passed in actualNode22. Source graph168ownsrc/0dist/currentartifactmodule. First private bundler could not resolve bare imports from an external fixture; logs and dependent missing-bundle failure retained. Private aliases now point explicitly to fixedworktree public source entries; corrected build/CPU exit0. No SDK/provider repair, Pixi target import or fakeDOM/renderer.
+
+Next: privately prove actual Pixi2.5/Pixi7.2.4/WebGL2 camera/all10 traces/caller lighting/stage/renderer/captured resources, then freeze final Issue/Wiki contract before code. Target/browser/11sets/productcold/transport/emitted remain UNRUN. Keep fixed4f6 preparation parent; no reset is required by1193merge. #801held; soleIntegration sharedwriter/no productpush/PR/npm/deploy/release.
+
+---
+
 ## 2026-10-10 - #1193 native completion and next #1200
 
 **Native implementation/checks complete. Local adoption and required current integrated screen/file/recovery checks are pending. Issue1193 remains OPEN; unpublished.** Parent61e14d8db80619153a94adba40bdefe757639a1d → clean native **35c748307f1fec150077a20033098046ed3290fe**, branch codex/issue-1193-xy-angle-arc-babylon. Exact48 interop paths (README+7example modules+40original files),880 insertions; all9493 unowned baseline files and35 source/published maps unchanged. Final48 hashes equal before source, after source browser, after all gates and committed child. [Full native receipt6095569728](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728); [ONE674 handoff6095573144](https://github.com/barocss/barocss/issues/674#issuecomment-6095573144). Before-code contract6095275380/Wiki beb3d45 remains historical authority.

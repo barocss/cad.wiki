@@ -4,12 +4,23 @@
 | --- | --- | --- |
 | CAD1176 | Admit an unchanged original artifact with a separate portable report | Code merged at be6a902f. Original strict validator unchanged. Current integration checks remain separate. |
 | Three1162 | Read original mm/rad intent, native Curve observations and approximate line | Native source/emitted browser flow passed. Code merged at73a979d8; current validation pending. |
-| Babylon1193 | The same original artifact scenario in a real right handed Scene | Native35c74830 complete: source and emitted actual Babylon WebGL2 whole flows passed;48paths/10originals+1cold/11triples/16sync+5async. [Receipt6095569728](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728). Local adoption/current integration checks pending; Issue OPEN. |
-| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 is complete. Next: fix an actual clean merged parent, check40original pins and public APIs, privately prove the real Pixi camera/target/caller resources, then freeze the final Issue/Wiki contract before code. |
+| Babylon1193 | The same original artifact scenario in a real right handed Scene | Native35c74830 complete: source and emitted actual Babylon WebGL2 whole flows passed;48paths/10originals+1cold/11triples/16sync+5async. [Receipt6095569728](https://github.com/barocss/barocss/issues/1193#issuecomment-6095569728). Merged a04cb166; current integration checks pending; Issue OPEN. |
+| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 is complete. Private preparation active at fixed4f6a8ce1: original40files/currentpublicAPI+neutralCPU proof passed. Next real Pixi camera/target/caller proof, then final Issue/Wiki freeze before code. |
 
 All three engine consumers use the same40originalfiles/124357bytes and keep saved construction data separate from portable numerical association. Engine resources and real browser acceptance are proved separately. Code availability permits progress while Integration records current UI/file/recovery in existing674. #801 packed consumer remains held; no npm/publication claim.
 
 ---
+
+## Current adoption and next private preparation - 2026-10-10
+
+#1193 actual local merge **a04cb166c1420f8ad873f886524d5e050cd3d2fb**, parents4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4/native35c748307f1fec150077a20033098046ed3290fe. Root independently verified47exact new native blobs, complete previous README plus exact native append, unchanged manifests/35maps and actual Arc artifact/strict/Babylonuniform/neutraluniform/transport provider blobs. [Exact adoption acknowledgment6095607937](https://github.com/barocss/barocss/issues/1193#issuecomment-6095607937). ONE674 nativehandoff6095573144 now includes later adoption; native source/emitted proof and first failures stay separate. **Merged; current build/browser/consumer/screen/file/recovery UNRUN; integration validation pending; Issue OPEN/unpublished.** No adoption-only closure.
+
+#1200 private preparation has started: [receipt6095601959](https://github.com/barocss/barocss/issues/1200#issuecomment-6095601959), clean managed codex/issue-1200-xy-angle-arc-pixi3d at fixed actual merged4f6a8ce1cf51b1cd671b4fb8274db4fca7f827e4;9739baselinefiles/35maps/owndistabsent/no productwrites. Prerequisite1176be6/1142e642 are actual ancestors. Original40files124357bytes/10cases/currentpublicportable+wholevalidator/neutral129parameters387F32positions/128intervals/wholeoriginalObject.is/witness/sourcebinding proof passed in actualNode22. Source graph168ownsrc/0dist/currentartifactmodule. First private bundler could not resolve bare imports from an external fixture; logs and dependent missing-bundle failure retained. Private aliases now point explicitly to fixedworktree public source entries; corrected build/CPU exit0. No SDK/provider repair, Pixi target import or fakeDOM/renderer.
+
+Next: privately prove actual Pixi2.5/Pixi7.2.4/WebGL2 camera/all10 traces/caller lighting/stage/renderer/captured resources, then freeze final Issue/Wiki contract before code. Target/browser/11sets/productcold/transport/emitted remain UNRUN. Keep fixed4f6 preparation parent; no reset is required by1193merge. #801held; soleIntegration sharedwriter/no productpush/PR/npm/deploy/release.
+
+---
+
 
 ## 2026-10-10 - #1193 native completion and next #1200
 
