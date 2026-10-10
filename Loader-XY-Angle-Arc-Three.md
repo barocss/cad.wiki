@@ -1,3 +1,19 @@
+## Actual first #1162 browser gate failure: original owned Arc is not portable by exact reconstruction
+
+FIRST source CPU verifier passed0/1.280s/empty stderr,166ownsource/0dist,40originalpins124357bytes/10publicconstructors+bothwholevalidators/13sync+5async/11pairs/peak2/allonce/caller0/cold1/fouractualfileHTTPrequests. Own dist absent and48source hashes fixed.
+
+FIRST actual headedChrome155/source browser boot refused initial genuine positive_multispan_native_c0 BEFORE any accepted target. validateXYAngleArc(savedOriginalOwned) throws real XYAngleArcError/OWNED. Readyfalse/buttonsdisabled/historyempty/no acceptedresult; runtime error and favicon404 separately recorded. Node22 source and privateNode22/producerNode24 accept the original saved complete result. Browser fresh buildXYAngleArc(request) passes its own whole validator, but saved original fails.
+
+Actual browser differential probe found **64 different full-result fields**, including actual emitted Source0 string, original control points and weights—not only numerical residuals. Examples: original weight[1]/[3] .7933533402912352 vs Chrome .7933533402912353; original controlPoint[1].y .3290493291983525 vs Chrome .32904932919835206; original controlPoint[3].x1.0000000000000002 vs Chrome1.0000000000000004. Original request/units/domains remain the same. Runtime reconstruction changes coefficient bits and generated source. Entire original source/Model/Curve/report must stay intact; no tolerance cast/rounded coefficients/regenerated source or global Math patch will be applied by Loader.
+
+Unique evidence /Users/user/.barocss-ai/v3/evidence-1162-loader/browser-source-first/02-ready.result.json/03-console.stdout/06-owned-differences.result.json and every raw command/initial failure; the differential stores first45of64fields, not a claimed full64field dump. A first diagnostic attempt found the tababoutblank, failed relative module import then Root tried reading a nonexistentresultfile; preserved04rawoutput/failedread. Reopen same unmodified app and guarded absolute observed module URL allowed actual differential. Tabreset cause not established and not conflated with the reproducible public OWNED failure. Failure screenshot/close retained; ownbrowserclosed/ownserver deliberateCtrlC130/unrelatedhosts untouched.
+
+#1162 has incomplete product draft48paths in its isolated b097ba52 worktree; source CPU scope passed, browser acceptance failed, NO build/emitted/types/completebrowser/nativecommit/handoff/closure/publication. Public legacy geometry loader admission is ready; portable whole authored Arc authority is the missing dependency. New bounded CAD provider portability Issue will fix/specify that boundary before #1162 resumes from actual adopted provider code/final amended contract. Current strict original bits/proof/source remain preserved. Loader selects another independent ready target by roadmap/dedup; #801held/soleIntegration sharedwriter/no productpush/PR/npm/release.
+
+Provider dependency [#1176](https://github.com/barocss/barocss/issues/1176); [actual firstfailure6094536908](https://github.com/barocss/barocss/issues/1162#issuecomment-6094536908)/[6746094537214](https://github.com/barocss/barocss/issues/674#issuecomment-6094537214). Independent next [#1178](https://github.com/barocss/barocss/issues/1178).
+
+---
+
 ## #1162 final before-code contract
 
 ### Ready parent and actual preparations
