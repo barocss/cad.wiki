@@ -682,3 +682,8 @@ Firstverifier omitted.001; firstactualHEADROOM0 clipped12/24ceilingvertices/occl
 ## CHARACTER discovery scoped CLOSED — exactactualmerge
 
 [8306094528695](https://github.com/barocss/barocss/issues/830#issuecomment-6094528695): exactdc6→a102fivecommit/62paths adoptedoncecff9ee87, allnativechildblobs independentlyverified. OriginalNO-GO/selectedsame-rayGOretained. ScopeCLOSED; currentRootreferenceflow remainsunrun/merged; integrationvalidationpending674. Public1064available/scopedclosed;1065actual3Dnativec908hasitsownpendingadoption. No arbitraryterrain/dynamics/fullRootvalidation/publication. Next826plan remainsUNMEASURED beforeprecisepre-codefreeze.
+
+
+## Reusable rigid-engine target — owner steering 2026-10-10
+
+The owner named Box3D and required a clear engine goal. [Physics-3D-Engine-Target](Physics-3D-Engine-Target) distinguishes current bounded profiles from reusable rigid-world milestones. New [PHYS-ENGINE-00 #1179](https://github.com/barocss/barocss/issues/1179) freezes the first configurable drop/stack/joint/fast-body consumer, unit/state/refusal contracts, proposed UNMEASURED quality/cost gates and exact compatibility matrix. No new campaign or solver/API change has run. Next core gaps need measured failure and narrow child Issues; no duplicate implementation claim over existing #820/#821/#823/#824/#864/#939. Existing extension receipts remain intact; proposed #826 8x16 experiment stays planned until core prioritization. Pending host #981/#1065 exact adoption may continue.
