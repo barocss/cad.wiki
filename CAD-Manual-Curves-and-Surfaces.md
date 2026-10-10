@@ -1298,3 +1298,10 @@ After `buildMultiSpanVLinearSurfacePlaneSection`, use `buildMultiSpanVLinearSurf
 The result contains two original-Support Face candidates, two four-use oriented loops, six vertices and seven edges. Both loops share the unchanged cut with opposite senses. World Source0 holds the complete selected Support and seven Curves; original whole operand Models remain separate. UV sidecars are dimensionless. Whole coefficient-model gap bounds and real native C0 derivative refusals are explicit.
 
 Save the complete signed-zero-preserving request/result and original sources. Reopen/rebuild them, then use `validateMultiSpanVLinearSurfacePlaneTrimCandidates`. [Exact contract, actual source edit/rebuild flow and preserved first failure](CAD-Multispan-VLinear-Plane-Trim) explain the required per-span UV monotonicity, exact reflected knots and genuine native domain/representation refusals. Never clamp a rounded UV coordinate to make a refused Support query pass. This result does not certify physical embedding, Solid, ideal Plane-side material or general Boolean.
+
+
+### Stored material on an original multi-span UV graph
+
+Native [#1215](https://github.com/barocss/barocss/issues/1215) is complete at `662e8486`. Use `classifyMultiSpanVLinearSurfacePlaneTrimUV(trim, queries, {evaluationId,maxQueries,maxSubdivisions})` with 1..4 original dimensionless UV queries and 0..16 exact subdivisions. Keep the entire original trim and reconstruct saved results with `validateMultiSpanVLinearSurfacePlaneTrimUVClassification`.
+
+The query selects an actual original span. Its U root is solved in that local positive-weight homogeneous curve; query U is not the curve parameter. Exact internal joins select the preceding endpoint and do not become chart boundaries. Each source-qualified Face receives `inside`, `outside`, `boundary` or `uncertain`. Preserve successful uncertainty and exact proof brackets. [API, executed flow and limits](CAD-Multispan-VLinear-Plane-Trim-Classification) distinguish stored UV material from physical Solid material and current Integration/consumer acceptance.
