@@ -1,3 +1,59 @@
+## Native handoff #1299 — original exact lower-strip Face in Three
+
+Native implementation and author gates complete. Exact local serial adoption is pending; Issue remains OPEN. Current composed Root/browser/file/recovery acceptance stays #1254/#674.
+
+- Actual immutable parent `670bb7448209fe785a78af13562cf4d515178a19` → native child `255f1a139b0b3c4449eca6407c3e372b3f33fbb6`.
+- Clean managed tree `/Users/user/.codex/worktrees/exact-lower-strip-face-three-1299/barocss`, branch `codex/issue-1299-exact-lower-strip-face-three`, easylogic identity. Exact30paths/590additions:29newfiles +24line README suffix; original prefix retained. All10,656 unowned tracked hashes/all35 published maps unchanged;430 actual emitted files hashed. No product push/PR/npm/deploy/release.
+- Before-code freeze6097501068/Wiki68b71f6 preceded all product edits. One helper owned29newpaths, RootREADME/firstfunctional/build/browser/commit; separate Babylon helpers worked concurrently on1300. Root+threehelpers used all4slots.
+
+### Actual complete native and renderer scope
+
+22 unchanged pinned originals/684,264bytes. Two complete10-field native Face results,80 independent observations, exact projection/natural/connector/UVgap oracles, original parentModels2+2 and six signed-zero paths per original context. Model.version0, oneSupport/fourunrenderedCurves, four dimensionlessUVsidecars per state; forwardlow and reversehigh original Uses/senses/orientation retained. False Solid/manifold/wholeBody/occupiedVolume flags remain false. Actual whole untrimmed Support153vertices/256triangles/459F32positions+normals/306F32nativeUV/768Uint16indices. No clippedfill/UVWorld/triangleflip/sewnBody/Solid claim.
+
+### Root actual first product gates
+
+1. FIRST source publicCPU before own dist: exit0/empty stderr,180ownsource/0dist; whole native/source/readout,13 genuine input/binding/option refusals plus5 actual transport refusals/getter0/acceptedreferences preserved;4actualHTTP/fresh11originalhighfiles+wholepublicloadAbortable URL;3actualGeoMatGroupspeak2/final0/callback4/eachdispose1/caller0.
+2. FIRST headed source Chrome155/Three186/WebGL2 fullsixphase low→13input→5transport→high→cold→doublecleanup: allPASS. Actual ownHTTP180source/0dist;33real byte/SHA/header pins/37originalHTTP. Freshcold CPU/arrays/fullframe equalhigh and newownedresources. Each refusal preserves whole native/readout/resource references/bits/camera/caller/fullRGBA.
+3. FIRST CADbuild/type and interopbuild/type/lint: each exit0/empty stderr.
+4. FIRST emitted publicCPU/selectedstrictNodeNext/noEmit/skipLibCheck TypeScript5.9.3: exit0/empty stderr;170ownDts/472peerdeclarations/diagnostics0/sourcefallback0/maps35unchanged; actualCPU/browsergraphs180emittedJS/0ownsource. Selected declarations only, not all-peer package certification.
+5. FIRST headed emitted samefullflow passes. RawCLI recursiveObject.is comparison allsixphases including352signedzero values; fullnative/proof/originalsource/model/readout,actualbufferbits/camera and2,304,000RGBAbytes perphase exactly equal. Only actualrandomrenderer UUIDs normalized (3Group/3Mesh/3Geometry/3Material identities), no nativeID/number/transportmetadata normalization.
+
+Each page41GLchecks0/runtime0; lowSupport40158/high40160/caller79pixels. Frames3267386437→4211656863, cleanup1818424917. Three actualdistinctGeoMatGroupspeak2/final0/callback4/everyowneddispose1/caller0/nativeCPUretained. Six photos SAVED AND VIEWED byRoot (source/emitted low/high/cleanup). Only expected favicon404 console error, warnings0. Both ownbrowserclosed/serversintentionallySIGINT130; no sharedprocess actions.
+
+**First failures:** all PRODUCT source/build/type/lint/emittedCPU/selectedtypes/headedgates passed first execution; no product repair. Private earlier capturedGroup child lifetime mistake repaired only retained Mesh reference; correctedprivatebrowser laterabout:blank/cleanup timeout/whitephotos preserved with cause unestablished; freshunique session recovered unchangedhost. No SDK/native/input/camera/material changes.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-1299-loader`: firstexecution stdout/stderr/exits/graphs/wholeCPU/native summaries/selectedDts; source-browser-first and compiled-browser-first rawCLI/requests/console/sixviewedphotos; source-emitted-compare.json and comparer; before-first-functional/before-native-commit/native-handoff hashreceipts. Privatepreparation in evidence-1299-loader-plan remains distinct.
+
+Integration alone adopts this exact parent→child once. All29newpaths unique; append ONLY exact24lineREADME suffix to current full README retaining otherauthors. Record actual adoptionSHA and actualcompatibilityscope immediately. Exact adoption may close native-complete leaf; UNRUNcurrentcomposedRoot/browser/file/recovery remains1254/674. #801held unchanged. RootdirectWiki/3Dspec/roadmap; Planner receivesmajorresults only/no approval wait.
+
+[Durable native receipt](https://github.com/barocss/barocss/issues/1299#issuecomment-6097655956).
+
+---
+
+## Final before-code contract #1299 — original exact lower-strip Face in Three
+
+Actual immutable integrated parent **670bb7448209fe785a78af13562cf4d515178a19**, clean managed `/Users/user/.codex/worktrees/exact-lower-strip-face-three-1299/barocss`, branch `codex/issue-1299-exact-lower-strip-face-three`. Root checked all10,657 tracked hashes/all35 public maps, current policies and easylogic identity; Node22 offline frozen install0/empty stderr, own CAD/interop dist absent. The planned22 unchanged originals/684264bytes and EXACT30 owned paths in the original contract are frozen. No dependency on #1251/#1288/#1289 example code, new translated base/volume or Planner reply.
+
+FIRST private source Node22 public CAD/native/Three CPU180 source/0dist passes: whole fresh/saved recursive Object.is for two complete10-field native results, 80 independent original observations, exact projection/natural/connector/UV gap oracles, original parent Models2+2, six signed-zero paths per original context, full Model.version0/Support1/four unrendered Curves, four original dimensionless UV sidecars. Actual Surface17×9/153vertices/256triangles/459F32positions+normals/306F32nativeUV/768Uint16indices. Source options `sourceVersion:0,unitsPerMillimeter:.001,countU:17,countV:9`; omit Curve display/nativeCapacity. Native actual use senses/order/orientation and individual Face quality are retained, including false Solid/manifold/wholeBody/occupiedVolume flags. Mesh remains the whole untrimmed Support; no triangle reversal to display Face orientation.
+
+FIRST private13 genuine refusal recipes pass180source/0dist/empty stderr/getter0 with accepted native/references/arrays/Scene preserved, only3 failing Three parse calls: BUDGET/IDENTITY/INPUT; PARENT with actual SectionExactSurfaceBindingError OWNED cause; four OWNED cases for Use sense/qualifiedFace/edgeUV/exactGram proof; whole Source and dimensionless UV guards TypeError; countU18 RangeError; option getter TypeError; malformed source BaroCadSourceError with one genuine SYNTAX diagnostic. Shared five transport cases use actual existing preabort/progressfalse/callbackabort/callerError/onProgressgetter contract; they are UNRUN in this private preparation and must run in the product flow. No forced allocation or new broad negative matrix.
+
+Root genuine Chrome155/Three186/WebGL2 private profile passes22 original byte/SHA/header pins, whole80 native observations/oracles and both Support buffers. Actual complete CLI own source HTTP180/own dist0. Low40158/high40160 Support pixels, caller79, distinct frames3267386437/4211656863; hidden/cleanup1818424917, full RGBA restored. Two actual Geo/Mat sets disposed once, caller0, native CPU readable; seven GL checks0/runtime0/sole favicon404. Two final photos saved and viewed. Fixed camera derives from BOTH306 Support samples plus63 actual Sphere vertices:369 projected NDC sites, maxXY.8474576271186441; pose[.08359999880194664,-.04239999949932098,.0940999991260469], quaternion[.26267957968900396,.2908011371886959,-.08337125990040259,.9162332508956379], halfY.03577409701664801, 900×640, near.0001/far1. Marker[-.011800000071525575,.04504999946802854,.017250000033527613], radius.0005829999931156634. Full matrices are in target-private/final-summary.json; copy them exactly through actual camera APIs.
+
+Private first failures retained: host mistakenly dereferenced a Group child after actual dispose removed it; repair ONLY retained the actual Mesh reference for CPU observation. Corrected ready snapshot then externally became about:blank; cleanup timed out/white photos/empty network retained; cause unestablished. Fresh unique session recovered the unchanged host and completed all private target checks. No SDK/native/camera/material/input changes or weakening. All own browsers/server closed; intentional SIGINT130. Private CPU lifetime measured3pairs/peak2/final0/callback4 separately from the two-case private headed profile. Do not borrow those CPU counts as browser proof.
+
+Product flow frozen: low original Face →13 native/input/option refusals →five shared transport refusals →high original Face →fresh11-file high cold reload plus public whole source loadAbortable URL →double cleanup. Future actual3GeoMatGroups/peak2/final0/callback4/33 pin observations/37 original browser HTTP/four CPU HTTP are expectations to measure. Retain native/readout/target resource references and array bits, camera/caller/full frame after each refusal. Fresh cold whole native/readout/UV/attributes/full frame must equal high, with new actual owned resources. Dispose old owned result before callback/render, final each disposal once/caller0. Readout includes whole original certificates and parents/oracles/native data; request generations/transport routes and state counters remain outside native authority.
+
+Exactly30 paths: README append (Root); seven independent examples `exact-lower-strip-face-three.html/.mjs/.config.mjs/-fixture.mjs/-checkpoint.mjs/-observer.mjs/-verify.mjs`;22 original pinned files in `exact-lower-strip-face-three-data`. No old example imports, package/runtime/CAD/GPU/Viewer/export/root/lock/policy edits. One helper owns all29 new paths in this isolated lane; other helpers own separate1300 paths. Root first product gates/README/commit; Integration sole shared writer. Helpers static Node22 only after product copies and stop, no product functional/build/browser/servers.
+
+First product source CPU and actual headed full flow BEFORE own dist; affected CAD build/type and interop build/type/lint; emitted public CPU and selected strict NodeNext/noEmit/skipLibCheck declarations/maps/no source fallback; actual headed emitted same flow. Raw signed-zero/whole native/readout/buffers/camera/full seven-phase or actual recorded phase equality, normalize only random actual renderer resource IDs. Actual graphs/counts/first failures/commands/frames/photos and exact native parent→child/ONE674 receipt required. Ports5311, ledger `/loader1299-request-log.json`, compiled env `LOADER1299_COMPILED_BUNDLE`. Compiled public transport types from native entry.
+
+Evidence `evidence-1299-loader-plan/api-preflight`, `target-private`, first/corrected/recovered private CLI folders; private unexecuted verifier/config candidates statically checked only. Product gates UNRUN. Exact adoption may close completed leaf under current lifecycle; unrun composed Root/browser/file/recovery remains1254/674. Held801 unchanged; no product push/PR/npm/deploy/release. Root directly owns Issue/Wiki/roadmap. Proceed after this published freeze without an approval wait.
+
+[Final contract published before product edits](https://github.com/barocss/barocss/issues/1299#issuecomment-6097501068).
+
+---
+
 # Loader exact lower-strip Face in Three
 
 [Issue #1299](https://github.com/barocss/barocss/issues/1299). Planned; private prerequisites underway next. No consumer implementation or runtime result yet.

@@ -2,7 +2,7 @@
 
 Issue [#1294](https://github.com/barocss/barocss/issues/1294).
 
-## Current status: isolated implementation preparation; full source freeze before execution
+## Current status: native diagnostic GO; exact adoption pending
 
 Parents #1279 numerical NO-GO, engine #1179/family #660. Exact source/archive/full-control freeze precedes any execution. Duplicate search for hinge angle found original joint/robot cards but no final accepted-angle diagnostic. This is a separate question; do not rerun or tune #1279.
 
@@ -31,3 +31,21 @@ Freeze literal observer controls: resting pair; exactly at±.8 limits; slight kn
 ### Required result and next gate
 
 Persist all selected records, independent residuals, exact one-call outputs, negative controls, graphs/hashes and first failure with immutable source/native commits. A successful diagnostic can justify a separate coupled limit/anchor correction contract; it is not repair acceptance. Public/wholeworld correction requires separately frozen API/model/10s gates. Keep #1279 physicalNO-GO and #1179/#660 OPEN. Sole Integration adopts a scoped native delta once; exact adoption supports leaf closure while current integrated validation is tracked under#674. No productpush/PR/deploy/npm/release.
+
+## Full pre-execution source freeze
+
+Actualbase6bd3376d6943a8d84b83ca62b0031a9ec8927bea → measured3245bf5ae319990732e725a8eadee7af0f76f34b,14onlynewownedfiles. frozen-source286pins SHAeb679d523ad0815bd36425191d94b429262c8f364d235bd16e5b9e65f3b3a333, [receipt posted before all execution](https://github.com/barocss/barocss/issues/1294#issuecomment-6097501427). Independent source review confirms allpins, raw13 restore order,24one-call bound and noWorld/motor/tuning. Actual emittedbytes will be pinned before one diagnostic consumer. No numerical diagnostic outcome is claimed here yet.
+
+## Executed diagnostic result — native packaging pending
+
+Actual CAD/Physics build and stricttypes exit0; [502emittedbyte freeze](https://github.com/barocss/barocss/issues/1294#issuecomment-6097525760), SHA06fe669fc86a7d4df28b2c5c422c83100152821cec906750fdb4c8095edb2725, was independently reread before the oneconsumer. All21parenthelper emittedhashesmatch. Consumer completed24one-callobservations with independentdiagnosticagreement and exactsource/repeat/compiledhelper parity; worldCreated/stepped/motorDrivenfalse. Originalarchives/source/controlbytesretained.
+
+Step196detachedprojection returns angle0.797128646551988rad with independent residual0. Step197archive report0.8 differs from rawindependent angle by4.1354919266822776e-8rad. ONE fresh originalprojection oncopiedstep197 returns0.8 but finalcopiedraw/normalizedangle residual is1.136839100635001e-8rad, stillaboveoriginal1e-9gate. Bothpairs/privateZ0/Z1/publiccanonicalZ0/all3graphsagree. This proves the freshone-call postcondition mismatch on theseinputs. It does not establish the historical world-phase cause, solve theparent10sNO-GO, or authorize extraoriginalpasses/tuning. Next candidate must define a separate angle-and-anchor law, frozenreference andadoptiongates.
+
+## Immutable native receipt
+
+Measured3245bf5a → native **4e4f307097eb54b9173552edad68a704457a7f76**,2commits/44onlynewownedpaths/clean. Manifest4053c025ac041b468f6b68fafd676b4fce382ede58f11b9d9f82edf2c8075fe0,27artifacthashes/28files. Root verifiedallartifact/decoded/sourcehashes and addedpathset. [Native receipt](https://github.com/barocss/barocss/issues/1294#issuecomment-6097592143). Build/types/oneconsumerexit0. Controls25independent/17typed/10archive pergraph;source8originalsrc/compiled8genuineemittedhelpers. Maxoriginal/reference mathdelta1.439070499421966e-17,Decimalalgebra4.377246663946343e-80 (atan2separate). DiagnosticGO is distinct from physical1279repair/10sGO; actualadoptionpending.
+
+## Next candidate
+
+[#1309 coupled hinge reference](Physics-Rigid-Coupled-Hinge-Reference) defines one clamp/held-orientation/COM-preserving anchor correction while preserving v/omega bit-for-bit in the detached first candidate. No reactions are invented. A velocity/motor law remains a separate later design. It tests original196/197archives and independentpose/momentum controls first. The law is untested; no extraoriginalpasses/tolerancetuning or worldrepairclaim. A laterworld/motorconsumerrequiresitsownIssueandGO.

@@ -1,3 +1,7 @@
+## LATEST actual adoption and qualified scoped closure
+
+Issue1257 CLOSED under1254/674 afternativefunctions-authorbuild-ownactual+independentlyverified exactad392f47a9080770277a06f0636aaf6e9b76237f adoption/ALL4base-nativechildblobs/currentcodepresent. Qualifiedclose https://github.com/barocss/barocss/issues/1257#issuecomment-6097349755 . Nativefirstproof/limits/firstchronology preserved; currentRoot1217numeric-D1/UI-file-recovery UNRUN/deferred1254-674/no fullyvalidated-releaseclaim. IncomingtasknoticesreceivedONLY/noreplies/no oldnativecampaignreplay.
+
 ## CURRENT #1257 native complete
 
 Native https://github.com/barocss/barocss/issues/1257#issuecomment-6096895919 . Native cde5f9e341736f8adb7f2e0befca97d7d1bba13d; parent358e75b5. FOURexamplepaths121/4. Own actual complete; exact serial adoption pending. Scoped closure1254/674 follows verified adoption; deferred currentRoot acceptance notwaitgate/notrelease. NEXT existing-new1268 [[Viewer-Qualified-Face-Tree-Length]] PLANNED/preparation/no finalfreeze-code-proof. Plannercreationnotice only sent.

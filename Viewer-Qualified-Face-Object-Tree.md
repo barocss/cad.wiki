@@ -1,3 +1,7 @@
+## LATEST actual adoption and qualified scoped closure
+
+Issue1244 CLOSED under1254/674 afternativefunctions-authorbuild-ownactual+independentlyverified exact6825189972fc21c015fe5c1cf2ccf708e2ffbb21 adoption/ALL4base-nativechildblobs/currentcodepresent. Qualifiedclose https://github.com/barocss/barocss/issues/1244#issuecomment-6097343247 . Nativefirstproof/limits/firstchronology preserved; currentRoot1217numeric-D1/UI-file-recovery UNRUN/deferred1254-674/no fullyvalidated-releaseclaim. IncomingtasknoticesreceivedONLY/noreplies/no oldnativecampaignreplay.
+
 # [#1244](https://github.com/barocss/barocss/issues/1244) native receipt
 
 ## #1244 NATIVE COMPLETE — source-qualified original geometry tree

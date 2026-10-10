@@ -4,7 +4,8 @@ Updated: 2026-10-10. Owner steering: compare our Physics direction with [Box3D](
 
 ## Current core delivery checkpoint
 
-#1234/#1252/#1263 scoped native tasks are CLOSED after exact local mergesf2c96057/98010f83/20168168 and final owned modes/blobs verification. #1234 physicalNO-GO is retained; #1263GO remains detached-only. #1264 now has adopted code dependencies and is in isolated implementation preparation under its own full world gates. #1279 physicalNO-GO and #1280 private selected-faceGO retain exact-adoption-pending status. #1294 archived hinge diagnosis is in isolated preparation. Engine#1179/family#660 stayOPEN. Current Integration screens/files/recovery are separately tracked674/1254.
+#1234/#1252/#1263 scoped native tasks are CLOSED after exactlocaladoptionsf2c96057/98010f83/20168168. #1264 privatecoupledworld is nativecomplete atd2e6f59a, build/types/oneconsumerexit0, physical2mmNO-GO atsteps5/3/4. [CONTACT-13 #1308](Physics-Rigid-Coupled-Position-Diagnostic) plans archivedpre/finalrowcoverage diagnosis, with [parallel implementation ownership](Physics-Coupled-Diagnostic-Parallel-Plan). #1294 native4e4f3070diagnosticGO authenticates24one-callrecords; freshoriginalprojectionstillmisses1e-9angle gate, so1279physicalNO-GO remains. [#1309](Physics-Rigid-Coupled-Hinge-Reference) plans one explicit detached replacement law before any new worldconsumer. #1280 selected-faceGO isdetachedonly; [#1298](Physics-Rigid-Capsule-Face-World-Reference) has a [stagedworlddifferenceledger](Physics-Capsule-Face-World-Difference-Ledger). Actual1264/1294/1279/1280soleadoptionpending at12a9b264. No broaderworld/10s/cost/browser/publicengineGO. #1179/#660stayOPEN; integratedscreen/Save/Open/recovery are674/1254follow-ups. Nativecompletion,actualadoption,andfullproductqualityremainseparate.
+
 
 ## Product goal
 
