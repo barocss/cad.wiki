@@ -279,3 +279,7 @@ Each row proves only its named native or display subset. These are existing exec
 ## Driving selected linear intent prepared — #1168
 
 [#1168](https://github.com/barocss/barocss/issues/1168) connects existing559 V1 constraint solving with actual1161 authored mixed-workplane reconstruction under CON/SK/PAR. [Wiki-first scope](CAD-Driven-Mixed-Sketch-Lines). Complete selected Line/Polyline points/segments only, unchanged real16point/8segment/32constraint/anchored-integer-distance limits, original seed+constraints and explicit solver-versus-profile IDs retained. DOF/rank applies to selected scalar coordinates; nonlinear/whole-Sketch/region/Solid/renderer scope remains open. Owner contract preparation active, no code or executed pass.
+
+## Authored selected linear constraint bridge: native complete — #1168
+
+[Executed receipt](https://github.com/barocss/barocss/issues/1168#issuecomment-6094434816) proves nativeb129abee, FIRSTbuild/newflow10cases71refusals/getters0/public12. Actual559V1 plus1161 reification preserves original seed, full Line/Polyline IDs/domains, actual C0 states, unselected Arc/Rectangle and stable world IDs; real diagnostics/source/IR/cold/owned/atomic proofs retained. Selected rank10/DOF0 and rank9/DOF1 are executed, not whole-Sketch certification. [Limits](CAD-Driven-Mixed-Sketch-Lines). CON/SK/PAR gain this bounded native bridge; nonlinear/global constraints, regions/Solid/generalBoolean and host/release remain open.
