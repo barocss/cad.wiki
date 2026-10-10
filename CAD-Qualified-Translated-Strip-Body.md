@@ -99,3 +99,10 @@ All 18 actual geometry objects are covered by real compiled Models [16,2]; the M
 Evidence `/Users/user/.barocss-ai/v3/evidence-qualified-translated-strip-body-cad2`: frozen contract, checkpoint.initial.json, exact logs/exits, native-handoff.json with five blob IDs, output-manifest.json, complete sources/files/proofs, source API metafile and emitted closure. Integration is the sole serial adopter. Please adopt this exact delta once and report the exact merge immediately. Integrated screen/Save/Open/recovery checks remain deferred in #1254/#674. Planner owns the once-only GPU/Loader availability notice. Author work continues with the independent exact WorldXYZ region predicate; it does not wait for deferred integrated checks.
 
 Completion comment: https://github.com/barocss/barocss/issues/1301#issuecomment-6097864946. Integration and Planner message tools accepted delivery; recipient read/ack and exact adoption are separate. Next ready author task is exact WorldXYZ membership of the qualified source-defined1287 region, independently based on its clean native receipt.
+
+
+## Exact local adoption — #1301
+
+Integration adopted native `3ab8b83cab24a875381888b4ef8100769539bcdf → 51821d21c7880edbdb54ad7f2688b848ae56bde2` once at local develop `ded1ef68b9877de2b487721bc7228e37daed2865`. All five adopted file blobs exactly match the qualified native child; no additive composition was necessary. Status: **merged; integration validation pending**. This receipt checks local Git/source only. Native first build/new Body flow remains preserved. Current-root Node22, consumer, screen, Save/Open and recovery checks remain pending in#1254/#674. Dependent native implementation may use this actual merged restricted Body provider.
+
+Next author work #1319 is independently implementing exact WorldXYZ point membership of the complete1287 source-defined region. Its frozen contract is [World XYZ region queries](CAD-Translated-Strip-World-Points). Membership does not borrow Body/BRep flags; no deferred integrated check is an author gate.
