@@ -13,6 +13,14 @@
 
 최근 확인 Integrationeccd0e99에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
 
+## #826 원래 장면의 연속체 World 구현 고정
+
+[선택 계약](Physics-Soft-Continuum-World-Selected-Contract)에 따라 에이전트3개가 cached kernel, World와 실패 보존, 독립 입력 참조와 파일 판독을 나눠 구현했다. 실제 소스 `7cd449491a30ce1d655cd485a0c7051155a4221f`, 기반 `1796a4e7ba774c31a6dbda0d7facc60656f2a461`이다. 새 소유 경로27개·구문23개를 확인했고, 기반13,104파일과 원래 제공자11파일은 byte-exact다. 수치 실행은 아직0회다.
+
+다음은 원래125node/384tet/604edge/25pin 장면의 최초 실행이다. cached12개는 과거 원본 bank와 비교하고, 독립 Fraction rest384개를 먼저 검증한다. warmup480+timed480×3, 각CPU p95<=8.33ms와 원래 품질·반복 기준을 유지한다. 모두 통과한 경우에만 fine960을 실행한다. 새 World·화면·공개 soft-body GO는 아직 없다. 900초 외부 감시와64MiB 저장 상한을 고정했다.
+
+최신 Integration `18f132959fe25b6d4cf9fcc1a0724ba8cdf65438`에서 f401 World·4dcd soft-budget·bff3 kernel 경로는 각각0개다. 공개#1489/#1490과soft-body1003–1006은 계획 상태다. 현재 통합 화면 후속만으로 코드 시작을 막지 않으며, 모델·인터페이스·소유 경로 조건은 유지한다.
+
 ## #1489 판정 계약 보완 완료 — 2026-10-11
 
 에이전트3개가 [저장 phase 판정 계약](Physics-Public-Disjoint-Hinge-Saved-Phase-Qualification-Contract)을 교차 검토했고 Root가 선택했다. 기존 frame 오차와 별도로 pair의8개 SI 오차1e-12를 유지한다. 실제 POSTCONTACT→projected 속도 변화에서 두 보정 충격량을 재계산하고 B 보정으로 cap을 판정한다. 독립 예상 모델은 기존 반환값으로 검사하며 solve를 추가하지 않는다. 새 actual certificate/work 관찰과 historical certificate 대응은 분리한다.

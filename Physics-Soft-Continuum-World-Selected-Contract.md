@@ -1,3 +1,11 @@
+## Final file-only decoder partition and witnesses
+
+Before FIRST, Root adds independent witnesses.mjs (edge263, tets138/140/235 and first all-scene argmax indices) to each accepted frame outside the timer. AgentC owns decode-controls.mjs; AgentB owns decode.mjs and imports that file-only helper. Root owns witnesses/run; all other prior ownership stays. The helper authenticates control/cap numeric paths, signs/nonfinite markers, errors/unknown identities and retention/counters from stored files only. No new physical law, native population, successful old replay, energy/stress or browser scope follows.
+
+## Pre-FIRST custody closure
+
+All new numerical calls remain0. Source review corrected repeat callback scope, JSON0/rawnegative0 restoration without weakening finalbit comparison, control/cap first-failure counters, and childstdio error/cancellation custody. Root reserves12MiB before qualification,4MiB before fixed controls and eachbaseflow,256KiB before cap,8MiB before conditionalfine. Actual disk bytes are synchronized at phase boundaries; per-frame/report writes preserve62MiB work +2MiB emergency within64MiB. These phase ceilings follow fixed file/record populations and bounded9MiB reference stdio, not a measured campaign. Known native numerical refusal during the single initial valid control calculation is BASE_NO_GO only with exact class/message/internalphase and retained fullacceptedstate; guard assertion/unknown/IO mismatch staysEXECUTION_FAILURE. No successfulcontrol/model population is replayed to repair a failure.
+
 ## Pre-FIRST source work-count correction
 
 No new semantic calls have run. The selected supervision deadline is900s rather than the original before-code300s. Successful fixed base/control population has(1920+9)×24576=47,407,104 planned coupled block calls; the original deadline did not account for that hot-path population. This is a bounded process-custody correction before FIRST; it changes no material/quality/CPU8.33ms/count/refinement gate. The original300s selection is retained in Wiki history/Issue6108456834 and proposal below. No pilot timing or repeated campaign justified this change. Physical and CPU outcomes remain unmeasured.

@@ -1,3 +1,7 @@
+## #1536 private contract selected BEFORE executable writers
+
+[Selected private contract](Loader-Paired-Curved-Material-Body-Private-Selected-Contract) freezes actual4d7d4d7b/cleaninstalled13117hashes/full54maps/wholeREADME235784B; complete native10/report-only matching/6qualifiedSourceimages/Model8,3,5/8V12E6F24Uses/fullpositiveinjectivePhi/exactvolume/restrictedSolidTRUE retained. Fouroriginal1555785B/sign8each; strict451family11638B03b117 plus16MiB/4M only, 2whole+3realnative+7codec/signed2cold0/refretention/rawerrors/fullbaseline/pureaudit. IssueANDWiki actualpublication precedes3disjointexternalwriters/RootsoleFIRST. AllprivatefunctionalproofUNRUN at publication; publiccontract/functionsUNSELECTED.1527CLOSED18f/1543planned/1254+674integratedpending/801HELD.
+
 ## #1536 next whole occupied MaterialBody reader author prepared
 
 Selected existing #1536 after #1527 native handoff; no duplicate Issue. Managed author `/Users/user/.codex/worktrees/paired-material-body-loader-1536/barocss`, clean branch `codex/issue-1536-paired-material-body-private`, fixed actual integrated parent **4d7d4d7b5934d4a60ba1795e39c05ca53eb07582**. Native1528 public18bee39c/proof6053ad05 present; shared451 unchanged. Parent includes adopted1525B/1517A/1505; neutral1527entry notnativeprerequisite. Keep parent fixed after later adoption.
