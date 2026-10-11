@@ -28,3 +28,8 @@ Native parent9a57f8d546e69f55b222bb55b9037ab82ef09fc4 → clean child3246f0378a6
 Verification SHA2564bb114f53950cea3bc4ea334ad1b5502939b43565f18fd902a034769691b42ce; preservation e8fc8c9194e1c88b47ecb159e27e9b3e79a09f1c499b08f09cd4cd0ed0f80aca. Evidence /Users/user/.barocss-ai/v3/evidence-cad-editor-curve-reversal. Coordinate-limit refusal is isolated actual public Root/Native only, not Viewer approval. Native D0 reflection is local; direction is a short projected chord. Body-only browser, in-place reversal, successful Join, arbitrary parameter remapping, highdegree/Solid/global/resource/recovery/currentRoot/release are unqualified. Native leaf complete; full professional CAD goal remains open.
 
 Next ready work: compact existing idle Inspector commands and spacing. Integration adoption and later #1254/#674 validation remain separate. ONE immutable native handoff follows; work continues without waiting adoption.
+
+
+## Actual local adoption, separately verified
+
+Integration adopted native9a57f8d→3246f037 at92ce4d5ede41d99c8de0d7f65406ecf66cde11d2, a single-parent adoption with actual parentabe141003b5b8a30130083c81ac6b6d3749870f5. Read-only fixed local Git trees confirm exact9 changed paths, all9 native owned blobs equal and all1967 protected paths unchanged across actual adoption. Shared checkout and dirty work were untouched. Separate /Users/user/.barocss-ai/v3/evidence-cad-editor-curve-reversal/adoption-locally-verified.json SHA2563540c4b88992e5ed852671c0674f635e46eaf7384945b5e714dc88a21f1a37c0. No old gate replay, routine ACK, repeated native handoff or rewrite. CurrentRoot build/UI/file/recovery1254/674 and release remain unrun. #1523 proceeds independently.

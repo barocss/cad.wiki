@@ -1,3 +1,40 @@
+## #1505 native READY — complete saved paired intersection reader
+
+Status: native implementation and author verification passed. Exact Integration adoption is pending; Issue remains OPEN. Final isolated branch `codex/issue-1505-paired-curved-surface-public` is clean. Single parent **13e5cea743d80763841661d0230eb647a040d352 → 3b890ed0a8cb07611c8547a5192a5f10e54cfe47**.
+
+### Delivered API and exact scope
+
+Optional entry `@barocss/cad-interop/exact-paired-vlinear-surface-intersection-result` exposes strict parse/read, Read/Error and diagnostic codes. Read retains the complete native7, independent actual validationReport, frozen profile and literal sourceText/null. Both original Sources, Models3+3 and siblings, World Curve, both original dimensionless UVs, proof, direct D1 objects and numeric signs are retained. Matching whole validator is called once per eligible attempt. It returns REPORT only. No target renderer or topology qualification is added.
+
+Exactly10 owned paths: two source modules, verifier, physical TypeScript contract, four unchanged original data files, additive export map and README. Original51 map values/order retained; current52 maps. Full README227174B plus2099B suffix→229273B SHA256 `96efb6bf83fff89d1ac8c914d08bfda175b6f1be3653027781b6768e07f73a43`. All12965 unowned tracked files retained. Shared451 codec, CAD/private proof, root/lock/policy remain unchanged. Dedicated4MiB/1M codec preserves the selected algorithm and other limits.
+
+### Actual Root FIRST verification
+
+- Private FIRST0: PID77131, matching5=2 whole positives+3 native refusals; seven codec controls; getter0. Signed2 saves are byte/SHA identical. Same-process cold decoding adds0 native calls. Pure private file audit FIRST0.
+- Public SOURCE FIRST0: primary86712, genuine fresh child86766. Public emitted-JS FIRST0: primary1944, genuine fresh child1954. Each population20 attempts=6 accepted/14 refused and9 eligible whole calls, based on actual public ledgers and one static matching callsite; this is not dynamic kernel instrumentation. Each fresh child reads2 actual saved files. Complete native/report/profile/sourceText/signs and reference isolation passed.
+- Actual strict TypeScript5.9.3 verification:201 own physical DTS, diagnostics0, own source fallback0;106 actual JS/DTS map pins. Exact API/profile/type-key and structured native error/context assertions passed.
+- Five affected CAD+Interop build/type/lint gates FIRST0. Lint has0 errors and one inherited no-console warning in qualified-body-boundary-mesh-pixi3d.ts:134.
+- Pure source/emitted file comparison FIRST0:217967 checks,281 comparisons,60955 Object.is values,128 sign comparisons. No native/codec/reader/build/type/browser replay. Final exact native scope audit passed. Built558 files5660400B remain live.
+
+### First failures, repairs and evidence
+
+Private/public functional and pure audit FIRST executions exited0. Expected negative controls preserve actual raw errors before assertions; inaccessible failed codec metrics remain unavailable. Pre-FIRST static type review found missing exact-key assertions; the helper added them before the first type execution. Wiki ordinary push rejections and own-commit rebases are recorded separately. No successful population was repeated for metadata or audit changes.
+
+Immutable handoff: `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1505-public-native-handoff.json`,18429B, SHA256 `02b1e0dfc46b8f06f1cdad5250a27351b0f18fdbf12b07b4df0d113ee31e78e1`. Actual receipts are in `1505-private-first`, `1505-public-source-first`, `1505-public-emitted-first`, `1505-public-artifact-audit-first/audit.json` and `1505-public-final-native-scope-audit.json` under the same evidence root. Issue and Wiki private/public contracts were published before their executable writers. Three helpers worked on separate modules; Root executed the actual flows and mutations.
+
+Integration alone adopts this single immutable delta and reconciles its actual aggregate parent. Current integrated screen/SaveOpen/recovery/context/lifetime acceptance stays in #1254/#674. Those checks, renderer use, Body/Solid, npm publication and release are not certified here. #801 remains HELD.
+
+### Next owned work and advance planning
+
+Next selected feature is existing **[#1517](https://github.com/barocss/barocss/issues/1517)**: complete original-A paired UV complementary Face results. Its actual CAD1511 prerequisite is available; its separate private/public contract and author remain UNSELECTED/UNRUN until the next fixed-parent selection. Use [its detailed plan](Loader-Complete-Paired-Surface-UV-Split-Faces-Result-Plan).
+
+New advance **[#1525](https://github.com/barocss/barocss/issues/1525)**: complete saved original-B paired UV split Face reader. [Detailed B plan](Loader-Complete-Original-B-Paired-Surface-UV-Split-Faces-Result-Plan) fixes whole11/request2/options6, original-B window and domain semantics, Sources/Models, both UVs, 35 tagged observations, exact dimensionless UV regions, actual4files301212B, proposed10paths/16MiB4M codec, start conditions and bounded acceptance. Root independently verified CAD1519 actual adoption d24e465a→bf068552 and exact5path delta. Existing1517 is A-only;1505 is the parent result;1525 is distinct. B reader author/functions remain UNSELECTED/UNRUN. Native1522 membership is a separate later dependency; its notice does not widen either reader scope. Root manages Issue/Wiki; Planner receives new card and major results only.
+
+
+---
+
+## Earlier fixed contracts and receipts (historical)
+
 ## #1505 private FIRST passed; exact10-path public contract selected
 
 Root actual private FIRST0/childPID77131/658ms: matching5=2complete positives+3nativeOWNED refusals, codec7controls, decode7/success4/copy15/success11/getter0; completeNative7/Models3+3/directD1/fullproof+actualREPORT/source+signs retained. Signed2 files byte/SHA equal original, sameprocesscold0native. First actual ownbudget refusalBUDGET, failedmetricsunavailable. Pure artifact FIRST audit is a file-only check, no successfulnative/codec replay. [Selected public contract](Loader-Exact-Paired-Curved-Surface-Intersection-Result-Public-Selected-Contract) fixes parent13e5cea7 and optionalRead4 entry, exact10paths/52maps/old451 unchanged,4MiB1M codec, SOURCE beforeownbuild→5affectedgates→actualpublishedJS+physicalDTS/freshPID2files/14declaredrefusals. Public functions/gates/freshPID remainUNRUN at this publication; disjointwrapper/codec+verifier+types writers authorized only after IssueANDWiki receipts. #1342 nativea50fcc25 exactadoptionpending; #1517 existingadvanceUNSELECTED,1254/674 composedscreen/SaveOpen/recoverypending,801HELD/no productpushPRnpmrelease.
