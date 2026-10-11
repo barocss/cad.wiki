@@ -1,3 +1,40 @@
+## NEXT #1518 selected native display framing — frozen before code
+
+Clean native1503 parent714af00b. THREE completed private readiness reviews identify genuine529UI02 current-selected native File/IGES frame gap. Existing publicfitGeometry source/emitted is ready; no duplicate owned unimplemented leaf. [#1518](https://github.com/barocss/barocss/issues/1518) freezes exactly three existing NativeReplacement app/HTML/README paths, current full native selected-visible idleREADY target pin/ONE public fitGeometry/camera-only reportdraft-chord4cacheFile-rowfocus keep/local disposed0reads/raw error and required actual gates. [Full contract](Viewer-Original-Native-Selected-Framing). Code and actual proof UNRUN until this freeze is remote confirmed. No SDK/newhelper/provider/server/fixture change or old campaign replay. Native1503 completion and unqualified source adoption remain separate; Root1254/674 release not borrowed.
+
+## #1503 native canvas selection — composite complete
+
+Native commit **714af00b99b27be198da4e84204fc19158fabb52**, direct parent **1bb18f578b618770640cfbcf756db1e522e7422d**, branch `codex/issue-1503-native-canvas-selection`. Clean own checkout. EXACT THREE existing NativeReplacement paths: `app.js`, `index.html`, `README.md`; **192 insertions / 9 deletions**. No new module, SDK/provider/old helper/server/config/fixture changes. No product push, PR or npm publication.
+
+Enable **Select native objects**, then complete a primary unmodified canvas tap. The host uses ONE existing public `pickGeometry` and ONE public `selectGeometry` for its actual winner or a blank miss. Screen selection is explicitly approximate; ambiguity follows the actual public payload. It does not populate original UV/t from screen estimates. New selection uses original-domain midpoint drafts; same selection keeps reports/drafts; blank selection clears selected point/D1 and drafts. Chord, four SDK caches, full original Model and File/import provenance remain. Pointer navigation and F/Escape remain independent. Row ARIA updates occur in place. Drag, canceled, modified, stale source/view and ineligible taps are blocked. Local disposal precedes keyboard/pointer/File/Viewer disposal; copied four-field hooks read Viewer zero times after disposal.
+
+### Required composite, with two original TEST failures preserved
+
+SOURCE FIRST `741baf16` / 55257 bytes remains failed: one OFF tap and one Surface action were recorded, then the test wrongly observed `updateFrame` while actual no-material selection uses public `update`. Root's first missing-hook inference was corrected before continuation in [6106952476](https://github.com/barocss/barocss/issues/1503#issuecomment-6106952476). Constructors and both methods existed. No product repair. SAME retained page, only unrun tail: `f97256be` / 230134 bytes passed **9 cases, 8 ignored inputs, 5 scope cancellations**. Actual public update and real blit keep old full CPU through return; public selector return exposes accepted selection. No private backend or updateFrame certificate.
+
+COMPILED PHYSICAL FIRST `faf9e6b3` / 67023 bytes remains failed: four preceding cases passed, then a fractional projected ambiguity witness differed from actual integer delivered coordinates. The actual public hit was nonambiguous and the host correctly disclosed that result. [Before remaining classification](https://github.com/barocss/barocss/issues/1503#issuecomment-6107045189). SAME retained page, only failed criterion and unrun tail: `45842064` / 79610 bytes passed **4 cases**, genuine integer ambiguous winner, Help, blank miss, pointer drag/no-drag, F/Escape, Clear/Dispose. Search used 33 public queries and zero camera adjustments. Source guide ambiguity separately used one disclosed public pan before its measured interval. Native geometry, picker tolerance and payloads were unchanged. Neither original failure is relabeled FIRST pass; no passed prefix replay or failed-flow cleanup-zero claim.
+
+FOUR authority FIRST gates passed:
+
+- SOURCE real loss `21ddb609` / 244294 bytes; COMPILED real loss `1cbd0c62` / 240462 bytes. Actual WebGL loss/caller restore, hardware false with sticky context-lost; tap performs zero pick/select/GPU, default false; original CPU/point/D1/chord/four caches/import6/nonempty feedback retained and CPU queries available; public pixels zero.
+- COMPILED recoverable `7d993e8b` / 242825 bytes. Actual HOST tap, two blit attempts and one raw fault; same original public rethrow and one host error, default false, old CPU/selection/camera/pixel bytes/resources/reports/File retained READY. One live public pixel validation read is counted separately.
+- COMPILED fatal `2104b177` / 243428 bytes. Actual HOST tap, two attempts and two raw faults; public PrimitiveSceneRecoveryError CONTEXT/Aggregate, exact ordered frozen raw pair, same public rethrow/one host error, hardware false/unavailable/default false; old CPU except status/reports/cache/import retained; fatal public pixels zero and subsequent taps blocked. No framebuffer rollback or all-fault-interval-GPU-zero claim.
+
+Each final disposal: one context, all seven tracked resource classes zero, actual GL error zero and new local hooks Viewer reads zero. Loss cumulative retirement deletes are not an explicit hardware-lost delete-zero claim. All **eight immediate actual native CLI** logs show zero messages/errors/warnings, saved before the next navigation. Root's receipt schema lookup error copied the already-passed original loss record only; no driver replay. Separate read-only case-key lookup correction had no flow effect.
+
+### Stable actual inputs and cleanup
+
+Original Node22 server SOURCE **220 src / 0 dist**, ALL transitive publish COMPILED **0 src / 180 dist**, ordinary public names/original configs. No library/provider build, aliases, custom conditions, raw Node TypeScript, source fallback, pack or publication. INITIAL **07:54:00 UTC** → FINAL **08:28:22 UTC**: exact **12 products / 413 provider sources / 588 emitted files / 19 configs / two unchanged original private inputs / 24 raw served files**. App `6c5a3f42`, HTML `1b479ade` stable across every flow. Three independent final core/host/evidence reviews completed; no optional tests.
+
+Root visually viewed original fullpage and Help: selected yellow Curve, hidden original Surface still in inventory/full Model, Approximate+Ambiguous disclosure, IGES1215/raw SHA/generated Source0 label, original Curve[-4,2] t=-1, point[2,2,1]mm, raw D1 and captured chord. No OS dialog, whole-page parity, native hit, global keyboard/IME or global numerical accuracy certificate.
+
+Own Chrome **4411/4412** absent by actual ps; servers **66413/56409** exit130; ports **53123/53124** have no listener. CLI and immutable scripts/results/manifests/fixtures/screenshots/reviews remain outside checkout at `/Users/user/.barocss-ai/v3/evidence-viewer-native-canvas-selection/native/`, especially `finalaudit.json`.
+
+**Keep #1503 OPEN** until actual SoleIntegration adoption of these exact THREE native feature deltas is independently qualified. Native proof does not certify currentRoot1254/674 emitted build, numerical/UI/File/recovery/graphics acceptance or release. Already qualified #1493 source adoption `fc7a5c48` remains separate. Shared Render/kiosk WIP, denied original targets, Physics and full Split renderer gates remain unchanged. No external task completion reply or Planner repeat.
+
+
+Qualified native receipt: https://github.com/barocss/barocss/issues/1503#issuecomment-6107174953
+
 ## #1503 physical FIRST coordinate observation failure
 
 The immutable compiled physical FIRST driver 134a883550d37436df01459f9c86b22cb6639c240b29330c78339ec93940ab8e saved five cases, then failed the ambiguity assertion. Original receipt: 67023 bytes, SHA faf9e6b37e966c9382e711ac7009c31846b06456d3ed652cbdac0862ba0c597c. Original CLI and immediate native console zero are preserved. No failed-flow cleanup zero is claimed.

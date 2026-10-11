@@ -1,5 +1,29 @@
 # Plasticity-Level CAD Engine Target
 
+## Root direction checkpoint — original B paired Faces, 2026-10-11 08:59 UTC
+
+[CAD2 #1519](https://github.com/barocss/barocss/issues/1519) now has a published [original B XZ contract](https://github.com/barocss/barocss/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). Its positive original UB map and complete source/parameter binding advance complementary split Faces after adopted A-side #1511. Native build/flow remains unrun; static UV area is not physical area. This does not qualify sewing, material Boolean, Body/Solid or commercial parity. Preserve all 129 requirements and eight stages, including later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange. Existing cards cover this next action; no Planner duplicate or new execution order is needed.
+
+### Exact serial availability update — 2026-10-11
+
+The qualified #1511 delta is now adopted at `34638bba16745caa719dde702c8f7379aee04080`, parent `d67243aa`: Root independently verified three exact native files and complete current CAD index/README plus only native suffixes. Sole Integration delivered the actual SHA to CAD2 and Planner; Root sent separate merged-code availability to GPU and Loader once each after their previous native notices. Status: **merged; integration validation pending**. Actual GPU/Loader/Editor consumer adoption remains unrun; code availability does not certify pixels, Body/material Boolean, current Root or release. The native checkpoint and original proof below remain preserved.
+
+## Root native checkpoint — complementary original-UV Faces, 2026-10-11 08:34 UTC
+
+[#1511 native completion](https://github.com/barocss/barocss/issues/1511#issuecomment-6107173743) is qualified at immutable `8d8eda4b391928efc446f8978f3eef83510d268b` → `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c`: five exact native paths and 55 artifact sizes/hashes independently match. FIRST affected build and one actual source/API/file/cold flow passed (0/0), with no repair or replay. Complete #1499 A/B sources, Models and both UVs remain; World Source0/Model8 and the 6V/7E/2F/8Use graph bind actual qualified references. All seven whole edge/pcurve compositions have exact zero residual; the unchanged shared cut has opposite Uses, and reverse mode flips both loops once.
+
+Only the complementary embedded disks on A's declared U[-1,.5] window and full V interval are complete. Actual control-point edit, raw source/full-request files, cold reconstruction and eight public names are evidenced; 34 refusals/18 owned controls/getter0 are retained. UV fractions 9/8 + 15/8 = 3 are dimensionless areas, not physical area or occupied volume. Aggregate request/result/work/ownership boundary witnesses remain untested. Outside-U coverage, B-side Faces, sewn Body/material classification and general Boolean remain false and tracked under #535/#536/#537. All 129 requirements and eight stages remain.
+
+Status at this checkpoint: **native qualified; serial adoption and actual GPU/Loader/Editor consumers pending**. Native notices already reached GPU, Loader and sole Integration once; delivery is not consumer acceptance. #1511 stays open until exact adoption; current #1254/#674 and release are separate. No new Issue, producer replay or broader campaign is needed.
+
+## Root direction checkpoint — paired original-UV Face contract frozen, 2026-10-11 08:24 UTC
+
+CAD2 now implements OPEN [#1511](https://github.com/barocss/barocss/issues/1511) under its published [selected contract](https://github.com/barocss/barocss/wiki/CAD-Paired-UV-Complementary-Split-Faces-Selected-Contract), Wiki native `f157c0c`. This advances original-UV complementary embedded Faces on A's declared `[-1,.5]` U window and full V interval: 6 vertices, 7 World edges, 2 Faces and 8 Uses with opposite shared-cut orientation. One actual Source0/Model8 holds original A plus seven World Curves. Dimensionless UV DTOs and all complete #1499 A/B source/Model/UV authority remain separate and preserved.
+
+The former World-model proof interface gap is resolved before code: the private proof receives the complete adopted World source/Model8 and each Edge's actual qualified source reference. It must verify whole zero Surface/pcurve composition residuals and native graph closure; an old sampled tolerance or Model5 cast does not establish this certificate. Exact UV fractions 9/8 + 15/8 = 3 are parameter-domain areas, not physical area or material volume. Native build/flow/file/consumer completion is not yet established.
+
+Outside-U remainder, B-side Faces, sewn Body/material classification and general Boolean remain tracked under #535/#536/#537. All 129 requirements, eight stages and later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain intact. The current Issue already covers the useful next action; no new Issue or imposed FIFO is needed.
+
 ## Root direction checkpoint — exact paired curved intersection, 2026-10-11
 
 [#1499](https://github.com/barocss/barocss/issues/1499) is CLOSED after bounded native `d5decae7468f24f06d697db8cfc7aa2096e85487` → FIRST `897eab3f8d8b40ccc0ffd1c503807a516fcfb524` → demo-only repair `8d8eda4b391928efc446f8978f3eef83510d268b`, adopted once at `3527c952428d1fb0ed5771a3d496296dab3d06ea`. [Native proof](https://github.com/barocss/barocss/issues/1499#issuecomment-6106761280) and [author fixed adoption](https://github.com/barocss/barocss/issues/1499#issuecomment-6106800501) remain separate from current integrated and consumer execution.

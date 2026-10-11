@@ -1,0 +1,84 @@
+[Issue1517](https://github.com/barocss/barocss/issues/1517). Root-created advance contract; author/profile/private/public UNSELECTED/UNRUN.
+
+# Planned: read complete saved paired original-UV complementary Face results
+
+## State and distinct product need
+
+ADVANCE PLAN ONLY. Native CAD1511 has completed its owner's build/source flow. A later Planner notice reports scoped adoption **d67243aa29292bc88c5485d9637351e9d6d829e8→34638bba16745caa719dde702c8f7379aee04080**. Read-only immutable Git checks confirm the actual single parent, exact5paths and matching3 new native blobs. **Root exact availability audit confirms all5paths/new3byte/blob/mode identities, complete actual CAD index prior67366B+387Bsuffix and README prior608311B+1928Bsuffix. Dependency code is available; integrated UI/file/recovery remains pending.** The original mutable handoff still says pending and is retained as historical evidence, not silently rewritten. No Loader author, parent, branch, install, profile, codec, private/public execution or publication is selected. Root decides card creation and publishes Issue/Wiki before any code. Current1342 stays on fixeda20ee1e3 and is not rebased for this dependency. Composed1254/674 UI/file/recovery and801HELD remain separate.
+
+The consumer needs the entire saved complementary Face construction receipt as independent CPU data. Existing1505 preserves exact paired intersection Result7; it cannot validate/retain the new iso/interval children, WorldModel8, six vertices/seven edges/two loops/two Faces/eight Uses, all edge compositions/UV-region certificates and35 observations. Existing1444 traced branch4 and1342 one Band Face renderer have different inputs. Reuse neither by casting or dropping fields. ALL-state API/title/package-term searches found native1511 only for this family, no matching Loader reader. If Root finds a later duplicate, reuse that card.
+
+## Immutable native dependency
+
+Native range `8d8eda4b391928efc446f8978f3eef83510d268b`→`67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c`, exactly5paths in `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`:
+
+- packages/barocss-cad/src/paired-surface-uv-split-faces.ts:40918B, blobbbc191cc1eb71189118a9cd4ece60d6bfba85209, SHAcb16e6ecad1907b90a6cd79869d7c92d8bea6fc3c07a464092ae5e550258f5fc.
+- packages/barocss-cad/src/paired-surface-uv-split-faces-proof-internal.ts:28054B, blobc793af604166bf7ca4ec3115b5b45cc63b7840cb, SHA6a624515fa03b006df89d6e535b5b613e9fe60407428bf3169ca5dd0e57b7b95.
+- examples/cad-nurbs/paired-surface-uv-split-faces-demo.mjs.
+- additive CADindex and README.
+
+Actual index exports runtime4 buildPairedSurfaceUVSplitFaces/validatePairedSurfaceUVSplitFaces/Error/mergedDiagnosticCode and type4 Request/Options/Result/Report. Whole validator `(input:unknown):PairedSurfaceUVSplitFacesReport` safely copies exact11, applies whole result bounds, reconstructs its unchanged fullrequest once, compares Object.is values and returns an independently copied REPORT only. Do not directly call build, iso, interval, source editor, adopt, evaluator, proof helper or another child validator. Internal reconstruction work remains real and is not a zero-provider reader.
+
+## Whole input authority and true scope
+
+Result exact11 request/isoCurves/intervals/world/vertices/edges/loops/faces/proof/observations/report. Request exact2 section/options; section is complete1499 exact7 request/originalModels/world/pcurves/proof/observations/report. Options exact6 evaluationId/resultIdPrefix/orientation/maximumIsoCurves2/maximumIntervals2/maximumObservations35. Only report.schema barocss-paired-surface-uv-split-faces/version0 discriminates this packet; no root schema is invented.
+
+Preserve BOTH original assets source_a/source_b, each complete originalModel3 with siblings and reused intersection_model/support names qualified by sourceField/asset position. Original-A-only declared proper UA[-1,.5]×FULLA_V[-.5,1.5] produces two complementary embedded UV disks. Outside that Uwindow and B splitting remain false. Full B Source/Model/parentproof and both ORIGINAL UV wrappers/Curves remain in each supplied receipt; B UV changes between authentic MAIN/EDITED while B Source/Model remains unchanged. Do not demand crosscase BUV equality. Shared World cut equals its own parent.world.curve; shared UVA equals its own parent.pcurves.a.curve. Keep complete pcurve wrappers and Curve coefficients, not an unequal-schema wrapper comparison.
+
+World exact source/sourceVersion0/model contains one original A Support then seven actual World Curves. Original A is objectIndex1 in its originalModel but ordinal0 in new WorldModel8. Edge.sourceRef sourceField world.source/modelField world.model/modelName/objectIndex1..7/curveId stays qualified; no global ID renaming. UV DTOs are dimensionless XY/Z0, never WorldModel geometry or textureUV.
+
+Keep both complete iso and Source interval operation receipts with Sources/Models/stages/provenance/counters. Keep all exact rational projection/cut/restriction/connector/edge/Face-certificate proof. Actual complementary-region data is `proof.uvRegions`, not a fabricated complementaryRegion field. Stored UV areas9/8,15/8,window3,sumResidual0 are dimensionless-uv2; no physical Surface area/volume is certified. Two closed disks/share one canonical cut with opposite Uses; preserve whole orientation/Use intervals/vertex ordering and actualcurve directions. Thirty-five actual observations retain CurveD0/D1 and SurfaceD0/D1 point/du/dv tagged unions/reasons/nulls. Owner MAIN/EDITED actualD1 all evaluated; no injected C0/refusal or normal field.
+
+Reader must preserve individualFaceEmbedded/closedUVDisks/complementaryWindowRegions/exactWorldSurfaceAgreement/sharedCutUnchanged/oppositeSharedUses/fullOriginalSourcesAndBothUVRetained/parentFlagsUnchanged and every false wholeOutsideWindow/Bsplit/sewnManifold/wholeBodyTopology/solid/occupiedVolume/physicalSurfaceArea/genericBoolean/globalBinary64/manufacturing/publication flag. It adds no certificate, split/operator, renderer or material Body.
+
+## Minimum authentic inputs
+
+Donor `/Users/user/.barocss-ai/v3/evidence-paired-uv-split-faces-cad2/demo-output`. Exactly4unchanged originals297032B: whole MAIN/EDITED2 plus complete requestDATA2. Both full results embed allparent/child/source/report data. Cold rebuild/current-public files duplicate rawresultSHA and add no independent authority; omit other55-file inventory. Original signed numeric-0 count is0 in these two real results; still compare every number with Object.is and retain literal Source sign spellings. Do not add a fabricated negative-zero donor.
+
+| File | Role | Bytes | Raw SHA256 |
+| --- | --- | ---: | --- |
+| main-result.json | whole-positive | 122421 | `2ea5cdb6f1f2167d25c30c3395703080f3b24e689a7f88aa844ea8d0dba83701` |
+| edited-result.json | whole-positive | 124815 | `14b2aaad764bde3e3d2b31f70b6311ad5c6ebc236928071f3798fda83ea73578` |
+| main-request.json | complete-request-DATA | 24594 | `07816e6a4cd42fd0aabd4ece285259d9aef94edd67b955557a23c18db480a59d` |
+| edited-request.json | complete-request-DATA | 25202 | `8c4e04552236b861a09fc375fcf9552bc0513fa9728348ab4b0e05a661e9eb05` |
+
+Owner runtime resultHash8b16ce... differs from MAIN raw2ea5cdb6; never substitute it for file SHA. Compare whole request DATA to each native.request; do not submit DATA as another admission or repeat actual1147 editing. Keep authored WorldSource/UV-topology data embedded; no extra parser/World Source donor is required for this neutral lane.
+
+## Proposed bounded optional reader and10paths
+
+Optional `@barocss/cad-interop/paired-surface-uv-split-faces-result`; proposed parseBaroCadPairedSurfaceUVSplitFacesResult/readBaroCadPairedSurfaceUVSplitFacesResult, Read type and dedicated ReadError/mergedDiagnosticCode. Root freezes exact names/messages/profile after private proof. Read exactly native/validationReport/profile/sourceText; mutable independent actual CADResult/Report, only profile deeplyreadonly/frozen, fulltext exact/null for owned. Safe strictdecode/owncopy→exact11/schema-v0→ONE matchingvalidator→separate actualreportcopy. Catch only native call and preserve exact nativecause/context; same-family codec failures propagate. No public codec export, mutable validationtoken, authored dispatch, serializer, URL/bytes, sampling, disposal or rendering.
+
+Dedicated strict codec derives old451 only by family/context and byte/value caps:16MiB UTF8/UTF16/canonicalJSON+LF16777216,4Mvalues4194304; depth64/array8192/record64/string262144/key128 unchanged perpass. Native request4MiB, Source256KiB/Model16/parent1499 and iso/interval limits stay unchanged. RawUTF16/scalarUnicodeUTF8/decoded duplicate/finiteNumber/signs/prototype/descriptor/getter0/cycle/hidden/symbol/sparse/per-occurrence alias behavior must be measured. Root selects exact private quotas and public RECORD envelopes; no borrowed2MiB claim or guessed occurrence-vs-canonical phase. Legal child caps do not prove aggregatefit; owner aggregate4/16MiB/rational/own-value edges remain UNTESTED.
+
+10proposed paths under packages/barocss-cad-interop:
+
+1. src/paired-surface-uv-split-faces-result.ts.
+2. src/paired-surface-uv-split-faces-result-json.ts.
+3. examples/paired-surface-uv-split-faces-result-verify.mjs.
+4. examples/paired-surface-uv-split-faces-result-contract.ts.
+5–8. examples/paired-surface-uv-split-faces-result-data/ with exactly four filenames above.
+9. package.json (Root append-only optional pair/fullcurrent preservation).
+10. README.md (Root exact measured fullprefix+suffix).
+
+No CAD/privateproof/sharedcodec/barrel/root/lock/policy/dependency/version/engine/editor changes. Integration alone writes sharedadoption; disjoint author helpers after before-codepublication.
+
+## Actual error contract and small future controls
+
+PairedSurfaceUVSplitFacesError has code/context/cause; context exactphase/edgeIndex/observationIndex/directCounts, phase input/parent/iso/interval/side/uv/adoption/proof/observation/file/owned. Whole mismatches preserve successfulactualcounts after reconstruction. Source-derived expected OWNED literal:
+`Paired Surface UV split Faces: Whole paired parent/children/Source/graph/proof/observations/counts changed`
+Other rebuild failures wrap actualcause:
+`Paired Surface UV split Faces: Whole complementary Face reconstruction refused`
+Do not assume all OWNED causesabsent or reuse1450 componentIndex/codecCounts. Getter snapshot can refuse before inheritedwork; actualerrorstage/counts are firstcaptured, not fabricatedzeros.
+
+Small private proposal after adoption: two unchanged complete originals→strictdecode/A+B→one correspondingwholevalidator/reportcopy each→full ordered Object.is/source/sign/refs/requestDATA→signednative-only save/colddecode0native. Exactly3prechosen MAIN unchangedrequest native mismatch candidates: world.source appendspace; loops[0].uses[2].sense reverse→forward(sharedcut currentlyopposite upperforward); report.quality.solid false→true. Document mutation plans before execution and capture raw actualname/code/message/context/cause before assertions. Source suggests whole OWNED but private measurement is UNRUN. No parent setter that could overwrite the mutation, owner34-control/18-owned campaign, independentrational/proof/oracle regeneration or old bad interval replay. Seven representative strictcodec guards and getter0 are frozen later with actual16MiB4M FIRSTphase.
+
+Future public plan: each two originals parse→ownedread→signedsavednative publicparse (6primary), then real freshPID parses bothfiles (2child), fullreports/native/profile/sourceText/sign/digests/15primary+1child mutablepairs0. With3native+7codec+5early controls, proposed23attempts=8success15refusal/11eligiblewhole(6+3+2). These are arithmetic proposals, not measured passes; Root may freeze only after privateactualerrors/caps proof. Earlyguards must use actualroot11/report.schema/version fields. Compile-only actualCAD indexedtypes consume Request2/Options6/fullB/SourceRef/Proof.uvRegions/twoFaces/Uses/wholeD1/context without mirrored DTO; meaningful same-value readonlyprofile canaries.
+
+## Start and completion conditions
+
+1. Exact scoped native1511 adoption in immutable integrated parent, all5paths/new3blobs/public8exports/inheritedsourceclosure/fullcurrent aggregates confirmed. Root exact actual five-path/adopted aggregate audit is complete in `1511-loader-exact-availability-audit.json`; reader author selection remains a later separate step. NativehandoffREADY/ownerFIRST0 alone was not adoption. PendingintegratedUI is separate after actualcodeavailability. Keep1342authorfixed.
+2. Root selects clean managed author/identity/Node22frozen install/fulltrackedSHA/currentmaps/README/noownDIST and4rawpins. Publish exactprivate Issue AND Wiki before executablewriters; executionownerFIRSTserial, independentstaticreview and purefileaudit withoutreplay.
+3. Actualprivate whole/copy/sign/file/ref/error/limits proof, no provider widening/healing/alternateinputs. Preserve everyFIRSTfailure and narrowrepair, then publish finalpublic API/metadata/10paths/source/emitted/freshPID/errors/counts/typeflow before productwriters.
+4. Source beforeownbuild→fiveaffectedgates→actualpublishConfigJS/publishedDTS strictNodeNext/noEmit/skipLibCheck/noownsourcefallback→freshPID→purefullartifactparity→cleanexactnative10path delta/fullREADME/maps/unowned preservation→Issue/ONE674/Wiki handoff and exactIntegrationadoption later.
+
+No executable code, native/provider/validator/codec/SDK/math/engine/build/types/browser or Git/GH/Wiki mutation occurred in this assessment. Saved owner FIRST0/build0/34refusals/18nonnoop controls/22coldcompiles/UVarea proof are OWNER evidence only. Reported/native-code availability is not consumer start: author/private/public remain UNSELECTED/UNRUN. No newconsumerpass or generalizedBody/Solid/Boolean/area/tolerance/Editor/Viewer/release claim. Root chooses creation/priority; no Planner approval or duplicateIssue. STATIC ADVANCE STOP.

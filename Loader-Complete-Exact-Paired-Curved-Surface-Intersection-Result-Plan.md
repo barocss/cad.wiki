@@ -1,3 +1,47 @@
+## #1505 private FIRST passed; exact10-path public contract selected
+
+Root actual private FIRST0/childPID77131/658ms: matching5=2complete positives+3nativeOWNED refusals, codec7controls, decode7/success4/copy15/success11/getter0; completeNative7/Models3+3/directD1/fullproof+actualREPORT/source+signs retained. Signed2 files byte/SHA equal original, sameprocesscold0native. First actual ownbudget refusalBUDGET, failedmetricsunavailable. Pure artifact FIRST audit is a file-only check, no successfulnative/codec replay. [Selected public contract](Loader-Exact-Paired-Curved-Surface-Intersection-Result-Public-Selected-Contract) fixes parent13e5cea7 and optionalRead4 entry, exact10paths/52maps/old451 unchanged,4MiB1M codec, SOURCE beforeownbuild→5affectedgates→actualpublishedJS+physicalDTS/freshPID2files/14declaredrefusals. Public functions/gates/freshPID remainUNRUN at this publication; disjointwrapper/codec+verifier+types writers authorized only after IssueANDWiki receipts. #1342 nativea50fcc25 exactadoptionpending; #1517 existingadvanceUNSELECTED,1254/674 composedscreen/SaveOpen/recoverypending,801HELD/no productpushPRnpmrelease.
+
+## #1505 next private reader contract selected before executable code
+
+Actual clean isolated parent13e5cea743d80763841661d0230eb647a040d352/codex/issue-1505-paired-curved-surface-private:12967trackedpins/51fullmaps/README227174B32ccce7d/Node22offlinefrozenFIRST0/noownDIST/oldcodec451unchanged. [Selected private contract](Loader-Exact-Paired-Curved-Surface-Intersection-Result-Private-Selected-Contract) freezes mechanical4MiB1M strictcodec/2completeoriginalpositives+3native+7codecguards/5matchingattempts/whole7+independentREPORT/directD1/Models3+3/2signedbyteexactcoldfiles/0coldnative. Source-only externalprivatecode; Root soleFIRSTexecution, two disjointhelperwriters+independentreview/purefileaudit. Issue ANDWiki publication precedes writers. Actualprivate/public functions/gates/acceptance remainUNRUN; future10path optionalpublicentry selected only aftermeasuredprivateproof. #1342 nativehandoffa50fcc25immutable/adoptionpending;1517advanceUNSELECTED;1254composedUIfileRecoverypending/801HELD/no productpushPRnpmrelease.
+
+# #1505 — 실제 CAD1499 소스 기준 정정
+
+이 문구는 기존 Issue1505와 `Loader-Complete-Exact-Paired-Curved-Surface-Intersection-Result-Plan`의 아래 항목을 정정한다. 이전 계획과 실행 기록은 이력으로 보존한다. 새 Issue나 API 범위를 추가하지 않는다.
+
+## 확인된 소스와 데이터
+
+- CAD1499는 실제 adoption `3527c952428d1fb0ed5771a3d496296dab3d06ea`에서 사용 가능하다. 공개 leaf는 `packages/barocss-cad/src/exact-paired-vlinear-surface-intersection.ts`, 37,282B, SHA256 `c0530c393b6385d1e1037a72d5cf13ef5f8eef10d4f5c47ca2af879e793aaf51`이다. 과거 adoption-pending 문구는 현재 상태에 적용하지 않는다.
+- 실제 관측값은 직접 `CurveD1Result {point, derivative}`와 `SurfaceD1Result {point, du, dv}`, 그리고 `chainA/chainB` Point 객체이다. 이 Observation 타입에는 tagged refusal union이나 nullable D1 필드가 없다. 기존 “D1 tagged refusal unions/nulls” 문구를 이 직접 객체 구조로 대체한다. 실제 native 오류의 context와 선택적 cause는 그대로 보존한다.
+- `originalModels`는 각각 객체 3개를 가진 두 Model이다. 양쪽의 Model 이름 `intersection_model`, Surface ID `support`, sibling ID가 반복된다. 이름만으로 병합하지 않는다. A는 `assetIndex:0/sourceId:source_a/originalModels[0]/objectIndex:1`, B는 `assetIndex:1/sourceId:source_b/originalModels[1]/objectIndex:2`로 구분한다. 두 완전한 Source와 모든 sibling을 보존한다.
+- 요청 options는 `evaluationId, worldCurveId, pcurveAId, pcurveBId, maximumObservations`의 정확한 5개 own 필드이다. 모두 필수이며 기본값은 없다. `maximumObservations`는 정확히 5이다.
+- 완전한 native 결과는 `request, originalModels, world, pcurves, proof, observations, report`의 7개 필드이다. 실제 공개 함수 `validateExactPairedVLinearSurfaceIntersection(input: unknown): ExactPairedVLinearSurfaceIntersectionReport`는 REPORT만 반환한다. Reader는 독립 복사한 공급 native와 독립 복사한 실제 반환 report를 별도로 유지한다. 상속된 재구성·컴파일·관측 작업을 zero-work로 표시하지 않는다.
+
+MAIN과 EDITED 결과에는 각각 숫자 `-0`이 정확히 4개 있다. 두 요청에는 없다. 경로는 두 결과에서 동일하다:
+
+```text
+$.originalModels.0.objects.0.controlPoints.0.0
+$.originalModels.0.objects.2.controlPoints.0.0.2
+$.originalModels.1.objects.0.controlPoints.0.0.2
+$.originalModels.1.objects.1.controlPoints.0.0
+```
+
+이 값은 원본 Model의 sibling에 있다. 선택한 Surface나 World만 읽으면 누락된다. 전체 값을 `Object.is`로 비교하고 원본 Source 문자열, 파일 byte/SHA, 키 순서를 유지한다. `-0` 개수만으로 전체 보존을 판정하지 않는다.
+
+## 유지할 계획과 시작 조건
+
+기존 10개 제품 경로, Read의 4개 필드 `{native, validationReport, profile, sourceText}`, 원본 4개 파일 54,416B와 DATA 역할을 유지한다. 전용 codec 제안은 raw/canonical UTF8·UTF16 4MiB, traversal별 own-values 1,048,576이다. 나머지 strict 규칙과 native request 2MiB/Source 262,144 한도는 유지한다. 공유 451 codec은 변경하지 않는다. URL, renderer, 편집, Face/Body/Solid API나 추가 인증을 도입하지 않는다.
+
+Reader 실행 부모·branch·설치 baseline·최종 private/public profile·준비 후보는 **UNSELECTED**이다. Reader 코드·codec/native 검증·public source/emitted/DTS·fresh-process 수용은 **UNRUN**이다. 실제 source availability는 실행 수용 증거가 아니다. Root가 설치된 clean author, 원본 pins, 한도와 작은 control 레시피를 선택하고 기존 Issue/Wiki에 before-code 계약을 게시한 뒤 다음 단계를 시작한다. Active1342의 선택 부모와 성공 증거는 변경하지 않는다.
+
+근거: `1505-private-readiness-draft.md`, `1505-private-readiness-source-audit.json`, 기존 Issue 초안과 Wiki 계획의 정적 읽기. 함수 실행·제품 수정·Git/GH/Wiki 변경 없음. **STATIC STOP.**
+
+
+---
+
+## Earlier advance plan and availability history
+
 ## Native1499 exact adoption available — reader still planned
 
 Root immutable Git/file audit confirms **23321ac563f7ec5335d755239534d0a17da303d2→3527c952428d1fb0ed5771a3d496296dab3d06ea** adopts native d5decae7468f24f06d697db8cfc7aa2096e85487→8d8eda4b391928efc446f8978f3eef83510d268b once across exactly5paths/new3byte-identical. Full actual CAD index/README parents retained plus exact native suffixes507/1912B. Public whole-validator leaf SHA c0530c393b6385d1e1037a72d5cf13ef5f8eef10d4f5c47ca2af879e793aaf51. CAD2 own29fixedGitchecks/nativeFIRSTfailure+demo-onlyrepair remain separate. No producer/native/build/type/browser replay. This satisfies planned1505 code prerequisite; selected reader parent/private/public contract and actual functional acceptance remain UNSELECTED/UNRUN. Active1342 stays at fixeda20ee1e3 and is not rebased for this dependency. Four originalfiles54416B and proposed10path/4MiB1M contract unchanged. Current1254/674 composed screen/SaveOpen/recovery pending,801HELD/no productpublication.
