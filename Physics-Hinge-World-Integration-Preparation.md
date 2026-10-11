@@ -2,6 +2,8 @@
 
 SOURCE·반복·genuine compiled 각각14개(반환12·strict cap 거절2), native guards와 독립 protocol controls가 통과했다. 전체 JSON151기록/raw14,680B의 바이트 일치와 EOF·개수·hash를 확인한 뒤에만 저장 alias를 만들었다. 실제 exit0/4.388922083s다. 완료 자료72개 manifest `28e99bc780d2ce4e2319e637a925631002da8fdc234f8b8bc6306abc9ba2541f`, 커밋 `62188f1a`. [현재 제품 로드맵](Physics-Product-Roadmap)의 출처·과거 실패·새 호출 수를 유지한다.
 
+완료 자료·출처 감사는 모두 통과했다. [native 인계](https://github.com/barocss/barocss/issues/674#issuecomment-6104429506)의 정확한 코드 채택과 필요한 API 확인을 다음 소비자의 시작 조건으로 유지한다. [전체 World 계약 제안](Physics-Hinge-Two-Body-Pair-World-Contract-Proposal)은 계획 상태이며 Root의 남은 선택을 명시한다.
+
 다음 작업은 아래 §8의 원래 네 sphere/two hinge 월드에 대한 전체 before-code 계약이다. 현재는 계약 작성 단계이며 새 World 계산·코드·1200-step GO는 없다. 선행 GO를 월드나 공개 엔진의 GO로 표시하지 않는다. 기존 #1179에서 계속 추적한다.
 
 ## 2026-10-11: #1179 누락된 단계의 실행 계약 확정

@@ -6,7 +6,7 @@
 
 통과한 SOURCE genuine과 REST의 native 출력은 다시 실행하지 않았다. 과거 native2 + 새 SOURCE12 = 논리14다. 실패한 REST의 독립 평가만 완료하고 그 뒤 case3..14를 진행했다. 원래 실패·별도 진단·실행 전 파일명 충돌도 보존했다. 마지막 충돌은 child 시작 전 native/ref0이며, 별도 로그 이름으로 수정했다. 원래 실패 stderr의 누락은 그대로 명시한다. 새 요청·stdout·stderr·drained 종료 기록은 저장했다.
 
-완료한 자료72개의 manifest SHA256 `28e99bc780d2ce4e2319e637a925631002da8fdc234f8b8bc6306abc9ba2541f`, 보존 커밋 `62188f1a`. 독립 자료·출처 감사는 진행 중이다. #1179는 원래 네 sphere·두 관절의 실제 월드 범위를 위해 OPEN으로 유지한다. 다음 계약은 motor/free를 각각 한 번 실행하고 contacts8 뒤에 pair 보정·보고를 한 번 적용하는 구조다. accepted angle 권위·POSTCONTACT 임펄스 기준·실패 시 전체 상태 보존·독립 입력 참조·1200steps/10s 검증을 코드 전에 고정한다. 기존 [월드 준비 항목](Physics-Hinge-World-Integration-Preparation)을 사용하며 중복 이슈를 만들지 않는다. 화면 검증만을 이유로 다음 코드를 기다리지 않는다.
+완료한 자료72개의 manifest SHA256 `28e99bc780d2ce4e2319e637a925631002da8fdc234f8b8bc6306abc9ba2541f`, 보존 커밋 `62188f1a`. 독립 자료 감사 SHA256 `47bbdea3818d599f653b759ba1fc5888607ead71ec2c4e794c0ef973cecf128e`와 출처 감사 `a6bf629a9cc263865747c9f0301ca722fa1b79399f1391ef74e3a4f811ac00f6`는 통과했다. native 범위 `c8bb2281 → fe89b76572a2acc57b114d0488dea247ebf3b25f`는 기존12169개 경로를 보존한 새203개 Physics 경로다. [#1179 완료 증거](https://github.com/barocss/barocss/issues/1179#issuecomment-6104429307), [#674 native 인계](https://github.com/barocss/barocss/issues/674#issuecomment-6104429506)에 기록했다. 정확한 Integration 채택은 아직 없다. #1179는 원래 네 sphere·두 관절의 실제 월드 범위를 위해 OPEN으로 유지한다. 다음 계약은 motor/free를 각각 한 번 실행하고 contacts8 뒤에 pair 보정·보고를 한 번 적용하는 구조다. accepted angle 권위·POSTCONTACT 임펄스 기준·실패 시 전체 상태 보존·독립 입력 참조·1200steps/10s 검증을 코드 전에 고정한다. 기존 [월드 준비 항목](Physics-Hinge-World-Integration-Preparation)을 사용하며 중복 이슈를 만들지 않는다. 화면 검증만을 이유로 다음 코드를 기다리지 않는다.
 
 ## 2026-10-11: #1179 genuine 보고 의미 통과, REST 독립 참조 오류 보존
 
