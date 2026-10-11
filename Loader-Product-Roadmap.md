@@ -4,7 +4,7 @@
 
 기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **14개**다. 기능 Issue 7개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
-최근 완료: #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
+최근 완료: #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 제품 구조
 
@@ -23,13 +23,13 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 공개 계약 고정, 3명 병렬 구현 시작 | 전체 degree1..5 interval 결과4개·actual1134 DATA | actualCAD1378 adopt0f17/2MiB1M/14paths/원본8파일203603B. author0f49268/current44→45maps/공개계약6103461745. source·emitted 각16성공15거부/새PID4/66+6refs 계약, 실제실행UNRUN |
+| 1 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | private 실제 검증 완료, 공개 계약 준비 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/actual4positive3native7codec/getter0/8decode19copy/cold4sameprocess0native/194source+wholeaudit0. public UNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
-| 4 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 생성, 계획됨 | 전체 degree1..4→2..5 결과4개·proof·actual1134 DATA | actualCAD1385 adoptb946/2MiB1M/14paths/원본8파일144846B. lower-multiplicity 확대 없음 |
-| 5 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
-| 6 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
-| 7 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체 request/source/model/metadata/entities/report 6필드. 원본 결과2개와 raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges 경로만 1MiB인 전용 codec 측정과 코드 전 계약 고정 필요. 생성된 Source0 geometry와 전체 저장 결과를 구분. 공개 실행 UNRUN |
+| 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
+| 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
+| 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
+| 7 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | 사전 생성, native 채택 확인·실행부모 선정 대기 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. 상세계약·private/public검증UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 
@@ -55,6 +55,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 | Issue | 작성자 커밋 | 정확한 로컬 반영 | 검증 범위 |
 | --- | --- | --- | --- |
+| [#1397](https://github.com/barocss/barocss/issues/1397) | 0f49268 → 157436be | 776c5f37 → 6f49d755 | source·publishedJS 각16성공15거부/새PID4/186DTS/5gates/전체30769values·1816-0/exact14path/current46maps |
 | [#1390](https://github.com/barocss/barocss/issues/1390) | eecc8583 → 0f9937e3 | de3b6536 → e7ab6475 | source·emitted FIRST각12성공16거부/새PID3/183DTS/5gates/전체파일대조/exact14path·45maps 채택 |
 | [#1382](https://github.com/barocss/barocss/issues/1382) | eecc8583 → eff01fcdf | f967c472 → c5e009d6 | public source/emitted Node·실제 WebGL2·18Faces·24자원·184DTS·5gates·6fullRGBA·exact14path audit |
 | [#1381](https://github.com/barocss/barocss/issues/1381) | 0f4ae421 → b257126c | 85cf445b → a0022425 | source/emitted 실제 WebGL2·18Faces·24자원·180DTS·5 gates, scoped Git audit |
@@ -80,7 +81,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 ## 다음 요구와 배포 단계
 
-CAD1373·1378·1385의 실제 반영을 확인했다. 기존 #1390을 유지하고, canonical ALL-state 중복 검사 후 #1397·#1398을 만들었다. 각 상세 Wiki는 원본 파일·해시·실제 입력·14경로·선행 조건·시작 조건·완료 기준을 갖는다. 모든 새 reader는 아직 공개 실행 전이다. 기존 엔진과 Surface 작업을 유지하며 독립 준비를 병렬로 진행한다.
+CAD1373·1378·1385의 실제 반영을 확인했다. 기존 #1390을 유지하고, canonical ALL-state 중복 검사 후 #1397·#1398을 만들었다. 각 상세 Wiki는 원본 파일·해시·실제 입력·14경로·선행 조건·시작 조건·완료 기준을 갖는다. #1397은 공개 실행·정확한 로컬 채택을 완료했다. 표의 나머지 새 reader 공개 검증은 UNRUN이다. 기존 엔진과 Surface 작업을 유지하며 독립 준비를 병렬로 진행한다.
 
 전체 기능은 입력 계약 → 실제 준비 검증 → Issue/Wiki 계약 → 격리 작성 → source/file/engine/타입 검증 → 로컬 반영의 순서로 완료한다. 의존성이 없으면 다른 독립 작업을 선택한다. 예정 Issue에는 실제 입력, 소유 경로, 시작 조건과 완료 기준을 고정한다.
 

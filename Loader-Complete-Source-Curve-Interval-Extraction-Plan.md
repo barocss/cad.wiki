@@ -6,7 +6,7 @@ Tracked Issue: https://github.com/barocss/barocss/issues/1397
 
 ## State and actual user gap
 
-PLANNED; no new Loader/private/public reader acceptance has run. A caller can later read a saved complete CAD operation result and keep original/candidate source, full Models, geometry, provenance and actual independent validation report as owned CPU data. Source/native adoption is available; it is not a consumer or renderer pass. Root owns this planned Issue and its Wiki. This is a detailed planned contract. The executable start and final public contract must be fixed before implementation.
+CURRENT: bounded reader CLOSED after actual native checks and scoped exact adoption at6f49d755. Current composed1254/674checks remainpending. The following initial planned descriptions are retained history. A caller can later read a saved complete CAD operation result and keep original/candidate source, full Models, geometry, provenance and actual independent validation report as owned CPU data. Source/native adoption is available; it is not a consumer or renderer pass. Root owns this planned Issue and its Wiki. This is a detailed planned contract. The executable start and final public contract must be fixed before implementation.
 
 Actual CAD #1378 native `413df48a5b9f5fe13f949115261d97221a512050 → 2e8c683447e9aae289008061d1e2b57b4d35c335` is adopted at `0f17e67278e128f47c6fae03e0a621894f54f264`. Read-only Git checks confirm actual native/adopted leaf `73de3b68683f740c04eec3f47ec68fc18c765f28` / SHA256 `42c1347be0572b64b058e7c812368b2ff083abf9f0a7b72469f33d98957dae4b` byte equality and public index runtime/type exports. The immutable installed Babylon parentdc133 contains interval source; degree elevation is read from its exact Git adoption/native blobs, not asserted present in that older checked-out source. Root chooses a new clean parent with the actual required leaf/helper/barrel/source closure before implementation.
 
@@ -575,3 +575,47 @@ Preserve entire author-parent README prefix and append only external1397-public-
 
 
 Before-code Issue: https://github.com/barocss/barocss/issues/1397#issuecomment-6103461745 . Finalcontract22639B SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88; independent reviewed source-curve-interval-public-contract-independent-review.json7251B SHAe98383c8e851c8a8625085a59034a76aef86cf3627f0568df47842f2561b3756. Actual new SDK/code/source/emitted/type/fresh-process acceptance remains UNRUN.
+
+
+# #1397 public native implementation complete
+
+Before-code Issue6103461745 / Wiki9d912611; final contract SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88. Actual immutable parent **0f49268ae9be87debb3a8c290c34ab6189b8f762 → 157436be7c882446d57cb0d05c5361518e735186**, clean isolated codex/issue-1397-source-curve-interval-public. Exactly14 owned CAD-Interop paths /594 additions. No product remote push/PR/npm/release.
+
+## Delivered API and actual checks
+
+Optional @barocss/cad-interop/source-curve-interval-extraction supplies parseBaroCadSourceCurveIntervalExtraction and readBaroCadSourceCurveIntervalExtraction. Exact Read4 native/validationReport/profile/sourceText, full supplied native8, one matching whole validator, independent returned report and frozen profile, direct dedicated2MiB/1M codec errors and actual native causes. Root metadata preserves ALL44 author dev/published entries →45 and full213907B README +1454B suffix SHA09481d26. Existing codecs/root/lock/policy/CAD/peers unchanged.
+
+Root SOURCE FIRST before own DIST and actual published JS FIRST each passed16 successes/15 refusals/31 attempts/19 eligible whole attempts. Four full original native results ×parse/owned/signed-save-parse =12 primary successes; actual distinctPID child4 public parses. Source PID29657→29674; emitted41755→41758. Actual66primary+6child mutable reference pairs0, getter0, caller/report isolation and every refusal full accepted native/report/profile/text/DATA/pin/sign/reference retention. No cross-process reference-comparison claim.
+
+Exactly15 fixed refusals: five selected public early controls (INPUT2/SCHEMA3), seven privately measured codec controls and three whole native controls. All selected actual messages/class/code/cause retained. Combined alias expansion reaches canonical budget first, not occurrence-only proof. Saved4 native-only files per mode are byte/SHA exact to originals; every numeric -0 and boundary requested/effective bit preserved. All8 original203603B unchanged. Main/C0 oracle and actual1134 edit remain full DATA, no oracle/editor or producer replay. Stored author D0/D1 counts are DATA, not consumer kernel counters.
+
+Five affected gates (CAD build/type and Interop build/type/lint) FIRST0. Source closure196 own source modules/0ownDIST/0runtimepeers; emitted actual196ownDIST/0source. Strict selected publishedNodeNext/noEmit/skipLibCheck ownDTS186, diagnostics0/sourcefallback0; all45 published JS/DTS pairs exist. Pure saved artifact FIRST0 afterward: full30769 values and1816 numeric -0 source/emitted equality, normative4 native/reports/profile/text and full4DATA, errors/cause/process/graphs/cold pins; no function replay.
+
+Pre/final files audit: all12100 unowned trackedSHA unchanged from12102parent; all14 product hashes stable before/after gates;502 compiled-output pins. Postcommit native blobs exactly match recorded14pins and parent/child; tree clean.
+
+## First errors and retained proof
+
+No public functional/build/type/lint/artifact FIRST failure or retry occurred. Preparatory external wrong contract filename ENOENT happened before verifier product writes and was corrected to exact final filename. Before-run static template repairs removed historical Loft root list/text, added whole DATA retention and exact messages; independently reviewed final verifier SHAeabcf705 and review48aaff3f. These are not functional passes or geometry failures.
+
+External evidence-loader-forward-plans/1397-public-{source-first,emitted-first,artifact-audit-first}, raw stdout/stderr/status/execution/PID/graphs/types/full signed summaries, pre/final-files-audit.json, native-handoff.json and helper static receipts are preserved. SDKd3a19bc4 /codec59bd2899 /verifiereabcf705 /type7649e4a5 /artifact1f0c187f. Actual original native4D1/Model3/stages/maps/AST/boundary/nullability remain full signed data.
+
+## Integration state and next owned work
+
+Native handoff sent to Integration; exact aggregate adoption receipt pending. Preserve every current aggregate entry including Loft/Babylon when reconciling additive metadata. Issue remains OPEN until scoped exact adoption/closure. Current composed #1254/#674 UI/SaveOpen/recovery UNRUN/pending is separate; CPU reader adds no renderer/solid/globalshape/manufacturing/release certification. #801 HELD.
+
+Next existing #1398 prepared in parallel: original8pins144846B checked, C0 original degree token is +4.000 (not old proposed4); planned mutants are source-derived, not yet measured. Completed own1390 ignored494 outputs were losslessly archived/recovered with every bytes/SHA before Root removed only owned DIST. Separate clean1398 branch at actual0f492, Node22offlinefrozen install0/baseline12102/current44/ownDISTabsent. Before-code private Issue/Wiki contract will precede disjoint external codec/consumer writes.
+
+Native Issue record: https://github.com/barocss/barocss/issues/1397#issuecomment-6103574823
+
+
+# #1397 bounded native reader closure and exact adoption
+
+Native **0f49268ae9be87debb3a8c290c34ab6189b8f762 → 157436be7c882446d57cb0d05c5361518e735186** was exactly adopted into local develop at **776c5f37a6765e35592f174cd2494d2514937b72 → 6f49d75517638d6664d0abde3348c4866ebbfa7f**. Integration notification received; Root independently compared immutable aggregate Git blobs without replaying providers/APIs/builds/types. Exact14paths/new12filebytes+SHA match. ALLcurrent45development/published entries including Loft/Babylon preserved→46, every othermanifest field unchanged, FULLcurrent215332B README+1454B exact suffix. Receipt1397-public-exact-adoption-audit.json.
+
+Actual native source/publishedJS each16success15refusal/31attempt19eligible, freshPID4saved-file reads/66primary+6child refs0/getter0, five affected gates0/186strictDTS0diagnostics0fallback, full30769values1816numeric-0 source-emitted audit0 were recorded in6103574823. Original8files203603B and nativecold4 per mode byteexact; signed boundaries/fullnative8/report/sourceModels/stages/maps/D1/nullableC0/oracle-editDATA retained. No public FIRST failure/retry, preparatory ENOENT/static corrections remain explicit history.
+
+This closes only the bounded authored reader and scoped exact adoption. Required current-composed UI/SaveOpen/recovery checks remain UNRUN/pending in1254/674; no renderer/Solid/globalshape/manufacturing/publication certification or native function replay is inferred from this Git audit. SAME #674 comment6101447351 preserves private/native/closure histories in place. #801 HELD, no productpush/PR/npm/release.
+
+Next existing #1398 is selected and external codec/consumer writing concurrently under beforecode6103581295/Wikiedd6172. Future #1427 complete saved Source Line width Face reader is precreated with actual9originalpins75408B, nativefullResult7/three source contexts/RuledModel3/ConvexFaceModel5 and three whole positives; all consumer execution stillUNRUN. Root directly maintains detailed Wiki/roadmap; Planner receives creation/major result only.
+
+Closure record: https://github.com/barocss/barocss/issues/1397#issuecomment-6103608229

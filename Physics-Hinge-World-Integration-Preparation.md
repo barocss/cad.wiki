@@ -1,3 +1,99 @@
+## 2026-10-11: 독립된 다음 관절 소비자의 상세 계약 제안
+
+#1349의 실제 채택 코드를 사용할 수 있다. #1399의 화면 검증은 시작 조건이 아니다. 아래는 새 계산 전 제안이며 구현·수치 결과가 아니다. 기억된 accepted report 각도, 원래 motor/free 순서, 명시된 impulse 보고·cap, 독립 입력 참조를 구체화했다. Root는 exact diagnostics/attempt keys와 소유 파일을 확정한 뒤 코드 전에 고정한다. 단위·반력 상한을 낮은 부하로 바꿔 실패를 숨기지 않는다.
+
+# #1179 — 다음 hinge motor/report 계약 제안
+
+SOURCE-ONLY. 새 계산·모델·reference·World·build/type/parser/AST 실행은 없다. 진행 중 #1399 output은 읽지 않았다. root가 아래 선택을 BEFORE-CODE로 승인·고정한 뒤에만 구현한다. #1349의 실제 93 detached outputs GO와 #1279/#1309의 실제 NO-GO를 유지한다. 새 조합과 1200-step World는 UNMEASURED다.
+
+## 1. 네 가지 선택
+
+| 선택 | 한 가지 제안 |
+|---|---|
+| incoming report memory | **부모 finite-only admission 유지.** 추가 [-.8,.8] 범위나 raw-angle agreement admission을 넣지 않는다. 모터는 incoming carrier.joints[0].angleRad를 그대로 읽는다. 기억된 값과 raw geometry 차이는 진단만 한다. |
+| outgoing report/observer | angleRad는 adopted projection.poseReport.targetAngleRad다. rawFinalAngle은 별도 진단이다. snap/slop/reclamp는 없다. copied observeAttempt는 최대 한 번이며 report-ready에서 cap enforcement 전에 호출한다. |
+| genuine/overload disposition | **두 named case의 예상은 CAP_REFUSAL.** 정확한 독립 pipeline 예측과 실제 동일한 code/message·report·cap을 비교한다. 이 예상은 새 실행 결과가 아니다. 올바른 예상 cap 거절은 REPORT/CAP 의미 검증의 통과이고 accepted simulation step GO가 아니다. |
+| work convention/gates | motor work는 입력/출력 상대속도의 midpoint와 실제 j로 정의한다. 별도 spin-only midpoint Δω work와 비교한다. translation energy와 projection objective를 motor work로 섞지 않는다. 아래 고정 operation order와 단위별 gate를 쓴다. |
+
+## 2. 최소 시작 범위와 API
+
+ONLY NEW `examples/physics-rigid-hinge-motor-reference/**`. adopted #1349 source527a4407/native0e296d1e를 그대로 사용한다. #1349 worktree는 future runtime dependency가 아니다. 새 lane의 adopted own copies를 상대 import한다. 원래 #1279의 native0de27c archive/hash와 physical NO-GO는 별도 역사 증거다. 부모·package·Integration·Viewer 파일을 바꾸지 않는다.
+
+`advanceDrivenHingePairReference(config,carrier,dt,commands=[],{observeAttempt?}={}) → {bodies,jointReport,diagnostics}`.
+
+이 API는 detached 한-step 조합이다. World·snapshot import·accepted-store·dispose·queue API를 만들지 않는다. 입력은 부모의 two1kg/.1m spheres, +Z axis, anchors±.1, limits±.8, motor target .5/maxImpulse .0001/maxReaction .01, gravity0, dt1/120이다. group0 Z0, 원래 group1 Z1 또는 명시한 canonicalZ0 parent case만 사용한다. 새 axis/mass/inertia override/coherence admission은 없다.
+
+부모 prepareInput으로 rest metadata를 파싱한 뒤 copied raw13을 복원한다. moving body에 resting-scene admission을 다시 호출하지 않는다. carrier cursor/time/기존 joint report는 그대로 남긴다. 이후 adopted projection 내부 admission 호출은 그대로 두며 physical law 호출 수로 세지 않는다.
+
+## 3. 정확한 단계 순서
+
+1. 부모 dt → 구조/profile/raw/finite remembered report admission. copied sourceBodies/config/carrier 확보.
+2. 원래 parseCommands와 admitDynamicHingeCommands. per-call commands만 사용한다. 선형 명령 또는 원래 perpendicular threshold 초과는 기존 오류로 거절한다.
+3. 원래 angular update: `inverseInertia(angularImpulse + torque*dt)`를 기존 add/scale 순서로 적용. angularBodies 저장.
+4. **driveDynamicHingeMotor 한 번.** 각도 인자는 incoming remembered report다. geometry/normalized q/clamped raw 값으로 대체하지 않는다. motorBodies와 실제 scalar j를 저장한다.
+5. 원래 angular bounds → advanceOrientation → 원래 linear update와 위치 적분/이동 bounds. freeBodies 저장. 추가 position/angle 보정은 없다.
+6. **projectHingePoseVelocityReference 한 번**에 copied FREE carrier를 공급한다. P/L targets는 실제 FREE 입력이다. 이전 초기값이나 예상 결과로 바꾸지 않는다. parent one-clamp pose와 0/1/2 velocity choices를 유지한다.
+7. projectedBodies, 보고, work 및 finite checks를 만든다. report-ready copied attempt observer → strict reaction cap → copied complete output 순서다.
+
+원래 source report .8과 raw .7999999999999999는 모터의 서로 다른 입력이다. positive .5 motor는 remembered .8에서 차단된다. lower −.8은 이 positive target의 lower-block 조건에 해당하지 않는다. adopted velocity stop eligibility는 FREE raw에서 나온 exact target을 계속 사용한다. 이 두 권위를 합치지 않는다.
+
+## 4. report와 work의 고정 정의
+
+baseline은 **projection input FREE**다. 각 body i에 대해 원래 sub 먼저, scalar scale 다음 순서로
+
+- `J_i = (1/inverseMass_i) * (v_projected_i - v_FREE_i)` — N*s.
+- `K_i = parsedScalarI_i * (ω_projected_i - ω_FREE_i)` — N*m*s.
+- jointReport는 기존 `{id,kind,aId,bId,angleRad,linearImpulseNs,angularImpulseNms,motorImpulseNms}`만 쓴다. linearImpulseNs=J_B, angularImpulseNms=K_B, motorImpulseNms=실제 j. motor를 correction에 다시 더하지 않는다.
+- angular report norm **>.01만 거절**, equality는 통과한다. `.01`에 tolerance를 더하지 않는다. 선형 report는 기존처럼 finite만 요구하며 새 cap을 만들지 않는다.
+- scalar I는 원래 `.4*mass*radius**2`의 parsed binary 값이다. K 계산은 새 명시된 scalar report이며 원래 inertia(body,delta)의 bit parity를 주장하지 않는다. KKT 승수·force/dt·calibrated reaction으로 바꾸지 않는다.
+
+motor before는 angularBodies, after는 motorBodies다. `sBefore=dot(ωBbefore-ωAbefore,axis)`, `sAfter=dot(ωBafter-ωAafter,axis)`. **motorWorkJ = (j*(sBefore+sAfter))*.5** 순서로 계산한다.
+
+spin-only 비교는 A 다음 B 순서다: 각 i에 대해 sub로 Δω, add로 ωbefore+ωafter, xyz dot, `(.5*I_i)*dot(Δω,sumω)`를 만들고 두 body 값을 더한다. 큰 total KE 두 값의 차이로 work를 정의하지 않는다. source→angular external work, motor work, free-integration energy, projection ΔK, parent objective를 각각 기록한다. energy는 finite/nonnegative 검사만 하며 자동 conservation/dissipation을 약속하지 않는다.
+
+## 5. 첫 cap 예상의 근거와 한계
+
+genuine orbital input은 원래1309 orbitalLossCandidateControl.input을 그대로 쓴다. remembered .8 때문에 j=0이고 source ω0이므로 free q는 유지된다. 반대의 vY와 대칭 위치에서 FREE COM/P와 L targets가 유지된다는 source 대수, one-clamp/held-orientation centre 재구성, physicalX0가 같은 점을 근거로 **기존1349의 high common spin correction이 이 조합에서도 cap을 넘을 것으로 예상**한다. 이미 관측한 detached ωB=8.010552430977992는 .01/parsedI의 허용 Δω보다 크다. 이 값은 기존 detached 결과이며 새 pipeline 관측값으로 이름을 바꾸지 않는다.
+
+overload는 rest/B의 원래 angularImpulse[0,0,.1]이다. 예상 CAP_REFUSAL은 독립 angular-command/motor/free/pose/velocity 조합의 입력-only symbolic/rational 예측으로 먼저 고정한다. 새 projection 호출로 예상 값을 채우거나 old World refusal을 새 cap 증거로 쓰지 않는다. 첫 허용 flow에서 예상과 다르면 첫 불일치를 NO-GO로 저장하고 cap·입력·각도·row·budget을 수정하지 않는다.
+
+overload 예측의 작은 대수 근거: 동일한 r/I의 planar 쌍에서 ℓ=.1, 실제 motor j, FREE 상대각 θ를 두면 `S0=ℓ/I`, `D0=(ℓ+2j)/I`다. 닫힌 anchor/COM/P/L rows의 독립 식은 `C=I+(r²/2)*(1+cosθ)`, `S=ℓ/C`, `D=I*D0/(I+(r²/2)*(1-cosθ))`다. 이 literal은 θ가 작은 양수이고 D0>0이므로 `|K_B| >= (ℓ/2)*(1-I/C)`라는 cap 방향 예측을 준다. cosθ>0에서 얻는 보수적 bound도 .01보다 크다. 이는 source 수식 추론이며 새 solve/관측값이 아니다. reference는 binary I와 raw/normalized geometry로 별도 검증하고, 이 ideal 식을 candidate frame seed로 쓰지 않는다.
+
+positive cases는 rest/signedzero, exact endpoint memory, 네 stop directions, A/B angular impulse.001, B torque.001+impulse.001, namedZ1이다. parser/cursor/copy/reflection/cap-equality guards는 별도다. 93 parent cases를 새 pipeline으로 반복하지 않는다. genuine과 overload를 제외하거나 더 낮은 입력으로 교체하지 않는다.
+
+## 6. atomic refusal과 exact errors
+
+우선순위: 부모 dt→structural/profile/raw/reportfinite→commands→original angular/movement bounds→parent projection/body/certificate errors→finite new report/work→copied observer→reaction cap→complete return.
+
+finite report 오류는 기존 PhysicsError/NUMERIC_LIMIT/`unsafe joint reaction`, cap 오류는 `${joint.id} exceeded motor reaction limit`을 사용한다. 원래 command message와 parent exact class/code/message bridge를 유지한다. finite-only를 선택했으므로 새 memory range 오류는 없다. unknown Error/object/null/반사 오류는 같은 값으로 전파한다.
+
+stage 계산 중 실패하면 이미 copied된 reached fields와 safe error metadata를 observer에 **한 번** 전달하고 원래 오류를 던진다. 성공적으로 report-ready가 되면 observer를 catch 밖에서 **한 번** 호출하고 그 뒤 cap을 검사한다. 따라서 cap refusal에서 observer를 다시 부르지 않는다. observer exception은 후속 cap보다 먼저 이기며 같은 값이 전파된다.
+
+attempt의 source/angular/motor/free/projected frames, projection/report/work는 미도달 시 null이다. report-ready에는 실제 norm/cap/exceedsCap을 저장하되 아직 accepted output은 아니다. 원래 입력 config/carrier/commands/raw bytes/cursor를 바꾸지 않는다. 진단을 복사하다 원래 예외를 덮지 않는다. 성공 반환 body/report/frames/parent diagnostics는 서로 분리된 copy다.
+
+source→FREE는 원래 빈 add 연산으로 -0를 +0로 바꿀 수 있다. 입력 raw bits와 각 출력 raw bits를 따로 보존한다. source→projected identity를 새로 주장하지 않는다. parent identity일 때의 **FREE→projected v/ω bit retention**만 유지한다.
+
+## 7. 독립 proof와 시작 gate
+
+Python은 original config/carrier/commands에서 remembered-motor decision, 실제 command update, motor/free frames, parent pose/independent rows/Fraction optimum을 먼저 만든다. candidate frame·report·lambda는 expected 초기값이 아니다. native parsed binaryI와 ideal geometricI, raw/normalized q geometry, scalar trig repeat와 Decimal algebra를 분리한다.
+
+parent1349의 모든 선택·gate를 유지한다: p/q1e-12, coefficient relative1e-12, exact nativeI/order/scales/stop tags, velocity1e-10m/s, angular1e-9rad/s, objective1e-10J, dimensionless certificate1e-10, anchor/angle/report/limit/q1e-9, P/L1e-7 SI, COM1e-12m, kinematic1e-9, raw/normalized1e-12, Decimal80/1201e-25, scalar repeat1e-12. 새 j/J/K 비교1e-12의 각 impulse 단위, motor work1e-12J, freev/ω1e-10, freep/q1e-12를 추가한다. unresolved/protocol는 EXECUTION_FAILURE, valid physical/report mismatch는 NO-GO다.
+
+actual adoption/provider blobs, parent archive/raw hashes, exact API/attempt/error/literal/reference와 전체 source graph를 고정한다. 이후 root만 한 build/strict types, 실제 emitted ledger, ONE source/repeat/genuinecompiled staged flow를 실행한다. 예상 cap refusal도 reached projected raw/report/reference와 입력 불변을 모두 보관한다. REPORT/CAP 의미 qualification을 World GO로 표시하지 않는다.
+
+## 8. 뒤의 named HINGE2 World boundary
+
+이 gate가 정확히 통과한 뒤에만 기존 #1179에서 원래 네 spheres/two separated hinges/Z0·Z1/dt1/120/gravity0/motor metadata로 World를 구현한다. 한 body 한 hinge, exact translated pair, chain 없음. 기존 연결쌍 collision 제외와 네 cross-group pair 검사, 원래 contact8 passes를 유지한다. contact pass 안의 old joint correction은 제거하고 **contact 뒤 pair당 adopted projection/report substage 한 번**으로 명시적으로 바꾼다.
+
+World는 commands→motor once/joint→free integration once/global bodies→contacts8→projection/report once/pair→finite/caps/outer bounds→single commit이다. full advance API를 World에서 호출해 motor/free를 두 번 수행하지 않는다. World projection targets/report baseline은 실제 POST-CONTACT pair이며 FREE와 분리해 이름을 붙인다. accepted angle authority는 오직 마지막 accepted jointReport.angleRad다.
+
+failure는 모든 body/contact/event/joint/counter/ledger/cache/cursor/time을 이전 accepted 값으로 유지하며 per-call commands를 버린다. nominal World의 cap refusal은 expected-report guard가 아니라 실제 World NO-GO다. original1200steps/10s anchors2mm/axes1degree/no-cross-contact/finite/repeat/genuinecompiled/독립 P-L·motor-work·cap/transaction gates를 그대로 고정한다. #1399 UI나 저장 진행을 기다리는 선행조건은 없다.
+
+**root에게 남은 결정:** 이 제안의 네 선택을 채택할지 여부, exact attempt/diagnostics key table와 소유 파일 배정이다. 수치 law/cap/권위 선택을 실행 후로 미루지 않는다. 이 문서는 implementation·새 numerical GO·World/Viewer/public/release GO가 아니다.
+
+
+---
+
 ## 준비 범위 구체화 — 2026-10-11
 
 기존 #1179 항목에서 소스 기반 모터/보고 시작 표를 정리했다. 원래 수용 보고 각도가 모터 제동의 권위를 가지며 실제 raw 각도는 별도로 관찰한다. 명령 → 원래 모터 한 번 → 자유 적분 → #1349 보정 한 번의 계약이며, B 몸체의 실제 속도 변화에서 알고리즘 임펄스를 기록한다. 입력 메모리·출력 보고·상한·오류·독립 참조 기준을 완전히 고정한 뒤 시작한다. 아직 새 모터/World 실행은 없다. #1384의 위치 8행 실패와는 독립 준비다.

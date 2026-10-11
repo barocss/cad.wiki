@@ -1,3 +1,43 @@
+## 2026-10-11: #1399 누락된 반복·컴파일 검증만 실행
+
+최초 저장 오류와 세 SOURCE 품질 실패, JSON의 -0 비교 오류를 모두 보존했다. 새 코드 `2461f26342f8e48b944d881f10b5430df8c62c0a` → 전체 고정 `a1b9e0a500857abb30708cb7d29b6bf427bfa18c`, 소스732개 SHA256 `1ff2eee714833940b61fdb35571e7e06c68c0f0bee89f05ebdb1609d3cb4c3a0`. 기존730개 소스는 그대로다. 새 코드는 원래 JSON 표현을 바이트로 비교한다. 수치 실패가 나온9행 시작 결과는 하네스 오류로 바꾸지 않고 그대로 보관한다.
+
+실제 원래542개 빌드 산출물의 새 소비자 ledger SHA256 `1d223c226258ccbbeb1045f42688716a82673591b0b1fb2234c2b1584d7b995e`를 실행 전에 공개했다. 성공한 빌드·타입 검증은 재실행하지 않았다. [실행 전 영수증](https://github.com/barocss/barocss/issues/1399#issuecomment-6103704235).
+
+새 출력 `/tmp/physics-1399-parity-completion`에서 source-repeat9행·세 월드와 genuine compiled controls·9행·세 월드만 한 번 실행 중이다. 완료된 SOURCE 월드·controls·9행과 repeat controls는 보존된 실제 결과를 사용한다. 원본 월드 raw/JSON 전체 바이트 비교와 모든 기존 물리 기준은 그대로다. 전체 반복 일치 결과와 정확한 통합은 아직 없다. #1399/#1179/#660은 OPEN이다.
+
+## 이전 9ca19dd4 실행의 종료 기록
+
+아래는 최초 continuation의 종료 기록이다. 위의 새 missing-stage 실행과 구분한다.
+
+# Current #1399 continuation result — physical NO-GO and separate reporting failure
+
+Actual process is terminal. `/tmp/physics-1399-world-continuation/consumer.receipt.json` records Node22 continuation exit1 and385.08475595898926seconds; PIDs59161/controller59149 are absent. The last short chat's running wording is stale. [Exact terminal evidence](https://github.com/barocss/barocss/issues/1399#issuecomment-6103679430). No Planner physics trial or restart occurred.
+
+| Source World | Accepted steps | Actual first quality failure | World GO |
+| --- | ---: | --- | --- |
+| ALIGNED | 960 | horizontal drift1.2024224930149647m>.01m; tilt1.5714045640760788rad>1degree | false |
+| OFFSET | 315 | footprint outside finite floor | false |
+| YAW | 243 | footprint outside finite floor | false |
+
+Saved source summaries retain nearzero penetration and resolved independent reference precision. Those observations do not establish upright/contained/stable World dynamics. Original source controls/nine-row GO and original ENOSPC/initial+851prefix evidence remain immutable; source continuation results do not replace them.
+
+A subsequent distinct execution failure stops source-repeat control equality: live negativezero versus persisted positivezero through JSON.parse at continuation runnerline39. Source-repeat controls already executed and were stored; do not rerun them to repair the comparison. Source-repeat nine/main and compiled stages are unrun. Owner was notified once with exact receipt/process/summary evidence. Freeze a narrow reporting/provenance repair for the declared persisted representation while retaining native signed-bit evidence; continue only failed/unrun remainder. Do not restart accepted source World/controls/nine, retag incomplete work as passed or alter physical inputs/law/tolerances/budgets to erase NO-GO.
+
+#1399 stays OPEN until complete truthful source/repeat/emitted outcome/provenance is recorded. A completed bounded NO-GO experiment can be preserved without claiming public/full World GO. #1179 independent hinge-world contract preparation and the full #751/#660 physical-engine roadmap remain required. Future model selection must address measured stability/contact/containment requirements through explicit new scope, not silent gate relaxation. Viewer/force calibration/Box3D parity/global accuracy/performance/release remain separate and unproved.
+
+---
+
+## 2026-10-11: #1399 세 원본 월드의 실제 품질 실패 확인
+
+전체 쌍 위치 솔버를 적용한 원래 장면에서 첫 품질 실패를 확인했다. ALIGNED는 960단계에서 수평 이동1.2024224930149647m와 기울기1.5714045640760788rad가 기존 기준0.01m·1도를 넘었다. OFFSET315와 YAW243은 물체 footprint가 유한 바닥 밖으로 나갔다. 세 장면의 총1518단계는 실제 승인됐다. 위치 요청·독립 Fraction·점 임펄스 ledger 검증은 그 기록에서 통과했다. **접촉 관통 제약의 통과가 장면 안정성 통과를 뜻하지 않는다. 1200단계 목표는 NO-GO다.**
+
+독립 저장 데이터 검사는 JSON1521기록과 raw15183프레임/14,211,288B를 확인했다. 이전 ALIGNED initial+851단계의 JSON·raw852개는 정확히 같다. 새 물리 계산을 감사 과정에서 다시 실행하지 않았다. 첫 실패와 전체 원본 자료는 로컬 `b7c95308`에 보존했다. Manifest41개/92,803,065B SHA256 `8a1681d5581de8876c7dd3e2446e1410a99d72164f0edf4672ba44d0182c5129`.
+
+이후 source-repeat control은 실제 계산돼 저장됐지만, JSON에 저장된 +0와 메모리의 -0를 직접 비교한 assertion에서 하네스가 중단됐다. SOURCE/repeat control의 압축·해제 바이트는 같으며, 기록된 차이는190개의 -0/+0뿐이다. Consumer exit1/385.08475595898926s와 최초 stderr를 보존했다. JSON만으로 지워진 부호 비트를 복원했다고 주장하지 않는다. 월드의 raw 바이트 비교는 그대로 필수다.
+
+같은 #1399에서 **누락된 repeat9행/월드와 compiled controls/9행/월드만** 이어가기 위한 저장 표현 비교 계약을 코드 전에 고정했다. 완료한 SOURCE 월드·control·9행과 repeat control은 재실행하지 않는다. 물리 입력·계산법·허용 오차·상한은 바꾸지 않는다. [실제 실패와 후속 계약](https://github.com/barocss/barocss/issues/1399#issuecomment-6103671285). #1399는 전체 필수 증거와 정확한 통합이 확인되기 전까지 OPEN이다. 공개 엔진·Viewer·발행 검증은 완료하지 않았다.
+
 ## 2026-10-11: #1399 저장 증거 수정 후 미완료 검증 재개
 
 원본 중단 기록과 물리 계산은 보존했다. 저장 코드만 수정했다. 전체 기록의 실제 바이트와 raw를 비교하고, 기록 수·길이·해시·EOF가 일치한 후 하드링크를 만든다. 실제 저장량은 device/inode 기준으로 계산한다. 기존 출력 파일에는 추가로 쓰지 않는다. 에이전트 3개가 변경 범위, 원본 증거, 저장 코드를 나눠 검토했다.

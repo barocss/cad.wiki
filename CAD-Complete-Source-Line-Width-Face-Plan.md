@@ -371,3 +371,40 @@ Owned controls must change actual original source/Model/selected Curve, derived 
 ## Receipt locations and limits
 
 existing-capability-probe.mjs is independently runnable against the pinned emitted API. First stdout/stderr/exit and existing-capability-output remain preserved. Convex stdout/stderr/exit and convex-capability-output are distinct. Both runs verified386 existing runtime files. Ruled admission remains degree1..3/poles≤16/input1024/depth6/XYZ±10000 and local1e-7 observations. Convex limits remain8edges/own32768/depth16/array256/record32/prefix20, local1e-7 bindings and unsafe Gram/convexity refusal. Source262144 and Model16 limits stay unchanged. Product-level aggregate caps and final nested schemas must follow a published owner contract before code.
+
+
+#1417 FIRST failure preserved
+
+Immutable initial head c1b22a1bf2baae464cfba87fecaf71c7bc3f5c80, parent7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95. Affected CAD build exited0; the ONE source/API/file/cold/owned/public flow exited1. Demo line147 assumed parseCadDocumentOwnJson was exported by the public index; actual TypeError says it is not a function. This is a concrete example integration error. Native full-flow qualification is not claimed.
+
+The checkpoint runner preserved all11 partial outputs and the complete compiled runtime, plus full stdout/stderr/exits and build/runtime hashes. Evidence directory: /Users/user/.barocss-ai/v3/evidence-line-width-face-cad2. Keep checkpoint.initial.json, first-failure-source-flow.initial and first-failure-emitted.initial immutable. The first constructor/owned/source artifacts already written remain partial evidence only.
+
+Assigned narrow repair changes only the new demo: explicitly import the unchanged private strict JSON parser through a source-only bridge. Do not expose another public API, clone the parser or change the Source width constructor. Root will commit the repair at a distinct clean SHA and run the SAME affected build/flow with a distinct output directory. This preserves the failure rather than rewriting it.
+
+
+#1417 native completion: owned complete-source Line width Face intent
+
+Clean immutable parent `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` → `6817bbaefc5eb9861206cce0c47f0ce07abbd948` on `codex/cad2-source-line-width-face`, worktree `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`. Exactly four frozen paths. Initial `c1b22a1bf2baae464cfba87fecaf71c7bc3f5c80` build0/flow1 is preserved: demo called a private JSON parser as a public export. All11 partial files and the complete failed runtime/logs remain immutable. The demo-only repair imports the unchanged internal parser through a source-only bridge; no public export or source operator changed. SAME build and ONE flow at retry1 both exit0. [First failure receipt](https://github.com/barocss/barocss/issues/1417#issuecomment-6103531580).
+
+Actual100mm original Line builds centered width5 forward, then ONLY width8 forward with the same original source/options/IDs, then separate width8 reverse. Diagnostic area500→800; actual parent geometry and12 Face bindings per case are retained. Upper/left natural boundaries stay unchanged; reverse Use order/senses act once. Equal original/Ruled Model names remain qualified by retained source field paths. Original complete source/Model/selected Curve and real siblings stay intact. Real Ruled Model3 and Convex Model5 source files cold-compile separately. Authored signed-zero request save/reopen uses the actual unchanged strict parser and fresh complete construction to restore Face topology; geometry source does not encode it.
+
+Each accepted wrapper makes exactly7 direct delegations: original compile1, ruled1, boundary4, Convex1. Root geometry samplers/Fraction/source writers/child validators0. Child receipt counts9 observations/12 bindings/4 boundaries/4 pcurves/Model3/Model5 are not a transitive operation trace. One current MAIN emitted public build/whole-owned replay and all eight names/types pass.
+
+Actual42 refusals, including18 OWNED (16 non-noop mutations plus cycle/sparse), getter0 and complete prior caller/result/file retention. The scalar-valid affine rounding input reaches real FACE cause 'non-affine bilinear patch unsupported'; no repair is applied. A raw valid Source200640UTF8 compiles to the same original Model, but its escaped request1201034UTF8 genuinely exceeds1MiB and reaches FILE. Source-string262145UTF16 reaches BUDGET. Complete-result2MiB overflow remains explicitly untested; no fabricated witness.
+
+Main actual request1026/result23653UTF8; whole result envelopes1/2MiB and own1M remain refusal caps.52 success outputs, 193 actual CAD source inputs plus 1 virtual demo bridge (194 total),388 emitted runtime/type files. Evidence: `/Users/user/.barocss-ai/v3/evidence-line-width-face-cad2` with native-handoff.json, both checkpoints, output-manifest.json, distinct full runtimes/logs and preserved capability probes. Nine old providers remain unchanged.
+
+Native completion only; Integration adoption, renderer/Loader/current-root/SaveOpen/recovery remain separate. Initial profile is a unit-weight two-pole +X Line at Y=Z=0 with positive-zero unit basis and bounded width. No arbitrary-direction/curved offset, Graph, Body/Solid, global error/G1G2/manufacturing or direct Face extrusion claim. Parent531 remains open. Integration may adopt this exact immutable two-commit delta once and notify the local SHA immediately.
+
+[Native completion](https://github.com/barocss/barocss/issues/1417#issuecomment-6103575661). Native handoff notices were tool-accepted by Integration and Planner. Actual local adoption remains pending.
+
+
+#1417 local adoption verified
+
+Integration adopted the exact two-commit native range `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` → `6817bbaefc5eb9861206cce0c47f0ce07abbd948` at local develop `07dcddff5794734f37a2f5a1416c55ea860fba1a`. Its actual acknowledgement was received. Fixed local Git inspection confirms both new files match native bytes, README/index native suffixes are retained, and all nine inherited providers remain unchanged. Thirteen checks are recorded in `/Users/user/.barocss-ai/v3/evidence-line-width-face-cad2/adoption.json`.
+
+Initial c1b22a1b build0/flow1 remains preserved with11 partial files and full runtime/logs. The demo-only source parser bridge repair at6817bbae keeps the public operator unchanged; SAME retry1 build/flow passed0/0. Actual width5 forward→ONLYwidth8 forward→separate width8 reverse, full original context/Model3/Model5 sources, authored request/cold rebuild and all eight public names remain qualified. There are42 refusals,18 OWNED, zero getter calls and real request/source cap guards. Complete-result2MiB overflow remains explicitly untested.
+
+This closes only the bounded unit-weight two-pole +X Line/centerY=Z=0 owned width Face leaf. Parent531 remains open. General offsets, direct Face extrusion, Graph, Body/Solid, global error/G1G2/manufacturing and later renderer/Loader/current-root/UI/SaveOpen/recovery/publication stay separate. Direct original Face extrusion and the existing1426 seeded Surface intersection candidate are in read-only preparation; no next product code is authorized yet.
+
+[Verified local adoption](https://github.com/barocss/barocss/issues/1417#issuecomment-6103610878). Both adoption notices were tool-accepted.

@@ -204,3 +204,126 @@ Private completion requires actual4positives/3namedOWNED(or actualrecordedfailur
 - actual1134-generated-pole-edit.result.json (actual1134-edit-provenance-data):6341B / SHA256f0a5676b9fd9f09c50243726bca618f7010806798b3fece8e54710598e4ad62b
 
 STOP: only this static private readiness draft and paired JSON were written. All newcodec/provider/private/public outcomes remain UNRUN.
+
+
+Root actual selection on2026-10-11: all measured setup below overrides retained draft prospective wording. Public acceptance remainsUNRUN.
+
+# #1398 selected private readiness — SELECTED BEFORE-CODE PRIVATE CONTRACT
+
+## Publication and execution gate
+
+Root selects this exact private contract. Existing OPEN Issue1398 remains the card. Root publishes the exact Issue/Wiki marker and assigns disjoint writers BEFORE executable files are written. Actual clean setup below is measured. Native/private/public functions remain UNRUN for this lane. This task writes only this prose; no product/executable/Git/GitHub/Wiki/codec/provider/import/bundle/type/build/browser action occurs. Preserve active1397 WIP and every other author's work.
+
+This selection incorporates the unchanged detailed contract at /Users/user/.barocss-ai/v3/evidence-loader-forward-plans/curve-degree-elevation-private-readiness.md (16841B/SHA aa4e4fa131e3f77a3107fb253facffbbac3f2855dc7858a7983960f0f0d904b6) and current correction note1398-private-ready-current-plan.md (5926B/SHA6078ec800f05b7db7a43b19a4e02830c5d06019b4d500a81fadc852e90292d88). Both remain unmodified historical evidence. The exact selected corrections and execution bounds here control conflicting old proposed text. Future writers read both retained detailed semantics and this selected prefix; no missing case is filled with another producer campaign.
+
+## Actual selected immutable author and measured setup
+
+Actual selected author parent: **0f49268ae9be87debb3a8c290c34ab6189b8f762**. Actual separate branch: **codex/issue-1398-source-curve-degree-private**. Actual reused Root-owned checkout: **/Users/user/.codex/worktrees/qualified-body-babylon-1382/barocss** after Root serially completes the old1390 archive and reuse checks. This is not the active1397 checkout. A chosen parent is not proof that its checkout is clean/switched/installed; do not import from a historical path or infer readiness from an Issue title.
+
+The intended immutable source contains native/adopted CAD1385 leaf source-curve-degree-elevation.ts blob89b09d70a712c5a2b6750e987af48cee21b98fe3/SHA b59bcb3ac80a77098bd4e0dc11a42fc5aa2c0a5d9ddc587bd86d7be6eb2c1a34, trusted private helper3756b91f193730610fbde47e23ab626999a9b83a/SHA b4a401f691199b9be7c0b4dcbd7645d01555e937cf5f0a73829c2eb281c75593 and ordinary public runtime/type exports. Native4129877 adoptedb946e045 remains available code, not new consumer acceptance. Intended parent has44 development/published Interop maps. Latest IntegrationLoft45 and1390public passes are not prerequisites or substitutes.
+
+Root measured these setup fields before publication/executable start:
+
+- Compiled archive path/SHA/file count/original byteSHA recovery verdict: **completed-worktree-archives/1390-reuse/cad-interop-dist494.tar.gz,1003506B SHA2ab6fae22dfc0e1720b9d05af498c4dbbcabbfa1be0db90df10b6f2c559e5a4b;494 originals4730698B, every recovered path/bytes/SHA exact; Root removed only own DIST after reconfirming all original/recovered pins**. Preserve all494 old1390 generated files before any Root-owned removal; do not claim completion from an existing archive directory name.
+- Reused checkout actual branch/HEAD/clean status/identity: **actual clean codex/issue-1398-source-curve-degree-private at0f49268ae9be87debb3a8c290c34ab6189b8f762; easylogic <cyberuls@gmail.com>; earlier1390 native branch/history retained;1397 writer STATIC STOP before switch**. Root alone switches its clean owned tree; no helper checkout/reset/stash/install/removal.
+- Node22 path/version/frozen offline install rawstdout/stderr/exit: **Node v22.22.0 /Users/user/.nvm/versions/node/v22.22.0/bin/node;1398-private-install-first.stdout/.stderr/.exit, actual offline frozen installFIRST0**. Existing dependencies do not prove the new setup.
+- Actual tracked count and per-file SHA baseline, all44 map pairs, oldcodec451ea4/native/helper hashes: **1398-private-baseline.json SHA4050dba02563d738bcc5d4e81c8b3afe22fd380077143771883734976b1e0d11; actual12102tracked hashes/all44dev+publishedmaps/nativeleaf/helper and8originalpins144846B exact; oldcodec451ea4 unchanged**. Do not transplant old11827/41,1390's12047/43 or1397's12102/44 as this tree's measured record.
+- Own CAD/Interop DIST absence after archive/reuse: **actual both ownCAD andInteropDIST absent, recorded baseline. Source-FIRST stillUNRUN**. No source-FIRST gate before this actual observation.
+- Before-code Issue comment URL and published Wiki SHA: **Root publishes this selected final contract as existing1398 Issue comment and Wiki before assigning executable writers; exact returned IssueURL/WikiSHA retained in1398-private-selection-receipt.json. No writer starts before both return successfully**. Planned readiness6101344673 is historical, not new executable authorization.
+
+## Exact selected scope and authority
+
+Private flow is FOUR complete original positives, THREE fixed native-owned controls, SEVEN codec refusals; no alias-positive population. Order **MAIN → C0 → EDITED → CAPACITY**. Maximum direct matching whole attempts7=4positive+3negative. Expected successful strict decodes8=4original+4same-processcold; expected own copies19=A/B8+actualreport4+cold4+negative-preparation3. Failed codec traversals recorded separately. These are frozen expectations to measure, never prefilled actual metrics.
+
+Actual public CAD validateSourceCurveDegreeElevation returns SourceCurveDegreeElevationReport ONLY. Consumer imports matching validator and actual SourceCurveDegreeElevationError only, plus the new private codec. It does not import/call elevation/compiler/private coefficient helper/evaluator/D0D1/editor/oracle/child validator. Internal matching reconstruction still performs real native compilation/private coefficient and stored observation work; direct7-call ledger is not zero kernel telemetry.
+
+Full native EXACT8 request/source/originalModel/model/originalCurve/curve/provenance/report. Retain separately copied SUPPLIED candidateA and independently copied actual returned report. Original and candidate Models each retain3objects, selectedindex1, complete original/candidateSource0/comments/CRLF/Unicode/IDs/headers/knots/weights/poles/stored native guards and all four actual exclusive UTF16 patches. Native report uses **originalDegree and targetDegree**. It has no report.degree field; historical caseFacts.degree=null is not a native property and cannot become an assertion.
+
+One-step selected degree1..4→p+1≤5 singleBezier/C0Bezierchain only; original endpoint/join bits and u=t/d1Factor1 stay unchanged. MAIN3→4, C0quartic4→5, already editedquartic4→5, capacityquadratic2→3 are saved positives. Preserve complete coefficient spans/generated/lifted/copied arrays and source/patch binding without new coefficient evaluation. C0 observation4 parameter=-0 has both originalD1/outputD1 refused-c0 with native reason/value:null and relativeDerivativeDifference:null. Evaluated CurveD1 has point/derivative, no normal or Surface partials. Capacity43→64poles/46→68knots/21spans/85stations is actual evidence; no new22-span fixture.
+
+Oracle2 and actual1134edit2 are DATA only. Retain ideal20+48 residuals zero and stored8/38 nonzero without adding a storedExact field or recalculating polynomial/rational residuals. Actual edit request binds MAIN elevated source, pole1 x1.8→2.05; edited elevation starts that saved edit.source/model. No fifth positive or editor replay. Native author totals104stations/208D0/208D1/166evaluated42refused/455decimal emissions remain stored DATA, not private runtime counters.
+
+## Corrected fixed native controls — source-derived errors still UNRUN
+
+All four positives complete first. Each mutant starts from a fresh safe owned copy; unchanged requests remain authority:
+
+1. MAIN $.source append exactly one ASCII space.
+2. C0 $.provenance.patches[0].replacementText append exactly one ASCII space. Assert before mutation: field=degree, **originalText=+4.000**, replacementText=5. The old draft's originalText4 was incorrect. Keep actual original literal bytes unchanged; this is a pre-execution source/data correction, not a measured codec/native failure.
+3. MAIN $.report.quality.globalShapeErrorCertified false→true, asserting originalfalse.
+
+Unchanged eligible requests plus whole comparison SOURCE predict SourceCurveDegreeElevationError/OWNED and exact message Source Curve degree elevation: Owned source, Models, degree, chain receipts, patches, observations, counts or sizes changed with no cause. These outcomes are **UNRUN source-derived expectations**. Save actual thrown object/code/message/cause before assertions. A real reconstruction refusal instead has Complete source degree elevation reconstruction refused plus original deeper cause; preserve it and stop FIRST, never relabel/search another mutation or rerun author39refusals.
+
+After each attempted whole call, compare candidate input immutability and all accepted candidate/report/input fullvalues/signs/Models/source/patches/coefficient stages/D1/flags/reference sets/original8pins/saved4files. Unexpected acceptance/phase stops FIRST with raw partial evidence. No native error is guessed, normalized or converted into a synthetic pass.
+
+## Private dedicated strict codec and seven controls
+
+Copy actual adopted old qualified-body-json.ts SHA451ea4d17c7afce5adf9f5f81c33de3f96eafca297631cac2f73afd437ff1683 into private-json.ts with ONLY family names/context;2MiB UTF8/UTF16/raw+canonicalJSON+oneLF and1M perpass values unchanged. Depth64/record64/array8192/string262144/key128 unchanged. Keep decodedduplicates/scalarUnicode/standardfiniteNumber/numeric-0/descriptorgetter0/plain-null prototype/dense/symbol-hidden-unsupported/cycle/per-occurrencealias/raw-beforegrammar/canonical quotas and cause preservation. Keys/prototype quota precedes descriptors. No caller tree stringify/toJSON admission, configurable budget framework or other-family cap edits.
+
+Fixed exports: SOURCE_CURVE_DEGREE_ELEVATION_LIMITS; BaroCadSourceCurveDegreeElevationReadError; BaroCadSourceCurveDegreeElevationDiagnosticCode const/type; parseSourceCurveDegreeElevationJson; copySourceCurveDegreeElevationOwnData; sourceCurveDegreeElevationUtf8Bytes. Corresponding JsonMetrics/OwnCopyMetrics/JsonDecoded/OwnDataCopy interfaces return {value,metrics}; metric passes distinguish decoder/copy from nativework. No public profile/reader/sourceText entry is created in this private lane.
+
+Seven fixed privatecodec controls: ASCIIspaces2097153→rawUTF16BUDGET; é1048577→rawUTF8BUDGET; decodedescaped-report duplicate→JSON; one small enumerablegetter→OWNED/getter0; one small ancestorcycle→OWNED; rootArray1024 SAME denseArray1024zeros→first actual budget; rootArray8 SAME immutableASCIIstring262144→canonicalJSON+LF2097178B BUDGET. Top arrays are selected PRIVATEcodec controls, not public owned-reader inputs. Canonical cost can fail before1M occurrences; shared expansion is coupled budget evidence, not isolated work quota. Preserve actual first message/phase; no additional alias-positive or alternative size search.
+
+## Exact five future executable paths and ownership
+
+After Root published selection only, two writers work concurrently under **/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/curve-degree-elevation-private-readiness**:
+
+- Codec writer owns **private-json.ts** and **codec-static.json**. No CAD/peer imports.
+- Consumer writer owns **consumer.mjs**, **run.mjs**, **static.json**. Ordinary public CAD source and exact new private codec only.
+
+Independent reviewer owns a separately assigned external receipt only. Root alone owns baseline/pins/install/reuse/Issue/Wiki and actual FIRST. Helpers are not alone and must not revert other files. There are no product SDK/metadata/README/oldcodec/Rootbarrel/root/lock/policy writes or shared branch edits. This prose draft writes none of those five executable paths.
+
+Writers may run Node22 --check and esbuild.transform grammar only, then STATIC STOP/hash. They may not import/run target/provider/codec or bundle/type/build/browser/functions. Root runs independent static review before actual one private source flow.
+
+## One actual Root flow and fixed operational bounds
+
+Node22 heap **4096MiB**, watchdog **120 seconds**, stdout capture **4MiB**, output reserve **128MiB**, ABS_FRESH output. These are operating guards, not geometry/performance guarantees. Ordinary public source/self package resolution, ABS virtual esbuild stdin label, write:false, no aliases/oldexamples/Interop/peers/ownDIST. No import of1390/1397 private/product/example modules.
+
+Hash/fatalUTF8/decode originals once → independent A/B own copies and pure fullObject.is/source-Model-patch/coefficients/D1 checks → one matching publicvalidator per A → separately copy actual returnedreport. B-only local coordinate mutation proves isolation while A/report/original remain unchanged; no extra native call. Sign-preserving native-only compact JSON+oneLF saves equal each original result byteSHA. SAMEPROCESS saveddecode/copy adds0native; do not call it fresh PID/public reader acceptance. Then fixed3native controls and7codec controls preserve accepted references/data/pins after each refusal.
+
+Before/after baseline all trackedSHA/current44maps/old451/native/helper/original8pins/ownDISTabsence unchanged. Root records raw FIRSTstdout/stderr/exit, source graph/files/hashes, partial errors before assertions, actual direct ledger/perpass metrics/time/RSS and any bounded repair. Proposed successful8decode19copy is checked from real passes, never invented failed metrics. No installed/executed/public acceptance is borrowed from another lane.
+
+## Authentic originals144846B
+
+Donor /Users/user/.barocss-ai/v3/evidence-source-curve-degree-elevation-cad2/demo-output. Existing raw pins are retained unchanged; four whole files positive, oracle2/edit2 DATA.
+
+| File and role | Bytes | SHA256 |
+| --- | ---: | --- |
+| main.result.json (complete-native-result) | 11299 | `494d17b79e4d8afe15ab244740c22893f4771aeef1654516d6445e2925da0342` |
+| nonuniform-quartic-c0.result.json (complete-native-result) | 21269 | `63207747b932842cd43c69705068acd3b2aff0bac33eebab42ef5e2151cef7e6` |
+| edited-quartic-to-quintic.result.json (complete-native-result) | 12952 | `af0a87c34352c147f8234840359dd366b69347db3ef48a5ba59ef75d3174aa75` |
+| capacity-quadratic-21-span.result.json (complete-native-result) | 85249 | `6b3872b0aa5d4c95b51e8198a71e81b9c545018952b8c746a55fe819d5cce5d8` |
+| main.independent-coefficient-oracle.json (independent-comparison-data) | 1944 | `3d22cb401c12c9e4571c9d46aae6901ea9cdb9f2068de97c852f8c7db7fde578` |
+| nonuniform-quartic-c0.independent-coefficient-oracle.json (independent-comparison-data) | 4957 | `3bb36b049babcbe6d0b757c3297f3636397c38496f7efa1318ad7a829a55e48e` |
+| actual1134-generated-pole-edit.request.json (actual1134-edit-provenance-data) | 835 | `b5f410dc6111a83b4d30bd0c8a15227e7098a4be2da29dba952cffb58e38bca8` |
+| actual1134-generated-pole-edit.result.json (actual1134-edit-provenance-data) | 6341 | `f0a5676b9fd9f09c50243726bca618f7010806798b3fece8e54710598e4ad62b` |
+
+## Completion and future scope
+
+Private readiness requires actual4positive/3namednative outcomes/sevencodec/getter0,7directmatching attempts,8successfuldecode/19copy actual metrics, complete independently owned candidate/returnedreport/Source/Model/AST/coefficients/C0/sign/oracleDATA/editDATA/reference/file/sourceclosure and before-after immutable baseline evidence. All original source-derived expected causes are replaced by actual captured results; failures remain explicit, not forced to a success count.
+
+Public parse/read/profile/sourceText, actual emittedJS/DTS, freshprocess and browser/GPU acceptance remain **UNRUN** and need a later public before-code contract for the existing1398 card. No newIssue, provider campaign, genericBspline/Solid/globalerror/manufacturing/publication claim. #801HELD/current1254/674composed acceptance separate. Root directly maintains Issue/Wiki/nextcard. No product push/PR/npm/deploy/release.
+
+Existing16841B draft and5926B correction note remain byte-identical historical evidence. This selected contract controls old prospective setup text. No executable files/functions have started; successful Issue+Wiki publication precedes writer assignments.
+
+
+# #1398 private whole-result readiness passed
+
+Before-code Issue6103581295 / Wikiedd61721b1950b36b78bed283db39b444143f568; final selected contract16286B SHA027bd0a11ab6d4468d077453bb05de242f7f7f8504e61296906a40bce2a31807. Actual clean installed parent0f49268ae9be87debb3a8c290c34ab6189b8f762, separatecodex/issue-1398-source-curve-degree-private, baseline12102/current44dev+publishedmaps/ownDISTabsent/Node22offlinefrozeninstallFIRST0/easylogic. Completedown1390 ignored494files4730698B were losslesslyarchived/recovered/everySHA before Root removed only owned DIST and reused its clean checkout; archiveSHA2ab6fae2. Active1397 work preserved.
+
+Actual Root FIRST runner/child exit0, stderr0, NO functionalretry. Pure built-in artifact audit FIRST0 afterward; no provider/codec/flow replay. All4 main/c0/edited/capacity fullnative8 positives, independent actual REPORT-only and report-copy, original/candidate Models3/siblings/IDs/completeSources/four exclusiveASTpatches/fullgenerated/lifted/copied coefficient spans/maps/D1 guards preserved. Actual reportoriginalDegree/targetDegree3→4/4→5/4→5/2→3. Numeric-0 paths117/51/135/919, C0observation4 parameter-0/bothD1refused-c0/value:null/relative difference:null retained. Capacity43→64poles/46→68knots/21spans/85stations, no extra22-span producer witness.
+
+Three exact fresh-owned candidate controls SOURCEspace/C0degreepatch replacement5space with actual originalText+4.000/MAINfalseglobalShape true all threw actual SourceCurveDegreeElevationError/OWNED, exact 'Source Curve degree elevation: Owned source, Models, degree, chain receipts, patches, observations, counts or sizes changed', no cause. Source-derived proposed errors are now actually measured. The earlier C0draft token4 was corrected before executable code, not a runtime failure; originalpins neverchanged.
+
+Seven fixed codec controls rawUTF16/rawUTF8/decoded-reportduplicate/getter/cycle/sharedarraycombinedbudget/canonicalbudget all refused, exactactualmessages/noaddedcause/getter0. Shared1024×1024 expansion reached 'Owned canonical JSON plus newline budget exceeded' first; no occurrence-only proof. Successful8decode19copy, all11decode23copy attempts; actual7matchingvalidator calls=4positive+3nativecontrols. Internal native reconstruction does real source/coefficient/D0D1 work; directledger is not zero kernel telemetry.
+
+Four signed native-only files are byte/SHA exact to original results and SAMEPROCESS strictdecode/copy withZEROcold-native. Freshprocess/publicreader/profile/emittedDTS/build/browser remainUNRUN for1398. Every acceptedfullnative/report/original/cold/decoded and oracle-editDATA values/signs/references/inputpins retained after every refusal; actual eight distinct trees per case have28local ref pairs0 plus cross-case checks, B-only caller mutation isolated. JSONartifact cannot recreate runtime object identities.
+
+Full MAIN/C0 independentoracle ideal20+48 coefficients zero versus stored8/38 nonzero remain DATA; no storedExact flag or polynomial replay. Actual1134 request/edit pole1 x1.8→2.05 and edited-elevation source/model linkage remain fullDATA, no editor/producer call. Storedauthor104stations/D0D1attempt208/166evaluated42refused/455decimalemissions are DATA.
+
+Actual ordinary publicCADsource closure194files + dedicated externalcodecdfad9242 +ABSvirtualconsumer, Interop0/ownDIST0/enginepeers0/aliases0/oldexamples0. Before/after ALL12102trackedSHA/current44maps/oldcodec451ea4/nativeleaf89b09/helper3756/eight144846B originals exact/clean. Pureaudit independently checked fullnative/report/sourceModels/AST/coefficients/D1/DATA/sign/coldfilepins/raw10errors/callledgers/per-pass metrics/rawgraph and currentbaseline; auditnative/codec calls0.
+
+Evidence: external evidence-loader-forward-plans/curve-degree-elevation-private-first and curve-degree-elevation-private-artifact-audit-first; rawfirststdout/stderr/exit/partialreceipts/full627075B signedsummary SHAa9c3bfeef1748882450a0faf9b9b14ea78a7e3777d966e4bf2354c76b8bf99d1/sourcegraph/metafile/before/after/metrics/telemetry/saved4; codecdfad9242/consumerf46bbdc9/runner53472d3a/review7de27574/artifactf37eae46. All originals/rawhistory preserved. No public/privatefunctional FIRSTfailure occurred; beforecodeWiki firstnormalpush concurrentupstreamreject, onlyownunpublishedrebase+normalpush recorded, no productpush.
+
+Issue stays OPEN: final public contract/actual author parent and allcurrentmaps/fullREADMEsuffix must be fixed before14productpaths; source/publishedJS/strictDTS/freshPID4/refusalretention/publicprofile still need actual execution. Public contract prose preparation proceeds in parallel with existing1427 readiness planning. Currentcomposed1254/674UNRUN and801HELD separate. Integrationsole shareddevelop/root/lock/policy; no productpushPRnpmdeployrelease/GPU/Solid/globalshape/manufacturing claim. Root maintains Wiki/roadmap directly and reports majorresults to Planner.
+
+Actual private result: https://github.com/barocss/barocss/issues/1398#issuecomment-6103660754 . ONE674 tracker6103660927.
