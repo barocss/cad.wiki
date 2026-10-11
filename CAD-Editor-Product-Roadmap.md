@@ -2692,3 +2692,8 @@ Cleanparent983109b0→nativef5de9c322512c31073c77130fa5b06c8c892e5ea, onecommit/
 
 
 FinalindependentverificationSHA256c9bc1011fc8694d02a991a73a977398f854ef519b23c2bc5f624e190d1154fb4 afterALLWRITESSTOP. Exact12paths/1952protected/all399SDKsources406outputs match/publicmaps12runtime11decl/consumer0/noFallback. Immutablehandoff-1504-f5de9c32.json SHA256d8bff8ce369eb6407e97bf24ac9bb0de270294b298546f68d2134c15b0126f0b. Nativequalified; adoption/currentRootacceptancepending.
+
+
+## Next ready Canvas Curve split — #1510
+
+Before-code frozen exact12 paths/1956protected at nativef5de9c32. Existing #624 constructor+wholeDocument/readiness supportedimmutableJoinfixture PASS3/actualNode0, native pairSource in one newasset+two bodies; original2full72K/Model16 assets/revs2/5 retained. First16body→18 genuineBUDGET and wrapperfailure preserved. See [Persistent Curve Split](CAD-Editor-Persistent-Curve-Split). Three transient helpers own Root4/React5/flow1; primary styles/README2. One sameclean source/publiccompiled realCanvas/history/file flow. No fullSolid/highdegree/currentRoot/release claim. Continue without Integration wait.
