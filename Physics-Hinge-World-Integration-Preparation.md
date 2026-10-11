@@ -1,3 +1,9 @@
+## 2026-10-11: 다음 HINGE2 World의 상세 준비 선택
+
+[선택 준비 계약](Physics-Hinge-Two-Body-Pair-World-Selected-Preparation)에 API·POSTCONTACT 단계·두 관절 순서·전체 rollback·partial progress·독립 참조의 정확한 wire/오류·controls·저장·종료 기준을 정리했다. [API](Physics-Hinge-World-Selected-ABI), [controls](Physics-Hinge-World-Selected-Controls), [참조와 자료](Physics-Hinge-World-Selected-Reference)는 병렬로 준비하고 Root가 충돌을 해결한 문서다. 이전 제안의 getter/schema/budget보다 이 선택이 우선한다.
+
+기존 #1179를 사용한다. 다음 목표는 원래4 sphere/2 hinge, dt1/120,1,200단계/10초다. Native `fe89b765`의 정확한 Integration 채택은 아직 확인되지 않았다. 확인 후 새 Physics 격리 작업 공간에서 파일을 나눠 구현한다. 화면·저장·열기·복구 후속 검증은 코드 시작을 막지 않는다. 현재 문서 선택만 완료했으며 새 World 구현·수치·화면 GO는 없다. 공개 범용 엔진과 Box3D 수준의 품질 목표는 [엔진 목표](Physics-3D-Engine-Target)에 남아 있다. #1399의 실제 World NO-GO와 기존 원본 실패 증거도 유지한다.
+
 ## 2026-10-11: 분리된 모터·보고 선행 단계의 실제 결과
 
 SOURCE·반복·genuine compiled 각각14개(반환12·strict cap 거절2), native guards와 독립 protocol controls가 통과했다. 전체 JSON151기록/raw14,680B의 바이트 일치와 EOF·개수·hash를 확인한 뒤에만 저장 alias를 만들었다. 실제 exit0/4.388922083s다. 완료 자료72개 manifest `28e99bc780d2ce4e2319e637a925631002da8fdc234f8b8bc6306abc9ba2541f`, 커밋 `62188f1a`. [현재 제품 로드맵](Physics-Product-Roadmap)의 출처·과거 실패·새 호출 수를 유지한다.
