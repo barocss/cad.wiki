@@ -2661,3 +2661,8 @@ Final independent verification SHA2562c0c868b2f799d596fcf2a4c0d8076fa287c990c9d9
 ## #1497 Surface degree elevation before-code freeze
 
 ExistingNative1401/readinessFIRSTPASS2, full16/72K weightedU2→3/4patchpreservation/nativewholeDoc+codec/freshrefs; Viewer unrun. Nativeparent36d48865,8owned/disjointRoot4/React2/flow1/primaryREADME. See [Surface Degree Elevation](CAD-Editor-Surface-Degree-Elevation). Onefinalsource/publicCanvas/history/nativefileflow. OriginalUV coefficientboundary explicit/bodyretained. No generalC1/Solid/highdegreeCurveadapter/globaltoleranceclaim.
+
+
+## #1491 actual local adoption
+
+Native120e4e1b→36d48865 adopted at a20ee1e378cffb4acfccb78cd7c1c0b59380680e, actualmergeparentc6ed2f7618cfbb9ab4aba0c329993c245e1c420e. Read-onlylocalGit independently checked exact9paths/allnativeblobs/1948protectedunchanged acrossmerge; receiptSHA9f47287adca5f3516be3c557a2764fae97f4ef786b17a44925927054628e642d. No oldgate replay/ACK/nativehandoffrepeat. Stage merged; integration validation pending. CurrentRoot1254/674/release remain separate. Owned parent36 retained on nextSurfaceDegree1497branch after all1491dist/proofs preserved.

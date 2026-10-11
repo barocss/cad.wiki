@@ -50,3 +50,8 @@ Current Editor dist76 files/1131916B was copied to external evidence and indepen
 
 
 Final independent verification SHA2562c0c868b2f799d596fcf2a4c0d8076fa287c990c9d9a6306edfd4d74b5a2ed84 after ALL EXTERNAL WRITES STOPPED. Exact9owned/1948protected,394SDKsources/401outputs allmatch; publicmaps12/11/consumer0/noFallback. Immutable handoff-1491-36d48865.json SHA256a3c43666569a6dcc3fce7e9a8b0da74b8687727185372d89315d8f4aa6925ed2. Adoption/currentRoot acceptance remain pending.
+
+
+## #1491 actual local adoption
+
+Native120e4e1b→36d48865 adopted at a20ee1e378cffb4acfccb78cd7c1c0b59380680e, actualmergeparentc6ed2f7618cfbb9ab4aba0c329993c245e1c420e. Read-onlylocalGit independently checked exact9paths/allnativeblobs/1948protectedunchanged acrossmerge; receiptSHA9f47287adca5f3516be3c557a2764fae97f4ef786b17a44925927054628e642d. No oldgate replay/ACK/nativehandoffrepeat. Stage merged; integration validation pending. CurrentRoot1254/674/release remain separate. Owned parent36 retained on nextSurfaceDegree1497branch after all1491dist/proofs preserved.
