@@ -668,3 +668,14 @@ Executed summary:
 Full native evidence: `/Users/user/.barocss-ai/v3/evidence-paired-roof-difference-body-cad2`. First failures, if present, are preserved. Native success, integration adoption and consumer acceptance are separate states.
 
 Integration/GPU/Loader native notices: delivery tools accepted. Recipient use, consumer checks and actual integration adoption remain separate. No product push/PR/release or old campaign.
+
+
+## Independent fixed-head source adoption
+
+# #1544 verified local source adoption
+
+Native `8a306dbd45ec9b5840da775a7e17155255b87c22` was adopted at fixed local develop commit `86b1d7aeba0591eda0d09e79225af6ed20bdf9e8`. Actual Integration acknowledgement was received. CAD2 independently checked48 entries: four complete new files byte exact, two exact additive CAD index/README suffixes, and42 inherited source SHA256 values unchanged. All48 match. Native execution was not repeated.
+
+Native affected build0/ONE source lifecycle retry3flow0 remains the executed evidence. Actual lower27/40, upper261/320, difference9/64 mm3; conservation0. Full6 images/12 pairs/8 links, cold reconstruction/current public API,44 refusals/27nonnoop owned mutations/getter0 passed. All three initial failed flows and demo-only repairs are preserved; the bounded footprint probe remains distinct.
+
+This completes the constructive difference profile and source adoption scope of1544. Strict common originalB/footprint/unitaxes/positive whole Bernstein roof gap only. General Boolean, pinched/crossing roofs, arbitrary Body queries, native renderer/manufacturing/release remain unsupported or unrun. GPU/Loader consumer checks and current integrated UI/file/recovery checks remain separate under existing1254/674 tracking. No new codec, no product push/PR/release, no old campaign. Evidence: `/Users/user/.barocss-ai/v3/evidence-paired-roof-difference-body-cad2`.
