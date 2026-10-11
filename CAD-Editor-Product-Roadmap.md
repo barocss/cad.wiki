@@ -2656,3 +2656,8 @@ Native adopted parent120e4e1b → clean child36d4886522bb924fcd838415847bb21b8ce
 
 
 Final independent verification SHA2562c0c868b2f799d596fcf2a4c0d8076fa287c990c9d9a6306edfd4d74b5a2ed84 after ALL EXTERNAL WRITES STOPPED. Exact9owned/1948protected,394SDKsources/401outputs allmatch; publicmaps12/11/consumer0/noFallback. Immutable handoff-1491-36d48865.json SHA256a3c43666569a6dcc3fce7e9a8b0da74b8687727185372d89315d8f4aa6925ed2. Adoption/currentRoot acceptance remain pending.
+
+
+## #1497 Surface degree elevation before-code freeze
+
+ExistingNative1401/readinessFIRSTPASS2, full16/72K weightedU2→3/4patchpreservation/nativewholeDoc+codec/freshrefs; Viewer unrun. Nativeparent36d48865,8owned/disjointRoot4/React2/flow1/primaryREADME. See [Surface Degree Elevation](CAD-Editor-Surface-Degree-Elevation). Onefinalsource/publicCanvas/history/nativefileflow. OriginalUV coefficientboundary explicit/bodyretained. No generalC1/Solid/highdegreeCurveadapter/globaltoleranceclaim.
