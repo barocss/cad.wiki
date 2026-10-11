@@ -1,3 +1,9 @@
+## #1450 privateFIRST complete, public implementation selected before code
+
+PrivateFIRST0/no retry:2whole+4native+7codec/getter0/7decode16copy/6matching/56mutablepairs0/signedcold2byteSHAexact/coldnative0; complete original+twoBody/source/proof/lineage/numeric signs retained. PurefileauditFIRST0/707738Object.is/696negativezeros. Pre-FIRST keyorder-association and generatedSourceLF assumption corrections recorded, initialbytes kept. Finalstaticreview completed afterFIRSTstart and saysso. [Public selected contract](Loader-Translated-Strip-Plane-Split-Public-Selected-Contract): sameactualddbd parent/full49→50/14paths/8originals5688499B/12MiB4M/Read4+native6/separateREPORT, public24attempt12eligible. Publicfunctions remainUNRUN at selection. Threewriters SDK/verifier/typeDATA, Rootserialmetadata/FIRST/gates/Git/audit/Wiki.
+
+Current1254/674composedUI/SaveOpen/recoveryUNRUN/801HELD; productpush/PR/npm/deploy/releaseUNRUN. Existingplanned1487and1463remain; native1485futureassessment isqueuedwithpendingactualadoption.
+
 ## #1450 private contract selected before code
 
 Existing Issue1450 now selects fixedparent ddbd947b852fa709e91b2f7c9510c0061e35ce86, clean installed source-onlyauthor12868/full49/noDIST. [Private selected contract](Loader-Translated-Strip-Plane-Split-Private-Selected-Contract): wholeResult6/report-only,8originals5688499B/2positive+DATA6, dedicated12MiB4M strictcodec and4native+7codec controls. Preserve source-qualified original and two output Bodies/proofs/topology/numeric signs. Exact per-original ordered preservation is separate from key-membership Object.is DATA association because actual saved association keys have different order; no normalization.
