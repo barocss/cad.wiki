@@ -1,3 +1,12 @@
+## #1517 next author prepared; executable contract still pending
+
+Selected existing A-only Face reader, not a new duplicate. Actual clean isolated author `/Users/user/.codex/worktrees/paired-uv-split-faces-loader-1517/barocss`, branch `codex/issue-1517-paired-uv-faces-private`, parent **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2**. This integrated parent contains the exact CAD1511 provider and separately adopted1519 B provider; the reader remains A-only. It does not contain unadopted1505 reader code, which is not a runtime prerequisite for1517.
+
+Root Node22 offline frozen install FIRST0. Preparation captures13028 tracked file pins,51 full Interop maps, fullREADME228928B and no own CAD/Interop DIST. Baseline `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1517-private-author-preparation-baseline.json`; actual install stdout/stderr/exit/execution receipts `1517-install-root-first.*`. No native/codec/reader/SDK/build/type/browser execution follows from this preparation. Root must freeze the exact private population, quotas, report/error schema and original input pins in Issue AND Wiki before executable writers. Then separate helpers can implement codec, consumer/verifier and audit/types concurrently; Root executes actual FIRST proofs. Keep4originalfiles297032B/whole11/originalA semantics,1517 existing detailed plan and1525 distinct B card. Native1505READY/adoptionpending;1342CLOSED,composed1254/674pending/801HELD.
+
+
+---
+
 [Issue1517](https://github.com/barocss/barocss/issues/1517). Root-created advance contract; author/profile/private/public UNSELECTED/UNRUN.
 
 # Planned: read complete saved paired original-UV complementary Face results
