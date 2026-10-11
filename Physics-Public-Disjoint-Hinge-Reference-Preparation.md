@@ -1,3 +1,5 @@
+> 추가 선택: [저장 입력·참조 경계](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)가 POSTCONTACT/전체 참조, exact11키 wire, 부모 reply provenance의 아래 제안보다 우선한다.
+
 > 준비 문서다. [Root 선택 계약](Physics-Public-Disjoint-Hinge-Selected-Preparation)이 아래 초안보다 우선한다. 구현·새 모델 실행·공개 GO는 아직 없다.
 
 # #1489 independent identity/order reference — BEFORE-CODE draft
