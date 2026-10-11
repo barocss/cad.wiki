@@ -1,6 +1,6 @@
-# Two-hinge recorded-frame Viewer consumer — planned next scope
+# Two-hinge recorded-frame Viewer consumer — selected scope and native result
 
-Parent remains #1179, with #660 engine family open. This is preparation, not implementation or screen acceptance. Numerical SOURCE, repeat and genuine compiled-dependency graphs are terminal at 1200 steps each (consumer a341f222, actual exit0/503.032437667 s). Actual input/export provenance and independent data audits are preserved separately. No numerical campaign is repeated by the Viewer consumer.
+Parent remains #1179, with #660 engine family open. The selected native recorded-frame screen flow is now complete. Current Integration acceptance remains pending. Numerical SOURCE, repeat and genuine compiled-dependency graphs are terminal at 1200 steps each (consumer a341f222, actual exit0/503.032437667 s). Actual input/export provenance and independent data audits are preserved separately. No numerical campaign is repeated by the Viewer consumer.
 
 ## Start conditions
 
@@ -31,3 +31,7 @@ This can prove the native recorded-frame Viewer consumer and display/lifecycle m
 The saved-data consumer now starts in separate managed Physics workspace `physics-hinge-recorded-viewer` at immutable native f40123da0eedb19245688557f865e1beb09d47ef. Own only NEW `examples/physics-rigid-hinge-velocity-world-reference/viewer/**`; original nine-commit/133-path native handoff stays immutable. Integration8f263693 still lacks native adoption. Public Viewer dependencies already exist at this base; no Physics/World imports or calculations are needed to consume authenticated archived frames. This is independent native consumer preparation, not integration acceptance.
 
 Selected contract: version1/1201 frames, original IDs and SI units, per-frame native offset/length/hash plus body bits/negative-zero witnesses; whole frame validation before submission; explicit display-unknown on context loss; explicit restored Reset; fixed1280x900 native flow source+genuinecompiled, five pose cursors, GPU pixels/screenshots, Play/Pause/Reset/natural10s stop and disposal. Freeze complete source/provider/data/emitted closure before launch. Data extraction has12MB derived-output bound and no physical replay. Record actual provider builds separately. Existing #1179 owns scope; no duplicate Issue or Planner update. All browser/build outcomes remain unmeasured at selection.
+
+## 2026-10-11 native completion
+
+[Actual source and genuine compiled Viewer result](Physics-Hinge-World-Recorded-Viewer-Result) passed at clean9330df8f. Final evidence ba4f06835ffc47438378712246295f152603b4f5 adds only evidence, full source freeze unchanged. Four distinct bodies, five pose cursors, three pixel hashes/source-compiled parity, exact1200-frame natural playback, UI pause/step/reset, actual context loss/restore/explicitReset and zero-resource disposal passed. The first optional-peer build/cache failures and bounded isolated recovery remain. Exact new range f401..ba4 is4commits/73NEWviewerpaths; immutable World range a59..f401 remains separate. Integrationddbd947 has no f401 ancestry. Public HINGE2 remains refused, full1179/660OPEN, current composed674/1254pending. No physical campaign rerun or product publication.

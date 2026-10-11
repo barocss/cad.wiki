@@ -1242,3 +1242,9 @@ Owner finishes native provenance/handoff, then freezes the existing two-hinge Wo
 ### Recorded HINGE2 Viewer execution selected — 2026-10-11
 
 #1179 continues with an independent saved-frame Viewer consumer after native numerical GO. Separate worktree at f401 protects the pending immutable native handoff. Only new viewer subdirectory files, existing public Viewer APIs and authenticated frames; no World calls. [Selected execution contract and gates](Physics-Hinge-World-Recorded-Viewer-Preparation). Actual native adoption and #674/#1254 composed validation remain pending; source/compiled screen flow is not yet measured.
+
+## 2026-10-11 기록 재생 Viewer 검증 완료
+
+[기존 #1179의 실제 화면 결과](Physics-Hinge-World-Recorded-Viewer-Result)가 소스와 실제 컴파일 의존성에서 모두 통과했다. 원래 물체4개·관절2개의 기록을 표시한다. 자세5개와 픽셀3개, 1,200프레임 재생, 일시 정지·한 프레임·처음, 실제 WebGL 손실·복구·명시적 초기화, 자원 해제를 확인했다. 물리 계산은 재실행하지 않았다.
+
+실제 실행9330df8f, 최종 증거ba4f06835ffc47438378712246295f152603b4f5다. f401 이후4커밋·신규viewer경로73개이며, 기존 World9커밋·133경로는 그대로 유지한다. Integrationddbd947에는 f401 채택이 아직 없다. 공개 World의 HINGE2 거절과 전체#1179/#660 OPEN은 유지한다. 현재 통합 화면·저장·열기·복구는#674/#1254의 후속 검증이다. 새 중복 이슈는 만들지 않았다.
