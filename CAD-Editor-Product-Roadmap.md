@@ -4,6 +4,8 @@ The human reaffirmed: "상용 cad editor 에 준하는 스펙을 가져야한다
 
 Acceptance must cover sketch constraints; closed Solid modeling and Boolean/fillet/chamfer; direct Canvas manipulation and precise selection/snap; persistent feature edits with reliable Undo/Redo; file interoperability; large-model performance and resource lifetime; save, reopen and recovery. Each capability needs actual engine authority, UI behavior, native files and bounded executed evidence. Record unsupported or provider-blocked cases explicitly and route through existing ownership. Commercial parity is OPEN, including actual whole Solid GPU/Viewer and integrated #1254/#674/recovery checks. Continue ready owned work without waiting adoption, while selecting larger modeling dependencies alongside compact UI improvements. No completion date or Autodesk/Plasticity parity is asserted from the current leaf results.
 
+The human also explicitly requires high usability for tools inside the Canvas: "canvas 내부에 있는 툴의 사용성도 엄청 높여야해". Canvas tool usability is a first-class acceptance requirement: coherent selected-object context and command location, adequate real hit targets, visible drag/snap feedback, keyboard access, reliable Escape/cancel/complete, low model occlusion, stable tools during camera/viewport changes, and actual1440/1000 pointer+keyboard evidence. Current QWER/Isolate/Degree/Reversal absolute stacks are a concrete next UI assessment. Do not count a smaller font or more floating buttons as usability acceptance; preserve actual guards/Source/Viewer/history and pair tool consolidation with the continuing modeling roadmap.
+
 ## Current document-editing and Solid roadmap — 2026-10-11
 
 ### Explicit conserved Split consumer
