@@ -45,3 +45,11 @@ Header inspection reads only own format/version/profile descriptors and ordinary
 ## READY actual provider and implementation parent before code
 
 Actual1498 serial adoption d3af43cf7241ee970050bb8ee98cf63c5a622ccc is now available. Read-only all-four native path/mode/blob audit preserves the retry result and firstfailure; no gate replay. Exact clean implementation parent d3af43cf7241ee970050bb8ee98cf63c5a622ccc. The initial PLANNED text remains history; #1502 is now READY source implementation, no unrelated provider wait.
+
+## Native #1502 completion — 2026-10-11
+
+Clean exact accepted parent `d3af43cf7241ee970050bb8ee98cf63c5a622ccc` -> native `17d04240bb1b7707976075c63d4f8be177074d88`, one commit/four owned GPU/example paths. [Native completion receipt](https://github.com/barocss/barocss/issues/1502#issuecomment-6106738233); immutable all-path modes/blobs/results in `/Users/user/.barocss-ai/v3/evidence-material-discrete-evaluation-gpu/immutable-handoff.json`. Sole Integration handoff delivered once; native sampling, serial adoption, actual consumer use and publication remain separate.
+
+FIRST affected build/syntax/ONE source-bundle/emitted/public sample/original-file/genuine-cold flow all exit0. Actual30 independent samples/52 refusals/getters0/12 exact raw reflections/145 runtime exports(parent144+1)/two new types/30 cold rows. Full result103424 bytes, SHA256`196487c655f9aac7831f5cd4b1dc63181fb1b5253969de19f5f4466f6f80b1b0`. Pregate static parameter/descriptor authoring fixes preceded FIRST build; no executed gate failure/retry. Original source+overrides reconstruct in cold child; saved IR/sample are observations. Old public evaluator declarations, old arithmetic operation order and new-profile rejection preserved inside the ONE flow; compiler/shaders unchanged.
+
+Actual binary64 authored color only. Valid aggregate2MiB/runtime defensive overflow remain unforced; no instrumented branch visits/GL/browser/F32 parity/binding/texture/light/native-file/UI/consumer/publication claim. Root plus three scoped helpers implemented disjoint paths; final evidence belongs to root. Next owned preparation deepens existing#1184 authored resource/sample boundary; no additional READY authoring gap or new duplicate Issue established. Held consumers and old browser evidence remain intact.

@@ -202,3 +202,24 @@ One future bounded flow can use one shared opaque2x2 image with four midrange te
 When the original target is genuinely permitted and the corresponding new renderer/frame profile is implemented, the SAME one acceptance adds declared UV-quarter pixel windows, real upload/sampler/program/attribute/device counts, depth, same-ID pixel update, genuine late allocation/upload refusal with prior full-frame/resource retention, cold originals remount, loss/dispose and live console. Standard-sRGB decode/mix/output expectations must be independently declared for the selected profile. Native Surface consumption additionally requires exact source-domain/native UV01 pairing, display pose/world normal/TEN association and consumer frame contracts; general texture proof alone cannot certify it. No route via another browser/port/tool/proxy is proposed.
 
 Private preparation complete; writes stopped.
+
+
+## #1184 next authored resource/sample preparation — PLANNED, 2026-10-11
+
+Owner Execute GPU; reuse this existing card. Native#1502 sampling is complete and handed once; the next authoring assessment found no additional justified READY source feature. Existing locals, pure float/color functions, nested mix, arithmetic, discrete selection and Scene generation already cover their delivered composition controls. Vectors/noise/chains remain PLANNED without an actual caller-specific admitted/refused control pair. Do not create speculative duplicate cards.
+
+Actual existing provider: CPU texture catalog native1cde4b44 adopted`b09ed33bc43b20f38dea59809e52b0fc92c2d2bb`. prepareEngineTextureBindings admits complete scene0 and companion0, opaqueRGBA8/sRGB/bottom-left/nearest/clamp, eighttextures/32bindings/dimensions1..1024/aggregate4194304 original pixel slots. Existing exact binding `{materialId,textureId}` permits one texture per material and texture sharing. Numeric Material uniforms do not name resources; current Material parser has no sampler declaration or sample node. Renderer source61d68692 and prepared fixturef03f9502/receipt6095845750 are real isolated implementation/preparation, with graphics UNRUN. No adoption or pixels inferred from that source.
+
+Smallest proposed compiler-only composition: one source-owned sampler alias per material, two bounded scalar U/V expressions and a linear-color sample result. Source carries alias, never URL/imagebytes/GLhandle/catalog authority. A distinct recursive IR/profile would retain complete original source, declared alias and genuine sample node children; reconstruction admits aliases/type/range/all expanded branches before trusted lowering. Proposed text output includes expression, numeric-uniform layout, sampler layout and decode-helper text. Existing locals/mix supply sampled-color blending; no vectors, resource registry, multi-texture binding or pure-function sampler capture needed. This is a proposal, NOT accepted syntax/API or a READY implementation.
+
+Exact open gates before code:
+
+1. Declaration/sample spelling, ordering/name collisions, public DTO/API/profile and source spans remain unselected.
+2. Choose authored alias-to-texture identity versus explicit external join; preserve companion0 and actual material/texture identities. Existing one-texture binding is a constraint, not an invented generalized producer.
+3. Proposed first target is genericEngineUV with standard piecewise sRGBdecode. NativeUV01 legacygamma2.2 ABI remains a separate contract; no colourspace substitution.
+4. Freeze coordinate domain/trustedclamp semantics while preserving original UV values and dimensionless units.
+5. Freeze declaration/sample/function-expansion charges, input/IR/text caps and errors/precedence/copies.
+6. Freeze generated helper/sampler names and later device-unit budget; no GL acceptance or resource lifetime inferred.
+7. Execute one genuinely new current fixed-texture composition control versus proposed authored sample refusal before selecting a minimum compiler gap. Static absence alone is not executed user acceptance. No such new control ran during1502; preserve old1184 receipts rather than replay.
+
+Future ONE acceptance: shared opaque2x2 checkerboard resource, authored sample mixed with literal color, independent source/IR/layout/standard-sRGB helper expectations, ordinary-source/emitted imports, full original source/catalog files and genuine cold reconstruction. Alias/type/forgedIR/work refusals retain previous originals/files. Compiler/resource-reference text alone is this stage; catalog joining/upload/linkedprogram/pixels/rollback/loss/disposal/original-target browser policy remain separate. Scope candidate only isolated GPU compiler module/additive index/docs and one new owned example, exact paths/contracts freeze before code. No current claims are transferred; no product/code change, newIssue/Planner notification/heldconsumer wake/model/cadence/release change.
