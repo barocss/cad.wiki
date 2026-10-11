@@ -1,3 +1,9 @@
+## CURRENT #1480 original native pointer navigation — frozen before code
+
+[#1480](https://github.com/barocss/barocss/issues/1480) implements #529 UI-02 in the existing NativeReplacement File/IGES host with public #844 pointer controls. Three independent readiness/duplicate audits complete; no matching OPEN host card. Exact FOUR example paths, parentf4a5358f: new pointer-navigation.js/app.js/index.html/README.md. Strict three callbacks/isIdle/cached four-field snapshot/defaultOFF/native-only/Object.is scope/capture cancellation/success-only source invalidation/touch-action restoration/narrow camera refresh preserve original reports, caches, File intents and focus. Source+ALLcompiled real gestures/recoverable wheel/fatal two-blit/loss/cleanup still UNRUN. Full contract: [Viewer-Original-Native-Pointer-Navigation](Viewer-Original-Native-Pointer-Navigation).
+
+Fresh fixed shared8f263693 lacks1466/1473 new helpers/source adoption receipts, bothOPEN/native-complete only. This does not block independent native code. CurrentRoot1254/674 numerical/build/UI/File/recovery/graphics/release remain separate. No shared WIP, product push/PR/npm or denied graphics target retry.
+
 ## #1473 selected original raw D1 properties — qualified native composite complete
 
 [Qualified receipt6105918557](https://github.com/barocss/barocss/issues/1473#issuecomment-6105918557) binds clean **f4a5358f58e9793cbf024304a94e5ed35da1e74e**, direct1466native0a65381e. EXACT FOUR NativeReplacement example paths194+/6-: newselected-native-derivatives.js/appHTMLREADME. BEFORE1473/Wiki98438e0088 froze source/Model/currentselection/inputfirst strictcopies/onepublicD1/rawresult/UIlifetimes. No SDK/provider/renderer/oldhelper changes. Existing517otherGPU/CADworkspace/Face/editor derivatives remain distinct.
