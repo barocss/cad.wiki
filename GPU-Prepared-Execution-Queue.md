@@ -4,6 +4,8 @@ This page turns the roadmap into prepared work while runtime dependencies are pe
 
 ## Execute GPU continuation checkpoint — 2026-10-11
 
+#1502 is actually adopted23321ac563f7ec5335d755239534d0a17da303d2, [ALLfour nativeblob audit6106780614](https://github.com/barocss/barocss/issues/1502#issuecomment-6106780614), no native replay/resend. Immediate next READY ownedsource stage is child#1508 one EngineUVtexturealias/sample compiler from actualfixedtexture vs refusedauthoredsource controls, with exact [[GPU-Engine-UV-Texture-Material-Selected-Contract]] beforecode. Existing1184 runtimegraphics and1018/1019 consumer/frame gates are preserved. Owner1507 shaderreference assessment proceeds independently without forcedbackend/order change. Earlier pending/PLANNED snapshots below are historical.
+
 ## Native #1502 completion — 2026-10-11
 
 Clean exact accepted parent `d3af43cf7241ee970050bb8ee98cf63c5a622ccc` -> native `17d04240bb1b7707976075c63d4f8be177074d88`, one commit/four owned GPU/example paths. [Native completion receipt](https://github.com/barocss/barocss/issues/1502#issuecomment-6106738233); immutable all-path modes/blobs/results in `/Users/user/.barocss-ai/v3/evidence-material-discrete-evaluation-gpu/immutable-handoff.json`. Sole Integration handoff delivered once; native sampling, serial adoption, actual consumer use and publication remain separate.
