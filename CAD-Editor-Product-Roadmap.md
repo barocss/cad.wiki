@@ -2782,3 +2782,8 @@ Next ready work is Canvas Make reversed Curve copy, audited existing-capability 
 
 Completion: https://github.com/barocss/barocss/issues/1515#issuecomment-6107357078
 Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-object-labels/handoff-1515-9a57f8d5.json SHA256 a4d2ece67ca6bc3b7d70887c3a0b071eda0451ebd9c5b762a0230d261ec90146. ONE Integration delivery follows.
+
+
+## Next Canvas reversed Curve copy — #1520
+
+1515native9a57f8dqualified/ONEhandoff delivered; actualadoption/integratedacceptance separate. ExistingNativewide reverse+wholevalidator FIRSTCPUa93b5271PASS2/actual0/fullboth72KModel16Sources/revs2&5retained/newSource232B independentassetbody. Before-code9paths/1967protected; private discretecommand/nativeparameterendpointdirection overlay/currentwholeViewport/atomicstructuralhistory/files. See [Reversed Curve copy](CAD-Editor-Reversed-Curve-Copy). Root4/React2/flow1/primary2 threehelpers; continuewithoutadoptionwait. NoSource-inplace reversal/automaticJoin/reparameterization/highdegree/Solid/currentRoot/release claim.
