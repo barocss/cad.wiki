@@ -1,5 +1,13 @@
 # Plasticity-Level CAD Engine Target
 
+## Paired-roof material difference — #1544 native and adopted
+
+[#1544](https://github.com/barocss/barocss/issues/1544) is now implemented in native `8a306dbd45ec9b5840da775a7e17155255b87c22` from `43a0879595e333776327d56b4cbaa39266a12818` and locally adopted at `86b1d7aeba0591eda0d09e79225af6ed20bdf9e8`. Read-only source audit found four commits, six aggregate paths, four new files byte exact, current barrel/README plus exact 440/1968-byte suffixes, and all 42 protected hashes retained. All 199 final artifact sizes/hashes and author adoption48/48 agree. Earlier before-code and unmeasured-volume statements below are historical.
+
+Actual regularized upper-minus-lower output has a new B-band Model5, three ruled closures, 8 vertices / 12 edges / 6 Faces / 24 Uses, six whole images, twelve edge pairs and eight links. Native measured volumes are `27/40 + 9/64 = 261/320 mm³`, with zero conservation residual. FIRST and retries1/2 built but failed the flow; all partial artifacts remain. Only demo control/oracle repairs preceded final retry3 build0/flow0. Actual44 refusals/27 non-noop ownership controls/getter0 and Float0 remain bounded native evidence, not global quality.
+
+Supported common footprint and strictly positive full roof gap only. Crossing/pinch/variable footprint/general Boolean remain under #535/#536/#537. New variable-floor query/consumer support needs its own real provider; never cast #1544 into the #1537 constant-floor classifier. All129 requirements and eight stages remain. Display/current integrated1254/674/file/release are separate and unrun. New own STL candidate #1559 is secondary and owner-selected, not a forced CAD execution order.
+
 ## Exact source-defined World membership — #1537
 
 The restricted paired material Body now has exact point classification in original World **mm**. Native `75068c86 → 43a0879595e333776327d56b4cbaa39266a12818`, [FIRST qualification](https://github.com/barocss/barocss/issues/1537#issuecomment-6108336974), is adopted at `1d449551ad78da4d2993871662bbeb4324ff2753`; [author availability](https://github.com/barocss/barocss/issues/1537#issuecomment-6108409348). Root matched the five-path delta, three new blobs and full current CAD index/README prefixes plus native suffixes. Status: **merged; integration validation pending**. All84 native artifact pins match; no producer execution was replayed.
