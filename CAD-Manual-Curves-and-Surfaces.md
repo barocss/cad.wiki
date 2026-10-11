@@ -1516,3 +1516,14 @@ Main actual request1026/result23653UTF8; whole result envelopes1/2MiB and own1M 
 Native completion only; Integration adoption, renderer/Loader/current-root/SaveOpen/recovery remain separate. Initial profile is a unit-weight two-pole +X Line at Y=Z=0 with positive-zero unit basis and bounded width. No arbitrary-direction/curved offset, Graph, Body/Solid, global error/G1G2/manufacturing or direct Face extrusion claim. Parent531 remains open. Integration may adopt this exact immutable two-commit delta once and notify the local SHA immediately.
 
 [Native completion](https://github.com/barocss/barocss/issues/1417#issuecomment-6103575661). Native handoff notices were tool-accepted by Integration and Planner. Actual local adoption remains pending.
+
+
+#1417 local adoption verified
+
+Integration adopted the exact two-commit native range `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` → `6817bbaefc5eb9861206cce0c47f0ce07abbd948` at local develop `07dcddff5794734f37a2f5a1416c55ea860fba1a`. Its actual acknowledgement was received. Fixed local Git inspection confirms both new files match native bytes, README/index native suffixes are retained, and all nine inherited providers remain unchanged. Thirteen checks are recorded in `/Users/user/.barocss-ai/v3/evidence-line-width-face-cad2/adoption.json`.
+
+Initial c1b22a1b build0/flow1 remains preserved with11 partial files and full runtime/logs. The demo-only source parser bridge repair at6817bbae keeps the public operator unchanged; SAME retry1 build/flow passed0/0. Actual width5 forward→ONLYwidth8 forward→separate width8 reverse, full original context/Model3/Model5 sources, authored request/cold rebuild and all eight public names remain qualified. There are42 refusals,18 OWNED, zero getter calls and real request/source cap guards. Complete-result2MiB overflow remains explicitly untested.
+
+This closes only the bounded unit-weight two-pole +X Line/centerY=Z=0 owned width Face leaf. Parent531 remains open. General offsets, direct Face extrusion, Graph, Body/Solid, global error/G1G2/manufacturing and later renderer/Loader/current-root/UI/SaveOpen/recovery/publication stay separate. Direct original Face extrusion and the existing1426 seeded Surface intersection candidate are in read-only preparation; no next product code is authorized yet.
+
+[Verified local adoption](https://github.com/barocss/barocss/issues/1417#issuecomment-6103610878). Both adoption notices were tool-accepted.

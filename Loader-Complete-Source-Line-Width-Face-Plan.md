@@ -1,0 +1,63 @@
+# Loader complete saved Source Line width Face plan
+
+Tracked Issue: https://github.com/barocss/barocss/issues/1427
+
+# Complete saved Source Line width Face reader
+
+Status **PLANNED; all new consumer functions UNRUN**. Native CAD #1417 is available at exact7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95→6817bbaefc5eb9861206cce0c47f0ce07abbd948(two commits/four CAD+demo paths). Integration adoption is pending. Root directly owns this Loader Issue/Wiki. Existing #1397 native complete and #1398 parallel private work retain priority. This card is advance planning of a real later reader; no new native Face/width kernel is needed.
+
+## User outcome
+
+A caller loads the complete saved native width-intent result as owned CPU data. It retains the original complete Source/Model/Line, exact width/options, full real Ruled and Convex Face receipts, all three source namespaces, World/UV/Use topology and the actual independent validation report. Width5→8 forward is distinct from the separate width8 reverse witness. Geometry source alone cannot restore Face topology/orientation. A support Surface/rectangle or derived source is not a complete Face receipt.
+
+Proposed optional entry @barocss/cad-interop/source-line-width-face with parseBaroCadSourceLineWidthFace(text:string) and readBaroCadSourceLineWidthFace(input:unknown). Proposed Read4 native/validationReport/profile/sourceText. Exact supplied native7 request/originalModel/originalCurve/ruled/face/bindings/report. Public validateSourceLineWidthFace returns REPORT only, reconstructs from complete request once and compares full retained data; preserve its real class/code/message/cause. Caller native and returned report are independently copied. No URL/bytes/autodetect/serializer/dispose/provider invocation API. Ordinary neutral entry requires no Three/Babylon/Pixi runtime peer. Renderer adapters remain separate.
+
+## Available authority and limits
+
+Actual native source-line-width-face.ts and index expose build/validate/Error/codes and Request/Options/Report/Result. Request5 source/sourceVersion0/curveId/widthMM/options; Options6 with lower/upper/surface/loop IDs, four actual boundary IDs and real ConvexFace options. Result7 above. Report schema barocss-source-line-width-face-report/version0. Root selects installed clean author parent with these exact native blobs and ordinary public exports before private execution. Git object availability is not installed/executed acceptance.
+
+Native profile unit-weight degree1/two-pole +X Line with positive-zero unit basis[0,0,1,1], Y=Z numeric0, coordinateabs≤10000, represented length≥1e-6mm. Centered width[1e-6,10000]mm, half-width and represented offsets exact. Arbitrary direction/curved offset/center/domain are unsupported. Real affine-corner provider failure remains possible inside scalar bounds; preserve FACE cause, no endpoint snap or repair.
+
+Native request1MiB/result2MiB UTF8 AND UTF16 compact signed JSON+oneLF, values1M/depth64/array8192/record64/key128/string262144. Original and derived Source0 each262144, originalModel≤16, all old ruled/Face guards unchanged. Proposed dedicated Loader strict codec2MiB/1M copied by family names/context only from actual qualified-body-json.ts451ea4. No larger byte/string cap, configurable quota framework or inherited-codec edits. Private measuring before final public contract must confirm actual direct errors and guard order. Native result-envelope overflow is explicitly UNTESTED by producer; reader boundary controls do not manufacture a producer overflow witness.
+
+Retain Model counts3/3/5, original unrelated siblings only in originalModel, actual26 unique generated roles counted once. Equal original/Ruled Model names are legal: identity is qualified by retained sourceField/modelField/context and actual Model.name. Both support references retain bit equality. Actual canonical four boundary slots differ from traversal rank. Natural upper/left Curve directions remain unchanged; reverse Face Use order/senses act once. Full12 World/UV/nativeD1 bindings, four pcurves/edges/vertices/Uses/loop/Face stay retained. All original X/Z/basis/weights/signedzero and request rawsource bits stay unchanged.
+
+Stored wrapper compile1+Ruled1+boundary4+Convex1=7 direct delegations and inherited counts9 observations/12 bindings/Model3/5 are DATA. Whole validator internal reconstruction does real work; reader direct-call arithmetic is not zero kernel telemetry. Diagnostic area500→800 is an axis-product diagnostic, no Solid/globalerror/material certificate. Native Face constructed/incidenceValid true remains distinct from topologyCertified/solid/globalShape/globalBinary64/G1G2/manufacturing/editorDisplay/persistentBinding/publication false.
+
+## Actual input files — nine originals75408B
+
+Donor evidence-line-width-face-cad2/demo-output.retry1. Literal bytes/SHA independently checked against native output-manifest.json before planning; no producer/import/codec/validator execution. Three complete result files are the ONLY whole positive donors. Three authored requests and MAIN three cold Models are DATA only, never additional admissions.
+
+| File | Role | Bytes | SHA256 |
+| --- | --- | ---: | --- |
+| main-width5-forward-face-model5-cold-model.json | request/cold-Model DATA | 740 | a2b44b4fcc7ca509c9116cc0a28408fe47eafa326e4c957b1296ed40cbac826a |
+| main-width5-forward-original-cold-model.json | request/cold-Model DATA | 511 | 7d240936120b7ed313226333e693e1ebe15d067317e6343e530e29471384c326 |
+| main-width5-forward-request.json | request/cold-Model DATA | 1026 | 2851478ca16cb6bc2beb425d073f38fc755da9ee17b4a06bf72464b11be54c5f |
+| main-width5-forward-result.json | whole-native | 23653 | 0fdfa9a61f735a154f8d83b630199897ebdb378a0b644fdce0a4b3ab57d2bf36 |
+| main-width5-forward-ruled-model3-cold-model.json | request/cold-Model DATA | 505 | 726016f9fa1bc5a5c617ca6205fb7411e65825778a2ed590c0f87a1af3ae944b |
+| width8-forward-only-width-edit-request.json | request/cold-Model DATA | 1026 | ce9ed15202ca1e4dda3fd9014a4fe5ee025b7ec905c09c7ca9d58c01a898e6f7 |
+| width8-forward-only-width-edit-result.json | whole-native | 23419 | 8f5381fca1429da5bd62824bf03426e99e7adaf05e24196abc33cfeeacd0264c |
+| width8-reverse-separate-request.json | request/cold-Model DATA | 1026 | f156f3e77815c7090524a9d51ba83c32927c0f5713ae0a74d4bad1a7dd36b3be |
+| width8-reverse-separate-result.json | whole-native | 23502 | 862c9fb8a000ca0677cf529c4f18b5222e5d3028394e46ccd8e8334c62049b4f |
+
+Whole negative-zero counts are MAIN4/width8forward4/reverse76. Full original request Source identical across three cases; width changes only5→8 first, then orientation forward→reverse separately. Request/rawsource/native parents/Models/context/pcurves/topology/report remain exact. No rational/oracle/evaluator/editor/request rebuild or topology inference is part of this input audit.
+
+## Proposed bounded verification
+
+Private preparation: strictdecode and independent A/B copies of each3original, ONE matching whole validator per candidate, independently copy actual returned report; signed native-only save and SAMEPROCESS decode/copy0native. Expected6successfuldecode/15copy(6A/B+3report+3cold+3negativeprep), maximum6matching calls=3positive+3fixednegative. Actual counters/error class/cause are measured, not prefilled. Three proposed non-noop controls: MAINruled.source appendspace; MAINbindings.boundaries[0].traversalIndex altered to another rank; MAINreport.quality.solidfalse→true. Exact error expectations are SOURCE-derivedUNRUN until private FIRST; preserve unexpected phase and stop, no alternate mutation campaign. Seven small prior codec controls/rawUTF16/rawUTF8/decodedduplicate/getter/cycle/combinedoccurrence-canonical/canonical; actual canonical-first phase separate from work-only claim.
+
+Later public: each3case originalparse→ownedread→native-onlysignedsave→publicparse=9primary positives; actual separatePID child parsesall3savedfiles once. Proposed public early controls INPUT2/SCHEMA3 plus7codec+3native=15refusals. Proposed combined12success/15refusal/27attempt/15eligiblewhole calls,36primary+3child mutable pairs0; no crossprocess66ref claim. Four normative Read fields and full supplied native7/realREPORT/frozenprofile/sourceText/signedbits compared, accepted whole data/refsets/original9pins+saved3 retained after every refusal. Successful native/request/report and cold DATA preserve full Object.is. Exact public profile/messages/names/counts/metadata suffix finalized BEFORE implementation.
+
+Root source FIRST precedes ownDIST, ABSentry/ordinarypublicCAD and newcodec/0runtimepeers/no olddemo/privateproducer imports. Five affected CADbuild/type+Interopbuild/type/lint gates, actualpublishConfigJS+strictselectedDTS/no sourcefallback, separate actualfreshPID3/source-emitted fullvalue+file comparison and scoped Git hashes. CPU reader scope needs no fabricated browser/GPU pass; future renderer adapters need their own observed GPU proof.
+
+## Ownership and start conditions
+
+Proposed exact15 product paths under packages/barocss-cad-interop: SDK2 src/source-line-width-face.ts+source-line-width-face-json.ts; Rootpackage.json+README2; examples source-line-width-face-native-verify.mjs+source-line-width-face-native-contract.ts2; examples/source-line-width-face-native-data/nine filenames above. No CAD/barrel/root-lock-policy/dependency/peer/version/oldreader edits. Preserve all CURRENTauthor dev+published maps and full READMEprefix; add only optionalpair+measuredsuffix. Do not freeze an old43/44/45 map count for a future author.
+
+Start only after exactCAD1417 native adoption or explicitly selected executable native parent, actual leaf/helper/publicexports/dependencies available, clean isolated author baseline/identity/Node22offlineinstall/ownDISTabsent, allnine rawpins fixed, privateactualoutcomes and beforecodeIssue+Wiki final public selection. Dependency pending does not block detailed Issue/Wiki planning. #1398/1397 ownership preserved. Two disjoint SDK/verifier/typeDATA writers may proceed inparallel after selection; Rootmetadata/firstfunction/build/type/filechecks/commits serial. Integrationalone shareddevelop/root/lock/policy. No new permanentchat.
+
+Done when exactparent→child/allowed15paths/fullcurrentmaps/README/alloriginalpins and actual private/public/source/published/DTS/freshprocess/refusal-retention evidence are recorded in thisIssue and ONE#674comment; scoped exactadoption then boundedclosure, currentcomposed1254/674 UI/SaveOpen/recovery separatelypending. ProducerFIRST privateparser-exportTypeError+demoonlybridge repair preserved, not replayed or reclassified as consumer failure.
+
+## Duplicate and publication status
+
+Canonical ALLstate repo:barocss/barocss titlequeries Loaderwidth and LoadersourceLine returned noexisting savedwholewidthFace reader. CAD1417 is native producer, not consumer. Existing qualifiedBody/Surfaceband/CurveLoft/IGES readers have different inputs. Recheck beforecreation. All actual newprivate/publicconsumer/bundle/build/type/browser gates UNRUN. #801HELD. No productpush/PR/npm/deploy/release, renderer/Solid/Extrude/generaloffset/globalquality claim. Planner receives creation/majorresultonly; Rootmanages Wiki/roadmap directly.
