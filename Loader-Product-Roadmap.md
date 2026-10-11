@@ -1,3 +1,7 @@
+## #1536 private contract selected BEFORE executable writers
+
+[Selected private contract](Loader-Paired-Curved-Material-Body-Private-Selected-Contract) freezes actual4d7d4d7b/cleaninstalled13117hashes/full54maps/wholeREADME235784B; complete native10/report-only matching/6qualifiedSourceimages/Model8,3,5/8V12E6F24Uses/fullpositiveinjectivePhi/exactvolume/restrictedSolidTRUE retained. Fouroriginal1555785B/sign8each; strict451family11638B03b117 plus16MiB/4M only, 2whole+3realnative+7codec/signed2cold0/refretention/rawerrors/fullbaseline/pureaudit. IssueANDWiki actualpublication precedes3disjointexternalwriters/RootsoleFIRST. AllprivatefunctionalproofUNRUN at publication; publiccontract/functionsUNSELECTED.1527CLOSED18f/1543planned/1254+674integratedpending/801HELD.
+
 ## #1527 CLOSED — exact local Integration adoption verified
 
 Root independently audited actual SINGLE adoption **4d7d4d7b5934d4a60ba1795e39c05ca53eb07582 → 18f132959fe25b6d4cf9fcc1a0724ba8cdf65438**, native SINGLE **eccd0e99a337821df25cb83e3a31113f09fd1624 → bbd6481b78d19aa2fc36fde3d1d9d26d3fec69b6**. Exact10 scoped paths; eight new files byte/mode equal to native. All actual54 development and published maps, order and nonmap metadata remain, plus one optional `paired-surface-uv-face-classification-result` →55. Adopted1517A/1525B/1505 remain. Whole actual README235784+2538 exact native suffix→238322B SHA21c717f4852266993f89dea3cfa2a1ed2f2f546681679deb8e1b61d41285b787. Unowned Git paths unchanged; actual adoption is an ancestor of local develop. Native578 compiled files5935347B retained live.
