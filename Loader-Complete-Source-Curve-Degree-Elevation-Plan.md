@@ -1,10 +1,14 @@
-# Loader planned contract
+# Loader complete-source Curve degree elevation contract
 
 Tracked Issue: https://github.com/barocss/barocss/issues/1398
 
 # feat(loader): ingest complete-source Curve degree elevation receipts
 
-## State and actual user gap
+## 현재 상태
+
+공개 native 구현·SOURCE/emitted FIRST·strict publishedDTS·5gates·전체 산출물 감사 완료. Exact6e6a91df→a570044e/14paths/47maps. 정확한 로컬 채택은 대기, IssueOPEN. 상세 실제 기록6103845138을 문서 끝에서 읽는다. 아래 최초 계획을 역사로 보존하며 최신 실행 상태로 해석하지 않는다.
+
+## 최초 사전 계획 — 보존 기록
 
 PLANNED; no new Loader/private/public reader acceptance has run. A caller can later read a saved complete CAD operation result and keep original/candidate source, full Models, geometry, provenance and actual independent validation report as owned CPU data. Source/native adoption is available; it is not a consumer or renderer pass. Root owns this planned Issue and its Wiki. This is a detailed planned contract. The executable start and final public contract must be fixed before implementation.
 
@@ -335,3 +339,27 @@ Actual private result: https://github.com/barocss/barocss/issues/1398#issuecomme
 ## #1398 공개 구현 시작 계약 고정
 
 [최종 계약6103764108](https://github.com/barocss/barocss/issues/1398#issuecomment-6103764108), [선택 명세](Loader-Source-Curve-Degree-Elevation-Public-Selected-Contract). 실제 author6e6a91df/current12162tracked/ALL46→47maps/fullREADME216786B+1671Bsuffix/ownDISTabsent/Node22offlineinstall0. 완전한 Read4/native8와 원본8파일144846B/codecdfad9242/예정16positive15refusal31attempt19eligible/66+6refs/actualDTS를 고정했다. SDK2/verifier1/typeDATA9를 소유자가 동시에 작성하고 Rootmetadata2/actualFIRST/gates/commit은 순서대로 진행한다. 구현·공개 실행은 아직 UNRUN이다.
+
+## #1398 public native implementation complete — exact adoption pending
+
+Final BEFORE-CODE [Issue6103764108](https://github.com/barocss/barocss/issues/1398#issuecomment-6103764108), Wiki **b1b92410d48e977a129860e36ce32f0fcbda6bf6**, selectedcontract18213B SHAea35d386f46acb8e4422dea1ea5ce85bbce6d03e6b21218349fac629891f47cc.
+
+Exact native **6e6a91df5765c8f9f059720c70e2d447b054bc5a → a570044e1c78767a8d34daa045093fae5124cb04**, branch **codex/issue-1398-source-curve-degree-public**, clean managed checkout **/Users/user/.codex/worktrees/qualified-body-babylon-1382/barocss**. ONEcommit/14ownedpaths/632additions. Three disjoint writers SDK2/verifier1/typeDATA9 implemented concurrently; Rootmetadata2/actualFIRST/5gates/Git sequential.
+
+Optional @barocss/cad-interop/source-curve-degree-elevation exports parse/read/Read/Error/DiagnosticCode. ExactlyRead4 native/validationReport/profile/sourceText; retains full suppliednative8, actual whole-validator REPORT copied separately, mutablecaller ownership, deeplyreadonly profile8limits20caps. ONE whole-validator callsite; native internal reconstruction remains real. Dedicated measured2MiB1M codec11816B dfad9242914d05e718cd6a13867ff30106ba3087068987e01da8af6b467f9633 byteexact/old451 unchanged. Direct codec errors; actual NATIVE cause is SourceCurveDegreeElevationError/OWNED/exact private measuredmessage/no deepercause. No new degree operator/serializer/renderer.
+
+Root actual **SOURCE FIRST0** before ownDIST, primaryPID27403→actualnewchild27404; **EMITTED FIRST0** actualpublishConfig JS, primaryPID38998→actualnewchild39009. Eachmode12primary+4freshchild=16success,15refusal,31attempt19eligible;66primary+6childmutablepairs0/getter0. Fourwhole MAIN/C0/EDITED/CAPACITY only; newPID child opens ALLfour byteexact signednativefiles. Original8pins144846B unchanged. Privatecold SAMEPROCESS0native history remains separate.
+
+Complete source/emitted signed summaries are **byte-identical1068718B SHA b0be0708ae22dc90d92be22cce691fad2e72f890ccb89b202799f01f38f84d2d**. Fullnative/report/profile/sourceText/Models3+3/AST4/coefficientResult+allmaps/observations/nullableD1/flags/numeric-0 preserved. Original/source outputdegree3→4,4→5,4→5,2→3; zero paths117/51/135/919. C0degree originalText+4.000→5 and observation4 bothD1refused/null preserved. Oracle2/editor2 remain comparisonDATA only; ideal68zero versus stored8/38nonzero, actual1134x1.8→2.05 association intact, no storedExactflag or provider/oracle/editor replay. Storednativeauthor104observations/208D0+208D1/166evaluated42refused/455decimalemissions are DATA.
+
+Exactly15controls: INPUT2/SCHEMA3/codec7/native3. Both public RECORD quota controls actually refuse BUDGET **Owned canonical JSON plus newline budget exceeded**, no isolatedoccurrenceclaim. After eachrefusal accepted completevalues/signs/refsets/profile/text/DATA/original8/saved4 retain. Raw provisionalfailure receipt saved before expectation assertions, finalacceptedRetainedtrue.
+
+Actual sourcegraph197ownsource/0DIST; emitted197ownDIST/0source, primary+child graphs each/0runtimepeers/noaliases/oldprivateexamples. Strict selectedactualpublished **187ownDTS**, diagnostics0/sourcefallback0/all47published pairs. Five affected CADbuild/type+Interopbuild/type/lint **FIRST0**. Pure full savedartifact **FIRST0** validates22986Object.is comparisons/1641signedzero comparisons; native/codec/provider/build/type execution0 in the audit.
+
+ALL12160unownedtrackedSHA unchanged, priorALL46dev+published maps preserved→47/othermanifestfields unchanged/fullREADME216786B+exact1671Bsuffix6765837f4aebc7562edf822c3a39c22b3979ed5b833c7461f4fba7684bbf4267. Pre/final14pins same, postcommit14blobs exact, actual512compiledfiles pinned and kept live. Rawcommands/stdout/stderr/exit/telemetry/graphs/publishedtypes/files/wholeaudits retained under evidence-loader-forward-plans/1398-public-{source,emitted,artifact-audit}-first plus nativehandoff/fileaudits/staticreviews.
+
+No actual publicfunction/build/type/lint/artifact FIRSTfailure or retry. Private/public earlierproseC0typo and static preparatory developadvance/lowercase-message guard/ownDistAbsent field-name corrections occurred before relevant execution and were preserved in writerreceipts; no alternatecontrols or hidden function retries. First Wiki normalpush concurrency rejections/rebase history retained separately.
+
+Integration alone reconciles exact14path delta into ALLthen-currentmaps/fullREADME, and records exact adoption. Native implementation complete; Issue remainsOPEN until bounded exact adoption/closure. Currentcomposed1254/674 UI/SaveOpen/recovery UNRUN, #801HELD. No productpush/PR/npm/deploy/release/GL/globalshape/Solid/manufacturing certificate. Root manages Wiki/roadmap; next independent prepared Loader1427 remainsplanned with full9pins/requestModelSourceFace contract.
+
+Actual native Issue: https://github.com/barocss/barocss/issues/1398#issuecomment-6103845138 ; ONE6746103660927.
