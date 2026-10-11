@@ -1,5 +1,11 @@
 # Renderer creation, updates, readback and cleanup
 
+## Actual human initial rendering and selection — 2026-10-11
+
+[#1512 human receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107700919) records the owner using the original Codex in-app browser at127.0.0.1:52215. Pinned native `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` and audited adoption `0b22889ba2bebcdacc04e92654c03f2245949512` produced primary WebGPU ready/generation1 and explicit WebGL2 ready/generation1. Saved screenshots visibly show the same original gray Surface in both canvases. Six trusted actual identity hits select `material_authoring_native/original_rational_panel`; seven later trusted background misses clear to null. Host Clear is recorded separately. Root's read-only audit matched both complete pasted outputs, all three screenshot hashes and served asset hashes; it inspected the saved images without navigating or probing the target.
+
+This qualifies bounded initial mount, visible rendering and physical Surface selection/background clear from human-driven evidence. Reported limits are browser values, not Root device queries or saturation tests. The blank third canvas is not fallback proof. Raw pixel/tolerance, parameter/material/camera/light/pose updates, resize/invalid-frame retention, original-file reopen/recompile/remount, genuine startup fallback, loss/late failure, lifetime/driver cleanup, fresh browser and named consumers remain UNRUN. Automated same-target policy denial and the separate relay HEAD refusal remain preserved; successful manual use does not restore automated access. #1512/milestone1 stay OPEN, default/profile/support remain unchanged and publication is unqualified. Earlier static UNRUN banners and dated status blocks are preparation history; these exact observed stages are now qualified.
+
 ## 2026-10-08 native parameter iso-Curve overlay654 — planned/assigned
 
 [654](https://github.com/barocss/barocss/issues/654) frozen/assigned/dispatched ONCE to existingGPU from integrated651 `26485dae2b2c611af81e149f143ab8343d0efad9`. Ready dependency is completed own-native621 `extractSurfaceIsoCurve(surface,{fixedAxis,parameter,curveId})` and coherent646/647/652/643. Independent native653 material mesh is not required for this scope; duplicate search found native/old standalone foundations but no coherent Part-scene overlay.
