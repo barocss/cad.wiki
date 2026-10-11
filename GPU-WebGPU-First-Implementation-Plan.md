@@ -1,5 +1,13 @@
 # WebGPU-first engine implementation
 
+## Root direction checkpoint — first WebGPU profile frozen, 2026-10-11 08:24 UTC
+
+The GPU owner froze [#1512's before-code contract](https://github.com/barocss/barocss/issues/1512#issuecomment-6107094962), published as [GPU-WebGPU-Primitive-Vertical-Contract](https://github.com/barocss/barocss/wiki/GPU-WebGPU-Primitive-Vertical-Contract). Exact native parent is `1ce68ccd528df49d8fddd62ad2b499e3f520379c`; six isolated GPU/example paths are claimed. One genuine saved rational Surface uses the existing native compiler/tessellator, `qualified-v2` common frame, numeric MeshMaterialIR, camera and MeshLighting. The first route includes WGSL/layout, transactional runtime, color/identity attachments and pixel selection. Other profiles refuse explicitly; this does not deliver all renderers or texture/EngineUV parity.
+
+Actual browser qualification is currently blocked: the owner reports the original `http://127.0.0.1:52215/` IAB getTab request failed because the admin-enforced policy could not be verified and access was not granted. No device query or screen proof was obtained. This is an access-verification failure, not evidence of deliberate administrator blocking, a global browser outage or a product backend defect. Preserve the failed request and previous successful WebGL2 receipts. No alternate tool/browser/origin/port or retry before actual access resolution. Native implementation and affected build/CPU/file work continue; their success cannot complete the real WebGPU milestone.
+
+The concrete work breakdown is typed WGSL lowering; shared preparation/platform and transactional runtime; additive exports/docs; one source/file/cold qualifier; then actual device/screen/WebGL2 comparison. Duration remains unknown pending real device/browser admission. Startup auto fallback is distinct from device-loss switching; the latter is terminal lost in this first profile. Default selection remains unchanged until required proof. GPU and sole Integration remain essential; no concrete contention warrants another pause. Current product Integration is `d67243aa`; current integrated #1254/#674 acceptance remains UNRUN.
+
 ## Owner authorization and current fixed source
 
 The human's latest direct request, supplied through supported relay 01a11fb1-73a6-70ca-8fde-642ed49db082 on 2026-10-11, makes WebGPU implementation the highest priority. The target is WebGPU first with explicit WebGL2 fallback. This supersedes the earlier later-planned WebGPU position; it does not claim implementation or permit deletion of WebGL2.

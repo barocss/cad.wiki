@@ -1,5 +1,13 @@
 # CAD Product Roadmap
 
+## Root direction checkpoint — paired original-UV Face contract frozen, 2026-10-11 08:24 UTC
+
+CAD2 now implements OPEN [#1511](https://github.com/barocss/barocss/issues/1511) under its published [selected contract](https://github.com/barocss/barocss/wiki/CAD-Paired-UV-Complementary-Split-Faces-Selected-Contract), Wiki native `f157c0c`. This advances original-UV complementary embedded Faces on A's declared `[-1,.5]` U window and full V interval: 6 vertices, 7 World edges, 2 Faces and 8 Uses with opposite shared-cut orientation. One actual Source0/Model8 holds original A plus seven World Curves. Dimensionless UV DTOs and all complete #1499 A/B source/Model/UV authority remain separate and preserved.
+
+The former World-model proof interface gap is resolved before code: the private proof receives the complete adopted World source/Model8 and each Edge's actual qualified source reference. It must verify whole zero Surface/pcurve composition residuals and native graph closure; an old sampled tolerance or Model5 cast does not establish this certificate. Exact UV fractions 9/8 + 15/8 = 3 are parameter-domain areas, not physical area or material volume. Native build/flow/file/consumer completion is not yet established.
+
+Outside-U remainder, B-side Faces, sewn Body/material classification and general Boolean remain tracked under #535/#536/#537. All 129 requirements, eight stages and later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain intact. The current Issue already covers the useful next action; no new Issue or imposed FIFO is needed.
+
 ## Root direction checkpoint — exact paired curved intersection, 2026-10-11
 
 [#1499](https://github.com/barocss/barocss/issues/1499) is CLOSED after bounded native `d5decae7468f24f06d697db8cfc7aa2096e85487` → FIRST `897eab3f8d8b40ccc0ffd1c503807a516fcfb524` → demo-only repair `8d8eda4b391928efc446f8978f3eef83510d268b`, adopted once at `3527c952428d1fb0ed5771a3d496296dab3d06ea`. [Native proof](https://github.com/barocss/barocss/issues/1499#issuecomment-6106761280) and [author fixed adoption](https://github.com/barocss/barocss/issues/1499#issuecomment-6106800501) remain separate from current integrated and consumer execution.
