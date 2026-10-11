@@ -1,3 +1,7 @@
+## #1444 공개 구현 시작 계약
+
+Private 첫 실행0. 자료 감사 첫 실패는 사례 이름 비교 오류이며, 비교 한 줄 수정 후 retry1PASS0(37615값/985음수0 비교). 성공한 읽기 흐름 재실행 없음. [공개 시작 계약](Loader-Paired-Surface-Branch-Public-Selected-Contract). 실제 부모c052fcd, Source-only clean author12794파일, 전체48맵→49. 정확한11경로와 원본5개221431B, Read4, 4MiB1M 한도, 오류·Source/emitted·새PID·타입 검증을 고정했다. SDK/검증기/타입·DATA를 병렬 작성한다. 공개 실행은 아직 UNRUN이다. #801HELD, 통합 UI/SaveOpen/recovery와 npm 배포는 별도다.
+
 ## #1444 private implementation selected before code
 
 Actual integrated parent c052fcd0714a6396e34a49b0328f6446051d9118. Clean author codex/issue-1444-paired-surface-branch-private; Node22 offline install FIRST0; 12794 tracked file pins and all48 maps unchanged; own CAD/Interop DIST absent. [Selected contract](Loader-Paired-Surface-Branch-Private-Selected-Contract). Dedicated4MiB1M codec and complete Result4, Models3+3, UV/chart/history/report retained. Three disjoint helpers; Root alone executes FIRST. Private functions UNRUN; public SDK contract remains separate. #801 HELD, composed #1254/#674 checks UNRUN.
