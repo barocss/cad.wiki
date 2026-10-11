@@ -1174,3 +1174,12 @@ All four runtime slots are used: root manages source freezes/evidence/roadmap; o
 ## #1298 planned capsule world transaction consumer
 
 [#1298 contract](Physics-Rigid-Capsule-Face-World-Reference) is the next CCD step after1280selectedfaceGO. It preserves original.1/.2m capsule,100m/s, finite.002mwall, onefullstep/twohalfsteps and acceptedcopy/error/time/CCD/contactfields. Exact1280adoption and source-difference/API/errorfreeze precede implementation. It is independent of contact1264 and hinge1294. General/angular/frictionCCD,10s/Viewer/cost/publicAPI remainseparate gates. No newworldresult is claimed.
+## Completed detached hinge semantics and remaining World stability — 2026-10-11
+
+The current #1179 continuation is actually terminal: PID19901/controller19890 absent, saved receipt exit0/4.388922083s/stderr0. RESULT.md records SOURCE/repeat/genuinecompiled each12 returns/two strict-cap refusals and full JSON/raw parity. Historical genuineCAP and nativeREST output were reused; only failed REST reference evaluation and missing stages ran. worldCreated/worldStepped/publicEngineQualified remain false. Original missing stderr remains missing; separate jointReport adapter diagnostic and prelaunch filename collision/native0/ref0 are preserved. No physical law/input/cap/gate changed.
+
+#1399 is our own CPU Physics experiment. Actual drift/tilt and finite-floor failures remain NUMERICAL_NO_GO_WORLD. Known source applies64 velocity sweeps then a position-only stage with orientation/velocity/angular-velocity unchanged. Saved positive position lambda and zero final floor-contact impulse have different units; they are not equivalent forces. Angular support, discrete-gap/position support and lever-arm consistency after translation are investigation targets, not proven causes. No NVIDIA PhysX defect, physical fix or successfulWorld follows from the adapter repair.
+
+Owner finishes native provenance/handoff, then freezes the existing two-hinge World phase/reference/error/observer/storage contract before its actual new run, retaining originalfixture/1200step gates. Do not restart the completed continuation, replay genuineREST or relax stability criteria. Full1179/660 remain OPEN.
+
+---
