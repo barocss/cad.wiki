@@ -1,3 +1,9 @@
+## #1525 private contract selected before executable code
+
+[Selected B private contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes cleaninstalled88e5/13052tracked/52maps/README231027B/noDIST, fullResult11/report-only Bmatching/native4MiB request/16MiB4M strictcodec. It retains originalB source_b/objectIndex2/newWorld0/properU[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/originalXZ proof/nativeNormalY DATA, bothfullSources/Models/UVs/35taggedouterD1 and MAIN/EDIT UVregions9/4. Fouroriginal301212B eachsign4; bounded2whole+3native+7codec/signed2samecold0/fullretention/baseline/purefileaudit. AllfunctionsUNRUN at publication; IssueANDWiki precede three disjointwriters/RootsoleFIRST. Initialmetadata pathKeyError anddraftquoteSyntaxError preserved, no functionalfailure.1517CLOSEDexact2b9/1527membershipplanned/composed1254/674pending/801HELD.
+
+---
+
 ## #1517 CLOSED — exact local adoption verified
 
 Root independently verified actual single-parent adoption **87b2ad3f9a7bcb40d391a61e3764c39f57c63242 → 2b9cbb2cf56b1f34c25fe80fcd094c3acc8d3af5**, native **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2 → 9190aee46473d31fbb2cc9d4618f378f4783c9b9**. EXACT10 paths/new8 byte+mode equal. Full actual README231027B+2336B native suffix→233363B SHA330e3938b69ac7cfacb50053775c4f09bb6aafc7891d84b7cb6fb6edc4de394f. All52 prior development/published maps and order/non-map metadata retained, including1505 entry; optional53rd added. Unowned Git paths unchanged by adoption. Native562 built files5736559B remain live. Evidence `E/1517-exact-adoption-audit.json` is a pure immutable Git/file audit, no successful native/reader/type/build replay.
