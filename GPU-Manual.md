@@ -1,5 +1,18 @@
 # GPU feature manual
 
+## Authored EngineUV WGSL program: local source adoption — #1184
+
+[Native receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107947012) qualifies `1616443f67e8601069f448d8e49f391316a998f1 → 00fce5591fec7357bad4530668657356235cf496`: four owned paths, FIRST affected build/syntax and one source/emitted/original-file/fresh-process flow passed. Six admissions, 20 refusals, getter0 and 158 exports are native evidence. Sole Integration adopted the immutable delta once at `87b2ad3f9a7bcb40d391a61e3764c39f57c63242`, parent `88e5d43758074358dd9887d9b14a1c2634d8c15a`. [Adoption receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107997442). Root independently verified the two new files and the exact native index/README suffixes over the preserved current prefixes, all four modes and the exact four-path delta. Status: **merged; integration validation pending**. Source availability does not qualify device execution, texture pixels, generic fallback or publication. Full #1184 remains OPEN.
+
+Use the new public `lowerEngineUVTextureProgramWGSL(originalMaterialIR)` on the native build with the complete authored `EngineUVTextureMaterialIR`. It returns `LoweredEngineUVTextureProgramWGSL`, including trusted vertex/fragment code and fixed layout metadata. Caller-lowered text, forged IR and callbacks are not accepted. Saved code is an observation: the actual cold-file flow recompiles the original scene/catalog/CSS/overrides before generating it again.
+
+```ts
+const program = lowerEngineUVTextureProgramWGSL(originalMaterialIR);
+```
+
+The bounded profile is authored opaque unlit position+UV: column-major world/view/projection, one GL-to-WebGPU depth conversion, unchanged V, standard sampled sRGB decode/output encode and direct uint identity. Frame/material/draw sizes are 128/64/80 bytes in three bind groups. Color is attachment0 `rgba8unorm`; identity is attachment1 `r32uint`, with token0 reserved for background. It adds no normal/light/tint, native-mm conversion, token-map implementation or generic fallback. Complete-module64KiB and signed-result2MiB limits are selected; valid-source saturation was not forced. Actual shader-module/pipeline/bindings/uploads/interpolation/pixels/identity mapping/updates/file runtime/fallback/loss/lifetime/consumer checks remain UNRUN. See the [maintained runtime preparation](GPU-Engine-UV-Texture-Bindings-Preparation). #1512's separately observed human legacy-Surface render/select/clear and pending pixel receipt retain their own scope; the default/profile is unchanged.
+
+
 ## Actual human initial rendering and selection — 2026-10-11
 
 [#1512 human receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107700919) records the owner using the original Codex in-app browser at127.0.0.1:52215. Pinned native `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` and audited adoption `0b22889ba2bebcdacc04e92654c03f2245949512` produced primary WebGPU ready/generation1 and explicit WebGL2 ready/generation1. Saved screenshots visibly show the same original gray Surface in both canvases. Six trusted actual identity hits select `material_authoring_native/original_rational_panel`; seven later trusted background misses clear to null. Host Clear is recorded separately. Root's read-only audit matched both complete pasted outputs, all three screenshot hashes and served asset hashes; it inspected the saved images without navigating or probing the target.

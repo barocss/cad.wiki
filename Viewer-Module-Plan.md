@@ -1,3 +1,7 @@
+## Viewer native selected Curve length complete — 2026-10-11
+
+[#1530 qualified native receipt](https://github.com/barocss/barocss/issues/1530#issuecomment-6107997820): native1a02f6faf3795ab34b6b3e148514ecc366e051e3, exactfourexamplepaths280+/14-, real selectedwholeSource0/File/IGES Curve original-mm estimate/heuristicerror/fullrealpublicdocreport;5FIRST/source7cases36refusals/physical7/lossboth/fatalCPUretention/CLI0/1context7zeroGL0/localhooks0/INITIALFINAL13-41358819-2-24/processesclosed. [Contract and completion](Viewer-Original-Native-Selected-Curve-Length). No newSDK/provider/solver/publication. Exact1530sourceadoption stillunqualified/OPEN/currentRoot1254/674runtime-release separate. #1518 exact sourceadoption remains qualified/alreadyCLOSED. Continue next ready owned roadmap after focusedexistingIssues/Wiki/publicsource audit, without approval/currentUI wait; no nominal helpercard/automaticD2/oldcampaign/deniedtarget retry.
+
 ## Current owned next task — selected original Curve length
 
 [#1530](https://github.com/barocss/barocss/issues/1530) is frozen before code at native f171e7d8. [Exact contract](Viewer-Original-Native-Selected-Curve-Length). Current File/IGES selected-Curve whole native-mm length estimate and heuristic error; real whole-source document/ref composition through existing public CAD APIs. Four example-only paths; no SDK/provider/solver/new geometry. Source/ALLpublish actual CPU/UI/loss/fatal-retention gates still UNRUN. #1518 exact source adoption independently qualified; currentRoot1254/674 runtime/release remains separate.
