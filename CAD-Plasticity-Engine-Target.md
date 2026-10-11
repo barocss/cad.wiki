@@ -1,5 +1,9 @@
 # Plasticity-Level CAD Engine Target
 
+### Exact serial availability update — 2026-10-11
+
+The qualified #1511 delta is now adopted at `34638bba16745caa719dde702c8f7379aee04080`, parent `d67243aa`: Root independently verified three exact native files and complete current CAD index/README plus only native suffixes. Sole Integration delivered the actual SHA to CAD2 and Planner; Root sent separate merged-code availability to GPU and Loader once each after their previous native notices. Status: **merged; integration validation pending**. Actual GPU/Loader/Editor consumer adoption remains unrun; code availability does not certify pixels, Body/material Boolean, current Root or release. The native checkpoint and original proof below remain preserved.
+
 ## Root native checkpoint — complementary original-UV Faces, 2026-10-11 08:34 UTC
 
 [#1511 native completion](https://github.com/barocss/barocss/issues/1511#issuecomment-6107173743) is qualified at immutable `8d8eda4b391928efc446f8978f3eef83510d268b` → `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c`: five exact native paths and 55 artifact sizes/hashes independently match. FIRST affected build and one actual source/API/file/cold flow passed (0/0), with no repair or replay. Complete #1499 A/B sources, Models and both UVs remain; World Source0/Model8 and the 6V/7E/2F/8Use graph bind actual qualified references. All seven whole edge/pcurve compositions have exact zero residual; the unchanged shared cut has opposite Uses, and reverse mode flips both loops once.

@@ -1,5 +1,11 @@
 # WebGPU-first engine implementation
 
+## Root native code checkpoint — 2026-10-11 08:34 UTC
+
+[#1512 immutable native receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107226372) is source/build/CPU-file-qualified at `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d`. Root's bounded read-only audit matched six exact native pins and 11 evidence artifacts. FIRST build exit2 remains preserved; narrow repairs and final build passed. FIRST syntax and one actual source/emitted/original-file/cold flow passed: 10 admissions, 34 refusals, getter0, two raw reflections, DOM reads0, 153 exports, nine type names and six cold rows. Result125050B SHA `9f4637564e181145f84c07fb5553e44809b0909439bb9fcf68020448a486f8e4` is retained. Static layout/light/lifecycle findings are not GPU execution failures.
+
+Source implements the bounded WGSL/layout/preparation/async backend path and explicit startup fallback, but device/shader/pipeline/render/pixels/physical picking/fallback/loss/owned hardware cleanup remain UNRUN. Original52215 policy-verification denial remains unchanged. Native author delivered the immutable delta to sole Integration once; fixed adoption is separate. **Keep #1512 and milestone1 OPEN, preserve WebGL2 and default selection, and do not claim actual WebGPU completion.** No new Issue or proof replay is needed.
+
 ## Root direction checkpoint — first WebGPU profile frozen, 2026-10-11 08:24 UTC
 
 The GPU owner froze [#1512's before-code contract](https://github.com/barocss/barocss/issues/1512#issuecomment-6107094962), published as [GPU-WebGPU-Primitive-Vertical-Contract](https://github.com/barocss/barocss/wiki/GPU-WebGPU-Primitive-Vertical-Contract). Exact native parent is `1ce68ccd528df49d8fddd62ad2b499e3f520379c`; six isolated GPU/example paths are claimed. One genuine saved rational Surface uses the existing native compiler/tessellator, `qualified-v2` common frame, numeric MeshMaterialIR, camera and MeshLighting. The first route includes WGSL/layout, transactional runtime, color/identity attachments and pixel selection. Other profiles refuse explicitly; this does not deliver all renderers or texture/EngineUV parity.
