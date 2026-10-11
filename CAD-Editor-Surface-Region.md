@@ -40,3 +40,8 @@ Publiccheckpoint maps12runtime/11decl/consumer0/noSourcefallback.81Editordistfil
 
 
 FinalindependentverificationSHA256c9bc1011fc8694d02a991a73a977398f854ef519b23c2bc5f624e190d1154fb4 afterALLWRITESSTOP. Exact12paths/1952protected/all399SDKsources406outputs match/publicmaps12runtime11decl/consumer0/noFallback. Immutablehandoff-1504-f5de9c32.json SHA256d8bff8ce369eb6407e97bf24ac9bb0de270294b298546f68d2134c15b0126f0b. Nativequalified; adoption/currentRootacceptancepending.
+
+
+## Actual local adoption — #1504
+
+Native983109b0→f5de9c32 adoptedat49dd0620b27baa5b4b1a0006a2d842b1bf2384cf, actualmergeparentd1a52b89b615c8e0e1acb4038ae12de838477510. Read-onlyONEscopedtree independently verified exact12paths/allnativeblobs/1952protectedunchanged across actualmerge. Receipt evidence-cad-editor-surface-region/adoption-locally-verified.json SHA256 f945ea21fdbbe016818f23ff157a23e072e676624fec3dc496e42bbc5fceb3d4. No nativegate replay/routineACK/secondhandoff. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release and fullSolid remain separate. OwnednextCurveSplit1510 continues fromnativef5de while all priorproofs/dist remain preserved.
