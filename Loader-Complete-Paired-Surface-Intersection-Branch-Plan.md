@@ -1,3 +1,7 @@
+## #1444 private implementation selected before code
+
+Actual integrated parent c052fcd0714a6396e34a49b0328f6446051d9118. Clean author codex/issue-1444-paired-surface-branch-private; Node22 offline install FIRST0; 12794 tracked file pins and all48 maps unchanged; own CAD/Interop DIST absent. [Selected contract](Loader-Paired-Surface-Branch-Private-Selected-Contract). Dedicated4MiB1M codec and complete Result4, Models3+3, UV/chart/history/report retained. Three disjoint helpers; Root alone executes FIRST. Private functions UNRUN; public SDK contract remains separate. #801 HELD, composed #1254/#674 checks UNRUN.
+
 # #1444 paired Surface 교차 전체 저장 결과 reader 계획
 
 [Issue1444](https://github.com/barocss/barocss/issues/1444). Native1426는 actuale7bd5b93에 채택됐다. 실제 구현 부모·private/public계약은 아직선정하지 않았다. 파일·범위·시작·완료 기준을 미리기획했다. Root구현우선순위 #1427→#1383를 유지한다.
