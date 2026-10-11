@@ -1,3 +1,19 @@
+## #1444 private implementation selected before code
+
+Actual integrated parent c052fcd0714a6396e34a49b0328f6446051d9118. Clean author codex/issue-1444-paired-surface-branch-private; Node22 offline install FIRST0; 12794 tracked file pins and all48 maps unchanged; own CAD/Interop DIST absent. [Selected contract](Loader-Paired-Surface-Branch-Private-Selected-Contract). Dedicated4MiB1M codec and complete Result4, Models3+3, UV/chart/history/report retained. Three disjoint helpers; Root alone executes FIRST. Private functions UNRUN; public SDK contract remains separate. #801 HELD, composed #1254/#674 checks UNRUN.
+
+## #1383 bounded completion — exact local adoption verified
+
+Native515aabfe4b848f9eb6e9e45ba94b1e21724bfce7→62c052cda45f496d6aae5f382de36ef9057229de. ActuallocalIntegration **733428030029a65797c26e3daadcae94c4762b09→beab30e515e9559a1df6953208b7e8aad3683c5d**, exact14paths/12newblobs byteexact, fullcurrent48development+published maps→49, othermanifest fields unchanged, FULL220356B README prefix+exact2324B suffix. RootpureGit confirmed exactdelta in1383-public-exact-adoption-audit.json; no passedfunctions/gates/browser replay.
+
+NativepublicSourceCPU6passed withFIRST1onlyvirtualgraphfilelookup preserved andgraph-only+composition-onlyfinish0/CPUreplay0. ActualSource+emittedbrowser each4eligiblecalls/4guards/getter0/24positiveisolatedFaces/realU32draw5125/24originalsets peak12live0/caller0/3genuinenativeJSON+full47MBdownload/photo3savedANDviewed. EmittedNode6FIRST0/191publishedDTS diagnostics0/sourcefallback0/all98pairs;5gatesFIRST0(1lintconsolewarning0errors). PureNativeauditFIRST0 10765867values36270negativezeros andGPUauditFIRST0 16128000fullRGBA source-emittedbyteexact. WholeCPUsummary29102124B/cbf2e26c byteexact. Native524compiledoutputs allpins keptlive. Rawfirstfailures/namespacefix/originalsources/actualper-modegraphs/report/sourceText/sourcequalifiedModels16+2/F64UV/maps/counters/signs remain intact.
+
+This feature Issue meets its bounded implementation and exactlocaladoption scope. Current mergedCADSource3compiler difference is recorded; this closure does not certifycurrentRootcompiled/whole3D/Editor/Viewer/SaveOpen/recovery. Integration/current1254/674acceptance remainspending,801HELD/npm/PR/deploy/releaseUNRUN. ONE6746104344469 editedinplace. Root selects nextexisting#1444 wholepairedSurfacebranch, cleanadoptedparentc052/12794/current48/Node22install0/noDIST, nativeleaf5f7c stable; finalprivatecontractpublishedbeforecode.
+
+Historicalnativecompletion/selectedcontractsfollow.
+
+
+
 ## #1383 public native implementation complete — exact adoption pending
 
 Beforecode contract6105425800/Wikia8ca47ef; operationalNodeprepare+Rootownedserver delta6105545191/Wiki849f057. Exact immutable native **515aabfe4b848f9eb6e9e45ba94b1e21724bfce7 → 62c052cda45f496d6aae5f382de36ef9057229de**, clean **codex/issue-1383-qualified-body-pixi3d-public**, ownmanaged **/Users/user/.codex/worktrees/qualified-body-pixi3d-1383/barocss**. ONEcommit/**14files854insertions**, exact12newpaths plusfullmetadata2. Three disjointwriters and independentSTATIC reviews; Root allFIRST/functions/5gates/Git serial.
