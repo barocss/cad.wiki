@@ -1,3 +1,21 @@
+# Current #1399 continuation result — physical NO-GO and separate reporting failure
+
+Actual process is terminal. `/tmp/physics-1399-world-continuation/consumer.receipt.json` records Node22 continuation exit1 and385.08475595898926seconds; PIDs59161/controller59149 are absent. The last short chat's running wording is stale. [Exact terminal evidence](https://github.com/barocss/barocss/issues/1399#issuecomment-6103679430). No Planner physics trial or restart occurred.
+
+| Source World | Accepted steps | Actual first quality failure | World GO |
+| --- | ---: | --- | --- |
+| ALIGNED | 960 | horizontal drift1.2024224930149647m>.01m; tilt1.5714045640760788rad>1degree | false |
+| OFFSET | 315 | footprint outside finite floor | false |
+| YAW | 243 | footprint outside finite floor | false |
+
+Saved source summaries retain nearzero penetration and resolved independent reference precision. Those observations do not establish upright/contained/stable World dynamics. Original source controls/nine-row GO and original ENOSPC/initial+851prefix evidence remain immutable; source continuation results do not replace them.
+
+A subsequent distinct execution failure stops source-repeat control equality: live negativezero versus persisted positivezero through JSON.parse at continuation runnerline39. Source-repeat nine/main and compiled stages are unrun. Owner was notified once with exact receipt/process/summary evidence. Freeze a narrow reporting/provenance repair for the declared persisted representation while retaining native signed-bit evidence; continue only failed/unrun remainder. Do not restart accepted source World/controls/nine, retag incomplete work as passed or alter physical inputs/law/tolerances/budgets to erase NO-GO.
+
+#1399 stays OPEN until complete truthful source/repeat/emitted outcome/provenance is recorded. A completed bounded NO-GO experiment can be preserved without claiming public/full World GO. #1179 independent hinge-world contract preparation and the full #751/#660 physical-engine roadmap remain required. Future model selection must address measured stability/contact/containment requirements through explicit new scope, not silent gate relaxation. Viewer/force calibration/Box3D parity/global accuracy/performance/release remain separate and unproved.
+
+---
+
 ## 2026-10-11: #1399 저장 증거 수정 후 미완료 검증 재개
 
 원본 중단 기록과 물리 계산은 보존했다. 저장 코드만 수정했다. 전체 기록의 실제 바이트와 raw를 비교하고, 기록 수·길이·해시·EOF가 일치한 후 하드링크를 만든다. 실제 저장량은 device/inode 기준으로 계산한다. 기존 출력 파일에는 추가로 쓰지 않는다. 에이전트 3개가 변경 범위, 원본 증거, 저장 코드를 나눠 검토했다.
