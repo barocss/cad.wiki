@@ -1,3 +1,7 @@
+## Next #1458 selected original native parameter inspection
+
+[#1458](https://github.com/barocss/barocss/issues/1458) freezes a real NativeReplacement selected Surface/Curve explicit UV/t user workflow under529UI05/540ENG08. Existing Query always picks firstCurve/fixedparameters. WholeSource0/Model qualified publicCAD D0 keeps SDK measurement state unchanged. ExactFOURexamplepaths on clean1d0b4ad6; beforecode scope in [[Viewer-Selected-Original-Native-Point]]. Actual SDK hidingselectedgeometry clearsselection, so newreport clears; no hiddenretainedtarget. AlreadyselectedCPUref remainsqueryableafterloss/unavailable. Code/newactual not yet executed. No newSDK/provider/firstmaterial/Physics substitute.
+
 ## Qualified native File Open completion — 2026-10-11
 
 [#1421 qualified native receipt6104295084](https://github.com/barocss/barocss/issues/1421#issuecomment-6104295084). Own CLEAN1d0b4ad652f11eb39fbf897666e834c4c01ac85f/direct5e71037b. EXACT FOUR existing NativeReplacementexamplepaths383+/14-: newiges-file-open.js/appHTMLREADME. Earlier2-runtimeCAD1403alignment is an author prerequisite; sharedalreadyadoptedb63a851f, so SoleIntegration adoptsONLY FOURfeaturepaths/no dependencyhistoryreplay. Beforecode6104115702/Wiki41e096e6 +generatedSelect/CPUqueryamend6104137219/69913c7.

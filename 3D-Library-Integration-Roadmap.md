@@ -1,5 +1,15 @@
 # Integration roadmap and continuous delivery
 
+## Existing Work resumption — 2026-10-11 03:59 UTC owner request
+
+The supported owner transcript requests resuming existing barocss owners after usage recovery. Root delivered once to all14 current registered owners: GPU/CAD2/Loader/Canvas2D/Viewer/Physics, CAD Editor/Render Editor, Manual/Integration, Render/Render Stream/UI Compiler/UI Runtime. Delivery acceptance, explicit ACK and actual work remain separate; existing active turns are not restarted. Existing barocss-editor stop, browser/security denials, Yorkie deferral, model-call approval and publication gates remain unchanged.
+
+Twelve owners showed active resumption at the first post-delivery snapshot. Canvas2D returned the same remote-compaction context exhaustion in the original Work; this is independent of usage. Do not repeatedly retry, clear history or create another Work without the required owner decision. Integration returned transport request e133e633-e8e2-4b19-824e-0d4931510400; one checkpoint-preserving same-Work retry was delivered. No product build failure is inferred from either service error.
+
+At Rootc93ede74, ready native1454 (515aabfe to2f4a3091),1455 (515aabfe to8f4377ae),1179 (c8bb2281 tofe89b765),1399 (1614fdf9 tob774fbe2) and Canvas1425/1435 (ebae6a14 to946c03fe tof3cfe41a) need exact serial adoption.1179 detached motor/report GO is not World GO;1399 preserves physical NO-GOs. Canvas1435 is the separately qualified refusal repair, not a replayed original1425 success. Manual88117087 is already adoptedc93ede74;1448 knot consumer is adopted446da3bd and1429 stale decode is adopted8f6d6781. Do not reapply these.
+
+After each real adoption, notify exact native and adopted SHAs immediately and retain later1254/674 integrated checks separately. No new schedule, permanent Work, product push, PR, npm, deployment or release follows.
+
 Owner checkpoint: 2026-10-10, Asia/Seoul. Tracking: [#674](https://github.com/barocss/barocss/issues/674). Direction: [family goal #660](https://github.com/barocss/barocss/issues/660), [product vision](3D-Library-Product-Vision), [living specification](3D-Library-Specification).
 
 ## Latest owner instruction — merge first and notify, 2026-10-10
