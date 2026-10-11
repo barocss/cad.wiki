@@ -1,3 +1,13 @@
+## 2026-10-11: #1179 힌지 모터·반력 보고 14개 검증 완료
+
+**지정된 분리 모델의 모터·보고 의미가 통과했다.** SOURCE·반복·실제 컴파일 경로에서 각각 원래14개 사례(반환12·상한 거절2)가 독립 참조와 일치했다. 전체151개 기록과 raw14,680B도 경로 간에 일치했다. 실제 continuation exit0/4.388922083s, stderr0이다. 월드의 accepted step·10초 시뮬레이션·Viewer·공개 엔진·Box3D 수준의 성능을 검증한 결과는 아니다.
+
+보고 소스 `13ee1b35bf764f47bf8d9eb265702ce62eab5f72` → 전체725개 고정/소비자 `95f966179dc1a3f3e6f83c45d8be534f6db90cca`, SHA256 `37d3bc4b29b275b1527f6638e1023b6868ad671a8be0cb58ae5fd55487e40fc4`. 원래 성공한 build/types와 실제548개 산출물은 재사용했다. 원래 측정 소스·새 소비자 소스를 구분한 산출물 ledger SHA256 `dba6d8dc6833c8eba440f7001e45f4e779968293b0ddddc5b73b50a566d40782`. SOURCE/반복은 실제 Physics src11·dist0, 컴파일은 src0·실제 dist11이다.
+
+통과한 SOURCE genuine과 REST의 native 출력은 다시 실행하지 않았다. 과거 native2 + 새 SOURCE12 = 논리14다. 실패한 REST의 독립 평가만 완료하고 그 뒤 case3..14를 진행했다. 원래 실패·별도 진단·실행 전 파일명 충돌도 보존했다. 마지막 충돌은 child 시작 전 native/ref0이며, 별도 로그 이름으로 수정했다. 원래 실패 stderr의 누락은 그대로 명시한다. 새 요청·stdout·stderr·drained 종료 기록은 저장했다.
+
+완료한 자료72개의 manifest SHA256 `28e99bc780d2ce4e2319e637a925631002da8fdc234f8b8bc6306abc9ba2541f`, 보존 커밋 `62188f1a`. 독립 자료·출처 감사는 진행 중이다. #1179는 원래 네 sphere·두 관절의 실제 월드 범위를 위해 OPEN으로 유지한다. 다음 계약은 motor/free를 각각 한 번 실행하고 contacts8 뒤에 pair 보정·보고를 한 번 적용하는 구조다. accepted angle 권위·POSTCONTACT 임펄스 기준·실패 시 전체 상태 보존·독립 입력 참조·1200steps/10s 검증을 코드 전에 고정한다. 기존 [월드 준비 항목](Physics-Hinge-World-Integration-Preparation)을 사용하며 중복 이슈를 만들지 않는다. 화면 검증만을 이유로 다음 코드를 기다리지 않는다.
+
 ## 2026-10-11: #1179 genuine 보고 의미 통과, REST 독립 참조 오류 보존
 
 원래 genuine 입력의 실제 첫 검사는 통과했다. 모터는 remembered0.8에서 차단됐고 j0이다. Projected B의 correction report KB=[0,0,0.032042209723911974]N·m·s가 strict0.01 cap을 넘었다. Copied report-ready callback은 한 번이며 cap 전 attempt.error=null이다. 실제 cap 오류와 독립 CAP_REFUSAL 결과가 일치한다. **Accepted output/World GO가 아니라 report 의미 검사1개의 통과다.**
