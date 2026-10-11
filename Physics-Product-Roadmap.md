@@ -1,3 +1,19 @@
+## 2026-10-11: #1179 선행 코드 반영 확인; 다음 World 시작
+
+선행 detached motor/report native `c8bb2281→fe89b765`의203개 새 경로를 Integration **a59eaf877cde02b2138c54dc0be03dd4a6b295b7**와 mode/type/blob까지 확인했다. 반영 커밋의 부모는 `49dea5fe096473df269e6065710f332070f521a5`다. Native 자체 ancestry를 직접 merge한 형태는 아니다. 확인 실패0, 인증 자료 SHA `22a04eaa2ff9df4bdc84f83aab3143d68d55639cd2e45639de9bd21c0370298d`다. 원래 missing stderr와 별도 첫 실패를 유지한다.
+
+선행 시작 조건이 충족됐다. 다음 기존 #1179의4 sphere/2 hinge World를 실제 반영 기준의 새 Physics 작업 공간에서 구현한다. 단계/진단, World transaction/controls, 독립 참조를3개 에이전트에 나눠 맡긴다. [선택 계약](Physics-Hinge-Two-Body-Pair-World-Selected-Preparation), [참조 문법](Physics-Hinge-World-Selected-Reference-Grammar), [protocol controls26개](Physics-Hinge-World-Selected-Protocol-Controls)를 코드 전 기준으로 사용한다. 실제 전체 source/input/error/reference freeze와 영향 build/types/emitted 출처를 확인한 뒤에만 새 수치 호출을 한다. 완료된14/93개는 재실행하지 않는다.
+
+아직 새 World 코드 검증·1,200단계·Viewer·공개 엔진 GO는 없다. #1179/#660은 OPEN이다. 화면/SaveOpen/복구는 #674/#1254의 별도 후속이며 코드 시작을 막지 않는다. 다음 아래 문서의 ‘adoption pending’ 문구는 당시 이력이다.
+
+## 2026-10-11: #1399 범위 마감과 다음 준비
+
+[#1399](https://github.com/barocss/barocss/issues/1399#issuecomment-6105305872)의 제한된 실험 자료를 Integration **bfa0573264f0ef7f636c1f81db353cdabd1f5227**에 반영했다. Physics는 native `1614fdf9→b774fbe2`의191개 새 경로가 반영 커밋과 현재 `b1ee4444`에서 mode/type/blob까지 같음을 확인했다. Native ancestry를 직접 병합한 형태는 아니며, 반영 커밋은 현재 develop의 ancestor다. 확인 실패0, 자료 SHA `3d9b3251a662079d6877db212727d0174deaf3a93eaac60801978b9e28c9edb8`다. 이 범위의 이슈는 CLOSED다.
+
+**물리 결과는 NUMERICAL_NO_GO_WORLD다.** ALIGNED960/OFFSET315/YAW243의 첫 실패와 원래 TS/ENOSPC/직렬화 오류를 유지한다. Native 검증과 parity는 완료했지만 안정된 전체 엔진을 증명하지 않는다. 현재 화면·저장·열기·복구는 #674/#1254에서 **merged; integration validation pending**으로 추적한다. #1179/#660은 OPEN이다. 확인을 위해 완료된 build/World/참조 검증을 반복하지 않았다.
+
+다음 #1179 World의 선행 `fe89b765`는 아직 미반영이다. 화면 검증을 코드 시작 조건으로 추가하지 않는다. 의존성과 별개로 [#1035 저장 입력 인증](Physics-Box-Impact-Saved-Input-Authentication)을 진행했다. Before60/after60 자료와 원래 config/lineage를 인증했으며, 실제 새 case config·수치 결과는 없다. 기존 #1035의 채택·상세 계약 시작 조건은 유지한다.
+
 ## 2026-10-11: 다음 HINGE2 World의 상세 준비 선택
 
 [선택 준비 계약](Physics-Hinge-Two-Body-Pair-World-Selected-Preparation)에 API·POSTCONTACT 단계·두 관절 순서·전체 rollback·partial progress·독립 참조의 정확한 wire/오류·controls·저장·종료 기준을 정리했다. [API](Physics-Hinge-World-Selected-ABI), [controls](Physics-Hinge-World-Selected-Controls), [참조와 자료](Physics-Hinge-World-Selected-Reference)는 병렬로 준비하고 Root가 충돌을 해결한 문서다. 이전 제안의 getter/schema/budget보다 이 선택이 우선한다.
