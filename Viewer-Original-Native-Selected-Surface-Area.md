@@ -1,3 +1,35 @@
+## Exact SOURCE adoption independently qualified — 2026-10-11
+
+[Qualified source receipt](https://github.com/barocss/barocss/issues/1534#issuecomment-6108889631). CurrentRoot1254/674 runtime/release UNRUN. GH alreadyCLOSEDIntegration; no reopenreclose/replay.
+
+# #1534 exact source adoption qualification
+
+PRIVATE READ-ONLY. EXACT_SOURCE_ADOPTION_INDEPENDENTLY_QUALIFIED at native `1a02f6faf3795ab34b6b3e148514ecc366e051e3`→`8393d341cecd2bcd4ba410fbd27d32625d0ec23f` and actual Root `527d641a31f8303047bac7ecc782495765447111`→`47ec4632a931465e5c7c755c39af4b516434f0eb`. Actual record SHA256 `038cbe811ffcd3803c827d98581ebf11e0c77633f3dda41190ed3fa389c174a0` matches saved Root first bound-record check. Actual single commit parents and exact four changedpaths were read; no intention/ancestry-only claim.
+
+| Owned path | Added | Removed | Native/adopted delta exact |
+|---|---:|---:|---|
+| examples/viewer-native-scene-replacement/README.md | 42 | 0 | true |
+| examples/viewer-native-scene-replacement/app.js | 86 | 14 | true |
+| examples/viewer-native-scene-replacement/index.html | 8 | 0 | true |
+| examples/viewer-native-scene-replacement/selected-native-area.js | 142 | 0 | true |
+
+Total278+/14−. EACH nativebase/adoptbase blob exact, EACH nativechild/adopted blob exact (new helper absent inbothbases), native SHA matchesowned guard; orderedaddedremoved arrays and multisets exact. Machine `adopted-1534-qualified.json` SHA256 `f9032b1afafe53f7af15d11a31eba4dcad202c372b19691b9d1a1b3b42dabd7c` contains full blob/hash/guard/evidence data.
+
+## Fixed current successor
+
+Requested fixed CURRENT04f7b933 is a legitimate later1540 host successor of47ec. Three entire app/HTML/README blobs therefore differ from1534 child; it is not an adoption mismatch. selected-native-area.js wholeblob remains exact, six area lifecycle functions and entireSurfacearea fieldset are byte-exact in04f7. FixedRoot providerguards11, tenoldhelper/serverpaths and protected Render/kiosk/lock hashes remain exact; scopedworkingdirtyempty. No shared reset/stash/edit.
+
+## Native original scope preserved
+
+All14recordnativeArtifactHashes independently match: nativecommit/finalaudit/finalreviews/threefinalreviews/fiveFIRST/cleanup/twocurrentserverresultcopies. Original SOURCE7cases40refusals, compiledphysical7cases, source/compiledloss and compiledfatal FIRST alltrue andexact5receipt hashes. Original before-FIRST private recordinglabels/CurveLengthNULL/counterboundary drafts remain; no actualnewfeature failure/productrepair/nativeflow/providerreplay.
+
+Source control independentoriginal14mm²/rational partialregion/currentSourceModel3 and imported2/all6/WHOLEfreshpublicarea bits/copies/getterProxy/realcoeffstale/valid actual2013D1→33BUDGET retention retain their original native scope. Default13.999997528260263/error.00177000802584 is heuristic, not literal14/globalcertificate/trimFace/BRep/Solid/union area. Old rawproof/warnings0/resources/File/pixelBYTE/CPUloss-unavailable/expectedrunningENTRYoldSDK0 andcleanuptrue reflect author source220/0 +allpublished0/180, not currentRoot consumer. Historical canonicalnativeCommitnull/threeFinalReviewsPending values stay unchanged; separatecommit/finalreviewrecords bindnativecompletion.
+
+CurrentRoot math/D1/Source3compiler/GPU guards DIFFERfromnativeauthor where recorded. All currentRootguards are preserved across1534. Publicarea/doc/ref/helperexactness does not substitute for current numericalbits/UI/File/recovery/graphics execution. No build/browser/CPU/provider/oldauthor campaign, packagepublication or rootruntime/release evidence was produced.
+
+GitHub1534 read-only state isCLOSED; no reopen/reclose/remotecompletion reply. Record status merged; integration validation pending, currentBuildExecuted=false/currentFlowExecuted=false. Source adoption only; currentRoot1254/674acceptance and release separate.
+
+
 ## Native implementation complete — 2026-10-11
 
 Qualified native receipt: https://github.com/barocss/barocss/issues/1534#issuecomment-6108220814.

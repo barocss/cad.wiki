@@ -1,3 +1,47 @@
+## Exact SOURCE adoption independently qualified — 2026-10-11
+
+[Qualified source receipt](https://github.com/barocss/barocss/issues/1530#issuecomment-6108878542). CurrentRoot1254/674 runtime/release UNRUN. GH alreadyCLOSEDIntegration; no reopenreclose/replay.
+
+# #1530 exact source adoption qualification
+
+PRIVATE READ-ONLY audit. Status: **EXACT_SOURCE_ADOPTION_INDEPENDENTLY_QUALIFIED**. No build/browser/numerical/UI/File/recovery/graphics flow/provider or old author campaign was replayed. No shared/product/remote/Issue/Wiki edit or external completion reply/closure was performed.
+
+## Fixed exact commit, not intention or ancestry alone
+
+Actual record `/Users/user/.barocss-ai/v3/merge-first-20261010/1530/merge.json` SHA256 `ba7fb5b048b612c7e78e4876ed673af043b6c44a7da2482fdaf8b895997aefc6` matches Root's first bound check. Native `f171e7d8490cb3b25ef6e0814f42e77d37c0d02a` → `1a02f6faf3795ab34b6b3e148514ecc366e051e3`; actual adopted `da57c8c0504079d360ba0fa0a2dffc49c33ed6a2` → `527d641a31f8303047bac7ecc782495765447111`. Actual adopted commit has exactly that one parent. Native child parent is exactly the declared nativebase. Commit paths are EXACT FOUR owned example paths, with **280 added /14 removed**.
+
+For EACH path, nativebase==adoptbase blobs (new helper absent in both), nativechild==adopted==FIXED527current blobs, nativeSHA256==owned guard, ORDEREDadded/removed lists and multisets identical. This qualifies real bytes/line sets, not a notice, merely descendant ancestry, or whole-source restoration.
+
+| Path | Added | Removed | Exact base/child blobs | Exact ordered/multiset delta |
+|---|---:|---:|---|---|
+| examples/viewer-native-scene-replacement/README.md | 47 | 0 | true | true |
+| examples/viewer-native-scene-replacement/app.js | 86 | 14 | true | true |
+| examples/viewer-native-scene-replacement/index.html | 8 | 0 | true | true |
+| examples/viewer-native-scene-replacement/selected-native-length.js | 139 | 0 | true | true |
+
+Machine artifact `adopted-1530-qualified.json` SHA256 `f633c957a6c0699b3744afb1eb0688c293f16c482bd0c3a39ae8da5bb2b2010c` contains all blobIDs, native SHA256 and ordered/multiset proof, provider/oldhelper/protected working guards, artifact/receipt bindings and fixed/live distinction.
+
+## Actual live advancement is separate
+
+Initial live read had already advanced to47ec4632 after requested527. During detailed audit the stable observed live HEAD was04f7b933c6126c1748e594749100a14885cc7b8c. Real history shows527(#1530)→47ec(#1534)→04f7(#1540), with actual successor parents recorded. Thus current app/HTML/README are legitimately later host versions; do NOT require all current files equal the earlier1530 child or treat this drift as1530 adoption mismatch.
+
+At FIXED527 all4whole child blobs match. At observedLIVE04f7 new selected-native-length.js is still exact1530 nativechild; all SIX length lifecycle functions remain exact byte spans, and the selected Curve-length HTMLfieldset is exact. README/app/HTML wholefiles differ as expected from later scopes. The current provider guards have no extra drift relative to FIXED527. Later1534/1540 adoption qualifications are separate; this report does not substitute1530 proof for them.
+
+## Original eleven artifacts/five FIRST remain intact
+
+ALL11 nativeArtifactHashes in actual record were independently reread/hashed: nativecommit, finalaudit, cleanup, three finalreviews, FIVE originalFIRST receipts. Each actual hash matches exactly. Native source-main7cases36refusals/compiledphysical7cases and source-loss/compiled-loss/compiledfatal remain originaloktrue and byte-equal to their recorded hashes. No author action replay or retrospective currentRoot proof.
+
+Original nativegraphs220src0dist and0src180dist/existingemitted/realFile643+IGES1215/wholeoriginalCurve/independent rational integration/defaultnative report/valid7budget/readonlycache-pixelBYTE/File/loss-fatalCPU/provenance/normalresources and CLI0 retain their historical scope. Original unexecuted UTF8options/physicalreadPixels-counter revisions remain preserved; expected runningENTRY oldproofsentinel resultfalse/oldSDK0 is not featurefailure. Cleanup original ownChromeclose0/absent, serversactual130/no listeners and no freebytes/worktree removal stay unchanged. Five originalFIRST success does not mean global history-failure-free.
+
+## Provider/old helper/WIP preservation and limits
+
+ALLrecorded9provider guard blobs match adoptbase/adopted/FIXED527. ALL9oldhelpers/server paths remain unchanged across1530adoption. Protected working Render package manifest/kioskregular/senior hashes and pnpm-lock match record; current scoped ownedpaths dirtyempty. Full working status remains Render-manifestmodified +untrackedkiosk recordings; no reset/stash/shared mutation occurred.
+
+CurrentRoot math/D1/model-compiler/GPU bytes differ from native1530 author as explicitly recorded. Native root constant-axis D0/D1 representation/opt-in Source3/compiler and stricter posed Curve GPU overflow/underflow/F32 semantics remain untouched, not silently replaced to get child identity. Document/arc provider/reference/Viewer/selectedpoint may be exact while other providers differ. Public source availability/static preservation does not prove current numerical bits/runtime/UI/Files/resource/recovery compatibility. Current ignored emitted state was not built/executed/borrowed.
+
+Actual record status merged; integration validation pending. currentBuildExecuted=false; currentFlowExecuted=false. Fresh read-only GitHub1530 is CLOSED by Integration; no reopen/reclose operation. Native author evidence, exact source adoption, currentRoot1254/674acceptance and release remain distinct. This audit qualifies **SOURCEONLY**.
+
+
 ## Native implementation complete — 2026-10-11
 
 [Qualified receipt](https://github.com/barocss/barocss/issues/1530#issuecomment-6107997820). Native1a02f6faf3795ab34b6b3e148514ecc366e051e3/directf171e7d8, exactfourexamplepaths280+/14-, FIVE requiredFIRSTpassed/all5nativeCLI0/INITIALFINALexact/ownedprocessesclosed. ExactSoleIntegrationadoption and currentRoot1254/674 runtime/release remain separateUNQUALIFIED. KeepIssueOPEN until fourdeltas independentqualification.

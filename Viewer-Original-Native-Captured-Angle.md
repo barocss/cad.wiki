@@ -1,3 +1,37 @@
+## Exact SOURCE adoption independently qualified — 2026-10-11
+
+[Qualified source receipt](https://github.com/barocss/barocss/issues/1540#issuecomment-6108889893). CurrentRoot1254/674 runtime/release UNRUN. GH alreadyCLOSEDIntegration; no reopenreclose/replay.
+
+# #1540 exact source adoption qualification
+
+PRIVATE READ-ONLY. **EXACT_SOURCE_ADOPTION_INDEPENDENTLY_QUALIFIED**. Native `8393d341cecd2bcd4ba410fbd27d32625d0ec23f`→`200b97f0d82f3d7671fc299f98106f1e5dbaea4f`; actual Root `47ec4632a931465e5c7c755c39af4b516434f0eb`→`04f7b933c6126c1748e594749100a14885cc7b8c`, FIXEDcurrent04f7. Record SHA256 `922ee7c01ccd49ff51be3d936032c4019ad5eb5f6df279f23efc1fe883629291` matches Root's actual first record check. Actualcommit parent/nativeparent/exactchangedpaths verified, not notice/ancestry alone.
+
+| Owned path | Added | Removed | Nativebase-child/adopted/current exact |
+|---|---:|---:|---|
+| examples/viewer-native-scene-replacement/README.md | 54 | 0 | true |
+| examples/viewer-native-scene-replacement/app.js | 96 | 12 | true |
+| examples/viewer-native-scene-replacement/captured-native-angle.js | 136 | 0 | true |
+| examples/viewer-native-scene-replacement/index.html | 7 | 0 | true |
+
+Total293+/12−. ALL4native/adoptbase blobs match (newanglehelper absentboth), ALL4nativechild/adopted/FIXEDcurrent blobs match; orderedaddedremoved and multisets exact. Actual1530record527 then1534record47ec predecessor commits/nativechildren/hash records independently bound. The prepared527head was correctly updated only AFTERactual1534 before1540commit; no intent-based prerequisite proof.
+
+Machine `adopted-1540-qualified.json` SHA256 `f4aaa398d94f9a8f6b4138a74edd931a475732fe40023fcedda918fb77224592` binds exactblobs/deltas/guardedproviders/oldhelpers/protected WIP+lock/artifacts/rawreceipts/currentdirtyscope/freshGH and currentbuild/flowfalse. ALL10recordedprovider/postprerequisiteguards exact atbase/adopted/current, including1530length+1534area helpers; elevenoldhelpers/server unchanged. Native math/modelcompiler differ from currentRoot where recorded; otherRootD1/GPU differences already retained through prioradoptions, no nativeoverwrite/runtimeborrow. Scopedworkingdirtyempty; Renderpackage+kioskrecords protected hashes andlockexact; no reset/stash/shared edit.
+
+## Original evidence is composite, not unbrokenFIRST
+
+ALL17recordproofArtifacts independentlyhash-match: nativecommit/canonicalprecommitfinalaudit/separatefinalreviews/threefinalreviews/classifications/rootcompletion/sevenoriginalreceiptfiles. NativeSource34cases39refusals; source+compiledloss andproperfatal true; physical is16successfulcaptures as11+2+3 SAMEpage composite. TWOoriginalphysical FIRST files remainfalse and unchanged:
+
+-217925B6d66: after11passedcapturecases, wrong lowercaseSelectednativeu locator failed againstactualuppercaseU/V. CurrentCurvefirst+selectedSurface retained. BEFOREremaining6108487589/Wiki3f7 classifiedTEST; onlyFAILED input andUNRUNtail continued, no prefix/reinit/File-cache setup replay.
+-156013Bfa84:2NEWmixed90captures/poses-hide/ONEtrustedEscape succeeded, but wholechordsnapshot includedlegitimateenabledtrue→false. BEFOREtail6108529247/Wikif684 classifiedTEST. SeparateREADONLYconfirmedONLYenabled differs; allotherfieldsObject.is identical. Tail re-evaluatedstrictcontent+enabledchange+actualdisabled fromLIVEescapeBefore, no repeatedEscape/13captures/poses/hide.
+-118827B55546 tail completes3NEWIGEScaptures/Help/ClearDispose. Wholeangle/currentpointmetadata/cache4/File retained, pointD1drafts legitimatelycleared. No productrepair or failed-prefixcleanup0 claim.
+
+Originalsource independent0/90/180/81.86989764584403/IGES96.37937020844281degree/publicD0/full10copies/zero2nd3rdpartialretention/getterProxy/inputbudgets/fullactualcoeffmutation/UIstaleness/sourceacceptedDURINGquery/heldFile/expectedrunningENTRYoldSDK0 remain authorproofonly. Legitimate externalSourceGPUsetup/Escape selectionwrite/fatal2blitsetup are notallintervalGPU0; pureangleCPUinterval cache-GPU0/publicPixels0 maintain their recordedboundaries. Loss/fatal newCPUfirst-vertex-third/helper/reportbits, oldreports-cache4-import6 preservefullsource; regularnativeangle arithmeticnotcertifiedprecision.
+
+SevenimmediateCLI logs0 BEFOREnavigation/remaining; fivefinalfamily normalpage1context/sevenresources0/GL0/localnewhooks0reads. Physicaltwofailedprefixes have nocleanup0; ONEphysicalcontext sharesremaining+tail. ExactINITIAL/FINAL15/413/588/19/twooriginals/24servedsource2200-compiled0180 andactualownChromeclose0/absent/servers130/noports remainhistoricalauthorenvironment, no packagebuild/rootconsumerreplay. CanonicalnativeCommitnull/reviewsPendingAtCapture values preserved; separatecompletedrecords bindnativecommit/reviews.
+
+FreshGH1540 CLOSED; no reopen/reclose/remotecompletionreply. Record merged; integration validation pending, currentBuildExecuted=false/currentFlowExecuted=false. No currentRoot numerical/UI/File/recovery/graphics/release acceptance, deniedtarget retry, browser/build/oldprovider/nativecampaign or shared mutation occurred. SOURCEONLY qualified.
+
+
 ## #1540 captured original three-point angle COMPOSITE native complete — 2026-10-11
 
 [Qualified native receipt](https://github.com/barocss/barocss/issues/1540#issuecomment-6108644673). Clean native200b97f0d82f3d7671fc299f98106f1e5dbaea4f/direct8393d341/exactFOUR293+/12-/committedbytesEXACTexecutedFINAL. Five required familiesCOMPOSITE/source34readonly39refusals/physical16=11+2+3/bothloss+fatalCPU/sevenimmediateCLI0/1ctx7zeroGL0/localhooks0/INITIALFINAL15-41358819-2-24/THREEreviews/ownedprocessesclosed. TWOoriginalphysicalTESTfailures6d66+fa840 remainFAILED and wereclassifiedBEFOREsamepagefailed-unrun-onlycontinuation; no passedprefix/key/Filepose replay/productrepair/unbrokenFIRSTclaim. [Full contract and evidence](Viewer-Original-Native-Captured-Angle). Keep1540OPEN until actualexactFOURindependentSoleIntegrationadoption; currentRoot1254/674runtime-release separateUNRUN. Source0fullModel1..4/originalUVt/capturefirst→vertex→third/unsignedangleatSECOND/purewholeD0provenance/noSDKcache-GPU-Filewrite/no solver-D2-newgeometry. Latesthumancontinue withoutapproval/currentUIwait/no nominalhelpercards/deniedtargetretry/oldcampaign.1534/1530nativecomplete/adoptionpending;1518qualifiedsourcealreadyCLOSED.
