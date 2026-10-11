@@ -479,3 +479,12 @@ The flow author's real Surface control-net edit changes A pole[1][0].Z from−1 
 A genuine finite-component/overflowed-norm candidate can use p1 U knots[0,0,8e-307,1,1], three U rows and two V columns/knots[0,0,1,1], unit weights. First V-column rows start(-50,-50,-50),(50,50,50); second V-column adds(1,−1,0), and a bounded third row extends the valid whole domain. At original uA=4e-307/vA=0.5, ideal native du components are about1.25e308, individually finite, while their Euclidean norm exceeds binary64. Whole U width1 remains in the proposed profile; this is a tiny ACTIVE knot span, not a prohibited tiny whole domain. Existing native staging can still refuse earlier; record its actual NATIVE/REP cause. The static candidate is unrun and requires primary selection before inclusion; do not force it into the flow or claim an observed norm refusal. It illustrates why finite component checks alone are insufficient.
 
 Final refresh READY/stopped. No additional approval gate or product work is introduced.
+
+
+#1426 first checkpoint preserved
+
+Immutable initial head `0f619522d8278ec8a831ed0df43411eeadbafe6d`: FIRST affected CAD library build exits0; ONE source flow exits1. The demo fails at line180 after the MAIN, real one-pole-edited and rational cases, when its chosen-UA singular-chart fixture returns `CONDITION` but the assertion admits only `CHART`.
+
+The frozen algorithm already distinguishes an exact zero pivot (`CHART`) from a represented nonzero pivot below1e-10 (`CONDITION`). The actual error is retained as CONDITION; no zero snap, source change, pivot relaxation or geometry repair is authorized. A demo-only expected-code repair will accept either declared chosen-chart refusal and record the actual context/cause. The same build and flow will run at a distinct clean SHA/output.
+
+All38 partial artifacts, full stderr/stdout/exits, checkpoint, build runtime hashes and complete failed emitted runtime are preserved in `/Users/user/.barocss-ai/v3/evidence-paired-surface-intersection-cad2`. This is a failed overall flow, not native completion. No adoption request has been sent for1426. Previously qualified1433/adoptionfd0def8e remains intact.
