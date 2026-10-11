@@ -1,3 +1,13 @@
+## #1525 next original-B reader author prepared
+
+Selected existing #1525, not a duplicate. Clean isolated author `/Users/user/.codex/worktrees/paired-b-uv-split-faces-loader-1525/barocss`, branch `codex/issue-1525-paired-b-uv-faces-private`, fixed actual integrated parent **88e5d43758074358dd9887d9b14a1c2634d8c15a**. Native1519 B provider SHA21343f9f is available and shared451 unchanged. This parent contains adopted1505 reader; unadopted1517 reader is not required for the B native whole validator.
+
+Root Node22 offline frozen install FIRST0. Preparation captures13052 tracked hashes,52 complete development/published maps and full README231027B SHA205f90dd. Own CAD/Interop DIST absent; author clean. Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-private-author-preparation-baseline.json` and1525-install-root-first stdout/stderr/exit/execution receipts. This is preparation only: no B codec/reader/provider/build/type/browser execution. Before executable writers, freeze the exact private Issue+Wiki contract, complete11 and actualReport/error context, 301212B four original pins/signs4 each, original-B U[2,3.5] and fullV[-.25,1.25], unchanged shared original-A cut parameter, taggedD1 and dimensionless UV regions. Use separate helpers, Root sole actual FIRST. Preserve1517 successful populations and immutable9190 native handoff.
+
+1517 nativeREADY/exactadoptionpending;1505CLOSED91e. Later1527 membership advance remains distinct fullresult4/16queries/completeparents. Composed1254/674screen/SaveOpen/recovery/context/lifetime stillpending;801HELD/no productpushPRnpmrelease. Root owns next selection and Wiki directly.
+
+---
+
 ## #1517 native READY — complete original-A UV split Face reader
 
 Native single parent **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2 → 9190aee46473d31fbb2cc9d4618f378f4783c9b9**, clean branch `codex/issue-1517-paired-uv-faces-public`, managed author `/Users/user/.codex/worktrees/paired-uv-split-faces-loader-1517/barocss`. Exactly10 owned Interop paths. Native code/author proof complete; actual Integration adoption pending and Issue remains OPEN.
