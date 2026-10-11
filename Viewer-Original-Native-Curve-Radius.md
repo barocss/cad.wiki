@@ -1,4 +1,4 @@
-[#1551](https://github.com/barocss/barocss/issues/1551) — frozen before production.
+[#1551](https://github.com/barocss/barocss/issues/1551) — own native complete; exact source adoption pending.
 
 # Current selected original Curve local radius — before-code contract
 
@@ -45,3 +45,37 @@ Required FIVEactualFIRSTfamilies: SOURCE main newnumeric/currentwholepins/copies
 OriginalNode22server SOURCE220src0dist andALLactualpublish0src180dist expectedunchangedgraph; originals/currentpublicnames/configs/noaliases-customconditions-rawNodeTS-sourcefallback-pack/librarybuild. Beforeproducts frozenprotectedprovider-emitted-config-oldhelper-input hashes; REDserved capture; stableINITIAL beforeacceptance andFINAL exactproducts+providers+emitted+configs+originalinputs+24rawserved. ImmediateactualnativeCLI0 BEFOREnextnav/diagnostic; finalonecontext7classeszeroGL0/newlocalhooks0reads/ownedbrowser-serverclose actualps/lsof; THREEindependentfinalcore-host-evidence reviews. Preserve FIRST failures/classifybefore repair, resumeONLYfailed-unrun/no passedprefixreplay/nooptionalprovider-releasecampaign.
 
 Nativeowncomplete/exactSoleIntegrationadoption/currentRoot1254/674buildnumerical-UI-File-recovery-graphics-release separate. NewIssueOPEN untilactualexactfourdelta independentbase-child-adopted-currentqualification. PublishIssue+Wiki beforecode; Planner ONLYcreationtitle-number-link once/no completiontaskreply. Automationname/hourlyACTIVE/target/notificationpreferences unchanged. Humancontinue/noapproval-currentUIwait.
+
+
+## Qualified own native completion
+
+[Native receipt](https://github.com/barocss/barocss/issues/1551#issuecomment-6109074496)
+
+## #1551 current selected original Curve local radius — own native complete
+
+b3df8d1cd1ef9a2169c9c1a8dc38637dd12d7352 direct parent200b97f0d82f3d7671fc299f98106f1e5dbaea4f. EXACT FOUR example paths: NEW selected-native-curvature.js plus app.js/index.html/README.md. All committed bytes equal executed FINAL. EXACT257insertions/13deletions. No SDK/provider/oldhelper/server/config/fixture/library build/productpushPRnpm.
+
+Delivered explicit CURRENT selected ordinarySource0/FileIGES originalCurve t local curvature/radius. Sole EXACT3 querySelectedNativeCurveCurvature; complete descriptor-own expected/source/fullModel/currentCurve ref + {t}, getter0/ORIGINAL rootnestedProxy and8192/depth16 admission BEFORE Viewer reads. WholeSource0/fullModel1..4/allrefs/currentselection, one top-level public evaluateCurveCurvature, fresh scope after public return and after whole output copy. EXACT8 copied report includes WHOLE public6 + embedded original D2,32768/depth18/8MiB safeJSON atomic. Existing qualification may compile/D0; no one-totalCADcall claim. NativeXYZmm before poses, D1/D2 per ORIGINAL dimensionless t; speedMM parameter norm, not physicalvelocity. Successful regular curvature0 gives radiusnull; local-only, no fakezero/errorfallback/circle/centre/marker/globalmanufacturingprecision.
+
+Host active existingt Inspect/Reset, completedOLDt disclosed while newdraft remains. Full cachedSourceModel-ref + selected/own epochs BEFORE query and fresh POST qualification; no stale laundering. Currentselection/source changes and Clear/mode/Dispose clear; knownsame source successfulAFTERacceptance clears; failedsource/query and viewposes/backingCSS/heldFile retain. CPU currentgeometry after loss/unavailable remains eligible. Narrow pane actions preserve oldpointD1length/chord/angle/4SDKcache/Fileimport6/pixelBYTES/GPU/resources/bodyrows/focus. SurfaceArea naturallyNULL on Curve.
+
+FIVE required actual FIRST families PASSED:
+- source-main: 343567B SHA256 e621c49aa6c8f6c150a9f1a8c79a0754b3022d35c8a47d5bd86893fbaef78db3; actualCLI0 immediately before next navigation, finalonecontext/sevenresources0/GL0/newlocalhooksViewerreads0.
+- compiled-physical: 245378B SHA256 8ebc8ad1638c8c82ba209387f28f2d861405f9441c04696f590caa26deaa8212; actualCLI0 immediately before next navigation, finalonecontext/sevenresources0/GL0/newlocalhooksViewerreads0.
+- source-loss: 245779B SHA256 cbd682f521a304695f5cedda95e2a02965afa18effadab8aa48b3b29baa7dfcf; actualCLI0 immediately before next navigation, finalonecontext/sevenresources0/GL0/newlocalhooksViewerreads0.
+- compiled-loss: 241947B SHA256 5b7590f2b4163c6dab95b403950713dfdb46d1e8fe2682c84715b2ac0a790495; actualCLI0 immediately before next navigation, finalonecontext/sevenresources0/GL0/newlocalhooksViewerreads0.
+- compiled-fatal: 242603B SHA256 93b79f1ed464992aa04af61ec11f30a9156ce8eb0e3360e4573c3c69d1f3823c; actualCLI0 immediately before next navigation, finalonecontext/sevenresources0/GL0/newlocalhooksViewerreads0.
+
+SOURCE8 readonly /37refusals/getters0. Real whole unselected coefficient mutation asserted non-noop, full public6/D2 Object.is bits/copies/guards/currentpins/heldsameFilewins/sourceDURINGquery acceptedstate retained/runningENTRY intercepted BEFORE oldSDKcommand; intentional oldproof resultfalse is separately saved, not oldcampaign pass. Independent authentic rational quotient D1/D2 at originalt[-4,-1,2] includes factors1/6 and1/36; max localdifference2.1316282072803006e-14. At t−1 actual curvature1.2000000000000002permm/radius.8333333333333333mm vs analytic6/5 and5/6; local comparison, not global numericalcertificate. Skip regular8mm parameter norm/zeroD2→0/null. Originalguide C0 exactt1 retains NativeCurvatureError DERIVATIVE→NativeSecondDerivativeError CONTINUITY and previous report.
+
+COMPILEDphysical9 genuineFile643+IGES1215/Yup/Open/full2Model/import6/currentt/control/Reset/OLDt/C0cause/whole3poses/Help/fulltechnical/screenshot/ClearDispose. All four caches and applicable old reports NONNULL; validationpixel reads outside armedGPU actioncounter. Root viewed ORIGINAL fullpage+panel: currentCurveiges_i_6_d3/Modeliges_model_6/domain[-4,2]/t−1/localcurvature1.2/radius.833333333333mm/nativepoint[2,2,1]/rawD1/length6.1638055557mm/separatechord4.472135955mm/angle96.3793702084deg. No OSdialog/globalIME/wholepageparity/nativehit certificate.
+
+SOURCE+compiled genuineWebGLloss/callerrestore hardwarefalse/stickycontext-lost: wholehelper-host-accepted8/native6/D2 bits and caches/Filekeep/newCPU GPU0/publicpixels0. Compiled fatal EXISTING publicsetView SETUP two actualblitATTEMPTS/two original faults/publicPrimitiveSceneRecoveryErrorCONTEXT/Aggregate ordered FROZEN pair/samepublicrethrow/components BEFOREassert/hardwarefalse-unavailable/oldCPUexceptstatus-reportsFilekeep; THEN CPUcurvature fullbits/GPU0/publicpixels0. Faultsetupuploads4draws2deletes15 real; no allintervalGPU0/framebufferrollback/lostexplicitdelete0 certificate.
+
+TDD history remains separate: original pre-RED startupabout:blank timeout/relativefetch failure preserved, no meaningful feature assertion; same session navigated SAMEoriginal permittedURL. Qualified RED on original parent actually reached missingnewcontrol count0 after meaningful existing host/cache setup, savedFAILED with normalcleanup before production. SAME immutable driver b945f11b… GREENpassed after products; no relabelRED asFIRSTpass/historyfailurefree. No unexpected feature acceptanceFIRST failure/productrepair/passedprefix replay. Private unexecuted source/physical/authority drafts and readonly operational metadata errors remain recorded.
+
+INITIAL2026-10-11T12:14:59.142244Z→FINAL2026-10-11T12:27:06.433775Z EXACT16products413providerSource588emitted19configs2unchangedauthenticinputs24rawserved. OriginalNode22servers SOURCE220src0dist/ALLactualpublish0src180dist, no alias/customcondition/rawNodeTS/sourcefallback/pack/providerbuild. THREE final independent core/host/evidence reviews complete, separately bound by final-reviews.json. OwnChrome67634/67635 close0/actualpsABSENT; ownservers64097/47978 actualexit130/53123-53124lsofnoLISTEN. Activeworktree/ignoredemitted/branches/privateCLIartifacts retained.
+
+Canonical finalaudit.json SHA256 dffcab891f704eb763553268388bf4ed74f0c4c16e133a5406e84661588b753e is historical precommit nativeCommitnull/reviewsPendingAtCapturetrue; later review+commit bindings separate, original unchanged. Evidence /Users/user/.barocss-ai/v3/evidence-viewer-selected-native-curve-radius/native retains all original drivers/results/logs/manifests/fixtures/screenshots/RED/GREEN/cleanup/reviews.
+
+Keep #1551 OPEN until actual exact FOUR native-base-child-adopted-current SoleIntegration source qualification. CurrentRoot1254/674 emitted-build/numerical/UI/File/recovery/graphics/release UNRUN; nativeproof is not currentRoot acceptance. Earlier #1530/#1534/#1540 exact SOURCE adoptions independently qualified and already CLOSED; original native receipts/failures unchanged, no replay. No completiontaskreply/Plannerrepeat/productpushPRnpm/permanentWork-model-supervisor-cadence change.
