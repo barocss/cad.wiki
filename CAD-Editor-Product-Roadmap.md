@@ -1,3 +1,11 @@
+## #1423 actual local adoption and remaining causal receipt
+
+Native de3b6536→c7ee64af4959670bd18d2a4f343ef4ee3e9fe782 (nine commits/six owned paths) is locally adopted at `c8bb228130069d0597cd575d551862de460af9b5`. Degree3 Editor-only ceiling is removed; native1147 supports degree1..5/16×16/256 poles/point coordinates±1e6. Actual affine958 transform coordinate profile±10000 remains separate. Final009 builds/source007+compiled001 PASS5 and publicconsumer12runtime/11DTS diagnostics0 preserve complete72000B Source/16objects, native edits/toolbar transforms/history/noOp/SaveOpen/cold re-edit. These are actual bounded author outcomes, not global modeling/precision completion.
+
+Additional causal evidence must be refined: source006 finalfailureWindow reports convertedGPU position scene bounds±1000 while the preceding assertion read priorwinding; source007 sceneBoundsExecuted:false is hardcoded and not bound to the submitted candidate. [Exact audit6103809877](https://github.com/barocss/barocss/issues/1423#issuecomment-6103809877). Owner andIntegration received it once. Preserve all original attempts; qualify only the remaining token/error observation without repeating the completed main flow. Do not classify translatedplanar200000 as confirmed winding/Float32collapse from stale evidence. NativeCAD uses Number[] before interop/GPU conversion. CurrentCode adoption is retained; Scene units/frame/large-coordinate support requires its own honest provider contract when cause is established. Full1029/503/660/1119 and1254/674 remain separate/open.
+
+---
+
 ## #1423 actual wide edit versus preview admission
 
 Source001 native wide writer accepted the X10001mm canonical candidate, then CAD packet preview refused triangle winding versus vertex normals; accepted revision7/history/frame and raw input remained. [Preserved actual receipt6103588987](https://github.com/barocss/barocss/issues/1423#issuecomment-6103588987). This is not evidence of a native coordinate cap, GPU precision/origin problem or actual Surface folding. Source002 later accepted X10030.25mm on a high-coordinate sibling; its later hidden-sibling pixel assertion had product error:null. Keep native/preview/harness outcomes distinct; no guard removal, speculative rebasing or new coordinate fix follows.
