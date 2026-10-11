@@ -34,9 +34,9 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 
 ## Current local checkpoint — 2026-10-11
 
-Fixed local develop **7c1aae025866a6abf9ce942ac67e061b4ddc0581**. The continuation now contains **136 adopted scopes** and **105 distinct bounded CLOSED Issues**. The merged-code table has **419 rows**, including 238 deliveries since `02bf0206` and 170 since `c07e56a2`. Counts describe this tracked continuation.
+Fixed local develop **1b58b3885b2f12acdac294215b1c73a3342212d9**. The continuation now contains **137 adopted scopes** and **106 distinct bounded CLOSED Issues**. The merged-code table has **420 rows**, including 239 deliveries since `02bf0206` and 171 since `c07e56a2`. Counts describe this tracked continuation.
 
-All 52 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
+All 53 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
 
 The Render author passed scoped adopted checks for #1338/#1339. The Runtime author passed scoped adopted checks for #1457/#1459. Global integrated acceptance in #1254 under #674 remains pending. Full #1179/#660/#1247/#1437 remain OPEN. Physics #1399 remains WORLD_NO_GO; CAD #1433/#1442 produce abstract Shells without Solid, embedding or volume certification.
 
@@ -645,6 +645,7 @@ This table is distinct from Verified local completion above. Current executed pa
 | [#1247](https://github.com/barocss/barocss/issues/1247) | `0f55c15369dfdd72987540a83581ef91750896dc` | Authored Line-width and extrusion graph guide | [evidence](https://github.com/barocss/barocss/issues/1247#issuecomment-6105765621) | Parent OPEN; bounded guide increment only |
 | [#1468](https://github.com/barocss/barocss/issues/1468) | `065dc1c578c08842a800e81f03bacfc350021077` | Oblique-workplane driving Sketch anchor Canvas controls | [evidence](https://github.com/barocss/barocss/issues/1468#issuecomment-6105822172) | Scoped CLOSED; global Root acceptance pending |
 | [#1469](https://github.com/barocss/barocss/issues/1469) | `7c1aae025866a6abf9ce942ac67e061b4ddc0581` | Selected authored path deletion with history/files | [evidence](https://github.com/barocss/barocss/issues/1469#issuecomment-6105832302) | Scoped CLOSED; global Root acceptance pending |
+| [#1472](https://github.com/barocss/barocss/issues/1472) | `1b58b3885b2f12acdac294215b1c73a3342212d9` | Native-world directional Light CPU catalog | [closure](https://github.com/barocss/barocss/issues/1472#issuecomment-6105860698) | Scoped CLOSED; #1445 graphics/UI join remains separate |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -2572,3 +2573,11 @@ Late CAD #1440 [native receipt6105707427](https://github.com/barocss/barocss/iss
 A reported Render resume was checked against supported thread records. The visible human continue message was from the old 01a1293f turn, before the later direct pause 01a12940-ca9f/caf3; that Render turn ends PAUSED. No newer original human resume was found in the bounded read. The four-role pause remains; 3D #1470 adoption was unaffected and no paused-role wakeup occurred. Runtime 7d7c7c84 and combined #1460 remain held.
 
 Original failures, denials, WORLD_NO_GO, WIP, lock, prior 49 Interop maps and unused-worktree cleanup 34 remain preserved. No new Root build/browser/file/numerical campaign, product push or release occurred.
+
+## One directional Light catalog — fixed 1b58b388 checkpoint
+
+GPU #1472 was adopted at `1b58b3885b2f12acdac294215b1c73a3342212d9`: four paths, two exact new files and current index/README additions preserved. In particular the earlier #1470 arithmetic export remains available. Native source/emitted/catalog/file/cold FIRST gates passed with 18 admissions/44 refusals/getter 0/reflection 2. The five-light case rejects before array ownKeys. Original preparation import error occurred before a provider call and remains separate from native gate success.
+
+The format/profile stores 0..4 lights including disabled entries, stable scene-root IDs, original Number RH Y-up surface-to-light directions, linear RGB and relative intensity. Copied normalization and execution data remain separate from authored data. sourceId/revision are caller tags, not an accepted native file, TEN or current-context certificate. Existing singleton MeshLighting/shaders/frame are unchanged; no automatic upgrade occurs. Whole #1445 and actual renderer/Viewer/UI joins, uniforms, link/upload, pixels and lifetime remain separate.
+
+Exact availability was sent immediately to GPU, Planner and the active 3D Render Editor consumer. The four paused non3D roles were not woken. Tracked counts are 137 adopted scopes/106 distinct bounded CLOSED Issues/420 rows, 239 since 02bf0206/171 since c07e56a2. Current Root acceptance remains pending. No author gate replay or product publication occurred.
