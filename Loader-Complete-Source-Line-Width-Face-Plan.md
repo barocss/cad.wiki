@@ -1,3 +1,7 @@
+## #1427 공개 구현 시작 계약 고정 — 2026-10-11
+
+[최종 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract), Issue6104098173. 실제 integrated authorac2c051b/clean owned branch/12199tracked/47→48maps/fullREADME218457+1899 suffix. PrivateFIRST0/wholeartifact0은 보존. Public source→5gates→publishedJS·strictDTS·새PID3·fullartifact순서는UNRUN. SDK2/verifier1/type+DATA10 세 작성자를 분리하고 Rootmetadata2/actualFIRST를 직렬 처리한다. 현재1254/674UNRUN,801HELD,Integrationsoledevelop/root/lock/policy.
+
 # Loader complete saved Source Line width Face plan
 
 Tracked Issue: https://github.com/barocss/barocss/issues/1427

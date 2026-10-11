@@ -1,3 +1,7 @@
+## #1427 공개 구현 시작 계약 고정 — 2026-10-11
+
+[최종 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract), Issue6104098173. 실제 integrated authorac2c051b/clean owned branch/12199tracked/47→48maps/fullREADME218457+1899 suffix. PrivateFIRST0/wholeartifact0은 보존. Public source→5gates→publishedJS·strictDTS·새PID3·fullartifact순서는UNRUN. SDK2/verifier1/type+DATA10 세 작성자를 분리하고 Rootmetadata2/actualFIRST를 직렬 처리한다. 현재1254/674UNRUN,801HELD,Integrationsoledevelop/root/lock/policy.
+
 ## #1374 availability and exactness clarification
 
 Read-only immutable audit proves native413df48a and adoptb8fe1a11/current0f4ae421 leaf+demo exactbytes. FullCURRENTCADbarrel/README retain oldprefix+onlynewexports/13line suffix. Source API dependency is available. Eightliteral810965B pins and staticnegative-zero counts32/46/61/4273 are unchanged.
