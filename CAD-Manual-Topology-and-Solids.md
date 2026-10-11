@@ -388,3 +388,16 @@ Full main authored/request/result sizes are3578/3749/1466206UTF8 bytes. Active r
 Evidence `/Users/user/.barocss-ai/v3/evidence-line-width-material-body-graph-cad2` preserves native-handoff.json/checkpoint.initial.json/checkpoint.retry1.json/first-failure-manifest.json/output-manifest.json/full runtime/logs/saved source/codec files/exact blobs. Native availability notices to Integration/Planner are tool-accepted; actual local adoption remains pending. KEEP #1485 OPEN until fixed local adoption; parents #534/#536/#503 remainOPEN. #1474 native local adoptioncfd3e827 was independently verified20/20 and its bounded issue is CLOSED. No product push/PR/dependency/release or consumer/globalRoot claim.
 
 [Native receipt](https://github.com/barocss/barocss/issues/1485#issuecomment-6106367010).
+
+
+# #1485 actual local adoption independently verified
+
+Exact native parent `2e85f26a8398ea2004df00b61b915811d212f89e` → FIRST `ad0c38b9fdbeeacbabe6207352c69f7b0271855b` → repair `d5decae7468f24f06d697db8cfc7aa2096e85487` adopted once at local develop `7fc744e3868efba737f3beaffe531cc20de1b68d`. Actual trusted Integration acknowledgement was received. Fixed local Git confirms both new files match native bytes, current CAD index/README remain complete with exact native suffixes, and all20 providers match immutable source. All24 checks pass in adoption.json. No native flow was repeated.
+
+FIRST build0/flow1 (same503 IDs/different inventory traversal), complete first logs/two partial artifacts/408 observed runtime files and narrow two-line Body/profile local-parent guard plus dedicated demo repair remain. SAMEretry1 build0/ONEflow0 proves seven current revisions5000/8000/9600/null/9600/7200/7200mm³, exact full material/source/cube receipts and coupled suppression. Selective width1/1/1,height0/1/1,suppress0/0/0,resume0/1/1,no-op0/0/0 remain separate from one actual prior cold phase. Whole current/update owned replay and actual public16 API/codec Save/Open/re-edit passed. [Native receipt](https://github.com/barocss/barocss/issues/1485#issuecomment-6106367010).
+
+56 refusals/21 non-noop owned/getter0, actual material resume REPRESENTABILITY cause and all prior source/data/files remain. 313 artifacts/203 CAD source inputs/no parser bridge/408 emitted files/404 inherited runtime unchanged/20 unchanged providers are preserved. Authored3578/request3749/mainresult1466206UTF8 are separate. Whole2/16/32MiB andown4/8M remain refusal bounds; valid aggregate overflow is explicitly untested.
+
+The bounded native saved graph scope is complete after fixed local adoption. Existing1442/provider formats remain unchanged. Old abstract Shell flags remainfalse; fresh restricted material authority does not certify general/curved Solid, feature graphs, Editor, Viewer, manufacturing or current Root global UI/file/recovery. Parents #503/#534/#536 and #1254/#674 remainOPEN. Both verified-adoption notices were tool-accepted. Current active checkout/branches/evidence and prior failures/denials/WIP remain. No product push/PR/publication/release.
+
+[Verified adoption receipt](https://github.com/barocss/barocss/issues/1485#issuecomment-6106414910).

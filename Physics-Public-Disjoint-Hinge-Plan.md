@@ -59,3 +59,9 @@ Full #1179/#660, general engine quality, Box3D parity, performance and release r
 [Recorded Viewer](https://github.com/barocss/barocss/wiki/Physics-Hinge-World-Recorded-Viewer-Result)
 
 All-state duplicate checks for HINGE2/public hinge/two disjoint hinge/multi-hinge/admission found no public delivery card. #1279 remains private reference; #1073 remains a distinct one-joint Viewer consumer.
+
+## 2026-10-11 실행 전 상세 준비
+
+에이전트3개가 ABI/구성 매핑, 독립 저장 입력 참조, 기존 호환성/오류를 나눠 작성했다. [Root 선택 계약](Physics-Public-Disjoint-Hinge-Selected-Preparation)이 초안의 단계/명령/횟수 제안보다 우선한다. 새4/2는 빈 명령과 no-cross-contact 영역이다. 기하Z0→Z1 순서와 caller-order 출력을 구분한다. 공개main3,600단계와 두 변형의 첫 단계6회는 계획일 뿐 실행 결과가 아니다. 저장 BEFORE/AFTER/raw/certificate를 실제 새 결과와 연결해 재사용하고, 같은 수치 캠페인을 다시 계산하지 않는다.
+
+[실시간 공개 Viewer #1490](Physics-Public-Disjoint-Hinge-Viewer-Plan)을 미리 만들었다. #1489의 모델/API GO와 정확한 코드 반영이 시작 조건이다. 새 공개 source·compiled 흐름의 실제 물리 승인 cursor와 마지막 확인 display cursor를 구분한다. Viewer 실패 뒤 물리 rollback을 거짓으로 표시하지 않는다. 기존1073의 단일 관절 소비자는 유지한다. 새 GPU/backend 변경의 근거는 없어서 중복 패키지 이슈를 만들지 않았다.
