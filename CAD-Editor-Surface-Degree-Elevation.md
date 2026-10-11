@@ -22,3 +22,27 @@ ONE final samecleanchild sourceheaded52178 + publiccompiledheadless52180 five-st
 
 
 Actual parent36d4886522bb924fcd838415847bb21b8ce14f0c; frozen8owned/1952protected. Native1491handedoff once, preserveddist/proofs; no wait for laterRootacceptance.
+
+
+## Native implementation and owned UI qualification
+
+https://github.com/barocss/barocss/issues/1497#issuecomment-6106648127
+
+Native implementation and owned UI qualification complete for #1497. Integration adoption/current Root #1254/#674 acceptance remain separate.
+
+Parent36d4886522bb924fcd838415847bb21b8ce14f0c → clean native983109b09baf9a3e0be04bc22ca4e5755561b85b, two commits/eight frozen owned paths. The second commit changes ONLY the new flow's Redo revision oracle. Seven product files are byte-identical to FIRST successful typecheck/library/app builds, all actual exit0.
+
+Canvas now offers compact contextual Raise U degree / Raise V degree commands for the selected original Surface. `prepareSurfaceDegreeElevation(axis)` invokes the existing actual native full-Source degree operation and whole validator. Only its original asset Source changes, with document and asset revision+1 on one genuine whole-Viewer/history acceptance. Actual original IDs, domains, untouched Source spans, opposite axis and all15 sibling objects in the unchanged72000B/Model16 fixture remain native authority. No selected pole is required; genuine pending/candidate/selectiontransition must first be resolved.
+
+Basis-changing elevation clears obsolete UV selection on acceptance and both Undo/Redo, retaining the logical body/view/subset/camera. The flow explicitly selects newly generated U3/V2 then crosses history: prior index is not reinterpreted, clamped or converted to0. Native/display refusal retains accepted Source/frame/history/oldUV. UI checks current native binding/fullSource/dualepochs/documentframe/options/Canvas geometry and postprepare owns only its candidate token; foreign raw/candidate remain current.
+
+Final headed source002 (52178) and FIRST public-compiled001 (52180) each passed five stages on the same clean final child, pageErrors[], actual processes0. Actual Canvas U2→3, V2→3 and sequential U3→4→5 one-step commands/nativewhole proofs/completeViewer presentation were exercised. Selected net grows from3x3 to4x3 then4x4; local independent D0 comparisons are bounded observations, not a global certificate. Degree5 U command is visibly disabled. TARGET6 refusal is clearly a direct public Root call, not a click on that button. Native-valid C1 Source was constructed using actual native knot insertion and genuinely refused BASIS via actual Canvas command with fresh error/cause baseline and retained prior frame.
+
+Help/menu/pending/capture guards use saved actual React callbacks: callback invocation is synthetic; DOM pointer capture itself is real. Foreign subscriber probe is actual Root reentrancy, not OS/GPU input qualification. Conditional quota witness was not expanded or claimed. 1440/1000 layouts retain same Canvas/camera/lifecycle; physical Canvas1016x860/616x600. Actual Download → fresh-browser picker Open → explicit generated pole selection → real Canvas X-axis drag → second Download passed native whole-source edit/independent author codec, preserving all15 sibling objects/IDs/weights/domains. Source first file SHA1d7a4edd69134f4175feb2b69e3c856eacf8d0f4ef652d3d5f73c546db5304a3; second SHAa674e0ad5dc8d3d5cc0926becd221e089615653325dc731e8d6a6e80fb87375a.
+
+FIRST source001 at748ab019 preserved: actual Canvas U/native/Viewer stage passed; subsequent test wrongly expected Redo asset2. Existing correct Source history is Uasset1→Undo2→Redo3. Only test comparison changed to previous Undo revision+1; no product or engine repair, no build replay. External readiness FIRSTPASS2 remains separate CPU evidence.78Editordist files/1153673B preserved, every byte/hash copied and read again with paths/maps unchanged. Public checkpoint maps12runtime/11declaration, consumer0/noSourcefallback.
+
+Existing Native selected degree1..4→2..5 one step on Bezier or exact C0 Bernstein chain, selected input poles13/output16/other16/total256, Source256KiB/Model16/XYZ10000/positive bounded weights remain provider limits, not final commercial scope. No general C1 degree conversion, topology/Solid, G1/G2, global/manufacturing error, OS IME, resources/recovery/current Root acceptance or release claim.
+
+
+FinalindependentverificationSHA256cbb07999fc3a14fcd71e3b0277f0abce2eb107249d538b0041694e9cdb87a9bc afterALLWRITESSTOP. Exact8paths/1952protected/all396sources403outputs match. SDKreceiptc70dfa78/public12runtime11decl/consumer0/noFallback. Immutablehandoff-1497-983109b0.json SHA25631f6e641dd632ac8b95c0b5e2c04cdf2f56098a6776ea650c8e3d0f11069d957. Nativequalificationdone; actualadoption/currentRootacceptancepending.
