@@ -1,3 +1,21 @@
+## #1518 exact source adoption independently qualified
+
+Actual SoleIntegration **8b9e58c1bc5813a82373f2d53c6ebb1dfe626c18**, direct parent **1616443f67e8601069f448d8e49f391316a998f1**, adopts native **714af00b99b27be198da4e84204fc19158fabb52 → f171e7d8490cb3b25ef6e0814f42e77d37c0d02a**.
+
+EXACT THREE existing NativeReplacement app.js/index.html/README.md paths, **124 insertions / 9 deletions**. Independent native-base/adopt-base and native-child/adopted/fixed-current blob checks, ordered added/removed sequences and multisets all match. Fixed current is the actual dedicated `/Users/user/.barocss-ai/v3/integration` checkout at8b9e58c1; scoped working paths are clean. No adapted mismatch, parent/provider-history replay or shared product write.
+
+All **16 dependency guards**, including **9 unchanged helpers**, match across adoption and at this fixed tree. All **six linked native evidence hashes** and **six original FIRST receipt hashes** match. Protected Render/kiosk working files and current lock match the adoption record. Three independent core/host/evidence reviews agree.
+
+The host still uses ONE existing public fitGeometry for current original selected-visible native geometry. Sampled display bounds, accepted poses and backing aspect remain distinct from native extrema/global fit. Full cached pin is checked before sync, camera-only accepted refresh preserves original reports/drafts/chord/cache/File/body DOM, raw error and postcommit/disposal guards remain exact.
+
+Native [6107554783](https://github.com/barocss/barocss/issues/1518#issuecomment-6107554783) retains its original Source220/ALLpublished180 graph, six FIRST tests, preexecution source draft corrections, expected runProof-entry TEST abort with old SDKcommands0, real fault GPU intervals, one live validation pixel read, first fatal provider error1 plus later local guard2, and actual Ctrl-C server exit1. No whole-history failure-free, native extrema, framebuffer rollback or current Root runtime claim is added.
+
+Fresh GitHub #1518 is **already CLOSED by Integration**. No reopen/reclose. Current Root build/UI/flow/SaveOpen/recovery/numerical/graphics/release are separately UNRUN/tracked in #1254/#674; the actual record has currentBuildExecuted=false/currentFlowExecuted=false. Root/provider differences and ignored emitted runtime cannot borrow the author proof. Ready independent owner work can continue without waiting for those later integrated checks.
+
+Evidence: `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1518/adopted-1518-qualified.json` and independent core/host/evidence reviews; actual `/Users/user/.barocss-ai/v3/merge-first-20261010/1518/merge.json`. No author campaign/build/browser replay, new product/PR/npm publication, denied-target retry, external task reply or Planner repeat.
+
+Independent qualified source receipt: https://github.com/barocss/barocss/issues/1518#issuecomment-6107758353
+
 ## #1518 selected original native framing — native complete
 
 Clean local native **f171e7d8490cb3b25ef6e0814f42e77d37c0d02a**, direct parent **714af00b99b27be198da4e84204fc19158fabb52**, branch `codex/issue-1518-native-selected-framing`. EXACT THREE existing NativeReplacement `app.js`, `index.html`, `README.md` paths, **124 insertions / 9 deletions**. No new module, SDK/helper/provider/server/config/fixture edits, library build or product push/PR/npm. Before-code Issue and Wiki **4e98ce7cb4ae45a58a023fd7b63f7a08e2158d9e** were remote confirmed before implementation.
