@@ -1,5 +1,9 @@
 # Plasticity-Level CAD Engine Target
 
+## Root direction checkpoint — original B paired Faces, 2026-10-11 08:59 UTC
+
+[CAD2 #1519](https://github.com/barocss/barocss/issues/1519) now has a published [original B XZ contract](https://github.com/barocss/barocss/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). Its positive original UB map and complete source/parameter binding advance complementary split Faces after adopted A-side #1511. Native build/flow remains unrun; static UV area is not physical area. This does not qualify sewing, material Boolean, Body/Solid or commercial parity. Preserve all 129 requirements and eight stages, including later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange. Existing cards cover this next action; no Planner duplicate or new execution order is needed.
+
 ### Exact serial availability update — 2026-10-11
 
 The qualified #1511 delta is now adopted at `34638bba16745caa719dde702c8f7379aee04080`, parent `d67243aa`: Root independently verified three exact native files and complete current CAD index/README plus only native suffixes. Sole Integration delivered the actual SHA to CAD2 and Planner; Root sent separate merged-code availability to GPU and Loader once each after their previous native notices. Status: **merged; integration validation pending**. Actual GPU/Loader/Editor consumer adoption remains unrun; code availability does not certify pixels, Body/material Boolean, current Root or release. The native checkpoint and original proof below remain preserved.

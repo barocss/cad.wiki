@@ -1,5 +1,11 @@
 # WebGPU-first engine implementation
 
+## Root verified source adoption — 2026-10-11 08:59 UTC
+
+Sole Integration adopted native `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` at `0b22889ba2bebcdacc04e92654c03f2245949512`, shared parent `13e5cea7`. Six frozen paths contain four exact native files and complete current README/index plus native suffixes. Integration delivered the actual SHA to GPU and Planner once. Status: **merged; integration validation pending**.
+
+Preserved author build repairs and the one CPU/source/file/cold flow qualify source availability. Current integrated build/flow and actual device, shader, pipeline, render, pixels, physical picking, fallback, loss and hardware cleanup remain unrun. The original target policy denial remains; #1512 and milestone1 stay open. Default selection and WebGL2 remain unchanged. No consumer display, release or duration claim follows.
+
 ## Root native code checkpoint — 2026-10-11 08:34 UTC
 
 [#1512 immutable native receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107226372) is source/build/CPU-file-qualified at `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d`. Root's bounded read-only audit matched six exact native pins and 11 evidence artifacts. FIRST build exit2 remains preserved; narrow repairs and final build passed. FIRST syntax and one actual source/emitted/original-file/cold flow passed: 10 admissions, 34 refusals, getter0, two raw reflections, DOM reads0, 153 exports, nine type names and six cold rows. Result125050B SHA `9f4637564e181145f84c07fb5553e44809b0909439bb9fcf68020448a486f8e4` is retained. Static layout/light/lifecycle findings are not GPU execution failures.

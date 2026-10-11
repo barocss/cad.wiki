@@ -1,5 +1,11 @@
 # CAD Product Roadmap
 
+## Root direction checkpoint — original B paired Faces, 2026-10-11 08:59 UTC
+
+CAD2 selected existing [#1519](https://github.com/barocss/barocss/issues/1519) and published its [before-code contract](https://github.com/barocss/barocss/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). It advances the original UV trim/split Face stage after adopted A-side #1511: actual original B XZ projection, positive original UB map, two complementary embedded Faces and native parameter binding. Shared cut remains parameterized by UA; B boundary Curves retain UB. Full original A/B sources, Models and both UVs remain authority. Static UV fractions are dimensionless diagnostics; native build/flow is unrun at this checkpoint.
+
+This child does not complete sewn topology, Body/Solid or material Boolean. All 129 requirements and eight stages remain, followed by fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange. Existing #1519/#535/#536/#537 suffice; no duplicate Issue or imposed module order is needed. WebGPU #1512 keeps highest Integration priority; actual consumers and release remain separate.
+
 ### Exact serial availability update — 2026-10-11
 
 The qualified #1511 delta is now adopted at `34638bba16745caa719dde702c8f7379aee04080`, parent `d67243aa`: Root independently verified three exact native files and complete current CAD index/README plus only native suffixes. Sole Integration delivered the actual SHA to CAD2 and Planner; Root sent separate merged-code availability to GPU and Loader once each after their previous native notices. Status: **merged; integration validation pending**. Actual GPU/Loader/Editor consumer adoption remains unrun; code availability does not certify pixels, Body/material Boolean, current Root or release. The native checkpoint and original proof below remain preserved.
