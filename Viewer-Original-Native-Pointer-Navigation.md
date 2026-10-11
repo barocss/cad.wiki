@@ -1,3 +1,57 @@
+# Current #1480 qualified native composite complete
+
+[Qualified receipt6106154522](https://github.com/barocss/barocss/issues/1480#issuecomment-6106154522)
+
+Clean author **ef14d658cd200a1950245d51390224acc2a22fd1**, direct parent **f4a5358f58e9793cbf024304a94e5ed35da1e74e**. EXACT FOUR NativeReplacement example paths, **230 insertions / 5 deletions**: new pointer-navigation.js; additive app.js/index.html/README.md. No SDK/provider/old-helper/server/config/fixture change. No product push, PR or npm publication.
+
+## Delivered user workflow
+
+Default-OFF `Navigate native view` enables primary drag orbit, Shift-primary drag pan and wheel zoom for the current ordinary native Source0 File/IGES canvas. It uses existing public Viewer.attachPointerControls only. All-hidden native READY is eligible; other modes/loss/unavailable/disposed are excluded. Exact three own callback functions, strict primitive boolean controls/isIdle, copied four-field snapshot and local disposal guards. Full native content/selection/visibility/poses plus backing/CSS scope cancel old captured gestures; camera-only changes keep binding. Known successful source acceptance cancels even identical content. Failed source keeps accepted controls. Touch-action value and priority restore. No unseen identical reload/generation certificate.
+
+Accepted camera refresh preserves actual row DOM/focus, drafts, all four NONNULL SDK reports, selected original point/D1/chord, whole File intent and six-field IGES provenance. It does not call sourceAction, measurement queries or replace the body list. Callback errors are postcommit and forwarded unchanged. Dispose navigation before File/IGES/Viewer. New local disposed hooks read Viewer zero times.
+
+## Immutable FIRST failure and bounded repair
+
+Original helper d7eaf998 passed FIRST source 6 normal / 9 refusals / 6 scope cancellations, compiled physical 5, and separate source lifetime 5. A new reentrant-isIdle FIRST criterion then FAILED: a callback disposed its controller and returned true; one Viewer read followed local disposal. Original helper/script/1090-byte receipt SHA86ba29c2edab92afbe111cecd822d1f2d4926f03ca1da3179564b8622fea11d5 remain immutable. This was an actual contract gap, not a test assumption. No failed-flow cleanup-zero claim.
+
+[Before-repair receipt6106084659](https://github.com/barocss/barocss/issues/1480#issuecomment-6106084659) and Wiki5eabb4d preceded ONE local disposed guard immediately after isIdle and before any Viewer read. Final helper SHAf84ac8f50cd4587118b653f872e49998091f7145d6ae4b76b607c3710e07f584. Only the failed criterion ran on new source+ALLcompiled clients: each 1044-byte receipt SHA8bd934bd931a897286908a6b67391c7b0ea9e1df70b9088bfb03769bc810326d passes with zero post-disposal Viewer reads. Separate normal cleanups pass. Previously passed normal/physical/lifetime campaigns were not replayed. Previously unrun loss/recovery/fatal gates then passed on the repaired helper. This is a composite qualification, not an unbroken FIRST pass.
+
+## Required actual evidence
+
+Real File input/Open643 and IGES input1215/Y-up/Open setup, physical orbit/pan/wheel, changed pixel bytes, complete CPU/report/cache/File retention, original-source midgesture cancellation, backing/CSS/idle/selection/visibility/pose cancellation, trusted canceled-drag orphan-click suppression, fresh gesture, held real Blob read acceptance, callback error after actual camera acceptance, failed-source retention and local disposal all passed. Synthetic follow-up click is explicitly distinguished from trusted browser input. Root visually inspected original fullpage and Help screenshots; no whole-page parity or OS-dialog claim.
+
+Source and ALLcompiled actual WEBGL loss/caller restoration retain whole CPU/native/import6/all four reports/point/D1/chord. Sticky context-lost detaches and blocks enable; delivered wheel changes no camera/GPU. CPU query cache/GPU/public-pixel intervals zero.
+
+Compiled recoverable wheel: two actual blit attempts / one raw fault; original raw error equals public setView rethrow and onError callback. READY/live hardware, old camera/CPU/pixel BYTES/resources retained. One legitimate live validation pixel read is counted separately. Absent cause-pair frozen flag is not a pair certificate.
+
+Compiled fatal wheel: two actual blits / two raw faults saved before assertion; actual PrimitiveSceneRecoveryError CONTEXT/AggregateError with exact ordered frozen raw pair and same public rethrow/callback. Hardware false/unavailable/detached, retained CPU/import/reports; fatal public readPixels zero. Further delivered wheel and enable refusal produce no new camera/GPU effects. No framebuffer rollback or lost-hardware explicit-delete-zero promise. Each normal final disposal: one context / seven tracked resource classes zero / GL0 / local hooks Viewer reads0.
+
+### Receipt SHA-256
+
+- source-main-FIRST.json: 73282 bytes; ok=true; SHA54d12d3ed51d9233e5993d543c7a8295ddb2ad7f0f361f9426bb1a54f3caa56e
+- compiled-physical-FIRST.json: 40937 bytes; ok=true; SHA242a2178e008a1895b0a9c066a7bcc0d2152bebbb3354b63ea0878f3357d5832
+- source-lifetime-FIRST.json: 45224 bytes; ok=true; SHAee6dcb0838c1e0a9d536cf0688752de4456661cbb1be412384f9ab36ee2849f6
+- source-reentrant-idle-FIRST.json: 1090 bytes; ok=false; SHA86ba29c2edab92afbe111cecd822d1f2d4926f03ca1da3179564b8622fea11d5
+- source-reentrant-idle-REPAIR.json: 1044 bytes; ok=true; SHA8bd934bd931a897286908a6b67391c7b0ea9e1df70b9088bfb03769bc810326d
+- compiled-reentrant-idle-REPAIR.json: 1044 bytes; ok=true; SHA8bd934bd931a897286908a6b67391c7b0ea9e1df70b9088bfb03769bc810326d
+- source-repair-separate-cleanup.json: 397 bytes; ok=true; SHA21f8902e7fec712d09bfd1c86c9e36bc32cdab3e30667db190903c95b4ac7c15
+- compiled-repair-separate-cleanup.json: 397 bytes; ok=true; SHA21f8902e7fec712d09bfd1c86c9e36bc32cdab3e30667db190903c95b4ac7c15
+- source-loss-FIRST.json: 243193 bytes; ok=true; SHA023950c70737291da231ac86ad3b3393748aaebda978eb16194a1c4cb625bcb3
+- compiled-loss-FIRST.json: 239361 bytes; ok=true; SHAc26c8c95d078b161a26a9071335db7ca1313ec4653439f568fa4305f8816b9fc
+- compiled-recoverable-FIRST.json: 240310 bytes; ok=true; SHA5665645f339600c6942b27a8ac7020692c098000db659090b9466a9c949f37f2
+- compiled-double-FIRST.json: 240964 bytes; ok=true; SHA58ffc83da0be81a01bbc1bf3f57c2999668d26530ace97c863668d291afc3ae2
+
+## Binding, cleanup and acceptance boundary
+
+Original INITIAL05:58:52 -> REPAIR-INITIAL06:07:20 changes only the helper guard and two actual client bundles. REPAIR-INITIAL -> FINAL06:09:58 exactly preserves 12 products, provider source413/emitted588/config19, two original private inputs and24 served raw files. Node22 original-server SOURCE220src/0dist and ALL transitive publishConfig COMPILED0src/180dist. No new library/provider build claim. Ten immediate actual native CLI console logs each messages/errors/warnings0, saved before navigation. Three independent core/host/evidence final reviews complete.
+
+Actual owned Chrome79884/79885 absent; all four own servers closed exit130;53123/53124 no listener. All evidence/CLI artifacts outside checkout at `/Users/user/.barocss-ai/v3/evidence-viewer-native-pointer-navigation/native/finalaudit.json` and immutable scripts/receipts/clients/manifests/screenshots/reviews.
+
+#1480 remains OPEN until exact FOUR-path SoleIntegration source adoption is independently qualified. CurrentRoot1254/674 emitted/build/numerical/UI/File/recovery/graphics/release are separate and not claimed. Fresh fixed8f263693 likewise leaves1466/1473 source adoption unverified. No earlier author campaign replay, shared Render/kiosk WIP mutation, denied target retry or external task completion reply. Full1446 Split/1183 renderer and Physics provider requirements remain separate. Incoming GPU1479 shader-source receipt is received only, not a Viewer lighting/render join.
+
+
+## Historical before-code and correction records
+
 ## Bounded reentrant idle correction before code
 
 [Before-repair receipt6106084659](https://github.com/barocss/barocss/issues/1480#issuecomment-6106084659)
