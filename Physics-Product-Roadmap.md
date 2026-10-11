@@ -6,6 +6,28 @@
 
 새 출력 `/tmp/physics-1399-parity-completion`에서 source-repeat9행·세 월드와 genuine compiled controls·9행·세 월드만 한 번 실행 중이다. 완료된 SOURCE 월드·controls·9행과 repeat controls는 보존된 실제 결과를 사용한다. 원본 월드 raw/JSON 전체 바이트 비교와 모든 기존 물리 기준은 그대로다. 전체 반복 일치 결과와 정확한 통합은 아직 없다. #1399/#1179/#660은 OPEN이다.
 
+## 이전 9ca19dd4 실행의 종료 기록
+
+아래는 최초 continuation의 종료 기록이다. 위의 새 missing-stage 실행과 구분한다.
+
+# Current #1399 continuation result — physical NO-GO and separate reporting failure
+
+Actual process is terminal. `/tmp/physics-1399-world-continuation/consumer.receipt.json` records Node22 continuation exit1 and385.08475595898926seconds; PIDs59161/controller59149 are absent. The last short chat's running wording is stale. [Exact terminal evidence](https://github.com/barocss/barocss/issues/1399#issuecomment-6103679430). No Planner physics trial or restart occurred.
+
+| Source World | Accepted steps | Actual first quality failure | World GO |
+| --- | ---: | --- | --- |
+| ALIGNED | 960 | horizontal drift1.2024224930149647m>.01m; tilt1.5714045640760788rad>1degree | false |
+| OFFSET | 315 | footprint outside finite floor | false |
+| YAW | 243 | footprint outside finite floor | false |
+
+Saved source summaries retain nearzero penetration and resolved independent reference precision. Those observations do not establish upright/contained/stable World dynamics. Original source controls/nine-row GO and original ENOSPC/initial+851prefix evidence remain immutable; source continuation results do not replace them.
+
+A subsequent distinct execution failure stops source-repeat control equality: live negativezero versus persisted positivezero through JSON.parse at continuation runnerline39. Source-repeat controls already executed and were stored; do not rerun them to repair the comparison. Source-repeat nine/main and compiled stages are unrun. Owner was notified once with exact receipt/process/summary evidence. Freeze a narrow reporting/provenance repair for the declared persisted representation while retaining native signed-bit evidence; continue only failed/unrun remainder. Do not restart accepted source World/controls/nine, retag incomplete work as passed or alter physical inputs/law/tolerances/budgets to erase NO-GO.
+
+#1399 stays OPEN until complete truthful source/repeat/emitted outcome/provenance is recorded. A completed bounded NO-GO experiment can be preserved without claiming public/full World GO. #1179 independent hinge-world contract preparation and the full #751/#660 physical-engine roadmap remain required. Future model selection must address measured stability/contact/containment requirements through explicit new scope, not silent gate relaxation. Viewer/force calibration/Box3D parity/global accuracy/performance/release remain separate and unproved.
+
+---
+
 ## 2026-10-11: #1399 세 원본 월드의 실제 품질 실패 확인
 
 전체 쌍 위치 솔버를 적용한 원래 장면에서 첫 품질 실패를 확인했다. ALIGNED는 960단계에서 수평 이동1.2024224930149647m와 기울기1.5714045640760788rad가 기존 기준0.01m·1도를 넘었다. OFFSET315와 YAW243은 물체 footprint가 유한 바닥 밖으로 나갔다. 세 장면의 총1518단계는 실제 승인됐다. 위치 요청·독립 Fraction·점 임펄스 ledger 검증은 그 기록에서 통과했다. **접촉 관통 제약의 통과가 장면 안정성 통과를 뜻하지 않는다. 1200단계 목표는 NO-GO다.**
