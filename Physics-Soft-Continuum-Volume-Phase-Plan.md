@@ -1,6 +1,6 @@
-# #826 tet91 volume-phase diagnostic — selected before code
+# #826 original volume-phase diagnostic — source frozen, FIRST pending
 
-Selected contract commit `da851def` on new managed branch `codex/physics-soft-volume-phase-826`, base `9eacb14c9675119fa310892170a6c8685328b9f0`. Implementation starts after this selection. Numeric calls remain0 until full source freeze. This original phase diagnostic is distinct from the completed compact cost result.
+Actual source `ca9f72e2cd453ad72ad01f9ee63f7da80cfb8034`, before-code contract `da851def516922b2f57ea0ccd51576187cc587aa`, base `9eacb14c9675119fa310892170a6c8685328b9f0`.18sourcefiles/14Node22syntax checks passed;13,377inheritedfiles and6providers unchanged. Full freeze SHA `dc570d7fa085885a8f2fe289c275fcbec9fc6ff8d24bff06a6926d98cf3c3993`. Three authors completed source only. New model/reference/World/browser execution0 so far. Root now performs exactly2NEWdetachedsteps and onefiledecoder.
 
 # #826 SELECTED volume-phase diagnostic contract
 
@@ -247,3 +247,13 @@ Total numerical bytes including maximal failure<=4,977,824. With49,769 event lin
 Persist detached numeric packet and its completed metadata line before the next stage. Final publish and raw equality check occur after HOST_RETURN is saved; comparison failure therefore retains actual final bytes. A root failure receipt may omit FAILURE line if transport/storage prevents it, but retained prefix cannot qualify. Decoder parses saved raw only, checks stage/count/layout coverage and bit-exact final375p/v/cursor/time/counts against historical120/121, then analyses volume at selected events with independently expanded/Fraction geometry. It imports no model/cache/World and adds no reference process. Mutable views, missing required points, stale lambda/input, unrecorded guard changes, unresolved reference or byte disagreement fail diagnostic qualification.
 
 Root chooses bounded DATA-only selector/hash/shape/raw/copy refusals before code; their arithmetic model count is0 and they cannot add a third successful computation. Successful final correspondence is DIAGNOSTIC_QUALIFIED only. Existing physical .201432/.203124 volume failures remain, and cost/browser/public1003–1006 remain separate. Root owns selection, source freeze, exact immutable input/source authentication, implementation dispatch, FIRST, archive and Wiki. This document implements none of them.
+
+## Static wire clarification before FIRST
+
+Tape receipt adds absolute FIRSTdirectory/eventBytes/eventSha256/rawSha256. C19/C20 read existing saved files before/after captured-copy mutations and assert both actual hashes unchanged; no write or extra computation. Decoder reads streams relative to manifest directory (custody relocatable) and verifies receipt hashes separately. File-only decoder externalwatcher30s, own metadata output capped512KiB. Root knownError allowlist uses original exact Invalid tetra input/Unsafe tetra state strings. Unknownreflection failures never replace primary thrown identity. These source clarifications happen before any new numerical execution.
+
+Full selected contract identity `da851def516922b2f57ea0ccd51576187cc587aa` is stored in run/decode. First failure metadata is stored before stream finalization; a secondary finalization failure is separate and unresolved block counts are null, never synthetic0/pass. No fault-injection host run is selected or claimed.
+
+Sync stream writes check the returned actual byte count; a short write stops before the next model stage with Phase transport write refused. Partial bytes remain first-failure custody; no retry or completed-row claim. Maximum branch envelope was statically335B under512B; this is a schema calculation, not model work.
+
+Before-FIRST static review C found emergency metadata sharing the normal512KiB quota. Root separated the2MiB emergency ledger from normal metadata, kept total32MiB, and retained primary exception plus stream finalization even if first-failure receipt writing fails. Source-only correction; no failed model run or quota injection executed.
