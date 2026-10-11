@@ -21,3 +21,8 @@ Viewer must actually admit the whole mixed document through its ordinary route, 
 ## Continuation and completion
 
 All implementation and remaining consumer adoption must be recorded in the linked Issue or its children. A native leaf can close when its frozen scope, affected build and actual flow are complete and the exact local adoption policy is satisfied. Parent #537/#1029/#503 remain open for broader modeling. Integrated screen/file/recovery belongs to #1254/#674. Broader suites, archives, full guards and performance campaigns remain deferred. The original denied GPU target is preserved; this plan authorizes no alternate route to certify denied work, publication or release.
+
+
+## Owner-selected native profile after #1453
+
+CAD2 selects existing1440 after actual1453 adoption4f93558d (nativeparentf2200371). Exact before-code public/private/source/work/owned/file contract: [Complete Source Curve adaptive sampling selected contract](CAD-Complete-Source-Curve-Adaptive-Sampling-Selected-Contract). One fullSource0/Model16 Curve ofdegree1..5, full source/mixedsiblings, existing extraction/trustedknot-helper+indexed children, zero additional private samplers and fresh childModel role. Original/native leaf observations remain separate from ideal rational identity; global/manufacturing/topology/Solid certificationfalse. No oldpublicguard widening or source extraction. MAINweightedquintic/>64KiB is stillunrun; Viewer/Editor remain separate.
