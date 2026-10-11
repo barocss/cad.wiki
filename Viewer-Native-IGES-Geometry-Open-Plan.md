@@ -1,3 +1,11 @@
+## FIRST actual host render error — before narrow product repair
+
+Original source main FIRST `e8e795c4…` actually ran against stable app06559365/HTML02180093 and INITIAL01:27:14/source220/compiled180. Saved source-main-FIRST.json SHAa76cd3662ae27c2f8d9c8ce040d8eb30e8d10f924f97448ed6f00086d8c628ba: pure whole File/copy/Stage and six explicit confirmation refusal controls passed; then new actual successful public native replacement reached accepted controller commit, but onAccepted render threw TypeError reading kind of null at aria-pressed selection comparison. No successful normal/presentation counter row was saved, so it is not a qualified normal gate and not first-cleanup0.
+
+Readonly retained-page observation confirms READY/hardwareLost:false/complete imported native Model plus accepted whole provenance; original callback TypeError recorded. This is HOST error AFTER public presentation, not importer/GPU refusal or oldCPU/frame rollback.
+
+Repair ONLY existing app.js selection aria-pressed expression with `!!state.selectedGeometry && sameRef(state.selectedGeometry,body.ref)`. No controller/SDK/provider/fixture/driver oracle change. Preserve originalapp/script/report/log/clientbytes and prefix successes. New source+ALL-published client baseline must be captured before new gates. Source uses necessary fresh client/setup for corrected product then ONLY failed/unrun remainder; do not rerun prior pure/Stage/sixconfirmation controls. Compiled physical/loss/fatal are first unrun gates at corrected host epoch. Whole1421 remains ACTIVE/notnativecomplete/no cleanup acceptance until required actual gates finish.
+
 ## Before specific host code: generated-ID selection and retained CPU inspection
 
 Exact parent5e71037b/four feature paths and frozen6104115702 stay unchanged. Source review verifies existing public selectGeometry(ref) accepts current visible native Surface ORCurve, and measureNativeCurvePoints remains CPU available after real loss/unavailable. Current host has Show checkboxes but no Select button.
