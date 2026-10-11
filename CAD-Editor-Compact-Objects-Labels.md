@@ -31,3 +31,10 @@ Next ready work is Canvas Make reversed Curve copy, audited existing-capability 
 
 Completion: https://github.com/barocss/barocss/issues/1515#issuecomment-6107357078
 Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-object-labels/handoff-1515-9a57f8d5.json SHA256 a4d2ece67ca6bc3b7d70887c3a0b071eda0451ebd9c5b762a0230d261ec90146. ONE Integration delivery follows.
+
+
+## Actual local adoption, separately verified
+
+Integration adopted the exact two-native-commit aggregate at 99920a621903eb3aa22404beabf638c95fcc3972. This is a single-parent adoption commit; its actual parent is fc5f2bd8880e645e919123db7e9b0dd8cd1fba94. A read-only fixed-tree check found exactly four owned changed paths, all four native final9a57f8d blobs and bytes identical, and all1969 protected paths unchanged across adoption. Nine earlier Integration differences were preserved. Dirty Render/package.json and recordings were preserved. No shared writes, reset, gate replay, repeated handoff or routine ACK.
+
+Separate receipt /Users/user/.barocss-ai/v3/evidence-cad-editor-object-labels/adoption-locally-verified.json SHA256 595564d07fa6b876c366117406412b012e40d80033b288959921d7e54d40842f. Immutable original handoff remains unchanged. Code is adopted; current Root build/UI/file/recovery checks remain unrun under #1254/#674. Release and commercial CAD acceptance remain open.

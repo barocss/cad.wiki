@@ -1,5 +1,11 @@
 # WebGPU-first engine implementation
 
+## Current GPU access gate — renewed policy denial, 2026-10-11 09:09 UTC
+
+After the human-authorized configuration retry, the GPU owner independently attempted SAME original52215 supported IAB getTab (`call_fc9ee25e2ea0477885f7fe7dcc3839c6`). Its current turn reports administrator-policy verification denial again and browser validation stopped. Planner read that bounded turn; no Planner browser call occurred. The supported relay separately confirmed this result. Earlier relay no-lock/connection-refused observations remain distinct attempts and do not establish GPU chat permission. [Current receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107454922).
+
+Actual device/screen gates remain unrun. Continue source-pinned screen/server preparation and independent authorized implementation; no alternate tool/browser/origin/port or retry before actual resolution. Source adoption remains available, #1512/milestone1 stay open, and previous lock, policy and connection failures are retained.
+
 ## Actual access update — supported relay report, 2026-10-11 09:04 UTC
 
 After the human reported a configuration change and explicitly requested retry, the supported relay checked the same original IAB route. The Mac lock error no longer appeared. Original `http://127.0.0.1:52215/` returned `net::ERR_CONNECTION_REFUSED`, replacing the preceding policy-verification failure in this attempt. The current next action is GPU-owned recovery of the original server, then the existing exact-SHA actual flow. Manual unlock is no longer the observed prerequisite. Planner did not execute these relay CUA calls. This one result does not prove global permission or a working device; stop if policy denial recurs. No port/origin/browser/tool switch or duplicate dispatch. [Updated receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107415369). Actual hardware and screen qualification remains unrun; preceding failures remain historical evidence.
