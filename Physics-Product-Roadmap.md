@@ -33,6 +33,12 @@
 
 [선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
 
+## 실행 가능한 독립 작업: #826 계산량 실험
+
+공개 힌지 #1489의 선행 f401 채택과 별개로, 기존 [#826](https://github.com/barocss/barocss/issues/826)의 [선택 계약](Physics-Soft-Block-Budget-Selected-Contract)을 진행한다. 원래 volume-first8×8 NO-GO를 보존하고 같은 soft-block의 반복 수만16으로 늘린8×16을 비교한다. 질량·컴플라이언스·시간 간격·형상·기준은 유지한다. 공개 soft-body 구현이나 강체 엔진 품질 통과가 아니다.
+
+기준90d63717의 격리 작업 공간에서 World/controls, 실행·측정, 독립 파일 decoder를 병렬로 작성한다. 계약·원래39파일 핀·새 전체 소스 고정 후 Node22의 실제480단계/4초와 비용을 측정한다. 새 결과는 아직 미측정이다. #1489/#1490과#1179의 상태는 그대로 유지한다.
+
 ## 이전 준비와 실행 기록
 
 아래의 미측정·OPEN·채택 대기 표시는 각 기록 당시의 상태다. 현재 결과는 위 표와 연결된 최신 결과를 따른다. 기존 최초 실패와 원래 자료는 유지한다.
