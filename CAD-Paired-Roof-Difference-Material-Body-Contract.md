@@ -326,3 +326,12 @@ Native `86dd60c0b8d8685896d2592df5dc55379238e8d8`: affected build exit0, ONE sou
 First stderr/stdout, checkpoint, 23 partial artifacts and 438 emitted files are preserved without overwrite. Demo and private-proof authors independently inspect actual charts/supports. No q/cap change or inherited provider edit.
 
 Independent static checks found a demo normal oracle defect: the original B support normal has Y principal+1 after the stored reverse orientation. The chart pullback factor1/8 was incorrectly used by the demo. Both proof and demo authors confirm the six actual UV/image charts passed. Only the demo expectation is repaired; product construction/proof/q/caps remain unchanged. Retry is unrun.
+
+
+## Retry1 native gate
+
+# #1544 retry1 native execution
+
+Native `20465ff25ea86cbf1acb88e29d5071a6e2b00638`: affected build exit0, ONE source flow exit1. Main whole6 images/volume/once owned rebuild/rawSource cold reconstruction/current public API passed. Pinch and crossing controls completed.
+
+The footprint control failed while building its actual1499 parent (`REPRESENTABILITY`: derived binary64 weight). It has not reached the new difference API. No native PASS claimed. 184 partial artifacts, full first failure and438 emitted files are preserved. A narrow demo fixture repair will retain actual validated parents and the footprint PROFILE refusal intent. No inherited provider/q/cap change.
