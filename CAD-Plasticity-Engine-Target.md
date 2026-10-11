@@ -1,5 +1,13 @@
 # Plasticity-Level CAD Engine Target
 
+## Current source availability and next Face query — 2026-10-11 09:19 UTC
+
+[#1519](https://github.com/barocss/barocss/issues/1519#issuecomment-6107498754) is CLOSED after exact local adoption `bf068552e1479198d4e210b80e6c1850ac1d41a9` of native `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c` → `1d4caf5abd117916741444b561ee567fb5f3406f`. Three new files equal native bytes; the complete current CAD index and README retain their exact native additive suffixes. Author fixed Git audit passed 39 checks, including 34 inherited source hashes. FIRST author build and one source/API/file flow passed without repair; no execution was repeated for this audit. GPU and Loader received actual merged availability once. Status: **merged; integration validation pending**. Their actual consumer adoption remains separate.
+
+CAD2 selected existing [#1522](https://github.com/barocss/barocss/issues/1522) and published its [before-code contract](CAD-Paired-UV-Face-Classification-Contract). This bounded child classifies exact original UV membership on both full A/B paired Face results, with matching complete original intersection authority and exact rational predicates. Five paths and 0–16 queries are frozen; native execution remains pending. This advances Face-region classification toward material classification. It does not qualify World projection, occupied 3D material, sewn manifold, Body/Solid or general Boolean.
+
+All 129 requirements and eight stages remain. Fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain later outcomes. Existing #535/#536/#537 and the owner-created #1522 cover this next action; no Planner duplicate Issue or forced execution order is needed. WebGPU #1512 remains the highest priority. Current integrated and consumer checks remain tracked in #1254/#674; publication and commercial parity are unqualified. Earlier status sections are preserved dated evidence.
+
 ## Root native checkpoint — original B complementary Faces, 2026-10-11 09:09 UTC
 
 [#1519 native receipt](https://github.com/barocss/barocss/issues/1519#issuecomment-6107432486) qualifies immutable `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c` → `1d4caf5abd117916741444b561ee567fb5f3406f`. Root's bounded read-only audit matched five native modes/blobs and 59 artifact sizes/hashes. FIRST affected build and one actual source/API/file/cold lifecycle passed (0/0), without repair or replay. Full paired A/B Sources, Models and both UVs remain. Original B XZ complementary Faces bind Model8/6V/7E/2F/8Uses; all seven stored World/UV/original-B compositions have exact zero residual. Shared cut keeps UA[-1,.5], natural boundaries keep UB[2,3.5].
