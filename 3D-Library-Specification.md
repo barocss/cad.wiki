@@ -2267,3 +2267,11 @@ Beforecode6103581295/edd6172→actualprivateFIRST0/pureartifactFIRST0 atclean0f4
 Root+하위 에이전트3개로 소유 경로를 나눴다. #1397은 native 실행·정확한 로컬 채택·Issue 종료 완료. #1398 private 실제 FIRST와 전체 저장 결과 감사 PASS0; [공개 계약 초안](Loader-Source-Curve-Degree-Elevation-Public-Contract-Draft)은 독립 검토 완료이나 공개 부모·최종 시작 계약과 공개 실행은 남았다. #1427은 중복 없이 사전 생성했고 [private 준비 명세](Loader-Source-Line-Width-Face-Private-Readiness-Draft)를 구체화했다.
 
 GPU1391 소유자 영수증에서 완료된 공개1390 raw reader의 source·emitted CPU/file/fresh-child 사용을 확인했다. exact d48d9728→77aae41a/신규GPU예제2경로/flowFIRST0/6outer admissions8refusals4freshrows. 먼저 missing compiled prerequisite 실패 후 genuine494 archive의 모든 byte/SHA를 복구했다. Root는 receipt·Git만 확인했고 함수 재실행은 없다. GL 및 whole1391 채택 완료로 해석하지 않는다. [상세 원본·실패·복구 기록](Loader-Complete-Source-Knot-Aligned-Loft-Plan).
+
+## #1398 공개 구현 시작 계약 고정
+
+[최종 계약6103764108](https://github.com/barocss/barocss/issues/1398#issuecomment-6103764108), [선택 명세](Loader-Source-Curve-Degree-Elevation-Public-Selected-Contract). 실제 author6e6a91df/current12162tracked/ALL46→47maps/fullREADME216786B+1671Bsuffix/ownDISTabsent/Node22offlineinstall0. 완전한 Read4/native8와 원본8파일144846B/codecdfad9242/예정16positive15refusal31attempt19eligible/66+6refs/actualDTS를 고정했다. SDK2/verifier1/typeDATA9를 소유자가 동시에 작성하고 Rootmetadata2/actualFIRST/gates/commit은 순서대로 진행한다. 구현·공개 실행은 아직 UNRUN이다.
+
+## #1391 raw CPU native 실제 채택 상태 갱신
+
+Root pure Git audit가 Integration **07dcddff5794734f37a2f5a1416c55ea860fba1a → 6e6a91df5765c8f9f059720c70e2d447b054bc5a**의 신규GPU예제2경로와 native77aae41a의 각 blob이 정확히 같음을 확인했다. 앞선 pending-adoption 상태를 갱신한다. Native CPU/file FIRST 범위와 첫 missing-artifact/494복구 기록은 그대로 유지한다. 함수/build/GL 재실행 없음. Whole1391 graphics 완료 또는1254/674composed검증으로 해석하지 않는다. 외부1391-gpu-raw-exact-adoption-audit.json.

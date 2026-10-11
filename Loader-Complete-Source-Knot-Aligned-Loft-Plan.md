@@ -552,3 +552,7 @@ GPU 소유자의 native **d48d97282092c38b02724c2f6fd563651747e3f0 → 77aae41af
 먼저 prerequisite artifact snapshot이 adjacency.d.ts 부재로 실패했다. Loader Root가 완료한 이전1390 자체 폴더를 정리한 뒤 발생한 artifact 실패다. 현재1397 author는 유지했다. genuine494 compiled archive SHA2ab6fae22dfc0e1720b9d05af498c4dbbcabbfa1be0db90df10b6f2c559e5a4b를 GPU private qualified copy로 복구하고 모든494 byte/SHA를 확인했다. 활성 author 복원·producer 재빌드·source fallback은 없다. 첫 artifact 실패와 복구를 보존했다. 실제 flow 함수 FIRST 실패는 없다.
 
 이 증거는 공개 raw reader를 통한 실제 CPU frame/file 사용이다. native1391 로컬 채택은 pending이며 actual GL/Viewer/Render와 whole1391 완료는 아니다. 현재1254/674 UI·Save/Open·recovery는 UNRUN이다. [GPU 원본 계약과 실행 기록](GPU-Aligned-Loft-Raw-Frame-Selected-Contract).
+
+## #1391 raw CPU native 실제 채택 상태 갱신
+
+Root pure Git audit가 Integration **07dcddff5794734f37a2f5a1416c55ea860fba1a → 6e6a91df5765c8f9f059720c70e2d447b054bc5a**의 신규GPU예제2경로와 native77aae41a의 각 blob이 정확히 같음을 확인했다. 앞선 pending-adoption 상태를 갱신한다. Native CPU/file FIRST 범위와 첫 missing-artifact/494복구 기록은 그대로 유지한다. 함수/build/GL 재실행 없음. Whole1391 graphics 완료 또는1254/674composed검증으로 해석하지 않는다. 외부1391-gpu-raw-exact-adoption-audit.json.

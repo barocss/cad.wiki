@@ -29,7 +29,7 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | private 실제 검증 완료, 공개 초안 검토 완료 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/actual4positive3native7codec/getter0/8decode19copy/cold4sameprocess0native/194source+wholeaudit0. public UNRUN |
+| 1 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | private 실제 검증 완료, 공개 코드 시작 계약 고정 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/actual4positive3native7codec/getter0/8decode19copy/cold4sameprocess0native/194source+wholeaudit0. public UNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
@@ -216,3 +216,7 @@ Issue already CLOSED by Integration. Author source/emittedFIRST12success16refusa
 Evidence: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-exact-adoption-audit.json and previous native6103429896. All first preparation/storage/inspection failures remain retained. Wiki native+1397 beforecode writes each first normalpush conflicted with concurrent upstream; own unpublished commits rebased then normalpush succeeded. No forced/product push.
 
 Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wiki9d912611, actualimmutableauthor0f49268/current44→45. Three disjoint agents now simultaneously implementSDKcodec2/verifier1/typeDATA9; Rootmetadata2/actualFIRST/gates/commit. Actual1397execution remainsUNRUN; it neither depends on1390 nor borrows its proofs. Later actualaggregate must preserve ALLcurrent45 including Loft and addinterval→46. RootdirectWiki/roadmapmanagement, #1415 detailedfutureIGESsavedresult planned/#801HELD/noPRnpmrelease.
+
+## #1398 public 작성 시작
+
+Final before-code6103764108, immutable6e6a91df/12162tracked/current46→47/fullREADME+exact1671B/ownDISTabsent/install0. 세 소유 에이전트가 SDK2/verifier1/typeDATA9를 병렬 작성하고 Rootmetadata2/FIRST/gates/commit은 순서대로 처리한다. 공개 실행 UNRUN. [최종 명세](Loader-Source-Curve-Degree-Elevation-Public-Selected-Contract).
