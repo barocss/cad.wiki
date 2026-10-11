@@ -1,5 +1,13 @@
 # Current CAD functional backlog
 
+## Current executable additions — 2026-10-11
+
+All129 commercial requirements remain. #1426 sampled paired-Surface branch is now adopted `e7bd5b93` and scoped CLOSED; exact trims/all branches/contact/topology/global error remain #535 requirements. #1437 has an actual owner-frozen constant-Y material-conserving Split and product canonical codec, currently implementing, not a completed general splitter. #1440 proposed degree4/5 complete mixed-document adaptive sampler remains owner-freeze work.
+
+New [#1442 authored Line-width Face and extrusion graph](CAD-Line-Width-Extrusion-Recipe-Graph-Plan) fills a real #533/#551 dependency seam using adopted #1417/#1433. Width invalidates Face+extrusion; height reevaluates extrusion while retaining the accepted Face, with validation calls charged separately. Public authored-only codec, suppression/revision/reference/refusal and cold full-source rebuild are required. This is a proposed native contract, not implementation or certified Solid; the underlying abstract Shell flags remain false. Existing rectangle/circle/Boolean/Curve-Loft graphs retain their own completed scopes. Authors choose ready order; no blanket priority or new engine is assigned.
+
+---
+
 [CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
 ## Current commercial dependency milestones — 2026-10-11

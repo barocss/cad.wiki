@@ -1,5 +1,13 @@
 # Native Surface UV01 renderer and frame: next-stage decisions
 
+## Current CPU availability — 2026-10-11
+
+#1439 native `771ba2e1` → `8b133186a0c5b41dc1e39d33178416f0014395ef` is now locally adopted `a2b93f4edf359d1172d4797c82a0d5db6fca7a05`. FIRST affected build and actual source/emitted/DTS/request/file/cold flow passed16 admissions/46 refusals/getter0/126 exports/10 cold reopens. Compiler #1432 and producer #1434 are already adopted. Those bounded CPU leaves are CLOSED. Actual caller-reflection cause repair #1441 remains separately OPEN; no corrected exception pass is implied.
+
+The old binding-adoption wait below is superseded. Renderer/frame route, host TEN/source join, vec2 attribute/varying, linked program, actual material pixels and resource/recovery/loss proof remain PLANNED under existing #1049/#1439. Original52215 policy restoration remains an actual graphics gate; successful Render52101 cannot replace it. Do not create a duplicate renderer or treat CPU association as a usable render API.
+
+---
+
 GPU-owned next-stage preparation. Read the selected #1439 before-code contract and actual GPU sources in `/Users/user/.barocss-ai/v3/wt/gpu-native-surface-uv01-binding`. No API/source execution, build, browser, HTTP, server, Git, remote record or product change occurred. Native #1439 CPU binding is complete at8b133186/receipt6104105422; adoption pending. This note does not qualify that implementation or graphics.
 
 ## Actual available dependencies and concrete missing seam
