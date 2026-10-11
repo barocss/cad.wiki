@@ -1,3 +1,13 @@
+## Selected next requirement and prerequisite freeze — 2026-10-11
+
+Qualified1418/1430 are recorded at723cea28/c920ad62. This existing1421 card is the next owned consumer requirement. Own clean parentc920ad626849190e6f86e8db656a5cfb7228b655 currently lacks importer source/emitted APIs; actual CAD1403 runtime is adoptedb63a851f but currentIntegration emitted availability is separate.
+
+[Before prerequisite alignment6103825022](https://github.com/barocss/barocss/issues/1421#issuecomment-6103825022) freezes EXACT TWO runtime paths: packages/barocss-cad/src/iges-import.ts nativeblob and index.ts exactfour-line native appended exports. Preserve own older barrel, all direct providers/profiles, CADREADME and producerdemo; that demo depends on later editor APIs outside raw import. No new importer implementation or shared/root/lock/fixture edit. Save full prior CAD emitted bytes, run affected original-config Node22 CADbuild and own ordinary source+ALLpublished import/wholevalidator/generatedSource-coldcompile controls before any1421feature implementation. This is prerequisite CPU/API qualification only; File/UI/presentation remains unrun.
+
+Actual public importIGES/validateIGESImport returns whole six fields request/source/model/metadata/entities/report; validator returns report only. CurrentSurface degree1..5 and mixedadaptiveCurve degree1..3 remain distinct. Whole five-object or unsupportedCurve candidates refuse complete display; no trimming/selecteduniform fallback. RawFile/requestJSON1MiB and generatedSource65536display caps are separate. RawIGES provenance never becomes nativeSourceDownload originalSource0 metadata. Host explicitYup/crosscontrollerintent/namespacecap/snapshotlimits/fourfeaturepaths/actualcriteria will freeze after actual dependency availability.
+
+Three reused transient private lanes audit dependency/runtimepatch, exacthostintentboundary and authenticnewwriter/actualcriteria. No product code yet, no prior campaign replay/denied1375targetretry/taskreply/Plannerrepeat/newpermanentWork-model-supervisor-cadence/productpublication. Current Root acceptance/release remain separate.
+
 # Open original IGES geometry in the Viewer
 
 Tracking: [#1421](https://github.com/barocss/barocss/issues/1421). Status: planned consumer; no new implementation or runtime result. Owner: Execute Viewer, under #665 and CAD exchange #539. Viewer chooses when this ready candidate follows active #1418. This plan does not replace that claim or impose a sequence.
