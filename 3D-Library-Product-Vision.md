@@ -1,5 +1,12 @@
 # Own 3D library product vision
 
+## Direct owner focus: pause four Render/UI roles — 2026-10-11
+
+The human paused Execute Render, Render Stream, UI Runtime and UI Compiler in the primary Planner chat to focus on 3D-related packages. Preserve all native/adopted/failed evidence and dirty work; no new implementation, validation or pending adoption for these four roles until explicit human resume. This is an owner focus decision, not a technical blocker or completed validation. Integration was notified; Role safe-checkpoint acknowledgements are tracked in Planner state.
+
+GPU, CAD2, Loader, Canvas successor, Viewer, Physics, existing CAD Editor/Render Editor, sole Integration and source-backed 3D library Manual continue their own ready Issues. Render Editor and GPU shaders remain active. All129 commercial CAD requirements, general intersections/trims/material Boolean and later detail/exchange remain tracked. Root remains ACTIVE every10minutes with the same name, target and notification preferences. No permanent Work, schedule, model, product publication or broad campaign change follows.
+
+
 ## Continuous forward roadmap
 
 [3D Library Forward Roadmap](3D-Library-Forward-Roadmap) maps current module increments, two-to-five useful next requirements, actual provider dependencies and product milestones. Planner keeps adding missing functional contracts and bounded Issues; modules choose their own ready order. A completed leaf leads to the next real capability, while unrun validation remains separately tracked. Newly prepared functional candidates are CAD Editor independent body duplication #1311, Render Editor selected Source1 object duplication #1315, NURBS section-edit/dependent-loft graph #1316, and Canvas2D copied source-over composition #1317. No implementation or publication claim follows from those plans.
