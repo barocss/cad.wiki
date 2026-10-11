@@ -1080,3 +1080,5 @@ New [#1494](https://github.com/barocss/barocss/issues/1494) / [[GPU-Scene-Option
 ## Latest GPU continuation: discrete Material source #1498
 
 Native66db8bb7 on clean c6ed2f76 completed source/IR/GLSL/file/cold flow, receipt6106630062. Build0; first flow1 retained due comment span oracle; qualifier-only correction/retry0.22adm94ref/22cold. Immutable four-path handoff sent once; no replay/resend. Adoption and later runtime/consumer/graphics stages remain separate. Root immediately deepens [[GPU-Discrete-Material-CPU-Sampling-Preparation]] with exact binary64 sampler draft and actual existing evaluator reuse. Duplicate check found only closed1331(old three-profile sampling) and1498(source-only), no dedicated discrete sampler. Its real1498 native/adoption gate is separate; no unrelated GL blocker.
+
+Prepared GPU #1502 binary64 discrete sampler: exact contract selected; real1498 serial adoption pending, no external GL gate. Native1498 immutable delivery not repeated.

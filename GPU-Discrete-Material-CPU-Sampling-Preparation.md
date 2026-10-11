@@ -15,3 +15,7 @@ One future actualflow: sourcecompile/publicemittedsample/file/genuinecoldrecompi
 ## Ownership and next acceptance gates
 
 Root owns material-evaluation.ts reuse and final evidence. A helper may own additive index.ts/README.md, a second the new material-discrete-evaluation-flow.mjs, and a third read-only review. No concurrent same-file writes. No new implementation card is available yet. Actual native #1498 receipt and serial adoption are missing current gates; they do not imply an unavailable external renderer is needed. Once the provider receipt exists, freeze final names, exact error priority, own-data admission, operation order, immutable copies and one independent palette source/file/cold acceptance in a bounded owned Issue before code. Runtime binary64 sampling, integrated availability, real consumer selection and publication are separate stages.
+
+## Prepared bounded Issue #1502
+
+[#1502](https://github.com/barocss/barocss/issues/1502) selects the exact future contract in GPU-Discrete-Material-CPU-Sampling-Selected-Contract. Native1498 receipt6106630062 now exists and its once-only handoff is delivered. Actual serial adoption is still pending at this checkpoint; implementation remains PLANNED, not a fake unavailable GL wait. Planner was informed only of the new number/title. Root continues useful private qualifier preparation while preserving immutable1498 code/evidence.
