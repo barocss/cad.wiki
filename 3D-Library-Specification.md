@@ -1,3 +1,9 @@
+## New advance Issue #1496: complete material Body graph current/update
+
+[Detailed plan](Loader-Complete-Line-Width-Material-Body-Graph-Plan), [Issue1496](https://github.com/barocss/barocss/issues/1496). Native1485 exactadopt4dcb0ebb→7fc744e3 verified4paths/new2/fullcurrentindex+README, no runtime replay. Distinct current7+update2 preserving three complete native nodes/null suppression/transactions/no-op; existing1463current6/update2 and1487operation6 remain separate. Four actual original inputs4430076B, proposed10ownedpaths, separate16MiB4M-current/32MiB8M-update, typedREPORT-only validators, start/complete conditions recorded. Readerauthor/profile/functionsUNSELECTEDUNRUN. Original ownerfirstfailure+repair and mutablehandoffhashchange retained, no new broad producer campaign.
+
+Active1450 public14paths/sourceFIRST ongoing after privateFIRST0/pureaudit0; fixedddbd author retained. RootdirectIssue/Wiki/Loaderroadmap; Planner creatednumber/title only. Current1254/674integratedscreen/SaveOpen/recoverypending,801HELD, productpush/PR/npm/deploy/releaseUNRUN.
+
 ## #1450 privateFIRST complete, public implementation selected before code
 
 PrivateFIRST0/no retry:2whole+4native+7codec/getter0/7decode16copy/6matching/56mutablepairs0/signedcold2byteSHAexact/coldnative0; complete original+twoBody/source/proof/lineage/numeric signs retained. PurefileauditFIRST0/707738Object.is/696negativezeros. Pre-FIRST keyorder-association and generatedSourceLF assumption corrections recorded, initialbytes kept. Finalstaticreview completed afterFIRSTstart and saysso. [Public selected contract](Loader-Translated-Strip-Plane-Split-Public-Selected-Contract): sameactualddbd parent/full49→50/14paths/8originals5688499B/12MiB4M/Read4+native6/separateREPORT, public24attempt12eligible. Publicfunctions remainUNRUN at selection. Threewriters SDK/verifier/typeDATA, Rootserialmetadata/FIRST/gates/Git/audit/Wiki.
