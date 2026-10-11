@@ -458,3 +458,12 @@ Use the actual full width5 forward parent, H10, then change ONLY H to12 with the
 Use one current public MAIN/owned replay and genuine non-noop parent/cap/wall/source/Curve/Use/pair/class/link/count/flag/file mutations, getter0 and atomic distance/identity/profile/source/own/refusal controls. Explicitly test reverse input refusal if the first profile is forward-only. Preserve any actual parent source/Face/adjacency stage instead of healing it. No second closure kernel, Boolean receipt, Solid/material theorem, model-merging, UI/renderer acceptance or broader numerical campaign is required.
 
 No concrete chart/pair/source blocker was found in the executed reusable composition. Preparation is READY; all writes to this note stop. Public names/schema/profile/envelopes remain before-code owner-freeze work.
+
+
+# Authored reopen clarification before the first checkpoint
+
+The API request still retains the complete Convex Face and exact extrusion options. The full request and result are saved separately and checked by the whole-owned validator.
+
+The existing private CAD document JSON parser admits at most16 fields in a record. A full Convex Face report has18 fields, so that parser cannot serve as a full-report codec without changing its existing profile. The example instead saves the actual minimal Face constructor recipe `{ plane, loop, options }` together with the extrusion options. It uses the existing private strict parser through a source-only bridge, reconstructs the Face with the actual existing constructor, compares the complete parent, then reconstructs and compares the complete extrusion result. No parser clone, limit widening or new public parser export is introduced.
+
+This demonstrates authored reconstruction. The six generated geometry sources alone do not restore topology. A generic full-report JSON codec and integrated editor Save/Open remain separate acceptance work.
