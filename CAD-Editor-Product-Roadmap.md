@@ -2803,3 +2803,20 @@ Native parent9a57f8d546e69f55b222bb55b9037ab82ef09fc4 → clean child3246f0378a6
 Verification SHA2564bb114f53950cea3bc4ea334ad1b5502939b43565f18fd902a034769691b42ce; preservation e8fc8c9194e1c88b47ecb159e27e9b3e79a09f1c499b08f09cd4cd0ed0f80aca. Evidence /Users/user/.barocss-ai/v3/evidence-cad-editor-curve-reversal. Coordinate-limit refusal is isolated actual public Root/Native only, not Viewer approval. Native D0 reflection is local; direction is a short projected chord. Body-only browser, in-place reversal, successful Join, arbitrary parameter remapping, highdegree/Solid/global/resource/recovery/currentRoot/release are unqualified. Native leaf complete; full professional CAD goal remains open.
 
 Next ready work: compact existing idle Inspector commands and spacing. Integration adoption and later #1254/#674 validation remain separate. ONE immutable native handoff follows; work continues without waiting adoption.
+
+
+## Next compact contextual Inspector commands — #1523
+
+# Compact contextual Inspector commands — #1523
+
+Before-code exact FOUR paths/1973protected from clean3246f0378a608f40e9c3d307f4e15aa44de6155d.
+
+Make the existing Inspector operation entries compact. Parent #537/#1029/#680. Native #1520 is complete and handed off; no Integration wait.
+
+Before-code scope at clean3246f0378a608f40e9c3d307f4e15aa44de6155d: EXACT FOUR paths: packages/barocss-cad-editor/src/react/inspector.tsx, packages/barocss-cad-editor/src/styles.css, packages/barocss-cad-editor/README.md, NEW apps/cad-editor/flows/compact-context-flow.mjs. No other product path, controllers/providers, Native APIs, app grid, fixtures, modes, fields, callbacks, IDs, root/lock/policy/dependencies.
+
+Wrap existing operation entries in one semantic private compact group, driven only by actual existing mode activity. Idle entries naturally wrap in narrow Inspector; remove repeated padding/separators and reduce context metadata gaps. Active forms stay full width with their original controls and event handlers. Preserve labels, Help, keyboard activation/focus, point selection, native capabilities, command guards and accepted Sources/Viewer/history. No fake unlimited editing or new modeling contract. Less vertical space/scrolling; Canvas width is unchanged.
+
+ONE actual source-headed/public-compiled flow from unchanged existing weighted Surface fixture and its Curve body at1440/1000: native Open/real body and point selection, record idle group bounds/entry rectangles and compare exact parent sameviewport baseline; active Curve knot and Surface region forms fullwidth/no clipped fields/actions, real keyboard activation and existing draft/Discard/Done behavior. One existing real Curve knot Canvas parameter drag/native wholeSource acceptance/Undo plus actual Download/freshpicker/normal childpoint Canvas edit/secondfile. OriginalSource/frame retained for layout-only reads; original handlers/current camera/Canvas retained. No all-operator/capacity campaign/OSIME/resource/recovery/currentRoot/release claim. Baseline layout-only browser observations are separate from postchange native flow and use same viewport, not crossresponsive rowheight assumptions.
+
+Before-code Wiki+exact scope freeze required. Disjoint parallel Inspector/CSS/flow owners; primary README. Affected typecheck/library/app and one final sameclean source/public gate; preserve FIRSTfailures/maps/dist, independently verify all hashes, ONE immutable completed Integration handoff, continue next task without adoption wait. Existing #1292 QWER/axis/snap palette stays protected. All-state title searches context tools/Inspector compact/context toolbar found no duplicate child.
