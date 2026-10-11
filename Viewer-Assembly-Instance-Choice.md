@@ -1,4 +1,19 @@
+## Qualified composite native completion — 2026-10-11
+
+Host native723cea28cb440162927c568222f6718708ec3277, three example paths205+/8-, plus required1430 nativec920ad626849190e6f86e8db656a5cfb7228b655/twoViewerpaths. This is a composite qualification; old723 noisyLoss is not retrospectively clean. [#1418 qualified composite receipt6103792069](https://github.com/barocss/barocss/issues/1418#issuecomment-6103792069) is recorded separately from [1430 completion](https://github.com/barocss/barocss/issues/1430#issuecomment-6103790001).
+
+Original source FIRST passed3 genuine admissions(parent1,parent+child2,alternate4),20 strictrefusals/copies/getter-coercion0, one public call/oneblit/oldCPU at blit+backendreturn, complete original six/native refs/world matrices/publicfitter, consumedsecondBuffer recovery keepsCPU/draft/inspection/bytepixels/resources, two real held original SDK HTTP URL eligibility versus success supersession. Compiled physical3 cases real checkbox/keyboard Apply/Discard/newparent+child/focus/inspection/status/Help screenshot visuallychecked. Compiled livefatal two actualblit errors preserve exactraw ordered frozenpair/SAMEPrimitiveSceneRecoveryErrorCONTEXT/Aggregate/unavailablehardwarefalse/CPUdraftkeep/fatalpixelreads0/subsequentblock/finalGL0/seven0.
+
+Original first source+compiledLoss CPU scopes passed but clean-disposal REQUIREDgate FAILED bothGL1282/sourceCLI11nativewarnings. Partial6103723628 and all raw receipts/logs/scripts stay immutable. Required1430 now independently qualifies remaining source+ALL-published visibleV2/allhiddenViewport hardwareLoss/callerRestore/CPUdraftquerykeep/Applyblock/finalcleanDispose; FOUR FIRST actualGL0/seven0/nativeevents0/immediateCLI0/no GLhandlecalls afterrestore. No normal campaign replay.
+
+Complete actual feature functions and required composite acceptance done. THREEhost and TWO1430 adoptions remain separately unverified, so #1418 stays OPEN. Current Root1254/674 acceptance/release and full1369/1375 first-material graphics remain separate. All own processesclosed; ORIGINALhost/provider/fixtures INITIAL=FINAL and NEW1430INITIAL=FINAL. Next existing1421 IGES is readiness preparation only, actual importer alignment and exact before-code contract still required.
+
 # Viewer original assembly instance choice
+
+## Current native checkpoint is PARTIAL
+
+[723cea28 partial receipt6103723628](https://github.com/barocss/barocss/issues/1418#issuecomment-6103723628) retains passed new host controls and the required noisy real-loss disposal gate. [1430 before-code6103723795](https://github.com/barocss/barocss/issues/1430#issuecomment-6103723795) owns the minimal existing Viewer assembly early-retirement correction. See [[Viewer-Assembly-Loss-Disposal]]. No full completion/adoption/currentRoot/release qualification follows from the initial ok:true CPU-loss reports.
+
 
 Issue [#1418](https://github.com/barocss/barocss/issues/1418). This exact before-code host contract precedes implementation. Native parent2181c03e; existing #997 public API is the dependency. Current Integration source/UI and required #1375 first material mount graphics remain separate.
 
