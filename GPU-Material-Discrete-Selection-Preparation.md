@@ -69,3 +69,7 @@ A genuine cold process reads complete original source through the new public com
 ### Independent readiness challenge
 
 A second read-only helper confirms this is a bounded legacy Mesh source gap used by #1479/#1049. Repeating-UV remains an available alternative within the five recorded CPU samples. Scoped canonical all-state searches found no dedicated discrete Material card. Existing parser, IR reconstruction and trusted shader lowering provide the implementation dependencies. No external producer is missing. Final API/profile/recursive IR, both-branch admission, output limits, precision, error phases, copy ownership, names and one source/file/cold acceptance must be selected in an Issue before code. The new family would remain rejected by old bindings until a separate consumer change is selected. No evaluator, GL, frame or pixel authority follows from this preparation.
+
+## Selected implementation #1498
+
+The above drafts are historical. [#1498](https://github.com/barocss/barocss/issues/1498) now freezes the exact READY compiler-only contract in GPU-Material-Discrete-Selection-Selected-Contract. Actual parent c6ed2f76 includes accepted #1494 and #1488. Three helpers have disjoint barrel/docs, qualifier and read-only review ownership; root owns mesh-material.ts and final gates. No consumer/evaluator/GL implementation is supplied.
