@@ -6,7 +6,7 @@ Tracked Issue: https://github.com/barocss/barocss/issues/1398
 
 ## 현재 상태
 
-공개 native 구현·SOURCE/emitted FIRST·strict publishedDTS·5gates·전체 산출물 감사 완료. Exact6e6a91df→a570044e/14paths/47maps. 정확한 로컬 채택은 대기, IssueOPEN. 상세 실제 기록6103845138을 문서 끝에서 읽는다. 아래 최초 계획을 역사로 보존하며 최신 실행 상태로 해석하지 않는다.
+공개 native 구현·SOURCE/emitted FIRST·strict publishedDTS·5gates·전체 산출물 감사 완료. Exact6e6a91df→a570044e/14paths/47maps. 정확한 로컬 채택646ab8ee와 bounded 종료를 완료했다. IssueCLOSED. 상세 실제 기록6103845138을 문서 끝에서 읽는다. 아래 최초 계획을 역사로 보존하며 최신 실행 상태로 해석하지 않는다.
 
 ## 최초 사전 계획 — 보존 기록
 
@@ -363,3 +363,11 @@ No actual publicfunction/build/type/lint/artifact FIRSTfailure or retry. Private
 Integration alone reconciles exact14path delta into ALLthen-currentmaps/fullREADME, and records exact adoption. Native implementation complete; Issue remainsOPEN until bounded exact adoption/closure. Currentcomposed1254/674 UI/SaveOpen/recovery UNRUN, #801HELD. No productpush/PR/npm/deploy/release/GL/globalshape/Solid/manufacturing certificate. Root manages Wiki/roadmap; next independent prepared Loader1427 remainsplanned with full9pins/requestModelSourceFace contract.
 
 Actual native Issue: https://github.com/barocss/barocss/issues/1398#issuecomment-6103845138 ; ONE6746103660927.
+
+## Root exact local adoption audit and bounded closure — #1398
+
+Root pureGit verified exact Integration **e72716b0dff6b9cd34f8109870046e111b74d974 → 646ab8ee91a23cb762fb4d54f948cdde7c2c3585**, matches native6e6a91df→a570044e. Exact14paths/12newblobs byteidentical, ALLcurrent46dev+published pairs preserved→47/everyothermanifestfieldunchanged/fullcurrentREADME216786B+exact1671Bsuffix6765837f... . Actualsource/emittedFIRST16success15refusal31attempt19eligible/freshPID4/187strictDTS/5gates/pure22986values1641signedzeros remain completed native scope. Root did no function/provider/codec/build/type/browser replay for this audit. Current1254/674 UI·SaveOpen·recovery remainsUNRUN; #801HELD/noPRnpmrelease. This completes the bounded native/public CPU reader Issue, with composed acceptance tracked separately.
+
+Evidence1398-public-exact-adoption-audit.json, nativehandoff/firstlogs/full1068718B source-emitted summariesbyteSHAexact/allrawfilepins. Original firstfailure/staticcorrection/Wiki pushreject history retained. Root chooses next independent existing#1427; detailedprivate contract selects actualadopted6e6 clean12162/current46/9pins75408B/noDIST/Node22offlineinstall0 after lossless own502compiled recovery. No newduplicateIssue, public1427 remainsUNRUN.
+
+Issue was already CLOSED by Integration at2026-10-11T00:43:55Z when Root close command ran; Root adds its independently checked bounded closure record6103883271.

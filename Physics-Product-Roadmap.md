@@ -1,3 +1,15 @@
+## 2026-10-11: #1399 네이티브 검증 완료 — 월드 안정성 NO-GO
+
+SOURCE·별도 반복·실제 컴파일 경로의 필수 검증을 끝냈다. 마지막 소비자는 exit0/751.4979686249862s, stderr0으로 종료했다. 세 경로의9행 시작 검증은 통과했고, 실제 전체 JSON·raw와 최초 실패가 일치한다. **원래 월드 안정성은 NO-GO다.** ALIGNED960의 이동·기울기 실패, OFFSET315/YAW243의 유한 바닥 footprint 실패를 그대로 보존했다. 1200단계나 공개 엔진 통과가 아니다.
+
+전체 main4554승인 단계와 별도 short controls147단계(75수용/72거절)를 구분한다. 원래 중단의 기록된851단계는 별도 역사다. 미확보 원래 consumer 종료 코드를 복원했다고 주장하지 않는다. 완료한 SOURCE/control/9행과 repeat controls는 재실행하지 않았다. 저장 표현만 수정했으며 물리 계산·입력·법칙·허용 오차·상한은 그대로다.
+
+정확한 로컬 범위는 `1614fdf964806f2ab76f018145b33323bfdaf73c` → **`b774fbe255aaa66a857e3c1dffe18a7b542058ed`**, 새 소유 경로191개뿐이다. 기존 추적 파일은 유지했다. 실제 원래 빌드·타입과542개 산출물,732개 실행 전 소스 핀, 초기 타입·저장·표현 오류를 보존했다. Root는 세 manifest24/41/62자료와 Git blob·해제 해시를 확인했다. 최종 manifest SHA256 `b9f3a446022d8bedf65070f5ea43694fedcc7208b7de408c5067a6ce608cd42d`, final logical276,982,844B/native unique93,585,905B다. 독립 데이터·출처 감사도 통과했으며 감사에서 물리를 다시 실행하지 않았다.
+
+[실제 네이티브 결과](https://github.com/barocss/barocss/issues/1399#issuecomment-6103873262), [정확한 Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6103875039). **Native complete; exact adoption pending. #1399는 OPEN이다.** 실제 채택을 확인한 후 지정 실험을 마감한다. 그때도 #1179/#660 엔진 목표는 OPEN이다. 현재 Integration 화면·저장·열기·복구는 #674/#1254의 별도 항목이며 발행·하중 보정·성능·Box3D 동등성을 주장하지 않는다.
+
+다음은 [실제 스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap)과 기존 #1179의 [독립 힌지 모터·보고 계약](Physics-Hinge-World-Integration-Preparation)이다. Contact 지지·회전 응답/작은 gap과 위치 지지/lever-arm 일관성을 새 법칙 전에 명시한다. 이미 채택된 #1349의 모터·보고 소비자 준비는 #1399 화면 대기를 시작 조건으로 삼지 않는다.
+
 ## 다음 물리 모델의 질문과 독립 힌지 준비
 
 [실제 스택 안정성 간격](Physics-Rigid-Stack-Stability-Gap)을 저장된 SOURCE 데이터로 정리했다. 위치 solve·독립 참조·점 임펄스 ledger가 통과해도 자세 안정성과 유한 바닥 포함 조건은 실패한다. 위치 단계는 q/v/omega를 바꾸지 않았다. OFFSET25와 YAW35에서는 최종 바닥 contact impulse가 없는데 위치 floor 행의 lambda가 양수인 기록이 있다. lambda의 kg·m를 impulse의 N·s로 해석하지 않는다. Contact 지지·회전 응답, discrete gap과 위치 지지의 관계, 위치 이동 후 lever arm 일관성이 다음 기존 #1179의 질문이다. 원인은 아직 확정하지 않았다. 새 법칙·입력·참조 계약 없이 같은 모델을 다시 돌려 진전을 주장하지 않는다.

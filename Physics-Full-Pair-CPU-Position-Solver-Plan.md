@@ -1,3 +1,15 @@
+## 2026-10-11: #1399 네이티브 검증 완료 — 월드 안정성 NO-GO
+
+SOURCE·별도 반복·실제 컴파일 경로의 필수 검증을 끝냈다. 마지막 소비자는 exit0/751.4979686249862s, stderr0으로 종료했다. 세 경로의9행 시작 검증은 통과했고, 실제 전체 JSON·raw와 최초 실패가 일치한다. **원래 월드 안정성은 NO-GO다.** ALIGNED960의 이동·기울기 실패, OFFSET315/YAW243의 유한 바닥 footprint 실패를 그대로 보존했다. 1200단계나 공개 엔진 통과가 아니다.
+
+전체 main4554승인 단계와 별도 short controls147단계(75수용/72거절)를 구분한다. 원래 중단의 기록된851단계는 별도 역사다. 미확보 원래 consumer 종료 코드를 복원했다고 주장하지 않는다. 완료한 SOURCE/control/9행과 repeat controls는 재실행하지 않았다. 저장 표현만 수정했으며 물리 계산·입력·법칙·허용 오차·상한은 그대로다.
+
+정확한 로컬 범위는 `1614fdf964806f2ab76f018145b33323bfdaf73c` → **`b774fbe255aaa66a857e3c1dffe18a7b542058ed`**, 새 소유 경로191개뿐이다. 기존 추적 파일은 유지했다. 실제 원래 빌드·타입과542개 산출물,732개 실행 전 소스 핀, 초기 타입·저장·표현 오류를 보존했다. Root는 세 manifest24/41/62자료와 Git blob·해제 해시를 확인했다. 최종 manifest SHA256 `b9f3a446022d8bedf65070f5ea43694fedcc7208b7de408c5067a6ce608cd42d`, final logical276,982,844B/native unique93,585,905B다. 독립 데이터·출처 감사도 통과했으며 감사에서 물리를 다시 실행하지 않았다.
+
+[실제 네이티브 결과](https://github.com/barocss/barocss/issues/1399#issuecomment-6103873262), [정확한 Integration 전달](https://github.com/barocss/barocss/issues/674#issuecomment-6103875039). **Native complete; exact adoption pending. #1399는 OPEN이다.** 실제 채택을 확인한 후 지정 실험을 마감한다. 그때도 #1179/#660 엔진 목표는 OPEN이다. 현재 Integration 화면·저장·열기·복구는 #674/#1254의 별도 항목이며 발행·하중 보정·성능·Box3D 동등성을 주장하지 않는다.
+
+다음은 [실제 스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap)과 기존 #1179의 [독립 힌지 모터·보고 계약](Physics-Hinge-World-Integration-Preparation)이다. Contact 지지·회전 응답/작은 gap과 위치 지지/lever-arm 일관성을 새 법칙 전에 명시한다. 이미 채택된 #1349의 모터·보고 소비자 준비는 #1399 화면 대기를 시작 조건으로 삼지 않는다.
+
 ## 2026-10-11: #1399 세 원본 월드의 실제 품질 실패 확인
 
 전체 쌍 위치 솔버를 적용한 원래 장면에서 첫 품질 실패를 확인했다. ALIGNED는 960단계에서 수평 이동1.2024224930149647m와 기울기1.5714045640760788rad가 기존 기준0.01m·1도를 넘었다. OFFSET315와 YAW243은 물체 footprint가 유한 바닥 밖으로 나갔다. 세 장면의 총1518단계는 실제 승인됐다. 위치 요청·독립 Fraction·점 임펄스 ledger 검증은 그 기록에서 통과했다. **접촉 관통 제약의 통과가 장면 안정성 통과를 뜻하지 않는다. 1200단계 목표는 NO-GO다.**
