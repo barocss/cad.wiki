@@ -326,3 +326,23 @@ Native `86dd60c0b8d8685896d2592df5dc55379238e8d8`: affected build exit0, ONE sou
 First stderr/stdout, checkpoint, 23 partial artifacts and 438 emitted files are preserved without overwrite. Demo and private-proof authors independently inspect actual charts/supports. No q/cap change or inherited provider edit.
 
 Independent static checks found a demo normal oracle defect: the original B support normal has Y principal+1 after the stored reverse orientation. The chart pullback factor1/8 was incorrectly used by the demo. Both proof and demo authors confirm the six actual UV/image charts passed. Only the demo expectation is repaired; product construction/proof/q/caps remain unchanged. Retry is unrun.
+
+
+## Retry1 native gate
+
+# #1544 retry1 native execution
+
+Native `20465ff25ea86cbf1acb88e29d5071a6e2b00638`: affected build exit0, ONE source flow exit1. Main whole6 images/volume/once owned rebuild/rawSource cold reconstruction/current public API passed. Pinch and crossing controls completed.
+
+The footprint control failed while building its actual1499 parent (`REPRESENTABILITY`: derived binary64 weight). It has not reached the new difference API. No native PASS claimed. 184 partial artifacts, full first failure and438 emitted files are preserved. A narrow demo fixture repair will retain actual validated parents and the footprint PROFILE refusal intent. No inherited provider/q/cap change.
+
+
+## Retry2 preservation and bounded fixture check
+
+# #1544 retry2 and targeted fixture diagnosis
+
+Native `01b310b75bf41746ae410c2fbde14903522b369a`: affected build exit0/ONE primary flow exit1. Main source images, volume, owned rebuild, cold reconstruction and current public API passed again. Footprint parent1499 now passed, but old1511 edge0 refused the actual old1378 World coefficients as differing from exact A UV composition. The entire185 partial artifacts/438 emitted files and first failure are preserved. No full native PASS claimed.
+
+Independent source review traced old interval extraction: prior candidate [-.25,.5] takes a second native relative cut at3/5. A candidate [-1,-.25] retains the original start and uses only insertion alpha3/8 and complement5/8. All ideal/current native coefficient and height calculations are dyadic. Root runs one bounded saved-source fixture diagnostic (section/A/B/material/owned/newPROFILE), not a replacement for the whole source lifecycle. No inherited provider/q/cap changes.
+
+The targeted saved-source probe passed all six actual call sites: section, A Faces, B Faces, material Body, full owned parent validation and new difference PROFILE refusal. It is a fixture diagnostic only. Recipe interval is [-1,-.25]; original endpoints and native insertion alpha3/8 are retained. Same primary source flow retry3 remains pending.

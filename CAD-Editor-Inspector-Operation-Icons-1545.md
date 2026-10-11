@@ -31,3 +31,7 @@ Native parent62ccf89c6b51c9ac5e89fd982b96cdcae7bc32b1 → initial95aa5cb264449b3
 Only ordinary1440×960 per owner; small screen deferred. No new Native operation/kernel, allcommand construction campaign, global geometry/Solid/OSIME/resources/recovery/currentRoot1254/674/release acceptance. Existing Source72KModel16 and separate unchanged smallcanonical Focus/Return fixture will be distinguished. Whole commercialCAD specification remains open. Integration adoption and later integrated acceptance are separate.
 
 Completion: https://github.com/barocss/barocss/issues/1545#issuecomment-6108688858
+
+## Actual Integration adoption — locally verified
+
+Actual adoption da57c8c0504079d360ba0fa0a2dffc49c33ed6a2 has one parent18f132959fe25b6d4cf9fcc1a0724ba8cdf65438. Native62→95→f4 two-commit aggregate exact13 equals the actual delta; all13 blob/mode/bytes match. All13,113 actual-parent protected tracked paths and native baseline12,912 remain unchanged. Prior86 Integration differences and shared Render/index/kiosk WIP remain unchanged. New read-only adoption receipt d0832420168df0bafe8300166d9b0c633623ab60d5a721c943cbc2db7d099e72. Existing immutable verification, handoff, delivery and durable93 dist remain unchanged. No ACK, second handoff or runtime replay. CurrentRoot1254/674 and release acceptance remain unrun.
