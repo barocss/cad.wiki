@@ -1,3 +1,18 @@
+## 현재 Loader 상태와 다음 파일 결과 · 2026-10-11
+
+이 요약은 아래의 오래된 상태 표시만 대체합니다. 고정 원본·수치·identity·거부·원본 유지 계약은 바꾸지 않습니다. 전체 실행 현황과 개별 근거는 [#539](https://github.com/barocss/barocss/issues/539)에 모읍니다.
+
+| 범위 | 현재 상태 | 다음 결과·실제 남은 조건 |
+| --- | --- | --- |
+| #1536 wholeMaterialBody | 44620c72로 정확히 채택됐고 CLOSED입니다. | [채택 증거](https://github.com/barocss/barocss/issues/1536#issuecomment-6109114876). 현재 통합 수용과 출시를 뜻하지 않습니다. |
+| #1543 Body WorldXYZ | 고정 86b1d7ae에서 private 계약이 선택됐습니다. 함수 실행은 UNRUN이고 public 계약은 미선택입니다. | 선택된 실제 파일의 private 읽기·membership·거부·원본 유지 결과를 계약 범위대로 확정합니다. [현재 계약](https://github.com/barocss/barocss/issues/1543#issuecomment-6109218139) |
+| 다음 #1561 | WholeGeometryDifferenceReader 계획 단계입니다. | #1543 다음에 별도 schema·identity·원본 파일 기준으로 하나의 유한한 reader 결과를 냅니다. 그 뒤 STEP은 별도 fixture/provider/identity 계약으로 제한하며 zero healing을 유지합니다. [순서와 경계](https://github.com/barocss/barocss/issues/539) |
+| 이전 native 완료 6개 | #1033/#1038/#1053/#1067/#1070/#1074는 OPEN입니다. Native 완료 증거와 정확한 채택·영향 수용 확인을 구분합니다. | 먼저 기존 immutable 증거와 채택 receipt를 대조합니다. 소스 완료를 이유로 자동 종료하거나 완료된 검증을 다시 실행하지 않습니다. [각 근거와 공백](https://github.com/barocss/barocss/issues/539) |
+
+과거 #1390/#1383/#1450/#1527 head는 날짜가 있는 이력입니다. #801은 의도적으로 HELD 상태를 유지합니다. Integration은 정확한 immutable delta를 직렬 채택하고 즉시 SHA·범위를 알립니다. [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674)의 현재 통합 수용은 별도 대기이며, 문서 정리 자체가 reader 실행·제품 출시를 증명하지 않습니다.
+
+---
+
 ## #1543 next complete Body WorldXYZ membership reader author prepared
 
 Selected existing #1543 after #1536 ownednativehandoff/exact44620adoption, no duplicate card. Managed author `/Users/user/.codex/worktrees/paired-material-world-loader-1543/barocss`, clean branch codex/issue-1543-paired-material-world-private, fixed actual integrated parent **86b1d7aeba0591eda0d09e79225af6ed20bdf9e8**. Native1537 Worldpoint public47a97/privatee5db andsectionrationalf7d31/shared451 present;native1544 codealsoavailable. Keepparentfixed afterlater1536adoption; optionalneutralBodyentry notnativeprerequisite. RootGitidentityeasylogic checked; Node22offlinefrozeninstallFIRST0. Entire13183trackedhashes/full55development+publishedmaps/fullREADME238322B21c717f4/noownCADInteropDIST/clean captured. Baseline E/1543-private-author-preparation-baseline.json2054016B SHA67cc9336a510248a5d31ff7298ff46e3a912056be6e92455c9f3aff065bb0aaf. Raw1543-install-root-first receipt preserved; install6.3s/828offline reused, inheritedignoredbuildscriptsnotice retained.
