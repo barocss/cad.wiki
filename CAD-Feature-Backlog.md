@@ -1,3 +1,16 @@
+## 2026-10-11 CAD2 엔진 검토: 실제 기능 확장과 다음 경계
+
+전체 129개 요구사항과 기존 8단계 상용 CAD 로드맵은 유지한다. 이 추가 기록은 CAD2의 제한된 곡면/위상 성과를 반영하며, 엔진 아키텍처나 모듈 책임을 다시 정의하지 않는다. [#535 상세 검토](https://github.com/barocss/barocss/issues/535#issuecomment-6110037358)와 #503의 현재 요약을 함께 읽는다.
+
+- 제한된 native/채택 사슬 #1499 → #1511/#1519 → #1522 → #1528 → #1537 → #1544는 단순 표시 변경이 아니다. 원본 UV 교차, 상보적 Face, UV/World membership, occupied Body 및 엄격히 양수인 paired-roof difference가 각 지원 프로파일 안에서 진전했다. 개별 native 결과와 Integration 채택, 현재 통합 qualification은 구분하며, 일반 곡면 교차·임의 Boolean·상용 CAD 전체 완료로 확장하지 않는다.
+- 다음 명시적 간극은 가변 바닥의 World membership: Z − A_lower.Z(X,Y)이다. 상수 바닥 #1537이나 reader #1561만으로 이 요구가 해결되었다고 읽지 않는다. 다음 실행 child는 실제 새 지원 사례 또는 제거하는 한계를 명시하고, 원본 source → 계산/위상 결과의 실행 증거로 닫아야 한다.
+- 작성자가 선택한 STL #1559의 최신 source 290 vertices / 576 triangles는 아직 UNRUN이다. 입력 규모나 계약 자체를 새 실행 결과로 계산하지 않는다. 진행 중 선택과 원래 증거를 보존한다.
+- 일반 contact/tangency/복수 branch, 원본 UV trim의 완전성, split/classified Face 및 봉합된 전체 occupied material, fillet/chamfer/hollow/thicken/direct Face edit와 교환·수치·성능 품질은 기존 요구사항에서 계속 추적한다. 제한된 leaf 성공으로 상위 요구를 닫지 않는다.
+
+전역 최우선 #1512 WebGPU 실제 qualification을 유지하면서 CAD2는 준비된 엔진 기능을 기존 owner의 판단으로 계속 진행한다. 이 검토는 작업 중지·재시작, 코드·테스트·릴리스 실행 또는 현재 통합 PASS를 뜻하지 않는다. 아래 이전 요구사항·단계·checkpoint는 역사적 기록을 포함해 그대로 보존한다.
+
+---
+
 # Current CAD functional backlog
 
 ## Current scoped adoption and language checkpoint — 2026-10-11 04:27 UTC
