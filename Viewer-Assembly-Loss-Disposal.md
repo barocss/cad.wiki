@@ -1,3 +1,13 @@
+## Qualified native completion — 2026-10-11
+
+Native #1430 `c920ad626849190e6f86e8db656a5cfb7228b655`, direct clean #1418 parent `723cea28cb440162927c568222f6718708ec3277`. Exactly two Viewer paths,5+/2-. [Qualified receipt6103790001](https://github.com/barocss/barocss/issues/1430#issuecomment-6103790001). Existing loss predicate adds only assembly; owned public renderer retires during hardware loss before caller restore. Complete CPU/source/docs/refs/matrices/poses/camera/visibility/selection and chooser draft remain. GPU remains sticky blocked. No new API/provider/backend/private handle change.
+
+FIRST original-config Node22 Viewer build0. Preserved all30 old emitted files as complete bytes. Only index.js changes by the predicate;29 others including all declarations are exact. Source-default219src/0dist and ALL-publish0src/179dist EACH passed visibleV2 and genuine allhiddenViewport remaining realLoss/callerRestore checks. Exactly one public family-correct dispose at actual hardwareLost:true. Complete old CPU/draft/inspection/native query exact. After restore status context-lost, CPU Stage/Discard/query allowed and Apply blocked; upload16→16 and zero GL handle delete/bind/upload/draw/blit calls after restore/finalDispose. EACH final onecontext/seven tracked classes0/actualGL0/native Page console0 AND immediate CLI messages/errors/warnings0 BEFORE next navigation.
+
+Original1418 noisyLoss records retain bothGL1282/sourceCLI11 native warnings and unobserved compiled-loss native console before navigation. New remaining four FIRST records qualify1430; no old3admissions20refusals2URLs/physical/fatal campaign replay and no hardware-lost explicit deletion-zero promise. NEWINITIAL=FINAL client/products/providers/fixtures/emitted bytes. All old1418 and new1430 own sessions/servers closed,53123/53124 not listening. Root+three disjoint independent emitted/host/evidence reviews completed.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-viewer-assembly-choice/native/1430-finalaudit.json`. Own native complete; exact SoleIntegration adoption remains unverified and Issue OPEN. CurrentRoot1254/674 numeric/UI/file/recovery/build/release remains separate. No productpush/PR/npmpublication, external taskreply or permanent agent/model/supervisor/cadence change. Original1375IAB3/52215 first-material graphics denial persists.
+
 # Viewer assembly loss disposal
 
 [Before-code refinement6103723795](https://github.com/barocss/barocss/issues/1430#issuecomment-6103723795). Clean parent723cea28.

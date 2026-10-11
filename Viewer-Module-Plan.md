@@ -1,3 +1,23 @@
+## Qualified native completion — 2026-10-11
+
+Native #1430 `c920ad626849190e6f86e8db656a5cfb7228b655`, direct clean #1418 parent `723cea28cb440162927c568222f6718708ec3277`. Exactly two Viewer paths,5+/2-. [Qualified receipt6103790001](https://github.com/barocss/barocss/issues/1430#issuecomment-6103790001). Existing loss predicate adds only assembly; owned public renderer retires during hardware loss before caller restore. Complete CPU/source/docs/refs/matrices/poses/camera/visibility/selection and chooser draft remain. GPU remains sticky blocked. No new API/provider/backend/private handle change.
+
+FIRST original-config Node22 Viewer build0. Preserved all30 old emitted files as complete bytes. Only index.js changes by the predicate;29 others including all declarations are exact. Source-default219src/0dist and ALL-publish0src/179dist EACH passed visibleV2 and genuine allhiddenViewport remaining realLoss/callerRestore checks. Exactly one public family-correct dispose at actual hardwareLost:true. Complete old CPU/draft/inspection/native query exact. After restore status context-lost, CPU Stage/Discard/query allowed and Apply blocked; upload16→16 and zero GL handle delete/bind/upload/draw/blit calls after restore/finalDispose. EACH final onecontext/seven tracked classes0/actualGL0/native Page console0 AND immediate CLI messages/errors/warnings0 BEFORE next navigation.
+
+Original1418 noisyLoss records retain bothGL1282/sourceCLI11 native warnings and unobserved compiled-loss native console before navigation. New remaining four FIRST records qualify1430; no old3admissions20refusals2URLs/physical/fatal campaign replay and no hardware-lost explicit deletion-zero promise. NEWINITIAL=FINAL client/products/providers/fixtures/emitted bytes. All old1418 and new1430 own sessions/servers closed,53123/53124 not listening. Root+three disjoint independent emitted/host/evidence reviews completed.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-viewer-assembly-choice/native/1430-finalaudit.json`. Own native complete; exact SoleIntegration adoption remains unverified and Issue OPEN. CurrentRoot1254/674 numeric/UI/file/recovery/build/release remains separate. No productpush/PR/npmpublication, external taskreply or permanent agent/model/supervisor/cadence change. Original1375IAB3/52215 first-material graphics denial persists.
+
+## Qualified composite native completion — 2026-10-11
+
+Host native723cea28cb440162927c568222f6718708ec3277, three example paths205+/8-, plus required1430 nativec920ad626849190e6f86e8db656a5cfb7228b655/twoViewerpaths. This is a composite qualification; old723 noisyLoss is not retrospectively clean. [#1418 qualified composite receipt6103792069](https://github.com/barocss/barocss/issues/1418#issuecomment-6103792069) is recorded separately from [1430 completion](https://github.com/barocss/barocss/issues/1430#issuecomment-6103790001).
+
+Original source FIRST passed3 genuine admissions(parent1,parent+child2,alternate4),20 strictrefusals/copies/getter-coercion0, one public call/oneblit/oldCPU at blit+backendreturn, complete original six/native refs/world matrices/publicfitter, consumedsecondBuffer recovery keepsCPU/draft/inspection/bytepixels/resources, two real held original SDK HTTP URL eligibility versus success supersession. Compiled physical3 cases real checkbox/keyboard Apply/Discard/newparent+child/focus/inspection/status/Help screenshot visuallychecked. Compiled livefatal two actualblit errors preserve exactraw ordered frozenpair/SAMEPrimitiveSceneRecoveryErrorCONTEXT/Aggregate/unavailablehardwarefalse/CPUdraftkeep/fatalpixelreads0/subsequentblock/finalGL0/seven0.
+
+Original first source+compiledLoss CPU scopes passed but clean-disposal REQUIREDgate FAILED bothGL1282/sourceCLI11nativewarnings. Partial6103723628 and all raw receipts/logs/scripts stay immutable. Required1430 now independently qualifies remaining source+ALL-published visibleV2/allhiddenViewport hardwareLoss/callerRestore/CPUdraftquerykeep/Applyblock/finalcleanDispose; FOUR FIRST actualGL0/seven0/nativeevents0/immediateCLI0/no GLhandlecalls afterrestore. No normal campaign replay.
+
+Complete actual feature functions and required composite acceptance done. THREEhost and TWO1430 adoptions remain separately unverified, so #1418 stays OPEN. Current Root1254/674 acceptance/release and full1369/1375 first-material graphics remain separate. All own processesclosed; ORIGINALhost/provider/fixtures INITIAL=FINAL and NEW1430INITIAL=FINAL. Next existing1421 IGES is readiness preparation only, actual importer alignment and exact before-code contract still required.
+
 ## #1369 first-mount API code available; required graphics still blocked
 
 ## #1418 PARTIAL / required assembly loss retirement #1430
