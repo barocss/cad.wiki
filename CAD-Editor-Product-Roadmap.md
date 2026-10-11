@@ -2759,3 +2759,8 @@ Final independent verification after writers STOP: d9f454bd3a6bd251ced9d4108e432
 
 Completion: https://github.com/barocss/barocss/issues/1513#issuecomment-6107168717
 Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-surface-split/handoff-1513-db758ae6.json SHA256 a558c594acfc0c2cd484eb7cef5db93e5a007d427d578f8a8d634877df6013c2. ONE Integration delivery follows.
+
+
+## Next compact Objects clarity — #1515
+
+SurfaceSplit1513native db758ae6 qualified/ONEhandoff sent; adoption pending separately. Before-code four owned paths/1969 protected, reuse actual Native flow/full72K fixture and explicitly authored old-name file input. Stable presentation-only ordinals and axis-qualified generated names, no extra row/card. See [Compact Objects labels](CAD-Editor-Compact-Objects-Labels). Curve reversal readiness a93b5271 FIRSTCPU PASS2 in parallel, product not started.
