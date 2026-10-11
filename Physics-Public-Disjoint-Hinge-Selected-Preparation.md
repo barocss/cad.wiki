@@ -49,7 +49,7 @@
 - 저장 입력 FIRST/LIMIT/FINAL × RENAME/PERMUTE의6개는 내부 POSTCONTACT 단계 검증이다. FIRST의 원래 비대칭 angular command 기록은 내부 단계 입력의 출처이며, 새 공개 명령으로 호출하지 않는다. 내부 candidate 단계는 SOURCE·compiled에서 각각6회, 총12회다. 두 pair 하위 호출은 별도로 센다.
 - 독립 cold reference 요청은6 positive+2 schema guard =8개를 한 번 실행한다. 참조 expected 값은 저장된 입력에서 계산한다. SOURCE·compiled의 입력이 byte-exact일 때만 같은 참조 결과를 두 비교에 사용한다. 두 음성 요청은 wrapper 입력 거절이며 물리 계산이 아니다.
 - 기존 비교와 새 명령·복사·질의·dispose 제어는 SOURCE·compiled에서만 실행한다. 반복 SOURCE는 main과 두 변형 첫 단계만 반복한다. 기존 probe 전체는 다시 실행하지 않는다.
-- 호환성 표의 기본 상한을 합치면 constructor39회, World step attempt4,182회다. 아래 생성자 음성4개를 두 graph에 추가하므로 최종 constructor attempt는47회다. 질의18회, dispose4회, 내부 cap guard12회다. getter·refusal·accepted·old/new factory·하위 계산 횟수는 따로 기록한다. 예상 개수를 실제 개수로 채우지 않는다.
+- 호환성 표의 기본 상한을 합치면 constructor39회, World step attempt4,182회다. 아래 생성자 음성4개를 두 graph에 추가하므로 최종 constructor attempt는47회다. 질의18회, 명시적 dispose 제어4회, 내부 cap guard12회다. legacy24개 World와 main/변형9개 World의 종료 cleanup33회는 별도로 센다. 정상 완료시 dispose 호출 합계는37회다. 조기 실패의 cleanup은 실제 생성·종료 횟수로 기록한다. getter·refusal·accepted·old/new factory·하위 계산 횟수는 따로 기록한다. 예상 개수를 실제 개수로 채우지 않는다.
 - 추가 생성자4개: hinge0 axis[0,1,0]는 지원되지 않은 물리 값; hinge0 limits[-.7,.8]도 지원되지 않은 값이다. 두 경우 INVALID_CONFIG / `dynamic pair supports one joint between two dynamic spheres`로 거절한다. anchorALocalM[.09,0,0]은 INVALID_CONFIG / `initial joint anchors must coincide`; sparse anchorALocalM Array(3)는 INVALID_CONFIG / `anchorALocalM must be a dense 3-vector`다. 각 입력은 한 변경만 적용한다. 두 overlap 경우와 중복하지 않는다.
 - 새 분기의 runtime MAX_STEPS3600과 우선순위는 원래대로 유지한다. 실제 품질 검증은1,200단계까지다. step1201이 거절된다고 주장하거나3600단계 실행을 새로 추가하지 않는다. source 상한과 측정 기간을 구분한다.
 - queries/copy는 S1에서 먼저 실행한다. 마지막 empty recovery가 S2를 만들고, 그 다음 dispose를 실행한다. 이후 오류는 S1에 대한 질의로 기록하지 않는다.
