@@ -1,3 +1,63 @@
+## #1540 captured original three-point angle COMPOSITE native complete — 2026-10-11
+
+[Qualified native receipt](https://github.com/barocss/barocss/issues/1540#issuecomment-6108644673). Clean native200b97f0d82f3d7671fc299f98106f1e5dbaea4f/direct8393d341/exactFOUR293+/12-/committedbytesEXACTexecutedFINAL. Five required familiesCOMPOSITE/source34readonly39refusals/physical16=11+2+3/bothloss+fatalCPU/sevenimmediateCLI0/1ctx7zeroGL0/localhooks0/INITIALFINAL15-41358819-2-24/THREEreviews/ownedprocessesclosed. TWOoriginalphysicalTESTfailures6d66+fa840 remainFAILED and wereclassifiedBEFOREsamepagefailed-unrun-onlycontinuation; no passedprefix/key/Filepose replay/productrepair/unbrokenFIRSTclaim. [Full contract and evidence](Viewer-Original-Native-Captured-Angle). Keep1540OPEN until actualexactFOURindependentSoleIntegrationadoption; currentRoot1254/674runtime-release separateUNRUN. Source0fullModel1..4/originalUVt/capturefirst→vertex→third/unsignedangleatSECOND/purewholeD0provenance/noSDKcache-GPU-Filewrite/no solver-D2-newgeometry. Latesthumancontinue withoutapproval/currentUIwait/no nominalhelpercards/deniedtargetretry/oldcampaign.1534/1530nativecomplete/adoptionpending;1518qualifiedsourcealreadyCLOSED.
+
+
+## Qualified native composite completion — #1540
+
+Native author commit `200b97f0d82f3d7671fc299f98106f1e5dbaea4f`, direct immutable parent `8393d341cecd2bcd4ba410fbd27d32625d0ec23f`. Own worktree is clean on `codex/issue-1540-captured-native-angle`. EXACT FOUR example paths,293 insertions/12 deletions: NEW captured-native-angle.js and existing app.js/index.html/README.md. All committed bytes equal executed FINAL. No SDK/provider/old helper/server/config/fixture/library build, product push/PR/npm, shared WIP mutation or external task completion reply.
+
+### Delivered user operation
+
+Capture a CURRENT selected original Surface U/V or Curve t point as first endpoint, second vertex and third endpoint. Inspect the unsigned original-authored0..180-degree angle at the SECOND vertex. Complete→next valid first; Reset only its set. Invalid second/third preserves accepted partial points; invalid next first preserves a completed report. Equal first/third can produce0; either represented zero vertex leg refuses.
+
+Sole helper `measureCapturedNativeAngle(viewer,first,vertex,third)` EXACT4; ALLTHREE complete8point own descriptor/metadata/Model/ref/domain/parameters admission and ORIGINAL Proxy guard before Viewer reads. Perpoint8192values/depth16, combined32768/depth18, arrays512/records64/keys64/source65536UTF8+UTF16. Same unchanged whole Source0/fullModel1..4/all original refs, each stored operand revalidated with the existing PURE captured-point validator and fresh public D0; full postscope before return. Actual fixtures have3/2 objects, not maximum workload acceptance. Output EXACT10 keeps whole copied operands, legsMM/radians/degrees/metric/native-authored/not-certified under8MiB safeJSON atomic cap. Numeric copies preserve signed zero; JSON text is not its bit certificate.
+
+Finite positive represented legs, checked normalization/nonzero products/cross/dot/atan2; no epsilon/clamp/new solver/D1/D2 substitute. The vertex capture uses the same helper(first,candidate,first) and discards its provisional0 report. Full policy may refuse tiny normalized self-products, preserving first. No one-totalCAD/D0/compiler call guarantee or certified angular/manufacturing/Solid/tangent/normal/dihedral precision.
+
+Host Capture0..1; omission parses only active old U/V/t drafts, explicitnull/undefined refuse. Reset/snapshot/Disposezeroargs; copied8field snapshot. Cached selected whole source/Model/ref and epochs checked before query; localflags/idle/epochs before fresh postqualification; no stale laundering. Stored points survive selection/Escape/hide/view/poses/backingCSS while whole authority stays current. Known successful source acceptance clears AFTER success even identical; failed source/query keeps a current set. Held File read remains eligible and wins. RetainedCPUafterloss/unavailability can capture/calculate. New actions make no SDK measurement/cache/File/GPU write, globalrender/list replacement or focus call. Applicable old point/D1/chord/length/area/drafts/all4caches/import6 remain; selected-kind reports naturally differ. LocalDispose FIRST/newhooks0Viewerreads.
+
+### Five required families: COMPOSITE complete
+
+The physical family contains TWO immutable TEST FIRST failures. This is **not an unbroken FIRST pass**.
+
+| Actual record | Result | Bytes | SHA256 |
+|---|---|---:|---|
+| source-main | PASSED | 426920 | `345d1ecba53c7bbc31982d2a1a2b6b68f4e620250faf7efa4ba557bfb2550555` |
+| compiled-physical | FAILED, immutable | 217925 | `6d66e9749f01827d51a64ccf63aa2e6bb59c6c48bf972faef27cf8d4f58fc12b` |
+| compiled-physical-remaining | FAILED, immutable | 156013 | `fa840e75e94f2f73bf6b367bbb29f4097c65101a0f928f7118610a1e493ee648` |
+| compiled-physical-tail | PASSED | 118827 | `55546b76f3e16bced74e16c3446ec95611cadb9b629177c0828d84829df340d5` |
+| source-loss | PASSED | 245559 | `9a45ad70ab42402f991e8f187675cdc083aa603f59430eba247cc03fb30dedc5` |
+| compiled-loss | PASSED | 241727 | `ea9aa621fbc71b5d0af8b0326a950c7a8267d11c8fa228930fefe552ab60c9e2` |
+| compiled-fatal | PASSED | 242383 | `ff7ae4970fdb41681a0792537f34fb31a32e89cd5e6f7033678976381db7a5db` |
+
+SOURCE main34readonly cases/39 refusals/getter0. All full publicD0/helper/host report bits and copied isolation checked. Malformed later operands/rootnestedProxy/array513/value8192/depth16/arity refused before Viewer reads. Hostnull/undefined/partial with stored set each legitimately do12 Viewer reads for stored validation; not an all-host-input0-read claim. Actual unselected Curve coefficient mutation asserted non-noop before stale refusal. Pixel BYTES, SDK state/4caches, resources, applicable reports, File and connected rows/focus preserved. Whole3poses/portraitbackCSS/hide/current-null/failedsource/Reset/nextfirst/currentUI-before-sync passed. Genuine held original Blob read won and same-source acceptance then cleared angle. External Source accepted DURING helper query remains accepted; old result refused, no rollback promise.
+
+Independent original-native coordinate acos controls:0°,180°,90°,Surfaceoblique81.86989764584403°,IGES96.37937020844281° (original Curve t[-4,-1,2], points[0,0,0]/[2,2,1]/[4,0,2], legs3mm/acos(-1/9)). Local observed differences0 at these five controls; no global precision certificate.
+
+Physical composite16captures/checks = original11 + remaining2 + tail3, SAME original page. First TEST lowercaseu locator timeout classified BEFORE remaining at [6108487589](https://github.com/barocss/barocss/issues/1540#issuecomment-6108487589)/Wiki3f7f1e5e. Second TEST compared whole chord snapshot including CURRENT selection-dependent enabled; only enabled true→false after ONE actualtrustedEscape, all stored contents exact. Classified BEFORE tail at [6108529247](https://github.com/barocss/barocss/issues/1540#issuecomment-6108529247)/Wikif684cd38. No product repair. The tail reevaluated only the failed criterion from retained before/current records, then unrun IGES/Help/Clear/Dispose. No11/13passed capture-prefix/File-cache/pose-hide/key replay or reload. Original failed pages are not given successful first-cleanup0 retroactively. Direct physical button checks retain wholeSDK/pixelBYTES/oldreports/caches/File/import6/rows and explicitly established button focus; default mousedown focus is not row-focus preservation.
+
+SOURCE+compiled genuineWebGLloss/callerrestore: hardwarefalse/stickycontext-lost, newCPUfirst→vertex→third/full helper-host-accepted report bits equal/cacheFilekeep/GPU0/publicpixels0. Compiled fatal existing publicsetView SETUP:2actual blit attempts/2raw errors, actual PrimitiveSceneRecoveryError CONTEXT/Aggregate/exact ordered frozen pair/same public rethrow, components saved before assertion/hardwarefalse/unavailable/CPUexceptstatus-resources-reportsFile keep. THEN newCPUangle fullbits/cacheGPU0/publicpixels0. SetupGPUwork is real; no all-intervalGPU0, framebuffer rollback, explicit lost delete0 or artificial recoverable angle GPU gate.
+
+Old runProof ENTRY only held original auditHTTP and intercepted its FIRSToldSDKcommand with TESTsentinel, actual oldSDK0/expected oldokfalse separately saved. It is not an old campaign pass/new feature failure. Original unexecuted app/authority/source/remaining drafts and pre-FIRST corrections are preserved. Root read-only filename/glob/Wiki metadata errors are operational history; do not call history failure-free. Old shared Wiki had other-owner staged WIP; it was preserved and a separate Wiki clone used for later normal nonforce writes.
+
+### Boundaries and preservation
+
+INITIAL2026-10-11T11:07:28.906346Z→FINAL11:31:09.937422Z: EXACT15products/413providerSource/588emitted/19configs/2authentic unchanged originals/24rawserved. Original Node22 server source220src0dist and ALLactual publish-map compiled0src180dist. No library/provider build/alias/customcondition/rawNodeTS/sourcefallback/pack. All SEVEN immediate actual native CLI logs0messages/errors/warnings saved before next navigation/diagnostic/tail. Five final family disposals each1context/sevenclasses0/GL0/localhooks0; same physical page remains one context through failures/tails.
+
+Root viewed ORIGINAL fullpage+Help/panel with accepted1215IGES/rawSHA647/generatedSource0 label/full2Model/currentCurve[-4,2]/angle96.3793702084/old point[2,2,1],rawD1,length6.1638055557mm and separatechord4.472135955mm. No OSdialog/globalIME/wholepage parity/native-screen precision certificate. Three independent final core/host/evidence reviews and Root machine audit complete; no optional tests. OwnChrome60210/60211 actualpsABSENT/close0; ownservers47032/72619 actualexit130/closed;53123/53124noLISTEN. Active worktree/ignored emitted files/branches preserved, no removal/freedbytes claim.
+
+Evidence: `/Users/user/.barocss-ai/v3/evidence-viewer-captured-native-angle/native/` retains seven immutable receipts/drivers/logs/manifests/originalfixtures/screenshots/failure classifications/reviews/cleanup/native commit. Canonical precommit finalaudit SHA229b9297 retains historical nativeCommitnull/reviewsPendingAtCapturetrue; completed final-reviews and native-commit are separate exact bindings. No canonical/first receipt rewrite.
+
+Keep #1540 OPEN until actual exact FOUR native base-child/adopted/current delta is independently qualified. CurrentRoot1254/674 emitted build/numerical/UI/File/recovery/graphics acceptance and release remain separately UNRUN. Latest bounded known1530/1534/1540merge records absent at fixed actualSoleIntegration97cd2fc33bea302c3649400a1827c2515c925a75 is not global absence/ancestry/adoption inference. Existing1534/1530native completions and1518qualified source/closed state remain separate. No denied-target retry/bypass or Physics/GPU/Split proof borrowing.
+
+
+---
+
+## #1540 original remaining FIRST TEST eligibility assertion failure — before tail
+
+[Exact component classification](https://github.com/barocss/barocss/issues/1540#issuecomment-6108529247). Originalsamepage remainingFIRST FAILED156013B SHAfa840e75 afterTWOnewmixed90captures passed andwhole3poses/hide retained. ONEtrustedEscape actuallyselectednull/keptwholeangle-first-vertex-cache4-File/clearedpointD1drafts. TEST wholeoldchordsnapshot equality failedONLYenabled true→false; separateREADONLY Object.is EVERYstoredchordfieldkeep confirmed. No productrepair/firstfailedcleanup0. BOTHoriginal failuresimmutable. ONLYSAMEPAGE failedcriterion fromretainedbefore/currentrecords thenUNRUNIGES/Help/ClearDispose tail; NOEscape/13passedcapture/presentationhide/Filecache setup replay/reload/weakening. Compositeproofpending/notunbrokenFIRST.
+
 ## #1540 physical FIRST TEST label failure — classified before remaining
 
 [Original failure classification](https://github.com/barocss/barocss/issues/1540#issuecomment-6108487589). CompiledphysicalFIRST FAILED after11passedcases: TEST searched lowercase Selected native u; actual unchanged accessible labels U/V uppercase. Original217925B SHA6d66e974 and fb928driver immutable. Readonlysamepage READY/full643Source0/3Model/selectedSurface/retainedCurveFIRST t.25 [0,5,0]; nativeCLI0beforefurtheractions. No productrepair or firstfailedcleanup0 claim. ONLY SAMEPAGE failedSurfaceinput+unrun vertex-third/viewEscapehide/IGES/Help-ClearDispose willcontinue withcorrecttestlabels; no11prefix/File/cache setup replay/reload/weakening. Four otheractualFIRSTfamilies separatelypassed; compositeNativecompleteNOTyet.
