@@ -1,3 +1,7 @@
+## Next #1473 selected original raw D1 properties — BEFORE code
+
+[#1473](https://github.com/barocss/barocss/issues/1473) freezes EXACT four NativeReplacement example paths on clean0a65381e. Genuine529UI05/540ENG08 selected SurfaceUV/Curve t rawpoint/du/dv/derivative properties compose already publicD1. Focused all-state duplicates found no matching Viewerleaf;517otherGPU/CADworkspace andFace/editor derivatives remain distinct. SOURCE+ALLpublish CPU readiness each5cases4refusals originalwhole3Model/Curve8/rationalSurface/nativeC0 guard passed, notViewer/browserproof. No newSDK/provider/solver/normalization/renderer. Helperreport8fields/fullsource-pins/earlystrictcopies; hostindependentreport/shared1458drafts/currentselection/lossCPU/successsourceClearDispose lifetime frozen in [[Viewer-Selected-Original-Native-Derivatives]]. Newcodeandownactual UNRUN. Root+3disjointlanes implementafterthisfreeze withoutapproval/UIwait.
+
 ## Qualified native completion and source adoption status — 2026-10-11
 
 [#1466 qualified receipt6105770757](https://github.com/barocss/barocss/issues/1466#issuecomment-6105770757) binds clean **0a65381e6071e1f8f7664d4a59f7f3f0e28f3b8b**, direct1458parent1e86fc104918488a497f9734220ab65bc0edd41c. EXACT FOUR NativeReplacement example paths246+/5-: captured-native-chord.js/app.js/index.html/README.md. Beforecode Wiki33829480 froze full scope.
