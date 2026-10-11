@@ -1,3 +1,14 @@
+## #1450 exact local adoption complete; bounded native delivery CLOSED
+
+Exact native **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → 5ed740641e8fbcec625cd6d70de298a2c5f78c93** adopted once at **fc7a5c48ece64852be7cf721b0981a570bdfc046 → bb6ae1126e8b4e3799605c0e82a485ee1b7fa9ee**. [Integration closure6106660406](https://github.com/barocss/barocss/issues/1450#issuecomment-6106660406). Actual Issue state CLOSED. Root independent immutable-file/Git audit12630B SHA**d9c1161b898098e5269e82f1b34fa838b3988b43141b5d668ac5896f2cb2163d**: exact14path delta/12new mode+blob+byte native-identical. All actual prior50 development/published maps and every other manifest field/order retained→51. Whole actual parent README225119B + exact2055B native suffix35e726e0 =227174B SHA32ccce7d987458534ab7b38de4e70eb75b4e133ae69546d0e4f85ed1e8d576be. Adopted dedicated12MiB4M reader/codec exact; full6native/actualseparateREPORT/Bodyproof/Source/-0 contract remains.
+
+Actual native author SOURCE/emitted FIRST0, five affected gatesFIRST0,194publishedDTS/noSourcefallback, full28798712B/source-emitted byteequal, purepublicartifact/scope auditsFIRST0;536compiledfiles5331972B KEPT LIVE. Lint0errors/one inherited warning. Adoption audit performs no SDK/native/codec/build/type/browser functional replay. Initial Git lookup in Wiki clone failed bad-object; correct product object database used for the actual audit, metadata-only failure retained. No acceptance weakened or product re-executed.
+
+**Code available; composed Integration validation pending.** Current #1254/#674 UI/SaveOpen/recovery remains UNRUN; this reader has no renderer. Issue CLOSED covers its bounded native delivery and exact adoption only, not whole3D/release qualification. #801HELD. No productpush/PR/npm/deploy/release. Root directly updates contract/spec/Loader roadmap and ONE6746106315970. Next existing#1342 private Source contract now published Issue6106703809/Wiki8f05feb; CPU/Three target implementation runs with disjoint agents at fixeda20ee1e3. Advance#1496 material Bodygraph current/update plan already created; native1485 available, reader unselected. Planner receives majorresult/newIssue only.
+
+---
+## Historical native completion record (adoption-pending wording superseded above)
+
 ## #1450 public native implementation complete — exact adoption pending
 
 Immutable native **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → 5ed740641e8fbcec625cd6d70de298a2c5f78c93**, one commit/668 insertions/no deletions, clean.. Branch **codex/issue-1450-translated-strip-split-public**, author **/Users/user/.codex/worktrees/translated-strip-split-loader-1450/barocss**. Exact **14 owned paths/12 new**; before-code contract [6106407109](https://github.com/barocss/barocss/issues/1450#issuecomment-6106407109), Wiki c19adff842b2142113527c6f0315cddd6998c996. Three disjoint agents prepared SDK2, verifier1 and type1+DATA8. Root owns metadata2, all FIRST functions, gates, audits, Git and remote records.
