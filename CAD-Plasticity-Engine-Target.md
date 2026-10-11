@@ -1,5 +1,13 @@
 # Plasticity-Level CAD Engine Target
 
+## Root native checkpoint — complementary original-UV Faces, 2026-10-11 08:34 UTC
+
+[#1511 native completion](https://github.com/barocss/barocss/issues/1511#issuecomment-6107173743) is qualified at immutable `8d8eda4b391928efc446f8978f3eef83510d268b` → `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c`: five exact native paths and 55 artifact sizes/hashes independently match. FIRST affected build and one actual source/API/file/cold flow passed (0/0), with no repair or replay. Complete #1499 A/B sources, Models and both UVs remain; World Source0/Model8 and the 6V/7E/2F/8Use graph bind actual qualified references. All seven whole edge/pcurve compositions have exact zero residual; the unchanged shared cut has opposite Uses, and reverse mode flips both loops once.
+
+Only the complementary embedded disks on A's declared U[-1,.5] window and full V interval are complete. Actual control-point edit, raw source/full-request files, cold reconstruction and eight public names are evidenced; 34 refusals/18 owned controls/getter0 are retained. UV fractions 9/8 + 15/8 = 3 are dimensionless areas, not physical area or occupied volume. Aggregate request/result/work/ownership boundary witnesses remain untested. Outside-U coverage, B-side Faces, sewn Body/material classification and general Boolean remain false and tracked under #535/#536/#537. All 129 requirements and eight stages remain.
+
+Status at this checkpoint: **native qualified; serial adoption and actual GPU/Loader/Editor consumers pending**. Native notices already reached GPU, Loader and sole Integration once; delivery is not consumer acceptance. #1511 stays open until exact adoption; current #1254/#674 and release are separate. No new Issue, producer replay or broader campaign is needed.
+
 ## Root direction checkpoint — paired original-UV Face contract frozen, 2026-10-11 08:24 UTC
 
 CAD2 now implements OPEN [#1511](https://github.com/barocss/barocss/issues/1511) under its published [selected contract](https://github.com/barocss/barocss/wiki/CAD-Paired-UV-Complementary-Split-Faces-Selected-Contract), Wiki native `f157c0c`. This advances original-UV complementary embedded Faces on A's declared `[-1,.5]` U window and full V interval: 6 vertices, 7 World edges, 2 Faces and 8 Uses with opposite shared-cut orientation. One actual Source0/Model8 holds original A plus seven World Curves. Dimensionless UV DTOs and all complete #1499 A/B source/Model/UV authority remain separate and preserved.
