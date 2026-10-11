@@ -603,3 +603,10 @@ This is native CPU/API/file proof and now exact code availability. No automatic 
 Delivery acceptance is not recipient read or API use. Future Loader paired-result reading and GPU/Editor presentation must have their own whole-result/schema/limit/actual-flow contracts. Do not turn sample points into a fitted exact Curve or claim a display mesh replaces native authority. New #1442 width/extrusion recipe graph and active #1437 Split are separate uncompleted native functions. No new native or consumer run occurred in this ledger update.
 
 ---
+## Conserved Plane Split native partial delivery — #1437
+
+Clean native `4d3ea53641428cc3e414a4efabf4bae64dbc27ea` → `3505af21fa1e563e1aec848b4452432baf4cf0f2`, four CAD/demo/index/README paths. FIRST affected build and real flow0/0. One qualified constant-Y Body1040mm³ partitions into two freshly certified390+650Bodies; public canonical authored8240B Save/freshparse restores the whole result, then genuine1147 four-Y-pole edit3→4 gives520+520 with original Body/IDs/recipes retained. Both outputs have8V/12E/6F/24Uses/8links/24arcs/catalog16+2, exact occupied-region/volume and common-cut opposite orientation/lineage proof.
+
+Public constructor/whole validator/serialize/parse plus error/types totalTEN names. Actual direct24 calls and codec original11 cold calls stay separately counted.35 refusals/15OWNED/getter0 and full caller/raw/file retention passed. Mainrequest694207/result2137460UTF8; new request6MiB/result12MiB/owned4M and authored2MiB are refusal envelopes, with valid overflow witnesses UNTESTED. Old eachBody2MiB/Model16/Source262144 unchanged. This is native partial completion; exact Integration adoption pending. GPU/Loader each received ONE native notice, and CAD Editor1446 received it once. Actual consumption and rendering are unproved.1437 remainsOPEN for its declared downstream scope and generalcuts; no1433Shell cast or1119bypass.
+
+---
