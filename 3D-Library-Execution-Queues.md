@@ -1,3 +1,22 @@
+## 현재 실행 체크포인트 · 2026-10-11
+
+이 표가 아래의 오래된 상태 표시를 대체합니다. 과거 증거와 계약은 보존하며, 소스 구현·정확한 SHA 채택·실제 화면 검증·현재 통합 검증은 별개입니다.
+
+| 패키지 | 현재 상태 | 다음에 닫을 사용자 결과 | 실제 남은 조건과 근거 |
+| --- | --- | --- | --- |
+| GPU | #1512가 최우선입니다. 단일 Surface의 사람 조작 초기 WebGPU·명시적 WebGL2 화면과 실제 선택만 확인됐습니다. | 같은 Surface의 amount=0.75 변경, 사전 선언 픽셀 비교와 잘못된 프레임 후 유지 결과를 JSON 증거로 확정합니다. | [#1512](https://github.com/barocss/barocss/issues/1512): 자동 접근 정책 거부와 사람의 후속 증거 대기. #1184 generic texture와 #1553 multi-Surface는 소스 채택 상태이며 실제 GPU는 UNRUN입니다. |
+| Material | 함수·select·CPU sampler·EngineUV 소스가 채택됐습니다. | 저장한 재질을 지원 프로필의 실제 Surface에 적용하고 변경 결과를 확인합니다. | [#1508](https://github.com/barocss/barocss/issues/1508), [#1512](https://github.com/barocss/barocss/issues/1512): resource binding과 실제 화면 증거는 분리해서 남깁니다. |
+| Viewer | #1551은 native 완료, 채택 대기입니다. #1570은 계약 RED입니다. | 원본 Viewer 계약의 미완료 항목을 실제 채택·화면 증거와 대조하여 하나의 유한한 수용 결과로 닫습니다. | [#1551](https://github.com/barocss/barocss/issues/1551), [#1570](https://github.com/barocss/barocss/issues/1570): 원본 유지·fresh mount·backend 증거를 낮추지 않습니다. |
+| Loader | #1536은 채택 후 닫혔습니다. #1543은 private 계약 선택, 함수 실행 UNRUN입니다. | 선택한 private 파일 흐름의 실제 읽기·거부·원본 유지 결과를 #1561 범위에서 확정합니다. | [#1543](https://github.com/barocss/barocss/issues/1543), [#1561](https://github.com/barocss/barocss/issues/1561): native 완료와 채택 미확인을 구분합니다. |
+| Canvas2D | #1447은 닫혔고 #1451은 부분 채택입니다. 원래 cleanup 부채는 열려 있습니다. | 남아 있는 lifecycle/cleanup 조건을 하나의 실제 소비자 흐름으로 충족합니다. | [#1451](https://github.com/barocss/barocss/issues/1451): #1566–#1568은 before-code이며 완료 증거가 아닙니다. |
+| Manual | 최신 native 7bf12a61의 110페이지·45예제·57이미지와 이전 채택 494f9a95를 구분합니다. | Material 12경로 compile bench를 바탕으로 #1560 retrieval smoke의 찾기·따라 하기 결과를 확정합니다. | [#1560](https://github.com/barocss/barocss/issues/1560), [#1571](https://github.com/barocss/barocss/issues/1571): 진단 상자 5개는 실제 GPU Surface 화면이 아닙니다. |
+
+AI 관련 4개 작업은 사용자 지시로 정지 상태를 유지하며, Motion은 폐기된 실행 항목입니다. CSS kit/browser/server의 현재 담당자는 확인되지 않았고 #301은 LATER입니다. 이 문서는 재활성화나 새 담당자 배정을 지시하지 않습니다. 패키지 목록의 기존 12개와 #1366–#1368은 이슈에서 도출한 15개 후보이며 검증된 manifest가 아닙니다.
+
+모듈은 실제 의존성과 자기 범위 안에서 다음 작업을 선택합니다. Integration만 정확한 immutable delta를 직렬 채택하고 즉시 SHA·범위를 알립니다. [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674)의 현재 통합 수용과 출시 판정은 별도입니다. 이미 진행 중인 계약·검증 기준은 변경하지 않습니다.
+
+---
+
 ## Current Motion evidence — 2026-10-08
 
 [Motion Manual MOT-01..11](Motion-Manual) links eleven separate local Integration receipts. #718 glTF TRS import, #721 bounded GLB container and #724 finite cubic bake passed their affected integrated builds and actual file/API flows; their native headed browser proofs were retained, not rerun as those Integration checks. The cubic bake is a finite approximation between generated keys and does not change old import APIs' refusal policy.
