@@ -2727,3 +2727,8 @@ Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-curve-split/han
 ## Next ready original Surface parameter split — #1513
 
 Prior1510nativequalifieda0baf526/ONEhandoffdelivered, actualadoption/currentRootpending separate. BeforecodeSurfaceSplit exact12paths/1960protected/immutableoriginalModel16/72Kfixture; FIRSTexistingNativeU1/V2constructor+wholeDoc+codec readinessPASS2/Node22actual0/04b21a45receipt. PersistentpairSourceONEnewasset/TWObodies/originalUVandwholeSourcepreserved, realCanvascutgrip/exactfield/currentwholeViewport/atomicUndoRedo/filecoldreedit. See [Persistent Surface Split](CAD-Editor-Persistent-Surface-Split). Three transienthelpers Root4/React5/flow1, primary2. No generalFace/Solid/highdegree/currentRoot/release claim. ContinuewithoutIntegrationwait.
+
+
+## Cached-callback observation scope — #1510
+
+Read-only flow review found Help/menu/heldcapture cachedcallback probes ranatdisplay4 while realRootsplit creationneeds<=2. Preserved unchangedSource/frame/history observations do not causally distinguish earlyUI guard from latergenuinecapacityrefusal; they remain syntheticcallbackobservations, not fullcausalguard qualification. Actualdrag/foreignraw/Escape/nativeendpoint/wholeViewer/history/files and staticguards remain separate. No productchange/oldgatereplay/secondhandoff. Clarification https://github.com/barocss/barocss/issues/1510#issuecomment-6107062518; externalcached-callback-scope-clarification.json preserved. Next1513 usesreal temporarydisplay2 subset for theseprobes. CurrentRoot/recovery/releasepending remain.
