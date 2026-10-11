@@ -1,3 +1,13 @@
+## 2026-10-11: #1179 genuine 보고 의미 통과, REST 독립 참조 오류 보존
+
+원래 genuine 입력의 실제 첫 검사는 통과했다. 모터는 remembered0.8에서 차단됐고 j0이다. Projected B의 correction report KB=[0,0,0.032042209723911974]N·m·s가 strict0.01 cap을 넘었다. Copied report-ready callback은 한 번이며 cap 전 attempt.error=null이다. 실제 cap 오류와 독립 CAP_REFUSAL 결과가 일치한다. **Accepted output/World GO가 아니라 report 의미 검사1개의 통과다.**
+
+다음 REST는 실제 native output과 다섯 프레임을 반환했지만 독립 Python이 exit1로 끝나 답을 주지 않았다. Consumer exit1/0.6830073749879375s, Source 두 기록·raw2080B·첫548개 산출물 ledger·소스·로그를 `c94dc51a`에 보존했다. 첫60자료/542,716B manifest SHA256 `344532b1167fd89fdefa62a63fc50f5bbb2ebf0b5a1a38ef14d932a064acf25d`. 새 모듈의 첫 build0/7.836108s와 strict private types0/1.079151s,11MJS·1Python syntax는 통과했다. 그 결과를14개 사례 전체 통과로 확대하지 않는다.
+
+원래 Python stderr는 in-process로만 수집돼 파일에 남지 않았다. 원래 오류 세부는 미확보다. 같은 미완료 REST 독립 요청만 한 번 별도 진단했다. 새 진단 exit1/0.106279541s와 stderr1521B를 보존했으며 원래 로그를 복구한 것으로 표시하지 않는다. 실제 KeyError 원인은 RETURN diagnostics에 없는 jointReport 조회다. 이 값은 반환 객체의 top-level에서 이미 검증된다. Cap attempt에만 embedded report가 있어 첫 genuine은 통과했다.
+
+[실제 부분 결과와 코드 전 수정 계약](https://github.com/barocss/barocss/issues/1179#issuecomment-6104249388). 한 곳의 wire adapter만 수정하고 물리 계산·입력·schema·cap·gate를 유지한다. Source genuine과 REST native output은 다시 계산하지 않는다. 완료된 genuine을 보존하고, 저장된 REST 출력의 미완료 독립 평가 후 사례3..14·미실행 controls·repeat/compiled를 이어간다. 새 전체 소스 고정과 원래548개 actual build/types/emitted 관계를 공개한 후 실행한다. 아직 전체14/parity/World/Viewer/public/release GO는 없다.
+
 ## Root의 구현 전 선택 — 실제 실행 결과 아님
 
 네 선택을 채택했다. 부모의 finite-only remembered angle을 모터 입력으로 유지한다. 다음 report는 adopted pose의 exact target이며 raw angle은 별도다. copied observer를 cap 전에 최대 한 번 호출한다. genuine/overload의 예상 CAP_REFUSAL은 report 의미 검사이며 accepted World GO가 아니다. 고정 midpoint motor work와 spin-only work를 비교한다.
