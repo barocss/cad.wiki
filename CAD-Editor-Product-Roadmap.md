@@ -2625,3 +2625,8 @@ Native065dc1c ->6e7010623be56c83357863a109ef707da98fa2f6, four commits/thirteen 
 #1475 native 065dc1c -> 6e701062 was adopted at ddbd947b852fa709e91b2f7c9510c0061e35ce86, actual merge parent f86ed2adaf3df25443549ae35a0123258d47ad93. Read-only reconciliation confirms thirteen exact native blobs and thirteen merge paths; 11451 tracked protected paths under packages/apps/examples/tools/docs/.github remained unchanged across this actual merge. Native passed gates and immutable handoff remain preserved and were not replayed. Receipt adoption-locally-verified.json SHA256 e39355c50f2c0826a2c70591c3650f0d78b8ca249565aa71727529f3f493ebd4. Stage: merged; integration validation pending. Whole Solid graphics #1446, higher-degree adapter #1440, Root #1254/#674 and publication remain separate.
 
 Next independent candidate is body-only original Curve/Surface Move: existing native translation does not need a pole, but current Editor mode requires one. Three helpers inspect the native session, real Canvas frame controls and one actual file-backed flow before the contract freeze. No implementation or completed acceptance is claimed yet.
+
+
+## #1483 body-only Move before-code freeze
+
+Actual adopted ddbd947b parent, exact eight owned paths with disjoint Root/session/React/flow ownership. See [Body-only Move](CAD-Editor-Body-Only-Move). Existing native affine/Source translation is reused; control-hull box center is display-only, no new pivot/kernel. Contract fixes one final source/public compiled Canvas/file flow and preserves all previous receipts. Full Solid1446, highdegree1440 and Root acceptance remain separate.
