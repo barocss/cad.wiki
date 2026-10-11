@@ -1,3 +1,9 @@
+## 다음 Loader 작업과 사전 계획
+
+#1444 native3280dc23 구현·작성자검증 완료, 정확한 채택 기록 대기. 다음 기존 #1450을 선택했고, 실제 통합 부모ddbd947b의 source-only 새 격리 작업 공간12868파일/전체49맵/Node22offline설치FIRST0/추적파일무변경/noDIST를 확인했다. private 계약과 함수를 등록하기 전 상태다.
+
+새 [#1487 계획](Loader-Complete-Rectangular-Face-Extrusion-Material-Body-Plan)을 생성했다. 입력4개2817320B, 전체 operation6필드, 소유10경로, native1474의 정확한 채택, 8MiB4M전용입력한도, 시작·완료조건을 사전에 기록했다. 일반 Solid·원래Shell승격·renderer 검증을 추가하지 않는다.
+
 ## #1444 public native implementation complete — exact adoption pending
 
 Immutable native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580**, clean **codex/issue-1444-paired-surface-branch-public**, managed **/Users/user/.codex/worktrees/paired-surface-branch-loader-1444/barocss**. One commit, **11 owned paths/9 new files/647 insertions**. Before-code Issue6105948396/Wiki631e2c7. Three disjoint writers implemented SDK2/verifier1/type+DATA6; Root metadata2 and all actual functions/gates/Git serially.

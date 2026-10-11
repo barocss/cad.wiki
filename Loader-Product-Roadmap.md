@@ -1,3 +1,9 @@
+## 다음 Loader 작업과 사전 계획
+
+#1444 native3280dc23 구현·작성자검증 완료, 정확한 채택 기록 대기. 다음 기존 #1450을 선택했고, 실제 통합 부모ddbd947b의 source-only 새 격리 작업 공간12868파일/전체49맵/Node22offline설치FIRST0/추적파일무변경/noDIST를 확인했다. private 계약과 함수를 등록하기 전 상태다.
+
+새 [#1487 계획](Loader-Complete-Rectangular-Face-Extrusion-Material-Body-Plan)을 생성했다. 입력4개2817320B, 전체 operation6필드, 소유10경로, native1474의 정확한 채택, 8MiB4M전용입력한도, 시작·완료조건을 사전에 기록했다. 일반 Solid·원래Shell승격·renderer 검증을 추가하지 않는다.
+
 ## #1444 public native implementation complete — exact adoption pending
 
 Immutable native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580**, clean **codex/issue-1444-paired-surface-branch-public**, managed **/Users/user/.codex/worktrees/paired-surface-branch-loader-1444/barocss**. One commit, **11 owned paths/9 new files/647 insertions**. Before-code Issue6105948396/Wiki631e2c7. Three disjoint writers implemented SDK2/verifier1/type+DATA6; Root metadata2 and all actual functions/gates/Git serially.
@@ -97,7 +103,7 @@ Historical pending and before-code records below remain as history.
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **16개**다. 기능 Issue 9개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
 최근 완료: #1383 Pixi3D qualified Body mesh loader, #1427 Source Line width Face 전체 reader, #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
@@ -134,6 +140,7 @@ flowchart LR
 | 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | native3280dc23 완료, exact 채택 대기 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private FIRST0/auditFIRST1→retry1PASS0; public c052→3280dc23/11paths/Source-emitted-FIRST0/5gates0/192DTS0/pureaudit94941values2301-0/native530outputsLIVE/exactadoptpending |
 | 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, CAD 채택c361993b 확인; reader 미선정 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/adopt653cbeb2→c361993b/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private/publicUNSELECTEDUNRUN |
 | 10 | [#1463 saved Line width/extrusion graph + update](https://github.com/barocss/barocss/issues/1463) | 사전 생성, native 채택 확인; reader 미선정 | current6 전체2개·update2 전체3개·authoredDATA1/1174421B | actualnative3505→fe946/adopt8c451→705ea/leafe3f5342c. current8MiB2M/update16MiB4M 별도codec/12paths. 원본Source·widthFace·abstractShell·suppression/null·revision·selective/priorcounts 전부유지. authoredcodec와whole-reader구분. Source2lowering/Solid/embedding/volumeCertified FALSE 유지; 실행UNRUN |
+| 11 | [#1487 saved rectangular Face extrusion material Body](https://github.com/barocss/barocss/issues/1487) | 사전 생성, native1474 채택 대기 | wholeResult6 전체2개·requestDATA2개/2817320B | native823bb697→2e85f26a/5paths/10Loaderpaths/전용8MiB4M. parentShell FALSE 유지·새 restrictedBody 인증보존·전체 Sources/Models/cube/proof/report. typed REPORT-only/Error no context. 실제 부모·구현·실행 UNSELECTED/UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 
