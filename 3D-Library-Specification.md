@@ -1,3 +1,7 @@
+## 신규 #1450 saved translated Strip plane split 계약 계획
+
+[상세계획](Loader-Complete-Translated-Strip-Plane-Split-Result-Plan). 실제CAD1437 native4d3e→3505af21/leaf1e2fdcda, exactadoption 대기. 전체Result6/Request3/options4/원본fullBody·cutModel3·두fullBodiesModel16+2씩/Proof5·Bindings7/qualifiedlineage와restrictedSolid품질보존. 전체2+DATA6/5688499B/14paths/새12MiB4Mcodec제안. authored8240Bcodec은comparisonDATA뿐. Loader저장-reader 함수/private/publicUNSELECTEDUNRUN, current1383prior.
+
 ## #1383 Pixi3D private BEFORE-CODE 고정 — 2026-10-11
 
 ## Current private source verification contract selected — 2026-10-11
