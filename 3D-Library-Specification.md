@@ -1,3 +1,7 @@
+## #1463 complete saved Line width/extrusion graph planned
+
+[Detailed contract](Loader-Complete-Line-Width-Extrusion-Graph-Plan). ActualCAD1442 native3505→fe946/adopt8c451→705ea16d/4paths/leaf50195B byteexact. Completecurrent6+update2 withdistinct REPORT-only reconstruction, current8MiB2M/update16MiB4M rolelimits beforevalidator; rawsixpins1174421B/5whole+authoredDATA1/12proposedpaths. RetainfullwidthFace/extrusionShell/nullsuppression/revision/Source/Models/counts; noSource2lowering/Solid/embedding/volume certificate. Readerauthor/private/publicAPI/profile/functionsUNSELECTEDUNRUN; current1383publicimplementationprior, next1444/1450 preserved.
+
 ## #1383 public implementation selected BEFORE CODE
 
 [Public selected contract](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Public-Selected-Contract). Actualparent515aabfe4b848f9eb6e9e45ba94b1e21724bfce7/ownclean12247/current48→49/fullREADME220356B+2324Bsuffix/Node22offlineFIRST0/ownDISTabsent. Exact14paths: SDK1/HTML-host-config-observer-verifier5/DATA6/Rootmetadata2. Publicresult4 containsneutralRead5/native8; liveCamera+Lighting sameWebGL2renderer/U32/capturedorig once-release. NodeCPU6+browser4 permode, sourcebothbeforeownDIST→fivegates→actualpublishedJS+DTS/newheaded/parity. All PUBLICfunctions/gates UNRUN atselection. Privateactualbrowserretry1 and two pureartifactFIRST0 passed (1566908values/5773negativezeros/24Faces/16128000RGBA/peak12live0). Firstlink/owned143/CLIcwd failures preserved. Root directlyowns Issue/Wiki/metadata/FIRST; helpers3disjointafterpublication.

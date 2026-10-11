@@ -1,5 +1,11 @@
 # Integration roadmap and continuous delivery
 
+## Latest human direction — focus on 3D, 2026-10-11
+
+The original human messages in Planner (`01a12940-ca9f-73f3-8366-56233405eac3` and `01a12940-caf3-79f0-b660-ed934c346fb7`) explicitly pause Render, Render Stream, UI Compiler and UI Runtime. Root verified those userMessage records through the supported thread tool. Further adoption and validation for those roles is held until explicit human resume. The 3D package, Editor and source-based Manual owners continue.
+
+Compiler #1460 was already adopted at `4dc211ad` before the pause. Runtime native `7d7c7c84` is preserved but NOT adopted; combined adopted validation is NOT run. Shared #1460 remains OPEN with owner-paused work. This is a direction change, not a technical blocker. The Runtime audit helper was stopped. Existing commits, ignored evidence, native failures and dirty WIP remain preserved. Root did not reset, revert, archive or change automation settings.
+
 ## Canvas owner recovery completed — 2026-10-11
 
 The directly authorized same-role successor Execute Canvas2D is01a1292a-5584-7cd1-bf07-ef57110f2cbd. Historical context-exhausted01a1197c-270b-7532-9b0a-7fab95e20fe0 is archived; no second active Canvas owner. [Takeover and preserved checkpoints](https://github.com/barocss/barocss/issues/664#issuecomment-6105348603) retains six existing worktrees, all dirty paths/size/SHA256 and exact native/merged stages. Actual successor inheritance check exited0 with allHEADs/branches/dirtysets/hashes equal. Existing1447/1451 WIP and completed1452native7809c911 survive; no passed gate was replayed.
@@ -28,9 +34,9 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 
 ## Current local checkpoint — 2026-10-11
 
-Fixed local develop **8acc6f43354abffdb58b7f9464a3373a80d0ad94**. The continuation now contains **115 adopted scopes** and **90 distinct bounded CLOSED Issues**. The merged-code table has **398 rows**, including 217 deliveries since `02bf0206` and 149 since `c07e56a2`. Counts describe this tracked continuation.
+Fixed local develop **a7c0278cdc94fd5d0634609fa0860b3bc638855a**. The continuation now contains **118 adopted scopes** and **90 distinct bounded CLOSED Issues**. The merged-code table has **401 rows**, including 220 deliveries since `02bf0206` and 152 since `c07e56a2`. Counts describe this tracked continuation.
 
-All 31 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
+All 34 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
 
 The Render author passed scoped adopted checks for #1338/#1339. The Runtime author passed scoped adopted checks for #1457/#1459. Global integrated acceptance in #1254 under #674 remains pending. Full #1179/#660/#1247/#1437 remain OPEN. Physics #1399 remains WORLD_NO_GO; CAD #1433/#1442 produce abstract Shells without Solid, embedding or volume certification.
 
@@ -614,6 +620,9 @@ This table is distinct from Verified local completion above. Current executed pa
 | [#1442](https://github.com/barocss/barocss/issues/1442) | `705ea16d17d23492900b92b3ff1e19e07125ef01` | Authored Line-width and extrusion graph; abstract Shell | [evidence](https://github.com/barocss/barocss/issues/1442#issuecomment-6105393202) | Scoped CLOSED; global integrated validation pending |
 | [#1443](https://github.com/barocss/barocss/issues/1443) | `f8a30694c299f47e49ec223fbb396382f7981c42` | Native Surface display poses and shared Source gizmo | [native evidence](https://github.com/barocss/barocss/issues/1443#issuecomment-6105415792) | Scoped CLOSED; global integrated validation pending |
 | [#1247](https://github.com/barocss/barocss/issues/1247) | `8acc6f43354abffdb58b7f9464a3373a80d0ad94` | Editable radial SVG manual example with frozen gradient export profile | [native evidence](https://github.com/barocss/barocss/issues/1247#issuecomment-6105396572) | Parent OPEN; manual increment only |
+| [#1447 + #1461](https://github.com/barocss/barocss/issues/1447) | `a82802642fb2f070b58326c6b3e2ef22b18ba64a` | Partial pointer-path code and retained failed-capture evidence | [native evidence](https://github.com/barocss/barocss/issues/674#issuecomment-6105455186) | Both OPEN; real lostpointercapture causal check UNPROVED |
+| [#1460 Compiler](https://github.com/barocss/barocss/issues/1460) | `4dc211ada8bdba54cbb8f708362445b5148b31c5` | Opt-in v2 CSS digest; default v1 literal shape | [native evidence](https://github.com/barocss/barocss/issues/1460#issuecomment-6105449603) | Shared OPEN; owner-paused Runtime and combined validation |
+| [#1446](https://github.com/barocss/barocss/issues/1446) | `a7c0278cdc94fd5d0634609fa0860b3bc638855a` | Standalone CPU Split session, history and native files | [native evidence](https://github.com/barocss/barocss/issues/1446#issuecomment-6105461355) | Full OPEN; display/GL/selection/recovery pending |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -2472,3 +2481,15 @@ Manual [#1247 radial SVG increment](https://github.com/barocss/barocss/issues/12
 Both actual merge SHAs were sent immediately to their authors and Planner. Root global acceptance remains pending in #1254/#674; no author campaign was replayed. The tracked continuation now has 115 scopes and 90 distinct bounded closed leaves; table 398 rows/217 since 02bf0206/149 since c07e56a2. The preceding 113/89 fixed checkpoint remains historical evidence.
 
 Existing Compiler/Runtime #1460 is a cross-owner contract for CSS identity, without a native adoption yet. Existing Editor #1446, Loader #1450 and Canvas #1447/#1451 remain next independent work. No duplicate new Issue or product publication occurred. Cleanup remains 34 preserved removals; active author checkouts and previews remain protected.
+
+## Three code stages — fixed a7c0278c checkpoint
+
+The tracked continuation has 118 adopted scopes and 90 distinct bounded CLOSED Issues. The merged table has 401 rows, including 220 since 02bf0206 and 152 since c07e56a2. These three stages add zero closed leaves.
+
+- Canvas #1447/#1461 cumulative code and evidence: `a82802642fb2f070b58326c6b3e2ef22b18ba64a`, two commits and 22 exact new example paths. Both original INCOMPLETE statuses and first failures remain. Real lostpointercapture is UNPROVED. Actual creation/edit/Save/Open/cleanup evidence does not establish whole-flow PASS. Both leaves remain OPEN.
+- Compiler #1460 stage: `4dc211ada8bdba54cbb8f708362445b5148b31c5`, five exact paths. Default/literal v1 retains the prior field shape; opt-in v2 adds UTF-8 CSS digest. Broad typed CompileUiOptions variables select a union return, so V1-only assignments may require explicit version 1 or narrowing. This is static declaration inspection, not a new tsc result. Runtime v2 adoption and combined verification are now owner-paused; shared Issue stays OPEN.
+- CAD Editor #1446 session stage: `a7c0278cdc94fd5d0634609fa0860b3bc638855a`, two commits and five exact paths. CPU/session/native file and fresh child-process evidence is retained for sourceEditor/sourceCAD and emittedEditor/sourceCAD. There is no emittedCAD or real GL/display/selection/recovery acceptance. acceptCandidate is CPU commit only. Original Save is UNSUPPORTED; Open always restores two split outputs. First ENOBUFS occurred in Git inspection before native stages; the flow-only repair and original logs remain. Full Issue stays OPEN.
+
+Each actual SHA was sent immediately to its author and Planner. Compiler availability was also sent to Runtime before the later verified human pause; no paused owner was woken after that direction. Root current-head acceptance remains pending under #1254/#674.
+
+Next 3D audits are existing CAD Source3 #1453, GPU literal Scene parameters #1462 and Viewer #1458 with its predecessor scopes. Existing source-backed Issues are available; no duplicate new Issue was created. Cleanup remains 34 preserved removals. No product publication occurred.

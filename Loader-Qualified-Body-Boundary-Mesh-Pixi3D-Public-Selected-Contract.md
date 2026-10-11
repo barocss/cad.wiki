@@ -1,3 +1,9 @@
+## #1383 operational CLI selection before public FIRST
+
+Verifier CLI `--mode source|emitted --output ABS_FRESH` prepares the six neutral CPU admissions, real new-child reads, graphs and actual browser bundle, then exits. It adds no serve flag. Root separately runs an external owned Vite supervisor using the same mode/output, port5274, exact HTML/ready/ledger/graph routes,60sstartup/300swatchdog/120sbrowseractions/10sSIGTERMgrace/512MiB reserve. ExactRootrequestedstop plus actually sent ownedSIGTERM permitsVite143. Browser CLI cwd stays outside product. Source CPU and source headed browser both precede own library builds. This clarifies operational procedure only; fourteen productpaths/API/fixtures/admissionpopulation/suffix and user acceptance remain fixed. No public functions were run before this selection.
+
+[Actual selection6105545191](https://github.com/barocss/barocss/issues/1383#issuecomment-6105545191).
+
 # #1383 PUBLIC SELECTED BEFORE CODE — Pixi3D qualified Body loader
 
 This selected header supersedes every draft placeholder below. Root selects the contract directly, with no user or Planner approval gate.
