@@ -1238,3 +1238,7 @@ Owner finishes native provenance/handoff, then freezes the existing two-hinge Wo
 [전달 자료](Physics-Hinge-World-Native-Handoff)는 정확한 기반 `a59eaf877` → 최종 네이티브 `f40123da`의 9개 커밋·신규 소유 경로 133개다. 현재 Integration `3833ded7`에는 아직 없다. 채택·현재 통합 검증·발행을 구분한다.
 
 다음 [기록 재생 Viewer](Physics-Hinge-World-Recorded-Viewer-Preparation)는 기존 #1179에서 진행한다. 승인된 원래 기록만 표시하고 Physics 계산을 재실행하지 않는다. 첫 소비자·단위·입출력·소유 경로·실패 보존·실제 화면 기준을 계약에 적었다. 새 중복 이슈는 만들지 않았다. 전체 #1179/#660과 현재 통합 후속 #674/#1254는 OPEN이다.
+
+### Recorded HINGE2 Viewer execution selected — 2026-10-11
+
+#1179 continues with an independent saved-frame Viewer consumer after native numerical GO. Separate worktree at f401 protects the pending immutable native handoff. Only new viewer subdirectory files, existing public Viewer APIs and authenticated frames; no World calls. [Selected execution contract and gates](Physics-Hinge-World-Recorded-Viewer-Preparation). Actual native adoption and #674/#1254 composed validation remain pending; source/compiled screen flow is not yet measured.
