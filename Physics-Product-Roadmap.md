@@ -11,15 +11,25 @@
 
 [최근 실제 World 결과](Physics-Hinge-World-Native-Result), [기록 Viewer 결과](Physics-Hinge-World-Recorded-Viewer-Result), [스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap), [엔진 목표 계약](Physics-3D-Engine-Target), [상위 이슈#1179](https://github.com/barocss/barocss/issues/1179).
 
-최근 확인 Integrationeccd0e99에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
+최근 확인 Integrationda57c8c0에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
 
-## #826 원래 장면의 연속체 World 구현 고정
+## #826 원래 장면의 연속체 World 최초 실행 완료
 
-[선택 계약](Physics-Soft-Continuum-World-Selected-Contract)에 따라 에이전트3개가 cached kernel, World와 실패 보존, 독립 입력 참조와 파일 판독을 나눠 구현했다. 실제 소스 `7cd449491a30ce1d655cd485a0c7051155a4221f`, 기반 `1796a4e7ba774c31a6dbda0d7facc60656f2a461`이다. 새 소유 경로27개·구문23개를 확인했고, 기반13,104파일과 원래 제공자11파일은 byte-exact다. 수치 실행은 아직0회다.
+[실제 결과와 최초 오류](Physics-Soft-Continuum-World-Native-Result)는 **BASE_NO_GO**다. 원래 장면에서 warmup480+timed480×3을 완료했다. 네 실행의 전체 위치·속도·비시간 기록은 비트 단위로 같다. 새 소스는 `7cd449491a30ce1d655cd485a0c7051155a4221f`다.
 
-다음은 원래125node/384tet/604edge/25pin 장면의 최초 실행이다. cached12개는 과거 원본 bank와 비교하고, 독립 Fraction rest384개를 먼저 검증한다. warmup480+timed480×3, 각CPU p95<=8.33ms와 원래 품질·반복 기준을 유지한다. 모두 통과한 경우에만 fine960을 실행한다. 새 World·화면·공개 soft-body GO는 아직 없다. 900초 외부 감시와64MiB 저장 상한을 고정했다.
+| 검증 | 실제 결과 | 기준과 판정 |
+| --- | --- | --- |
+| cached kernel / rest384 | 새12개 출력이 원본 bank와 비트 일치. 독립 rest384개 통과. | 제한된 사전 검증 통과. 과거 kernel·참조 재실행0. |
+| 원래480단계 / 네 실행 | 각480단계 완료. 유한 값·양의 체적·정확한 pin·반복 통과. | 실행 완료는 물리 품질 통과와 다르다. |
+| 최대 local 체적 오차 | 20.312463%; 최초 초과120단계. | 20% 기준 실패. |
+| 최대 edge 신장 | 7.209259% | 25% 기준 통과. |
+| 최종 복구 | 최대 변위1.148051e-6m, 체적 오차2.644031e-6. | 0.005m / 2% 기준 통과. 압축 중 실패는 유지. |
+| CPU p95 / 세 trial | 99.058916 / 109.015625 / 111.1295ms | 각8.33ms 기준 실패. 로컬 환경 측정. |
+| 파일 판독 | 88파일·19,277,335B·1,924프레임, 제어37raw/34,214숫자/비유한 값2개 확인. | 명령의 추가 인자 오류를 먼저 보존. 명령만 수정한 실제 DATA 판독 통과. 모델·참조 호출0. |
 
-최신 Integration `18f132959fe25b6d4cf9fcc1a0724ba8cdf65438`에서 f401 World·4dcd soft-budget·bff3 kernel 경로는 각각0개다. 공개#1489/#1490과soft-body1003–1006은 계획 상태다. 현재 통합 화면 후속만으로 코드 시작을 막지 않으며, 모델·인터페이스·소유 경로 조건은 유지한다.
+실제 block 시도·반환은47,407,104회, 승인 step1,921회다. 내부 evaluate와 World rest 준비 횟수는 소스 추론으로 구분했다. 외부900초 감시는211.105초/exit0에 완료했고 stderr0이다. 첫 오류·원본 raw·소스 고정·실행 명령과 PID·원래13,104파일 기준을 후보에 보존한다. 제품 라이브러리 빌드나 실제 Viewer 결과로 표시하지 않는다. base 실패로 fine960과 화면은 실행하지 않았다.
+
+다음 [비용 개선 계약](Physics-Soft-Continuum-Compact-Cost-Selected-Contract)을 선택했다. 에이전트3개가 core scratch, World와 제어, 새 결과와 원본 DATA 대응을 분리해 구현한다. 새 원인·성능·수치 결과는 미측정이다. [체적 단계 조사](Physics-Soft-Continuum-Volume-Phase-Plan)는 tet91 자체 block과 후속 scatter/pin-plane을 구분하는 계획이며, 단계별 입력·출력·오류·자료 상한 고정 전에는 구현하지 않는다. 아직 원인이나 개선 성능은 확정하지 않았다. #826은 OPEN이다. 공개soft-body1003–1006은 계획 상태를 유지한다. 최신 Integration `da57c8c0504079d360ba0fa0a2dffc49c33ed6a2`에서 새World경로는0개다. 통합 채택·전체 화면·발행을 각각 구분한다.
 
 ## #1489 판정 계약 보완 완료 — 2026-10-11
 
@@ -53,7 +63,7 @@
 
 이 결과는 원래tet0의 제한된primitive 검증이다. 기존8×8/8×16의whole480 NO_GO는 유지한다. 아직 새125nodeWorld·whole480·CPU p95·refinement·Chromium·공개soft-body 결과는 없다. 다음은 원래rest/질량/pins/plane을 유지한cached384tet World와480단계 계약이다. 에이전트3개가 이를 준비한다. 공개1003–1006은PLANNED다. Native114경로/3커밋726266ac→bff3e1ed는clean이다. 최신Integrationeccd0e99에는 새후보와f401/soft-budget경로가모두0개다.
 
-## #826 다음 독립 구현: 연속체 kernel 검증
+## 이전 선택 기록: #826 연속체 kernel 검증
 
 [선택 계약](Physics-Soft-Continuum-Kernel-Selected-Contract)은 원래tet0의 에너지·gradient·결합2×2 XPBD를 먼저 검증한다. 단일 탐색 재질E1000Pa/nu.3이며 이전compliance에서 환산한 값이 아니다. 독립80/120자료,9affine·3correction·6native/2reference거절,정지 drift와성분/단위기준을 코드 전에 고정했다. Native kernel·독립Python·harness를3에이전트로 분리한다. 지금은 미실행이다.
 
