@@ -1,0 +1,13 @@
+# Exact WorldXYZ membership on the paired curved material Body — plan
+
+2026-10-11 bounded native continuation under535/503. Nativeparent75068c86419a46f2ef1f46d420310473fd803f49; actualadopt13854f02a5f91689043b715486d99009a3a29fd2 independentlyverified43/CLOSED1528. Fresh all-state titleauditfound no equivalentpairedmaterialBodyWorld classifier. This is preparation, notcode/nativeacceptance.
+
+SelectFULLPairedSurfaceMaterialBodyResult ownedvalidatorONCE and preserve all2Model8/4Model3/4Model5/sources/UVs/topology/material/nativeproof flags. Proposedpublic8 classifyPairedSurfaceMaterialBodyWorldPoints(body,queries,options)/wholeownedvalidator/ErrorCode andQueryOptionsReportResult. QueryEXACT2{queryId,pointMM:[X,Y,Z]},OptionsEXACT2evaluationId/maximumQueries16, Request3/Result4.0..16denseunique finiteoriginalWorldmm points abs<=10000/signedzerobits retained.
+
+Owner-fixeddecisionorder: exactXbounds2; ifinsideX evaluateBYinoriginalUB=X+offset thenYbounds2; ifinsideY evaluateactualAZtensorat(X,Y) thenZbounds2. Anynegative=>outside/noincidentFaces/nullunevaluatedwitnesses. Allnonnegative withzero=>boundaryALLactualsimultaneousFaceIDs/sourceRefs; allpositive=>inside. AnchoroldsourceRefs atrequest.body insteadofrewritingrelativeBodyfields. Oneexistingq200k/GCD200k8192bits/noFloat; no optionalPhiinverse/native/compiler/projection/rootfinder. Countactualqueries/Yeval/Zeval/qcomparisons, inheritedactualBodyrebuild separate.
+
+Fiveownedpaths: newpaired-surface-material-body-world-points.ts/privatepaired-surface-material-body-world-points-internal.ts/demo plusadditiveCADindexREADME. Capsrequest8MiB/result16MiB/own4M/depth64/fixedpoint8 signedzeroJSON+newline/UTF16UTF8 completeprefixes; refusalenvelopes notallparentfitpromise. Exactschemas/errorcontext/privatecallbackseam beingpreparedbeforecode.
+
+ONEgenuineMAINBody/16points→ONE1147Aedit/freshBody/16points→fullraw/sourceModelcold/requestrebuild/onceowned/public8. Strictpoint[0,-.25,1/64] MAINaboveRoofoutside→EDITinsideRoof7/128; Y0 wouldonlysideboundary. SixFaces/edges/corners/outsideearly/getter0/nonnoop/atomictests bounded. No oldBody/kernel/publiccampaign or forcedmaxoverflow.
+
+UserBooleanstatusquestion: existing1328common-map translated-Yinterval union/intersection/difference andaxisBoxBoolean have boundednativeproof; NEW1528BodydoesnotfeedthoseAPIs/genericBooleanfalse. This membership child is prerequisiteclassification, notgeneralSolidBoolean completion. No newmaterial/topology/volume/generalBoolean/renderer/manufacturing/globalnumeric/releaseauthority. RootsoleFIRST/nativehandoff; Integrationsolelocalserialwriter/1512prioritypreserved.

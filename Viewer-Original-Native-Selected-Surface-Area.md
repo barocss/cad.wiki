@@ -1,3 +1,54 @@
+## Native implementation complete — 2026-10-11
+
+Qualified native receipt: https://github.com/barocss/barocss/issues/1534#issuecomment-6108220814.
+
+# #1534 native selected original Surface area complete
+
+Native commit: 8393d341cecd2bcd4ba410fbd27d32625d0ec23f. Direct parent `1a02f6faf3795ab34b6b3e148514ecc366e051e3`, branch `codex/issue-1534-selected-native-surface-area`, reused viewer-object-tree-935. Exact FOUR example paths,278 insertions/14 deletions: NEW selected-native-area.js and existing app.js/index.html/README.md. All committed product bytes equal executed FINAL. No SDK/provider/old helper/server/config/fixture changes or product push/PR/npm.
+
+Before-code Issue1534/Wiki0d0ca74e8d6c48cb076d3224bf13d787b648f54f remote exact before product edits. Planner received creation title/number/link once. Native implementation, exact SoleIntegration source adoption and currentRoot1254/674 emitted/numerical/UI/File/recovery/graphics/release acceptance are separate. **Keep Issue OPEN until exact four source deltas are independently adopted and qualified.**
+
+## Delivered
+
+Explicit current selected original Surface whole parametric area estimate and heuristic error estimate in original mm², ordinary Source0/File/IGES. REAL ephemeral public document/reference retains unchanged wholeSource0/fullModel1..4; complete compiled Model Object.is. Existing public query plus public validator reexecution checks the full public report. PARAMETRIC area counts multiplicity, not trimmed Face/BRep/Solid/union/mass properties or certified error bound. Displaydegree1..5 differs from area degree1..3 per axis; honest provider refusal, no profile widening/geometry stripping/fallback. No new D2/solver/SDK/endpoint/anchor/midpoint/projection.
+
+EXACT3 helper input/complete6 options/defaultregionnull-.01mm²-1e-6-16384evaluations-128subdiv-depth8. Own descriptor/getter0/ORIGINAL root+nested Proxy rejection before Viewer reads, expected8192/depth16/options32768/depth8. EXACT8 copied output keeps whole public result/source/reference/geometry/options/cells/nodes/guards/report, 2,097,152values/depth40/arrays8192/16MiB safe JSON cap, atomic refusal/no truncation/no universal maximum-workload certificate. Validator reruns calculations; no one-total-CAD/D1/compile claim.
+
+Host Inspect0..1 (explicitnullundefined refuse), Reset/snapshot/Disposezeroargs/copiedEXACT6; localdisposed first/newhooksViewerreads0. Cached whole currentSurface pin and epochs before query; localidle/dispose/epochs before fresh postqualification/adoption, no stale pin laundering. Inspect/Reset preserve old Surface point/D1/chord/drafts/all4 SDK caches/fullSourceModel/File intent/IGES6/rowDOM/focus/pixelBYTES/resources with actionGPU0. No render/listreplace/focus call or new marker. CurveLength naturallyNULL onSurface, not a simultaneous NONNULL report claim. Same views/poses/backCSS/pending File keep; selection/sourceModel/null/Curve/hiddenSDKselectionclear/Clear/mode/Dispose clears; knownsame-content source success clears AFTERacceptance, failed source/query keeps still-current report. CPU retained selected Surface remains eligible after loss/unavailability; new GPU selection remains blocked.
+
+## FIVE required actual FIRST receipts
+
+| Family | Bytes | SHA256 | Result |
+|---|---:|---|---|
+| source-main | 326368 | `a1fb5279dded7d15ec9ac7c6825c684712c8bf17fdc181fcf559cb3ccc48a0e4` | passed |
+| compiled-physical | 145234 | `8699383e45674cf44b0cb55cfc6d97d50a1632ef7ab313db04ac50257e9e2d53` | passed |
+| source-loss | 245044 | `c3c98ce292205a5ee473285c2a0aa8b454ed49cbfd8840a15638edb57af0502b` | passed |
+| compiled-loss | 241212 | `91b2d8aa4c7d229c37c7e1c974976a02078dba5bc33030684cd0865263eb05a6` | passed |
+| compiled-fatal | 241867 | `b562b0b5801ec3cbab4718071ff428727c93ec4a4d9b86f5f34c0b424b3b5bea` | passed |
+
+Source7 readonly cases/40refusals/getter0/earlyViewerreads0/real unselected original coefficient mutation before staleModel guard. Whole fresh REAL public document/reference/query+validator/fullresult Object.is and copied isolation. Compiledphysical7 genuine File/IGES/SurfaceSelect/Inspect/Reset/technicalJSON/Help/sourceviewwhole3poses/portraitbackingCSS/focus/Curve-hidden-Clear-Dispose controls; both original setups have NONNULLSurfacepoint/D1/chord/all4 SDK cache. All queries preserve whole original source/model/ref/caches/File/import6 and actual pixel BYTES/GPU resources. Genuine held original Blob read remains eligible through CPUarea then wins; same-content accepted source clears. No OSdialog/globalIME/wholepage parity certificate.
+
+Original rational planar Surface default estimate13.999997528260263mm²/error.001770008025840042mm²,33D1/onecell. Independent parallelogram A×B=[-6,-4,12] area14: observed difference2.471739737330836e-6. Independent original rational tensorBernstein quotient/Jacobian Simpson64/128 full14.000000110833943→14.000000006931591, partialU[-2,1.5]/V[0,1.5]3.7777777778277493→3.7777777777809 vs public3.7777777777793893 (difference1.510791491909913e-12). These are local comparisons/refinement, not certified bounds. Strict sufficient profile1e-8/relative0/65536/depth10 uses ACTUAL2013D1/61measuredcells/15subdivisions, estimate14.00000000000161/error9.624203586855451e-9; same qualified strict request with valid33 refuses genuineBUDGET atomically. Default33 can finish; no invalid numeric option masquerades as budget exhaustion.
+
+Both genuine WebGLloss/callerrestore have hardwarefalse/stickycontextlost, retained selected CPU Surface eligible/helper-host-accepted fullreport Object.is/GPU0/publicpixels0/4cache-import keep. Compiled fatal is EXISTING publicsetView SETUP, actual2blit attempts/2rawfaults saved before assert/same public PrimitiveSceneRecoveryError CONTEXT/Aggregate/exact ordered frozen pair/hardwarefalse-unavailable/oldCPUexceptstatus-resources-reportFile keep; THEN newCPUarea query fullbits/GPU0/publicpixels0. Setup GPU uploads/draws/deletes are real, not zero over the whole interval. No artificial recoverable area gate, framebuffer rollback or lost explicit-delete-zero claim.
+
+Old runProof is entered ONLY for runningguard via held ORIGINAL HTTP audit response; first old SDK command intercepted with TEST sentinel, actual oldSDKcommands0, expected old resultokfalse. This is intentional setup/teardown, not old campaign pass or feature FIRST failure. Initial unexecuted private source and physical recording-label/report compaction drafts are preserved; corrections precede their FIRST and don't change product. No unexpected actual feature FIRST failure/product repair/passed-prefix replay. Do not call all operational history failure-free.
+
+## Preservation and cleanup
+
+INITIAL2026-10-11T10:39:10.595075Z→FINAL10:43:11.287303Z EXACT14products/413providerSource/588emitted/19configs/two authentic unchanged originals643Source0+1215IGES/24rawserved. OriginalNode22 server SOURCE220src0dist and ALLactualpublish compiled0src180dist; no library/provider build, aliases/customconditions/rawNodeTS/sourcefallback/pack/publication. Five immediate ACTUAL native CLI logs0messages/errors/warnings saved BEFOREnextNAV. All final onecontext/seven tracked classes0/GL0 and local new disposed hooks0Viewerreads.
+
+Root viewed original fullpage and area Help: selected yellow IGES Surface and original Curve, full two-object Model/generatedIDs, originalU[-2,5]/V[0,3], area13.9999975283mm²/error.001770008mm², originalpoint/D1 and separatechord5.8309519mm, raw1215SHA647131a5/generatedSource0label. Full technical report checked exactly against JSON.stringify separately; signed-zero native bit consistency is in-memory, not screenshot/JSON proof.
+
+Own Chrome66552/66583 close0/actualpsABSENT; servers63820/62243 actualexit130 CLOSED; lsof53123/53124 noLISTEN. Activeworktree/ignoredemitted/pendinghandoffs preserved/private CLI evidence outsidecheckout, no removal/freedbytes/branchdelete. Three independent final core/host/evidence reviews and Root machine audit are complete; no optional tests.
+
+Canonical evidence `/Users/user/.barocss-ai/v3/evidence-viewer-selected-native-surface-area/native/finalaudit.json` plus `native-commit.json`, `cleanup.json`, FIVE immutableFIRSTdrivers/results/CLIlogs/consoles/INITIALFINALmanifests/originalfixtures/screenshots/reviews. NativeCommitnull in immutable precommit finalaudit is intentional; separate native-commit binds actual commit.
+
+Fresh1530OPEN and known merge-first-20261010 *1530*/merge.json ABSENT at fixedactualSoleIntegrationc3b83f6c7a64a70781f8e273f1fb33f2656e5f89. This is bounded known record absence, not global absence/ancestry/adoption inference. Prior1530native1a02/6107997820 remains separately complete; #1518 exactsourcequalified/alreadyCLOSED unchanged. No currentRoot1254/674 runtime/release acceptance is borrowed. No external task reply/repeat Planner notice/permanentWork-model-supervisor-cadence change/shared writer bypass/denied-target retry. Automation name/hourlyACTIVE/target/notification preferences retained.
+
+
+## Earlier before-code scope
+
 # Viewer selected original native Surface area
 
 Issue: https://github.com/barocss/barocss/issues/1534

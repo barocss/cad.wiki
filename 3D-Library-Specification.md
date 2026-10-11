@@ -1,3 +1,17 @@
+## #1536 advance dependency now available; reader remains planned
+
+Root independent pure Git audit confirms actual SINGLE adoption726266ac1aaf18fe7dc7376546ee4f3a14135fb4→13854f02a5f91689043b715486d99009a3a29fd2 of native TWO-commit aggregatecbdd54e4→7a26623f→75068c86. Exactly5paths/new3byte+mode equal/fullactualCADindexREADME retained+exactnative suffix. Evidence E/1528-loader-exact-availability-audit.json. Producer firstbuild0/flow1BUDGET18delegations/obs0 andprivateproof-onlysame-qmemo/zero-unitrepair/retry1flow0 preserved withoutRootproducerreplay. Nativecodeavailable doesnotselectaLoaderauthor orcertifyconsumer/UI. Native restrictedoccupiedmaterial/Solidcertificate is TRUE and muststaytrue in copiedDATA; no generalSolid/Boolean/physicaltolerance/globalerror/Renderer/release upgrade.
+
+[Issue1536](https://github.com/barocss/barocss/issues/1536) and [detailed plan](Loader-Complete-Paired-Curved-Material-Body-Result-Plan) retain fullResult10/Request3/Options6/typedmatchingREPORT-only,6qualifiedFaceimages/global8V12E6F6loops24Uses/fullpositiveinjectivePhi/exactvolume27/40→40869/57344mm3/fullparentflags. Fouroriginals1555785B/sign8each/proposed10paths/16MiB4M/native8MiB/startconditions/ownership/acceptance are fixedasadvance. ExistingoldBody/A/BFace/membershipcards do not own thisschema. Readerauthor/private/public/functionsUNSELECTED/UNRUN; current1525continues. Root managesroadmap/Issues, Plannernewcard/majorresultonly.
+
+---
+
+## #1525 private FIRST passed; exact public contract selected
+
+RootprivateFIRST0/PID54434/6531ms:2whole+3native+7codec/getter0,7decode4success/15copy11success/signed2byteequal/samecoldnative0/allfouroriginalsign4. WholeB11/report/full3+3/UVs/world8/topology35taggedD1/normalYproofDATA preserved. Graph213CAD+2external/baseline13052full52maps/README231027/noDIST. Pure saved-file auditFIRST0:348097checks/656comparisons/98527ObjectIs/40signs. [Selected public contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Public-Selected-Contract) freezes fixed88e5/publicbranch/exact10paths/52→53maps/README231027+2421B/byteexact147codec/profile13scalars8limits22caps/public23attempt8accepted15refused11eligible/genuinefreshPID2/physicalDTS+5gates. PublicfunctionsUNRUN at publication; IssueANDWiki precede3writers/RootsoleFIRST.1517CLOSED2b9;1527membership and1536restrictedBody advance are distinct;1254/674pending/801HELD.
+
+---
+
 ## #1525 private contract selected before executable code
 
 [Selected B private contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes cleaninstalled88e5/13052tracked/52maps/README231027B/noDIST, fullResult11/report-only Bmatching/native4MiB request/16MiB4M strictcodec. It retains originalB source_b/objectIndex2/newWorld0/properU[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/originalXZ proof/nativeNormalY DATA, bothfullSources/Models/UVs/35taggedouterD1 and MAIN/EDIT UVregions9/4. Fouroriginal301212B eachsign4; bounded2whole+3native+7codec/signed2samecold0/fullretention/baseline/purefileaudit. AllfunctionsUNRUN at publication; IssueANDWiki precede three disjointwriters/RootsoleFIRST. Initialmetadata pathKeyError anddraftquoteSyntaxError preserved, no functionalfailure.1517CLOSEDexact2b9/1527membershipplanned/composed1254/674pending/801HELD.

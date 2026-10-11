@@ -1,0 +1,183 @@
+# #1525 selected public complete original-B UV split Face reader
+
+Status: selected PUBLIC contract. Issue AND Wiki publication precedes product writers. Private functional FIRST0 and independent saved-file audit FIRST0 passed. Public functions, Source/emitted/DTS/gates/fresh-child acceptance remain UNRUN at publication.
+
+## Fixed author and actual measured prerequisite
+
+Reuse the clean managed author at /Users/user/.codex/worktrees/paired-b-uv-split-faces-loader-1525/barocss. Explicit public branch codex/issue-1525-paired-b-uv-faces-public, parent88e5d43758074358dd9887d9b14a1c2634d8c15a. Priorprivate branch was renamed only; successful private evidence stays immutable. Native1517 is separately adopted2b9cbb2c/CLOSED and1505 adopted91e6b7c9; those Loader entries are not Bnative prerequisites. Preserve all13052 tracked baseline hashes/full52development+publishedmaps/fullREADME231027B/old451/CAD/proof/Node22 install. No own CAD/Interop DIST exists before SourceFIRST. Root owns all mutations.
+
+Actualprivate FIRST0/child54434/6531ms: matching5=2originalwholepositives+3OWNED;codec7/getter0/decode7success4/copy15success11. Whole11/fullparent7/directparentD1/outertagged35/fullbothSources+Models3+3+UVs/World8/6V7E2F8Uses/proofregions/actualReport/signs4eachoriginal retained. Signednative2byteSHAequal, sameprocesscold0native,36local+81crossmutablepairs0/callerBsolidwitnessrestored/unsubmitted. Graph213CAD+2external/noInteropDISTpeers; all13052beforeafter retained. Actualquota512×8192 errorBUDGET 'Owned occurrence/depth budget exceeded'/failedmetricsnull unavailable. Three native mismatch contexts are owned/null edgeIndex/null observationIndex/fullactual12directCounts, owncausefalse onlythese3; inheritedwork is real.
+
+Pure private file audit FIRST0 checks348097/comparisons656/ObjectIs98527/signcomparisons40/full13052baseline. It reads saved bytes only, never replays native/codec. Evidence E=/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-private-artifact-audit-first/artifact-audit.json. No private functional/auditfailure. Initial baseline proof filename KeyError and consumer draft quote SyntaxError were corrected in metadata beforecode; originals remain4 signs each. Rawstaticerrors/narrowfixes/Wikipushrejections+ownrebases preserved. No native/codec failure or successful functional replay.
+
+## Exact public API and literal metadata
+
+Select EXACT API/messages/counts/rootFields from E/1525-public-selected-api.json and entireprofile from E/1525-public-profile.json, appended below. Optional paired-surface-b-uv-split-faces-result entry only; no barrel/dispatcher. Runtimeparse/read/Error/mergedDiagnostic; typesRead+Diagnostic. Read exact4 native/validationReport/profile/sourceText. Native and actualReport remain independent mutable actualCADResult/Report; onlyprofile fields/limits/capabilities are readonly and Object.freeze. Text is exact admittedtext ornull. Constructor/import do not invoke native or provider operations. No separateProfile/codec/metrics/limits/publicserializer/URL/bytes/dispose API.
+
+Parse primitive-string INPUT guard; read nonnull/nonarray record INPUT guard. Parse strictdecode only→safeowncopy→exactnative11 membership/report.schema barocss-paired-surface-b-uv-split-faces+version0→ONE public validatePairedSurfaceBUVSplitFaces(native)→safeindependent returnedReportcopy outside nativecatch. Catch ONLY nativecall asfamilyNATIVE with actualcause; samefamilycodec errors propagate unchanged. No partialRead. Do not inventrootschema/defaultoptions/DTO/scope/normal/nullableD1.value.
+
+Dedicated publiccodec byte-exact private-json.ts11721B SHA147e84b1f7c8e76d1b729e78985e8cf5e8531b51f534fcf2beb476217fabbccb. Mechanicalinverse old451; names plus raw/canonical16MiB and4Mvalues only. InternaloldINPUTliteral remains asprivate; wrapper owns familyINPUTmessages. Depth64/record64/array8192/string262144/key128/Unicode/numbers/-0/decodedduplicates/descriptor/prototype/alias/ancestorcycle/order unchanged. No sharedcodec/nativecaps modifications. Native4MiBrequest/Source256KiB/Model16/rational200k/8192bits/shape/observationlimits unchanged; aggregate/max-cap coverage remains untested.
+
+NativeResult11/request2/options6/full1499parent7, bothSourceModels3+3/siblings/source-qualifiednames/WorldModel8/wholeiso2interval2/6V7E2loops2Faces8Uses/fullsourceRefs/UVcurves/proofregions/35observations/report/directinheritedrationalcounts/qualityflags all retained. Only originalBU[2,3.5]×fullBV[-.25,1.25] is certified by native data; A retained not newlysplit. MAIN areas3/4+3/2=9/4; EDITED4083/5120+7437/5120=9/4 dimensionless-uv2 notphysicalarea. OuterD1 evaluated{value}/native-refused{reason,nativeErrorName} withnullablechain/residual; parentD1 direct. MAIN/EDITEDcompareeachownauthority, neverrequirecrosscaseBUVequality. Reader metadata does not upgrade nativeFace certificate to BodySolid/renderer/global/manufacturing/publication.
+
+## Exactly ten owned product paths
+
+Under packages/barocss-cad-interop, reader2source files, verifier+physicaltypes2examples, fourunchanged originalDATA, package.json and README only. Paths appended below. Add ONLYone optionaldevelopment src.ts/types.ts and actualpublishedJS+DTS map, fullold52 values/order/nonmapmetadata retained→53current. FulloldREADME231027B plus EXACT E/1525-public-readme-suffix.md; no other oldtrackedfile edits. Root alone copies4originalpins and updatesmap/README after this publication. NativeSource/proof/sharedcodec/rootbarrel/rootlockpolicy/versions/dependencies/styles/engine/editor unchanged. Productnativecommit exactparent→child after proof; Integrationaloneadopts exactdelta+reconciles actualaggregateparent, neverancestry.
+
+## Disjoint writers after publication
+
+trim_ui owns src/paired-surface-b-uv-split-faces-result.ts and -json.ts plus E/1525-public-api-static.json. capacity_targets owns examples/paired-surface-b-uv-split-faces-result-verify.mjs plus E/1525-public-verifier-static.json. capacity_api_audit owns examples/paired-surface-b-uv-split-faces-result-contract.ts plus E/1525-public-types-static.json. Root owns4DATA/package.json/README/baseline/commands/FIRST/Issue+ONE674/Wiki/nativecommit. Helpers are not alone; preserveothers. Helpers do not import/execute/transpile/bundle/type/build/native/codec/SDK/browser/Git/GH/Wiki/functions; Node22--check ownJS allowedonly. Static completion is not an approval gate. Independent purepublicauditor assigned afteractualartifacts; no successfulflow replay.
+
+## Exact public population per Source/emitted mode
+
+For eachMAIN/EDITED: parse authentictext→independentownedread→signedsavetheparsednative byteSHAequal→actualsaved-file publicparse. SIXprimarysuccesses. ONEgenuine freshNode22childreadsactualsaved2 andpublicparsesonceeach→TWOchildsuccesses. Primary21attempts6success15refusals9eligible; child2attempts2success2eligible; combined23/8success15refusal/11eligiblewhole. Reportactualpublicledgers+one matchingcallsite; no dynamicinternalinstrumentation. FifteenprimarymutableReadpairs+onechildpair0; no crossprocesspointerclaims. Assert native/reportinternalreferencesindependent and callerownershipwitness restored/unsubmitted, frozenmetadata excludedonlyasactualfrozen. No cachedprivateauthority.
+
+Native3 unchangedrequest MAIN sourceASCIIspace/sharedlowerUse reverse→forward/solidfalse→true; codec7 decodedduplicate/loneUnicode/nonfinite/getter0/symbol/cycle/fixedRECORD512distinct8192zeroarrays; earlyINPUT2 parse{}andread[]; SCHEMA3 ownedempty{}, completeMAINreport.schema unsupported/report.version1. Allrawthrownvalues/cause/context/ledgers saveBEFOREassertions, actualfailedmetricsnull unavailable, completedretentiontrue separatelyafter every acceptedRead/native/report/rawtext/signs/requestDATA/ref/fileunchanged. StoponFIRSTunexpectedacceptance/error, noadaptivecontrols. NATIVE wrapsactualnative3 OWNEDcontexts/copieddirectCounts; actualnestedowncausefalse measuredonlythese3. Requests2 arefullcomparisonDATA/native0/editor0, allfouroriginals4signs retained.
+
+Root CLI Node22 examples/paired-surface-b-uv-split-faces-result-verify.mjs --source|--emitted --output ABSFRESH; import-inert untilexplicit invocation. Derivecurrentroot viaimport.meta.url/noabsoluteauthor/privatepopulationdependency. Fixedparentancestry ratherthanHEAD equality; retainprior52maps+exactownappend/currentextra alloweddynamicall-currentmapinspection/nonmapmetadata. SourceFIRSTnormalpackagecontextbeforeownDIST. Emittedresolver ONLYactualpublishConfig.import/types, no sourcealiasfallback/privateproofexport/rendererpeers. Measureactualgraphs/DTS counts.180sCPU/4096MiBheap/16MiBstreams/outer300s/512MiBreserve. FreshchilddistinctPID/rawstreams/exit/whole2Reads/parentPID pinned. Save2normativewholeReadrows/sixrawfulladmissions+digests/2childwholeReads/errors/meta/pins without8redundantnormative copies.
+
+Compile selectedphysicalcontract.ts EXACTbytes asABSvirtual.mts with installedTypeScript strictNodeNext/noEmit/skipLibCheck. ActualindexedCADtypes: Read4/native11/Req2/Options6/fullparent7/Models/sourceRefs/Support/iso/interval/UVregions/FaceUses/taggedD1+nullability/errorcausecontext. Profile13scalars+limits/caps,8limits,22caps(2true20false),Diagnostic6 exactEqual+Assertkeysets. Samevalue readonlyprofile/limits/caps/Diagnostic/Error.code canaries; actualmutableNative/Reportsamevaluewritesallowed. parsewrongprimitive compileerrors; readunknownarray typevalid butruntimeINPUT. No DTO mirrors or compileonlyfunctions invoked. AllcurrentphysicalJS+DTSmapspins/ownsourcefallback0.
+
+## Root FIRST order, audit and completion
+
+Public SourceFIRST before ownbuilds, then FIVEgates CADbuildlibrary/CADtypecheck/Interopbuildlibrary/Interoptypecheck/Interoplint, eachfixedFIRSTrawreceipt; inheritedlintwarning preserved. Then actualpublishedJSemittedFIRST+strictphysicalDTS+actualfreshchild2. PurefullSource/emittedartifactaudit compareswholenative/report/profile/sourceText/allObjectIs/sign/errorcause/refwitness/graphs/currentmaps/fullREADME/scope/gates/types/signedfilebytes withoutproviderreplay. Builtfilesactualpinskeptlive. Commitonlyexact10pathnativeafterflow/scope proof, recordexactparent→child/firstfailures/narrowfixesinIssue+SAME6746108100041/Wiki, then immutableIntegrationhandoff. Rootcurrentintegratedacceptance remains1254/674untilactualchecksrun; no browser/renderer selectedforCPUreader.
+
+No productpushPR/npmdeployrelease;801HELD, unrelatedauthorRootWIPpreserved. Nextownedreadyfeatureexisting1527membership;1536 wholepairedoccupiedBody advance card. RootmanagesSpecs/Roadmap/Issuesdirectly; Plannernewcard/majorresultonly.
+
+## B-specific normative differences
+
+Actual report parameterFrame `original-b-u-window-and-unchanged-original-a-u-shared-cut`. B source_b/asset1/originalModel1/objectIndex2→newWorldordinal0. Sharedcut and its B UV Curve keep originalUA[-1,.5]; naturalboundaries originalUB[2,3.5]/fullV[-.25,1.25]. Wholeparent.pcurves.b, parameterMap+originalUBMap offset3/scale1/XZ projection+xzDeterminant/nativeNormalY rationalproofDATA/fullSourcequalification/35taggedouterD1 preserved. NativeNormalY is not SurfaceD1.normal. Bfalse aSplitProduced staysfalse; no Awindow/XYdet/bSplitProduced typo. ActualAreaFraction differences betweenMAIN/EDITED must staypercase; whole World/BUV are not assumed equal.
+
+Rootselectedcodecs/JSONprofile/api/messages and exactsuffix below supersede inherited A example wording. Privateclasses are `PairedSurfaceBUVSplitFacesError`; measured3OWNED messages carry `Paired Surface B UV split Faces:`. Nativebuilder2args is never directlycalled. PublicscopeonlyRead4 preservingnative localFace certificates; no constructor/renderer/physicalArea/globalBody flags. FullSource/private/publicInputallfour301212B/numeric-0each4 retained.
+
+## Exact literal selection
+
+{
+  "api": {
+    "entry": "@barocss/cad-interop/paired-surface-b-uv-split-faces-result",
+    "runtimeExports": [
+      "parseBaroCadPairedSurfaceBUVSplitFacesResult",
+      "readBaroCadPairedSurfaceBUVSplitFacesResult",
+      "BaroCadPairedSurfaceBUVSplitFacesReadError",
+      "BaroCadPairedSurfaceBUVSplitFacesDiagnosticCode"
+    ],
+    "typeExports": [
+      "BaroCadPairedSurfaceBUVSplitFacesResultRead",
+      "BaroCadPairedSurfaceBUVSplitFacesDiagnosticCode"
+    ],
+    "messages": {
+      "parseINPUT": "Paired Surface B UV split Faces result text must be a string",
+      "readINPUT": "Paired Surface B UV split Faces result owned data must be a record",
+      "rootSCHEMA": "A complete paired Surface B UV split Faces result record with the exact eleven fields is required",
+      "reportSCHEMA": "The native paired Surface B UV split Faces report schema and version 0 are required",
+      "NATIVE": "Whole native paired Surface B UV split Faces validation refused the copied data"
+    },
+    "rootFields": [
+      "request",
+      "isoCurves",
+      "intervals",
+      "world",
+      "vertices",
+      "edges",
+      "loops",
+      "faces",
+      "proof",
+      "observations",
+      "report"
+    ],
+    "counts": {
+      "primaryPositive": 6,
+      "freshChildPositive": 2,
+      "totalPositive": 8,
+      "nativeRefusals": 3,
+      "codecRefusals": 7,
+      "earlyInput": 2,
+      "earlySchema": 3,
+      "totalRefusals": 15,
+      "primaryAttempts": 21,
+      "freshChildAttempts": 2,
+      "totalAttempts": 23,
+      "primaryEligible": 9,
+      "freshChildEligible": 2,
+      "totalEligible": 11,
+      "primaryMutablePairs": 15,
+      "childMutablePairs": 1
+    },
+    "earlyControls": [
+      "parse object INPUT",
+      "read array INPUT",
+      "owned emptyrecord SCHEMA",
+      "MAIN report.schema unsupported SCHEMA",
+      "MAIN report.version1 SCHEMA"
+    ]
+  },
+  "profile": {
+    "schema": "barocss-paired-surface-b-uv-split-faces-result-ingestion",
+    "version": 0,
+    "nativeSchema": "barocss-paired-surface-b-uv-split-faces",
+    "nativeVersion": 0,
+    "sourceFrame": "authored-xyz-no-axis-conversion",
+    "worldLengthUnit": "mm",
+    "uvLengthUnit": "dimensionless",
+    "parameterFrame": "original-b-u-window-and-unchanged-original-a-u-shared-cut",
+    "sourceQualification": "original-b-source-id-model-object-index-with-full-original-a-retained",
+    "ownership": "independent-copied-cpu-data-gc",
+    "faceScope": "original-b-proper-u-window-full-original-v",
+    "d1Representation": "outer-tagged-parent-direct",
+    "nativeRequestBytes": 4194304,
+    "limits": {
+      "utf8Bytes": 16777216,
+      "utf16Units": 16777216,
+      "values": 4194304,
+      "depth": 64,
+      "recordFields": 64,
+      "arrayElements": 8192,
+      "stringUnits": 262144,
+      "keyUnits": 128
+    },
+    "capabilities": {
+      "nativeWholeValidation": true,
+      "copiedWholeReceipt": true,
+      "renderer": false,
+      "url": false,
+      "byteInput": false,
+      "publicSerializer": false,
+      "dispose": false,
+      "sourceEdit": false,
+      "sampling": false,
+      "intersectionConstruction": false,
+      "isoCurveConstruction": false,
+      "intervalExtraction": false,
+      "faceConstruction": false,
+      "aSurfaceSplit": false,
+      "topologyConstruction": false,
+      "body": false,
+      "solid": false,
+      "globalError": false,
+      "manufacturing": false,
+      "persistentNaming": false,
+      "editor": false,
+      "publication": false
+    }
+  },
+  "paths": [
+    "src/paired-surface-b-uv-split-faces-result.ts",
+    "src/paired-surface-b-uv-split-faces-result-json.ts",
+    "examples/paired-surface-b-uv-split-faces-result-verify.mjs",
+    "examples/paired-surface-b-uv-split-faces-result-contract.ts",
+    "examples/paired-surface-b-uv-split-faces-result-data/main-result.json",
+    "examples/paired-surface-b-uv-split-faces-result-data/edited-result.json",
+    "examples/paired-surface-b-uv-split-faces-result-data/main-request.json",
+    "examples/paired-surface-b-uv-split-faces-result-data/edited-request.json",
+    "package.json",
+    "README.md"
+  ]
+}
+
+## Selected suffix and prerequisite pins
+
+- 1525-public-readme-suffix.md: 2421B SHA256 d0cbd57b7fba44089c63d779f225c918ab4217fc4144b50b3cce16a54a99049f
+- 1525-private-artifact-audit-first/artifact-audit.json: 8149B SHA256 034c00e0d8127cc73d9da38d42d8c4f96ae589fd48928e33a09deb203cb6d45f
+- 1525-private-first/summary.json: 1454192B SHA256 26f57e2649adaf8486bf72b0193f03e5fbded2d8dd8fd463f6d133cf6f0b1640
+- 1525-public-profile.json: 1503B SHA256 ec2ca1a83bf143a6e4b1c15c8ad562b0a88597af700b63934b4ead101fee10f3
+- 1525-public-selected-api.json: 1759B SHA256 9357910d3f7a1acbeaa244daabc540f671bcd76a24f8767d8fa687a43868fd82

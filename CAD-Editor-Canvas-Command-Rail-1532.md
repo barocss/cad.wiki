@@ -12,3 +12,7 @@ FreezeIssue/Wiki/exactprotectedblobs beforeproductcode. DisjointViewport+gizmo+i
 
 
 Parent 182b11830666813f51694c7400f94dff623e70be. Exact nine owned paths; 12911 protected tracked file hashes recorded before code in /Users/user/.barocss-ai/v3/evidence-cad-editor-canvas-rail/baseline.json. Parent actual layout baseline runs before all product edits. Native readiness for Ruled Surface is independently audited; continue it after this human-prioritized Canvas usability leaf. No overall commercial CAD acceptance claim.
+
+## Direct human refinement before final gate
+
+Small-screen testing is deferred: "테스트 할 때 작은 화면 테스트는 지금 당장 안해도 돼". Immediate final acceptance uses1440x960 only. Existing immutable1000 baseline/source001 observations remain; no further narrow-screen campaign. Human also requests professional tool chrome, minimum explanatory UI and maximum icons. Remove visible current-tool explanatory text, use icon-first existing Canvas commands with accessible names/title/keyboard shortcuts and pressed/disabled/focus; retain only actionable settings/errors. No new info cards. Exact nine paths and Native/Source/history guards unchanged. Source001 first actual failure at focus-outline assertion after layout stage is preserved and diagnosed separately. New icon product change requires affected builds and source/publiccompiled final gates at same child.
