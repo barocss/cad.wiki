@@ -33,6 +33,10 @@
 
 [선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
 
+## #826 다음 준비: 저장된 변형 위치를 고정
+
+[저장 자료 위치 분석](Physics-Soft-Block-Budget-Strain-Localisation)에서 두 profile의 최대 신장이 같은edge263/node59·64(+X측면 중간층)에 있음을 확인했다.8반복은step122,16반복은step121이다. 모든22raw파일 해시·두profile4회stream 일치를 보존했고, 새World/솔버/reference실행은0이다. 원인은확정하지않았다. 다음모델계약은 원래rest부터 whole480steps를 검증하며 이edge/incidenttet의 같은시각 관찰도 필수로한다. 현재#826OPEN/1003–1006계획,1489/1490시작조건을유지한다.
+
 ## #826 계산량 실험 완료: 반복 증가만으로 변형 기준을 만족하지 못함
 
 [실제 native 결과](Physics-Soft-Block-Budget-Native-Result), [이슈 영수증](https://github.com/barocss/barocss/issues/826#issuecomment-6107951605). 소스afd0b8d8에서8×8/8×16 각각480단계·warmup1+trial3을 실행했다. 최대 edge 신장은30.226%→32.890%로 증가했고25% 기준을 둘 다 넘었다. 최대 local volume 오차는13.332%→11.125%로 줄었다. 따라서 **NO_GO**다. 기준·재질·법칙을 바꾸거나32반복을 임의로 시험하지 않는다.
