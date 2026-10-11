@@ -44,3 +44,8 @@ Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-curve-split/han
 ## Cached-callback observation scope — #1510
 
 Read-only flow review found Help/menu/heldcapture cachedcallback probes ranatdisplay4 while realRootsplit creationneeds<=2. Preserved unchangedSource/frame/history observations do not causally distinguish earlyUI guard from latergenuinecapacityrefusal; they remain syntheticcallbackobservations, not fullcausalguard qualification. Actualdrag/foreignraw/Escape/nativeendpoint/wholeViewer/history/files and staticguards remain separate. No productchange/oldgatereplay/secondhandoff. Clarification https://github.com/barocss/barocss/issues/1510#issuecomment-6107062518; externalcached-callback-scope-clarification.json preserved. Next1513 usesreal temporarydisplay2 subset for theseprobes. CurrentRoot/recovery/releasepending remain.
+
+
+## Actual local adoption — #1510
+
+Nativef5de9c32→a0baf526 adoptedatd67243aa29292bc88c5485d9637351e9d6d829e8, actualmergeparent158a74b6fdd1861234cb57b41fe1f832539dbf74. Read-onlyONEscopedtree independently verified exact12paths/allnativeblobs/1956protectedunchanged acrossactualmerge. Receipt evidence-cad-editor-curve-split/adoption-locally-verified.json SHA256 f24ba6db4a4ba95056c0a84e812c09259debf5170d0f76fb939a1a389bdc5b8b. No oldgate replay/routineACK/secondhandoff. Cachedcallback causal-scope clarification remains separately recorded. Stage merged; integration validation pending/currentRoot1254/674/recovery/release separate. Ownednext1513SurfaceSplit continues fromnativea0baf whileallnativeproofs/84distfiles remain preserved.
