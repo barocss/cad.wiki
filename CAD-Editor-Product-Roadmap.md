@@ -2638,3 +2638,8 @@ Actually adopted parentddbd947b -> clean native5f3e5105f803e6f3da8bcb070e2859f6e
 
 
 #1483 final immutable verification receipt is SHA256 55adecdd1b42c02c08713aa19cfbcc642ac318082078dff69f07e31aa0de4d28 after verifier confirmed actual process exits0 and stopped writing. Earlier paragraph's0c552c4a was an intermediate snapshot captured during artifact writing, not the delivered verification hash. Native code/gates unchanged. Immutable handoff-1483-5f3e5105.json SHA25609fc625fabb0cdeaeefa3515ada8d12a6adde043f4ff26dbeeb151b9aa662888 captures the final55adecdd receipt. Completion https://github.com/barocss/barocss/issues/1483#issuecomment-6106274373.
+
+
+## #1483 actual local adoption
+
+Native ddbd947b ->5f3e5105 was adopted at120e4e1b43e0771bff8f18675879ebdbce47e4ad, actualmergeparent9bd8d1c47cb7f00fff006074c2e14c00a0e44610. Read-only reconciliation confirms exactly eight mergepaths and all eight nativeblobs;1933protected paths unchanged across actualmerge. Original native receipts/handoff retained and no gate replay. Localadoption receipt09ac0049ce60f2ec71ab0b7a28908e0798b75e24bc13598cbe8d99fbbc0060eb. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release remain separate. Owned clean authorcheckout remains at5f3e5105; no reset/rebase of active authors. Next C0 Curve join external existing-capability probe is underway before any productfreeze/code. Higher-degree and wholeSolid display adapters remain actual dependencies.
