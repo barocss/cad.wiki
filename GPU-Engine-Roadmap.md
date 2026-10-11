@@ -4,6 +4,18 @@
 
 WebGPU-first implementation with explicit WebGL2 fallback is now the highest priority. [Implementation plan](GPU-WebGPU-First-Implementation-Plan) supersedes the older later-planned WebGPU placement below. Current WebGL2/source/IR/native evidence remains preserved. GPU selects the first bounded actual rendering vertical scope immediately; sole Integration retains shared ownership. Source-only WGSL compilation is not backend completion.
 
+## Current WebGPU execution order — owner confirmation, 2026-10-11
+
+WebGPU is the first backend for new substantive GPU engine work. Existing WebGL2 compatibility remains preserved; a fallback is supported only for an actually implemented compatible profile. Generic EngineUV texture fallback is currently UNSUPPORTED. Source/WGSL text completion does not imply device, graphics, consumer or release acceptance.
+
+| Order | Existing owned Issue | Current bounded deliverable and actual gate |
+|---|---|---|
+| 1 | [#1512](https://github.com/barocss/barocss/issues/1512) | First WebGPU native Surface runtime with explicit compatible WebGL2 fallback. Native3d71662e/adopted0b22889b. Human initial ready/visible dual render/physical select/background clear observed6107700919. Pixel/control/invalid-frame retention receipt pending6107737014; automatic Root access remains denied. |
+| 2 | [#1184](https://github.com/barocss/barocss/issues/1184) | Generic authored UV texture path for WebGPU. CPUjoin adopted d24e465a and typed WGSL adopted1616443f. Complete authored UNLIT trusted program source/position+UV/frame128/material64/draw80/uint identity/standard output encoding frozen6107848179; isolated implementation and ONE new source/file/cold gate in progress. Actual generic runtime/device/pixels/lifetime remain PLANNED. |
+| 3 | Same #1184 continuation | After actual complete-program adoption, select exact atomic originals/resources/updates/identity mapping/errors and ONE generic WebGPU device/UV-quarter flow. No invented generic WebGL2 fallback or provider availability. Existing #1183 isolated WebGL2 work remains evidence, not the primary new backend. |
+
+Concrete new deliverables get owned Issues after duplicate/existing-capability/dependency checks and before implementation. Existing1512/1184 stage work reuses those Issues. Planner receives newly created numbers/titles; assignment and execution order remain GPU-owned. All code remains isolated; sole Integration adopts immutable deltas once. No default/publication/release change follows from this priority.
+
 ## Scene and material language stages — current source audit
 
 [Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) keeps scene units/rotation fields, hierarchy/visibility and existing material expressions as current facts. Typed vectors/functions, bounded declarative layer/selectors and condition/count generation are proposed separate domains. Freeze actual scene/profile/IDs/order/quotas/refusal/source maps before source language children. Native pattern964 is not scene loop grammar. Preserve1449→actualframe/link/pixels,1443 native gestures and1445 light objects; do not replace engine capability with an easier syntax-only completion.
