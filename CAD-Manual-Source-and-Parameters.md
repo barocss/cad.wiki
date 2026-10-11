@@ -91,3 +91,16 @@ Calls use named arguments. Their authored order controls eager evaluation; forma
 Run `node examples/cad-nurbs/pure-quantity-functions-demo.mjs --source <output-directory>`. The actual main uses the same scale body three times plus a nested half call; raw source+dialect/hash save/fresh compile and10→12→8cm literal edits preserve full native Models and mixed siblings. Per main4calls/7bindings/admissionDefault1/runtimeDefault1/depth2/88visits passed. All27 refusal controls/getter0, real381-call preflight refusal, small old-dialect controls and emitted public replay passed. Native9paths atf2200371, parentfe946c36; FIRST type-narrowing build failure preserved, same repaired build/flow0/0. Local adoption pending. [Native receipt](https://github.com/barocss/barocss/issues/1453#issuecomment-6105518941).
 
 Source3 caps8functions/4args/8frames/256entries/65536visits supplement unchanged Source262144/expression256-depth32-aggregate32768/64parameters/Model16. Whole success16MiB/own4M metadata counts repeated occurrences and private signed-zero JSON+newline; it is not a public project codec. Valid success overflow remains untested.
+
+
+## #1453 local adoption independently verified
+
+#1453 local adoption independently verified
+
+Actual Integration acknowledgement identifies local develop `4f93558d77c980fcb4e04ea21d76589466839c47`, native `fe946c36d33afcfdd9ef595cbd879b8d004f48a6`→`f2200371c36d51457d80f370cb49cfc1eeb51f7f`. Fixed local Git confirms7 complete-file byte matches, exact additive index/README suffixes and all10 unchanged inherited providers. All19 checks pass in `/Users/user/.barocss-ai/v3/evidence-pure-quantity-functions-cad2/adoption.json`. No native execution was repeated.
+
+FIRST86eddbfa build1/four TS narrowing errors/flowNOTRUN and398 observed failed-build artifacts are preserved. Runtime-equivalent three-file type repair passed SAME retry1 build0/ONEflow0. Native Source3 rawsource save/fresh compile/ranged10→12→8cm edit, full Model4/sibling/AST/IR/construction equality,4calls/7bindings/admission1-runtime1/depth2/88visits,27refusals/getter0/381call-preflight and old0/1/2/public consumer controls remain qualified.50outputs/198actualCADinputs/no bridge/398runtime/386actual unchanged and all10 providers are pinned. [Native receipt](https://github.com/barocss/barocss/issues/1453#issuecomment-6105518941).
+
+The bounded opt-in native pure quantity-function scope is complete/adopted. Native Model0 and valid Source0/1/2 behavior are preserved. This does not complete Editor/GUI/project codec/conditions/loops/captures/richer types/Root integrated validation/release. Parents542/533/551/503 remain open. Valid success16MiB/own4M overflow remains untested. Native/verified-adoption notices were tool-accepted by Integration/Planner; actual Integration ack now received. Existing1440 full mixed-source higher-degree Curve sampling is the prepared next native scope; exact contract freeze precedes code.
+
+[Verified adoption](https://github.com/barocss/barocss/issues/1453#issuecomment-6105568962).
