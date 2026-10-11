@@ -11,7 +11,7 @@
 
 [최근 실제 World 결과](Physics-Hinge-World-Native-Result), [기록 Viewer 결과](Physics-Hinge-World-Recorded-Viewer-Result), [스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap), [엔진 목표 계약](Physics-3D-Engine-Target), [상위 이슈#1179](https://github.com/barocss/barocss/issues/1179).
 
-최근 확인 Integration88e5d437에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
+최근 확인 Integrationeccd0e99에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
 
 ## #1489 판정 계약 보완 완료 — 2026-10-11
 
@@ -38,6 +38,12 @@
 ## #1489 저장 입력과 독립 참조 준비 완료
 
 [선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
+
+## #826 연속체 kernel 최초 검증 완료
+
+[실제 native 결과](Physics-Soft-Continuum-Kernel-Native-Result)는 **KERNEL_GO**다. source10d73d03의9affine+3coupled correction,6native/2reference거절이 통과했다. 독립80/120derive24와FD288position evaluations를 완료했다. 최대정지이동3.176e-19m, native/reference위치오차4.538e-18m, FDgradient오차1.890e-10m^-1이다. Decoder가85files/1052333B/1421숫자/46signedzeros를 검증했고 kernel/reference를 다시 실행하지 않았다.
+
+이 결과는 원래tet0의 제한된primitive 검증이다. 기존8×8/8×16의whole480 NO_GO는 유지한다. 아직 새125nodeWorld·whole480·CPU p95·refinement·Chromium·공개soft-body 결과는 없다. 다음은 원래rest/질량/pins/plane을 유지한cached384tet World와480단계 계약이다. 에이전트3개가 이를 준비한다. 공개1003–1006은PLANNED다. Native114경로/3커밋726266ac→bff3e1ed는clean이다. 최신Integrationeccd0e99에는 새후보와f401/soft-budget경로가모두0개다.
 
 ## #826 다음 독립 구현: 연속체 kernel 검증
 
