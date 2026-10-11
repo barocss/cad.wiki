@@ -8,9 +8,9 @@
 
 ## 최근 병렬 작업
 
-최대 4개(Root+하위 에이전트3개)로 진행했다. #1397 구현·실행·타입·정확한 로컬 반영과 종료를 완료했다. #1398은 private 실제 검증과 산출물 감사 PASS0 후 [공개 계약 초안](Loader-Source-Curve-Degree-Elevation-Public-Contract-Draft)의 독립 검토를 완료했다. #1427은 [사전 검증 설계](Loader-Source-Line-Width-Face-Private-Readiness-Draft)를 준비했다. 두 초안의 실행 부모와 최종 시작 계약을 정한 후 코드 작업을 시작한다.
+최대 4개(Root+하위 에이전트3개)로 진행했다. #1398 공개 구현과 SOURCE·emitted·실제 새PID·strictDTS·5gates·전체 산출물 감사, 정확한 로컬 채택646ab8ee와 bounded Issue 종료를 완료했다. #1427은 private 실제 FIRST와 전체 파일 감사 PASS0 후 [공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft)의 독립 검토를 완료했다. 공개 실제 부모ac2c051b/12199tracked/47→48maps/fullREADME218457B+1899Bsuffix를 최종 [시작 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract)에 고정했다. 코드·실제 publicFIRST는 진행 예정이다. #1436은 원본 전체2개·requestDATA2개와10개소유경로의 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan)을 사전에 생성했다.
 
-완료된 공개1390 reader는 GPU1391의 실제 source·emitted raw-file→CPU frame 흐름에서 사용됐다. 소유자 영수증 flowFIRST0/6outer admissions8refusals/실제 새PID4행을 확인했다. 첫 compiled prerequisite 실패와494파일 archive 복구도 기록했다. GPU1391 로컬 채택·GL·전체 Issue 종료는 대기 상태다. Root가 GPU 실행을 재수행한 것은 아니다.
+완료된 공개1390 reader는 GPU1391의 실제 source·emitted raw-file→CPU frame 흐름에서 사용됐다. 소유자 영수증 flowFIRST0/6outer admissions8refusals/실제 새PID4행과 exact CPU native 채택6e6a91df를 확인했다. 첫 compiled prerequisite 실패와494파일 archive 복구도 기록했다. GL·전체1391 Issue 종료는 대기 상태다. Root는 해당 GPU 실행을 재수행하지 않았다.
 
 ## 제품 구조
 
@@ -29,7 +29,7 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | private 실제 검증 완료, public 초안 검토 완료 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. privateFIRST+wholeartifactPASS0/publicUNRUN |
+| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | private 실제 검증 완료, public 최종 계약 고정 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. privateFIRST+wholeartifactPASS0/publicUNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
