@@ -1,3 +1,9 @@
+## Human acceptance target — commercial CAD editor, 2026-10-11
+
+The human reaffirmed: "상용 cad editor 에 준하는 스펙을 가져야한다는걸 잊지 말고". This is the overall acceptance target. A compact UI or an individual Curve/Surface leaf does not close the full CAD goal. Existing #536/#537/#1029 and their provider dependencies remain the tracking authority; no new competing umbrella or release claim.
+
+Acceptance must cover sketch constraints; closed Solid modeling and Boolean/fillet/chamfer; direct Canvas manipulation and precise selection/snap; persistent feature edits with reliable Undo/Redo; file interoperability; large-model performance and resource lifetime; save, reopen and recovery. Each capability needs actual engine authority, UI behavior, native files and bounded executed evidence. Record unsupported or provider-blocked cases explicitly and route through existing ownership. Commercial parity is OPEN, including actual whole Solid GPU/Viewer and integrated #1254/#674/recovery checks. Continue ready owned work without waiting adoption, while selecting larger modeling dependencies alongside compact UI improvements. No completion date or Autodesk/Plasticity parity is asserted from the current leaf results.
+
 ## Current document-editing and Solid roadmap — 2026-10-11
 
 ### Explicit conserved Split consumer
