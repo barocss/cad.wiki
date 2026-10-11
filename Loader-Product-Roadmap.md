@@ -29,7 +29,7 @@ flowchart LR
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
 | 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
 | 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
-| 7 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | 사전 생성, native adoption·실행부모 선정 대기 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. 상세계약·private/public검증UNRUN |
+| 7 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | 사전 생성, native 채택 확인·실행부모 선정 대기 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. 상세계약·private/public검증UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 

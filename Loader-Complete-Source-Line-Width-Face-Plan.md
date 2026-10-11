@@ -4,7 +4,7 @@ Tracked Issue: https://github.com/barocss/barocss/issues/1427
 
 # Complete saved Source Line width Face reader
 
-Status **PLANNED; all new consumer functions UNRUN**. Native CAD #1417 is available at exact7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95→6817bbaefc5eb9861206cce0c47f0ce07abbd948(two commits/four CAD+demo paths). Integration adoption is pending. Root directly owns this Loader Issue/Wiki. Existing #1397 native complete and #1398 parallel private work retain priority. This card is advance planning of a real later reader; no new native Face/width kernel is needed.
+Status **PLANNED; all new consumer functions UNRUN**. Native CAD #1417 is available at exact7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95→6817bbaefc5eb9861206cce0c47f0ce07abbd948(two commits/four CAD+demo paths). Actual local adoption07dcddff5794734f37a2f5a1416c55ea860fba1a is available. Root pureGit checked exact native/adopted leaf bytes/SHA and all8 public names; author executableparent and consumerchecks remainUNRUN. Root directly owns this Loader Issue/Wiki. Existing #1397 native complete and #1398 parallel private work retain priority. This card is advance planning of a real later reader; no new native Face/width kernel is needed.
 
 ## User outcome
 
