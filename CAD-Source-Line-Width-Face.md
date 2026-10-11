@@ -1,6 +1,6 @@
 # Complete-source Line width Face intent
 
-Status: **native implementation qualified; local Integration adoption pending**. #1417 immutable parent `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` → initial `c1b22a1bf2baae464cfba87fecaf71c7bc3f5c80` → clean native `6817bbaefc5eb9861206cce0c47f0ce07abbd948`. GPU and Loader received exact native availability once; actual consumer use is separate.
+Status: **prototype-integrated native API/source/file function; actual consumer use separate**. #1417 immutable parent `7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95` → initial `c1b22a1bf2baae464cfba87fecaf71c7bc3f5c80` → clean native `6817bbaefc5eb9861206cce0c47f0ce07abbd948`. Exact local adoption is `07dcddff5794734f37a2f5a1416c55ea860fba1a`. GPU and Loader received native and integrated availability once each; actual consumer use is separate.
 
 ## Public usage
 
