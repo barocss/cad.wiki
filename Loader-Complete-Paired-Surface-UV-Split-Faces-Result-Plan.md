@@ -1,3 +1,9 @@
+## #1517 private proof passed; exact public contract selected
+
+Private RootFIRST0/child95902/6506ms:2whole+3native/7codec/getter0;7decode4success/15copy11success; original4eachsign4, fullnative11/report/Models3+3/taggedouterD1/directparentD1/topology retained. Signed2byteexact/samecold0native/211CAD+2external/full13028baseline retained. PurefileauditFIRST0:345645checks/632comparisons/97749ObjectIs/40signcomparisons; no nativecodec replay. [Selected public contract](Loader-Paired-Surface-UV-Split-Faces-Public-Selected-Contract) fixes parent92ce/renamedpublicbranch/exact10paths/51→52maps/README228928+2336B/byteexactprivate555codec/13scalar8limit22capprofile. Publicpermode6primary+2genuinechildsuccess/15refusals/23attempts/11eligiblewhole andactualDTS+5gates are required. Productfunctions stillUNRUN at publication. IssueANDWiki receiptbeforethree disjointwriters; RootaloneFIRST.1505CLOSEDexact91e/1525B+1527membershipadvance/composed1254/674pending/801HELD.
+
+---
+
 ## #1517 private contract selected before executable code
 
 [Selected private contract](Loader-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes installedclean92ce4d5e/13028trackedpins/51maps/fullREADME228928B, fullwhole11/taggedD1/bothSources/Models/UVs and REPORT-only validator. Root corrected original numeric-0 metadata before code: allfour frozenfiles eachretain4 signs, same297032B/SHA. Private population2originalwhole positives+3same-shape native+7codeccontrols,16MiB4Mcodec/512×8192RECORD quota, signed2byteexactsamecoldnative0, fullreference/retention/rawerrors/baseline and purefileaudit. Separate three writers, Root soleFIRST execution; allprivate/publicfunctionsunrun at publication. Actual1505 exactadoption91e6b7c9/CLOSED verified, composed1254/674pending/801HELD;1525Bremainsadvance. Parent stays earlier92ce,1505optionalentrynotaprerequisite.
