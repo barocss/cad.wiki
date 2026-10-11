@@ -1,6 +1,6 @@
 ## Current Line width Face function — #1417
 
-[Public usage and actual limits](CAD-Source-Line-Width-Face). Native6817bbaefc5eb9861206cce0c47f0ce07abbd948 passed the same affected build/source/API/file/cold flow after one preserved demo-only repair. Full original context and distinct Ruled/Convex sources remain; width5→8 intent and separate orientation reversal are qualified. Local adoption/consumer use pending. This is a native Face, not direct Extrude/Solid/general offset or full commercial completion. No additional test campaign occurred in this manual update.
+[Public usage and actual limits](CAD-Source-Line-Width-Face). Native6817bbaefc5eb9861206cce0c47f0ce07abbd948 passed the same affected build/source/API/file/cold flow after one preserved demo-only repair. Full original context and distinct Ruled/Convex sources remain; width5→8 intent and separate orientation reversal are qualified. Actual local adoption07dcddff is available; GPU/Loader native and adopted availability notices each sent once, actual consumer use pending. This is a native Face, not direct Extrude/Solid/general offset or full commercial completion. No additional test campaign occurred in this manual update.
 
 ---
 
