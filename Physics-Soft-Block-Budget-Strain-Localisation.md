@@ -3607,3 +3607,212 @@ JSON: `/tmp/physics-826-soft-strain-localisation.json` (111427 bytes, SHA256 `29
 }
 
 ```
+
+## 실제 관찰 명령의 보존
+
+원래 실행은inlinePython heredoc이었다. 아래파일본문은 그 실제명령에서 복원했으며 별도로 다시 실행하지 않았다. 원래exit0/도구통합출력만 확보했다. 별도의stdout/stderr원본파일 또는 전체실행CPU시간을 주장하지 않는다. product4dcd457c와측정afd0b8d8는변경하지않았다.
+
+### 실제 inline 본문
+
+```python
+import json, hashlib, struct, math
+from pathlib import Path
+root=Path('/tmp/physics-soft-budget-826-first')
+manifest_bytes=(root/'manifest.json').read_bytes();report_bytes=(root/'report.json').read_bytes()
+m=json.loads(manifest_bytes);r=json.loads(report_bytes)
+assert m['format']=='soft-budget-raw-v1' and m['endianness']=='little'
+assert r['flows']==m['flows'] and r['verdict']=='NO_GO'
+sha=lambda b:hashlib.sha256(b).hexdigest()
+raw={};inputs=[]
+for d in m['files']:
+ b=(root/d['file']).read_bytes()
+ assert len(b)==d['bytes'] and sha(b)==d['sha256'],d['file']
+ raw[d['file']]=b;inputs.append({'path':str(root/d['file']),**d,'verified':True})
+assert len(inputs)==22 and sum(x['bytes'] for x in inputs)==m['totalRawBytes']
+def decode(d):
+ return struct.unpack('<'+('d' if d['type']=='Float64Array' else 'H')*d['elements'],raw[d['file']])
+mesh={k:decode(d) for k,d in m['meshFiles'].items()}
+rest=mesh['positionsM'];edges=list(zip(mesh['edges'][::2],mesh['edges'][1::2]));tets=list(zip(*[mesh['tetrahedra'][i::4] for i in range(4)]));pins=set(mesh['fixedVertexIndices'])
+assert len(edges)==604 and len(tets)==384 and len(pins)==25
+levels=[sorted(set(rest[a::3])) for a in range(3)]
+pos={};flows={};repeats={}
+for iterations in [8,16]:
+ group=[f for f in m['flows'] if f['iterations']==iterations]
+ assert len(group)==4 and all(f['completedSteps']==480 for f in group)
+ chosen=next(f for f in group if f['role']=='warmup');flows[iterations]=chosen;pos[iterations]=decode(chosen['positions'])
+ assert all(raw[f['positions']['file']]==raw[chosen['positions']['file']] and raw[f['velocities']['file']]==raw[chosen['velocities']['file']] for f in group)
+ repeats[iterations]={'selectedFlow':chosen['id'],'positionSHA256':chosen['positions']['sha256'],'velocitySHA256':chosen['velocities']['sha256'],'fourStoredPositionAndVelocityStreamsByteIdentical':True,'flowIDs':[f['id'] for f in group]}
+def xyz(p,node):return list(p[node*3:node*3+3])
+def frame(iterations,step):return pos[iterations][step*375:(step+1)*375]
+def volume(p,ids):
+ a,b,c,d=[xyz(p,n) for n in ids]
+ u=[b[j]-a[j] for j in range(3)];v=[c[j]-a[j] for j in range(3)];w=[d[j]-a[j] for j in range(3)]
+ return (u[0]*v[1]*w[2]+u[1]*v[2]*w[0]+u[2]*v[0]*w[1]-u[2]*v[1]*w[0]-u[1]*v[0]*w[2]-u[0]*v[2]*w[1])/6
+rest_lengths=[math.hypot(*[rest[b*3+j]-rest[a*3+j] for j in range(3)]) for a,b in edges]
+def edge_values(p,index):
+ a,b=edges[index];delta=[p[b*3+j]-p[a*3+j] for j in range(3)];length=math.hypot(*delta);rl=rest_lengths[index]
+ return {'lengthM':length,'restLengthM':rl,'lengthRatio':length/rl,'extensionRatio':length/rl-1,'deltaM':delta}
+def ranked_edges(p):return sorted([(edge_values(p,i)['extensionRatio'],i) for i in range(len(edges))],key=lambda x:(-x[0],x[1]))
+def node_receipt(iterations,step,node):
+ p=frame(iterations,step);restxyz=xyz(rest,node);coordinates=xyz(p,node)
+ yindex=levels[1].index(restxyz[1]);boundaries=[name for j,name in [(0,'X'),(2,'Z')] if restxyz[j] in (levels[j][0],levels[j][-1])]
+ role='pinned-lower' if node in pins else ('top-unpinned' if yindex==len(levels[1])-1 else 'middle-unpinned')
+ offset=step*3000+node*24;b=raw[flows[iterations]['positions']['file']][offset:offset+24]
+ return {'nodeIndex':node,'restPositionM':restxyz,'restYLayerIndex':yindex,'restGridXYZIndices':[levels[j].index(restxyz[j]) for j in range(3)],'pinned':node in pins,'role':role,'restXZBoundaryFaces':boundaries,'positionM':coordinates,'displacementFromRestM':[coordinates[j]-restxyz[j] for j in range(3)],'rawOffsetBytes':offset,'raw24BytesHex':b.hex(),'negativeZeroComponents':[j for j in range(3) if coordinates[j]==0 and math.copysign(1,coordinates[j])<0]}
+def incidents(iterations,step,edge_index):
+ a,b=edges[edge_index];p=frame(iterations,step);out=[]
+ for i,ids in enumerate(tets):
+  incident=[n for n in (a,b) if n in ids]
+  if not incident:continue
+  rv=mesh['restVolumesM3'][i];measured=volume(p,ids)
+  out.append({'tetIndex':i,'nodeIndices':list(ids),'peakEdgeEndpointsContained':incident,'containsBothPeakEndpoints':len(incident)==2,'restVolumeM3Recorded':rv,'restVolumeM3FromSavedCoordinates':volume(rest,ids),'sameTimeSignedVolumeM3FromSavedCoordinates':measured,'signedVolumeRatio':measured/rv,'relativeVolumeErrorAbs':abs(measured-rv)/rv})
+ return out
+peaks=[];cross=[]
+for iterations in [8,16]:
+ f=flows[iterations];recorded=f['summary']['peaks']['maxEdgeExtension'];peak_steps=[i for i,x in enumerate(f['metrics']) if x['maxEdgeExtension']==recorded]
+ assert peak_steps
+ for step in peak_steps:
+  p=frame(iterations,step);ranked=ranked_edges(p);value,index=ranked[0];ties=[i for v,i in ranked if v==value]
+  fb=raw[f['positions']['file']][step*3000:(step+1)*3000]
+  case={'iterations':iterations,'flowID':f['id'],'stepIndex':step,'timeSecondsRecordedOperation':step*f['dt'],'frameRawOffsetBytes':step*3000,'frameBytes':3000,'frameSHA256':sha(fb),'recordedFrameMetrics':f['metrics'][step],'recordedPeakExtensionRatio':recorded,'computedPeakExtensionRatio':value,'absoluteComputedRecordedPeakDifference':abs(value-recorded),'selectedEdgeIndex':index,'edgeNodeIndices':list(edges[index]),'exactComputedTiedEdgeIndices':ties,'uniquePeakEdgeClaimed':False,'top8EdgesAtThisFrame':[{'edgeIndex':i,'nodeIndices':list(edges[i]),**edge_values(p,i)} for v,i in ranked[:8]],'selectedEdge':edge_values(p,index),'endpoints':[node_receipt(iterations,step,n) for n in edges[index]],'incidentTetrahedraAtSameFrame':incidents(iterations,step,index),'recordedFirstEdgeGateFailureStep':f['summary']['firstFailedNorm']['edgeExtension']}
+  peaks.append(case)
+  for other in [8,16]:
+   op=frame(other,step);incident=incidents(other,step,index)
+   cross.append({'originPeakProfileIterations':iterations,'originPeakStep':step,'selectedEdgeIndex':index,'edgeNodeIndices':list(edges[index]),'observedProfileIterations':other,'sameStepIndex':step,'sameTimeSeconds':step*flows[other]['dt'],'edge':edge_values(op,index),'endpoints':[node_receipt(other,step,n) for n in edges[index]],'recordedFrameMetrics':flows[other]['metrics'][step],'incidentTetrahedra':incident})
+summary=[]
+for case in peaks:
+ both=[t for t in case['incidentTetrahedraAtSameFrame'] if t['containsBothPeakEndpoints']]
+ all_inc=case['incidentTetrahedraAtSameFrame']
+ summary.append({'iterations':case['iterations'],'stepIndex':case['stepIndex'],'timeSeconds':case['timeSecondsRecordedOperation'],'edgeIndex':case['selectedEdgeIndex'],'endpoints':case['edgeNodeIndices'],'roles':[n['role'] for n in case['endpoints']],'recordedPeakExtensionRatio':case['recordedPeakExtensionRatio'],'sameFrameRecordedGlobalMaxRelativeVolumeError':case['recordedFrameMetrics']['maxRelativeVolumeError'],'edgeIncidentTetCount':len(both),'endpointStarTetCount':len(all_inc),'maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates':max(t['relativeVolumeErrorAbs'] for t in both),'maxEndpointStarRelativeVolumeErrorFromSavedCoordinates':max(t['relativeVolumeErrorAbs'] for t in all_inc)})
+out={'format':'soft-budget-saved-strain-localisation-v1','savedDataOnly':True,'modelCalls':0,'worldCalls':0,'projectorCalls':0,'providerImports':0,'referenceReruns':0,'causalClaim':False,'newLawProposed':False,'nativeMeasuredHead':m['head'],'nativeVerdictRecorded':r['verdict'],'rawInputsAuthenticated':inputs,'manifest':{'path':str(root/'manifest.json'),'bytes':len(manifest_bytes),'sha256':sha(manifest_bytes)},'report':{'path':str(root/'report.json'),'bytes':len(report_bytes),'sha256':sha(report_bytes)},'method':{'peakFrameSelection':'exact maximum scalar equality in saved per-frame metrics','edgeSelection':'Euclidean endpoint distances calculated from decoded saved frame and saved rest coordinates; descending extension then ascending donor edge index','volumeMeasurement':'separately expanded determinant from saved rest/accepted node coordinates; ratios against saved restVolumesM3','ties':'exact computed ties recorded; top eight candidates kept; no unique physical peak claim','incidentMeaning':'all tetrahedra containing either endpoint, separately marking those containing both endpoints','roles':'pinned from saved fixedVertexIndices; top/rest-middle from saved Y layers, not inferred from current Y','producerVsObserverArithmetic':'reported and saved-data-computed amounts are kept separate; no new acceptance tolerance'},'restGridLevelsM':levels,'storedRepeatedStreams':repeats,'summary':summary,'peaks':peaks,'sameTimeCrossProfileComparisons':cross,'timingRecordedOnly':[{'flowID':f['id'],'p95StepMs':f['summary']['p95StepMs'],'cpuPassed':f['summary']['cpuPassed']} for f in m['flows'] if f['timed']],'limits':['Saved geometry localises the failure; it does not establish cause, calibrated material response, or a new solver GO.','Incident local volume error and edge extension are different quantities.','No finer timestep or browser result follows from this analysis.']}
+jsonpath=Path('/tmp/physics-826-soft-strain-localisation.json');mdpath=Path('/tmp/physics-826-soft-strain-localisation.md')
+assert not jsonpath.exists() and not mdpath.exists(),'Preserve any existing localisation artifact'
+jsonbytes=(json.dumps(out,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode();jsonpath.write_bytes(jsonbytes)
+lines=['# #826: 저장 자료의 최대 stretch 위치','',f"기준 측정 소스: `{m['head']}`. 저장된 22 raw 파일의 byte 길이와 SHA256을 확인했다. 모델·World·projector·독립 참조 재실행은 0회다.",'','## 위치','', '| iterations | peak step / time | edge / endpoints | endpoint roles | edge extension | 같은 frame 전역 volume error | 해당 edge tet 최대 volume error |','|---|---|---|---|---|---|---|']
+for s in summary:
+ lines.append(f"| {s['iterations']} | {s['stepIndex']} / {s['timeSeconds']:.17g}s | {s['edgeIndex']} / {s['endpoints']} | {', '.join(s['roles'])} | {s['recordedPeakExtensionRatio']:.17g} | {s['sameFrameRecordedGlobalMaxRelativeVolumeError']:.17g} | {s['maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates']:.17g} |")
+lines+=['','endpoint의 rest/current 좌표·raw offset/24-byte hex·pin/top/middle 역할, exact 계산 tie와 상위 8 edge, 연결된 모든 tet의 같은 시각 signed volume은 JSON에 있다. 두 profile 모두 각 peak 시각에서 같은 edge/tet를 비교했다.','']
+for c in peaks:
+ lines.append(f"- iterations{c['iterations']}: step{c['stepIndex']}, donor edge{c['selectedEdgeIndex']}, exact 계산 tie {c['exactComputedTiedEdgeIndices']}. 저장 peak와 계산 peak 차이 {c['absoluteComputedRecordedPeakDifference']:.17g}. 첫 edge gate 실패는 저장된 step{c['recordedFirstEdgeGateFailureStep']}다.")
+lines+=['','## 판정과 한계','','기존 후보16의 **NO_GO**를 유지한다. 저장된 CPU 판정은 별도로 기록했다. volume error가 줄었다는 사실이 stretch 기준 통과를 뜻하지 않는다. 이 위치 분석은 원인, 새로운 법칙, material calibration 또는 다음 모델의 GO를 입증하지 않는다.','',f"JSON: `{jsonpath}` ({len(jsonbytes)} bytes, SHA256 `{sha(jsonbytes)}`).",f"입력 manifest SHA256: `{sha(manifest_bytes)}`.",f"입력 report SHA256: `{sha(report_bytes)}`."]
+mdpath.write_text('\n'.join(lines)+'\n')
+print(json.dumps({'saved':str(jsonpath),'bytes':len(jsonbytes),'sha256':sha(jsonbytes),'markdown':str(mdpath),'authenticatedRawFiles':len(inputs),'authenticatedRawBytes':sum(x['bytes'] for x in inputs),'summary':summary,'modelCalls':0},indent=2))
+
+```
+
+### 원래 명령·출력 경계 영수증
+
+```json
+{
+  "format": "soft-strain-localisation-audit-command-v1",
+  "originalExecution": {
+    "sourceForm": "inline shell heredoc; no audit .py file existed at execution",
+    "tool": "functions.exec -> tools.exec_command",
+    "chunkId": "d008e7",
+    "command": "python3 - <<'PY'\nimport json, hashlib, struct, math\nfrom pathlib import Path\nroot=Path('/tmp/physics-soft-budget-826-first')\nmanifest_bytes=(root/'manifest.json').read_bytes();report_bytes=(root/'report.json').read_bytes()\nm=json.loads(manifest_bytes);r=json.loads(report_bytes)\nassert m['format']=='soft-budget-raw-v1' and m['endianness']=='little'\nassert r['flows']==m['flows'] and r['verdict']=='NO_GO'\nsha=lambda b:hashlib.sha256(b).hexdigest()\nraw={};inputs=[]\nfor d in m['files']:\n b=(root/d['file']).read_bytes()\n assert len(b)==d['bytes'] and sha(b)==d['sha256'],d['file']\n raw[d['file']]=b;inputs.append({'path':str(root/d['file']),**d,'verified':True})\nassert len(inputs)==22 and sum(x['bytes'] for x in inputs)==m['totalRawBytes']\ndef decode(d):\n return struct.unpack('<'+('d' if d['type']=='Float64Array' else 'H')*d['elements'],raw[d['file']])\nmesh={k:decode(d) for k,d in m['meshFiles'].items()}\nrest=mesh['positionsM'];edges=list(zip(mesh['edges'][::2],mesh['edges'][1::2]));tets=list(zip(*[mesh['tetrahedra'][i::4] for i in range(4)]));pins=set(mesh['fixedVertexIndices'])\nassert len(edges)==604 and len(tets)==384 and len(pins)==25\nlevels=[sorted(set(rest[a::3])) for a in range(3)]\npos={};flows={};repeats={}\nfor iterations in [8,16]:\n group=[f for f in m['flows'] if f['iterations']==iterations]\n assert len(group)==4 and all(f['completedSteps']==480 for f in group)\n chosen=next(f for f in group if f['role']=='warmup');flows[iterations]=chosen;pos[iterations]=decode(chosen['positions'])\n assert all(raw[f['positions']['file']]==raw[chosen['positions']['file']] and raw[f['velocities']['file']]==raw[chosen['velocities']['file']] for f in group)\n repeats[iterations]={'selectedFlow':chosen['id'],'positionSHA256':chosen['positions']['sha256'],'velocitySHA256':chosen['velocities']['sha256'],'fourStoredPositionAndVelocityStreamsByteIdentical':True,'flowIDs':[f['id'] for f in group]}\ndef xyz(p,node):return list(p[node*3:node*3+3])\ndef frame(iterations,step):return pos[iterations][step*375:(step+1)*375]\ndef volume(p,ids):\n a,b,c,d=[xyz(p,n) for n in ids]\n u=[b[j]-a[j] for j in range(3)];v=[c[j]-a[j] for j in range(3)];w=[d[j]-a[j] for j in range(3)]\n return (u[0]*v[1]*w[2]+u[1]*v[2]*w[0]+u[2]*v[0]*w[1]-u[2]*v[1]*w[0]-u[1]*v[0]*w[2]-u[0]*v[2]*w[1])/6\nrest_lengths=[math.hypot(*[rest[b*3+j]-rest[a*3+j] for j in range(3)]) for a,b in edges]\ndef edge_values(p,index):\n a,b=edges[index];delta=[p[b*3+j]-p[a*3+j] for j in range(3)];length=math.hypot(*delta);rl=rest_lengths[index]\n return {'lengthM':length,'restLengthM':rl,'lengthRatio':length/rl,'extensionRatio':length/rl-1,'deltaM':delta}\ndef ranked_edges(p):return sorted([(edge_values(p,i)['extensionRatio'],i) for i in range(len(edges))],key=lambda x:(-x[0],x[1]))\ndef node_receipt(iterations,step,node):\n p=frame(iterations,step);restxyz=xyz(rest,node);coordinates=xyz(p,node)\n yindex=levels[1].index(restxyz[1]);boundaries=[name for j,name in [(0,'X'),(2,'Z')] if restxyz[j] in (levels[j][0],levels[j][-1])]\n role='pinned-lower' if node in pins else ('top-unpinned' if yindex==len(levels[1])-1 else 'middle-unpinned')\n offset=step*3000+node*24;b=raw[flows[iterations]['positions']['file']][offset:offset+24]\n return {'nodeIndex':node,'restPositionM':restxyz,'restYLayerIndex':yindex,'restGridXYZIndices':[levels[j].index(restxyz[j]) for j in range(3)],'pinned':node in pins,'role':role,'restXZBoundaryFaces':boundaries,'positionM':coordinates,'displacementFromRestM':[coordinates[j]-restxyz[j] for j in range(3)],'rawOffsetBytes':offset,'raw24BytesHex':b.hex(),'negativeZeroComponents':[j for j in range(3) if coordinates[j]==0 and math.copysign(1,coordinates[j])<0]}\ndef incidents(iterations,step,edge_index):\n a,b=edges[edge_index];p=frame(iterations,step);out=[]\n for i,ids in enumerate(tets):\n  incident=[n for n in (a,b) if n in ids]\n  if not incident:continue\n  rv=mesh['restVolumesM3'][i];measured=volume(p,ids)\n  out.append({'tetIndex':i,'nodeIndices':list(ids),'peakEdgeEndpointsContained':incident,'containsBothPeakEndpoints':len(incident)==2,'restVolumeM3Recorded':rv,'restVolumeM3FromSavedCoordinates':volume(rest,ids),'sameTimeSignedVolumeM3FromSavedCoordinates':measured,'signedVolumeRatio':measured/rv,'relativeVolumeErrorAbs':abs(measured-rv)/rv})\n return out\npeaks=[];cross=[]\nfor iterations in [8,16]:\n f=flows[iterations];recorded=f['summary']['peaks']['maxEdgeExtension'];peak_steps=[i for i,x in enumerate(f['metrics']) if x['maxEdgeExtension']==recorded]\n assert peak_steps\n for step in peak_steps:\n  p=frame(iterations,step);ranked=ranked_edges(p);value,index=ranked[0];ties=[i for v,i in ranked if v==value]\n  fb=raw[f['positions']['file']][step*3000:(step+1)*3000]\n  case={'iterations':iterations,'flowID':f['id'],'stepIndex':step,'timeSecondsRecordedOperation':step*f['dt'],'frameRawOffsetBytes':step*3000,'frameBytes':3000,'frameSHA256':sha(fb),'recordedFrameMetrics':f['metrics'][step],'recordedPeakExtensionRatio':recorded,'computedPeakExtensionRatio':value,'absoluteComputedRecordedPeakDifference':abs(value-recorded),'selectedEdgeIndex':index,'edgeNodeIndices':list(edges[index]),'exactComputedTiedEdgeIndices':ties,'uniquePeakEdgeClaimed':False,'top8EdgesAtThisFrame':[{'edgeIndex':i,'nodeIndices':list(edges[i]),**edge_values(p,i)} for v,i in ranked[:8]],'selectedEdge':edge_values(p,index),'endpoints':[node_receipt(iterations,step,n) for n in edges[index]],'incidentTetrahedraAtSameFrame':incidents(iterations,step,index),'recordedFirstEdgeGateFailureStep':f['summary']['firstFailedNorm']['edgeExtension']}\n  peaks.append(case)\n  for other in [8,16]:\n   op=frame(other,step);incident=incidents(other,step,index)\n   cross.append({'originPeakProfileIterations':iterations,'originPeakStep':step,'selectedEdgeIndex':index,'edgeNodeIndices':list(edges[index]),'observedProfileIterations':other,'sameStepIndex':step,'sameTimeSeconds':step*flows[other]['dt'],'edge':edge_values(op,index),'endpoints':[node_receipt(other,step,n) for n in edges[index]],'recordedFrameMetrics':flows[other]['metrics'][step],'incidentTetrahedra':incident})\nsummary=[]\nfor case in peaks:\n both=[t for t in case['incidentTetrahedraAtSameFrame'] if t['containsBothPeakEndpoints']]\n all_inc=case['incidentTetrahedraAtSameFrame']\n summary.append({'iterations':case['iterations'],'stepIndex':case['stepIndex'],'timeSeconds':case['timeSecondsRecordedOperation'],'edgeIndex':case['selectedEdgeIndex'],'endpoints':case['edgeNodeIndices'],'roles':[n['role'] for n in case['endpoints']],'recordedPeakExtensionRatio':case['recordedPeakExtensionRatio'],'sameFrameRecordedGlobalMaxRelativeVolumeError':case['recordedFrameMetrics']['maxRelativeVolumeError'],'edgeIncidentTetCount':len(both),'endpointStarTetCount':len(all_inc),'maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates':max(t['relativeVolumeErrorAbs'] for t in both),'maxEndpointStarRelativeVolumeErrorFromSavedCoordinates':max(t['relativeVolumeErrorAbs'] for t in all_inc)})\nout={'format':'soft-budget-saved-strain-localisation-v1','savedDataOnly':True,'modelCalls':0,'worldCalls':0,'projectorCalls':0,'providerImports':0,'referenceReruns':0,'causalClaim':False,'newLawProposed':False,'nativeMeasuredHead':m['head'],'nativeVerdictRecorded':r['verdict'],'rawInputsAuthenticated':inputs,'manifest':{'path':str(root/'manifest.json'),'bytes':len(manifest_bytes),'sha256':sha(manifest_bytes)},'report':{'path':str(root/'report.json'),'bytes':len(report_bytes),'sha256':sha(report_bytes)},'method':{'peakFrameSelection':'exact maximum scalar equality in saved per-frame metrics','edgeSelection':'Euclidean endpoint distances calculated from decoded saved frame and saved rest coordinates; descending extension then ascending donor edge index','volumeMeasurement':'separately expanded determinant from saved rest/accepted node coordinates; ratios against saved restVolumesM3','ties':'exact computed ties recorded; top eight candidates kept; no unique physical peak claim','incidentMeaning':'all tetrahedra containing either endpoint, separately marking those containing both endpoints','roles':'pinned from saved fixedVertexIndices; top/rest-middle from saved Y layers, not inferred from current Y','producerVsObserverArithmetic':'reported and saved-data-computed amounts are kept separate; no new acceptance tolerance'},'restGridLevelsM':levels,'storedRepeatedStreams':repeats,'summary':summary,'peaks':peaks,'sameTimeCrossProfileComparisons':cross,'timingRecordedOnly':[{'flowID':f['id'],'p95StepMs':f['summary']['p95StepMs'],'cpuPassed':f['summary']['cpuPassed']} for f in m['flows'] if f['timed']],'limits':['Saved geometry localises the failure; it does not establish cause, calibrated material response, or a new solver GO.','Incident local volume error and edge extension are different quantities.','No finer timestep or browser result follows from this analysis.']}\njsonpath=Path('/tmp/physics-826-soft-strain-localisation.json');mdpath=Path('/tmp/physics-826-soft-strain-localisation.md')\nassert not jsonpath.exists() and not mdpath.exists(),'Preserve any existing localisation artifact'\njsonbytes=(json.dumps(out,indent=2,ensure_ascii=False,allow_nan=False)+'\\n').encode();jsonpath.write_bytes(jsonbytes)\nlines=['# #826: 저장 자료의 최대 stretch 위치','',f\"기준 측정 소스: `{m['head']}`. 저장된 22 raw 파일의 byte 길이와 SHA256을 확인했다. 모델·World·projector·독립 참조 재실행은 0회다.\",'','## 위치','', '| iterations | peak step / time | edge / endpoints | endpoint roles | edge extension | 같은 frame 전역 volume error | 해당 edge tet 최대 volume error |','|---|---|---|---|---|---|---|']\nfor s in summary:\n lines.append(f\"| {s['iterations']} | {s['stepIndex']} / {s['timeSeconds']:.17g}s | {s['edgeIndex']} / {s['endpoints']} | {', '.join(s['roles'])} | {s['recordedPeakExtensionRatio']:.17g} | {s['sameFrameRecordedGlobalMaxRelativeVolumeError']:.17g} | {s['maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates']:.17g} |\")\nlines+=['','endpoint의 rest/current 좌표·raw offset/24-byte hex·pin/top/middle 역할, exact 계산 tie와 상위 8 edge, 연결된 모든 tet의 같은 시각 signed volume은 JSON에 있다. 두 profile 모두 각 peak 시각에서 같은 edge/tet를 비교했다.','']\nfor c in peaks:\n lines.append(f\"- iterations{c['iterations']}: step{c['stepIndex']}, donor edge{c['selectedEdgeIndex']}, exact 계산 tie {c['exactComputedTiedEdgeIndices']}. 저장 peak와 계산 peak 차이 {c['absoluteComputedRecordedPeakDifference']:.17g}. 첫 edge gate 실패는 저장된 step{c['recordedFirstEdgeGateFailureStep']}다.\")\nlines+=['','## 판정과 한계','','기존 후보16의 **NO_GO**를 유지한다. 저장된 CPU 판정은 별도로 기록했다. volume error가 줄었다는 사실이 stretch 기준 통과를 뜻하지 않는다. 이 위치 분석은 원인, 새로운 법칙, material calibration 또는 다음 모델의 GO를 입증하지 않는다.','',f\"JSON: `{jsonpath}` ({len(jsonbytes)} bytes, SHA256 `{sha(jsonbytes)}`).\",f\"입력 manifest SHA256: `{sha(manifest_bytes)}`.\",f\"입력 report SHA256: `{sha(report_bytes)}`.\"]\nmdpath.write_text('\\n'.join(lines)+'\\n')\nprint(json.dumps({'saved':str(jsonpath),'bytes':len(jsonbytes),'sha256':sha(jsonbytes),'markdown':str(mdpath),'authenticatedRawFiles':len(inputs),'authenticatedRawBytes':sum(x['bytes'] for x in inputs),'summary':summary,'modelCalls':0},indent=2))\nPY",
+    "commandReconstructedFromRecordedToolArgument": true,
+    "workingDirectoryArgumentProvided": false,
+    "declaredSessionCwd": "/Users/user/github/barocss/barocss",
+    "cwdMeasuredDuringAudit": false,
+    "exitCode": 0,
+    "wallTimeSeconds": 0.033742042,
+    "toolOutputTruncated": false,
+    "separateOriginalStdoutPath": null,
+    "separateOriginalStderrPath": null,
+    "stdoutStderrBoundaryCapturedSeparately": false,
+    "preservedToolCombinedOutput": {
+      "path": "/tmp/physics-826-soft-strain-localisation-audit.stdout.txt",
+      "bytes": 1582,
+      "sha256": "5455e3fb11e27e3b484b2027f2fd4b3c598820a505db6450b66ebdeccf7ace5c",
+      "origin": "verbatim original exec_command output payload copied from the recorded tool result; .stdout.txt filename does not establish separate stream capture"
+    },
+    "stderr": "No separate stderr file or byte stream was captured. No stderr file has been invented."
+  },
+  "preservedSource": {
+    "path": "/tmp/physics-826-soft-strain-localisation-audit.py",
+    "bytes": 11336,
+    "sha256": "15c6c44074b47910fd132471674ddc5e9b515388ea0b548cb2a9fa7f5a37ef76",
+    "origin": "verbatim heredoc body reconstructed from the actual recorded command; not a newly executed script",
+    "originalExecutionUsedThisFile": false,
+    "sourceChangedAlgorithm": false,
+    "executedAfterPreservation": false
+  },
+  "outputArtifacts": [
+    {
+      "path": "/tmp/physics-826-soft-strain-localisation.json",
+      "bytes": 111427,
+      "sha256": "296126c12b1ff0884aceea38a7876f86111d009dcdc33af255d12375fa84440f"
+    },
+    {
+      "path": "/tmp/physics-826-soft-strain-localisation.md",
+      "bytes": 1958,
+      "sha256": "93c98920fb047f5d8c47d6b5021ee501eb67d0c4a45b7c0d7ff7db3e4ff58531"
+    }
+  ],
+  "preservationOnly": true,
+  "savedDataAuditReruns": 0,
+  "modelCalls": 0,
+  "worldCalls": 0,
+  "projectorCalls": 0,
+  "referenceReruns": 0,
+  "metadataCaution": "Command/source and old tool output are reconstructed preservation artifacts. Exit/chunk/wall time are original recorded facts. Current preservation hashes are newly recorded metadata, not a second numerical audit."
+}
+
+```
+
+### 원래 도구 통합 출력
+
+```text
+{
+  "saved": "/tmp/physics-826-soft-strain-localisation.json",
+  "bytes": 111427,
+  "sha256": "296126c12b1ff0884aceea38a7876f86111d009dcdc33af255d12375fa84440f",
+  "markdown": "/tmp/physics-826-soft-strain-localisation.md",
+  "authenticatedRawFiles": 22,
+  "authenticatedRawBytes": 23100610,
+  "summary": [
+    {
+      "iterations": 8,
+      "stepIndex": 122,
+      "timeSeconds": 1.0166666666666666,
+      "edgeIndex": 263,
+      "endpoints": [
+        59,
+        64
+      ],
+      "roles": [
+        "middle-unpinned",
+        "middle-unpinned"
+      ],
+      "recordedPeakExtensionRatio": 0.30226105224717825,
+      "sameFrameRecordedGlobalMaxRelativeVolumeError": 0.13332469232818212,
+      "edgeIncidentTetCount": 3,
+      "endpointStarTetCount": 21,
+      "maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates": 0.038566937563244405,
+      "maxEndpointStarRelativeVolumeErrorFromSavedCoordinates": 0.07174878346834578
+    },
+    {
+      "iterations": 16,
+      "stepIndex": 121,
+      "timeSeconds": 1.0083333333333333,
+      "edgeIndex": 263,
+      "endpoints": [
+        59,
+        64
+      ],
+      "roles": [
+        "middle-unpinned",
+        "middle-unpinned"
+      ],
+      "recordedPeakExtensionRatio": 0.32889797158957035,
+      "sameFrameRecordedGlobalMaxRelativeVolumeError": 0.11125288742951,
+      "edgeIncidentTetCount": 3,
+      "endpointStarTetCount": 21,
+      "maxEdgeIncidentRelativeVolumeErrorFromSavedCoordinates": 0.029707759741121543,
+      "maxEndpointStarRelativeVolumeErrorFromSavedCoordinates": 0.0622861086561081
+    }
+  ],
+  "modelCalls": 0
+}
+
+```
