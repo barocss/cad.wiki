@@ -1621,3 +1621,16 @@ Source-string262145 and invalid station-budget18 controls reach their guards. Ne
 Native completion only. Integration adoption and later GPU/Loader/Editor/current-root/SaveOpen/recovery/publication stay separate. This is a sampled seeded local fixed-UA branch with degree1..3/8×8 selected supports and finite original domains. Exact trim Curve, paired pcurve, all branches, UA turning/adaptation, contact/overlap classifier, topology/closed Body/Solid, whole-span/global error and manufacturing remain false or unsupported. Parent535 stays open with these forward requirements. No product push, old campaign replay, current-root or review wait gate.
 
 [Native completion](https://github.com/barocss/barocss/issues/1426#issuecomment-6104089348). Actual local adoption remains pending.
+
+
+#1426 local adoption verified
+
+Integration adopted exact native `6eff873bbd1a6ae39ab03d26a83353c50b886925` → `4d3ea53641428cc3e414a4efabf4bae64dbc27ea` at local develop `e7bd5b937b57fd3d0a7085975248824488ce0a0e`. Actual acknowledgement was received. Both new files match native bytes, exact additive README/index suffixes remain and all eight inherited providers are unchanged. All12 fixed-commit checks pass in `/Users/user/.barocss-ai/v3/evidence-paired-surface-intersection-cad2/adoption.json`. No native flow was repeated for adoption.
+
+Initial0f619522 build0/flow1 and38 partial artifacts/full logs/runtime remain immutable. The one-line demo assertion repair accepts actual CONDITION as well as CHART for the chosen-UA numerical refusal; source/API/algorithm/tolerances/fixture stay unchanged. SAME retry1 build/flow0/0, three actual source-backed cases, genuine1147 edit, authored Request reopen/public8/wholeowned,34 refusals/14 OWNED/getter0/atomic retention remain qualified. Tiny span reaches actual REPRESENTABILITY after both D1 calls, C0 retains native CONTINUITY cause, and legal zero budgets retain actual WORK counters. Valid request/result overflow witnesses remain untested.
+
+This completes only the sampled seeded fixed-original-UA paired Surface leaf. Exact trim Curve/pcurve, all branches, turning/adaptive continuation, contact/overlap, topology/Body/Solid, whole-span/global error and manufacturing remain unsupported. Parent535 remains open with those requirements. Later GPU/Loader/Editor/current-root/UI/SaveOpen/recovery/publication is separate. [Native receipt](https://github.com/barocss/barocss/issues/1426#issuecomment-6104089348).
+
+Existing1437 now has an owner-frozen constant-Y qualified-Body Plane Split contract and actual public canonical codec scope at Wiki4d42c67. It does not cast1433 abstract Shell into a Solid or complete the Editor/general-cut requirements. Independent source/demo implementation proceeds without a current-root wait gate.
+
+[Verified adoption](https://github.com/barocss/barocss/issues/1426#issuecomment-6104142661). Both verification notices were tool-accepted.
