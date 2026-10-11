@@ -1,3 +1,11 @@
+## #1423 actual wide edit versus preview admission
+
+Source001 native wide writer accepted the X10001mm canonical candidate, then CAD packet preview refused triangle winding versus vertex normals; accepted revision7/history/frame and raw input remained. [Preserved actual receipt6103588987](https://github.com/barocss/barocss/issues/1423#issuecomment-6103588987). This is not evidence of a native coordinate cap, GPU precision/origin problem or actual Surface folding. Source002 later accepted X10030.25mm on a high-coordinate sibling; its later hidden-sibling pixel assertion had product error:null. Keep native/preview/harness outcomes distinct; no guard removal, speculative rebasing or new coordinate fix follows.
+
+Existing #502 excludes adaptive tessellation/cusp/self-intersection guarantees. The full editor/CAD goals #1029/#503 retain genuine large-deformation mesh/normal capability and quality requirements. Current #1423 final whole Canvas/transform/history/file flow is still the owner's active acceptance; this read-only audit ran no new function/browser check.
+
+---
+
 ## Selected driving constraints — #1377 (2026-10-11 KST)
 
 [Detailed planned editor contract](CAD-Editor-Driving-Dimensions-and-Constraints) uses actual adopted #1168 evaluate/update/serialize/parse providers. The older missing-solver statement is superseded only for selected Line/Polyline driving dimensions and linear constraints. Native limits, integer anchors, selected-scope DOF and actual display admission remain explicit. Preserve active #1364 assembly poses and owner-selected order. General nonlinear constraints and broader sketch authoring remain tracked under #532/#549/#550; this candidate is not implemented yet.
