@@ -1,5 +1,12 @@
 # 현재 목표와 상태 — 2026-10-11
 
+## #826 체적 단계 진단 완료 — 현재 결과
+
+에이전트3개가 입력/제어, 원래 계산 기록, 독립 파일 분석을 병렬 구현했다. [실제 결과](Physics-Soft-Continuum-Volume-Phase-Native-Result)는 **진단 PASS, 물리 BASE_NO_GO**다. 실제두단계/49,152계산/49,768기록과 원본120/121전체 raw bits가 같다. 첫 보정 뒤 tet92/93/94/95/187/190의 scatter가 tet91체적을 다시 바꿨고, 마지막 sweep 변화는약1e-16m3이다.128회 pin-plane의 tet91체적변화0. 작은localresidual은20%체적통과가 아니다. 기존최대20.312463%/20%실패와비용NO_GO를유지한다.
+
+소스ca9f72→native4748a03, exact3commits/47NEWpaths,13,377기존files보존. FIRSTnative/decoderexit0이며새rest/oldWorld/ref/FD/browser0. 증거복사helper경로오타의원래trace와수정만보존했고계산/decoder재실행0. Integration81f4a57은읽기만확인;exactadoption미확인.#826OPEN/public1003–1006PLANNED/#1489/#1490시작조건유지. 다음은[동일법칙의두lateblock균형해석준비](Physics-Soft-Continuum-Balance-Plan)다. 물성·반복·기준을임의로바꾸지않는다.
+
+
 목표는 **렌더러와 독립된, 재사용 가능한 3D 강체 월드**다. 한 공개 World에서 접촉·관절·빠른 물체를 함께 구성하고, 실패하면 마지막 승인 상태를 유지해야 한다. Box3D는 기능과 품질의 비교 기준이다. 현재 동등한 엔진이나 성능을 입증한 상태는 아니다.
 
 | 항목 | 현재 확인된 결과 | 남은 조건 |
