@@ -1,3 +1,11 @@
+## Current private source verification contract selected — 2026-10-11
+
+[Final before-code contract6104341238](https://github.com/barocss/barocss/issues/1383#issuecomment-6104341238), [selected Wiki contract](https://github.com/barocss/barocss/wiki/Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Private-Selected-Contract). Root selects exact immutable e7bd5b937b57fd3d0a7085975248824488ce0a0e /clean codex/issue-1383-qualified-body-pixi3d-private/12201tracked/current47/Node22installFIRST0/ownDISTabsent. Actual peer7.2.4/2.5.0; sixoriginal11288189B. Camera fixedF32/5273/Chrome loader-1383-private-first1/Read5/native8/one-neutral-pereligible. Privateprototype1+host3+runner1 disjoint externalwriters; RootFIRSTserial. Actual source/GPU/shader/U32/frame/lifetime UNRUN atselection; publicSDK/emitted/types stillseparatelatercontract.
+
+Fourwhole admissions MAINread→4guards→EDITEDparse→SINGLEparse→freshSINGLEparse→borrow→doublecleanup. Expected24sets/caller0/peak12/24isolatedFacechecks measured beforeclaims. Static18Faces non-edge-on is not realGPUproof. Public14path proposal amendment: observer.mjs replaces contract.ts, strictDTS source inline in verifier; no productcode yet. Originalcontexterrors/exactSignedfullnative/Sources/Model16+2/C0nullableD1/UVF64/U32 copiedonce .001 retained.
+
+Currentcomposed1254/674UNRUN;801HELD/publicationUNRUN. Root owns Wiki/roadmap and Issue, Planner onlymajorresults; no approvalgate.
+
 # Loader: qualified Body boundary mesh in Pixi3D
 
 [Issue #1383](https://github.com/barocss/barocss/issues/1383) is PLANNED. This page fixes the actual input, module ownership, dependencies, start conditions and acceptance scope before implementation. Public API details require the recorded private target checks.
@@ -39,7 +47,7 @@ Allunderpackages/barocss-cad-interop; exactlytwelveengine-specific paths plus tw
 - examples/qualified-body-boundary-mesh-pixi3d.mjs
 - examples/qualified-body-boundary-mesh-pixi3d.config.mjs
 - examples/qualified-body-boundary-mesh-pixi3d-verify.mjs
-- examples/qualified-body-boundary-mesh-pixi3d-contract.ts
+- examples/qualified-body-boundary-mesh-pixi3d-observer.mjs
 - examples/qualified-body-boundary-mesh-pixi3d-data/main.mesh-request.json
 - examples/qualified-body-boundary-mesh-pixi3d-data/main.mesh-result.json
 - examples/qualified-body-boundary-mesh-pixi3d-data/edited.mesh-request.json
