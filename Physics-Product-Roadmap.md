@@ -1,3 +1,9 @@
+## 다음 물리 모델의 질문과 독립 힌지 준비
+
+[실제 스택 안정성 간격](Physics-Rigid-Stack-Stability-Gap)을 저장된 SOURCE 데이터로 정리했다. 위치 solve·독립 참조·점 임펄스 ledger가 통과해도 자세 안정성과 유한 바닥 포함 조건은 실패한다. 위치 단계는 q/v/omega를 바꾸지 않았다. OFFSET25와 YAW35에서는 최종 바닥 contact impulse가 없는데 위치 floor 행의 lambda가 양수인 기록이 있다. lambda의 kg·m를 impulse의 N·s로 해석하지 않는다. Contact 지지·회전 응답, discrete gap과 위치 지지의 관계, 위치 이동 후 lever arm 일관성이 다음 기존 #1179의 질문이다. 원인은 아직 확정하지 않았다. 새 법칙·입력·참조 계약 없이 같은 모델을 다시 돌려 진전을 주장하지 않는다.
+
+독립된 [힌지 모터·보고 준비](Physics-Hinge-World-Integration-Preparation)는 채택된 #1349를 사용한다. Root는 이전 accepted report 각도 권위, exact pose target의 다음 report, cap 전에 한 번 호출하는 copied observer, 예상 cap 거절과 accepted World GO의 구분을 선택했다. 독립 검토에 따라 KE/objective만 비음수이며 motor work·command work·free/projection ΔK는 signed finite다. 독립 예상 FREE는 원래 매 scalar 연산의 binary64 반올림을 따르며 후보 frame을 예상 초기값으로 쓰지 않는다. 에이전트 3개가 API key/error/copy 계약, 독립 참조, 고정 입력을 병렬로 상세화한다. 전체 before-code 계약과 실제 소스 고정 전에는 새 계산을 실행하지 않는다.
+
 ## 2026-10-11: #1399 누락된 반복·컴파일 검증만 실행
 
 최초 저장 오류와 세 SOURCE 품질 실패, JSON의 -0 비교 오류를 모두 보존했다. 새 코드 `2461f26342f8e48b944d881f10b5430df8c62c0a` → 전체 고정 `a1b9e0a500857abb30708cb7d29b6bf427bfa18c`, 소스732개 SHA256 `1ff2eee714833940b61fdb35571e7e06c68c0f0bee89f05ebdb1609d3cb4c3a0`. 기존730개 소스는 그대로다. 새 코드는 원래 JSON 표현을 바이트로 비교한다. 수치 실패가 나온9행 시작 결과는 하네스 오류로 바꾸지 않고 그대로 보관한다.
