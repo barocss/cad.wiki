@@ -1,3 +1,9 @@
+## #1383 public implementation selected BEFORE CODE
+
+[Public selected contract](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Public-Selected-Contract). Actualparent515aabfe4b848f9eb6e9e45ba94b1e21724bfce7/ownclean12247/current48→49/fullREADME220356B+2324Bsuffix/Node22offlineFIRST0/ownDISTabsent. Exact14paths: SDK1/HTML-host-config-observer-verifier5/DATA6/Rootmetadata2. Publicresult4 containsneutralRead5/native8; liveCamera+Lighting sameWebGL2renderer/U32/capturedorig once-release. NodeCPU6+browser4 permode, sourcebothbeforeownDIST→fivegates→actualpublishedJS+DTS/newheaded/parity. All PUBLICfunctions/gates UNRUN atselection. Privateactualbrowserretry1 and two pureartifactFIRST0 passed (1566908values/5773negativezeros/24Faces/16128000RGBA/peak12live0). Firstlink/owned143/CLIcwd failures preserved. Root directlyowns Issue/Wiki/metadata/FIRST; helpers3disjointafterpublication.
+
+Historical private/plan records follow.
+
 ## #1383 preserved checkpoint and resumed artifact work — 2026-10-11
 
 Actual private author **e7bd5b937b57fd3d0a7085975248824488ce0a0e**, clean codex/issue-1383-qualified-body-pixi3d-private/12201tracked/current47maps/ownCAD+InteropDISTabsent. All product paths remain unchanged; private code is external. Before-code contract6104341238/Wikib2838d95 remains authoritative.
@@ -56,7 +62,7 @@ flowchart LR
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
 | 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | bounded 완료, exact adoption515aabfe 확인 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. actualpublicparentac2c/47→48maps/15paths/native97054d8e. SOURCE/emitted/188DTS/5gates0; pureauditFIRST1→retry1PASS0. actualadopt ff21085e→515aabfe pureGit 확인; 현재composed1254/674 UNRUN |
-| 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | private Source browser retry1 통과; 파일 감사 병렬 진행 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | actualprivateauthore7bd5b93/12201tracked/current47/Node22install0/ownDIST없음. peer7.2.4/2.5.0 설치 확인. 최종6104341238/43904B d929e4fa/카메라·컨텍스트·5externalpaths·24isolatedFace 계약 고정. FIRST dependency linking 실패 보존→retry1 실제4admissions/24Faces/24sets peak12live0/47MB 전체저장; pureaudit pending/publicUNRUN |
+| 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | private+두 파일 감사 통과; 공개 계약 고정 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | actualprivateauthore7bd5b93/12201tracked/current47/Node22install0/ownDIST없음. peer7.2.4/2.5.0 설치 확인. 최종6104341238/43904B d929e4fa/카메라·컨텍스트·5externalpaths·24isolatedFace 계약 고정. FIRST dependency linking 실패 보존→retry1 실제4admissions/24Faces/24sets peak12live0/47MB 전체저장; pureaudits FIRST0/1566908values5773-0/16128000RGBA; public515a/12247/48→49/14paths beforecode 선택/publicUNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
 | 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |

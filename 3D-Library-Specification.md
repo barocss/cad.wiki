@@ -1,3 +1,9 @@
+## #1383 public implementation selected BEFORE CODE
+
+[Public selected contract](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Public-Selected-Contract). Actualparent515aabfe4b848f9eb6e9e45ba94b1e21724bfce7/ownclean12247/current48→49/fullREADME220356B+2324Bsuffix/Node22offlineFIRST0/ownDISTabsent. Exact14paths: SDK1/HTML-host-config-observer-verifier5/DATA6/Rootmetadata2. Publicresult4 containsneutralRead5/native8; liveCamera+Lighting sameWebGL2renderer/U32/capturedorig once-release. NodeCPU6+browser4 permode, sourcebothbeforeownDIST→fivegates→actualpublishedJS+DTS/newheaded/parity. All PUBLICfunctions/gates UNRUN atselection. Privateactualbrowserretry1 and two pureartifactFIRST0 passed (1566908values/5773negativezeros/24Faces/16128000RGBA/peak12live0). Firstlink/owned143/CLIcwd failures preserved. Root directlyowns Issue/Wiki/metadata/FIRST; helpers3disjointafterpublication.
+
+Historical private/plan records follow.
+
 ## #1383 preserved checkpoint and resumed artifact work — 2026-10-11
 
 Actual private author **e7bd5b937b57fd3d0a7085975248824488ce0a0e**, clean codex/issue-1383-qualified-body-pixi3d-private/12201tracked/current47maps/ownCAD+InteropDISTabsent. All product paths remain unchanged; private code is external. Before-code contract6104341238/Wikib2838d95 remains authoritative.
