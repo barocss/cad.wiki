@@ -1,3 +1,7 @@
+## #1540 before-code scope — 2026-10-11
+
+[#1540](https://github.com/barocss/barocss/issues/1540): capture THREE CURRENT explicit original SurfaceUV/Curve-t points in ordinarySource0/FileIGES and inspect unsigned angle at SECONDvertex. [Exact four-path contract](Viewer-Original-Native-Captured-Angle). Pure fullsource/Model1..4 point qualification, finite nonzero represented legs, copied10fieldreport, first→vertex→third→nextfirst/Reset, noSDKcache/GPU/Filewrite. Five required actual FIRSTs UNRUN. #1534 and1530nativecomplete/adoptionpending; currentRoot1254/674runtime-release separate.
+
 ## #1534 native selected original Surface area complete — 2026-10-11
 
 [Qualified native receipt](https://github.com/barocss/barocss/issues/1534#issuecomment-6108220814): native8393d341cecd2bcd4ba410fbd27d32625d0ec23f/direct1a02f6f, exactfour278+/14-, wholeSource0/fullModel1..4/currentselectedSurface/originalparametricmm² estimate/heuristicerror/fullpublicdocreport. FIVEFIRSTpassed/source7cases40refusals/physical7/bothloss/fatalCPU/CLI0/1ctx7zeroGL0/localhooks0/INITIALFINAL14-41358819-2-24/processesclosed/THREEreviews. [Exact contract and completion](Viewer-Original-Native-Selected-Surface-Area). No SDK/provider/solver/publication. Keep1534OPEN until exactFOURindependentSoleIntegrationadoption; currentRoot1254/674runtime-release separate.1530nativecomplete/adoptionpending;1518qualifiedsourcealreadyCLOSED. Continue genuine ready owned roadmap withoutapproval/currentUIwait; no automaticD2/conveniencecard/oldcampaign/deniedtargetretry.

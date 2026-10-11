@@ -1,3 +1,43 @@
+## #1525 CLOSED — exact local adoption verified (2026-10-11)
+
+Actual single adoption **b803640306acf130aeb6274df8ae12d6cda6f8d8 → e750cc389449c4bfbd72d62e38ee0cd7a6c43337** reconciles immutable native **88e5d43758074358dd9887d9b14a1c2634d8c15a → decc5dfbd0c2d269b73f2bb556e2444d28613249**. Issue1525 is CLOSED for its scoped reader. Root independently audited ten Git paths: new eight bytes and modes equal, all unowned paths retained, full actual README233363+2421→235784B SHA67a51fa62766aeb1114684d08fa5b16feb5bafb61226f3562d49485155c93cf2, and all prior53 development/published maps, order and non-map fields retained→54 including1505,1517A and new1525B. Develop contains the adoption. Native570 compiled files5808171B remain live.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-exact-adoption-audit.json`. This FIRST0 is a pure immutable Git/file audit. It does not rerun successful native, codec, Source/emitted reader, build, type or browser flows. Preserved author proof: each Source/emitted23 attempts,8 accepted/15 refused/11 eligible ledger calls, genuine fresh signed files; strict204 own DTS/108 map pins/no fallback; five gates0; whole parity1086487 checks/337 comparisons/320679 Object.is/184 signs. Metadata-only first errors, narrow repairs, inherited lint warning and raw errors remain preserved in immutable native handoff77d950f9.
+
+Complete original-B native11 and independent REPORT, original Sources/Models3+3/UVs, properUB/fullV/sharedUA, exact UV area, XZ normal proof DATA, tagged35/direct-parentD1 and original signs remain authoritative. No new A split, renderer, physical area or Body/Solid. Current integrated #1254/#674 Source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains pending; #801 HELD.
+
+Next existing #1527 is selected at fixed clean installed eccd0e99 with its own full Result4/16 original-UV query contract before code. #1536 whole occupied MaterialBody reader stays separately planned, native1528 available/restrictedSolidTRUE. Native1537 World XYZ membership is a distinct advance candidate with actual adoption pending. Root manages roadmap and Wiki; Planner receives major results and new Issues only. No product push/PR/npm/deploy/release.
+
+Earlier state entries below are history; this entry is current.
+
+## #1525 native READY — complete original-B paired UV Face reader
+
+Single native parent **88e5d43758074358dd9887d9b14a1c2634d8c15a → decc5dfbd0c2d269b73f2bb556e2444d28613249**, clean branch `codex/issue-1525-paired-b-uv-faces-public`, author `/Users/user/.codex/worktrees/paired-b-uv-split-faces-loader-1525/barocss`. EXACT10 Interop paths. Native implementation and author proof complete; exact Integration adoption pending; Issue remains OPEN.
+
+Optional `@barocss/cad-interop/paired-surface-b-uv-split-faces-result` exposes parse/read/Read4/Error/Diagnostic. Complete native11 and separate actual whole-validation Report remain independent mutable data; only13scalar/8limit/22cap profile is frozen. Full bothSources/Models3+3/originalUVs/parent7/iso2/interval2/World8/6V7E2F8Uses/proof/35taggedouterD1/directparentD1/signs retained. B source_b/originalindex2→newWorld0/properUB[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/XZprojection/nativeNormalYproofDATA are preserved. MAIN3/4+3/2 and EDIT4083/5120+7437/5120 both9/4 dimensionless UV area. No new A split, renderer, physical area, Body/Solid or generic certificate.
+
+### Executed verification
+
+- Private FIRST0/child54434/6531ms: matching5=2whole+3OWNED;7codec/getter0;7decode4success/15copy11success; signed2byteSHAequal/samecold0native;36local+81crossalias pairs0. Whole native/report/requests/ref/sign/source retained after each refusal. PureprivateFIRST0:348097checks/656comparisons/98527ObjectIs/40signs.
+- PublicSOURCE FIRST0 primary49287/fresh49409/12560ms; emittedJS FIRST0 primary65057/fresh65389/13346ms. Each23attempts=8accepted15refused/11eligiblewhole ledgercalls, notdynamic kernelinstrumentation. Sixprimary fulladmissions plus genuinefreshchild2 actualsignedfile parses. Mutablepairs15+1 all0; no crossprocesspointerclaim. ActualNATIVE wraps3 OWNED causes/phaseowned/null edge+obs/full12counts and ownnestedcausefalse onlythese3.
+- Strict actual TypeScript5.9.3:204 ownphysicalDTS,0diagnostics/0sourcefallback/all108 currentJS+DTSmappins. Selected physical30904B contract fd0e71cf/9ExactKeysets+67expecterror canaries; compileonlyfunctions notinvoked. FiveaffectedCAD+Interop build/type/lint gates FIRST0,0lint errors/one inherited no-console warning qualified-body-boundary-mesh-pixi3d.ts134.
+- PurefullSource/emittedartifact audit FIRST0:1,086,487checks/337comparisons/320,679ObjectIsvalues/184signcomparisons. Whole native/report/profile/sourceText/rawerrors/context/cause/refwitnesses/signedfiles/sourcegraphs/maps/types/baseline/gates preserved withoutprovider replay.
+- Exactnativefinalscope audit0:13050 unownedtrackedfiles retained; old52 dev/publishedmaps+order/nonmapmetadata retained→oneoptional53rd. FullREADME231027+2421→233448B SHA61b047a021a50cd5855f7d2235f6a8f877d2a3a92c2cb102d3f640b1cddd9b77. Publiccodec byte-exact147/private11721B; old451/CAD/proof/root/lock/policy unchanged. Built570files5808171B keptlive.
+
+### First errors and immutable receipt
+
+Private/public functional and pureaudit FIRST0; no successfulruntime replay. InitialRoot baseline proof filename KeyError and consumerdraft Python quote SyntaxError were metadata-only corrected beforeprivate executable code. PublicAPIwriter initial chained assertion mistake occurred beforewrapperwrite, afterbyteexactcodec copy; its assertion-only repair is in staticreceipt. These are notnative/codec failures. Expectednegativecontrols save rawerrors beforeassertions and completedretention separately. Wikiordinarypush rejection/ownsinglecommit rebase and inheritedwarning preserved. Independentreview afterSource success foundno concreteblocker, doesnotreviewitsownAPIasindependent.
+
+Immutable `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-public-native-handoff.json`132154B SHA77d950f938e81593b45cbd49b3339a947749897d135d0fa5a229ccd0aeaf306e. Fullreceipts:1525-private-first/1525-private-artifact-audit-first/1525-public-source-first/1525-public-emitted-first/1525-public-artifact-audit-first/audit.json and1525-public-final-native-scope-audit.json. RootsoleFIRST/GitGHWiki;3disjointstatichelpers. IssueANDWiki private/public contracts preceded writers.
+
+Integration alone adopts this SINGLE delta and reconciles actualaggregateparent, preserving current1517A entry alongside1505. **CurrentRoot integrated source/emitted/type/UI/SaveOpen/recovery/context/lifetime checks remain pending in #1254/#674.** #801HELD/no productpushPRnpmdeployrelease.
+
+Nextexisting **#1527** completeoriginal-UV membershipreader is selected: native1522exact94927available/fullResult4/Request4/16queries/completeA+Bparents/1057804B4originalfiles/sign10each. Select its own actualparent/private/publiccontract beforecode; no equivalentFace-reader cast. Laternew **#1536** complete pairedoccupiedMaterialBody reader is planned: actual1528adoption13854f02 verifiedpure5paths, fullnative10/sixqualifiedimages/8V12E24Uses/positiveinjectivePhi/exact27/40→40869/57344mm3/restrictedSolidTRUE retained; original1555785B/sign8each/startownershipacceptance published. ExistingBody/Face/membershipschemas remain distinct. Rootdirectroadmap/Issue/Wiki management; Plannernewcard/majorresults only.
+
+---
+
+## Earlier fixed contracts and receipts (historical)
+
 # #1525 selected public complete original-B UV split Face reader
 
 Status: selected PUBLIC contract. Issue AND Wiki publication precedes product writers. Private functional FIRST0 and independent saved-file audit FIRST0 passed. Public functions, Source/emitted/DTS/gates/fresh-child acceptance remain UNRUN at publication.
