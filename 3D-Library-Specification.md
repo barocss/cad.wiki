@@ -1,3 +1,7 @@
+## Current native result — 2026-10-11
+
+Native ac2c051b→97054d8e, exact15files/712insertions; [actual Issue receipt](https://github.com/barocss/barocss/issues/1427#issuecomment-6104301812). SOURCE/emitted/strict188DTS/five gates passed. Pure savedartifact FIRST1 auditbaselinepathbug preserved, narrow audit repair/retry1PASS0 (8489Object.is/87negativezero). Native implementation complete; exact scoped adoption pending. Full currentcomposed1254/674 UI/SaveOpen/recovery UNRUN;801HELD/publicationUNRUN.
+
 ## 신규 #1444 saved paired Surface branch 계약 계획
 
 [상세계획](Loader-Complete-Paired-Surface-Intersection-Branch-Plan). 실제 CAD1426 adopt e7bd5b93/leaf faceeca2/51200B. 전체Result4/Request4/Options6/양쪽Source·Model3+3/originalUV/station·correction·chart·normal·tangent·report 유지. 원본whole3+actual1147editDATA2/221431B/11paths. Reader4MiB1M제안·existing2MiBcodec불변. sampled localbranch만: exacttrim/pcurve/turning/contact/topology/Body/Solid/globalcert 없음. Rootauthor/functionsUNSELECTEDUNRUN. 기존#1427/#1383우선, 코드전별도contract 필요.
