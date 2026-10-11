@@ -2891,3 +2891,7 @@ FreezeIssue/Wiki/exactprotectedblobs beforeproductcode. DisjointViewport+gizmo+i
 
 Parent 182b11830666813f51694c7400f94dff623e70be. Exact nine owned paths; 12911 protected tracked file hashes recorded before code in /Users/user/.barocss-ai/v3/evidence-cad-editor-canvas-rail/baseline.json. Parent actual layout baseline runs before all product edits. Native readiness for Ruled Surface is independently audited; continue it after this human-prioritized Canvas usability leaf. No overall commercial CAD acceptance claim.
 
+
+## Surface reversal local adoption verified — #1529
+
+Actual Integration SINGLE-parent commit726266ac1aaf18fe7dc7376546ee4f3a14135fb4, parent5aed9f7b7d9025c072ba24c91994d65b7479005d, equals native d4552cd1→182b1183 exact9owned blobs. Independent read-only audit retains1971 scoped protected files, nine earlier Integration differences and shared dirty Render/kiosk files. New adoption receiptSHA87941a24ff75b3de1ddd26122a170e1d4d85783fa4b164f278d7867c3ceb7320. Immutable handoff and original proof receipts unchanged; no gate replay or second handoff. Integrated runtime/currentRoot1254/674/recovery/release still unrun. #1532 Canvas command rail continues without adoption wait.
