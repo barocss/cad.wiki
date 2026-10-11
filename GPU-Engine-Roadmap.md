@@ -1169,3 +1169,19 @@ Earlier1184 explicit-source-parent example is now actually adopted at d95dd5927d
 ## READY multiple original Surface WebGPU #1553
 
 Actual fresh two-native-Surface common admission and single-WebGPU PROFILE refusal resolve the existing-capability gate. [[GPU-Multiple-Original-Surface-WebGPU-Preparation]] selects exact public names/required route/nonempty legacy-only profile, fixedRGBA8 actualconfigure admission/nativegamma/directbackground, internal staging/no trusted input, LE224N packing/fullrefs/shareddepth/resources/attempt-all cleanup and signed2MiB ordinary accounting before code. FIVE isolated owned paths from clean9c1b80b6; Root backend/publicguide/evidence, B staging, C one source/API/original-file/cold flow. WebGPU first; device/browser/pixels/physicalpick/consumer/publication remain separate UNRUN.
+
+## Native implementation receipt (2026-10-11)
+
+[Native1553 receipt6109088498](https://github.com/barocss/barocss/issues/1553#issuecomment-6109088498): clean9c1b80b6977f9a259d0f31f21b67677e9e9b1764 -> **00467c164f4dc73d2a54caceb90e13226e469a9e**, ONE commit/FIVE frozen paths/799 additions0deletions. Root backend/index/README/finalcustody; B internal source staging; C ONE original-file qualifier; A independent next owned source preparation. Three runtime exports preserve all161 earlier names; private preparation is not public input authority.
+
+FIRST affectedbuild0 / firstsyntax0. FIRSTflow1 at realCurve refusal because qualifier used foreignmodelalias curve_asset for source curve_refusal. Actual common guard correctly refusedINPUT. Firstscript/files/stderr preserved; onlyexamplemodelId repaired. SAME scopedflowretry1 passed0, empty stderr:5admit16ref/getters0/2rawreflections/164namespace/316sourceinputs includingoneprivateentry/onechild8coldrows. Independent authentic1..4Surface originalsource/pose/mm/normals/camera/materialLE160+64/order/token/nativecolor/ledger/file/copies/refusals qualified. Result102311B/SHA4558bb5161bc0f955b80b1c2d3e079bf465989cf8336627f87e9de7747c08535. Exactfivecommittedblobs and realexecutedsourceinputs verified clean.
+
+Native SOURCE/BACKEND/API/FILE/COLD COMPLETE; immutablehandoff sent ONCE to soleIntegration, toolaccepted/readnotinferred. AdoptionPENDING. Actualdevice/configuration/limits/WGSLcompilation/pixels/shareddepth/physicalpick/pixelretention/file-remount/loss/recovery/drivercleanup/Viewer/Render/currentRoot/publicationUNRUN. Resourcecaps/2MiB/tree/textceilings/oddindexpadding remain unforced. Hosts own an exclusive canvas for this route; localclaim protects this route's handles, not a new cross-backendregistry. Original52215 denial/pendingmanualJSON/server/usertab unchanged. Additive adoption must retainlater1552/currentpeer index/README suffixes from the moving Integration head.
+
+## Next owned source preparation
+
+Actual1049 nativeUV01 material requirement still lacks trusted complete WGSL entrypoints/UVinterpolation/frame/light/identityABI. Adopted1552 typedfragment source exists; generic1184 and legacy1512/1553 are different profiles. GPU is executing a fresh existing-composition control and duplicate check before selecting a bounded complete nativeUV01 program source child. No invented nativeUV01 runtime/TEN/graphics availability. WebGPU remains firstbackend.
+
+## Actual source adoption
+
+[Integrationreceipt6108979148](https://github.com/barocss/barocss/issues/1552#issuecomment-6108979148): local21230c08b3b2d73881f1d28aa0800d752a4ee2ad / actualparent494f9a959e9da11a21394fe9bdd553f168cc8dc9. Root scopedcustody confirmed THREE newfiles byte/modeexact, exact4lineindex/28lineREADME suffixes and adoptedparentprefix/allunrelatedpaths preserved. No sourcequalifier/build replay. #1552 boundedcompilerleaf CLOSED; actual complete nativeUV01 program/frame/TEN/attributes/device/pixels/lifetime/consumers/currentRoot/publication remain UNRUN. Original firstbuild2/flow1 repairs and native source pins remain evidence.

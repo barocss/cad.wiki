@@ -1,3 +1,7 @@
+# 현재 상태: 최초 실행 완료
+
+[실제 결과](Physics-Soft-Continuum-Compact-Cost-Native-Result): arithmetic PASS, cost NO_GO, physical BASE_NO_GO. 아래 내용은 최초 실행 전에 선택하고 고정한 계약이다.
+
 # 현재 상태: 새 비용 후보 소스 고정, 최초 실행 전
 
 실제 소스 `e48edb815d444b8489647ea23d8e586a91fc5695`, 기준 `798737bc419f619d826533bbc21bea705f493212`, 먼저 선택한 계약 `fe10110c7ad3161033b1dd14c822fe00c95fc97f`다. 새 소유 경로는 `examples/physics-soft-continuum-compact-cost-reference/**`다. 세 에이전트의 소스를 합쳤다. 28개 파일·24개 구문 확인이 통과했다. 기존13,240파일과14provider복사본이 그대로다. 고정 자료 SHA256 `aa1920286a9d1852c3d93884d4f325deaf29cf2f55fbe443b6b3e4d11dd3b060`.
