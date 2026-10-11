@@ -1,3 +1,7 @@
+## #1536 private contract source precision correction before FIRST
+
+Fresh native index.ts478 confirms PairedSurfaceMaterialBodyRequest is publicly exported. Initial private contract incorrectly called it private; corrected selected clause uses actual CAD types, valid Result['request'] remains. Initial14438B SHA264cbfdcd5b85d0d3bf06d6a6500924b3a4fb5d6bed4037928235e20b04acebf and111cd5b publication are preserved in E/1536-private-selected-contract-initial.md/publication-initial.json. This is source metadata correction, not native/codec execution or population/budget/API/ownership change. Actual functions remainUNRUN. Final selected contract and IssueANDWiki publication identity are pinned before RootFIRST.
+
 ## #1536 private contract selected BEFORE executable writers
 
 [Selected private contract](Loader-Paired-Curved-Material-Body-Private-Selected-Contract) freezes actual4d7d4d7b/cleaninstalled13117hashes/full54maps/wholeREADME235784B; complete native10/report-only matching/6qualifiedSourceimages/Model8,3,5/8V12E6F24Uses/fullpositiveinjectivePhi/exactvolume/restrictedSolidTRUE retained. Fouroriginal1555785B/sign8each; strict451family11638B03b117 plus16MiB/4M only, 2whole+3realnative+7codec/signed2cold0/refretention/rawerrors/fullbaseline/pureaudit. IssueANDWiki actualpublication precedes3disjointexternalwriters/RootsoleFIRST. AllprivatefunctionalproofUNRUN at publication; publiccontract/functionsUNSELECTED.1527CLOSED18f/1543planned/1254+674integratedpending/801HELD.
