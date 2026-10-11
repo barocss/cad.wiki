@@ -1,6 +1,6 @@
 # #1544 strict paired roof actual difference Body — frozen before-code contract
 
-Ownerselected2026-10-11/nativeparent43a0879595e333776327d56b4cbaa39266a12818/actual1d449551ad78da4d2993871662bbeb4324ff2753 verified45/CLOSED1537. ExactSIXownedpaths/42protectedproviders. Schema below FINAL overridesprovisionalnotes. Freshroles130 (not124): noalias/omittedgenuinebandUses. Request3/Options6/Result10/public8, construction(request,q,callbacks) geometryonly, proof(request,geometry,graph,q). ROOTPUBLIC/indexREADME+construction/proof/demo=FOURparallelcodeowners. Allauthorsno runtime/build/type/syntax/test/commit/remotes. RootFIRSTafterALLauthorwritesSTOP.
+Ownerselected2026-10-11/nativeparent43a0879595e333776327d56b4cbaa39266a12818/actual1d449551ad78da4d2993871662bbeb4324ff2753 verified45/CLOSED1537. ExactSIXownedpaths/42protectedproviders. Schema below FINAL overridesprovisionalnotes. Freshroles127 (correct actualrole inventory): noalias/omittedgenuinebandUses. Request3/Options6/Result10/public8, construction(request,q,callbacks) geometryonly, proof(request,geometry,graph,q). ROOTPUBLIC/indexREADME+construction/proof/demo=FOURparallelcodeowners. Allauthorsno runtime/build/type/syntax/test/commit/remotes. RootFIRSTafterALLauthorwritesSTOP.
 
 STRICTdistinctborrowedWorld/UVcutCurveIDs fromfreshoperandrecipes; no coefficientcopy/IDretagfallback. LowerfloororiginRAWstoredUses/senses/intervals/CurveIDs unchanged; NEWglobalfloor reversedorder/traversalONCE/importReversaltrue onlyfloor. UpperroofF/BbandalreadyR/3naturalclosuresalreadyoutwardF importunchanged. TwoFULLqualified1528operands/samecompleteB andunitfootprint/strictBern4x1positivegap, no pinch/crossingepsilon/falseemptyclaim.
 
@@ -175,11 +175,11 @@ Model.name is `${p}_band_model`; sourceId is `${p}_band_source`. UV JSON remains
 Closure Ruled column order: lowerYMin→upperYMin; upperXMin→lowerXMin; lowerXMax→upperXMax.
 All three natural FaceBundle orientations are forward. Their complete Model3/Model5 receipts remain retained.
 
-Fresh IDs total130, replacing suggested124 to avoid aliasing distinct source/object/Use identities:
-evaluation1 + global59 + band19 + closures3×17. Reserve against both full operands before native calls.
+Fresh IDs total127, replacing suggested124 to avoid aliasing distinct source/object/Use identities:
+evaluation1 + global59 + band19 + closures3×16. Reserve against both full operands before native calls.
 Global59: `${p}_v0..7`, `_e0..11`, `_f0..5`, `_l0..5`, `_use0..23`, `_shell`, `_body`, `_material`.
 Band19: `_band_source`, `_band_f`, `_band_l`, `_band_v0..3`, `_band_e0..3`, `_band_use0..3`,
-`_band_w0..1`, `_band_uv0..1`. Closure17 each: `_c{i}_s`, `_c{i}_source`, `_c{i}_f`, `_c{i}_l`,
+`_band_w0..1`, `_band_uv0..1`. Closure16 each: `_c{i}_s`, `_c{i}_source`, `_c{i}_f`, `_c{i}_l`,
 `_c{i}_v0..3`, `_c{i}_e0..3`, `_c{i}_b0..3`. Model.name is a label, not an extra reserved object ID.
 Borrowed lower/upper cut World and UV Curve IDs must already differ through fresh operand recipes.
 No archived Curve is retagged. All original supports and source strings keep their exact IDs and bits.
@@ -312,3 +312,6 @@ ONE genuine pinch control rebuilds an upper operand from the older single-pole #
 Source owner selects actual complete request/result/own/prefix/q/native caps before code; old Source262144/Model16/native factory limits stay unchanged. Measure full repeated operands and all new Model3/5/8/proofs. Mark aggregate/result/work maxima untested rather than strip receipts or force overflow. No generic Boolean, arbitrary Solid, mesh, renderer or manufacturing completion claim.
 
 READY. External plan saved and all writes stopped. All new output admission remains unrun until the sole first gate.
+
+
+Before-FIRST static correction: actual fresh identity count127 = evaluation1+global59+band19+3closures×16. Earlier130/17 arithmetic was wrong; no missing semantic object/Use is invented to meet it. Closures use borrowed donor Curves and have no fresh lowCurve. Exactlistedroles/DTOfields/nativecounts/q/caps unchanged. Originalfrozen130 proposal preserved externally. Band supportRef/face.sourceId may retain actualoriginalB qualification; bandlocalFace source/model bindsactualgeometry.band.world, borrowedcut curveRefs retain originaloperandWorld provenance. Everyresolvedsource/Model5/Curve/support must whole-bind; same sourceField is not required across these distinct genuine contexts.
