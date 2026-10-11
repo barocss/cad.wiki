@@ -1,3 +1,7 @@
+## NEXT #1493 focused original native canvas F/Escape — frozen before code
+
+[Issue1493](https://github.com/barocss/barocss/issues/1493). Three bounded readiness reviews/focusedallstate duplicate checks complete. EXACT THREE existing NativeReplacement appHTMLREADME paths/no newmodule/SDK/provider. Parent cleanef14d658. Alwaysreadyordinarynative/idle focusedcanvas F visibleDISPLAYfit / Escape selectednull clears point-D1-reports ANDU/V/tdrafts while chord/all4SDKcache/Fileimport keep. PublicattachKeyboardControls/captureguard/SDKerrorflag/afterSDKobserver/preprevented drop/localdisposedcached3fields/tabindex0/ariaHelp/narrowrefresh-no listreplace. Fullcontract [Viewer-Original-Native-Keyboard-Controls](Viewer-Original-Native-Keyboard-Controls). Native code/actual acceptance UNRUN until this before-code freeze. No Rootapproval/currentUIwait/sharedWIP/provider/privatekeyboard API.
+
 ## CURRENT #1466/#1473/#1480 exact source adoptions independently qualified
 
 - #1466 actual9bd8d1c47cb7f00fff006074c2e14c00a0e44610, native1e86→0a653; [qualified6106325930](https://github.com/barocss/barocss/issues/1466#issuecomment-6106325930). Exact4paths246+/5-/base-child-orderedlines-multisets/33nativehashes. IntentionalsecondONEmeasureNativePoints cache commit, notwholeSDKreadonly.
