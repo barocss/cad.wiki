@@ -1,3 +1,14 @@
+## #1503 physical FIRST coordinate observation failure
+
+The immutable compiled physical FIRST driver 134a883550d37436df01459f9c86b22cb6639c240b29330c78339ec93940ab8e saved five cases, then failed the ambiguity assertion. Original receipt: 67023 bytes, SHA faf9e6b37e966c9382e711ac7009c31846b06456d3ed652cbdac0862ba0c597c. Original CLI and immediate native console zero are preserved. No failed-flow cleanup zero is claimed.
+
+The public projected witness at CSS (288.45822485739717, 202.3774296746958) had ambiguous=true. The real trusted click delivered integer client coordinates (378, 321), yielding CSS (288, 201.90625). Its actual public picker payload had ambiguous=false. The host correctly disclosed Approximate screen selection without an ambiguous label. This is a test witness mismatch, not a missing SDK API or a product failure.
+
+The failed case still recorded one public pick, one public select, unchanged full state, pixel bytes, original point/D1 reports, drafts, chord, File/import provenance and row DOM; defaultPrevented=true after selection. Do not label the failed ambiguity assertion passed.
+
+Keep the same current page. Resume only the failed ambiguity criterion and the unrun Help, background miss, pointer, keyboard, Clear and Dispose tail. A corrected real physical witness must qualify the actual delivered coordinates through the unchanged public picker. Do not fabricate an ambiguous payload or replay the passed OFF/Surface/same-ref/Curve prefix. Product files and served clients stay unchanged. Source FIRST wrong-method observation failure remains separate and immutable. Compiled loss, recoverable and double fault FIRST gates have passed.
+
+
 ## CURRENT1503 FIRST interception method correction
 
 ## Correction to FIRST source failure classification before remaining execution
