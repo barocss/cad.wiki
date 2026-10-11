@@ -1,3 +1,9 @@
+## #1525 private FIRST passed; exact public contract selected
+
+RootprivateFIRST0/PID54434/6531ms:2whole+3native+7codec/getter0,7decode4success/15copy11success/signed2byteequal/samecoldnative0/allfouroriginalsign4. WholeB11/report/full3+3/UVs/world8/topology35taggedD1/normalYproofDATA preserved. Graph213CAD+2external/baseline13052full52maps/README231027/noDIST. Pure saved-file auditFIRST0:348097checks/656comparisons/98527ObjectIs/40signs. [Selected public contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Public-Selected-Contract) freezes fixed88e5/publicbranch/exact10paths/52→53maps/README231027+2421B/byteexact147codec/profile13scalars8limits22caps/public23attempt8accepted15refused11eligible/genuinefreshPID2/physicalDTS+5gates. PublicfunctionsUNRUN at publication; IssueANDWiki precede3writers/RootsoleFIRST.1517CLOSED2b9;1527membership and1536restrictedBody advance are distinct;1254/674pending/801HELD.
+
+---
+
 ## #1525 private contract selected before executable code
 
 [Selected B private contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes cleaninstalled88e5/13052tracked/52maps/README231027B/noDIST, fullResult11/report-only Bmatching/native4MiB request/16MiB4M strictcodec. It retains originalB source_b/objectIndex2/newWorld0/properU[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/originalXZ proof/nativeNormalY DATA, bothfullSources/Models/UVs/35taggedouterD1 and MAIN/EDIT UVregions9/4. Fouroriginal301212B eachsign4; bounded2whole+3native+7codec/signed2samecold0/fullretention/baseline/purefileaudit. AllfunctionsUNRUN at publication; IssueANDWiki precede three disjointwriters/RootsoleFIRST. Initialmetadata pathKeyError anddraftquoteSyntaxError preserved, no functionalfailure.1517CLOSEDexact2b9/1527membershipplanned/composed1254/674pending/801HELD.
