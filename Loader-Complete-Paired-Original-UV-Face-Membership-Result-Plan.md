@@ -1,3 +1,13 @@
+## #1527 next full original-UV membership reader author prepared
+
+Selected existing #1527, not a new duplicate. Clean managed author `/Users/user/.codex/worktrees/paired-uv-membership-loader-1527/barocss`, branch `codex/issue-1527-paired-uv-membership-private`, fixed integrated parent **eccd0e99a337821df25cb83e3a31113f09fd1624**. Native1522 classification leaf2fc02e29 available; shared451 unchanged. Parent includes adopted1517 A reader and1505; native matching validates fullA/Bparents itself and doesnotrequireunadopted1525Breader.
+
+Node22 offline frozen install FIRST0. Root captured13087trackedhashes/53full development+publishedmaps/wholeREADME233363B SHA330e3938/noownCADInteropDIST/cleanstatus. Preparation evidence E/1527-private-author-preparation-baseline.json and1527-install-root-first stdout/stderr/exit/execution receipts. This is setup only: no new membershipcodec/native/reader/build/type/browser function executed. Before executablewriters publish the exact private IssueANDWiki contract:Result4/request4/query4/options2 requiredmaximumQueries16/typed matchinginput→actualReport only,fullA+B11parents/bothoriginalSourcesModels/UVs/16queryoutcomes/fullrationalproof/errorcontext/caps/signedoriginal1057804B4files/sign10each/refretention/quota guards.
+
+Current1525nativeREADYdecc5dfb/adoptionpending and successfulflows immutable. Later1536completeoccupiedBodyResult10 native13854available/restrictedSolidTRUE/1555785B4files/sign8 plannedseparately. RootmanagesSpecs/roadmap/nextselection directly;3disjointhelpers afterIssueANDWikifreeze.1254/674integratedscreen/SaveOpen/recovery/context/lifetimepending/801HELD/no productpushPRnpmrelease.
+
+---
+
 [Issue #1527](https://github.com/barocss/barocss/issues/1527). Advance plan; native code available, reader unselected/unrun.
 
 # Read complete saved paired original-UV Face membership results
