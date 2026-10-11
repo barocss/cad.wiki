@@ -1668,3 +1668,22 @@ Valid request/result/authored overflow witnesses remain explicitly untested. Ful
 KEEP1437/536/1029 OPEN. Native/adopted availability does not complete1446 actual Solid Editor session, two1348 meshes/1351 GPU/Viewer draws, history/cut handle/UndoRedo/Download/freshOpen/re-edit/reference lifecycle or general cuts. Existing1119 denial/current-root/pausedRelease/WIP remains.1433 abstract Shell is not cast to Solid. Future1442 graph/1440 sampler work remains read-only preparation, no code authorization or order override. Both native and verified adoption notices were delivered to Integration/Planner; recipient use remains separate. No product push/release or broad old campaign.
 
 [Verified native partial adoption](https://github.com/barocss/barocss/issues/1437#issuecomment-6104372086). Both verification notices were tool-accepted.
+
+
+## #1442 native completion: persisted width and extrusion dependencies
+
+#1442 native implementation complete; local integration pending
+
+Immutable parent `3505af21fa1e563e1aec848b4452432baf4cf0f2` → FIRST `08668542dd9cf3a6861adbb291b95ff04f356308` → demo-only repair/final `fe946c36d33afcfdd9ef595cbd879b8d004f48a6`. Clean branch `codex/cad2-source-line-width-extrusion-graph` in `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`. Exactly four owned paths; source leaf, demo, additive index and README. 8 runtime +8 type public names.
+
+FIRST affected build0/flow1 is preserved: the owned-update baseline width tamper was overwritten by its same width setter and described a coherent alternate transaction. The one-line demo repair tampers retained height instead. Product source/API/schema/providers/caps were unchanged. SAME affected build + ONE real flow at retry1 both exited0. All196 FIRST partial outputs/full logs/runtime remain immutable. [First checkpoint](https://github.com/barocss/barocss/issues/1442#issuecomment-6105355921).
+
+Actual mixed Source0 Line feeds full1417 width Face, and its FULL `.face` feeds full1433 positive-Z extrusion. Lifecycle `rev0w5h10/rev1w8/rev2h12/rev3suppress/rev4resume-save-fresh-parse/rev5w6/rev6semantic-noop` passed; current results equal cold authored construction at every state. Height-only changed phase0width/1extrusion, width change1/1, suppression0/0, resume0/1, semantic no-op0/0 with revision+1. Prior owned-state cold validation is separately counted; no zero-total-width claim. Original complete source/comments/signed values/siblings/qualified identities/full child Models and proofs are retained. Every active Shell carries8V12E6F8links24arcs and12 full boundary pairs; direct child delegations7width+18extrusion remain distinct from inherited Shell child work.
+
+Actual PUBLIC authored graph save/hash/fresh parse reconstructs the full native result. Explicit top9/sorted nested keys, compact signed-zero JSON+newline and reopened serializer idempotence were checked without a cloned writer/parser. A fresh parsed graph accepts the second width edit. Full current/update validators, owned copies, source/file retention, stale refusal and active/suppressed genuine sibling collision preflight pass. 61 refusals, 19 non-noop OWNED controls, getterCalls0. Raw Unicode/duplicate-key/unsupported-version/raw2MiB refusal and actual inherited affine FACE failure preserve diagnostics/causes.
+
+197 actual CAD source inputs, no virtual bridge; 199 saved output files; 396 emitted runtime/declaration files, 392 inherited runtime files unchanged and all10 source providers unchanged. Actual output manifest and full native handoff: `/Users/user/.barocss-ai/v3/evidence-line-width-extrusion-graph-cad2`. Valid current8MiB/update16MiB aggregate-overflow witnesses remain explicitly untested; caps are refusal boundaries, not all-parent-fit guarantees. Old child Source262144/Model16/native limits stay unchanged.
+
+This is a fixed authored two-feature graph and closed abstract Shell. Solid/embedding/certified-volume remain false. General feature graphs/persistent topology naming, Source2 function/formula lowering, Editor/Loader/Viewer/history/UI/current-root/release acceptance remain separate. Parent533/551/503 stays open. Ready for sole Integration exact serial TWO-commit adoption, no old feature campaign replay or product publication.
+
+[Native completion receipt](https://github.com/barocss/barocss/issues/1442#issuecomment-6105371051). Native notices to Integration and Planner were tool-accepted; recipient read and actual adoption remain distinct.
