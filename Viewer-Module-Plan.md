@@ -1,5 +1,10 @@
 ## #1369 first-mount API code available; required graphics still blocked
 
+## #1418 PARTIAL / required assembly loss retirement #1430
+
+Native723cea28/THREEhost paths205+/8- has passed source3admissions20refusals/lateBuffer/twoURLs, compiledphysical3 and livefatal2blits. FIRSTrealLoss source+compiled CPUdraft checks pass, but post-restoreDisposeGL1282 and source nativeCLI11warnings fail the clean loss-disposal gate. JS console.warn-hook0 is not native browser0. [Partial1418](https://github.com/barocss/barocss/issues/1418#issuecomment-6103723628) is not native completion or adoption. [[Viewer-Assembly-Loss-Disposal]] freezes exact TWOViewer paths from723 for1430: add assembly to existing public dispose-at-loss predicate, retain CPU/fullsource/draft/sticky loss, and execute only remaining source+ALLpublished visibleV2/allhiddenViewport loss/restore/Dispose/actualconsole0+GL0. Original first noisy runs remain immutable; no normal campaign replay or denied1375target retry.
+
+
 ## Ready independent assembly instance chooser — #1418
 
 [Before-code host contract](https://github.com/barocss/barocss/issues/1418) and [[Viewer-Assembly-Instance-Choice]] freeze THREE existing assembly-example paths. Stage any1..4 of the six complete original instances, Apply with ONE existing loadAssembly or Discard. Existing hardcoded four-instance host cannot admit the omitted parent/xyz_order_root physically. No new SDK/provider/helper, authored editing, first material mount or old997 campaign replay. Full-content/epoch/stale-row pins, private native options, truthful fitted camera, retained draft on refusal, CPU stage/Discard after loss/unavailable, GPU Apply blocking and scoped actual source/ALL-compiled/physical gates are frozen before code.
