@@ -803,3 +803,8 @@ ActualIntegratione72716b0→646ab8ee/exact14paths12newblobs/ALL46→47/fullREADM
 [#1440의 기존 consumer 기록](https://github.com/barocss/barocss/issues/1440#issuecomment-6105631777)을 사용한다. 같은 간극을 새 Issue로 만들지 않는다. native sampler는4096구간/4097점까지 허용한다. 현재 ordinary Interop 문서 경로는 이전 sampler와 전체4092구간/4096점 한도를 사용한다. Viewer의 별도 native-scene 경로는4097점을 받을 수 있다. 경로별 계약을 구분한다.
 
 입력은 전체 Source0와 Model16이다. 실행 영수증의 실제 weighted degree5 Curve는 비단위 도메인,3span,27leaf,28native점과 원본 Surface·14Curve 형제를 포함한다. 새 결과를 이전 sampling DTO로 강제 변환하지 않는다. 후속 구현 전에 원본 전체 권한, 결과 adapter, 문서 전체 sampling/aggregate budget, 오류 순서, source-qualified 식별자, 실제 frame 입력과 소유 경로를 고정한다. 통합 sampler 제공 여부와 Loader·Viewer의 실제 표시 성공은 별도 기록이다. broad global error, trim, split Face, Solid 인증을 추가하지 않는다. 현재 #1444 구현을 유지하며, 이 항목의 새 adapter·브라우저 검증은 UNSELECTED/UNRUN이다.
+
+
+## #1543 private execution contract selected (2026-10-11)
+
+Fixed installed author86b1d7aeba0591eda0d09e79225af6ed20bdf9e8. [Exact private contract](Loader-Paired-Material-Body-World-XYZ-Private-Selected-Contract) published before executable writers. Entire nativeWorldResult4/embeddedBody10/originalXYZmm/stagedX-Y-Z/nulls/qualifiedrefs/TRUErestrictedSolid+Worldmembership retained; actual typed matching REPORT only, Request private. Four authentic files2189519B/sign10 each. Root executes first bounded private flow and independent saved-file audit; public product API/profile/code/functions and composedUI/files remain UNRUN. Dedicated codec12171B a474a417/16MiB4M perpass with inverse451, selected five matching/seven codec controls. Existing #1561 remains planned next; #801 HELD.
