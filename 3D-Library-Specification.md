@@ -2253,3 +2253,6 @@ Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wi
 #1397 native0f49268→157436be exactlyadopted776c5f37→6f49d755; exact14paths/new12bytes/current45→46/fullREADME215332B+1454B. RootpureGit scoped audit passed, no actualnative/publicflow replay. IssueCLOSED atboundedreader scope; currentcomposed1254/674pending separate. [Closure](https://github.com/barocss/barocss/issues/1397#issuecomment-6103608229).
 
 [#1427](https://github.com/barocss/barocss/issues/1427) precreated from CAD1417 actualsavedwholeResult7. Originalsource+Model+Line/width/options, fullRuledModel3 andConvexFaceModel5 receipts, contextqualifiedWorldUVUsebindings retained. Actual9pins75408B/3whole+6DATA/15proposedpaths. Native6817bbae availability exists; scopedadoption/executableparent selectedbeforeconsumer. NewconsumerfunctionsUNRUN/no renderer/Solid/Extrude/generaloffset claim. [Detailed plan](Loader-Complete-Source-Line-Width-Face-Plan).
+
+
+#1427 dependency update: actualCAD1417 adopted07dcddff. PureGit checked exactnative/adoptedleaf6ab8d35e/SHA47fbc8af32032B and8publicnames, no function/build replay. Consumerauthorparent/functions remainUNRUN. Issuebody/detailWiki/roadmap updated; not newpubliccodec/renderer/FaceExtrude/Solid acceptance.
