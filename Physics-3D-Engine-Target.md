@@ -1,3 +1,7 @@
+## 2026-10-11: 다음 강체 소비자 계약 선택
+
+다음 HINGE2 World의 [상세 준비 선택](Physics-Hinge-Two-Body-Pair-World-Selected-Preparation)을 기존 #1179에 연결했다. 분리 보고14개×3경로의 통과와 실제1,200단계 World 품질은 다르다. 현재 exact native adoption 확인 전이며 World 결과는 미측정이다. 아래 범용 강체 목표·성능·접촉/관절 조합·Viewer·발행 기준은 유지한다.
+
 ## 2026-10-11: #1399 네이티브 검증 완료 — 월드 안정성 NO-GO
 
 SOURCE·별도 반복·실제 컴파일 경로의 필수 검증을 끝냈다. 마지막 소비자는 exit0/751.4979686249862s, stderr0으로 종료했다. 세 경로의9행 시작 검증은 통과했고, 실제 전체 JSON·raw와 최초 실패가 일치한다. **원래 월드 안정성은 NO-GO다.** ALIGNED960의 이동·기울기 실패, OFFSET315/YAW243의 유한 바닥 footprint 실패를 그대로 보존했다. 1200단계나 공개 엔진 통과가 아니다.
