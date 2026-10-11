@@ -2299,3 +2299,15 @@ No actual publicfunction/build/type/lint/artifact FIRSTfailure or retry. Private
 Integration alone reconciles exact14path delta into ALLthen-currentmaps/fullREADME, and records exact adoption. Native implementation complete; Issue remainsOPEN until bounded exact adoption/closure. Currentcomposed1254/674 UI/SaveOpen/recovery UNRUN, #801HELD. No productpush/PR/npm/deploy/release/GL/globalshape/Solid/manufacturing certificate. Root manages Wiki/roadmap; next independent prepared Loader1427 remainsplanned with full9pins/requestModelSourceFace contract.
 
 Actual native Issue: https://github.com/barocss/barocss/issues/1398#issuecomment-6103845138 ; ONE6746103660927.
+
+## Root exact local adoption audit and bounded closure — #1398
+
+Root pureGit verified exact Integration **e72716b0dff6b9cd34f8109870046e111b74d974 → 646ab8ee91a23cb762fb4d54f948cdde7c2c3585**, matches native6e6a91df→a570044e. Exact14paths/12newblobs byteidentical, ALLcurrent46dev+published pairs preserved→47/everyothermanifestfieldunchanged/fullcurrentREADME216786B+exact1671Bsuffix6765837f... . Actualsource/emittedFIRST16success15refusal31attempt19eligible/freshPID4/187strictDTS/5gates/pure22986values1641signedzeros remain completed native scope. Root did no function/provider/codec/build/type/browser replay for this audit. Current1254/674 UI·SaveOpen·recovery remainsUNRUN; #801HELD/noPRnpmrelease. This completes the bounded native/public CPU reader Issue, with composed acceptance tracked separately.
+
+Evidence1398-public-exact-adoption-audit.json, nativehandoff/firstlogs/full1068718B source-emitted summariesbyteSHAexact/allrawfilepins. Original firstfailure/staticcorrection/Wiki pushreject history retained. Root chooses next independent existing#1427; detailedprivate contract selects actualadopted6e6 clean12162/current46/9pins75408B/noDIST/Node22offlineinstall0 after lossless own502compiled recovery. No newduplicateIssue, public1427 remainsUNRUN.
+
+Issue was already CLOSED by Integration at2026-10-11T00:43:55Z when Root close command ran; Root adds its independently checked bounded closure record6103883271.
+
+## Loader1427 private 준비 시작
+
+실제6e6a91df/clean12162/current46/Node22offlineinstall0/ownDIST없음과 원본9파일75408B, SourceLinewidthFace7/Models3·3·5/전체 qualifiedbindings를 [코드전계약](Loader-Source-Line-Width-Face-Private-Selected-Contract)에 고정했다. 다음RootFIRST는3positive3native7codec/6decode15copy/max6whole/SAMEPROCESScold3zero-native이며 아직UNRUN. 완료된1397compiled502byteSHA losslessrecovery를 보존한 후자체tree재사용; live1398compiled512 유지. Public1427/GPU/Solid/Extrude는 미검증.

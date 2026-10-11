@@ -65,3 +65,7 @@ Canonical ALLstate repo:barocss/barocss titlequeries Loaderwidth and Loadersourc
 ## 사전 검증 설계 준비 완료
 
 [검토된 private readiness 초안](Loader-Source-Line-Width-Face-Private-Readiness-Draft). 원본 결과3개·DATA6개, native7/Request5/options6/Model3·3·5, Source namespace와 World/UV/Use 전체 binding을 유지한다. 예정 whole positive3/native 변조3/codec 거부7와 FIRST 중지·오류·파일 보존 기준을 작성했다. 실제 실행부모·최종 시작 계약과 모든 소비자 함수 실행은 UNRUN이다.
+
+## Private 작성 시작 계약 고정
+
+[최종 private계약6103883576](https://github.com/barocss/barocss/issues/1427#issuecomment-6103883576), [선택 명세](Loader-Source-Line-Width-Face-Private-Selected-Contract). 실제6e6a91df/clean12162tracked/ALL46maps/Node22offlinefrozeninstall0/ownDISTabsent/정확한원본9pins75408B. 완료된1397의 ignoredcompiled502개는 losslessarchive+EVERYrecoveredbyteSHA 검증 후 자체폴더를 재사용했다. 현재1398nativea570+live512는 유지한다. 소비자2/codec1을 동시에 작성하고 독립검토 후 RootFIRST. Private 실제함수는 아직UNRUN, public source/emitted/DTS/freshPID는 이후별도계약이다. 최초 externaldirGitinspection128 및 넓은32fileinventory는 코드전준비이며 정확한9donor만선택했다.
