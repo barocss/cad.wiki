@@ -39,6 +39,12 @@
 
 [선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
 
+## #826 다음 독립 구현: 연속체 kernel 검증
+
+[선택 계약](Physics-Soft-Continuum-Kernel-Selected-Contract)은 원래tet0의 에너지·gradient·결합2×2 XPBD를 먼저 검증한다. 단일 탐색 재질E1000Pa/nu.3이며 이전compliance에서 환산한 값이 아니다. 독립80/120자료,9affine·3correction·6native/2reference거절,정지 drift와성분/단위기준을 코드 전에 고정했다. Native kernel·독립Python·harness를3에이전트로 분리한다. 지금은 미실행이다.
+
+기존8×8/8×16 NO_GO와 원래125/384/604장면의 기준은 유지한다. Kernel이 통과해야 별도whole480계약을 시작한다. 이번 단계는 공개soft-body·480단계·GPU·Viewer·Box3D수준GO가 아니다. 공개1003–1006은PLANNED다. 강체1179/1489/1490과exactf401시작조건은 유지한다.
+
 ## #826 다음 준비: 저장된 변형 위치를 고정
 
 [저장 자료 위치 분석](Physics-Soft-Block-Budget-Strain-Localisation)에서 두 profile의 최대 신장이 같은edge263/node59·64(+X측면 중간층)에 있음을 확인했다.8반복은step122,16반복은step121이다. 모든22raw파일 해시·두profile4회stream 일치를 보존했고, 새World/솔버/reference실행은0이다. 원인은확정하지않았다. 다음모델계약은 원래rest부터 whole480steps를 검증하며 이edge/incidenttet의 같은시각 관찰도 필수로한다. 현재#826OPEN/1003–1006계획,1489/1490시작조건을유지한다.
