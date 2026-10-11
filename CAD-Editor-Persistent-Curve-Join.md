@@ -28,3 +28,25 @@ https://github.com/barocss/barocss/issues/1491#issuecomment-6106355140
 # #1491 fixture revision clarification before first gates
 
 The successful freshly authored readiness fixture has document revision13, left_asset revision2 and right_asset revision5. Preserve these actual original revisions exactly during Join; new generated asset starts0 and document advances14. The frozen prose original assets/revs0 was shorthand and is corrected here: no normalization or zeroing of original revisions. Exact fixture145225B SHA8ac0eb90eb46b317246e157a3748bbfd465dbbb8d49ce0e6a60d7ea9a3a6fdad, both complete native Sources72000B/Model16. Body IDsleft_body/right_body and geometryweighted_left/weighted_right, result7poles/domain[-3,5]/rightweightfactor0.5. Native report.numericEndpointCoincidence=false describes overall endpoints, not the already numerically shared parent join point. Native C0 D1 refusal is preserved. Scope, native APIs, limits, Source preservation, UI and acceptance remain unchanged.
+
+
+## Native implementation and actual owned UI qualification
+
+https://github.com/barocss/barocss/issues/1491#issuecomment-6106461638
+
+Native implementation and owned UI qualification complete for #1491. Integration adoption and current Root #1254/#674 acceptance remain separate.
+
+Clean native parent `120e4e1b43e0771bff8f18675879ebdbce47e4ad` → child `36d4886522bb924fcd838415847bb21b8ce14f0c`, branch `codex/cad-editor-curve-join`, exactly nine frozen owned paths. No shared product checkout changes.
+
+`prepareCurveJoin(rightBodyId)` joins the selected original Curve to another original Curve in explicit order. The compact Join Curves dialog calls the existing native `joinCurves` and whole-result validator. The generated native Source creates a new independent asset/body only after actual whole-document Viewer admission. Both complete original 72000B/Model16 Sources, asset revisions2/5, siblings and IDs remain unchanged. New asset revision0; document13→14. The selected left logical body and exact pole or absent-pole state remain current. Structural Undo removes the new inventory; Redo restores the same IDs with fresh references and revision highwater.
+
+First typecheck, library build and app build all exited0. First headed source flow001 (52174) and first headless public-compiled flow001 (52176) both passed five stages on the same clean child; both actual processes exited0 and pageErrors are empty. Actual UI Join creates a third asset/body, degree3/seven-pole Curve/domain[-3,5], native right-weight factor0.5. Native C0 join D1 refusal is preserved; report.numericEndpointCoincidence compares the result overall endpoints, not the shared parent join point.
+
+The flow checked actual Viewer commit/history, structural Undo/Redo, fresh qualified references, genuine native gap and different-degree refusal with fresh null-error baselines and retained corrective choice/accepted frame. Actual display4 Editor preflight BUDGET has no native cause; actual native assets4 and bodies16 limits retain native BUDGET causes. Layout1440/1000 keeps the same Canvas, camera and lifecycle. Actual Download, fresh-browser picker Open, independent joined Curve pole2 edit and second Download preserve both complete originals. Source first file SHA0fbf186248fc1be3a79cf3e4b539ad09a04c1551d43614ea1305e920cf358334; second SHA7e8fc51b533c52a4163f248fd42760ed96e21f57920791f307cf5e6f1930b603. The compiled checkpoint uses12 runtime/11 declaration entries, no source runtime fallback and public consumer diagnostics0.
+
+One genuine Curve Knot precondition plus body-only Join/history was isolated CPU/manual qualification, explicitly not actual Viewer acceptance for that body-only case. The main browser case retains the actual selected original pole. Native profile remains same degree1..3, parents2..16/result≤31, XYZ±10000, positive bounded weights, clamped domains and exact numeric shared endpoint; no reversal, snapping, gap bridge, G1/G2 or general wire/Solid topology.
+
+Current Editor dist76 files/1131916B was copied to external evidence and independently read again with identical bytes/hashes and unchanged paths/maps. Preserve readiness001 pre-native metafile-path ENOENT and readiness002 successful CPU proof; neither is a new engine failure or UI acceptance. No repeated old provider/recovery campaign, release, general Solid, higher-degree adapter, OS IME or allocation-counter claim.
+
+
+Final independent verification SHA2562c0c868b2f799d596fcf2a4c0d8076fa287c990c9d9a6306edfd4d74b5a2ed84 after ALL EXTERNAL WRITES STOPPED. Exact9owned/1948protected,394SDKsources/401outputs allmatch; publicmaps12/11/consumer0/noFallback. Immutable handoff-1491-36d48865.json SHA256a3c43666569a6dcc3fce7e9a8b0da74b8687727185372d89315d8f4aa6925ed2. Adoption/currentRoot acceptance remain pending.
