@@ -1,3 +1,7 @@
+## Current native result — 2026-10-11
+
+Native ac2c051b→97054d8e, exact15files/712insertions; [actual Issue receipt](https://github.com/barocss/barocss/issues/1427#issuecomment-6104301812). SOURCE/emitted/strict188DTS/five gates passed. Pure savedartifact FIRST1 auditbaselinepathbug preserved, narrow audit repair/retry1PASS0 (8489Object.is/87negativezero). Native implementation complete; exact scoped adoption pending. Full currentcomposed1254/674 UI/SaveOpen/recovery UNRUN;801HELD/publicationUNRUN.
+
 ## #1427 공개 구현 시작 계약 고정 — 2026-10-11
 
 [최종 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract), Issue6104098173. 실제 integrated authorac2c051b/clean owned branch/12199tracked/47→48maps/fullREADME218457+1899 suffix. PrivateFIRST0/wholeartifact0은 보존. Public source→5gates→publishedJS·strictDTS·새PID3·fullartifact순서는UNRUN. SDK2/verifier1/type+DATA10 세 작성자를 분리하고 Rootmetadata2/actualFIRST를 직렬 처리한다. 현재1254/674UNRUN,801HELD,Integrationsoledevelop/root/lock/policy.
@@ -101,3 +105,24 @@ Actual Issue: https://github.com/barocss/barocss/issues/1427#issuecomment-610400
 ## 공개 구현 준비
 
 [검토된 공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft). 전체Read4/native7/실제REPORT분리/readonly8limits20caps/World·Surface parameter와 dimensionlessUV·Source-qualifiedcontext/15paths9pins/12성공15거부27attempt15eligible/36+3refs를 구체화했다. Nativeerror 끝점1바이트 literal오류는 정적초안에서만 고치고 최초해시를 보존했다. 실제 public author·metadata·최종시작계약은 아직미선정, 공개함수·DTS·새PID·quota 실행은UNRUN이다.
+
+
+## #1427 public native implementation complete — exact adoption pending
+
+Final BEFORE-CODE [Issue6104098173](https://github.com/barocss/barocss/issues/1427#issuecomment-6104098173), Wiki9561508f1c694e45e240d970d02c573931ed68b8. Final selectedcontract22024B SHA8a9a3fa663fc2bff7b09ec406a25083b6887e3e4e51d81ef0fd7b8578255455c.
+
+Exact native **ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc → 97054d8ee460eaa0c428adbaf95086d8b2fafc50**, branch **codex/issue-1427-source-line-width-face-public**, clean managed checkout **/Users/user/.codex/worktrees/source-curve-interval-loader-1397/barocss**. ONEcommit/15ownedpaths. SDK2/verifier1/Actual responsibilities: SDK2, verifier1, type+DATA10, Rootmetadata2 =15. Three helpers wrote disjoint paths concurrently. Root ran actual FIRST, five gates, strictDTS, artifact audit and Git serially.
+
+Optional `@barocss/cad-interop/source-line-width-face` exports parse/read/Read/Error/DiagnosticCode. Exact Read4 native/validationReport/profile/sourceText, native7fields request/originalModel/originalCurve/ruled/face/bindings/report. Entire Models3·3·5, original/Ruled/Face sources and context qualification, real parents, World/UV/Use topology and12bindings retained. One matching whole-validator callsite per eligible input, actual REPORT copied separately. Mutable independent CPU copies; deeply frozen eight fixedlimits/twentycapabilities. Dedicated measured2MiB1M codec byteexact0a684ce5/old451 unchanged. Width5→8forward and separatewidth8reverse; source text, numeric negativezero4/4/76 and nullable state retained. No new width operation, renderer, source editor or serializer.
+
+Root SOURCE **FIRST0** before ownDIST, PID57184→actualnewPID57197; EMITTED **FIRST0** actual publishedJS PID68744→actualnewPID73546. EACH mode9primary+3freshchild=12success,15refusal,27attempt,15eligiblewhole. 36primary+3child mutable referencepairs all0/getter0. All three freshchild files admitted once each. Request3/coldModel3 remain DATA, not six extra native admissions. Nine originalpins75408B unchanged, whole3signed70574B rawbyte/SHAexact. Native validators perform real internal reconstruction; direct caller provider0 is not total internal work0.
+
+Full signed source/emitted summary is byte-identical370088B SHA **cafb8dae1cdacf3dbb855df5a89d1d78f0ee4f21aaafcaa6d4a545ef2a8cfa37**. Complete actual native/report/profile/sourceText, full Models/sources/WorldUVUse/bindings/quality retained. Three native controls have actual NATIVE→SourceLineWidthFaceError/OWNED exact message `Source Line width Face: Owned original context, width, full real parents, sources, World/UV/Use bindings, counts, quality or sizes changed`, no deepercause. Five early controls INPUT2/SCHEMA3; seven codecs. BOTH public RECORD quota controls actually BUDGET `Owned canonical JSON plus newline budget exceeded`; coupled-budget phase, no isolatedoccurrence-only claim. Each refusal preserves all accepted full values, signs, refs, DATA and files.
+
+Actual source198ownSOURCE/0DIST; emitted198ownDIST/0SOURCE, primary+newchild/zero runtimepeers/aliases/oldexamples. Actual strictselected188ownDTS, diagnostics0/sourcefallback0/all48published pairs available. Five affected CADbuild/type and Interopbuild/type/lint **FIRST0**.
+
+Pure saved-file artifact audit: **FIRST1**, TypeError at baseline maps lookup; baseline stores actual full manifest under `package`. Preserved firstscript00bce653/rawstderr/first-failure. Only baseline.maps→baseline.package.exports and baseline.publishedMaps→baseline.package.publishConfig.exports corrected, script712aa412; independent correctionreview. Pure audit **retry1 PASS0**, 8489Object.is comparisons/87negativezero comparisons. No product, native, codec, provider, function, build/type replay in this repair. Earlier wrong default donor discovered by Root statically and corrected before FIRST; firstdraft1df4 preserved. Previous static review missed baselinefield mismatch, now recorded honestly. Other earlier draft TypeError/missingexecute/guessedfile lookup failures remain preserved separately.
+
+ALL12197unownedtrackedSHA unchanged. Exact15ownedfilepins pre→final→commitblobs equal. PriorALL47development/published maps preserved→48, othermanifestfields unchanged. FULLREADME218457B prefix +exact1899B suffix2871b918 preserved. Actual518generatedCAD/Interop files allbyteSHA checked and KEPT LIVE. Nativehandoff and everyrawcommand/firstfailure/repair/source-emitted summary/graph/types/pins/audit under evidence-loader-forward-plans/1427-public-*.
+
+ONE6746103903114 updated in place. Integration alone adopts exact15path delta into then-current full maps/README and records exact merge SHA. Native complete; Issue remainsOPEN pending scoped adoption/closure. Current composed1254/674 UI/SaveOpen/recovery UNRUN; #801 HELD. No productpush/PR/npm/deploy/release/Solid/global/manufacturing acceptance. Next existing#1383 actual source-only author e7bd5b93/12201tracked/current47/install0/ownDISTabsent, private contract before code; #1444 precreated plannedwhole3+editDATA2. Planner receives major results only.
