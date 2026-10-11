@@ -1,3 +1,7 @@
+# Owner implementation partition amendment — #1453
+
+2026-10-11, before root compiler edits. Product paths, grammar/API/IR/work/budgets unchanged. Parser helper owns ONLY expression-parser.ts and source-ast.ts. Root takes model-compiler.ts in addition to index/README and implements Source3 dispatch/options/diagnostics and private whole-success measurement/settling directly in that file. Semantic helper still owns function-quantity-semantics.ts/semantic-model.ts/parameter-semantics.ts and exact IR3 work initialization; no settleCadFunctionSuccess export/import is needed. This replaces only the old settling seam/path assignment. No new product file. The full-success signedzero+newline UTF16/UTF8/own-occurrence fixedpoint rules remain identical. Helpers preserve one another's files. No Source3 runtime/build has run.
+
 # Owner-selected frozen Source3 pure quantity functions — #1453
 
 2026-10-11. CAD2 selects existing1453 under542 after1442 actual native/adopted completion. Immutable clean native parent fe946c36d33afcfdd9ef595cbd879b8d004f48a6; actual1442 local adoption705ea16d17d23492900b92b3ff1e19e07125ef01. New isolated local branch codex/cad2-source3-quantity-functions in the same preserved worktree. This owner header overrides all proposal/historical alternatives below. No product edits or execution occurred before freeze. No approval gate.
