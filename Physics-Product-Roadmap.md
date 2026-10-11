@@ -1,3 +1,11 @@
+## 2026-10-11: 다음 #1179 관절 소비자 계약 고정 후 병렬 구현 시작
+
+이미 채택된 #1349의 provider71개 경로·mode·blob이 native/adoption/current base와 같음을 확인했다. 새 격리 경로 `physics-hinge-motor-1179/barocss`, 기준 `c8bb228130069d0597cd575d551862de460af9b5`다. 기존 추적 파일12,169개를 유지하는 before-code 계약을 `dfb42d1b`에서 고정했다. Root의 harness helper·저장 한도 계약은 `d7edc76d`에서 별도로 고정했다. [전체 구현 계약](Physics-Hinge-Motor-Report-Contract), [이슈 기록](https://github.com/barocss/barocss/issues/1179#issuecomment-6103939621).
+
+에이전트 3개가 단계/보고/복사 모듈, 고정 입력·소비자·제어 검사, 독립 참조·프로토콜을 나눠 작성한다. Root는 bundle·타입·소스 고정·실제 빌드 산출물·실행·증거를 맡는다. 코드 작성 중에는 import·parser·AST·빌드·참조·물리 계산을 실행하지 않는다. 실제 전체 소스를 다시 고정한 뒤 첫 빌드와 소비자 검증을 실행한다.
+
+원본 genuine 입력을 첫 고정 사례로 유지한다. 실제 provider의 source-before 전체6,448B SHAefce08bd…와 Git blob을 확인했고, 첫208B SHA4ba656b4…를 새 소비자 입력과 물리 호출 전에 비교한다. 원래 after 결과를 새 예상의 초기값으로 쓰지 않는다.14개 사례와 별도 helper/control 호출 수, signed work, strict cap, callback/미도달 상태/오류와 raw208B frame/24B command를 명시했다. 예상 cap 거절은 report 의미 검증이며 accepted World GO가 아니다. 아직 새 수치 결과는 없다. #1399의 정확한 채택 대기와 이 독립 구현을 구분한다.
+
 ## 2026-10-11: #1399 네이티브 검증 완료 — 월드 안정성 NO-GO
 
 SOURCE·별도 반복·실제 컴파일 경로의 필수 검증을 끝냈다. 마지막 소비자는 exit0/751.4979686249862s, stderr0으로 종료했다. 세 경로의9행 시작 검증은 통과했고, 실제 전체 JSON·raw와 최초 실패가 일치한다. **원래 월드 안정성은 NO-GO다.** ALIGNED960의 이동·기울기 실패, OFFSET315/YAW243의 유한 바닥 footprint 실패를 그대로 보존했다. 1200단계나 공개 엔진 통과가 아니다.

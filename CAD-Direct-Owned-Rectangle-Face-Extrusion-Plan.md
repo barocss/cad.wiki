@@ -488,3 +488,16 @@ MAIN request12129/result332685 bytes; distance12 result332621.80 output artifact
 This is native completion only. Serial Integration adoption and later renderer/Loader/current-root/UI/SaveOpen/recovery/publication remain separate. The initial profile is forward natural degree1 unit-weight XY rectangle at Z0, positive-X/+Y chart, explicit positive-Z distance. Reverse/general planes/trim/holes/directions, Graph, Body/Solid and material properties are outside this leaf. Parent534 remains open. Integration may adopt this exact immutable single-commit delta immediately and send the local commit/head.
 
 [Native completion](https://github.com/barocss/barocss/issues/1433#issuecomment-6103882049). Actual local adoption remains pending.
+
+
+#1433 local adoption verified
+
+Integration adopted the exact single-commit native range `6817bbaefc5eb9861206cce0c47f0ce07abbd948` → `6eff873bbd1a6ae39ab03d26a83353c50b886925` at local develop `fd0def8e1a2c55ecfa66daf5116347c37185ba4b`. Actual acknowledgement was received. Fixed local Git confirms both new files match native bytes, exact additive README/index suffixes are present and all nine inherited providers remain unchanged. All13 checks pass in `/Users/user/.barocss-ai/v3/evidence-direct-face-extrusion-cad2/adoption.json`. No native flow was repeated for adoption.
+
+FIRST build and ONE real flow passed0/0 without failure or retry. Direct full forward rectangle Face height10→ONLY12 retains original input, twelve maps, four ruled receipts, six actual Parametric Faces/full Model5 sources and twelve full boundary proofs. Both cases accept8 vertices,12 edges,6 Faces,8 links,24 arcs and no free boundaries.33 refusals include18 OWNED, getter0 and full prior-data/file retention. The existing private parser reads the authored minimal Face recipe before a real complete rebuild; the full API request/result stays separate. Valid request/result overflow witnesses remain untested.
+
+This closes only the forward unit-weight natural degree1 XY rectangle/+Z seeded extrusion leaf. Closed abstract incidence does not certify embedding, self-intersection, inside/outside or Solid. Diagnostic5000→6000mm³ is not a volume certificate. Parent534 remains open. General planes/directions/reverse/trim/holes, Graph, material, manufacturing and later renderer/Loader/current-root/UI/SaveOpen/recovery/publication remain separate.
+
+The observed Integration stream-disconnection was recovered with the same pending native scope. It was not a native product failure and did not create a duplicate adoption. Native evidence and branch remain intact. Independently frozen1426 continues with both original Surface UVs. [Native completion](https://github.com/barocss/barocss/issues/1433#issuecomment-6103882049).
+
+[Verified adoption](https://github.com/barocss/barocss/issues/1433#issuecomment-6104005155). Both verification notices were tool-accepted.
