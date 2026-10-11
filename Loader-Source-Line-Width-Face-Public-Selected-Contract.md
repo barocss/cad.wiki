@@ -1,3 +1,13 @@
+## #1427 bounded completion: exact local adoption verified
+
+Native **ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc → 97054d8ee460eaa0c428adbaf95086d8b2fafc50**. Actual local adoption **ff21085e2a7394ebb54056f675c64123e8da4365 → 515aabfe4b848f9eb6e9e45ba94b1e21724bfce7**. Root inspected immutable Git blobs: exact15path delta,13new files byte-exact, ALL47development/published maps retained→48, othermanifest fields unchanged, FULL218457B README prefix+exact1899B suffix. Actualaudit1427-public-exact-adoption-audit.json. Integration reported scoped adoption; transport stream failure did not replay product work.
+
+Actual native author SOURCE and emitted FIRST0 each12success15refusal27attempt15eligible/getter0/newPID3/36+3independent mutable pairs. Full370088B signed summaries byte/SHA identical. Own198SOURCE or198DIST/188strictDTS diagnostics0/no sourcefallback/five affectedgates FIRST0. Pure artifact FIRST1 wrong baseline lookup retained; ONLY audit map-path repair retry1PASS0/8489Object.is/87negativezeros. Every15ownedpin/12197unownedtrackedSHA/nineoriginal75408B/518compiledfiles preserved. Exact adoption check is a pure Git/file audit; no additional native/provider/build/browser campaign was run or inferred.
+
+This saved whole Source Line width Face reader Issue meets its bounded native and exact-adoption criteria. Full Read4/native7/Models3·3·5/WorldUVUse/source-qualified bindings and original reports remain authoritative. Composed #1254/#674 UI/SaveOpen/recovery remains UNRUN; #801 HELD. npm/PR/deployment/release and renderer/globalSolid/manufacturing scopes remain separate. ONE6746103903114 is updated in place. Root continues existing #1383 private actual Pixi3D flow; planned #1450 complete Split Body reader retains its own start contract.
+
+Historical pending and before-code records below remain as history.
+
 ## Current native result — 2026-10-11
 
 Native ac2c051b→97054d8e, exact15files/712insertions; [actual Issue receipt](https://github.com/barocss/barocss/issues/1427#issuecomment-6104301812). SOURCE/emitted/strict188DTS/five gates passed. Pure savedartifact FIRST1 auditbaselinepathbug preserved, narrow audit repair/retry1PASS0 (8489Object.is/87negativezero). Native implementation complete; exact scoped adoption pending. Full currentcomposed1254/674 UI/SaveOpen/recovery UNRUN;801HELD/publicationUNRUN.
