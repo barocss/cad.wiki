@@ -2246,3 +2246,10 @@ Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wi
 #1397 native0f49268→157436be is complete at14ownedpaths. Source and actualpublishedJS each16success15refusal/actualfreshPID4,186strictDTS/fivegates0; full30769value1816numeric-0 audit. Read4/fullnative8 and2MiB1M remain bounded copiedCPU data. Exactaggregateadoption pending; currentcomposed1254/674UNRUN and801HELD separate. [Native record](https://github.com/barocss/barocss/issues/1397#issuecomment-6103574823).
 
 #1398 selectedprivatebeforecode uses actualclean0f492/current44/12102 hashes, offlineNode22install0, ownDISTabsent after lossless494compiled archive. Fourwhole+threefixednative+sevencodec/8decode19copy/sameprocesscold0native planned; exactC0originalText+4.000 and actualoriginalDegree/targetDegree. Two disjoint external writers, RootactualFIRST afterstaticSTOP. Publicreader/emitted/DTS/freshprocess remainUNRUN. Detailed contract [Curve elevation plan](Loader-Complete-Source-Curve-Degree-Elevation-Plan).
+
+
+## Loader #1397 exact closure and #1427 planned follow-up
+
+#1397 native0f49268→157436be exactlyadopted776c5f37→6f49d755; exact14paths/new12bytes/current45→46/fullREADME215332B+1454B. RootpureGit scoped audit passed, no actualnative/publicflow replay. IssueCLOSED atboundedreader scope; currentcomposed1254/674pending separate. [Closure](https://github.com/barocss/barocss/issues/1397#issuecomment-6103608229).
+
+[#1427](https://github.com/barocss/barocss/issues/1427) precreated from CAD1417 actualsavedwholeResult7. Originalsource+Model+Line/width/options, fullRuledModel3 andConvexFaceModel5 receipts, contextqualifiedWorldUVUsebindings retained. Actual9pins75408B/3whole+6DATA/15proposedpaths. Native6817bbae availability exists; scopedadoption/executableparent selectedbeforeconsumer. NewconsumerfunctionsUNRUN/no renderer/Solid/Extrude/generaloffset claim. [Detailed plan](Loader-Complete-Source-Line-Width-Face-Plan).

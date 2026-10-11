@@ -6,7 +6,7 @@ Tracked Issue: https://github.com/barocss/barocss/issues/1397
 
 ## State and actual user gap
 
-PLANNED; no new Loader/private/public reader acceptance has run. A caller can later read a saved complete CAD operation result and keep original/candidate source, full Models, geometry, provenance and actual independent validation report as owned CPU data. Source/native adoption is available; it is not a consumer or renderer pass. Root owns this planned Issue and its Wiki. This is a detailed planned contract. The executable start and final public contract must be fixed before implementation.
+CURRENT: bounded reader CLOSED after actual native checks and scoped exact adoption at6f49d755. Current composed1254/674checks remainpending. The following initial planned descriptions are retained history. A caller can later read a saved complete CAD operation result and keep original/candidate source, full Models, geometry, provenance and actual independent validation report as owned CPU data. Source/native adoption is available; it is not a consumer or renderer pass. Root owns this planned Issue and its Wiki. This is a detailed planned contract. The executable start and final public contract must be fixed before implementation.
 
 Actual CAD #1378 native `413df48a5b9f5fe13f949115261d97221a512050 → 2e8c683447e9aae289008061d1e2b57b4d35c335` is adopted at `0f17e67278e128f47c6fae03e0a621894f54f264`. Read-only Git checks confirm actual native/adopted leaf `73de3b68683f740c04eec3f47ec68fc18c765f28` / SHA256 `42c1347be0572b64b058e7c812368b2ff083abf9f0a7b72469f33d98957dae4b` byte equality and public index runtime/type exports. The immutable installed Babylon parentdc133 contains interval source; degree elevation is read from its exact Git adoption/native blobs, not asserted present in that older checked-out source. Root chooses a new clean parent with the actual required leaf/helper/barrel/source closure before implementation.
 
@@ -606,3 +606,16 @@ Native handoff sent to Integration; exact aggregate adoption receipt pending. Pr
 Next existing #1398 prepared in parallel: original8pins144846B checked, C0 original degree token is +4.000 (not old proposed4); planned mutants are source-derived, not yet measured. Completed own1390 ignored494 outputs were losslessly archived/recovered with every bytes/SHA before Root removed only owned DIST. Separate clean1398 branch at actual0f492, Node22offlinefrozen install0/baseline12102/current44/ownDISTabsent. Before-code private Issue/Wiki contract will precede disjoint external codec/consumer writes.
 
 Native Issue record: https://github.com/barocss/barocss/issues/1397#issuecomment-6103574823
+
+
+# #1397 bounded native reader closure and exact adoption
+
+Native **0f49268ae9be87debb3a8c290c34ab6189b8f762 → 157436be7c882446d57cb0d05c5361518e735186** was exactly adopted into local develop at **776c5f37a6765e35592f174cd2494d2514937b72 → 6f49d75517638d6664d0abde3348c4866ebbfa7f**. Integration notification received; Root independently compared immutable aggregate Git blobs without replaying providers/APIs/builds/types. Exact14paths/new12filebytes+SHA match. ALLcurrent45development/published entries including Loft/Babylon preserved→46, every othermanifest field unchanged, FULLcurrent215332B README+1454B exact suffix. Receipt1397-public-exact-adoption-audit.json.
+
+Actual native source/publishedJS each16success15refusal/31attempt19eligible, freshPID4saved-file reads/66primary+6child refs0/getter0, five affected gates0/186strictDTS0diagnostics0fallback, full30769values1816numeric-0 source-emitted audit0 were recorded in6103574823. Original8files203603B and nativecold4 per mode byteexact; signed boundaries/fullnative8/report/sourceModels/stages/maps/D1/nullableC0/oracle-editDATA retained. No public FIRST failure/retry, preparatory ENOENT/static corrections remain explicit history.
+
+This closes only the bounded authored reader and scoped exact adoption. Required current-composed UI/SaveOpen/recovery checks remain UNRUN/pending in1254/674; no renderer/Solid/globalshape/manufacturing/publication certification or native function replay is inferred from this Git audit. SAME #674 comment6101447351 preserves private/native/closure histories in place. #801 HELD, no productpush/PR/npm/release.
+
+Next existing #1398 is selected and external codec/consumer writing concurrently under beforecode6103581295/Wikiedd6172. Future #1427 complete saved Source Line width Face reader is precreated with actual9originalpins75408B, nativefullResult7/three source contexts/RuledModel3/ConvexFaceModel5 and three whole positives; all consumer execution stillUNRUN. Root directly maintains detailed Wiki/roadmap; Planner receives creation/major result only.
+
+Closure record: https://github.com/barocss/barocss/issues/1397#issuecomment-6103608229
