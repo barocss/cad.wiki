@@ -1,0 +1,32 @@
+# #1512 immutable native code availability — actual GPU milestone remains open
+
+Clean accepted parent1ce68ccd528df49d8fddd62ad2b499e3f520379c -> SINGLE clean child3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d, branchcodex/gpu-webgpu-primitive-vertical at /Users/user/.barocss-ai/v3/wt/gpu-webgpu-primitive-vertical. Exactly SIX before-code frozen GPU/example paths,973 insertions/no deletions. Native API/source implementation is available. This is NOT actual WebGPU backend qualification, Issue/milestone completion, consumer display or release. No root merge/product push/PR/default switch performed.
+
+Before-code Issue receipt6107094962/Wiki native1cb974e published73fac1b. Root owned platform/preparation/runtime/final evidence; three existing helpers independently owned WGSL leaf, additive barrel/README and new qualifier; later read-only review/private browser preparation did not overlap product writers. easylogic GitHub and author/committer easylogic <cyberuls@gmail.com> checked before records/commit.
+
+## Implemented bounded route
+
+Opt-in mountPrimitiveBackendViewport with explicit webgpu/webgl2/auto, common frame0/scene2 ONE qualified native Surface, explicit camera, optional legacy numeric MeshMaterial and existing MeshLighting. Genuine saved rational Source0 and unchanged CAD/preflight/WebGL2 providers. Typed WGSL lowerer reconstructs original legacy source/IR and preserves source/F64 separately from derived f32; frame/material ABI160/64 bytes, explicit bind/pipeline layouts. One indexedtriangle pipeline, original normal/color/light semantics, depth conversion[-1,1]->[0,1], RGBA/BGRA unorm/offscreenr32uint identity/depth24plus, intended top-leftRGBA readback and actual raster identity pick. Host selected qualified ref remains separate from click evidence.
+
+Async device/pipeline/submission/error scopes/map path, actual limit admission, bounded10s waits, serial candidate/readback, original-frame re-admission, accepted recovery/terminalloss/idempotentcleanup and explicit freshcanvas startup fallback are implemented in source. These hardware/lifetime/recovery behaviors are UNRUN. WebGL2 renderer remains unchanged; fallback pick explicitly UNSUPPORTED. No Curves/particles/cloth/texture/nativeUV/discrete/multi-Surface/general-scene/multi-light support inferred.
+
+## Exact executed gates and first failures
+
+FIRST affected GPU build exit2: duplicate merged DiagnosticCode value/type barrel reexport and nullable accepted resource in async recovery. Additive-only repairs; repair build1 exit0, concrete admission/lifecycle review repairs then repair build2 exit0 and final changed-core build exit0. No optional broad test campaign. FIRST qualifier syntax0. ONE actual source/emitted/API/fulloriginalfile/cold flow FIRST0:10 admissions,34 refusals,getters0,actual raw reflection2,DOM reads0,153 runtime exports (148 preserved+5),9 type names,6 genuine fresh-process cold rows.505 fixed actual source inputs; old GPU/CAD dependencies/barrel prefix/manifest preserved. Original rational and edited pole sources recompile/tessellate5x5, full original model/mm/weights/knots/qualified refs/material/overrides and signs separate from mutable derivedF32/IR/WGSL/packed views. Actual16uniform ABI edge and f32/default/override/prototype-profile/reflection refusals recorded. Full source/prepared/WGSL files retained across refusals.
+
+FIRST flow result125050 bytes, SHA2569f4637564e181145f84c07fb5553e44809b0909439bb9fcf68020448a486f8e4. Rerun after affected build:
+node22 examples/gpu-scene/webgpu-primitive-vertical-flow.mjs --output ABS_FRESH_DIRECTORY
+
+Static reviews repaired omitted unused material auto-layout, subnormal light normalization, local/raw reflection boundary, allocation/configuration error scopes, late pipeline reference, out-of-band canvas resize/mount capture and resolved uniforms requiring actual own finite Number. No GPU failure/pass is inferred from these static findings. ValidWGSL64KiB/result2MiB/device limits/resource caps/asyncrecovery remain unforced, not fabricated saturation/driver evidence.
+
+## Actual gate blocked and useful prepared author flow
+
+Fresh supported CUA getTab SAME http://127.0.0.1:52215/ viaiab denied: admin-enforced policy could not be verified, access not granted. No tab handle/docs/device query/live console/screen obtained. No server state inferred. Earlier manual/historical success preserved; current denial is not a global permission guarantee. No alternate origin/port/browser/tool/CLI/CDP/proxy/server navigation or denial workaround; no retry until actual resolution. ActualWGSLcompile/pipeline/render/pixels/physicalhitmiss/retention/fallback/loss/ownedcleanup comparison remain UNRUN. No supported device/browser is asserted.
+
+Private future same-scene author artifact prepared at evidence-webgpu-primitive-vertical-gpu/browser.prepared/index.html with browser-gpu.mjs/browser-cad.mjs. Actual owned source bundles507 inputs/module syntax0; no navigation or server. Controls cover material/camera/light/pose/whole CAD source, trusted physical pick/select/clear, explicit WebGL2 baseline, declared pixel-window observations, genuine invalid-near retention, signed originals save/source-recompile/remount. Same-page reopen explicitly NOT fresh browser process; expectedColorPass NOT_ASSERTED; screen/liveconsole require real Root capture. Template/private artifact is preparation, not public product editor or browser acceptance.
+
+## Immutable handoff and next gates
+
+Exact paths/modes/Git blobs/SHA256/gates/results in /Users/user/.barocss-ai/v3/evidence-webgpu-primitive-vertical-gpu/immutable-handoff.json. Original first failure/build/flow/native/public/head/source graph retained. Sole Integration may serially reconcile this available exact delta under current merge-first authorization, preserving dirty render/package/kiosk and current additions. Record actual adopted parent/head/fullpath status separately; do not close #1512/milestone1 because source/build/CPU qualified. Send exact availability notice after actual adoption. No actual named consumer has selected this opt-in profile yet; no held-owner wake inferred.
+
+GPU remains owner of the real device/browser/screen WebGPU-vs-WebGL2 ONE flow once actual policy support is restored. #1184 resource join prepared/control checkpoint receipt6107144438 remains intact; its separate CPU contract is a ready bounded authoring candidate after priority code availability, independent of the unresolved browser gate. Preserve #629/userhosts/Release0.12.2/no publication.

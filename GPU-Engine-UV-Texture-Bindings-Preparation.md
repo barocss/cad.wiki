@@ -1,6 +1,6 @@
 # Authored EngineUV texture resource join preparation
 
-Owner Execute GPU; existing parent #1184 / #660. Status PLANNED: #1508 native qualification is complete at ff2934dd/receipt6106934096; actual serial adoption is still required. This page proposes the next CPU composition stage, not an available binding API. Current accepted fixed catalog and numeric Material controls are separate; #1508 declares an authoring alias and produces trusted text, without a resource join. No GL prerequisite is asserted for future CPU implementation.
+Owner Execute GPU; existing parent #1184 / #660. Status PLANNED and priority-checkpointed: #1508 native ff2934dd/receipt6106934096 is actually adopted at1ce68ccd; root audit6107037818. #1512 is now highest-priority implementation; this exact joint service remains prepared, not available. This page proposes the next CPU composition stage, not an available binding API. Current accepted fixed catalog and numeric Material controls are separate; #1508 declares an authoring alias and produces trusted text, without a resource join. No GL prerequisite is asserted for future CPU implementation.
 
 ## Existing capabilities and minimum gap
 
@@ -38,7 +38,7 @@ Native CPU source/catalog composition -> serial adoption -> actual consumer -> a
 
 ## Detailed contract decisions after independent provider review
 
-Still PLANNED pending actual #1508 adoption and a clean implementation claim. Exact proposed runtime exports: prepareEngineUVTextureMaterialBindings, EngineUVTextureMaterialBindingsError, EngineUVTextureMaterialBindingsDiagnosticCode. Exact proposed types: EngineUVTextureMaterialBindingV0, EngineUVTextureMaterialBindingsV0, EngineUVTextureMaterialSamplerBinding, PreparedEngineUVTextureMaterialBindings and the same DiagnosticCode alias. Existing public unions/binders/compiler/private helper/renderer remain unchanged.
+Still PLANNED pending its before-code implementation claim after the #1512 priority checkpoint. Actual #1508 adoption is confirmed in the dated receipt below. Exact proposed runtime exports: prepareEngineUVTextureMaterialBindings, EngineUVTextureMaterialBindingsError, EngineUVTextureMaterialBindingsDiagnosticCode. Exact proposed types: EngineUVTextureMaterialBindingV0, EngineUVTextureMaterialBindingsV0, EngineUVTextureMaterialSamplerBinding, PreparedEngineUVTextureMaterialBindings and the same DiagnosticCode alias. Existing public unions/binders/compiler/private helper/renderer remain unchanged.
 
 Exact resolved wrapper: `{materialId, binding:{material:EngineUVTextureMaterialIR, uniforms:Record<string,number>}}`; lowered wrapper `{materialId, lowered:LoweredEngineUVTextureMaterial}`. Original entry remains exact3 materialId/material/uniforms; companion exact4; prepared exact8 previously listed. Sampler mapping exact4 materialId/name/textureId/glslName. Returned provider scene/textures/pixelBytes are reused, not re-admitted or recursively frozen through typed views.
 
@@ -52,7 +52,7 @@ Exact proposed authored caps: entries8, aggregate original source65536 UTF16 uni
 
 Error contract: exact code map INPUT/VERSION/BUDGET/REFERENCE/UNIFORM/MATERIAL/TEXTURE/SCENE; bounded prefix/message1024. Local errors no cause; own reflective operations narrowly caught into FRESH INPUT with exact own cause including branded errors/undefined, local shape/work guards outside catch. Material provider direct BUDGET maps BUDGET, otherwise MATERIAL; retain actual error/cause/diagnostic chain. Texture provider SCENE/BUDGET/REFERENCE retain classification, otherwise TEXTURE; retain actual provider error/cause. No invented source offsets. New-leaf own-data reflection guarantees do not rewrite inherited provider internals.
 
-Pending before implementation: record actual adopted1508 parent/fullpath receipt; claim the exact four isolated paths and complete before-code Issue/Wiki freeze; choose fresh evidence folder and final ONE source/API/file/cold qualifier inputs. Root owns new leaf/final evidence, helper owns additive index/docs, another helper owns new qualifier, independent review read-only. Existing protected claims stay in place. No new permanent Work or Planner assignment gate.
+Pending before implementation: preserve confirmed adopted1508 parent/fullpath receipt6107037818; claim the exact four isolated paths and complete before-code Issue/Wiki freeze; choose fresh evidence folder and final ONE source/API/file/cold qualifier inputs. Root owns new leaf/final evidence, helper owns additive index/docs, another helper owns new qualifier, independent review read-only. Existing protected claims stay in place. No new permanent Work or Planner assignment gate.
 
 ## Accepted provider and priority checkpoint 2026-10-11
 
