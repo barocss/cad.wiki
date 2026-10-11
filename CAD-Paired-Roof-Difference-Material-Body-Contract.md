@@ -346,3 +346,325 @@ Native `01b310b75bf41746ae410c2fbde14903522b369a`: affected build exit0/ONE prim
 Independent source review traced old interval extraction: prior candidate [-.25,.5] takes a second native relative cut at3/5. A candidate [-1,-.25] retains the original start and uses only insertion alpha3/8 and complement5/8. All ideal/current native coefficient and height calculations are dyadic. Root runs one bounded saved-source fixture diagnostic (section/A/B/material/owned/newPROFILE), not a replacement for the whole source lifecycle. No inherited provider/q/cap changes.
 
 The targeted saved-source probe passed all six actual call sites: section, A Faces, B Faces, material Body, full owned parent validation and new difference PROFILE refusal. It is a fixture diagnostic only. Recipe interval is [-1,-.25]; original endpoints and native insertion alpha3/8 are retained. Same primary source flow retry3 remains pending.
+
+
+## Native completion
+
+# #1544 native strictly positive paired-roof difference Body
+
+Parent `43a0879595e333776327d56b4cbaa39266a12818`; native `8a306dbd45ec9b5840da775a7e17155255b87c22`. Affected build and one source lifecycle exit0. Integration adoption pending.
+Six owned paths; 42 inherited source hashes unchanged. 438 emitted files; 430 unchanged inherited runtime files; 199 output artifacts.
+
+Both complete operand Bodies retained. New original-B two-cut band, three actual Ruled/natural closures and new8V/12E/6F/24Use graph. Raw local floor retained; global floor imported in reverse once. Whole six source images, native curve/UV bindings, eight vertex links, injective variable-floor map, positive Jacobian and exact operand volume conservation.
+
+Restricted common-footprint/unit-axis/constant-positive-weight profile. The whole Bernstein roof gap must be strictly positive. Pinched and crossing roofs, general Boolean, arbitrary Body queries, rendering, manufacturing and release are outside this receipt. Same q200k/GCD200k/8192-bit limits, no root Float conversion. Full8/16MiB JSON and4M own-value caps are refusal envelopes, not fit guarantees.
+
+Executed summary:
+```json
+{
+  "schema": "paired-roof-difference-body-demo",
+  "version": 0,
+  "nativeParent": "43a0879595e333776327d56b4cbaa39266a12818",
+  "operation": "regularized-upper-minus-lower",
+  "runtimeNames": [
+    "buildPairedRoofDifferenceBody",
+    "validatePairedRoofDifferenceBody",
+    "PairedRoofDifferenceBodyError",
+    "PairedRoofDifferenceBodyDiagnosticCode"
+  ],
+  "typeNames": [
+    "PairedRoofDifferenceBodyRequest",
+    "PairedRoofDifferenceBodyOptions",
+    "PairedRoofDifferenceBodyReport",
+    "PairedRoofDifferenceBodyResult"
+  ],
+  "resultHash": "15a59fb164d08cbffcd11e5be9c320b088be928a857c2642503f97b79d91f5fa",
+  "actualExactVolumesMM3": {
+    "lower": {
+      "numerator": "27",
+      "denominator": "40"
+    },
+    "upper": {
+      "numerator": "261",
+      "denominator": "320"
+    },
+    "difference": {
+      "numerator": "9",
+      "denominator": "64"
+    }
+  },
+  "expectedExactVolumesMM3": [
+    "27/40",
+    "261/320",
+    "9/64"
+  ],
+  "conservationResidual": {
+    "numerator": "0",
+    "denominator": "1"
+  },
+  "directCounts": {
+    "parentValidationCount": 2,
+    "bandWorldCurveValidationCount": 2,
+    "bandUVCurveValidationCount": 2,
+    "bandModelAdoptionCount": 1,
+    "ruledSurfaceBuildCount": 3,
+    "parametricFaceBuildCount": 3,
+    "faceModelAdoptionCount": 3,
+    "constructorDelegationCount": 16,
+    "observationCount": 24,
+    "curveD0AttemptCount": 72,
+    "curveD1AttemptCount": 0,
+    "surfaceD0AttemptCount": 0,
+    "surfaceD1AttemptCount": 0,
+    "sourceCompilationCount": 0,
+    "rationalFloatConversionCount": 0
+  },
+  "rationalCounts": {
+    "operations": 155305,
+    "gcdSteps": 30305,
+    "floatSearchSteps": 0,
+    "floatConversions": 0,
+    "maximumObservedBits": 17
+  },
+  "additionalDemoWork": {
+    "sectionBuilds": 8,
+    "aBuilds": 8,
+    "bBuilds": 8,
+    "materialBuilds": 8,
+    "materialOwnedCalls": 8,
+    "differenceBuilds": 16,
+    "differenceOwnedCalls": 31,
+    "editorCalls": 2,
+    "editorOwnedCalls": 2,
+    "coldCompiles": 51,
+    "endpointCurveD0Oracles": 72,
+    "publicBuilds": 1,
+    "publicOwnedCalls": 1
+  },
+  "independentExactArithmetic": {
+    "operations": 20752,
+    "maximumBits": 1075,
+    "comparisons": 1588
+  },
+  "mainEditorChangedFields": 6,
+  "mainEditorPatches": 6,
+  "unchangedBSourceHash": "f15f51a75e9bc239fa58c9545f43210c2736b5f3556a114c5dd378b9299506eb",
+  "unchangedBModelHash": "86a99a9e206b729caeea2eb0cf2fa0eb3f8f9ad9b3e37ba294e5e55ab52abc30",
+  "reservedIds": 127,
+  "graphCounts": {
+    "vertices": 8,
+    "edges": 12,
+    "faces": 6,
+    "uses": 24,
+    "edgePairs": 12,
+    "vertexLinks": 8
+  },
+  "sourceModelsRetained": {
+    "operands": 2,
+    "originalTrimmedModel8": 4,
+    "bandModel5": 1,
+    "ruledModel3": 3,
+    "naturalFaceModel5": 3
+  },
+  "wholeSixSourceImages": true,
+  "exactSourceDefinedOccupiedRegion": true,
+  "oneFloorImportReversal": true,
+  "fullColdReconstruction": true,
+  "independentOnceOwnedMain": true,
+  "currentPublicEight": true,
+  "noCallerAliases": true,
+  "acceptedObjectAndFileRetention": true,
+  "genuineControls": {
+    "pinch": {
+      "name": "PairedRoofDifferenceBodyError",
+      "acceptedDifferenceBody": false,
+      "code": "PROFILE",
+      "message": "Paired roof difference Body: Actual strict difference geometry refused",
+      "context": {
+        "phase": "profile",
+        "assetIndex": null,
+        "closureIndex": null,
+        "edgeIndex": null,
+        "observationIndex": null,
+        "directCounts": {
+          "parentValidationCount": 2,
+          "bandWorldCurveValidationCount": 0,
+          "bandUVCurveValidationCount": 0,
+          "bandModelAdoptionCount": 0,
+          "ruledSurfaceBuildCount": 0,
+          "parametricFaceBuildCount": 0,
+          "faceModelAdoptionCount": 0,
+          "constructorDelegationCount": 2,
+          "observationCount": 0,
+          "curveD0AttemptCount": 0,
+          "curveD1AttemptCount": 0,
+          "surfaceD0AttemptCount": 0,
+          "surfaceD1AttemptCount": 0,
+          "sourceCompilationCount": 0,
+          "rationalFloatConversionCount": 0
+        }
+      },
+      "cause": {
+        "name": "PairedRoofDifferenceConstructionError",
+        "code": "PROFILE",
+        "message": "Paired roof difference construction: Every whole upper-minus-lower roof-gap Bernstein4x1 coefficient must be strictly positive",
+        "context": null,
+        "cause": null
+      }
+    },
+    "crossing": {
+      "name": "PairedRoofDifferenceBodyError",
+      "acceptedDifferenceBody": false,
+      "code": "PROFILE",
+      "message": "Paired roof difference Body: Actual strict difference geometry refused",
+      "context": {
+        "phase": "profile",
+        "assetIndex": null,
+        "closureIndex": null,
+        "edgeIndex": null,
+        "observationIndex": null,
+        "directCounts": {
+          "parentValidationCount": 2,
+          "bandWorldCurveValidationCount": 0,
+          "bandUVCurveValidationCount": 0,
+          "bandModelAdoptionCount": 0,
+          "ruledSurfaceBuildCount": 0,
+          "parametricFaceBuildCount": 0,
+          "faceModelAdoptionCount": 0,
+          "constructorDelegationCount": 2,
+          "observationCount": 0,
+          "curveD0AttemptCount": 0,
+          "curveD1AttemptCount": 0,
+          "surfaceD0AttemptCount": 0,
+          "surfaceD1AttemptCount": 0,
+          "sourceCompilationCount": 0,
+          "rationalFloatConversionCount": 0
+        }
+      },
+      "cause": {
+        "name": "PairedRoofDifferenceConstructionError",
+        "code": "PROFILE",
+        "message": "Paired roof difference construction: Every whole upper-minus-lower roof-gap Bernstein4x1 coefficient must be strictly positive",
+        "context": null,
+        "cause": null
+      }
+    },
+    "incompatibleFootprint": {
+      "name": "PairedRoofDifferenceBodyError",
+      "acceptedDifferenceBody": false,
+      "code": "PROFILE",
+      "message": "Paired roof difference Body: Actual strict difference geometry refused",
+      "context": {
+        "phase": "profile",
+        "assetIndex": null,
+        "closureIndex": null,
+        "edgeIndex": null,
+        "observationIndex": null,
+        "directCounts": {
+          "parentValidationCount": 2,
+          "bandWorldCurveValidationCount": 0,
+          "bandUVCurveValidationCount": 0,
+          "bandModelAdoptionCount": 0,
+          "ruledSurfaceBuildCount": 0,
+          "parametricFaceBuildCount": 0,
+          "faceModelAdoptionCount": 0,
+          "constructorDelegationCount": 2,
+          "observationCount": 0,
+          "curveD0AttemptCount": 0,
+          "curveD1AttemptCount": 0,
+          "surfaceD0AttemptCount": 0,
+          "surfaceD1AttemptCount": 0,
+          "sourceCompilationCount": 0,
+          "rationalFloatConversionCount": 0
+        }
+      },
+      "cause": {
+        "name": "PairedRoofDifferenceConstructionError",
+        "code": "PROFILE",
+        "message": "Paired roof difference construction: Both operands require identical native footprint domains, low Y, old low Z and UA window",
+        "context": null,
+        "cause": null
+      }
+    },
+    "duplicateBorrowedCurveIds": {
+      "name": "PairedRoofDifferenceBodyError",
+      "acceptedDifferenceBody": false,
+      "code": "IDENTITY",
+      "message": "Paired roof difference Body: Actual strict difference geometry refused",
+      "context": {
+        "phase": "profile",
+        "assetIndex": null,
+        "closureIndex": null,
+        "edgeIndex": null,
+        "observationIndex": null,
+        "directCounts": {
+          "parentValidationCount": 2,
+          "bandWorldCurveValidationCount": 0,
+          "bandUVCurveValidationCount": 0,
+          "bandModelAdoptionCount": 0,
+          "ruledSurfaceBuildCount": 0,
+          "parametricFaceBuildCount": 0,
+          "faceModelAdoptionCount": 0,
+          "constructorDelegationCount": 2,
+          "observationCount": 0,
+          "curveD0AttemptCount": 0,
+          "curveD1AttemptCount": 0,
+          "surfaceD0AttemptCount": 0,
+          "surfaceD1AttemptCount": 0,
+          "sourceCompilationCount": 0,
+          "rationalFloatConversionCount": 0
+        }
+      },
+      "cause": {
+        "name": "PairedRoofDifferenceConstructionError",
+        "code": "IDENTITY",
+        "message": "Paired roof difference construction: Borrowed lower/upper World and UV Curve IDs must already be distinct",
+        "context": null,
+        "cause": null
+      }
+    }
+  },
+  "ownedNonNoopCount": 27,
+  "getterCalls": 0,
+  "refusalCount": 44,
+  "sourceInputs": 218,
+  "coldSourceContexts": 48,
+  "fileSizes": {
+    "request": {
+      "utf16": 1058592,
+      "utf8": 1058624
+    },
+    "result": {
+      "utf16": 1392869,
+      "utf8": 1392901
+    }
+  },
+  "ownValues": 118303,
+  "maximumObservedEndpointGapMM": 0,
+  "unrunAcceptance": [
+    "aggregate-request-result-resource-boundaries",
+    "rational-work-boundary",
+    "native-renderer-fit",
+    "GPU-once-adoption",
+    "Loader-once-adoption",
+    "Integration-once-adoption",
+    "manufacturing",
+    "publication",
+    "release"
+  ],
+  "genericBoolean": false,
+  "wedgeTopology": false,
+  "generalCurvedSolidProperties": false,
+  "globalC1": false,
+  "globalBinary64EvaluationErrorCertified": false,
+  "manufacturingToleranceCertified": false,
+  "publication": false,
+  "noInventedCodec": true,
+  "noOldKernelCampaign": true,
+  "workScope": "one-main-six-pole-edit-and-bounded-genuine-refusals-with-demo-work-separated-from-direct-and-inherited-work"
+}
+```
+
+Full native evidence: `/Users/user/.barocss-ai/v3/evidence-paired-roof-difference-body-cad2`. First failures, if present, are preserved. Native success, integration adoption and consumer acceptance are separate states.
+
+Integration/GPU/Loader native notices: delivery tools accepted. Recipient use, consumer checks and actual integration adoption remain separate. No product push/PR/release or old campaign.
