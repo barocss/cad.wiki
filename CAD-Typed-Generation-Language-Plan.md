@@ -118,3 +118,8 @@ READY. External planning writes stopped. Evidence is current source inspection a
 
 
 Planned native child: [1453 pure quantity functions with source mappings](https://github.com/barocss/barocss/issues/1453). Owner freeze and implementation are pending;1437/1446 and1440/1442 order are preserved.
+
+
+## Selected bounded pure quantity functions — #1453
+
+After native/adopted1442, CAD2 selects existing1453 with opt-in Source3 through the same compiler, named-only calls, lexical scalar/length formals, closed arithmetic defaults and no capture/recursion. Exact before-code selected contract: [CAD-Pure-Quantity-Functions-Selected-Contract](CAD-Pure-Quantity-Functions-Selected-Contract). Native Model0 and old Source0/1/2 remain unchanged. Runtime acceptance has not run. No Editor/DirectCadDocument/loop/conditional admission is claimed.
