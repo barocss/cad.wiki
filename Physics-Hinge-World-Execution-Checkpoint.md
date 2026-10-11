@@ -11,3 +11,12 @@
 다음은 아직 실행하지 않은 단계의 SOURCE 이어가기다. 기존20개 native 기록/raw와 완료된 초기 참조를 인증해 재사용한다. 기존18개 admission/copy 검증을 반복하지 않는다. 실제 런타임을 만들 W0 생성1회는 필요한 복구 호출이며 논리 사례 수와 실제 추가 호출 수를 나눠 기록한다. Setter/restore를 추가하지 않는다. 새로운 전체 source/emitted 고정 후 미실행 controls·1,200단계·repeat/actualcompiled를 진행한다. **새 World/Viewer/공개 엔진 GO는 아직 없다.** #1179/#660 OPEN, 현재 integration 화면/파일/복구는 별도674/1254다.
 
 [작성 고정](https://github.com/barocss/barocss/issues/1179#issuecomment-6105687394), [실제 build/emitted](https://github.com/barocss/barocss/issues/1179#issuecomment-6105717949), [첫 실패와 수정 계약](https://github.com/barocss/barocss/issues/1179#issuecomment-6105770710).
+
+
+## 두 힌지 쌍 월드 검증 완료 — 2026-10-11
+
+[#1179 네이티브 결과](Physics-Hinge-World-Native-Result): SOURCE·반복 SOURCE·실제 컴파일 Physics 의존성이 각각 1,200단계/10초를 통과했다. 실제 실행 `a341f222`, 최종 증거 `f40123da0eedb19245688557f865e1beb09d47ef`다. 에이전트 3개가 raw·참조·출처를 나눠 검사했다. 두 모터는 197단계에서 0.8 rad 한계에 도달했고, 실제 자세 변화도 확인했다. 최초 오류와 원래 #1279/#1399 NO-GO는 보존했다. 공개 API는 아직 원래 HINGE2 입력을 거부한다.
+
+[전달 자료](Physics-Hinge-World-Native-Handoff)는 정확한 기반 `a59eaf877` → 최종 네이티브 `f40123da`의 9개 커밋·신규 소유 경로 133개다. 현재 Integration `3833ded7`에는 아직 없다. 채택·현재 통합 검증·발행을 구분한다.
+
+다음 [기록 재생 Viewer](Physics-Hinge-World-Recorded-Viewer-Preparation)는 기존 #1179에서 진행한다. 승인된 원래 기록만 표시하고 Physics 계산을 재실행하지 않는다. 첫 소비자·단위·입출력·소유 경로·실패 보존·실제 화면 기준을 계약에 적었다. 새 중복 이슈는 만들지 않았다. 전체 #1179/#660과 현재 통합 후속 #674/#1254는 OPEN이다.
