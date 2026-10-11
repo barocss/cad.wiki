@@ -1,5 +1,11 @@
 # CAD Product Roadmap
 
+## Selected next occupied-material Body preparation — #1528
+
+CAD2 created [#1528](https://github.com/barocss/barocss/issues/1528) after Wiki-first `b51fdcf` and exact adopted #1522. This owns the concrete gap from trimmed Face membership to one bounded occupied Body: full A lower Face forward, full B lower Face reverse and four real ruled/natural closure Faces;8 vertices/12 edges/6 Faces/24 Uses with exact source-qualified parameter correspondence, complete boundary images, outward directions and injective material map/volume proof. Existing natural FaceBundle #1057, translated-Y/Plane #1301 and rectangle extrusion #1474 cannot admit this profile by cast. Static volumes are expectations only.
+
+Current stage is source/schema/proof preparation. Exact source inventories, proof degree, caps and owned paths must freeze before product code; native build/flow are UNRUN. Preserve the actual A edit's Y-dependent roof and all original Source/Model/UV/unused complement context. This can establish one restricted occupied Body after real proof; it does not complete arbitrary curved Boolean, general Surface splitting, manufacturing or commercial parity. All129 requirements/eight stages and later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain. Existing #535/#536/#537 plus owner-created #1528 cover the next action; no Planner duplicate or forced order is needed. The initial missing-number notice and corrected #1528 notice are retained.
+
 ## Current original UV classification availability — 2026-10-11
 
 [#1522 native receipt](https://github.com/barocss/barocss/issues/1522#issuecomment-6107582608) is adopted at `94927a11dcba4fe0a1195abb4f6105346d7978b9`, from immutable `1d4caf5abd117916741444b561ee567fb5f3406f` → `cbdd54e4d80533387754d85b717a3a70d54ec0cf`. Root's bounded read-only audit matched five native modes/blobs and 73 saved artifact sizes/hashes; the merge retains three exact new files and full current CAD index/README prefixes plus native suffixes. FIRST author build and one source/API/file flow passed without repair; no native execution was repeated. Status: **merged; integration validation pending**. Author availability notices to GPU and Loader are tool-accepted; actual named consumer use remains separate.
