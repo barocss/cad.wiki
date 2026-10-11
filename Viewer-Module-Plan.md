@@ -1,3 +1,7 @@
+## #1540 physical FIRST TEST label failure — classified before remaining
+
+[Original failure classification](https://github.com/barocss/barocss/issues/1540#issuecomment-6108487589). CompiledphysicalFIRST FAILED after11passedcases: TEST searched lowercase Selected native u; actual unchanged accessible labels U/V uppercase. Original217925B SHA6d66e974 and fb928driver immutable. Readonlysamepage READY/full643Source0/3Model/selectedSurface/retainedCurveFIRST t.25 [0,5,0]; nativeCLI0beforefurtheractions. No productrepair or firstfailedcleanup0 claim. ONLY SAMEPAGE failedSurfaceinput+unrun vertex-third/viewEscapehide/IGES/Help-ClearDispose willcontinue withcorrecttestlabels; no11prefix/File/cache setup replay/reload/weakening. Four otheractualFIRSTfamilies separatelypassed; compositeNativecompleteNOTyet.
+
 ## #1540 before-code scope — 2026-10-11
 
 [#1540](https://github.com/barocss/barocss/issues/1540): capture THREE CURRENT explicit original SurfaceUV/Curve-t points in ordinarySource0/FileIGES and inspect unsigned angle at SECONDvertex. [Exact four-path contract](Viewer-Original-Native-Captured-Angle). Pure fullsource/Model1..4 point qualification, finite nonzero represented legs, copied10fieldreport, first→vertex→third→nextfirst/Reset, noSDKcache/GPU/Filewrite. Five required actual FIRSTs UNRUN. #1534 and1530nativecomplete/adoptionpending; currentRoot1254/674runtime-release separate.
