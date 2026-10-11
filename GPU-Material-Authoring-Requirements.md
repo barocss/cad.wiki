@@ -1,5 +1,11 @@
 # GPU authored opaque material requirements
 
+## Actual language support and extension stages — 2026-10-11
+
+[Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) separates completed779/975/1305 uniform/local/scalar-colour expressions from new requirements. Float min/max/default, immutable float/colour locals and existing mix/smoothstep/math are reused. General authored vectors/unit types, user functions, noise, material texture-sampling expressions and layer/value-selection language need new exact contracts. Colour is not automatically a geometric vector; vec2 GLSL varying is not an authored type system.
+
+Reuse1184 texture ownership/sampling before syntax; freeze seed/domain/numeric/work for noise, acyclic functions and expansion ranges, colour-mask versus BSDF composition and explicit selection evaluation. No binary64/Float32 bit parity or lazy evaluation promise. Active1449 trusted source ABI and1445 authored lights retain their scopes; compiler/source proofs do not qualify link/frame/pixels. Existing original graphics denial and consumer stages remain separate.
+
 ## Current prototype integration — 2026-10-08
 
 [#779 is CLOSED](https://github.com/barocss/barocss/issues/779#issuecomment-6061632622), locally integrated at `fa474b382fbb1cdbc158622eddadbcf145706aff`. Exact native range `90c6c49173fa101dedea20f9ffd22b7a6bb1adde` -> `265e6718050d73405a0629090d842ff9ea0ba928` was adopted once. This is the GPU-owned CSS-shaped opaque material/compiler profile on the existing **MeshRenderer**, with `setMaterial`; no separate Shader Work/package or second renderer was created.

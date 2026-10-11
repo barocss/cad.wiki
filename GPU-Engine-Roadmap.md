@@ -1,5 +1,9 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+## Scene and material language stages — current source audit
+
+[Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) keeps scene units/rotation fields, hierarchy/visibility and existing material expressions as current facts. Typed vectors/functions, bounded declarative layer/selectors and condition/count generation are proposed separate domains. Freeze actual scene/profile/IDs/order/quotas/refusal/source maps before source language children. Native pattern964 is not scene loop grammar. Preserve1449→actualframe/link/pixels,1443 native gestures and1445 light objects; do not replace engine capability with an easier syntax-only completion.
+
 ## Actual light entity requirement — #1445
 
 [Authored light objects](Render-Editor-Authored-Light-Objects-Plan) links the genuine consumer requirement under #1029/#1049. Current MeshLighting and #1243 global binding are not a stable light catalog. GPU/Viewer prerequisite subtasks need typed IDs/references/frames/units/caps, real frame/uniform/program association, accepted metadata and resource/recovery semantics. First rendered profile includes two directional entities; point/spot and later shadows remain named engine stages. Public provider names/paths/arithmetic must be frozen before code, with actual graphics eligibility. No duplicate backend or borrowed permitted-app proof replaces original denial. Existing #1441 repair and other author-selected work continue.

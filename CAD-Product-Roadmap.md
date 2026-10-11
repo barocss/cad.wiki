@@ -1,5 +1,11 @@
 # CAD Product Roadmap
 
+## Source language continuation — actual support and next stages
+
+[Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) records the current compiler exactly: Source0 literal Curve/Surface, Source1 Curve/open Extrude, Source2 typed length/scalar parameters and arithmetic via closed545. Parameters/units/references/cycle analysis already exist. Pure numeric functions, conditional generation and bounded count loops remain proposed #542/#533/#534 stages; no call/comparison/Boolean/loop AST is currently present. Source0 literal writers cannot replace formula-generated coefficients while claiming Source2 intent survives.
+
+Next parameter-document, function, condition/count and admitted-feature-registry contracts must freeze syntax/types/version/IDs/source mapping/work and a genuine compile/file flow before children start. Angle/frame and editor metadata stay explicit proposed semantics. Preserve1442/1440 and Split1437→1446; compiler planning is not a fixed priority override or an implemented feature. All129 commercial CAD requirements remain.
+
 ## Owner target: Plasticity-level CAD engine — 2026-10-10
 
 Current owner check: the sequence still targets Plasticity-level solid and surface modeling. [#1190](https://github.com/barocss/barocss/issues/1190) is native complete at9030c619: FIRST build/new actual flow8batches/57points/67refusals/getter0. It establishes restricted stored curved material classification after1177 embedded-Solid qualification. General curved Boolean and commercial modeling remain incomplete. Next work must advance curved operand intersection, original UV trimming, split Faces and material operations.
