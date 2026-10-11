@@ -1,5 +1,9 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+## Latest owner priority — 2026-10-11
+
+WebGPU-first implementation with explicit WebGL2 fallback is now the highest priority. [Implementation plan](GPU-WebGPU-First-Implementation-Plan) supersedes the older later-planned WebGPU placement below. Current WebGL2/source/IR/native evidence remains preserved. GPU selects the first bounded actual rendering vertical scope immediately; sole Integration retains shared ownership. Source-only WGSL compilation is not backend completion.
+
 ## Scene and material language stages — current source audit
 
 [Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) keeps scene units/rotation fields, hierarchy/visibility and existing material expressions as current facts. Typed vectors/functions, bounded declarative layer/selectors and condition/count generation are proposed separate domains. Freeze actual scene/profile/IDs/order/quotas/refusal/source maps before source language children. Native pattern964 is not scene loop grammar. Preserve1449→actualframe/link/pixels,1443 native gestures and1445 light objects; do not replace engine capability with an easier syntax-only completion.
