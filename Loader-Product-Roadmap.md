@@ -1,3 +1,12 @@
+## Native1474 dependency available — reader still unselected
+
+Actual local Integration **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → cfd3e827e4656a3cfa9eeee7c68e7452940fe634**, native **823bb697064a3e45edcfa14138bbd31e74a6889b → 2e85f26a8398ea2004df00b61b915811d212f89e**. Root pure Git verified exact5path delta and three new CAD/internal/demo blobs byte-exact. Integration/Planner supplied scoped append-only aggregate/index README reconciliation receipt separately.
+
+This makes native code available for the planned #1487 fullResult6 reader; private/public author/profile/functions remain UNSELECTED/UNRUN. No producer/native/body/codec/build/browser/file flow was replayed. CurrentRoot integrated screen/file/recovery is pending. #801HELD. Source-backed inputs4/2817320B/10ownedpaths/8MiB4M proposed and unchanged oldSource/Body quotas remain as planned. Root keeps next active #1450 source-onlyauthor fixedddbd947 rather than changing its parent after selection.
+
+Historical pending-native paragraphs below are creation-time history.
+
+
 ## 다음 Loader 작업과 사전 계획
 
 #1444 native3280dc23 구현·작성자검증 완료, 정확한 채택 기록 대기. 다음 기존 #1450을 선택했고, 실제 통합 부모ddbd947b의 source-only 새 격리 작업 공간12868파일/전체49맵/Node22offline설치FIRST0/추적파일무변경/noDIST를 확인했다. private 계약과 함수를 등록하기 전 상태다.
@@ -140,7 +149,7 @@ flowchart LR
 | 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | native3280dc23 완료, exact 채택 대기 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private FIRST0/auditFIRST1→retry1PASS0; public c052→3280dc23/11paths/Source-emitted-FIRST0/5gates0/192DTS0/pureaudit94941values2301-0/native530outputsLIVE/exactadoptpending |
 | 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, CAD 채택c361993b 확인; reader 미선정 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/adopt653cbeb2→c361993b/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private/publicUNSELECTEDUNRUN |
 | 10 | [#1463 saved Line width/extrusion graph + update](https://github.com/barocss/barocss/issues/1463) | 사전 생성, native 채택 확인; reader 미선정 | current6 전체2개·update2 전체3개·authoredDATA1/1174421B | actualnative3505→fe946/adopt8c451→705ea/leafe3f5342c. current8MiB2M/update16MiB4M 별도codec/12paths. 원본Source·widthFace·abstractShell·suppression/null·revision·selective/priorcounts 전부유지. authoredcodec와whole-reader구분. Source2lowering/Solid/embedding/volumeCertified FALSE 유지; 실행UNRUN |
-| 11 | [#1487 saved rectangular Face extrusion material Body](https://github.com/barocss/barocss/issues/1487) | 사전 생성, native1474 채택 대기 | wholeResult6 전체2개·requestDATA2개/2817320B | native823bb697→2e85f26a/5paths/10Loaderpaths/전용8MiB4M. parentShell FALSE 유지·새 restrictedBody 인증보존·전체 Sources/Models/cube/proof/report. typed REPORT-only/Error no context. 실제 부모·구현·실행 UNSELECTED/UNRUN |
+| 11 | [#1487 saved rectangular Face extrusion material Body](https://github.com/barocss/barocss/issues/1487) | 사전 생성, native1474 채택cfd3e827 확인; reader 미선정 | wholeResult6 전체2개·requestDATA2개/2817320B | native823bb697→2e85f26a/5paths/10Loaderpaths/전용8MiB4M. parentShell FALSE 유지·새 restrictedBody 인증보존·전체 Sources/Models/cube/proof/report. typed REPORT-only/Error no context. 실제 부모·구현·실행 UNSELECTED/UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 

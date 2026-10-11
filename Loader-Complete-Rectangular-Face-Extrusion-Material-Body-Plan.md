@@ -1,3 +1,12 @@
+## Native1474 dependency available — reader still unselected
+
+Actual local Integration **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → cfd3e827e4656a3cfa9eeee7c68e7452940fe634**, native **823bb697064a3e45edcfa14138bbd31e74a6889b → 2e85f26a8398ea2004df00b61b915811d212f89e**. Root pure Git verified exact5path delta and three new CAD/internal/demo blobs byte-exact. Integration/Planner supplied scoped append-only aggregate/index README reconciliation receipt separately.
+
+This makes native code available for the planned #1487 fullResult6 reader; private/public author/profile/functions remain UNSELECTED/UNRUN. No producer/native/body/codec/build/browser/file flow was replayed. CurrentRoot integrated screen/file/recovery is pending. #801HELD. Source-backed inputs4/2817320B/10ownedpaths/8MiB4M proposed and unchanged oldSource/Body quotas remain as planned. Root keeps next active #1450 source-onlyauthor fixedddbd947 rather than changing its parent after selection.
+
+Historical pending-native paragraphs below are creation-time history.
+
+
 # #1487 complete saved rectangular Face extrusion material Body reader — PLANNED
 
 [Issue1487](https://github.com/barocss/barocss/issues/1487). Native1474 is implemented; actual Integration adoption not yet verified. WholeResult6 retains both new support Sources/Models, full original extrusion and qualifiedBody13, source-qualified bindings, whole cube coefficient correspondence and reports. Body-only1321, abstract1436 and graph1463 remain different inputs. Four unchanged raw files2817320B; proposed10ownedpaths and dedicated8MiB4M codec. Source256KiB/Body2MiB and old family caps unchanged. Typed matching validator returns REPORT ONLY; nativeError hascode+cause, no fabricatedcontext. Author/private/publicfunctionsUNSELECTEDUNRUN. Rootdirectplans;801HELD/currentcomposed1254/674UNRUN.
