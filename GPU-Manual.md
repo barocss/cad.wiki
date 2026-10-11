@@ -1,5 +1,23 @@
 # GPU feature manual
 
+## Authored textured WebGPU viewport: local code availability — #1184
+
+The runtime is implemented in native `87b2ad3f → c576e04594733f529f75d029916aa0e06b525b19` and adopted at `b803640306acf130aeb6274df8ae12d6cda6f8d8`. [Native qualification](https://github.com/barocss/barocss/issues/1184#issuecomment-6108291826), [source availability](https://github.com/barocss/barocss/issues/1184#issuecomment-6108385138). Root matched all six changed paths, four exact native blobs and full current index/README prefixes plus native suffixes. Status: **merged; integration validation pending**.
+
+The public API accepts the original scene/texture/material triple, not caller WGSL, prepared buffers or an injected device. The following is API usage, not a recorded device run:
+
+```ts
+const viewport = await mountEngineUVTextureWebGPUViewport(
+  canvas, originalScene, originalTextureBindings, originalMaterialBindings,
+  { width: 320, height: 240 },
+);
+```
+
+Implemented operations are updateFrame, resize, readPixels, source-qualified pick/select and dispose, with copied frozen originals/status. The bounded profile is opaque UNLIT position+UV, frame128/material64/draw80/three groups, standard output transfer and uint identity. Thirteen actual limits, candidate/residency charges and epoch/late-backing/loss/disposal rules are implemented. Generic WebGL2 fallback is **UNSUPPORTED**; compatible native-Surface #1512 fallback is a separate profile.
+
+Initial build/flow0 was followed by custody audit1: the viewport leaf differed. Unknown reverting actor, shell continuation and first ecad4733 commit remain history. Final repair c576e045 restores the guards and passes the SAME source/file/cold flow and custody audit: five admissions/18 refusals/getter0/DOM0/161 exports. This qualifies CPU staging and original-file reconstruction. Actual device/module/pipeline/upload/render/UV pixels/picking/update/retention/loss/lifetime/current consumer and publication remain **UNRUN**. The 320×240 original-file fixture/oracle is prepared separately; no automatic denial or occupied #1512 server/tab is bypassed. Full #1184 remains OPEN.
+
+
 ## Authored EngineUV WGSL program: local source adoption — #1184
 
 [Native receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107947012) qualifies `1616443f67e8601069f448d8e49f391316a998f1 → 00fce5591fec7357bad4530668657356235cf496`: four owned paths, FIRST affected build/syntax and one source/emitted/original-file/fresh-process flow passed. Six admissions, 20 refusals, getter0 and 158 exports are native evidence. Sole Integration adopted the immutable delta once at `87b2ad3f9a7bcb40d391a61e3764c39f57c63242`, parent `88e5d43758074358dd9887d9b14a1c2634d8c15a`. [Adoption receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107997442). Root independently verified the two new files and the exact native index/README suffixes over the preserved current prefixes, all four modes and the exact four-path delta. Status: **merged; integration validation pending**. Source availability does not qualify device execution, texture pixels, generic fallback or publication. Full #1184 remains OPEN.
