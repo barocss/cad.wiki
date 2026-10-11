@@ -2,13 +2,13 @@
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **14개**다. 기능 Issue 7개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
 최근 완료: #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 최근 병렬 작업
 
-최대 4개(Root+하위 에이전트3개)로 진행했다. #1398 공개 구현과 SOURCE·emitted·실제 새PID·strictDTS·5gates·전체 산출물 감사, 정확한 로컬 채택646ab8ee와 bounded Issue 종료를 완료했다. #1427은 private 실제 FIRST와 전체 파일 감사 PASS0 후 [공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft)의 독립 검토를 완료했다. 공개 실제 부모ac2c051b/12199tracked/47→48maps/fullREADME218457B+1899Bsuffix를 최종 [시작 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract)에 고정했다. 코드·실제 publicFIRST는 진행 예정이다. #1436은 원본 전체2개·requestDATA2개와10개소유경로의 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan)을 사전에 생성했다.
+최대 4개(Root+하위 에이전트3개)로 진행했다. #1398 공개 구현과 SOURCE·emitted·실제 새PID·strictDTS·5gates·전체 산출물 감사, 정확한 로컬 채택646ab8ee와 bounded Issue 종료를 완료했다. #1427은 private 실제 FIRST와 전체 파일 감사 PASS0 후 [공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft)의 독립 검토를 완료했다. 공개 실제 부모ac2c051b/12199tracked/47→48maps/fullREADME218457B+1899Bsuffix를 최종 [시작 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract)에 고정했다. 실제 SOURCE FIRST0/5gates FIRST0/emitted FIRST0/strictselectedDTS0/새PID3를 완료했다. 전체savedartifact감사와 nativehandoff는 진행중이다. #1436은 원본 전체2개·requestDATA2개와10개소유경로의 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan)을 사전에 생성했다.
 
 완료된 공개1390 reader는 GPU1391의 실제 source·emitted raw-file→CPU frame 흐름에서 사용됐다. 소유자 영수증 flowFIRST0/6outer admissions8refusals/실제 새PID4행과 exact CPU native 채택6e6a91df를 확인했다. 첫 compiled prerequisite 실패와494파일 archive 복구도 기록했다. GL·전체1391 Issue 종료는 대기 상태다. Root는 해당 GPU 실행을 재수행하지 않았다.
 
@@ -29,13 +29,14 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | private 실제 검증 완료, public 최종 계약 고정 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. privateFIRST+wholeartifactPASS0/publicUNRUN |
+| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | public source·emitted·새PID·DTS·5gates 완료 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. privateFIRST+wholeartifactPASS0/publicUNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
 | 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
 | 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
 | 7 | [#1436 complete saved Convex Planar Face extrusion](https://github.com/barocss/barocss/issues/1436) | 사전 생성, native 채택 확인·실행부모 대기 | fullResult6 전체2개·requestDATA2개689564B | actualnative6817→6eff/adoptfd0def8e/leafcc70128c/10paths/4MiB1M·request2MiB. FullFace·walls4·Shell6assets12pairs·namespace 유지. private/publicUNRUN |
+| 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | 사전 생성, native 채택 확인 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private/publicUNSELECTEDUNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 

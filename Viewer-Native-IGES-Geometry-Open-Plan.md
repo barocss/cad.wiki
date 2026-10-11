@@ -1,3 +1,13 @@
+## Before specific host code: generated-ID selection and retained CPU inspection
+
+Exact parent5e71037b/four feature paths and frozen6104115702 stay unchanged. Source review verifies existing public selectGeometry(ref) accepts current visible native Surface ORCurve, and measureNativeCurvePoints remains CPU available after real loss/unavailable. Current host has Show checkboxes but no Select button.
+
+Add an ordinary `Select <generatedID>` button ONLY to current accepted IGES inventory rows, through ONE existing public selectGeometry(copiedfullref). Enable only ready/notrunning/currentvisible/ref within matching full accepted imported source/Model/inventory. Guard rowisConnected and current whole imported scope before action. No new picker/global selection API/forcedvisibility/nativeauthority write. Physical acceptance selects both actual generated IDs; failure retains original inspection/provenance. View selection is independent of File intent.
+
+Existing Query original Curve button may stay enabled for a matching retained IGES CPU native Curve after context-lost/unavailable, provided host/controller notdisposed/notrunning. Invoke unchanged public native CPU query only; no GPU projection/draw/retry/remount. Other old document/non-IGES host action availability stays as before. Select remains blocked after loss/unavailable, and readable retained import provenance remains.
+
+This amendment precedes these specific host edits. It completes the existing Issue user result, rather than widening the SDK or copying an old campaign. No new owned files/provider/server/fixture/root/manifest edits.
+
 # Frozen before feature code: Viewer1421 original IGES File Open
 
 Actual clean parent5e71037b3f62400e2b575daaddcb4f7379a07b0b, direct own1430c920. CAD prerequisite qualified6103889745/source145compiled145/library0. That earlier2runtimealignment is separate and MUST NOT be replayed as feature adoption. EXACT FOUR feature-owned paths: examples/viewer-native-scene-replacement/iges-file-open.js NEW, app.js, index.html, README.md. No other product/provider/server/config/fixture changes.
