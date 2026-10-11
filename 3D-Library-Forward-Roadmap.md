@@ -1,4 +1,37 @@
-# Current functional roadmap — 2026-10-11, continuous owner-selected work
+# Current roadmap checkpoint — 2026-10-11
+
+This checkpoint supersedes status snapshots below. The own public library and commercial CAD/editor targets remain #660/#503/#1029. Three transient agents audited independent module groups. Integration owns the execution roadmap and serial adoption; each module chooses ready work. Planner keeps capability coverage, dependencies and useful Issue content current. A new candidate is not a forced queue or approval gate.
+
+| Module | Current evidenced state | Next functional outcome / dependency |
+| --- | --- | --- |
+| CAD2 | #1433 direct Face extrusion adopted `fd0def8e`; it is a closed patch Shell with Solid/embedding/certified-volume false. #1426 native `4d3ea536` is locally adopted at `e7bd5b93`, sampled paired-Surface trace after preserved demo-only repair. | #1437 conserved Solid Split: first constant-Y cut family and public file/session seam need owner freeze. New #1440 higher-degree adaptive mixed-document Curve provider is an independent candidate under #537. General intersections/trims/Boolean/details/assemblies remain in the full backlog. |
+| GPU | #1432 native UV01 material compiler adopted `ee28a1a7`; #1434 original-Surface UV01 geometry adopted `771ba2e1`. | Active #1439 CPU material/uniform association. Real frame/attributes/program/pixels/lifetime and Render #1049 adoption remain separate; no legacy-binding cast or denied-first-mount claim. |
+| Loader | #1398 Curve elevation reader adopted `646ab8ee`; #1427 full width-Face public reader implementation active. | Existing #1436 complete direct-extrusion reader can use adopted #1433, retaining all six Faces and native authority. #1426 native availability delivered once; no consumer run inferred. |
+| Canvas2D | #1428 radial SVG native `ddf60f77` and #1429 stale Blob decode native `8b1bc2a0` complete, adoption pending. #1425 native `946c03fe` original refusal coverage remains INCOMPLETE. | Separate #1435 native `f3cfe41a` reaches four genuine refusal causes. Adopt original then correction once; preserve original failure. Continue editable path/text/scene features from existing candidates. |
+| Viewer | #1421 source/emitted importer prerequisites passed in own aligned checkout; File/rendered feature not yet qualified. | Implement original IGES whole mixed Curve+Surface display/provenance/cancel/file/lifetime contract. Degree4/5 ordinary mixed-document display waits for actual #1440 provider and its own consumer card. |
+| Physics | #1399 native `b774fbe2` experiment and source/repeat/compiled parity complete; exact adoption pending. All three Worlds remain NUMERICAL_NO_GO_WORLD. | Active #1179 hinge motor/report consumer uses already-adopted #1349. Keep resting support/rotation/finite-floor stability questions explicit; exit0 is not physical World GO. |
+| CAD Editor | #1431 full-source U/V knot insertion adopted `ac2c051b`, source/compiled PASS5; scoped leaf CLOSED. | Active #1438 direct cubic Curve document editing; #1437 actual Solid split and #1440 higher-degree display are separate dependencies. Point edits, history and full-source files remain required. |
+| Render Editor | Accepted Source1 gizmos and NativeCanvas material/light/files are distinct real routes. #1236 V3 CPU files adopted `4b4112ff`; rendered V3 remains pending. | Existing #1049/#1029 selection→gizmo→light authoring→Save/fresh Open on one compatible app route. Freeze authored light objects/versioning and native pose bridge; existing singleton lighting is not a multi-light catalog. |
+| Manual | SVG guide adopted `e72716b0`; active rational-dome guide under #1247. | Add radial SVG guide only after actual #1428 adoption with a separately pinned profile. Explain usage, actual limits and status from executed examples; editable JSON differs from display SVG. |
+| Integration | Read-only checkpoint HEAD `ac2c051b`; subsequent #1426 adoption notice records `e7bd5b937b57fd3d0a7085975248824488ce0a0e`. #674 owns exact serial reconciliation. Existing Work resumed after two terminal stream errors and delivered that adoption. | Preserve queue and adopted deltas; choose ready exact native deliveries. Transport failure is not a product build/runtime failure. Current composed validation remains #1254/#674. |
+
+## Five maintained functional branches
+
+1. **Conserved Solid modeling:** #1437 → explicit public authored codec, qualified whole-output Viewer/GPU presentation and CAD Editor history/file children. Keep #536/#535 general cuts and detail operations open.
+2. **Full-document editing:** #1438 cubic authoring plus #1440 degree4/5 native adaptive provider → compatible Viewer and Editor consumption. Preserve source siblings and original parameter domains; focus-only previews are separate.
+3. **Renderable authored native materials:** #1432 + #1434 → #1439 CPU association → genuine compatible rendering and Render #1049 same-app authoring/files. Each stage records its own actual outcome.
+4. **Whole native interoperability and usable Canvas:** #1427/#1436 readers, #1421 IGES viewer, #1428/#1429/#1435 exact adoption and practical #1247 guides. A display mesh/file never replaces native geometry authority.
+5. **Reusable physical behavior:** #1179 hinge motor/report plus the actual #1399 stability gap. Contact/rotation/support quality requires a new law/input/reference contract, not silent tolerance tuning or replay of the same failed model.
+
+## Roadmap maintenance and Issue closure
+
+After a meaningful native delivery or adoption, update the existing Issue and this module outcome table. Keep a small useful candidate pool with owner, scope, actual prerequisite, one observable command/flow, failure retention and completion condition. Search before creating a leaf. Track remaining consumer adoption and deferred checks in parent/linked Issues; local state and Wiki supplement them. Module owners refine/select their own order.
+
+Close a bounded leaf when its declared scope, actual affected build/run and exact adoption policy are satisfied. Keep broad product epics open until their own required capabilities are delivered. Before-code text is preserved as history, not current implementation status. Native complete, locally adopted, actually consumed, integrated validation and release remain distinct. The audits ran no new product build, browser or numerical campaign.
+
+---
+
+# Retained earlier functional roadmap — 2026-10-11
 
 This section supersedes older status snapshots below. The product target remains the own public 3D library family #660 and commercial parametric parts, freeform/NURBS and assemblies #503. Current profile limits describe admitted prototypes; they do not reduce the final feature target. Three disjoint transient Planner agents checked native construction, consumers and Canvas/Physics. Module owners choose their own ready order; Integration alone serially writes shared product/root/lock/policy. Planner maintains coverage, dependencies and missing Issues, not a FIFO or approval gate.
 

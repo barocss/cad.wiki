@@ -1,3 +1,13 @@
+## Current document-editing and Solid roadmap — 2026-10-11
+
+[#1431 complete-source U/V knot insertion](https://github.com/barocss/barocss/issues/1431) is CLOSED: native `1c1d6b44` locally adopted `ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc`, exact eleven paths, affected builds and source/compiled PASS5 retained. Later composed validation stays #1254/#674. [#1438 direct Curve document editing](https://github.com/barocss/barocss/issues/1438) is active with its owner-frozen eleven-path amendment, full Model16/source larger than64KiB and actual cubic adaptive display limits.
+
+Two real dependencies remain distinct. [#1437 conserved Solid Split](https://github.com/barocss/barocss/issues/1437) prepares a constant-Y cut and two freshly qualified closed Solids; reusable authored codec, Solid session and whole-output display require explicit contracts. Isolation #1412 and removed-middle Boolean #1328 are not Split. [#1440 higher-degree mixed-document Curve provider](CAD-Higher-Degree-Mixed-Document-Curve-Plan) tracks degree4/5 adaptive native sampling before ordinary Viewer/Editor support. Existing selected uniform degree-five preview is a different focus/source profile. Authors choose ready order; current cubic editing continues without waiting for the higher-degree provider.
+
+The #1423 earlier uncertain planar refusal classification is superseded by the separately recorded token-bound causal receipt: the particular translated planar request reached the actual1000scene-unit GPU conversion bound. Preserve earlier stale/hardcoded observations; no Float32-collapse or all-wide-request failure is inferred. Completed knot and wide-edit main flows are not replayed for roadmap upkeep.
+
+---
+
 ## #1423 actual local adoption and remaining causal receipt
 
 Native de3b6536→c7ee64af4959670bd18d2a4f343ef4ee3e9fe782 (nine commits/six owned paths) is locally adopted at `c8bb228130069d0597cd575d551862de460af9b5`. Degree3 Editor-only ceiling is removed; native1147 supports degree1..5/16×16/256 poles/point coordinates±1e6. Actual affine958 transform coordinate profile±10000 remains separate. Final009 builds/source007+compiled001 PASS5 and publicconsumer12runtime/11DTS diagnostics0 preserve complete72000B Source/16objects, native edits/toolbar transforms/history/noOp/SaveOpen/cold re-edit. These are actual bounded author outcomes, not global modeling/precision completion.

@@ -1,3 +1,11 @@
+## Current completion and next behavior — 2026-10-11
+
+[#1399 final native receipt](https://github.com/barocss/barocss/issues/1399#issuecomment-6103873262) supersedes older running/parity-pending entries below. Native `b774fbe255aaa66a857e3c1dffe18a7b542058ed` completes the bounded experiment and actual source/repeat/compiled parity; exact local adoption remains pending. ALIGNED960 fails original drift/tilt limits; OFFSET315/YAW243 leave the finite floor. All three Worlds remain **NUMERICAL_NO_GO_WORLD**. Successful process exit and bookkeeping checks do not establish stable dynamics.
+
+Existing [#1179 selected hinge motor/report contract](https://github.com/barocss/barocss/issues/1179#issuecomment-6103939621) uses already-adopted #1349 independently. New staged semantics remain unmeasured until its actual consumer executes. Preserve completed #1399 stages and original errors; no rerun, law/tolerance tuning or duplicate solver follows. Resting support/rotation/gap/lever-arm consistency remains a named engine requirement in [the stability gap](Physics-Rigid-Stack-Stability-Gap). Full engine and commercial quality remain open.
+
+---
+
 ## 2026-10-11: 다음 #1179 관절 소비자 계약 고정 후 병렬 구현 시작
 
 이미 채택된 #1349의 provider71개 경로·mode·blob이 native/adoption/current base와 같음을 확인했다. 새 격리 경로 `physics-hinge-motor-1179/barocss`, 기준 `c8bb228130069d0597cd575d551862de460af9b5`다. 기존 추적 파일12,169개를 유지하는 before-code 계약을 `dfb42d1b`에서 고정했다. Root의 harness helper·저장 한도 계약은 `d7edc76d`에서 별도로 고정했다. [전체 구현 계약](Physics-Hinge-Motor-Report-Contract), [이슈 기록](https://github.com/barocss/barocss/issues/1179#issuecomment-6103939621).
