@@ -1355,3 +1355,8 @@ Owner finishes native provenance/handoff, then freezes the existing two-hinge Wo
 [기존 #1179의 실제 화면 결과](Physics-Hinge-World-Recorded-Viewer-Result)가 소스와 실제 컴파일 의존성에서 모두 통과했다. 원래 물체4개·관절2개의 기록을 표시한다. 자세5개와 픽셀3개, 1,200프레임 재생, 일시 정지·한 프레임·처음, 실제 WebGL 손실·복구·명시적 초기화, 자원 해제를 확인했다. 물리 계산은 재실행하지 않았다.
 
 실제 실행9330df8f, 최종 증거ba4f06835ffc47438378712246295f152603b4f5다. f401 이후4커밋·신규viewer경로73개이며, 기존 World9커밋·133경로는 그대로 유지한다. Integrationddbd947에는 f401 채택이 아직 없다. 공개 World의 HINGE2 거절과 전체#1179/#660 OPEN은 유지한다. 현재 통합 화면·저장·열기·복구는#674/#1254의 후속 검증이다. 새 중복 이슈는 만들지 않았다.
+
+
+## 2026-10-11 #826 selected original volume-phase diagnostic
+
+[Full selected contract](Physics-Soft-Continuum-Volume-Phase-Plan): BEFORE119→120 and independently BEFORE120→121, exactly2 detached computations, original7cd arithmetic/core/mass/pins/8×8. Before-code contract `da851def`, base clean compactnative9eac. New signed cacheDATA reuses completed1,924-frame correspondence; no fresh384rest or oldWorld replay. Three authors own input/controls, phase/projector, saved-data decoder; Root owns tape/run/freeze. Exactly16 DATArefusals +4copychecks,49,768expected events/4,965,568rawB,32MiB/120s cap. Actualsource/runtime/result pending. Original volume20.312463% and costNO_GO remain. Public1003–1006PLANNED; no material/threshold change. Latest read-only Integration44620c has no Physicsadoption receipt for this new candidate.
