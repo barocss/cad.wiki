@@ -575,3 +575,34 @@ Preserve entire author-parent README prefix and append only external1397-public-
 
 
 Before-code Issue: https://github.com/barocss/barocss/issues/1397#issuecomment-6103461745 . Finalcontract22639B SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88; independent reviewed source-curve-interval-public-contract-independent-review.json7251B SHAe98383c8e851c8a8625085a59034a76aef86cf3627f0568df47842f2561b3756. Actual new SDK/code/source/emitted/type/fresh-process acceptance remains UNRUN.
+
+
+# #1397 public native implementation complete
+
+Before-code Issue6103461745 / Wiki9d912611; final contract SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88. Actual immutable parent **0f49268ae9be87debb3a8c290c34ab6189b8f762 → 157436be7c882446d57cb0d05c5361518e735186**, clean isolated codex/issue-1397-source-curve-interval-public. Exactly14 owned CAD-Interop paths /594 additions. No product remote push/PR/npm/release.
+
+## Delivered API and actual checks
+
+Optional @barocss/cad-interop/source-curve-interval-extraction supplies parseBaroCadSourceCurveIntervalExtraction and readBaroCadSourceCurveIntervalExtraction. Exact Read4 native/validationReport/profile/sourceText, full supplied native8, one matching whole validator, independent returned report and frozen profile, direct dedicated2MiB/1M codec errors and actual native causes. Root metadata preserves ALL44 author dev/published entries →45 and full213907B README +1454B suffix SHA09481d26. Existing codecs/root/lock/policy/CAD/peers unchanged.
+
+Root SOURCE FIRST before own DIST and actual published JS FIRST each passed16 successes/15 refusals/31 attempts/19 eligible whole attempts. Four full original native results ×parse/owned/signed-save-parse =12 primary successes; actual distinctPID child4 public parses. Source PID29657→29674; emitted41755→41758. Actual66primary+6child mutable reference pairs0, getter0, caller/report isolation and every refusal full accepted native/report/profile/text/DATA/pin/sign/reference retention. No cross-process reference-comparison claim.
+
+Exactly15 fixed refusals: five selected public early controls (INPUT2/SCHEMA3), seven privately measured codec controls and three whole native controls. All selected actual messages/class/code/cause retained. Combined alias expansion reaches canonical budget first, not occurrence-only proof. Saved4 native-only files per mode are byte/SHA exact to originals; every numeric -0 and boundary requested/effective bit preserved. All8 original203603B unchanged. Main/C0 oracle and actual1134 edit remain full DATA, no oracle/editor or producer replay. Stored author D0/D1 counts are DATA, not consumer kernel counters.
+
+Five affected gates (CAD build/type and Interop build/type/lint) FIRST0. Source closure196 own source modules/0ownDIST/0runtimepeers; emitted actual196ownDIST/0source. Strict selected publishedNodeNext/noEmit/skipLibCheck ownDTS186, diagnostics0/sourcefallback0; all45 published JS/DTS pairs exist. Pure saved artifact FIRST0 afterward: full30769 values and1816 numeric -0 source/emitted equality, normative4 native/reports/profile/text and full4DATA, errors/cause/process/graphs/cold pins; no function replay.
+
+Pre/final files audit: all12100 unowned trackedSHA unchanged from12102parent; all14 product hashes stable before/after gates;502 compiled-output pins. Postcommit native blobs exactly match recorded14pins and parent/child; tree clean.
+
+## First errors and retained proof
+
+No public functional/build/type/lint/artifact FIRST failure or retry occurred. Preparatory external wrong contract filename ENOENT happened before verifier product writes and was corrected to exact final filename. Before-run static template repairs removed historical Loft root list/text, added whole DATA retention and exact messages; independently reviewed final verifier SHAeabcf705 and review48aaff3f. These are not functional passes or geometry failures.
+
+External evidence-loader-forward-plans/1397-public-{source-first,emitted-first,artifact-audit-first}, raw stdout/stderr/status/execution/PID/graphs/types/full signed summaries, pre/final-files-audit.json, native-handoff.json and helper static receipts are preserved. SDKd3a19bc4 /codec59bd2899 /verifiereabcf705 /type7649e4a5 /artifact1f0c187f. Actual original native4D1/Model3/stages/maps/AST/boundary/nullability remain full signed data.
+
+## Integration state and next owned work
+
+Native handoff sent to Integration; exact aggregate adoption receipt pending. Preserve every current aggregate entry including Loft/Babylon when reconciling additive metadata. Issue remains OPEN until scoped exact adoption/closure. Current composed #1254/#674 UI/SaveOpen/recovery UNRUN/pending is separate; CPU reader adds no renderer/solid/globalshape/manufacturing/release certification. #801 HELD.
+
+Next existing #1398 prepared in parallel: original8pins144846B checked, C0 original degree token is +4.000 (not old proposed4); planned mutants are source-derived, not yet measured. Completed own1390 ignored494 outputs were losslessly archived/recovered with every bytes/SHA before Root removed only owned DIST. Separate clean1398 branch at actual0f492, Node22offlinefrozen install0/baseline12102/current44/ownDISTabsent. Before-code private Issue/Wiki contract will precede disjoint external codec/consumer writes.
+
+Native Issue record: https://github.com/barocss/barocss/issues/1397#issuecomment-6103574823

@@ -23,10 +23,10 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 공개 계약 고정, 3명 병렬 구현 시작 | 전체 degree1..5 interval 결과4개·actual1134 DATA | actualCAD1378 adopt0f17/2MiB1M/14paths/원본8파일203603B. author0f49268/current44→45maps/공개계약6103461745. source·emitted 각16성공15거부/새PID4/66+6refs 계약, 실제실행UNRUN |
+| 1 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 네이티브 구현·검증 완료, 정확한 통합 반영 대기 | 전체 interval 결과4개·DATA4 | 0f49268→157436be/14paths/source·emitted 각각16성공15거부/새PID4/186DTS/5gates/전체값30769·-0 1816 비교. 기록6103574823 |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
-| 4 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 생성, 계획됨 | 전체 degree1..4→2..5 결과4개·proof·actual1134 DATA | actualCAD1385 adoptb946/2MiB1M/14paths/원본8파일144846B. lower-multiplicity 확대 없음 |
+| 4 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 독립 private 계약 고정, 2명 병렬 작성 준비 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/4+3+7/외부5파일. 실제FIRST와public UNRUN |
 | 5 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
 | 6 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
 | 7 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체 request/source/model/metadata/entities/report 6필드. 원본 결과2개와 raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges 경로만 1MiB인 전용 codec 측정과 코드 전 계약 고정 필요. 생성된 Source0 geometry와 전체 저장 결과를 구분. 공개 실행 UNRUN |
