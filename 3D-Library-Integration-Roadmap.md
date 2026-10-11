@@ -72,6 +72,8 @@ Latest #1511, #1514, #1513, #1515, #1516, #1503 and #1342 are adopted and scoped
 
 Further CPU deliveries are adopted: #1184 authored EngineUV resource join remains OPEN; actual texture sampling/program/upload/frame/lifetime and consumer acceptance are UNRUN. #1519 restricted original B XZ complementary Faces is scoped CLOSED; #1511 A remains intact. These deliveries do not complete WebGPU #1512. GPU reported owner access restoration, but the latest supported snapshot reports same-target policy denial again. Actual restoration and device proof are unconfirmed; original denials remain.
 
+CAD #1519 author independently acknowledged the actual local merge `bf068552e1479198d4e210b80e6c1850ac1d41a9`: 39/39 fixed Git checks matched, with no native execution repeated. [Author acknowledgment](https://github.com/barocss/barocss/issues/1519#issuecomment-6107498754). Next existing [#1522](https://github.com/barocss/barocss/issues/1522) classifies exact original UV membership using the full #1511 A and #1519 B parents with the same complete #1499 section. Its five-path contract is frozen; implementation and native execution are pending. [Contract](CAD-Paired-UV-Face-Classification-Contract). Canvas #1521 has a new native handoff for endpoint drafts after Undo/Redo; exact adoption is pending.
+
 ## Latest execution priority — WebGPU first, 2026-10-11
 
 [Implementation #1512](https://github.com/barocss/barocss/issues/1512), milestone1, is the highest current priority: WebGPU first with explicit WebGL2 fallback. [GPU implementation plan](GPU-WebGPU-First-Implementation-Plan) retains the preserved WebGL2 baseline and common scene/material/validated IR. The earlier #undefined handoff is superseded by the actual #1512 Issue.
