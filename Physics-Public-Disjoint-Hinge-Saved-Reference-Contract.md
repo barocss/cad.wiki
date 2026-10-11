@@ -83,3 +83,9 @@ original schema/precision 결과와 새 phase mapping/caller-order/raw/report �
 내부 모듈은 component admission/map, parsed pair DTO, pose, rows/measurement, dimensionless solve/certificate, projection compose, report, disjoint phase dispatcher로 나눈다. 이름은 실제 코드 전 파일 소유 목록에서 고정한다. DTO는 directed A/B의 local0/1, global bodyIndices, caller jointInputIndex, immutable rest midpoint originM을 구분한다. POSTCONTACT midpoint를 origin으로 쓰지 않는다. 새 branch만 이 경로를 쓰고 기존2/1 계산을 바꾸지 않는다. 패키지 export/API/PhysicsState에 관찰자나 solver proof를 추가하지 않는다.
 
 [실제 저장 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication), [CPU 이슈#1489](https://github.com/barocss/barocss/issues/1489), [실시간 Viewer 계획#1490](Physics-Public-Disjoint-Hinge-Viewer-Plan).
+
+## 새 phase 판정 계약 선택 — 2026-10-11
+
+[저장 phase 판정 계약](Physics-Public-Disjoint-Hinge-Saved-Phase-Qualification-Contract)을 선택했다. 정확한 metrics8키/checks21개, 원래 pair8개 SI 오차1e-12와 frame 오차의 별도 유지, 이미 반환된 expected model의 물리 gate 추출, actual correction/B cap 재계산, exact historical certificate 대응, null/실패 분류를 고정했다. 전체 World qualifier를 완화하지 않는다. 추가 solve 없이 반환 자료를 사용하며 actual은 독립 예상값·은행 대응 후 읽는다. 새 actual certificate/work를 주장하지 않는다.
+
+이 완료는 실행 전 계약 준비다. exact f401 채택과 새 adapter/product/provider/emitted 전체 고정이 남는다. #1489/#1490은 PLANNED이며 새로운 모델·빌드·화면 결과는 없다.

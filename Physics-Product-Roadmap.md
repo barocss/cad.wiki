@@ -13,6 +13,12 @@
 
 최근 확인 Integration88e5d437에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
 
+## #1489 판정 계약 보완 완료 — 2026-10-11
+
+에이전트3개가 [저장 phase 판정 계약](Physics-Public-Disjoint-Hinge-Saved-Phase-Qualification-Contract)을 교차 검토했고 Root가 선택했다. 기존 frame 오차와 별도로 pair의8개 SI 오차1e-12를 유지한다. 실제 POSTCONTACT→projected 속도 변화에서 두 보정 충격량을 재계산하고 B 보정으로 cap을 판정한다. 독립 예상 모델은 기존 반환값으로 검사하며 solve를 추가하지 않는다. 새 actual certificate/work 관찰과 historical certificate 대응은 분리한다.
+
+현재 확인 Integration `726266ac1aaf18fe7dc7376546ee4f3a14135fb4`에는 f401 World와4dcd soft-budget 경로가 각각0개다. 세 native 후보는 clean이며 원래 증거를 유지한다. 다음은 exact f401 채택 확인 후 새 source/provider/emitted 고정과 선택한 모델/phase 검증이다. #1489/#1490은 PLANNED다. 이번 완료는 계약/소스 읽기이며 새로운 numeric/build/Viewer 결과가 아니다. 기존 성공 실험과 입력 인증은 반복하지 않았다.
+
 ## 다음 공개 엔진 작업: #1489 — 계획
 
 [공개 분리 힌지 계약](Physics-Public-Disjoint-Hinge-Plan)을 새 [#1489](https://github.com/barocss/barocss/issues/1489)로 만들었다. 중복 검색에서 공개 HINGE2 입력·단계 채택 이슈는 찾지 못했다. #1279는 private 참조, #1073은 단일 관절 Viewer이므로 대체하지 않는다.
@@ -45,9 +51,9 @@ CPU p95는8×16 세 trial에서5.912/6.035/8.101ms로 이번 로컬8.33ms 기준
 
 정확한 새87경로/3커밋 범위90d63717→4dcd457c를 보존했다. Integration88e5d437에는 새 경로0개다. 현재코드채택은 미확인이고#826은OPEN, 공개1003–1006은PLANNED다. 다음은 저장된 상태의 신장 위치를 분리하고, 근거 있는 새 모델 질문을 같은826에 고정하는 작업이다. 공개 힌지#1489/f401과1490의 시작 조건은 유지한다.
 
-## 실행 가능한 독립 작업: #826 계산량 실험
+## 이전 실행 시작 기록: #826 계산량 실험
 
-공개 힌지 #1489의 선행 f401 채택과 별개로, 기존 [#826](https://github.com/barocss/barocss/issues/826)의 [선택 계약](Physics-Soft-Block-Budget-Selected-Contract)을 진행한다. 원래 volume-first8×8 NO-GO를 보존하고 같은 soft-block의 반복 수만16으로 늘린8×16을 비교한다. 질량·컴플라이언스·시간 간격·형상·기준은 유지한다. 공개 soft-body 구현이나 강체 엔진 품질 통과가 아니다.
+아래는 계산량 실험 시작 당시 기록이다. 위의 native NO_GO 결과가 현재 상태다. 공개 힌지 #1489의 선행 f401 채택과 별개로, 기존 [#826](https://github.com/barocss/barocss/issues/826)의 [선택 계약](Physics-Soft-Block-Budget-Selected-Contract)을 진행한다. 원래 volume-first8×8 NO-GO를 보존하고 같은 soft-block의 반복 수만16으로 늘린8×16을 비교한다. 질량·컴플라이언스·시간 간격·형상·기준은 유지한다. 공개 soft-body 구현이나 강체 엔진 품질 통과가 아니다.
 
 기준90d63717의 격리 작업 공간에서 World/controls, 실행·측정, 독립 파일 decoder를 병렬로 작성한다. 계약·원래39파일 핀·새 전체 소스 고정 후 Node22의 실제480단계/4초와 비용을 측정한다. 새 결과는 아직 미측정이다. #1489/#1490과#1179의 상태는 그대로 유지한다.
 
