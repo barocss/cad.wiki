@@ -1,5 +1,15 @@
 # General engine UV texture material — planned #1184
 
+## Native #1508 completion — 2026-10-11
+
+Exact clean accepted parent23321ac563f7ec5335d755239534d0a17da303d2 -> nativeff2934dd89f806e846babb04626ffa645da5a4b5, one commit/five owned paths. [Canonical immutable native receipt6106934096](https://github.com/barocss/barocss/issues/1508#issuecomment-6106934096); full modes/blobs/results at `/Users/user/.barocss-ai/v3/evidence-engine-uv-texture-material-gpu/immutable-handoff.json`. Root plus three scoped helpers used disjoint ownership; native handoff delivered ONCE to sole Integration. Serial adoption is pending its actual receipt.
+
+FIRST affected GPU build/syntax/ONE ordinary-source/emitted/API/IR/text/original-file/genuine-cold flow all0. Actual12 admissions/106 refusals/getters0/24 exact raw reflections/148 runtime exports(parent145+3)/four new types/12 cold rows. Result93288bytes SHA256`80bb7b3e3d23f65906c1035e9352a57547c782b1a8001377a8f874d5127ce7bf`. No executed gate failure/repair/retry. Complete original source is authority; retained resource originals were copied byte-exact without replaying providers. Exact old1184 decode text, independent sampleIR/materialIR/layout/text expectations and old public declarations/authored sample names/provider leaves passed.
+
+Native source/IR/trusted GLSL text only. ValidIR2MiB/text64KiB/lowered128KiB defensive overflow remains unforced. No resource join/evaluator/texture-unit allocation/upload/link/pixels/nativeUV/frame/lifetime/consumer/currentRoot/publication claim. Owner#1507 source-only reference response [6106859687](https://github.com/barocss/barocss/issues/1507#issuecomment-6106859687) remains separate; no cache/backend/library migration.
+
+Immediate useful owned continuation is existing #1184 authored sampler/resource CPU join preparation, [[GPU-Engine-UV-Texture-Bindings-Preparation]]. Existing fixed catalog and numeric binders cannot bind the new profile by casts; actual #1508 adoption and exact remaining DTO/error/copy contracts gate implementation. Pending unrelated Viewer/Physics/Shell/graphics do not block preparation. No duplicate Issue or repeated immutable handoff is created. Earlier pending/READY checkpoints below are historical; original browser/physical-click evidence, protected WIP/old hosts/scenes/paused629/Release0.12.2 remain intact.
+
 Owner: Execute GPU. This is useful specification preparation while the actual #1183 renderer and its authorized browser flow remain unavailable. It does not declare a texture API implemented or a dependency ready. The existing card is reused; no new Issue or Planner notification is needed.
 
 ## Existing capability and actual dependencies
