@@ -1,3 +1,9 @@
+## #1450 private contract selected before code
+
+Existing Issue1450 now selects fixedparent ddbd947b852fa709e91b2f7c9510c0061e35ce86, clean installed source-onlyauthor12868/full49/noDIST. [Private selected contract](Loader-Translated-Strip-Plane-Split-Private-Selected-Contract): wholeResult6/report-only,8originals5688499B/2positive+DATA6, dedicated12MiB4M strictcodec and4native+7codec controls. Preserve source-qualified original and two output Bodies/proofs/topology/numeric signs. Exact per-original ordered preservation is separate from key-membership Object.is DATA association because actual saved association keys have different order; no normalization.
+
+Root publishes IssueANDWiki before executable writers, then disjoint codec/consumer/runner and independent static review; Root executes FIRST serially. Private/public functions remain UNRUN at selection. #1444 exactadopt98fa9c1e scopedCLOSED/530compiledkept; #1487 dependencyavailable/planned; #801HELD/composed1254/674UNRUN. OpenLoader15=8feature+7test.
+
 ## #1444 scoped adoption complete; integrated qualification pending
 
 Native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580** adopted at actual local **8c2f2985b32ccbbf80e82e684810489a930ec796 → 98fa9c1eb0a61224dfb8dab636e2bea100621af9**. Issue CLOSED 2026-10-11T06:31:20Z, [Integration closure](https://github.com/barocss/barocss/issues/1444#issuecomment-6106266871).
