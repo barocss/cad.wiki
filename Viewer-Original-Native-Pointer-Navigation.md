@@ -1,3 +1,15 @@
+## Bounded reentrant idle correction before code
+
+[Before-repair receipt6106084659](https://github.com/barocss/barocss/issues/1480#issuecomment-6106084659)
+
+#1480 bounded correction before code
+
+The original stable helper d7eaf9981f8a35580bf9cd8a948c8e6cd19cf85023c7a7d9df51782ea7181995 passed FIRST source6normal/9refusals/6scope cancellations, compiled physical5, and a separate source lifetime5. Their scripts, receipts, source+compiled clients and INITIAL fingerprints remain immutable.
+
+A further source review identified a reentrant callback boundary. A valid isIdle callback can dispose its own controller and return true. FIRST actual pure factory check on the existing real disposed Viewer recorded one Viewer.getState call after local controller disposal. Source-reentrant-idle-FIRST.json1090bytes SHA86ba29c2edab92afbe111cecd822d1f2d4926f03ca1da3179564b8622fea11d5 is okfalse; callbackCalls1/onView0/onError0/localDisposedtrue. This is an actual new contract failure, not a TEST assumption or failure of the already passed gestures. It performs no GPU operation or old campaign replay; no failed-flow cleanup-zero claim is added.
+
+BEFORE the correction: add one local disposed guard immediately after isIdle returns and before any Viewer read. No callback contract, host, provider, server or fixture change. Capture new source+ALLcompiled REPAIR-INITIAL clients. Run only this failed criterion on both corrected profiles and the previously unrun recovery/loss authority gates. Do not replay passed normal/physical/lifetime campaigns. Current native completion and exact shared adoption remain unqualified.
+
 # Viewer original native pointer navigation
 
 [#1480](https://github.com/barocss/barocss/issues/1480) — frozen before code at clean author f4a5358f58e9793cbf024304a94e5ed35da1e74e. Implementation and actual acceptance UNRUN.

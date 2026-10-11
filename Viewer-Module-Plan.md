@@ -1,3 +1,15 @@
+## CURRENT1480 passed gesture scopes / new idle reentrancy failure and bounded repair
+
+#1480 bounded correction before code
+
+The original stable helper d7eaf9981f8a35580bf9cd8a948c8e6cd19cf85023c7a7d9df51782ea7181995 passed FIRST source6normal/9refusals/6scope cancellations, compiled physical5, and a separate source lifetime5. Their scripts, receipts, source+compiled clients and INITIAL fingerprints remain immutable.
+
+A further source review identified a reentrant callback boundary. A valid isIdle callback can dispose its own controller and return true. FIRST actual pure factory check on the existing real disposed Viewer recorded one Viewer.getState call after local controller disposal. Source-reentrant-idle-FIRST.json1090bytes SHA86ba29c2edab92afbe111cecd822d1f2d4926f03ca1da3179564b8622fea11d5 is okfalse; callbackCalls1/onView0/onError0/localDisposedtrue. This is an actual new contract failure, not a TEST assumption or failure of the already passed gestures. It performs no GPU operation or old campaign replay; no failed-flow cleanup-zero claim is added.
+
+BEFORE the correction: add one local disposed guard immediately after isIdle returns and before any Viewer read. No callback contract, host, provider, server or fixture change. Capture new source+ALLcompiled REPAIR-INITIAL clients. Run only this failed criterion on both corrected profiles and the previously unrun recovery/loss authority gates. Do not replay passed normal/physical/lifetime campaigns. Current native completion and exact shared adoption remain unqualified.
+
+[Before-repair receipt](https://github.com/barocss/barocss/issues/1480#issuecomment-6106084659)
+
 ## CURRENT #1480 original native pointer navigation — frozen before code
 
 [#1480](https://github.com/barocss/barocss/issues/1480) implements #529 UI-02 in the existing NativeReplacement File/IGES host with public #844 pointer controls. Three independent readiness/duplicate audits complete; no matching OPEN host card. Exact FOUR example paths, parentf4a5358f: new pointer-navigation.js/app.js/index.html/README.md. Strict three callbacks/isIdle/cached four-field snapshot/defaultOFF/native-only/Object.is scope/capture cancellation/success-only source invalidation/touch-action restoration/narrow camera refresh preserve original reports, caches, File intents and focus. Source+ALLcompiled real gestures/recoverable wheel/fatal two-blit/loss/cleanup still UNRUN. Full contract: [Viewer-Original-Native-Pointer-Navigation](Viewer-Original-Native-Pointer-Navigation).
