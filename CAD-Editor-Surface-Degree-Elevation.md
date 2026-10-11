@@ -46,3 +46,8 @@ Existing Native selected degree1..4→2..5 one step on Bezier or exact C0 Bernst
 
 
 FinalindependentverificationSHA256cbb07999fc3a14fcd71e3b0277f0abce2eb107249d538b0041694e9cdb87a9bc afterALLWRITESSTOP. Exact8paths/1952protected/all396sources403outputs match. SDKreceiptc70dfa78/public12runtime11decl/consumer0/noFallback. Immutablehandoff-1497-983109b0.json SHA25631f6e641dd632ac8b95c0b5e2c04cdf2f56098a6776ea650c8e3d0f11069d957. Nativequalificationdone; actualadoption/currentRootacceptancepending.
+
+
+## #1497 actual local adoption
+
+Native36d48865→983109b0 adoptedat50e7b50c12aa52621d367a2f267cc8b1041965ee, actualmergeparentd3af43cf7241ee970050bb8ee98cf63c5a622ccc. Read-onlyONEscopedtree independentverification exact8nativeblobs/mergepaths1952protectedunchanged; receiptSHAdc42ad637151d403aa08b54f6c5e823f3b8649990e8c0ab30f680186e0bce108. No nativegate replay/ACK/secondhandoff. Stage merged; integration validation pending/currentRoot1254/674/recovery/release separate. Preserved78distfiles1153673B/maps/nativeproofs retained; ownednextSurfaceRegion1504branch continues fromnative983 without waiting lateracceptance.

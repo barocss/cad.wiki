@@ -298,3 +298,8 @@ Its degree4 Bernstein coefficients are [4713,303,-951,303,4713]/8192. World Z an
 Refuse wrong whole source/DTO selection, incompatible dimensions/weights/nonaffine structural terms, zero slopes, out-of-domain hulls, nonzero stored composition residuals and generated-ID collisions in the appropriate qualified context. Preserve actual compiler/native causes. C0 refusal is not expected inside a single Bezier chart; unexpected native failures remain failures. One owned rebuild must repeat complete source/structure/coefficient/native construction, not compare only reports. Native station counts and Curve/Surface attempts must increment at actual sites and separate compiler/delegate work. No1426 sampled output can be cast into1253 exact binding or this new certificate. Exact Face consumption needs a separate bounded boundary/embedding seam.
 
 READY. Proposal saved; all writes stopped. Public field names, final root envelopes and observation schedule remain root/source-owner freeze choices.
+
+
+## Before-FIRST unit metric clarification
+
+The existing field maximumObservedPointGapMM measures PHYSICAL gaps only: worldToA/worldToB/aToB and d0ToD1Point indices0,3,4 (World,SurfaceA,SurfaceB). Dimensionless UV gaps atindices1,2 remaincomplete in the observations and independently obey the unchanged1e-7 threshold in their own coordinate units. They are not added to a millimetre maximum. This clarifies the alreadyfrozen Worldmm/UVdimensionless roles withoutnewschema/field/threshold/profile/caps/source/geometry. Root and demo make this static correction beforeFIRST; it is not a native runtime failure or repair.

@@ -1,3 +1,26 @@
+## CURRENT #1493 exact source adoption independently qualified
+
+[Independent source receipt6106678746](https://github.com/barocss/barocss/issues/1493#issuecomment-6106678746)
+
+## Independent #1493 exact source adoption qualification
+
+Actual SoleIntegration **fc7a5c48ece64852be7cf721b0981a570bdfc046**, direct parent1490df3ba45c63c73110abffecc35d485fc8827c, independently matches native **ef14d658cd200a1950245d51390224acc2a22fd1 → 1bb18f578b618770640cfbcf756db1e522e7422d**.
+
+Exactly THREE existing NativeReplacement example files104+/3-: app.js/index.html/README.md. All three native/adopted base and child blobs, ordered added/removed lines and multisets match. At fixed currentfc7a5c48 all three child blobs remain exact. No newmodule/provider/dependency/ancestry/history replay.
+
+Forty-five original frozen artifact hashes independently reread and exact, including all six required FIRST native receipts. Original source8/10ignored/3refusals, compiledphysical6, source+compiled realLoss, compiledrecoverable2attempt1raw and properfatal2attempt2raw remain unchanged; no campaign or build/browser replay. Earlier1480 actualreentrant FIRSTfailure/ONEguardrepair remains a distinct immutable composite, not attributed to1493.
+
+Current source preserves all12 recorded provider/old-helper guards across adoption. Three currentRoot CADmath/D1/primitive-renderer blobs differ from author provider pins. CurrentCAD1217 constants/D1+0 and stricterGPUCurve/Viewer1430assembly-loss guards remain; original native GL/numeric receipts do not qualify currentRoot1254/674 emitted/build/numerical/UI/File/recovery/graphics/release. Source availability only. This audit executes no currentRootbuild/flow.
+
+Focused native canvas F uses existing sampled-visible displayFit, not certified original extrema. Escape clears actualselection/pointD1reports and U/V/tdrafts while keeping source-qualified capturedchord/all4SDKcaches/Fileimport6/intent. Native-only/idle gating, ignoredkeys-beforeViewerreads/defaultsuccessonly/preprevented drop/per-eventfailedflag/afterSDKobserver/narrowrowDOMfocuskeep/localdisposed-beforeViewer0 remain byte-exact.
+
+GitHub #1493 is already CLOSED by Integration; no reopen/reclose. Independent source qualification evidence `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1493/adopted-1493-qualified.json` plus1493-adoption-evidence-review.md. Original author receipt6106534445, initial/final fingerprints, actual process cleanup and FIRST files remain unchanged. Own clean1bb18f57/sharedRenderkioskWIP preserved; no productpush/PR/npm/denied-target retry/external completion task reply.
+
+Next owned UI03 click Surface/Curve selection is still private readiness/freeze preparation. No picker result is treated as exact nativeUV/t, no automaticD2 or duplicate SDK implementation.
+
+
+## Earlier native completion and contract
+
 ## CURRENT #1493 qualified native completion
 
 [Qualified native receipt6106534445](https://github.com/barocss/barocss/issues/1493#issuecomment-6106534445)
