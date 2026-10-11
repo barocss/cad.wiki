@@ -42,3 +42,12 @@ Immediately continue next actualowned need; arithmetic/conditions/loops/sampling
 ## Before identifier implementation clarification
 
 ExactNAME spelling follows existingScene ASCII identifiers [A-Za-z_][A-Za-z0-9_-]{0,31}; hyphen is legal inside parameter/reference names, not an arithmetic operator. Exact$NAME lookup, no unary-$ref or reference arithmetic. This resolves the original ASCII1..32 wording before the worker locks identifier code; other frozen contracts unchanged.
+
+
+## Native1462 typed literal references complete
+
+[Receipt6105523162](https://github.com/barocss/barocss/issues/1462#issuecomment-6105523162): clean8c451be3->4c863a2d, exactfivefrozenGPU/examplepaths. FIRSTGPUbuild0/946.5KiB/syntax0/ONEactualsource-emitted-publicAPI-originalAST-unit/sharededit-literalcontrol-files-coldflow0:18adm48ref/get0/130exports/source277/16cold. No functionalfailure/repair. BeforecodeWikipeerpushrace resolvednormalmerge; identifierScenehyphenclarifiedbeforelock6105461812. OriginalauthoredAST9/paramref tokens/unit/-0/CRLF/Unicode/ranges separatefromprivate numericview/parameter metadata6/oldScene2/shaders. Extent2→3 updatesbothradii only; validnegative translation/allnewquantityslots/16unused/namespaces/hyphennames/32objects qualified, wrongunused/overridden typeduses and genuine1536-use cumulative4096work refusewithpriorfullfiles. Oldpublictypes/entry/profile/default/manifest unchanged; two runtime+sixtypes additive and actualinternalhelpernotbarrel. ResultSHA723ba9972a8613b5b0b94171a13df8b83170dad8c35fe984f9127131a2a5c54c, exactimmutable-handoff.json evidence-scene-literal-parameters-gpu. Aggregatevalid-output2MiB/shaderoverflowbranchesunforced.
+
+Onceimmutablehandoff Integration+actualRender sourceconsumer completed; nativecodeadoption/Root/editor/linkedrenderer/frame/TEN/pixels/nativeCAD/publication remainseparate. A relayedRenderpause was checked against actual latesthuman '멈추지 말고 계속 진행해줘' andactiveexistingWork beforeconsumerdelivery; no stalepauseornewassignmentinferred.
+
+Immediatelynextowned calculationprobe usesactual1462nativeemittedprovider: independentlymanualradius1 withlength2/scalar.5declsadmitted; calc($extent * $gain) refusesTYPE exact$NAME required[124,136]. Syntaxnotfrozen/newarithmeticunavailable, native1462adoptionpendingatthischeckpoint. Minimumcandidate is one explicit computed-coefficient atom withscalar×quantity dimensions, originalrange/privatecanonicalIR/work/copiedsource/filecoldcontract; no generalinterpreter orCAD1461/1453unitkernelborrow. Original52215denial/host andunrelated1445/1446gates preserved.
