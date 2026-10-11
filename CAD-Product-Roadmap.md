@@ -1,5 +1,11 @@
 # CAD Product Roadmap
 
+## Module choice correction — 2026-10-11 12:35 UTC monitor
+
+Actual CAD2 preparation identified the new #1544 variable-floor World membership gap. Integration subsequently named #1559 as the next implementation, which was corrected once: Integration chooses serial adoption order; CAD2 chooses and freezes its own ready implementation Issue. Both the true variable-floor query preparation and STL preparation remain preserved. Keeping STL is valid if chosen by CAD2; no rollback or forced FIFO follows. [#535 comment6109115583](https://github.com/barocss/barocss/issues/535#issuecomment-6109115583) retains the concrete query gap. Integration acknowledged and relayed the ownership correction; CAD2 has received it, with its final choice still unconfirmed at this snapshot.
+
+The difference requires Z minus the original lower roof, rather than the #1537 constant floor. Loader #1561 whole-result reading is a separate consumer and does not provide that classifier. All129 requirements/eight stages remain; no new Planner Issue is needed. WebGPU #1512 remains highest priority; current integrated #1254/#674 and publication remain separate.
+
 ## Paired-roof material difference — #1544 native and adopted
 
 [#1544](https://github.com/barocss/barocss/issues/1544) is now implemented in native `8a306dbd45ec9b5840da775a7e17155255b87c22` from `43a0879595e333776327d56b4cbaa39266a12818` and locally adopted at `86b1d7aeba0591eda0d09e79225af6ed20bdf9e8`. Read-only source audit found four commits, six aggregate paths, four new files byte exact, current barrel/README plus exact 440/1968-byte suffixes, and all 42 protected hashes retained. All 199 final artifact sizes/hashes and author adoption48/48 agree. Earlier before-code and unmeasured-volume statements below are historical.
