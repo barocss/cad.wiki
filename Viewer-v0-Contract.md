@@ -1,3 +1,7 @@
+## #1534 before-code scope — 2026-10-11
+
+[#1534](https://github.com/barocss/barocss/issues/1534): inspect the CURRENT selected original native Surface parametric area in ordinary Source0/File/IGES. [Exact four-path contract](Viewer-Original-Native-Selected-Surface-Area). Full unchanged Source0/Model1..4, real ephemeral document/reference, existing public query plus validator reexecution, whole copied report, original mm² estimate/heuristic error/multiplicity disclosure. Degree1..3 numerical profile differs from display1..5. Five required FIRST families remain UNRUN. No SDK/provider/solver/new geometry. #1530 native complete, exact adoption pending/currentRoot1254/674 runtime-release separate.
+
 ## #1369 mounted-only replacement native complete — full first mount remains OPEN
 
 [Qualified mounted receipt](https://github.com/barocss/barocss/issues/1369#issuecomment-6101338549) binds native **2181c03e4f97178a642862cd5e09b9fc14794af1**, direct CPU parentd59e3773. BEFORE-code6100931262/Wiki97835e62 preceded SEVEN paths301insertions/20deletions/root+THREE disjoint transient lanes. Same-author pure dependency verified before code; actual sharedCPU adoption880e2373 independently ALL5native deltas/wholechild verified when received. Own GPU epoch/native actual is separate from stricter currentRoot guards/build/consumer acceptance.

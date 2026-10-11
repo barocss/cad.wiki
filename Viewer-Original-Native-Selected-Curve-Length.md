@@ -1,3 +1,52 @@
+## Native implementation complete — 2026-10-11
+
+[Qualified receipt](https://github.com/barocss/barocss/issues/1530#issuecomment-6107997820). Native1a02f6faf3795ab34b6b3e148514ecc366e051e3/directf171e7d8, exactfourexamplepaths280+/14-, FIVE requiredFIRSTpassed/all5nativeCLI0/INITIALFINALexact/ownedprocessesclosed. ExactSoleIntegrationadoption and currentRoot1254/674 runtime/release remain separateUNQUALIFIED. KeepIssueOPEN until fourdeltas independentqualification.
+
+## #1530 native selected original Curve length: complete
+
+Native `1a02f6faf3795ab34b6b3e148514ecc366e051e3`, direct parent `f171e7d8490cb3b25ef6e0814f42e77d37c0d02a`, clean branch `codex/issue-1530-selected-native-curve-length` in reused `viewer-object-tree-935`. Exact FOUR example paths: new `selected-native-length.js`, existing `app.js`, `index.html`, `README.md`; **280 insertions / 14 deletions**. All committed product bytes match the executed FINAL manifest. No product push, PR or package publication.
+
+Before-code Issue/Wiki3597869512e38feba21ff3a74480985d13782ffa and public oracle observation seam6107852308/Wiki7b09b247 were remotely confirmed. Planner received the new title/number/link once. Three final independent core/host/evidence reviews found no remaining own gate.
+
+### Delivered
+
+Select a current original native Curve from complete Source0/File/IGES and explicitly inspect its whole original closed-domain length **estimate** and heuristic error in mm. Full original Source/Model1..4/current Curve pins, a REAL ephemeral canonical inspection document/reference, public query and public validator reconstruct the complete original result. Validator reruns calculation; no one-total-CAD/D1/compile claim. Default full interval/1e-6mm/1e-8/16384 evaluations/128 subdivisions/depth12; explicit proof options are complete six fields. No solver, SDK API, Surface/Face retag, geometry stripping, display polyline authority, new endpoint chord/anchor/D0/midpoint/projection.
+
+Helper EXACT3 args; expected own-copy8192/depth16 and options32768/depth8, finite descriptor-own data/getter0/ORIGINAL root+nested Proxy rejection BEFORE Viewer reads. Full copied EXACT8 output with whole public source/reference/geometry/options/panels/guards/report;1mvalues/depth40/8MiB safe JSON cap, atomic overflow/no truncation. Native errors/code/cause preserve; no certified global/manufacturing/error-upper-bound/topology claim.
+
+Host Inspect0..1 explicit arguments/default copied six options; Reset/snapshot/Disposezeroargs and copied exact6 `{version,scope,report,enabled,disposed,output}`. Cached whole pin/epochs captured before query; after candidate local idle/dispose/epochs before fresh full qualification/report adoption. Inspect/Reset retain old point/D1/chord/drafts/FOUR SDK caches/full File and SIX-field IGES provenance/rowDOM/focus without render/list replacement/focus/SDK state/GPU writes. Reset only own report. Same selection/view/poses/backing/CSS/material/light/File intent retains; selected source/Model/Curve/null/Surface/hidden-cleared/Clear/mode/Dispose clears. Known identical successful source acceptance clears AFTER success; failed candidate retains. Retained selected CPU after context-lost/unavailable remains eligible. Local Dispose first and new hooks/actions Viewerreads0 afterward. No unseen identical external source-history or rollback certificate.
+
+### FIVE original required FIRST receipts passed
+
+| Actual receipt | Result | Bytes | SHA256 |
+|---|---|---:|---|
+| Source main | 7 readonly cases,36 refusals |707041|`9907c7f6b6f25a6f41e1f37ce992ac2b1454dc9d7ed3e56054ebbca08fd892e5`|
+| ALLpublish compiled physical |7 real UI cases|1749239|`63dba523da2df24d7490a993345ea9386f62d3d174a5d060cdc76b819d0419be`|
+| Source loss/caller restore CPU length |passed|244470|`1bc2a8c87a0c19152a2a239e2885f4775b2f0b48bc2b1ef072a2d1230d2a8c9c`|
+| Compiled loss/caller restore CPU length |passed|240638|`81bdf5271e300dc8ac0446f028adf8d2b4358ac9c0180689b5e051e1abf45c91`|
+| Compiled proper fatal setup then CPU length |passed|241294|`55d8da95d3bf7f60ffa9b252d6ae7f803dfbe0d19d1715038d609e2b55ebc7c6`|
+
+Original source driver `ebc46b3f`, compiled physical `1f022c4a`, authority `2972e9c0` hashes bound in native evidence. Source line8mm/partial4mm; original guide[-3,7] two rational spans **12.60574639003906mm**, heuristic error9.969900083839356e-7, actual C0t1/multiplicity2 native refusal separately retained. Valid maximumEvaluations7 two-span request refuses BUDGET atomically, current report/state/pixel BYTES/resources retained. Independent authored Bernstein Simpson64/128/256 guide estimate12.605746459143285, difference6.910422456485321e-8 within observed noncertified tolerance. IGES[-4,2] **6.163805555696648mm** versus independent6.1638055693295515 (difference1.3632903694826837e-8), distinct from endpoint chord sqrt20. Entire fresh public result/report Object.is, copies and complete compiled Model match; actual unselected coefficient mutation is asserted before stale-pin refusal, not a no-op.
+
+Actual source/physical NONNULL old point/D1/chord/FOUR SDK caches, whole SDK/pixel BYTE/resource/File/import6/DOM/focus readonly; getter0/early malformed Viewerreads0; whole guide/IGES original domains; Reset/Surface/hidden/source/view/pose/backing/CSS; genuine held original Blob read remains eligible through length then File wins and identical acceptance clears. Running guard uses old runProof ENTRY held original HTTP only, intercepted BEFORE first old SDK command: **expected TEST sentinel/result false/oldSDKcommands0**, separately recorded. No old campaign pass or unplanned feature FIRST failure is inferred from that setup.
+
+Both genuine WebGL loss/caller restore retain original CPU authority/selected Curve, sticky context-lost/hardwarefalse; new helper+host/accepted report wholebits match, SDK/cache/import unchanged, GPU0 and publicpixels0. Fatal is explicitly existing `setView` SETUP: actual2blit attempts/2raw errors/one public presentation, same public `PrimitiveSceneRecoveryError` CONTEXT/Aggregate/exact ordered frozen pair saved before assertions; hardwarefalse/unavailable, old CPU exceptstatus/report/File/resources keep. Then new CPU length has no GPU/presentation/cache/publicpixel work. Fatal setup uploads4/draws2/deletes15 are real, not a zero-GPU whole interval. No artificial recoverable length gate, framebuffer rollback or lost explicit-delete-zero claim.
+
+Root viewed original fullpage and Help panel: whole two-object IGES Model, blue Surface/yellow Curve, current Curve[-4,2], length estimate6.1638055557mm/error7.989e-7mm, original point/D1 and separate chord4.4721mm, accepted1215 raw SHA/generated Source0 label. No OSdialog/globalIME/wholepage parity certificate.
+
+### Exact preservation and cleanup
+
+INITIAL2026-10-11T10:06:02.297592Z → FINAL10:13:48.719649Z exact **13 products/413 providerSource/588 emitted/19 configs/two authentic unchanged originals/24 raw served files**. Original Node22 server clients SOURCE220src0dist and ALLactual publish0src180dist, original configurations/public names; no new library/provider build/alias/custom conditions/raw Node TS/source fallback/pack. All five immediate actual native CLI logs messages/errors/warnings0 saved BEFORE next navigation; each final onecontext/seven tracked classes0/GL0/new local disposed hooks0reads.
+
+Unexecuted original helper options512→128UTF8 draft and physical7ba validation-readPixels counter draft are preserved and corrected BEFORE their FIRST; no product repair, feature FIRST failure or passed-prefix replay. Source initial/physical label drafts also preserved before execution. Do not call overall history failure-free.
+
+Own Chrome34538/34537 actualpsABSENT/close0; own server executions52172/36040 actualexit130/CLOSED; ports53124/53123 actual lsofnoLISTEN. Private CLI/evidence outside checkout; active reused worktree preserved, removed0/freed0/branch deletion0. Canonical `/Users/user/.barocss-ai/v3/evidence-viewer-selected-native-curve-length/native/finalaudit.json`, `native-commit.json`, `cleanup.json`, FIVE immutable original drivers/results/logs/manifests/fixtures/screenshots/THREE final reviews.
+
+**Keep #1530 OPEN until exact FOUR-file SoleIntegration adoption is independently qualified.** Native own proof does not qualify currentRoot1254/674 emitted/numerical/UI/File/recovery/graphics or release. #1518 earlier exact source adoption remains qualified6107758353/alreadyCLOSED. No shared Render/kiosk/lock/WIP mutation, product push/PR/npm, external task reply, repeat Planner notice, permanent Work/model/supervisor/cadence change or denied-target retry.
+
+
+## Earlier before-code contract
+
 # Viewer selected original native Curve length
 
 Issue: https://github.com/barocss/barocss/issues/1530

@@ -1,3 +1,19 @@
+## #1525 private contract selected before executable code
+
+[Selected B private contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes cleaninstalled88e5/13052tracked/52maps/README231027B/noDIST, fullResult11/report-only Bmatching/native4MiB request/16MiB4M strictcodec. It retains originalB source_b/objectIndex2/newWorld0/properU[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/originalXZ proof/nativeNormalY DATA, bothfullSources/Models/UVs/35taggedouterD1 and MAIN/EDIT UVregions9/4. Fouroriginal301212B eachsign4; bounded2whole+3native+7codec/signed2samecold0/fullretention/baseline/purefileaudit. AllfunctionsUNRUN at publication; IssueANDWiki precede three disjointwriters/RootsoleFIRST. Initialmetadata pathKeyError anddraftquoteSyntaxError preserved, no functionalfailure.1517CLOSEDexact2b9/1527membershipplanned/composed1254/674pending/801HELD.
+
+---
+
+## #1525 next original-B reader author prepared
+
+Selected existing #1525, not a duplicate. Clean isolated author `/Users/user/.codex/worktrees/paired-b-uv-split-faces-loader-1525/barocss`, branch `codex/issue-1525-paired-b-uv-faces-private`, fixed actual integrated parent **88e5d43758074358dd9887d9b14a1c2634d8c15a**. Native1519 B provider SHA21343f9f is available and shared451 unchanged. This parent contains adopted1505 reader; unadopted1517 reader is not required for the B native whole validator.
+
+Root Node22 offline frozen install FIRST0. Preparation captures13052 tracked hashes,52 complete development/published maps and full README231027B SHA205f90dd. Own CAD/Interop DIST absent; author clean. Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-private-author-preparation-baseline.json` and1525-install-root-first stdout/stderr/exit/execution receipts. This is preparation only: no B codec/reader/provider/build/type/browser execution. Before executable writers, freeze the exact private Issue+Wiki contract, complete11 and actualReport/error context, 301212B four original pins/signs4 each, original-B U[2,3.5] and fullV[-.25,1.25], unchanged shared original-A cut parameter, taggedD1 and dimensionless UV regions. Use separate helpers, Root sole actual FIRST. Preserve1517 successful populations and immutable9190 native handoff.
+
+1517 nativeREADY/exactadoptionpending;1505CLOSED91e. Later1527 membership advance remains distinct fullresult4/16queries/completeparents. Composed1254/674screen/SaveOpen/recovery/context/lifetime stillpending;801HELD/no productpushPRnpmrelease. Root owns next selection and Wiki directly.
+
+---
+
 # Issue #1525 — complete original-B paired UV split Face reader
 
 [Issue1525](https://github.com/barocss/barocss/issues/1525). Status: advance plan; native dependency available; reader author/functions UNSELECTED/UNRUN. Next current feature1517.

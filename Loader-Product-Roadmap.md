@@ -1,3 +1,31 @@
+## #1525 private contract selected before executable code
+
+[Selected B private contract](Loader-Original-B-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes cleaninstalled88e5/13052tracked/52maps/README231027B/noDIST, fullResult11/report-only Bmatching/native4MiB request/16MiB4M strictcodec. It retains originalB source_b/objectIndex2/newWorld0/properU[2,3.5]fullV[-.25,1.25]/unchangedsharedUA[-1,.5]/originalXZ proof/nativeNormalY DATA, bothfullSources/Models/UVs/35taggedouterD1 and MAIN/EDIT UVregions9/4. Fouroriginal301212B eachsign4; bounded2whole+3native+7codec/signed2samecold0/fullretention/baseline/purefileaudit. AllfunctionsUNRUN at publication; IssueANDWiki precede three disjointwriters/RootsoleFIRST. Initialmetadata pathKeyError anddraftquoteSyntaxError preserved, no functionalfailure.1517CLOSEDexact2b9/1527membershipplanned/composed1254/674pending/801HELD.
+
+---
+
+## #1517 CLOSED — exact local adoption verified
+
+Root independently verified actual single-parent adoption **87b2ad3f9a7bcb40d391a61e3764c39f57c63242 → 2b9cbb2cf56b1f34c25fe80fcd094c3acc8d3af5**, native **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2 → 9190aee46473d31fbb2cc9d4618f378f4783c9b9**. EXACT10 paths/new8 byte+mode equal. Full actual README231027B+2336B native suffix→233363B SHA330e3938b69ac7cfacb50053775c4f09bb6aafc7891d84b7cb6fb6edc4de394f. All52 prior development/published maps and order/non-map metadata retained, including1505 entry; optional53rd added. Unowned Git paths unchanged by adoption. Native562 built files5736559B remain live. Evidence `E/1517-exact-adoption-audit.json` is a pure immutable Git/file audit, no successful native/reader/type/build replay.
+
+Issue already CLOSED by Integration; Root confirms bounded native completion and available code. Native private/source/emitted FIRST0,203 physical DTS/106map pins/five gates0 and whole1,078,383-check parity retain their actual scope. Original sign-count static failure/correction, raw refusals, Wiki ordinary push failures/rebases and inherited lint warning remain preserved. **CurrentRoot integrated source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains pending in #1254/#674.** No renderer/Bsplit/BodySolid/physical-area/npm/release upgrade;801HELD.
+
+Next #1525 complete original-B Face reader is already selected at clean installed88e5d437 with13052 tracked pins/52maps/README231027B/noDIST. Its fixed parent stays unchanged while actual1517 adoption is recorded;1517 Loader entry is not a B native-provider prerequisite. Three static helpers prepare the B API/context/codec/consumer contract before executable writers. Root owns Issue/Wiki and next selection; Planner receives major results only. Later1527 whole membership receipt remains planned and distinct.
+
+---
+
+## Earlier fixed contracts and receipts (historical)
+
+## #1525 next original-B reader author prepared
+
+Selected existing #1525, not a duplicate. Clean isolated author `/Users/user/.codex/worktrees/paired-b-uv-split-faces-loader-1525/barocss`, branch `codex/issue-1525-paired-b-uv-faces-private`, fixed actual integrated parent **88e5d43758074358dd9887d9b14a1c2634d8c15a**. Native1519 B provider SHA21343f9f is available and shared451 unchanged. This parent contains adopted1505 reader; unadopted1517 reader is not required for the B native whole validator.
+
+Root Node22 offline frozen install FIRST0. Preparation captures13052 tracked hashes,52 complete development/published maps and full README231027B SHA205f90dd. Own CAD/Interop DIST absent; author clean. Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-private-author-preparation-baseline.json` and1525-install-root-first stdout/stderr/exit/execution receipts. This is preparation only: no B codec/reader/provider/build/type/browser execution. Before executable writers, freeze the exact private Issue+Wiki contract, complete11 and actualReport/error context, 301212B four original pins/signs4 each, original-B U[2,3.5] and fullV[-.25,1.25], unchanged shared original-A cut parameter, taggedD1 and dimensionless UV regions. Use separate helpers, Root sole actual FIRST. Preserve1517 successful populations and immutable9190 native handoff.
+
+1517 nativeREADY/exactadoptionpending;1505CLOSED91e. Later1527 membership advance remains distinct fullresult4/16queries/completeparents. Composed1254/674screen/SaveOpen/recovery/context/lifetime stillpending;801HELD/no productpushPRnpmrelease. Root owns next selection and Wiki directly.
+
+---
+
 ## #1517 native READY — complete original-A UV split Face reader
 
 Native single parent **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2 → 9190aee46473d31fbb2cc9d4618f378f4783c9b9**, clean branch `codex/issue-1517-paired-uv-faces-public`, managed author `/Users/user/.codex/worktrees/paired-uv-split-faces-loader-1517/barocss`. Exactly10 owned Interop paths. Native code/author proof complete; actual Integration adoption pending and Issue remains OPEN.
