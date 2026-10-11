@@ -2261,3 +2261,9 @@ Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wi
 ## Loader #1398 actual private prerequisite complete
 
 Beforecode6103581295/edd6172→actualprivateFIRST0/pureartifactFIRST0 atclean0f492. Fourfullnative8+actualindependentREPORT,3fixedOWNED/no causes,7codec/getter0/8decode19copy/all11decode23copy/7matching. Alloriginal8pins144846/cold4byteSHA/-0/C0bothD1null/AST4/fullcoefficientoracle-editDATA preserved. Ordinary194CADsource/0Interop/0peers/0DIST/all12102trackedSHA/current44maps unchanged. PublicAPI/emitted/DTS/freshprocess UNRUN; finalcontract next, no providerreplay. [Actual record](https://github.com/barocss/barocss/issues/1398#issuecomment-6103660754), ONE6746103660927.
+
+## Loader 병렬 준비와 downstream CPU 증거 — 2026-10-11
+
+Root+하위 에이전트3개로 소유 경로를 나눴다. #1397은 native 실행·정확한 로컬 채택·Issue 종료 완료. #1398 private 실제 FIRST와 전체 저장 결과 감사 PASS0; [공개 계약 초안](Loader-Source-Curve-Degree-Elevation-Public-Contract-Draft)은 독립 검토 완료이나 공개 부모·최종 시작 계약과 공개 실행은 남았다. #1427은 중복 없이 사전 생성했고 [private 준비 명세](Loader-Source-Line-Width-Face-Private-Readiness-Draft)를 구체화했다.
+
+GPU1391 소유자 영수증에서 완료된 공개1390 raw reader의 source·emitted CPU/file/fresh-child 사용을 확인했다. exact d48d9728→77aae41a/신규GPU예제2경로/flowFIRST0/6outer admissions8refusals4freshrows. 먼저 missing compiled prerequisite 실패 후 genuine494 archive의 모든 byte/SHA를 복구했다. Root는 receipt·Git만 확인했고 함수 재실행은 없다. GL 및 whole1391 채택 완료로 해석하지 않는다. [상세 원본·실패·복구 기록](Loader-Complete-Source-Knot-Aligned-Loft-Plan).

@@ -542,3 +542,13 @@ Issue already CLOSED by Integration. Author source/emittedFIRST12success16refusa
 Evidence: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-exact-adoption-audit.json and previous native6103429896. All first preparation/storage/inspection failures remain retained. Wiki native+1397 beforecode writes each first normalpush conflicted with concurrent upstream; own unpublished commits rebased then normalpush succeeded. No forced/product push.
 
 Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wiki9d912611, actualimmutableauthor0f49268/current44→45. Three disjoint agents now simultaneously implementSDKcodec2/verifier1/typeDATA9; Rootmetadata2/actualFIRST/gates/commit. Actual1397execution remainsUNRUN; it neither depends on1390 nor borrows its proofs. Later actualaggregate must preserve ALLcurrent45 including Loft and addinterval→46. RootdirectWiki/roadmapmanagement, #1415 detailedfutureIGESsavedresult planned/#801HELD/noPRnpmrelease.
+
+## #1391 downstream raw-reader CPU 영수증 확인
+
+GPU 소유자의 native **d48d97282092c38b02724c2f6fd563651747e3f0 → 77aae41af7eafd88d267edeaebf4b7f439ef6eae**, GPU example 신규2경로만 포함한다. Root는 실제 Git delta와 raw-native-receipt.md/raw-native-handoff.json을 읽었다. Root가 GPU 함수를 재실행하지 않았다. Provider는 완료된 Loader1390 native0f9937/adopt e7ab6475이다.
+
+소유자 실행 영수증: own GPU build FIRST0, grammar2개0, 실제 source·emitted public1390 reader와 CPU frame/file flow FIRST0. outer admissions6/refusals8/getters0/실제 fresh Node child rows4/GPU exports119, 결과 SHAfd8b7e24e147912f5c99a7a262cc75f123f83c81fb46ca97213d226da44b5e30. 원본 raw MAIN89833B/실제 edited43534B를 유지하고 공개 reader 내부 native 재구성 후 전체 Source/Model/binding을 사용했다. Loader +.25 donor를 예전 GPU +.125와 구분한다. 실제4개 frame7356B, scale0.01 한 번 적용.
+
+먼저 prerequisite artifact snapshot이 adjacency.d.ts 부재로 실패했다. Loader Root가 완료한 이전1390 자체 폴더를 정리한 뒤 발생한 artifact 실패다. 현재1397 author는 유지했다. genuine494 compiled archive SHA2ab6fae22dfc0e1720b9d05af498c4dbbcabbfa1be0db90df10b6f2c559e5a4b를 GPU private qualified copy로 복구하고 모든494 byte/SHA를 확인했다. 활성 author 복원·producer 재빌드·source fallback은 없다. 첫 artifact 실패와 복구를 보존했다. 실제 flow 함수 FIRST 실패는 없다.
+
+이 증거는 공개 raw reader를 통한 실제 CPU frame/file 사용이다. native1391 로컬 채택은 pending이며 actual GL/Viewer/Render와 whole1391 완료는 아니다. 현재1254/674 UI·Save/Open·recovery는 UNRUN이다. [GPU 원본 계약과 실행 기록](GPU-Aligned-Loft-Raw-Frame-Selected-Contract).

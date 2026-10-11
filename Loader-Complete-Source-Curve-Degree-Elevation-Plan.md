@@ -327,3 +327,7 @@ Evidence: external evidence-loader-forward-plans/curve-degree-elevation-private-
 Issue stays OPEN: final public contract/actual author parent and allcurrentmaps/fullREADMEsuffix must be fixed before14productpaths; source/publishedJS/strictDTS/freshPID4/refusalretention/publicprofile still need actual execution. Public contract prose preparation proceeds in parallel with existing1427 readiness planning. Currentcomposed1254/674UNRUN and801HELD separate. Integrationsole shareddevelop/root/lock/policy; no productpushPRnpmdeployrelease/GPU/Solid/globalshape/manufacturing claim. Root maintains Wiki/roadmap directly and reports majorresults to Planner.
 
 Actual private result: https://github.com/barocss/barocss/issues/1398#issuecomment-6103660754 . ONE674 tracker6103660927.
+
+## 공개 계약 준비 완료 — 실행 시작 전
+
+[검토된 공개 초안](Loader-Source-Curve-Degree-Elevation-Public-Contract-Draft). Read4/전체 native8/실제 REPORT 독립 복사/전용 codec/readonly profile20 capabilities/원본14소유경로/예정 source·emitted·freshPID·DTS 거부 검증을 구체화했다. 독립 검토에서 새 결함은 없었다. Private 실제 FIRST와 순수 산출물 감사는 PASS0이다. 공개 부모·전체 metadata·최종 시작 계약 선정과 공개 실행은 아직 남아 있다.
