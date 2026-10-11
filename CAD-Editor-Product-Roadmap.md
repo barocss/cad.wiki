@@ -2643,3 +2643,8 @@ Actually adopted parentddbd947b -> clean native5f3e5105f803e6f3da8bcb070e2859f6e
 ## #1483 actual local adoption
 
 Native ddbd947b ->5f3e5105 was adopted at120e4e1b43e0771bff8f18675879ebdbce47e4ad, actualmergeparent9bd8d1c47cb7f00fff006074c2e14c00a0e44610. Read-only reconciliation confirms exactly eight mergepaths and all eight nativeblobs;1933protected paths unchanged across actualmerge. Original native receipts/handoff retained and no gate replay. Localadoption receipt09ac0049ce60f2ec71ab0b7a28908e0798b75e24bc13598cbe8d99fbbc0060eb. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release remain separate. Owned clean authorcheckout remains at5f3e5105; no reset/rebase of active authors. Next C0 Curve join external existing-capability probe is underway before any productfreeze/code. Higher-degree and wholeSolid display adapters remain actual dependencies.
+
+
+## #1491 persistent native Curve Join before-code freeze
+
+Existing667join/wholevalidator and actual nativecapacityreadinessPASS3, preservedfirstpreNativepathfailure; originaltwoSource72K/Model16 each retained/newthirdCurveassetbody/wholeDoc+codecreconstruction. Actualadopted120e4e1b parent, exactlynineownedpaths/disjointRoot/React/fixtureflow/primaryownership. See [Persistent Curve Join](CAD-Editor-Persistent-Curve-Join). C0independentsnapshot only, parentSourcesnotreplacementauthority, noSolid/highdegreeadapter/globalcertclaim. Onefrozenfinalsource/public/fileflow andoldproofs/mapsprotected.
