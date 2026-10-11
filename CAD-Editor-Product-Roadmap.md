@@ -2648,3 +2648,11 @@ Native ddbd947b ->5f3e5105 was adopted at120e4e1b43e0771bff8f18675879ebdbce47e4a
 ## #1491 persistent native Curve Join before-code freeze
 
 Existing667join/wholevalidator and actual nativecapacityreadinessPASS3, preservedfirstpreNativepathfailure; originaltwoSource72K/Model16 each retained/newthirdCurveassetbody/wholeDoc+codecreconstruction. Actualadopted120e4e1b parent, exactlynineownedpaths/disjointRoot/React/fixtureflow/primaryownership. See [Persistent Curve Join](CAD-Editor-Persistent-Curve-Join). C0independentsnapshot only, parentSourcesnotreplacementauthority, noSolid/highdegreeadapter/globalcertclaim. Onefrozenfinalsource/public/fileflow andoldproofs/mapsprotected.
+
+
+## #1491 persistent Curve Join native completion
+
+Native adopted parent120e4e1b → clean child36d4886522bb924fcd838415847bb21b8ce14f0c, exactlynineownedpaths. Existing ordered join/wholevalidator creates independent newCurveasset/body while preserving both complete72K/Model16 originals/revisions2/5/siblings. Actual Viewer structural admission/onehistory/UndoRedo/freshrefs/native gap-degree refusal/native asset-body limits/display4 preflight/1440-1000sameCanvas/realDownload-coldOpen-newCurvepoleedit-secondfile passed. FIRST3builds0; FIRSTsourceheaded001 and FIRSTpubliccompiled001 eachPASS5/actualprocess0/noerrors/samecleanHEAD. Public12runtime11decl/consumer0/noSourcefallback.76Editorfiles1131916Bcopied/secondreadhashidentical/mapsunchanged. Body-onlyJoin isolatedCPUmanual only, noViewerclaim. See [Persistent Curve Join](CAD-Editor-Persistent-Curve-Join). Completion6106461638. Immutable verification and onehandoff are recorded next; actualadoption/currentRoot1254/674/release remain separate. Next independent modeling investigation continues; fullSolid/degree4-5 adapter readiness remains owner dependency.
+
+
+Final independent verification SHA2562c0c868b2f799d596fcf2a4c0d8076fa287c990c9d9a6306edfd4d74b5a2ed84 after ALL EXTERNAL WRITES STOPPED. Exact9owned/1948protected,394SDKsources/401outputs allmatch; publicmaps12/11/consumer0/noFallback. Immutable handoff-1491-36d48865.json SHA256a3c43666569a6dcc3fce7e9a8b0da74b8687727185372d89315d8f4aa6925ed2. Adoption/currentRoot acceptance remain pending.
