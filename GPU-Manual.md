@@ -1,8 +1,8 @@
 # GPU feature manual
 
-## Authored EngineUV WGSL program: native source delivery — #1184
+## Authored EngineUV WGSL program: local source adoption — #1184
 
-[Native receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107947012) qualifies `1616443f67e8601069f448d8e49f391316a998f1 → 00fce5591fec7357bad4530668657356235cf496`: four owned paths, FIRST affected build/syntax and one source/emitted/original-file/fresh-process flow passed. Six admissions, 20 refusals, getter0 and 158 exports are native evidence. Sole Integration received the immutable delta once; adoption remains pending. This does not qualify device execution or texture pixels.
+[Native receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107947012) qualifies `1616443f67e8601069f448d8e49f391316a998f1 → 00fce5591fec7357bad4530668657356235cf496`: four owned paths, FIRST affected build/syntax and one source/emitted/original-file/fresh-process flow passed. Six admissions, 20 refusals, getter0 and 158 exports are native evidence. Sole Integration adopted the immutable delta once at `87b2ad3f9a7bcb40d391a61e3764c39f57c63242`, parent `88e5d43758074358dd9887d9b14a1c2634d8c15a`. [Adoption receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6107997442). Root independently verified the two new files and the exact native index/README suffixes over the preserved current prefixes, all four modes and the exact four-path delta. Status: **merged; integration validation pending**. Source availability does not qualify device execution, texture pixels, generic fallback or publication. Full #1184 remains OPEN.
 
 Use the new public `lowerEngineUVTextureProgramWGSL(originalMaterialIR)` on the native build with the complete authored `EngineUVTextureMaterialIR`. It returns `LoweredEngineUVTextureProgramWGSL`, including trusted vertex/fragment code and fixed layout metadata. Caller-lowered text, forged IR and callbacks are not accepted. Saved code is an observation: the actual cold-file flow recompiles the original scene/catalog/CSS/overrides before generating it again.
 
