@@ -107,3 +107,7 @@ Each graph writes {graph,originalFactorySourcePins,newFactorySourcePins,emittedP
 Keep logical cases, actual original/new constructors, actual World step attempts, accepted/refused counts, query/getter/dispose calls and internal guard calls separate. Maximum control population per new graph: legacy12constructors/262steps; NEW4/2 1constructor/26steps/9queries/2disposals; structural overlap2constructor refusals; cap6internal invocations. Thus15constructor attempts and288World step attempts (including original compatibility factory), before any primary1200 trace/rename/permutation campaign. If LDF/any setup stops early, persist actual reached prefix and do not fill the counts or replay it to force totals.
 
 No public observer, snapshot restore, hidden state setter, extra physics law, shifted old API domain or material/cap/tolerance change follows from this draft. Root has selected the empty-command/contact/profile literals and existing public clock guard. The internal guard seam and final exact source/reference/call ledger remain before-code pins. This is a bounded regression population, not a full legacy suite, timing campaign or public new-command GO.
+
+## Root cleanup 계수 보완
+
+선택한 SOURCE·compiled 제어의 명시적 dispose4회와 별도로, 두 graph의 legacy24개 World와 세 graph의 main/변형9개 World를 각각 종료한다. 정상 완료시 cleanup33회+명시적4회=37회다. 조기 실패시 실제 생성/종료와 secondary cleanup 오류를 따로 기록한다. 숫자는 계획이며 실행 결과가 아니다.
