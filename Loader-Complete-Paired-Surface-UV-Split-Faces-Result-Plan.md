@@ -1,3 +1,17 @@
+## #1517 private contract selected before executable code
+
+[Selected private contract](Loader-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes installedclean92ce4d5e/13028trackedpins/51maps/fullREADME228928B, fullwhole11/taggedD1/bothSources/Models/UVs and REPORT-only validator. Root corrected original numeric-0 metadata before code: allfour frozenfiles eachretain4 signs, same297032B/SHA. Private population2originalwhole positives+3same-shape native+7codeccontrols,16MiB4Mcodec/512×8192RECORD quota, signed2byteexactsamecoldnative0, fullreference/retention/rawerrors/baseline and purefileaudit. Separate three writers, Root soleFIRST execution; allprivate/publicfunctionsunrun at publication. Actual1505 exactadoption91e6b7c9/CLOSED verified, composed1254/674pending/801HELD;1525Bremainsadvance. Parent stays earlier92ce,1505optionalentrynotaprerequisite.
+
+---
+
+## Current input correction before code
+
+The original four files each retain four numeric negative zeros. Root literal JSON.parse/Object.is reading and independent static readers confirmed their paths. Old planned count0 was incorrect. Bytes and SHA pins are unchanged. Full results place them under request.section.originalModels; standalone requests under section.originalModels. Preserve signs with Object.is and signed JSON save. No fabricated input or native/codec replay. Detailed correction: /Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1517-original-literal-static-correction.json.
+
+---
+
+## Earlier planned metadata (historical; corrected above)
+
 ## #1517 next author prepared; executable contract still pending
 
 Selected existing A-only Face reader, not a new duplicate. Actual clean isolated author `/Users/user/.codex/worktrees/paired-uv-split-faces-loader-1517/barocss`, branch `codex/issue-1517-paired-uv-faces-private`, parent **92ce4d5ede41d99c8de0d7f65406ecf66cde11d2**. This integrated parent contains the exact CAD1511 provider and separately adopted1519 B provider; the reader remains A-only. It does not contain unadopted1505 reader code, which is not a runtime prerequisite for1517.

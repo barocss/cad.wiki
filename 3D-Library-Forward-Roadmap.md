@@ -1,3 +1,20 @@
+## #1517 private contract selected before executable code
+
+[Selected private contract](Loader-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes installedclean92ce4d5e/13028trackedpins/51maps/fullREADME228928B, fullwhole11/taggedD1/bothSources/Models/UVs and REPORT-only validator. Root corrected original numeric-0 metadata before code: allfour frozenfiles eachretain4 signs, same297032B/SHA. Private population2originalwhole positives+3same-shape native+7codeccontrols,16MiB4Mcodec/512×8192RECORD quota, signed2byteexactsamecoldnative0, fullreference/retention/rawerrors/baseline and purefileaudit. Separate three writers, Root soleFIRST execution; allprivate/publicfunctionsunrun at publication. Actual1505 exactadoption91e6b7c9/CLOSED verified, composed1254/674pending/801HELD;1525Bremainsadvance. Parent stays earlier92ce,1505optionalentrynotaprerequisite.
+
+---
+
+## #1505 CLOSED — exact local adoption verified
+
+Root independently verified actual single-parent adoption **94927a11dcba4fe0a1195abb4f6105346d7978b9 → 91e6b7c9f13c98b8b688802f3dcee3784cb3400f**, native **13e5cea743d80763841661d0230eb647a040d352 → 3b890ed0a8cb07611c8547a5192a5f10e54cfe47**. EXACT10 paths/new8 full byte+mode equal. Actual full README228928B+exact2099B→231027B SHA205f90ddcd28f73410c40ed4bf27455a1990e70e2c3a9b7aaa3ee57411837d9d. Full actual development/published51 prior map values/order and non-map metadata retained; matching52nd optional entry appended. All unowned Git paths unchanged by adoption; actual develop contains adopted SHA. Native built558files5660400B remain live.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1505-exact-adoption-audit.json`. This is an immutable Git/file audit, not a successful native/reader/type/build replay. Issue was already CLOSED by Integration; Root confirms scoped native completion and code availability. Actual private/source/emitted FIRST0, genuine2freshPID saved-file admissions,201physicalDTS/106map pins/5affectedgates0/full217967check pureparity and original failures/corrections remain preserved. **CurrentRoot integrated source/emitted/type/UI/SaveOpen/recovery/context/lifetime checks remain pending in #1254/#674.** No renderer/BodySolid/npm/release qualification; #801HELD. Existing1517 remains next at fixed92ce4d5e; new1525 remains distinct advance B card.
+
+
+---
+
+## Earlier fixed contracts and receipts (historical)
+
 ## #1505 native READY — complete saved paired intersection reader
 
 Status: native implementation and author verification passed. Exact Integration adoption is pending; Issue remains OPEN. Final isolated branch `codex/issue-1505-paired-curved-surface-public` is clean. Single parent **13e5cea743d80763841661d0230eb647a040d352 → 3b890ed0a8cb07611c8547a5192a5f10e54cfe47**.
