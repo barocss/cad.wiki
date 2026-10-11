@@ -1,3 +1,9 @@
+## Current delivery status — #1414
+
+Native74333e3d→8becc7e3 is actually adopted at d48d97282092c38b02724c2f6fd563651747e3f0. The bounded public CPU geometry/Scene/ray/source/file function is complete; actual graphics/Render documents/full validation are separate. [Current usage manual](GPU-RoundedBox-Geometry) supersedes planned status wording below while preserving the original contract and history. No new execution occurred in this update.
+
+---
+
 # Authored indexed RoundedBox geometry
 
 PLANNED independent GPU capability under #660. Current GPU exposes seven generic indexed parameter factories. Existing #593 implements Source1/SDF RoundedBox; it is not an indexed TriangleGeometry factory. Canonical ALL-state GPU rounded title search found593 only. This work does not require unavailable raw readers or blocked first-mount graphics.
