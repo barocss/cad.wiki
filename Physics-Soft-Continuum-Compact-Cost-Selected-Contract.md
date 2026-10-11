@@ -1,3 +1,13 @@
+# 현재 상태: 새 비용 후보 소스 고정, 최초 실행 전
+
+실제 소스 `e48edb815d444b8489647ea23d8e586a91fc5695`, 기준 `798737bc419f619d826533bbc21bea705f493212`, 먼저 선택한 계약 `fe10110c7ad3161033b1dd14c822fe00c95fc97f`다. 새 소유 경로는 `examples/physics-soft-continuum-compact-cost-reference/**`다. 세 에이전트의 소스를 합쳤다. 28개 파일·24개 구문 확인이 통과했다. 기존13,240파일과14provider복사본이 그대로다. 고정 자료 SHA256 `aa1920286a9d1852c3d93884d4f325deaf29cf2f55fbe443b6b3e4d11dd3b060`.
+
+새 수치·World·참조·비용·화면은 아직0회다. 다음 최초 실행은 원래 네480단계 flow와 각481프레임을 직접 비교한다. 새 p95는 각각8.33ms 기준이다. 물리 체적 실패20.312463%와20% 기준은 유지한다. 원래 native/참조/FD는 재실행하지 않는다. 사전12개 새 DTO,384개 rest준비와 원래 controls만 실행한다. 전체900초/64MiB 상한을 유지한다. 판독기는 파일만 읽고 manifest인자 하나를 받는다.
+
+최신 확인 Integration `1786d8b4ab4c40439cec447d2b299b7998b896b7`에는 새 연속체 World/비용 경로가0개다. f401 공개 소비자#1489/#1490는 원래 시작 조건을 유지한다. 이번 후보는 #826의 독립 비용 발견이며 공개 API·GPU·Viewer GO가 아니다.
+
+## 코드 전에 선택한 계약과 실행 전 정적 수정
+
 # Root selection / before-code ownership
 
 Base798737bc419f619d826533bbc21bea705f493212, managed physics-soft-continuum-compact-826/barocss. Sole new prefixexamples/physics-soft-continuum-compact-cost-reference/**; inheritedWorld136paths immutable. Existing #826 private discovery, no new duplicate Issue. Selected900s watchdog before code with64MiB/256MiB bounds; no pilot or expected speedup. Strict preserve reflection/guards. Cost questions are independent of physical volume repair.
@@ -8,9 +18,9 @@ Ownership: A scratch-core.mjs/scratch-matrix.mjs/scratch-errors.mjs/scratch-dto.
 
 New qualification12, existing Worldcontrolpopulation and4×480 only. No new optional successful alias calls: mutate captured outputs after their packets, then verify copiedstate/cache/input; use already required subsequent calls when retained prior-DTOneeds acrosscall proof. Input-first parentDATA correspondence for every new frame and fixed cached/control packets. New counts observed separate from inferred; physicalVerdict BASE_NO_GO remains; arithmeticCorrespondencePassed and costGatePassed separate. Explicitfine960/browser0 becauseoldvolumeNO_GO. Initial olddecoderCLI admission failure retained, newdecoderCLI receives onlymanifestargument and printsJSONstdout; nooutputpositionalargument. Strict firstmismatchstop/prefix preservation.
 
-# #826 compact scratch cost question — SOURCE-only proposal
+# #826 compact scratch cost question — selected before-code record
 
-Status: ROOT SELECTED before code; next FIRST unrun. No code, model, World, reference, import, benchmark or browser execution. FIRST source7cd449491a30ce1d655cd485a0c7051155a4221f and its command-only corrected decoder evidence remain immutable. The initial decoder launcher failed argument admission before DATA; later decoderPASS is not a first-command claim.
+Selection status at the time of this record: ROOT SELECTED before code; next FIRST unrun. No code, model, World, reference, import, benchmark or browser execution had run at selection. Source is now being written under the selected ownership. Only syntax checks are permitted before the complete source freeze. FIRST source7cd449491a30ce1d655cd485a0c7051155a4221f and its command-only corrected decoder evidence remain immutable. The initial decoder launcher failed argument admission before DATA; later decoderPASS is not a first-command claim.
 
 ## 1. Exact question and unchanged failure
 
@@ -76,3 +86,11 @@ Timer start→world.step return includes workingcopies,newprojector/bank/scratch
 Same64MiB cap/2MiB emergency/256MiB free-space/900s FIRST watchdog are a proposed upper bound, not runtime proof. Saved FIRST output was88files/19,277,335B/1924frames with decoderPASS after the command correction; reuse its manifest/locators, do not duplicate parent archives. New actual raw/record/control files and complete stdio/exit/hash/EOF are retained. Alias only after actual new bytes were compared, never as a skipped execution. Fourflow/controls/newcached call counts are recorded separately; only syntax before full source/input/provider/runtime freeze.
 
 Root decides whether this single storage-only candidate is worthwhile. It does not solve the constitutive volume miss, identify a causal hotspot, change physics law or authorize public/Viewer/GPU work. If exact correspondence fails, stop; if cost fails, bounded costNO_GO; if costpasses, preserve physicalvolumeNO_GO and select any later physical-law question separately.
+
+## Root harness literals and result schema selected before FIRST
+
+New wrapper Error literals: Scratch parent source authentication failed; Scratch control correspondence failed; Scratch trajectory correspondence failed. Old numericalError/RangeError literals/unknownthrowidentity remain. Manifest continuum-compact-cost-raw-v1 keeps originalkeys; report additionally arithmeticCorrespondencePassed,costGatePassed,physicalVerdictBASE_NO_GO,wholeWorldGofalse,publicApifalse. Eachflow has correspondenceFrames counting saved+matched accepted frames; completed4flow require481each. EveryBEFORE p/v/time/count input matches sameoldflow without seeding fromoldoutput; eachnewAFTER is saved BEFORE exact raw/six-key minus timing correspondence gate. Initialcontrolreport/raw and realwarmupcapreport/raw compareoldDATA; newunknownsentinels use identity receipts only. Firstcorrespondencefailure stops/preservesnewprefix, no newphysical runretry.
+
+Static source review found that control raw descriptor filenames are relative to each control report directory. Root corrected both new and historical read paths to include that directory before FIRST. This is a pre-execution source correction; no native or decoder failure is claimed. The original control source and population are unchanged.
+
+The cost candidate's catch always records EXECUTION_FAILURE, including a new known numerical refusal. Such a refusal differs from the historical completed trajectory. Its original error/class/working snapshot/retention remain stored. BASE_NO_GO is reserved for four complete matching flows with the unchanged physical volume failure. This classification was corrected during static review before FIRST; no new failed execution occurred.
