@@ -1,5 +1,12 @@
 # Current CAD functional backlog
 
+## Current scoped adoption and language checkpoint — 2026-10-11 04:27 UTC
+
+Existing #1437 conserved restricted Split is native3505af21/adoptedc361993b; it does not complete general cutting or Boolean. Existing #1442 is nativefe946c36/adopted705ea16d, after the preserved FIRST build0/flow1 and same-flow demo-only repair to0/0. Authored Line width/height edits, suppression/resume, public Save/fresh parse/re-edit are proved in the abstract Shell profile; solid, embedding, certified volume and Source2 formula lowering remain false. Older proposed/in-progress entries below retain their original chronology.
+
+#1453 is now owner-frozen and actively implementing the explicit Source3/IR3 pure quantity-function contract. No actual native build/flow or adoption is claimed. Preserve all129 requirements and author order. Curved intersections, original UV pcurves/trims, rebuilt split/classified Faces and sewn occupied-material Boolean remain under #535/#536/#537 with existing1201/1253/1327 and the exact gap/action in #535 comment6105264555. Fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange remain open. Existing cards suffice; no new Issue is needed.
+
+
 ## Current executable additions — 2026-10-11
 
 All129 commercial requirements remain. #1426 sampled paired-Surface branch is now adopted `e7bd5b93` and scoped CLOSED; exact trims/all branches/contact/topology/global error remain #535 requirements. #1437 has an actual owner-frozen constant-Y material-conserving Split and product canonical codec, currently implementing, not a completed general splitter. #1440 proposed degree4/5 complete mixed-document adaptive sampler remains owner-freeze work.
