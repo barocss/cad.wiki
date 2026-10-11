@@ -2239,3 +2239,10 @@ Issue already CLOSED by Integration. Author source/emittedFIRST12success16refusa
 Evidence: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-exact-adoption-audit.json and previous native6103429896. All first preparation/storage/inspection failures remain retained. Wiki native+1397 beforecode writes each first normalpush conflicted with concurrent upstream; own unpublished commits rebased then normalpush succeeded. No forced/product push.
 
 Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wiki9d912611, actualimmutableauthor0f49268/current44→45. Three disjoint agents now simultaneously implementSDKcodec2/verifier1/typeDATA9; Rootmetadata2/actualFIRST/gates/commit. Actual1397execution remainsUNRUN; it neither depends on1390 nor borrows its proofs. Later actualaggregate must preserve ALLcurrent45 including Loft and addinterval→46. RootdirectWiki/roadmapmanagement, #1415 detailedfutureIGESsavedresult planned/#801HELD/noPRnpmrelease.
+
+
+## Loader #1397 native reader and #1398 private contract —2026-10-11
+
+#1397 native0f49268→157436be is complete at14ownedpaths. Source and actualpublishedJS each16success15refusal/actualfreshPID4,186strictDTS/fivegates0; full30769value1816numeric-0 audit. Read4/fullnative8 and2MiB1M remain bounded copiedCPU data. Exactaggregateadoption pending; currentcomposed1254/674UNRUN and801HELD separate. [Native record](https://github.com/barocss/barocss/issues/1397#issuecomment-6103574823).
+
+#1398 selectedprivatebeforecode uses actualclean0f492/current44/12102 hashes, offlineNode22install0, ownDISTabsent after lossless494compiled archive. Fourwhole+threefixednative+sevencodec/8decode19copy/sameprocesscold0native planned; exactC0originalText+4.000 and actualoriginalDegree/targetDegree. Two disjoint external writers, RootactualFIRST afterstaticSTOP. Publicreader/emitted/DTS/freshprocess remainUNRUN. Detailed contract [Curve elevation plan](Loader-Complete-Source-Curve-Degree-Elevation-Plan).
