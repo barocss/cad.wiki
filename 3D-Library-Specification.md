@@ -1,3 +1,17 @@
+## #1427 bounded completion: exact local adoption verified
+
+Native **ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc → 97054d8ee460eaa0c428adbaf95086d8b2fafc50**. Actual local adoption **ff21085e2a7394ebb54056f675c64123e8da4365 → 515aabfe4b848f9eb6e9e45ba94b1e21724bfce7**. Root inspected immutable Git blobs: exact15path delta,13new files byte-exact, ALL47development/published maps retained→48, othermanifest fields unchanged, FULL218457B README prefix+exact1899B suffix. Actualaudit1427-public-exact-adoption-audit.json. Integration reported scoped adoption; transport stream failure did not replay product work.
+
+Actual native author SOURCE and emitted FIRST0 each12success15refusal27attempt15eligible/getter0/newPID3/36+3independent mutable pairs. Full370088B signed summaries byte/SHA identical. Own198SOURCE or198DIST/188strictDTS diagnostics0/no sourcefallback/five affectedgates FIRST0. Pure artifact FIRST1 wrong baseline lookup retained; ONLY audit map-path repair retry1PASS0/8489Object.is/87negativezeros. Every15ownedpin/12197unownedtrackedSHA/nineoriginal75408B/518compiledfiles preserved. Exact adoption check is a pure Git/file audit; no additional native/provider/build/browser campaign was run or inferred.
+
+This saved whole Source Line width Face reader Issue meets its bounded native and exact-adoption criteria. Full Read4/native7/Models3·3·5/WorldUVUse/source-qualified bindings and original reports remain authoritative. Composed #1254/#674 UI/SaveOpen/recovery remains UNRUN; #801 HELD. npm/PR/deployment/release and renderer/globalSolid/manufacturing scopes remain separate. ONE6746103903114 is updated in place. Root continues existing #1383 private actual Pixi3D flow; planned #1450 complete Split Body reader retains its own start contract.
+
+Historical pending and before-code records below remain as history.
+
+## 신규 #1450 saved translated Strip plane split 계약 계획
+
+[상세계획](Loader-Complete-Translated-Strip-Plane-Split-Result-Plan). 실제CAD1437 native4d3e→3505af21/leaf1e2fdcda, exactadopt653cbeb2→c361993b/4nativepaths/newleaf+demo byteexact 확인. Readerauthor/functionsUNSELECTEDUNRUN. 전체Result6/Request3/options4/원본fullBody·cutModel3·두fullBodiesModel16+2씩/Proof5·Bindings7/qualifiedlineage와restrictedSolid품질보존. 전체2+DATA6/5688499B/14paths/새12MiB4Mcodec제안. authored8240Bcodec은comparisonDATA뿐. Loader저장-reader 함수/private/publicUNSELECTEDUNRUN, current1383prior.
+
 ## #1383 Pixi3D private BEFORE-CODE 고정 — 2026-10-11
 
 ## Current private source verification contract selected — 2026-10-11
