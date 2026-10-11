@@ -1,3 +1,11 @@
+## 2026-10-11: #1399 범위 마감과 다음 준비
+
+[#1399](https://github.com/barocss/barocss/issues/1399#issuecomment-6105305872)의 제한된 실험 자료를 Integration **bfa0573264f0ef7f636c1f81db353cdabd1f5227**에 반영했다. Physics는 native `1614fdf9→b774fbe2`의191개 새 경로가 반영 커밋과 현재 `b1ee4444`에서 mode/type/blob까지 같음을 확인했다. Native ancestry를 직접 병합한 형태는 아니며, 반영 커밋은 현재 develop의 ancestor다. 확인 실패0, 자료 SHA `3d9b3251a662079d6877db212727d0174deaf3a93eaac60801978b9e28c9edb8`다. 이 범위의 이슈는 CLOSED다.
+
+**물리 결과는 NUMERICAL_NO_GO_WORLD다.** ALIGNED960/OFFSET315/YAW243의 첫 실패와 원래 TS/ENOSPC/직렬화 오류를 유지한다. Native 검증과 parity는 완료했지만 안정된 전체 엔진을 증명하지 않는다. 현재 화면·저장·열기·복구는 #674/#1254에서 **merged; integration validation pending**으로 추적한다. #1179/#660은 OPEN이다. 확인을 위해 완료된 build/World/참조 검증을 반복하지 않았다.
+
+다음 #1179 World의 선행 `fe89b765`는 아직 미반영이다. 화면 검증을 코드 시작 조건으로 추가하지 않는다. 의존성과 별개로 [#1035 저장 입력 인증](Physics-Box-Impact-Saved-Input-Authentication)을 진행했다. Before60/after60 자료와 원래 config/lineage를 인증했으며, 실제 새 case config·수치 결과는 없다. 기존 #1035의 채택·상세 계약 시작 조건은 유지한다.
+
 # Full-pair CPU solver: source-only design preparation
 
 [이슈 #1399](https://github.com/barocss/barocss/issues/1399), [제품 로드맵](Physics-Product-Roadmap), [소비자 계획](Physics-Full-Pair-CPU-Position-Solver-Plan).

@@ -4,7 +4,7 @@
 
 이 문서는 기존 #1179의 다음 구현 계약이다. 네 몸체와 두 관절을 1/120 s로 1,200단계 진행하는 실제 월드가 목표다. 14개 분리 보고 검증의 GO를 이 목표의 GO로 확대하지 않는다. 현재는 문서만 작성했다. 새 World 코드, 빌드, 타입 검사, 독립 수치 계산, 화면 검증은 실행하지 않았다.
 
-선행 native는 `c8bb228130069d0597cd575d551862de460af9b5 → fe89b76572a2acc57b114d0488dea247ebf3b25f`다. 해당203개 새 경로의 정확한 Integration 채택이 시작 조건이다. 마지막 확인 Integration `c93ede744525753b32a608e63ed20b25aedef394`에는 두 Physics 전달 경로의 변경 기록이 없다. Render package와 kiosk의 작업 파일을 보존했다. 기존 #1399의 세 월드 NO-GO도 유지한다.
+선행 native는 `c8bb228130069d0597cd575d551862de460af9b5 → fe89b76572a2acc57b114d0488dea247ebf3b25f`다. 해당203개 새 경로의 정확한 Integration 채택은 `a59eaf877cde02b2138c54dc0be03dd4a6b295b7`에서 확인했다. 다음 코드 작성의 시작 조건을 충족했다. 현재 시작 기준 Integration `a59eaf877cde02b2138c54dc0be03dd4a6b295b7`에는 #1399와 #1179 자료가 각각 정확히 반영됐다. Render package와 kiosk의 작업 파일을 보존했다. 기존 #1399의 세 월드 NO-GO도 유지한다.
 
 수치 시작 조건은 다음과 같다.
 
@@ -75,9 +75,9 @@ Runtime budget은 이 소비자의 저장 파일 한도다. Git proof archive의
 - 실제 부모 성공 reply9개 키를 새 outer8개 키로 padding하거나 합치지 않는다. 부모 safe refusal shape도 그대로 남긴다. 알려진 원래 오류와 독립 protocol 오류의 code/message를 혼동하지 않는다.
 - raw stdout가 한도를 넘거나 LF 없는 불완전 조각이면 resource 실행 오류로 보존한다. 소비자는 새 요청을 보내지 않고 child를 종료한다. 실제로 받은 바이트와 pipe 종료·code/signal·trailing fragment를 기록한다. 완전한 reply/EOF를 주장하지 않는다. 중단 전 prefix를 버리거나 새 budget으로 다시 실행하지 않는다.
 
-새 wrapper의 nested metrics 키·단위·null 규칙, safe failure21개 tuple, 종료 receipt와 controls 수는 아래 부록에서 선택했다. 에이전트 응답이나 추가 승인을 기다리는 상태가 아니다. 실제 채택 기준을 확인한 뒤, 해당 소스의 provider blob·원래 nested 증명 schema·reference authority/expectedRefusal·protocol controls를 before-code addendum에 기록한다. 이어 실제 작성한 전체 소스와 입력·오류·참조·산출물 관계를 execution freeze에 고정한다. 선택 문서와 실제 소스 고정은 서로 다른 자료다.
+새 wrapper의 nested metrics 키·단위·null 규칙, safe failure21개 tuple, 종료 receipt와 controls 수는 아래 부록에서 선택했다. 에이전트 응답이나 추가 승인을 기다리는 상태가 아니다. 실제 채택 기준을 확인한 뒤, 해당 소스의 provider blob·원래 nested 증명 schema·선택한 reference authority/expectedRefusal·protocol controls26개와 실제 provider 관계를 before-code addendum에 기록한다. 이어 실제 작성한 전체 소스와 입력·오류·참조·산출물 관계를 execution freeze에 고정한다. 선택 문서와 실제 소스 고정은 서로 다른 자료다.
 
-현재 단계는 **상세 준비 선택 완료; 정확한 native 채택 확인 전**이다. Integration 화면 검증을 추가 대기 조건으로 만들지 않는다. 선행 채택이 확인되면 새 격리 작업 공간에서 파일별로 병렬 구현한다.
+현재 단계는 **상세 준비 선택과 native 채택 확인 완료; 새 구현 시작**이다. Integration 화면 검증을 추가 대기 조건으로 만들지 않는다. 확인한 선행 채택 기준의 새 격리 작업 공간에서 파일별로 병렬 구현한다.
 
 ## 나중에 남을 제품 검증
 
@@ -104,13 +104,15 @@ Runtime budget은 이 소비자의 저장 파일 한도다. Git proof archive의
 
 Overflow가 생기면 새 요청0회, stdin 종료, child SIGTERM을 적용한다. close가5,000ms 안에 오지 않으면 SIGKILL을 한 번 적용한다. 그 뒤5,000ms 동안 실제 pipe 종료를 수집한다. 아직 종료되지 않은 pipe는 incompleteEOF로 기록하고 새 physics 실행을 시작하지 않는다. 받은 실제 raw prefix·primary failure·signal·LF fragment를 보존한다. 기록하려던 전체 payload의 hash를 실제 저장된 prefix의 hash로 바꾸지 않는다. 각 transport buffer 한도8MiB, emergency 저장8MiB는 별도 상한이다. complete child drain이 없으면 GRAPH_NO_COMPLETE_PROOF다.
 
-전체 source/input/error/reference/schema/emitted 핀은 실제 채택한 새 작업 공간의 before-code addendum과 execution freeze에서 각각 기록한다. 정확한 native adoption은 아직 없다. 위 문서는 상세 준비 결과이며 새 World 구현·계산을 실행하지 않았다.
+전체 source/input/error/reference/schema/emitted 핀은 실제 채택한 새 작업 공간의 before-code addendum과 execution freeze에서 각각 기록한다. 정확한 선행 native adoption은 확인했다. 새 World의 전체 실행 소스 고정과 실제 검증은 별도다. 위 문서는 상세 준비 결과이며 새 World 구현·계산을 실행하지 않았다.
 
 ## 부록과 검토 한계
 
 - [선택 API·단계·진단·트랜잭션](Physics-Hinge-World-Selected-ABI)
 - [선택 입력·오류·수명·복사 검증](Physics-Hinge-World-Selected-Controls)
 - [독립 참조·wire·자료·자원 선택](Physics-Hinge-World-Selected-Reference)
+- [authority·expectedRefusal·initial 문법 선택](Physics-Hinge-World-Selected-Reference-Grammar)
+- [독립 protocol controls26개](Physics-Hinge-World-Selected-Protocol-Controls)
 - [이전 계약 제안과 수치 기준](Physics-Hinge-Two-Body-Pair-World-Contract-Proposal)
 
 세 문서의 source-only 검토에서는 구체적인 물리 법칙 충돌을 찾지 않았다. 실제 실행 검증은 아니다. `angularUpdates=4/freeIntegrations=4`는 몸체별 작업 수이며 전체 단계는 각각 한 번이다. 전체4몸체 frame은 해당 단계가 모두 끝나야 존재한다. 실패한 angular/free 단계의 임의 중간 몸체 자세를 모두 저장했다고 주장하지 않는다. `contactChecks`는 실제 detect가 반환한 뒤에만 추가한다. `hit:null`은 실제 null 반환이다. 미도달·던진 호출을 null hit로 채우지 않는다. `pairStats`의 attempted 수와 반환 기록의 수가 다를 수 있다.
