@@ -1,5 +1,9 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+## Actual light entity requirement — #1445
+
+[Authored light objects](Render-Editor-Authored-Light-Objects-Plan) links the genuine consumer requirement under #1029/#1049. Current MeshLighting and #1243 global binding are not a stable light catalog. GPU/Viewer prerequisite subtasks need typed IDs/references/frames/units/caps, real frame/uniform/program association, accepted metadata and resource/recovery semantics. First rendered profile includes two directional entities; point/spot and later shadows remain named engine stages. Public provider names/paths/arithmetic must be frozen before code, with actual graphics eligibility. No duplicate backend or borrowed permitted-app proof replaces original denial. Existing #1441 repair and other author-selected work continue.
+
 Owner: Execute GPU. Direct owner correction, 2026-10-10: the own GPU engine must grow to Three.js level. This is the product target. Current delivery is a bounded CAD/native preview renderer with an authored material compiler; it is not yet a general engine of that scope. New priority is substantive engine capability: Scene, Geometry, Material, renderer, resources and executable applications. Small grammar conveniences such as pi() are secondary unless they block a real engine flow.
 
 Existing own CAD/GPU/Physics kernels remain the foundation. Three.js documentation supplies a capability reference; no external renderer replaces the own backend. Editor applications consume the public library. Native/source/F64/control/UV/IDs remain separate from generic authored mesh data and derived Float32/buffers/poses. User hosts, paused629, denied1095/1119 and Release0.12.2 remain preserved. GPU owns isolated GPU paths; sole Integration adopts and owns shared manifests/root/policy. No publishing authority is implied.

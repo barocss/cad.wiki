@@ -17,9 +17,9 @@ This checkpoint supersedes status snapshots below. The own public library and co
 
 ## Five maintained functional branches
 
-1. **Conserved Solid modeling:** #1437 → explicit public authored codec, qualified whole-output Viewer/GPU presentation and CAD Editor history/file children. Keep #536/#535 general cuts and detail operations open.
+1. **Conserved Solid modeling:** active #1437 includes a real public authored codec; explicit #1446 consumer requires qualified whole-output Viewer/GPU presentation, dedicated Solid session, cut/history/native files and re-edit. Keep #536/#535 general cuts and detail operations open.
 2. **Full-document and parametric editing:** #1438 cubic authoring plus #1440 degree4/5 adaptive provider → compatible Viewer/Editor. New #1442 authored width-Face→extrusion graph requires real dependency invalidation, selective reevaluation, suppression and public cold recipe rebuilding. Preserve source siblings and original parameter domains; focus-only previews are separate.
-3. **Renderable authored native materials:** #1432 + #1434 → #1439 CPU association → genuine compatible rendering and Render #1049 same-app authoring/files. Each stage records its own actual outcome.
+3. **Renderable materials and light authoring:** #1432 + #1434 → adopted #1439 CPU association → actual compatible rendering. #1443 composes native body gestures/global lighting/files; separate #1445 adds real light IDs/lifecycle with two directional objects and retained point/spot stages. Each provider and consumer records its own outcome.
 4. **Whole native interoperability and usable Canvas:** #1427/#1436 readers, #1421 IGES viewer, #1428/#1429/#1435 exact adoption and practical #1247 guides. A display mesh/file never replaces native geometry authority.
 5. **Reusable physical behavior:** #1179 hinge motor/report plus the actual #1399 stability gap. Contact/rotation/support quality requires a new law/input/reference contract, not silent tolerance tuning or replay of the same failed model.
 
