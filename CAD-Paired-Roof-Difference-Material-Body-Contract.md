@@ -315,3 +315,14 @@ READY. External plan saved and all writes stopped. All new output admission rema
 
 
 Before-FIRST static correction: actual fresh identity count127 = evaluation1+global59+band19+3closures×16. Earlier130/17 arithmetic was wrong; no missing semantic object/Use is invented to meet it. Closures use borrowed donor Curves and have no fresh lowCurve. Exactlistedroles/DTOfields/nativecounts/q/caps unchanged. Originalfrozen130 proposal preserved externally. Band supportRef/face.sourceId may retain actualoriginalB qualification; bandlocalFace source/model bindsactualgeometry.band.world, borrowedcut curveRefs retain originaloperandWorld provenance. Everyresolvedsource/Model5/Curve/support must whole-bind; same sourceField is not required across these distinct genuine contexts.
+
+
+## First native gate
+
+# #1544 first native execution
+
+Native `86dd60c0b8d8685896d2592df5dc55379238e8d8`: affected build exit0, ONE source flow exit1. A full new difference Body was constructed, but the independent demo whole-face coefficient oracle failed (`1 !== 0`, materialOracle nativeUVPower/Cartesian line164). No native PASS claimed.
+
+First stderr/stdout, checkpoint, 23 partial artifacts and 438 emitted files are preserved without overwrite. Demo and private-proof authors independently inspect actual charts/supports. No q/cap change or inherited provider edit.
+
+Independent static checks found a demo normal oracle defect: the original B support normal has Y principal+1 after the stored reverse orientation. The chart pullback factor1/8 was incorrectly used by the demo. Both proof and demo authors confirm the six actual UV/image charts passed. Only the demo expectation is repaired; product construction/proof/q/caps remain unchanged. Retry is unrun.
