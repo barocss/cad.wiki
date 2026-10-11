@@ -1721,3 +1721,16 @@ Main complete success sizes59825/59825/59804 bytes (also UTF16); each4981 owned 
 Native compiler scope is READY for exact TWO-commit serial Integration adoption. DirectCadDocument remains Source0-only; rawsource manifest is the demo file path. GUI/function presentation, project migration, Editor/Loader/current-root/release acceptance, captures/richer types/conditionals/loops remain separate. Parent542 and general533/551/503 stay open. Native readiness notices were tool-accepted by Integration/Planner; recipient read/adoption remain distinct. Existing1440 higher-degree mixed-source sampler is separate prepared next scope, no product code yet.
 
 [Native completion](https://github.com/barocss/barocss/issues/1453#issuecomment-6105518941).
+
+
+## #1453 local adoption independently verified
+
+#1453 local adoption independently verified
+
+Actual Integration acknowledgement identifies local develop `4f93558d77c980fcb4e04ea21d76589466839c47`, native `fe946c36d33afcfdd9ef595cbd879b8d004f48a6`→`f2200371c36d51457d80f370cb49cfc1eeb51f7f`. Fixed local Git confirms7 complete-file byte matches, exact additive index/README suffixes and all10 unchanged inherited providers. All19 checks pass in `/Users/user/.barocss-ai/v3/evidence-pure-quantity-functions-cad2/adoption.json`. No native execution was repeated.
+
+FIRST86eddbfa build1/four TS narrowing errors/flowNOTRUN and398 observed failed-build artifacts are preserved. Runtime-equivalent three-file type repair passed SAME retry1 build0/ONEflow0. Native Source3 rawsource save/fresh compile/ranged10→12→8cm edit, full Model4/sibling/AST/IR/construction equality,4calls/7bindings/admission1-runtime1/depth2/88visits,27refusals/getter0/381call-preflight and old0/1/2/public consumer controls remain qualified.50outputs/198actualCADinputs/no bridge/398runtime/386actual unchanged and all10 providers are pinned. [Native receipt](https://github.com/barocss/barocss/issues/1453#issuecomment-6105518941).
+
+The bounded opt-in native pure quantity-function scope is complete/adopted. Native Model0 and valid Source0/1/2 behavior are preserved. This does not complete Editor/GUI/project codec/conditions/loops/captures/richer types/Root integrated validation/release. Parents542/533/551/503 remain open. Valid success16MiB/own4M overflow remains untested. Native/verified-adoption notices were tool-accepted by Integration/Planner; actual Integration ack now received. Existing1440 full mixed-source higher-degree Curve sampling is the prepared next native scope; exact contract freeze precedes code.
+
+[Verified adoption](https://github.com/barocss/barocss/issues/1453#issuecomment-6105568962).
