@@ -115,3 +115,6 @@ Use one bounded complete-source flow per selected stage. Save authored source pl
 Graph recipes remain separate formats and APIs. #1395 and planned #1442 show persisted dependencies and selective rebuild; they do not make Source0 a functional language. Any later language-to-graph bridge needs explicit typed IR/qualified-source mapping, public authored codec and real update/cold-rebuild evidence. No text substitution, protocol cast or automatic Editor support is claimed.
 
 READY. External planning writes stopped. Evidence is current source inspection and remote card/comment reads; no new runtime or release acceptance.
+
+
+Planned native child: [1453 pure quantity functions with source mappings](https://github.com/barocss/barocss/issues/1453). Owner freeze and implementation are pending;1437/1446 and1440/1442 order are preserved.
