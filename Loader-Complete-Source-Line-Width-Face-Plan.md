@@ -61,3 +61,7 @@ Done when exactparent→child/allowed15paths/fullcurrentmaps/README/alloriginalp
 ## Duplicate and publication status
 
 Canonical ALLstate repo:barocss/barocss titlequeries Loaderwidth and LoadersourceLine returned noexisting savedwholewidthFace reader. CAD1417 is native producer, not consumer. Existing qualifiedBody/Surfaceband/CurveLoft/IGES readers have different inputs. Recheck beforecreation. All actual newprivate/publicconsumer/bundle/build/type/browser gates UNRUN. #801HELD. No productpush/PR/npm/deploy/release, renderer/Solid/Extrude/generaloffset/globalquality claim. Planner receives creation/majorresultonly; Rootmanages Wiki/roadmap directly.
+
+## 사전 검증 설계 준비 완료
+
+[검토된 private readiness 초안](Loader-Source-Line-Width-Face-Private-Readiness-Draft). 원본 결과3개·DATA6개, native7/Request5/options6/Model3·3·5, Source namespace와 World/UV/Use 전체 binding을 유지한다. 예정 whole positive3/native 변조3/codec 거부7와 FIRST 중지·오류·파일 보존 기준을 작성했다. 실제 실행부모·최종 시작 계약과 모든 소비자 함수 실행은 UNRUN이다.

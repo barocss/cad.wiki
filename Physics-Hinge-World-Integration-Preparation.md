@@ -1,3 +1,11 @@
+## Root의 구현 전 선택 — 실제 실행 결과 아님
+
+네 선택을 채택했다. 부모의 finite-only remembered angle을 모터 입력으로 유지한다. 다음 report는 adopted pose의 exact target이며 raw angle은 별도다. copied observer를 cap 전에 최대 한 번 호출한다. genuine/overload의 예상 CAP_REFUSAL은 report 의미 검사이며 accepted World GO가 아니다. 고정 midpoint motor work와 spin-only work를 비교한다.
+
+독립 검토의 두 조건을 적용한다. Nonnegative는 KE와 부모 objective에만 적용한다. Motor/command work와 free/projection ΔK는 음수를 허용하는 finite 값이다. 독립 참조는 원래 scalar 연산마다 binary64 반올림과 raw zero 부호를 정하고, 자기 예상 FREE로 부모 pose/rows/Fraction 해를 계산한다. Decimal 전체 계산 뒤 마지막 한 번 반올림하거나 후보 FREE를 초기값으로 쓰지 않는다. 실제 projected 보고·cap·error와 immutable 입력을 첫 실행에서 비교한다. 아래 초안의 일반적인 energy 문구는 이 구체 규칙으로 제한한다.
+
+API/attempt/diagnostics keys, 정확한 입력·오류·리터럴·참조 및 소유 파일을 에이전트 3개가 상세화 중이다. 이 선택은 새 수치 결과가 아니다. 코드 전에 전체 계약을 고정하고, 실제 전체 소스와 빌드 산출물을 소비자 실행 전에 다시 고정한다. #1399 UI·저장 상태를 이 독립 준비의 대기 사유로 삼지 않는다.
+
 ## 2026-10-11: 독립된 다음 관절 소비자의 상세 계약 제안
 
 #1349의 실제 채택 코드를 사용할 수 있다. #1399의 화면 검증은 시작 조건이 아니다. 아래는 새 계산 전 제안이며 구현·수치 결과가 아니다. 기억된 accepted report 각도, 원래 motor/free 순서, 명시된 impulse 보고·cap, 독립 입력 참조를 구체화했다. Root는 exact diagnostics/attempt keys와 소유 파일을 확정한 뒤 코드 전에 고정한다. 단위·반력 상한을 낮은 부하로 바꿔 실패를 숨기지 않는다.

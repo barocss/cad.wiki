@@ -1,5 +1,10 @@
 # Viewer original assembly instance choice
 
+## Current native checkpoint is PARTIAL
+
+[723cea28 partial receipt6103723628](https://github.com/barocss/barocss/issues/1418#issuecomment-6103723628) retains passed new host controls and the required noisy real-loss disposal gate. [1430 before-code6103723795](https://github.com/barocss/barocss/issues/1430#issuecomment-6103723795) owns the minimal existing Viewer assembly early-retirement correction. See [[Viewer-Assembly-Loss-Disposal]]. No full completion/adoption/currentRoot/release qualification follows from the initial ok:true CPU-loss reports.
+
+
 Issue [#1418](https://github.com/barocss/barocss/issues/1418). This exact before-code host contract precedes implementation. Native parent2181c03e; existing #997 public API is the dependency. Current Integration source/UI and required #1375 first material mount graphics remain separate.
 
 ---

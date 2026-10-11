@@ -1,0 +1,19 @@
+# Viewer assembly loss disposal
+
+[Before-code refinement6103723795](https://github.com/barocss/barocss/issues/1430#issuecomment-6103723795). Clean parent723cea28.
+
+## Before-code: retire assembly presentation at real context loss
+
+Parent #1418. Actual FIRST source+compiled chooser loss/restore keeps whole original CPU assembly and draft, but final Dispose records GL1282. Actual source CLI console has11 native WebGL warnings: delete/deleteVertexArray object does not belong to this context. JS console.warn hooks did not capture those native browser warnings. Original5 FIRST receipts and raw scripts/logs remain immutable; no full clean-loss acceptance from ok:true or tracked resource counts.
+
+Actual own2181 Viewer onContextLost sets sticky contextLost and immediately calls public renderer.dispose for Shell/MixedDepth/QualifiedFace/uniform/nativeReplacement, but current assembly is omitted. The ordinary GPU backend marks itself lost and later dispose invokes release on old handles after caller restoration. Related CLOSED1060 solved an editor-owned renderer listener; its text explicitly leaves wider GPU lifetime separate. This is the matching existing Viewer-owned assembly boundary, so a focused owned Viewer predicate is sufficient; a provider rewrite is not the minimal consumer fix.
+
+Owner Viewer. AFTER clean three-path1418 host checkpoint, freeze that actual parent and touch ONLY packages/barocss-viewer/src/index.ts plus package README. Add current retained assembly to the existing early public renderer disposal predicate. Preserve event.preventDefault/sticky contextLost, complete assembly/docs/source/native references/world matrices/poses/camera/visibility/selection/CPUqueries, chooser CPUStage/Discard, blocked GPU methods, idempotent final Dispose and caller canvas/listeners. Use existing public dispose; no private GL field/handle/error draining/fake unavailable state/new API/backend/profile/rewriting old first records.
+
+FIRST affected Node22 Viewer library with original configs and unchanged providers; new source/emitted constructor/listener behavior. Only remaining #1418 real-loss/caller-restore/CPU-stage-discard/Applyblock/finalDispose qualification is required on source and ALL published graph. Native browser CLI console warnings/errors0 and actual GL0 after final normal caller-restored Dispose; track dispose-at-real-loss and repeated final dispose, CPUpoint/ref bits/stage/inspection kept, sticky restored GPU blocked/no upload/draw after loss. Lost hardware deletion-zero is not claimed. Earlier3 admissions20 refusals1consumed allocation2URLs/physical3/livefatal2blit are not replayed.
+
+Before-first new remaining run save changed SDK/packageREADME +unchanged3host/provider/config/original inputs +actualservedclients/audits. Record original first noisy loss as failed cleanup gate, then the remaining gate separately with new affected build/commit. Whole1418/thisleaf stay OPEN until exact source adoption; currentRoot numeric/UI/file/recovery and release remain separate. Original #1375IAB3/52215 denial remains; no alternate target/browser/tool/origin/port/process. No product push/PR/publication or external task reply.
+
+## Exact author parent and remaining profiles frozen before code
+
+Actual clean parent723cea28cb440162927c568222f6718708ec3277. Exactly existing Viewer src/index.ts loss predicate and packageREADME; no public method/type signature changes. Required source+ALL-published remaining gate covers both accepted visible V2 and actual allhidden PrimitiveViewport, each with complete retained original assembly/draft, real loss/caller restore/CPU stage-discard/blocked Apply/public dispose-at-loss then final idempotent Dispose. Record actual dispose calls at loss and no post-restoration GL handle deletes, real native browser console0 and finalGL0. Normal passed host flow is unchanged; no empty-bootstrap first-material claim.
