@@ -29,6 +29,10 @@
 
 후속 [실시간 공개 Viewer #1490](Physics-Public-Disjoint-Hinge-Viewer-Plan)을 만들었다. 공개World의 실제 승인 상태를 표시하고, 물리 승인과 화면 확인을 분리한다. #1489 실제 GO/채택 전에는 구현하지 않는다. 기존 기록Viewer와1073 단일관절과는 다른 소비자다. Planner에는 새 번호/제목만 전달했다. GPU는 기존 공개Viewer 경로를 재사용하며 새 GPU Physics를 주장하지 않는다.
 
+## #1489 저장 입력과 독립 참조 준비 완료
+
+[선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
+
 ## 이전 준비와 실행 기록
 
 아래의 미측정·OPEN·채택 대기 표시는 각 기록 당시의 상태다. 현재 결과는 위 표와 연결된 최신 결과를 따른다. 기존 최초 실패와 원래 자료는 유지한다.

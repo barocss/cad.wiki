@@ -127,3 +127,7 @@
   "newBrowserFlows": 0
 }
 ```
+
+## 저장 입력 인증과 참조 경계의 선택
+
+[실제3개 저장 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)과 [선택 참조 경계](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)를 추가했다. 원래 FIRST의 비대칭 명령 결과, LIMIT196→197, FINAL1199→1200의 BEFORE/POSTCONTACT/AFTER·raw·full parent 증거 위치를 인증했다. 인증은 DATA-only이며 새 물리 결과가 아니다. 새 candidate는 POSTCONTACT projection/report만 처리한다. 독립 참조는 원래 whole 입력으로 derive80/120을 먼저 완료한 뒤 새 actual을 비교한다. derive의 비어 있는 pairReplies를 추가 solve로 채우지 않고 원래 reply를 historical proof로 구분한다. 새 numeric 메시지5개와 parsed pair/internal 모듈 경계도 선택했다. 제품 구현·새 build/numeric/browser는0회다. 정확한 f401 채택과 새 작성 소스/산출물 검증은 남아 있다.
