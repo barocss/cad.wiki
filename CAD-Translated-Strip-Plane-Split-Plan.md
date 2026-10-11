@@ -484,3 +484,8 @@ An arbitrary interior roof cut creates an upper remainder whose bottom is the cu
 Rotated/curved cuts additionally need complete paired trim/intersection branches, component/material classification, whole cut Face coverage, source-qualified pcurves, closed sewing/vertex links and actual new material/embedding qualification.1426 currently supplies sampled seeded paired UV evidence only; no exact trim/all-branch/topology theorem.1433/1057 abstract Shell and mesh connected components do not fill these gaps. Keep those dependencies named under1437/#536 while the explicitly restricted conserved Plane split remains a useful separate executable profile.
 
 No concrete material/native-provider blocker was found for the proposed constant-Y subset. Preparation READY; all writes to this note STOP. No SplitBody implementation, selected public contract, native result or general Solid claim is asserted.
+
+
+# Before-FIRST inherited end-Face cap clarification
+
+The exact imported TranslatedSurfaceEndFacesOptions and unchanged constructor require maximumObservations24. The earlier schema prose said40. The frozen header keeps all existing child caps unchanged, and its imported option type is already the actual parent type. Both original and output end-Face recipes therefore use24. No old provider or cap is changed. This is a preparation-prose correction before the first native checkpoint, not a native failure or tolerance change.
