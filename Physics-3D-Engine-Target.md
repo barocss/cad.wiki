@@ -21,6 +21,14 @@
 
 실제 f401 채택, public ABI·단계·명령·오류·참조·실행 전 전체 소스/산출물 고정 후에만 구현과 새 실행을 시작한다. 현재는 계약 준비다. 일반 파서 상한32물체/8관절을 지원 실적으로 표시하지 않는다. Planner에는 새 번호와 제목만 전달했다.
 
+## 2026-10-11 공개 World 계약과 후속 화면 준비
+
+[CPU #1489의 선택 준비](Physics-Public-Disjoint-Hinge-Selected-Preparation)에 기하 역할/입력 인덱스, 빈 명령만 허용하는 범위, 새 오류2개와 기존 오류 우선순위, raw/인증 재사용, legacy 비교, copied state/질의/dispose, 내부 cap guard와 실제 public 실패의 차이, 자료424MiB 상한을 기록했다. 세 에이전트가 작성했고 Root가 충돌을 정리했다. 새 수치·공개 구현은 아직0회다.
+
+실제 private World는 두 쌍 사이의 접촉 hit를 거절한다. 기존 numerical GO를 접촉/관절 조합 GO로 올리지 않는다. 현재 관찰 Integration9ee8bfce에는 원래World 경로가0개이고 f401 ancestry도 없다. 화면 대기는 제외하고 정확한 코드/모델 조건을 유지한다.
+
+후속 [실시간 공개 Viewer #1490](Physics-Public-Disjoint-Hinge-Viewer-Plan)을 만들었다. 공개World의 실제 승인 상태를 표시하고, 물리 승인과 화면 확인을 분리한다. #1489 실제 GO/채택 전에는 구현하지 않는다. 기존 기록Viewer와1073 단일관절과는 다른 소비자다. Planner에는 새 번호/제목만 전달했다. GPU는 기존 공개Viewer 경로를 재사용하며 새 GPU Physics를 주장하지 않는다.
+
 ## 이전 준비와 실행 기록
 
 아래의 미측정·OPEN·채택 대기 표시는 각 기록 당시의 상태다. 현재 결과는 위 표와 연결된 최신 결과를 따른다. 기존 최초 실패와 원래 자료는 유지한다.
