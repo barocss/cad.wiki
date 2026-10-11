@@ -66,3 +66,28 @@ Existing examples: `examples/cad-nurbs/parameter-line-v2.css`, `parameter-curved
 ## Typed generation language owner audit — 2026-10-11
 
 [Current code, dependencies and staged extensions](CAD-Typed-Generation-Language-Plan). Source2 length/scalar units/arithmetic/references/cycle/rangedIR2 lowering are already implemented under CLOSED543/545. Native964 bounded linear pattern is also implemented; it is not for syntax. New pure-function/call/default AST, conditional generation and DSL repetition remain PLANNED under542, with additional angle/frame/parameter metadata and533/1442 graph mapping as explicit dependencies. Existing source dialects/native limits remain unchanged. One child must freeze grammar/resources/source maps and execute actual model/file/re-edit flow before support is claimed.1437 native Split/publiccodec and1446 actual Editor consumers are preserved; this audit changes no code or execution order.
+
+
+## Source3 pure quantity functions — native #1453 complete
+
+Use the same public compiler with explicit `sourceVersion:3`; the model header must be `version:3; length-unit:mm;`. Native output remains Model0. The old Source0/1/2 example controls passed with their unchanged IR1/IR2 data. This is compiler availability; Editor and DirectCadDocument admission remain separate.
+
+```css
+@model functions {
+  version:3; length-unit:mm;
+  @function #scaleLength(value:length, factor:scalar = 2):length {
+    return: $value * $factor;
+  }
+  @parameter #width {type:length;value:10 cm;}
+  @parameter #height {type:length;value:scaleLength(value:$width);}
+  @curve #line {type:nurbs;degree:1;knots:[0,0,1,1];
+    control-points:[[0,0,0],[$width,0,0]];weights:[1,1];}
+  @extrude #wall {curve:#line;vector:[0,0,$height];}
+}
+```
+
+Calls use named arguments. Their authored order controls eager evaluation; formal declaration order controls binding. Only immutable local formals may appear in bodies. Defaults are closed arithmetic constants without references/calls. Every omitted default evaluates in its actual call frame; static default admission is counted separately. Body memo is local to each invocation, so different arguments yield independent results. IR3 retains complete definitions, spans, bindings, call ancestry, dependencies and measured work/owned sizes. No capture/recursion/positional arguments, geometry returns, conditional or loop syntax follows.
+
+Run `node examples/cad-nurbs/pure-quantity-functions-demo.mjs --source <output-directory>`. The actual main uses the same scale body three times plus a nested half call; raw source+dialect/hash save/fresh compile and10→12→8cm literal edits preserve full native Models and mixed siblings. Per main4calls/7bindings/admissionDefault1/runtimeDefault1/depth2/88visits passed. All27 refusal controls/getter0, real381-call preflight refusal, small old-dialect controls and emitted public replay passed. Native9paths atf2200371, parentfe946c36; FIRST type-narrowing build failure preserved, same repaired build/flow0/0. Local adoption pending. [Native receipt](https://github.com/barocss/barocss/issues/1453#issuecomment-6105518941).
+
+Source3 caps8functions/4args/8frames/256entries/65536visits supplement unchanged Source262144/expression256-depth32-aggregate32768/64parameters/Model16. Whole success16MiB/own4M metadata counts repeated occurrences and private signed-zero JSON+newline; it is not a public project codec. Valid success overflow remains untested.
