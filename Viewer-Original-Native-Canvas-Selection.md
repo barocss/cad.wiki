@@ -1,3 +1,10 @@
+## #1503 proof seam refinement before implementation and FIRST execution
+
+The frozen original-error-once identity gate needs an observation seam because selectGeometry has no SDK onError callback option. Within the SAME THREE existing app/HTML/README paths, add TWO test-only getter properties on the existing window.__viewerReplacementProof object: nativeObjectSelectionLastError returns the last original raw Error reference received by the host error reporter; nativeObjectSelectionErrorCount returns its local report count. These local diagnostics read no Viewer state, including after local disposal, and are never used as selection/source authority. No factory, arbitrary callback, direct coordinate-selection command, SDK/API/provider or snapshot-field addition.
+
+The operational zeroarg hooks are named nativeObjectSelectionSnapshot/syncNativeObjectSelection/invalidateNativeObjectSelection/disposeNativeObjectSelection, with strict oneboolean setNativeObjectSelectionEnabled. Their copied cached snapshot remains EXACT {enabled,eligible,disposed,status}. Checkbox select-native-objects and output native-object-selection-output provide the physical UI. All original scope/tap/winner/miss/nativeparameter/cache/File/error/cleanup policies and paths stay frozen. The TWO getters have not yet been added at this publication and no feature browser flow has executed. Necessary observation refinement, not a browser product repair.
+
+
 # Viewer original native canvas selection
 
 [#1503](https://github.com/barocss/barocss/issues/1503) — frozen BEFORE code at clean1bb18f578b618770640cfbcf756db1e522e7422d.
