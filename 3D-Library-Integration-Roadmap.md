@@ -1,5 +1,13 @@
 # Integration roadmap and continuous delivery
 
+## Canvas owner recovery completed — 2026-10-11
+
+The directly authorized same-role successor Execute Canvas2D is01a1292a-5584-7cd1-bf07-ef57110f2cbd. Historical context-exhausted01a1197c-270b-7532-9b0a-7fab95e20fe0 is archived; no second active Canvas owner. [Takeover and preserved checkpoints](https://github.com/barocss/barocss/issues/664#issuecomment-6105348603) retains six existing worktrees, all dirty paths/size/SHA256 and exact native/merged stages. Actual successor inheritance check exited0 with allHEADs/branches/dirtysets/hashes equal. Existing1447/1451 WIP and completed1452native7809c911 survive; no passed gate was replayed.
+
+The samecanvas2dautomation now targets the successor, preserving name/ACTIVE10-minutecadence/notification settings. Its excessive314903-character oldprompt is preserved in planner-state/canvas2d-before-canvas-successor-20261011.toml, with bounded current Issue/receipt references replacing replayed history. Rootmonitor routing context changed only; same existing cadence/target/status. Integration received the route once. No sharedpolicy/productchange, newowner/schedule/model/publication or independent security/barocss-editorSTOP change.
+
+Successor explicitly acknowledged supported-tool-only thread record access. Direct restricted sessionDB access must stop; use supportedapp/collaborationtools. Current1451 server exists but original browser session/PID is absent. Completed import/Edit/Save remains preserved; physicalOpen/re-edit/cleanup is UNVERIFIED, not replayed or claimedpassed. Successor proceeds on1447's retained concrete review repairs. New chat creation/active turn/actual inheritance receipt are distinct from new native feature completion.
+
 ## Existing Work resumption — 2026-10-11 03:59 UTC owner request
 
 The supported owner transcript requests resuming existing barocss owners after usage recovery. Root delivered once to all14 current registered owners: GPU/CAD2/Loader/Canvas2D/Viewer/Physics, CAD Editor/Render Editor, Manual/Integration, Render/Render Stream/UI Compiler/UI Runtime. Delivery acceptance, explicit ACK and actual work remain separate; existing active turns are not restarted. Existing barocss-editor stop, browser/security denials, Yorkie deferral, model-call approval and publication gates remain unchanged.
