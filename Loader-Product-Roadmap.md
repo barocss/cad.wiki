@@ -36,7 +36,6 @@ flowchart LR
 | 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
 | 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
 | 7 | [#1436 complete saved Convex Planar Face extrusion](https://github.com/barocss/barocss/issues/1436) | 사전 생성, native 채택 확인·실행부모 대기 | fullResult6 전체2개·requestDATA2개689564B | actualnative6817→6eff/adoptfd0def8e/leafcc70128c/10paths/4MiB1M·request2MiB. FullFace·walls4·Shell6assets12pairs·namespace 유지. private/publicUNRUN |
-
 | 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | 사전 생성, native 채택 확인 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private/publicUNSELECTEDUNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
