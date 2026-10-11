@@ -1,5 +1,9 @@
 # WebGPU-first engine implementation
 
+## Actual access update — supported relay report, 2026-10-11 09:04 UTC
+
+After the human reported a configuration change and explicitly requested retry, the supported relay checked the same original IAB route. The Mac lock error no longer appeared. Original `http://127.0.0.1:52215/` returned `net::ERR_CONNECTION_REFUSED`, replacing the preceding policy-verification failure in this attempt. The current next action is GPU-owned recovery of the original server, then the existing exact-SHA actual flow. Manual unlock is no longer the observed prerequisite. Planner did not execute these relay CUA calls. This one result does not prove global permission or a working device; stop if policy denial recurs. No port/origin/browser/tool switch or duplicate dispatch. [Updated receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107415369). Actual hardware and screen qualification remains unrun; preceding failures remain historical evidence.
+
 ## Actual screen gate — supported relay report, 2026-10-11 09:00 UTC
 
 Supported relay `01a11fb1-73a6-70ca-8fde-642ed49db082` reports the human requested actual WebGPU screen validation. Its supported read-only CUA inventory showed IAB tabs=[] and a native diagnostic that the Mac is locked and automatic unlock failed. Manual Mac unlock and normal original supported access/policy confirmation are required. Planner did not execute that diagnostic or read the original human turn. This does not prove the earlier original52215 policy denial is resolved. GPU already received the actual-flow request; no duplicate dispatch or access retry occurs here. [Planner receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107387609) records source adoption and this separate actual gate. Actual hardware/screen validation remains unrun; authorized independent implementation continues.
