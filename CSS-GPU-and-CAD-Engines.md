@@ -1687,3 +1687,14 @@ Actual PUBLIC authored graph save/hash/fresh parse reconstructs the full native 
 This is a fixed authored two-feature graph and closed abstract Shell. Solid/embedding/certified-volume remain false. General feature graphs/persistent topology naming, Source2 function/formula lowering, Editor/Loader/Viewer/history/UI/current-root/release acceptance remain separate. Parent533/551/503 stays open. Ready for sole Integration exact serial TWO-commit adoption, no old feature campaign replay or product publication.
 
 [Native completion receipt](https://github.com/barocss/barocss/issues/1442#issuecomment-6105371051). Native notices to Integration and Planner were tool-accepted; recipient read and actual adoption remain distinct.
+
+
+## #1442 local adoption independently verified
+
+#1442 local adoption independently verified
+
+Actual Integration acknowledgement identifies local develop `705ea16d17d23492900b92b3ff1e19e07125ef01`, native `3505af21fa1e563e1aec848b4452432baf4cf0f2` → `fe946c36d33afcfdd9ef595cbd879b8d004f48a6`. Fixed local Git confirms two complete new-file byte matches, exact additive index/README suffixes and all10 unchanged inherited providers. All14 checks pass in `/Users/user/.barocss-ai/v3/evidence-line-width-extrusion-graph-cad2/adoption.json`. No native execution was repeated.
+
+FIRST build0/flow1 and all196 partial files remain preserved; demo-only one-line retained-height refusal witness repair passed SAME retry1 build0/ONEflow0. Complete authored lifecycle, actual public canonical save/fresh parse/re-edit, selective work versus prior validation counts,61refusals/19non-noop OWNED/getter0,199outputs/197actualCADinputs/no bridge/396runtime/392unchanged and all full native receipts remain qualified. [Native receipt](https://github.com/barocss/barocss/issues/1442#issuecomment-6105371051).
+
+The fixed native Line-width Face/extrusion graph scope is complete and adopted. Abstract Shell only: Solid/embedding/certified-volume remain false. General feature graphs/persistent naming, whole Editor/Loader/Viewer/history/current-root/release acceptance and Source3 language are separate. Parents533/551/503 stay open; existing1453 is the next independently frozen pure quantity-function scope. Both native and verified-adoption notices were tool-accepted by Integration/Planner, with actual Integration ack now received.
