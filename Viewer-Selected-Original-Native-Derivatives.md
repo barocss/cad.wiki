@@ -1,3 +1,14 @@
+## First #1473 source TEST fixture refusal and remaining-only correction
+
+FIRST source script369a3409 completed8normalcontrols/14refusals plus current view/whole3pose/Reset/hide and one real held File eligibility seam, then the complete constant-Curve175byte candidate refused BEFORE Viewer admission. Original source-main-FIRST.json85433bytes SHA d08c5daf73bf2ad7d981c937961cf1e9c185cbf1d4d1e2b4b917f3787cb842cf and originalscript/rawCLI preserved. Existing parseBaroCadSource correctly reports RangeError `BaroCAD Curve has a collapsed Float32 display segment`. Public CAD CPU D1 validzero does not imply Viewer display-profile admission. No product/provider repair or display-guard bypass.
+
+The original constant175byte producer/fixture remain preserved CPU-only. A genuinely complete nonconstant degree2 stationary Curve in original domain[-2,5], three poles[1,2,3]/[2,2,3]/[1,2,3] and weights1 may produce rawzero D1 at t1.5 while keeping noncollapsed display segments. It must first pass the actual existing public native parser/options, then actual Viewer File admission before any zero-report claim. This replaces only the incorrect constant-Curve verification assumption. No capacity/profile widening, original-object filtering, fake position/direction or new solver. Actual new stationary admission remains UNRUN at this correction.
+
+SAME retained source page will execute ONLY failed zero-control and previously unrun fullIGES/staleSource/ClearDispose tail. Eight passed controls/fourteen refusals/heldFile/view-pose prefix will not replay. Original first failed cleanup-zero is not claimed; the current page's readonly observation remains separate. Physical campaign is entirely UNRUN: preserve original3bba driver, apply stationary fixture correction and JSON technical-text vs native signedzero policy BEFORE first physical flow. Technical text matches JSON.stringify exactly; native Object.is comparison is separate, JSON spelling is not a signedzero certificate.
+
+New remaining INITIAL includes the new original stationary input and captures stable products/providers/server bytes before remaining; ORIGINALINITIAL3inputs and FIRST failure remain immutable. No product source changes. Original before-code helper/UI contracts, D1 rawzero handling and C0 provider behavior stay unchanged. Qualified completion is pending remaining and first physical gates.
+
+
 # Viewer selected original native derivatives
 
 ## Next #1473 selected original raw D1 properties — BEFORE code
