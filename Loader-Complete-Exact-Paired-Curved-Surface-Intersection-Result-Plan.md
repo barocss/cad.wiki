@@ -1,3 +1,7 @@
+## Native1499 exact adoption available — reader still planned
+
+Root immutable Git/file audit confirms **23321ac563f7ec5335d755239534d0a17da303d2→3527c952428d1fb0ed5771a3d496296dab3d06ea** adopts native d5decae7468f24f06d697db8cfc7aa2096e85487→8d8eda4b391928efc446f8978f3eef83510d268b once across exactly5paths/new3byte-identical. Full actual CAD index/README parents retained plus exact native suffixes507/1912B. Public whole-validator leaf SHA c0530c393b6385d1e1037a72d5cf13ef5f8eef10d4f5c47ca2af879e793aaf51. CAD2 own29fixedGitchecks/nativeFIRSTfailure+demo-onlyrepair remain separate. No producer/native/build/type/browser replay. This satisfies planned1505 code prerequisite; selected reader parent/private/public contract and actual functional acceptance remain UNSELECTED/UNRUN. Active1342 stays at fixeda20ee1e3 and is not rebased for this dependency. Four originalfiles54416B and proposed10path/4MiB1M contract unchanged. Current1254/674 composed screen/SaveOpen/recovery pending,801HELD/no productpublication.
+
 [Issue1505](https://github.com/barocss/barocss/issues/1505).
 
 # Read complete saved exact paired curved Surface intersection results
