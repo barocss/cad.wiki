@@ -1,10 +1,14 @@
+## #1427 공개 구현 시작 계약 고정 — 2026-10-11
+
+[최종 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract), Issue6104098173. 실제 integrated authorac2c051b/clean owned branch/12199tracked/47→48maps/fullREADME218457+1899 suffix. PrivateFIRST0/wholeartifact0은 보존. Public source→5gates→publishedJS·strictDTS·새PID3·fullartifact순서는UNRUN. SDK2/verifier1/type+DATA10 세 작성자를 분리하고 Rootmetadata2/actualFIRST를 직렬 처리한다. 현재1254/674UNRUN,801HELD,Integrationsoledevelop/root/lock/policy.
+
 # Loader complete saved Source Line width Face plan
 
 Tracked Issue: https://github.com/barocss/barocss/issues/1427
 
 # Complete saved Source Line width Face reader
 
-Status **PLANNED; all new consumer functions UNRUN**. Native CAD #1417 is available at exact7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95→6817bbaefc5eb9861206cce0c47f0ce07abbd948(two commits/four CAD+demo paths). Actual local adoption07dcddff5794734f37a2f5a1416c55ea860fba1a is available. Root pureGit checked exact native/adopted leaf bytes/SHA and all8 public names; author executableparent and consumerchecks remainUNRUN. Root directly owns this Loader Issue/Wiki. Existing #1397 native complete and #1398 parallel private work retain priority. This card is advance planning of a real later reader; no new native Face/width kernel is needed.
+Current private FIRST and fullartifactFIRST **PASS0** (6104002186). PublicAPI/source-emitted/freshPID/DTS remainUNRUN. The following paragraph is original planning history, with current public author stillunselected. Native CAD #1417 is available at exact7ec31c6c53d8489e9aa1bcac7f776af0b0bfaf95→6817bbaefc5eb9861206cce0c47f0ce07abbd948(two commits/four CAD+demo paths). Actual local adoption07dcddff5794734f37a2f5a1416c55ea860fba1a is available. Root pureGit checked exact native/adopted leaf bytes/SHA and all8 public names; author executableparent and consumerchecks remainUNRUN. Root directly owns this Loader Issue/Wiki. Existing #1397 native complete and #1398 parallel private work retain priority. This card is advance planning of a real later reader; no new native Face/width kernel is needed.
 
 ## User outcome
 
@@ -69,3 +73,31 @@ Canonical ALLstate repo:barocss/barocss titlequeries Loaderwidth and Loadersourc
 ## Private 작성 시작 계약 고정
 
 [최종 private계약6103883576](https://github.com/barocss/barocss/issues/1427#issuecomment-6103883576), [선택 명세](Loader-Source-Line-Width-Face-Private-Selected-Contract). 실제6e6a91df/clean12162tracked/ALL46maps/Node22offlinefrozeninstall0/ownDISTabsent/정확한원본9pins75408B. 완료된1397의 ignoredcompiled502개는 losslessarchive+EVERYrecoveredbyteSHA 검증 후 자체폴더를 재사용했다. 현재1398nativea570+live512는 유지한다. 소비자2/codec1을 동시에 작성하고 독립검토 후 RootFIRST. Private 실제함수는 아직UNRUN, public source/emitted/DTS/freshPID는 이후별도계약이다. 최초 externaldirGitinspection128 및 넓은32fileinventory는 코드전준비이며 정확한9donor만선택했다.
+
+## #1427 actual private complete-source Line width Face prerequisite passed
+
+Beforecode[6103883576](https://github.com/barocss/barocss/issues/1427#issuecomment-6103883576)/Wiki f4fe40845602750157443e9e3cb602920dcb3326/selected15175B SHAe77a55a0a6ab2d1036ef4d1435077a2bab4084c463efb2997e108e3724220371. Installedauthor actual6e6a91df5765c8f9f059720c70e2d447b054bc5a, clean codex/issue-1427-source-line-width-face-private at /Users/user/.codex/worktrees/source-curve-interval-loader-1397/barocss, ALL12162trackedSHA/current46maps unchanged/no ownCADInteropDIST. Node22offlinefrozeninstallFIRST0. Actualprivate FIRST flow0 and purefullsavedartifact FIRST0; no functional/auditretry.
+
+Three complete suppliednative7: width5forward/main, width8forward/onlywidthedit, width8reverse/separateorientation. Full Request5/options6/nestedFace4, completeoriginalModel3/RuledModel3/ConvexFaceModel5/sourcequalifiedWorldUVUse/topology/12bindings retained. ExactoriginalSources equal/widthonly5→8/optionsunchanged thenorientationonlyforward→reverse atwidth8. Canonicalboundary order versus traversalrank and naturalCurve directions retained separately. Equaloriginal/RuledModel names remainlegal, identity qualifiedbyactualcontext/sourceField/modelField. Diagnostic area500→800 is DATA, no Solid/globalshape/manufacturing certificate.
+
+ActualONEmatchingvalidateSourceLineWidthFace per3positive returnsREPORTONLY afterreal reconstruction; actual returnedreport independently copied, suppliednative retained. B-onlycoordinate ALL3 $.originalCurve.controlPoints[0][0]positive0→.125 isolated; B never submittednative. Per-case8trees/28localreferencepairs all0/cross-case0/caller-report-isolationtrue. AfterEACHrefusal acceptedfullnative/report/source/Models/Ruled/Face/WorldUVUses/flags/signs/refsets/original9pins/cold3 unchanged.
+
+Exactly3nativecontrols: MAIN $.ruled.source appendspace, $.bindings.boundaries[0].traversalIndex0→1, $.report.quality.solidfalse→true. Actualclass **SourceLineWidthFaceError**, code **OWNED**, exactmessage **Source Line width Face: Owned original context, width, full real parents, sources, World/UV/Use bindings, counts, quality or sizes changed**, no cause for all3. No SOURCE-code reinterpretation or alternatecontrols. Seven privatecodec controls rawUTF16/rawUTF8/decodedduplicate/getter/cycle/coupledarraybudget/canonicalarraybudget; both budget arrays actually **Owned canonical JSON plus newline budget exceeded**. No isolatedoccurrence-only proof/publicRECORD acceptanceclaim. Getter0.
+
+Actualcounts: native6=positive3+negative3, tenrefusals=3native+7codec, successfuldecode6/copy15; totaldecodeattempt9/copyattempt19;21successfulmetrics captured. Three signednativefilesbyte/SHAexact to original70574B wholepositives, same-process decode/copyreopen adds0native; actualfreshPID/publicSDK/publishedJS/DTS/build/GPU remainsUNRUN. Negativezero4/4/76 preservedObject.is. ThreeRequest andMAINcoldModels3 remainDATA, notmoreadmissions. All9originalpins75408B unchanged; broader32file discoveryinventory excluded. Fullsignedsummary262505B SHA778ff786494a5d04c4ac3e0c5f6a67ffd53cb1b87dbe6bf1ca4443ba472e2c68.
+
+Actual sourceclosure195ordinaryCADfiles+dedicatedexternalcodec+ABSvirtualconsumer, Interop0/DIST0/peers0/aliases0/oldexamples0. Old451codec/nativeleaf6ab8-SHA47fbc8/current12162+46 retained before/after. PureartifactauditFIRST0 reads fullnative7/actualreport/SourcequalifiedModels/RuledFacebindings/topology/D1/coldfiles/DATA/errorchains/10refusal/6nativeledgers/21metrics/rawgraphs/allbaseline hashes: **6958Object.is values/87numeric-0 comparisons**, native/codec/provider/replay0. Receiptactualname artifact-audit.json, notaudit.json.
+
+Storednativeauthorcompile1+Ruled1+boundary4+Face1=7delegations andchild9observations/12bindings/Models3·3·5 are retainedDATA, notzero-kernel telemetry. Nativeinternaloriginalrequest reconstruction isreal. No extraCurvemath/renderer/builder/editor/producer or originalCADwidefailurecampaign. Actual sourceclass/data/errors drivenfrominstallednative, no forgedfixtures.
+
+Evidence external evidence-loader-forward-plans/source-line-width-face-private-first (rawfirst logs/sourcegraph/metafile/telemetry/pins/whole262505B summary/perpassmetrics/signedfiles/errors), source-line-width-face-private-artifact-audit-first/artifact-audit.json, root1427-private-source-first.* and1427-private-artifact-audit-first.*. Codecpin0a684ce51e7bb7d6ab7388b13f6338099d0b6502949a9111a995e6ec6cdab079/consumerb6942f5e/runner7d7f102a/reviewce83f5b9/artifactaudit e8ac0b39.
+
+Completed1397ignored502files4887171B archived1039822B SHA4adf9645... andEVERYrecoveredbyteSHAverified beforeownreuse. Original1397nativebranch/closedIssue/rawfirsts retained. Current1398nativea570+live512compiled kept. SeparateRootread-only preparation externalcwdGit128/URLglob1/broad32inventory and post-successwrongartifactfilenameENOENT were correctedwithout product/native/codec/auditreplay; allrawinspectionrecords preserved.
+
+Issue1427staysOPEN: publicAPI/profile/errorwrapper/actualpublicauthor/fullmaps/READMEsuffix/source-publishedJS/strictDTS/freshPID3 needseparatefinalcontract andactualexecution. Publicdraftplanningcontinues, no publicvalidationborrow. Existing801HELD/currentcomposed1254/674UNRUN, Integrationsoledevelop/root-lock-policy, no productpushPRnpmdeployrelease. FuturewholeConvexFaceextrusionreader[1436](https://github.com/barocss/barocss/issues/1436) precreatedfromnative1433 actualwhole6/request2/options4/4originals689564B/10paths; adoption/LoaderfunctionsUNRUN, no widthwrapper→Face orBooleanBodycast.
+
+Actual Issue: https://github.com/barocss/barocss/issues/1427#issuecomment-6104002186 ; ONE6746103903114.
+
+## 공개 구현 준비
+
+[검토된 공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft). 전체Read4/native7/실제REPORT분리/readonly8limits20caps/World·Surface parameter와 dimensionlessUV·Source-qualifiedcontext/15paths9pins/12성공15거부27attempt15eligible/36+3refs를 구체화했다. Nativeerror 끝점1바이트 literal오류는 정적초안에서만 고치고 최초해시를 보존했다. 실제 public author·metadata·최종시작계약은 아직미선정, 공개함수·DTS·새PID·quota 실행은UNRUN이다.

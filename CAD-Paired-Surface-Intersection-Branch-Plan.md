@@ -479,3 +479,46 @@ The flow author's real Surface control-net edit changes A pole[1][0].Z from−1 
 A genuine finite-component/overflowed-norm candidate can use p1 U knots[0,0,8e-307,1,1], three U rows and two V columns/knots[0,0,1,1], unit weights. First V-column rows start(-50,-50,-50),(50,50,50); second V-column adds(1,−1,0), and a bounded third row extends the valid whole domain. At original uA=4e-307/vA=0.5, ideal native du components are about1.25e308, individually finite, while their Euclidean norm exceeds binary64. Whole U width1 remains in the proposed profile; this is a tiny ACTIVE knot span, not a prohibited tiny whole domain. Existing native staging can still refuse earlier; record its actual NATIVE/REP cause. The static candidate is unrun and requires primary selection before inclusion; do not force it into the flow or claim an observed norm refusal. It illustrates why finite component checks alone are insufficient.
 
 Final refresh READY/stopped. No additional approval gate or product work is introduced.
+
+
+#1426 first checkpoint preserved
+
+Immutable initial head `0f619522d8278ec8a831ed0df43411eeadbafe6d`: FIRST affected CAD library build exits0; ONE source flow exits1. The demo fails at line180 after the MAIN, real one-pole-edited and rational cases, when its chosen-UA singular-chart fixture returns `CONDITION` but the assertion admits only `CHART`.
+
+The frozen algorithm already distinguishes an exact zero pivot (`CHART`) from a represented nonzero pivot below1e-10 (`CONDITION`). The actual error is retained as CONDITION; no zero snap, source change, pivot relaxation or geometry repair is authorized. A demo-only expected-code repair will accept either declared chosen-chart refusal and record the actual context/cause. The same build and flow will run at a distinct clean SHA/output.
+
+All38 partial artifacts, full stderr/stdout/exits, checkpoint, build runtime hashes and complete failed emitted runtime are preserved in `/Users/user/.barocss-ai/v3/evidence-paired-surface-intersection-cad2`. This is a failed overall flow, not native completion. No adoption request has been sent for1426. Previously qualified1433/adoptionfd0def8e remains intact.
+
+
+#1426 native completion: seeded paired Surface branch
+
+Clean immutable parent `6eff873bbd1a6ae39ab03d26a83353c50b886925` → final `4d3ea53641428cc3e414a4efabf4bae64dbc27ea` on `codex/cad2-paired-surface-intersection-branch`, worktree `/Users/user/.codex/worktrees/cad2-multispan-section-1201/barocss`. Exactly four frozen paths. Initial `0f619522d8278ec8a831ed0df43411eeadbafe6d` build0/flow1 is preserved with38 partial artifacts, all logs, build hashes and full failed runtime: the demo expected CHART while the actual chosen-UA fixture returned CONDITION. A one-line demo-only assertion repair admits both declared chart refusals and records the actual code/context. Source, API, geometry, pivot policy and tolerances are unchanged. SAME retry1 affected build and ONE flow pass0/0. [First failure](https://github.com/barocss/barocss/issues/1426#issuecomment-6104031465).
+
+Three actual traces retain both complete original sources, Models, siblings and selected Surface DTOs, original UV domains, both native D0/D1 chains, full LU charts/solves/corrections/trials and actual work. The polynomial MAIN has7 stations and independently known world(u,u²,u²); one actual1147 A[1][0].z−1→−0.875 edit gives the independently derived changed branch; a separate weighted3×3 rational pair has5 stations and independent homogeneous replay/known center. Equal selected IDs and Model names remain qualified by distinct source contexts. No Curve fitting or parameter normalization occurs.
+
+MAIN and edited each perform42 D0 attempts,42 D1 attempts,14 accepted corrections and21 factorization/solves. Rational performs30/30,10 corrections and15 factors/solves. Each successful trace separately makes2 complete source compiles,2 selected validations and2 domain calls. Final sampled paired gaps are3.1401849173675503e-16,2.482534153247273e-16 and4.255354768495639e-8mm. These local observations do not certify between-station identity or whole-span/global error. Independent native/analytic/homogeneous oracles, the existing editor receipt and codec/cold/public replays are separately counted, not added to trace reports. Root Curve/D2/exact-Fraction/fitting/source-writer calls0.
+
+Small authored Requests use the unchanged private strict parser through a source-only bridge, then a fresh complete trace. Full Results are retained and whole-owned replayed separately; no report codec is invented. All original sources cold-compile, one current emitted MAIN constructor/owned replay passes, and all eight runtime/type names are present. Main request2287/result69210UTF8; edited result73744 and rational69402.
+
+Actual34 refusals include14 OWNED (12 non-noop changes plus cycle/sparse), with getter0 and prior raw/caller/result/file retention. The regular transverse but unavailable-UA fixture reaches actual CONDITION; this is not a no-intersection or tangency theorem. A real structural C0 reaches CONTINUITY with the exact native cause after one attempted D1 call. Legal zero correction/trial/native budgets reach WORK with actual counters, including zero calls when stopped before a native attempt. The tiny internal-span input compiles and reaches actual REPRESENTABILITY in regularity after both native D1 calls, before factorization; no overflow stage is fabricated.
+
+Source-string262145 and invalid station-budget18 controls reach their guards. New request/result envelopes2/4MiB in UTF16 and UTF8 and own1M remain atomic refusal caps. Valid request/result overflow witnesses are explicitly untested. Fixed maxima17 stations/12 corrections/8 trials/D0=3298/D1=442/total3740/221 factors or solves are limits, not performed work.
+
+50 outputs,195 actual CAD source inputs plus1 virtual bridge (196 total),392 emitted runtime/declaration files and388 unchanged inherited runtime files. Eight source providers remain unchanged. Evidence `/Users/user/.barocss-ai/v3/evidence-paired-surface-intersection-cad2` pins native-handoff.json, both checkpoints, output-manifest.json, all logs, distinct full runtimes and first-failure artifacts. Native notices were delivered once to Integration and Planner. Ready for exact TWO-commit serial adoption; qualified parent1433 is already adoptedfd0def8e.
+
+Native completion only. Integration adoption and later GPU/Loader/Editor/current-root/SaveOpen/recovery/publication stay separate. This is a sampled seeded local fixed-UA branch with degree1..3/8×8 selected supports and finite original domains. Exact trim Curve, paired pcurve, all branches, UA turning/adaptation, contact/overlap classifier, topology/closed Body/Solid, whole-span/global error and manufacturing remain false or unsupported. Parent535 stays open with these forward requirements. No product push, old campaign replay, current-root or review wait gate.
+
+[Native completion](https://github.com/barocss/barocss/issues/1426#issuecomment-6104089348). Actual local adoption remains pending.
+
+
+#1426 local adoption verified
+
+Integration adopted exact native `6eff873bbd1a6ae39ab03d26a83353c50b886925` → `4d3ea53641428cc3e414a4efabf4bae64dbc27ea` at local develop `e7bd5b937b57fd3d0a7085975248824488ce0a0e`. Actual acknowledgement was received. Both new files match native bytes, exact additive README/index suffixes remain and all eight inherited providers are unchanged. All12 fixed-commit checks pass in `/Users/user/.barocss-ai/v3/evidence-paired-surface-intersection-cad2/adoption.json`. No native flow was repeated for adoption.
+
+Initial0f619522 build0/flow1 and38 partial artifacts/full logs/runtime remain immutable. The one-line demo assertion repair accepts actual CONDITION as well as CHART for the chosen-UA numerical refusal; source/API/algorithm/tolerances/fixture stay unchanged. SAME retry1 build/flow0/0, three actual source-backed cases, genuine1147 edit, authored Request reopen/public8/wholeowned,34 refusals/14 OWNED/getter0/atomic retention remain qualified. Tiny span reaches actual REPRESENTABILITY after both D1 calls, C0 retains native CONTINUITY cause, and legal zero budgets retain actual WORK counters. Valid request/result overflow witnesses remain untested.
+
+This completes only the sampled seeded fixed-original-UA paired Surface leaf. Exact trim Curve/pcurve, all branches, turning/adaptive continuation, contact/overlap, topology/Body/Solid, whole-span/global error and manufacturing remain unsupported. Parent535 remains open with those requirements. Later GPU/Loader/Editor/current-root/UI/SaveOpen/recovery/publication is separate. [Native receipt](https://github.com/barocss/barocss/issues/1426#issuecomment-6104089348).
+
+Existing1437 now has an owner-frozen constant-Y qualified-Body Plane Split contract and actual public canonical codec scope at Wiki4d42c67. It does not cast1433 abstract Shell into a Solid or complete the Editor/general-cut requirements. Independent source/demo implementation proceeds without a current-root wait gate.
+
+[Verified adoption](https://github.com/barocss/barocss/issues/1426#issuecomment-6104142661). Both verification notices were tool-accepted.
