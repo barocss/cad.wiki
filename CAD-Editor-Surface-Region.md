@@ -18,3 +18,30 @@ ONEfinalsamecleanchildheadedsource52182/publiccompiledheadless52184 five-stageNo
 
 
 Actualcleanparent983109b09baf9a3e0be04bc22ca4e5755561b85b,exact12paths/1952protected.1497nativehandoff/proofs/currentdistretained; no waitlaterRootacceptance.
+
+
+## Native implementation and owned UI qualification
+
+https://github.com/barocss/barocss/issues/1504#issuecomment-6106818036
+
+Native implementation and owned UI qualification complete for #1504. Integration adoption/current Root #1254/#674 acceptance remain separate.
+
+Clean parent983109b09baf9a3e0be04bc22ca4e5755561b85b → nativef5de9c322512c31073c77130fa5b06c8c892e5ea, one commit/exact12ownedpaths. FIRST typecheck/library/app builds all actualexit0,11productfiles unchanged. FIRST headedsource001 (52182) and FIRST public-compiled001 (52184) both passed5stages on sameclean child/pageErrors[]/actualprocess0. No gate or build replay.
+
+Extract region gives four exact original U/V bounds and four actual Canvas grips/iso-guides. Native D0 over65 original-domain stations places grips; typed values refine projection ambiguity. The real flow typedUend3.5/Vstart-.5/Vend4.5 and draggedUstart tooriginalstation28=.5. Held raw changed while accepted fullSource/RGBA/history/camera stayed; release created one independent new Surface/domainU[.5,3.5]V[-.5,4.5] through actual extractSurfaceRegion, whole validator, wholeDoc and complete Viewer admission. Bounded localD0 comparisons retained original UV identity, not normalized parameters or global/FaceTrim certification.
+
+The generated result.source ONLY enters a newasset0/body; Native result.originalSource/originalModel are standalone proof data, not original asset authority. Complete original72000B/Model16/15siblings/assetrevision0/bindings/IDs/nativeUVselection retained. Documentrev+1; structural Undo removes output inventory, Redo sameIDs/freshrefs/newassetrevision1, originallogicalUV preserved without stale fullref reuse. Actual generated Native model/cutIDs and prefix are reserved againstcurrent/history. Whole four-field pending is authority, otherthreebounds frozen aroundeveryownstage/finish/cancel/prepare. Postprepare cancels only an owned currenttoken; foreign raw remains.
+
+TrustedEscape preserved otherthreebounds. Actual Rootsubscriber changed foreignUmax while owncapturedstage; genuineSTALE/newcause/foreignrawretained/no candidate was confirmed. Genuine reversed/outsideNativeINTERVAL refusal usedfreshnullerrorbaseline/currentframeSourcehistory. Genuinefull-domainCOPY created another independent Surface/fourthdisplayedbody andonehistory, notNativeNoOp. Existingdisplay4 Editorpreflight checked; broad Nativeasset/body/intermediatecapacity campaign not run. Help/menu/capture fence probes usecachedactualReactcallbacks synthetically; DOMdialog/capture actual, no OS/GPU input promotion.
+
+1440/1000 sameCanvas/camera/lifecycle, physical1016x860/616x600; fourbounds/buttons/grips fit. Original and output coexist atnativecoincidentcoordinates; pictures show speckled overlap but exactGPUcause/nativefailure notinferred. Existingvisibility/Isolate can clearly inspectnewSurface; no coordinateoffset or rendererpatch. ActualDownload→freshbrowserpickerOpen→explicitnewSurfacepole1,1→realCanvasX-axisdrag→secondDownload passed actualwholeSourcewriter/nativevalidator andindependentNodecodec. OnlynewassetSource changes; originalwhole72000B/assetrev0 remains. FirstfileSHA42a07368ca65498a0ad5ab4309e7fbba0a364867d54d2363b3614c03bc728cc0; secondSHA8440b32f634e3c6f30bcb9cf57fe3637def9074141c2fc13df284d73556ac194. No parent recipe/history/selection serialized.
+
+Publiccheckpoint maps12runtime/11decl/consumer0/noSourcefallback.81Editordistfiles1210575B copied externally/secondreadeveryhashmatch/pathsandmapsunchanged. ExternalNativeFIRSTCPUreadiness remainsseparate. Actualnativeprofilebothdegree1..3/axis16/total256/XYZ10000/positiveweights/orderedinsidebounds/max4splits128observations/intermediatecaps unchanged. No generaldegree4/5region,FaceTrim/wiretopology/Solid/G1G2/global/manufacturing, OSIME/resources/recovery/currentRootacceptance/release claim.
+
+
+FinalindependentverificationSHA256c9bc1011fc8694d02a991a73a977398f854ef519b23c2bc5f624e190d1154fb4 afterALLWRITESSTOP. Exact12paths/1952protected/all399SDKsources406outputs match/publicmaps12runtime11decl/consumer0/noFallback. Immutablehandoff-1504-f5de9c32.json SHA256d8bff8ce369eb6407e97bf24ac9bb0de270294b298546f68d2134c15b0126f0b. Nativequalified; adoption/currentRootacceptancepending.
+
+
+## Actual local adoption — #1504
+
+Native983109b0→f5de9c32 adoptedat49dd0620b27baa5b4b1a0006a2d842b1bf2384cf, actualmergeparentd1a52b89b615c8e0e1acb4038ae12de838477510. Read-onlyONEscopedtree independently verified exact12paths/allnativeblobs/1952protectedunchanged across actualmerge. Receipt evidence-cad-editor-surface-region/adoption-locally-verified.json SHA256 f945ea21fdbbe016818f23ff157a23e072e676624fec3dc496e42bbc5fceb3d4. No nativegate replay/routineACK/secondhandoff. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release and fullSolid remain separate. OwnednextCurveSplit1510 continues fromnativef5de while all priorproofs/dist remain preserved.

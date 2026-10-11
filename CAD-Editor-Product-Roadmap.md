@@ -2684,3 +2684,21 @@ ActualNative680FIRSTreadinessPASS2/newSurface873B/wholeDoccodec/originalfull72KM
 ## #1497 actual local adoption
 
 Native36d48865→983109b0 adoptedat50e7b50c12aa52621d367a2f267cc8b1041965ee, actualmergeparentd3af43cf7241ee970050bb8ee98cf63c5a622ccc. Read-onlyONEscopedtree independentverification exact8nativeblobs/mergepaths1952protectedunchanged; receiptSHAdc42ad637151d403aa08b54f6c5e823f3b8649990e8c0ab30f680186e0bce108. No nativegate replay/ACK/secondhandoff. Stage merged; integration validation pending/currentRoot1254/674/recovery/release separate. Preserved78distfiles1153673B/maps/nativeproofs retained; ownednextSurfaceRegion1504branch continues fromnative983 without waiting lateracceptance.
+
+
+## #1504 Surface region Canvas native completion
+
+Cleanparent983109b0→nativef5de9c322512c31073c77130fa5b06c8c892e5ea, onecommit/exact12owned1952protected. RealoriginalUVstation28=.5Ustartdrag+threeexactbounds createsindependentSurface/[.5,3.5]x[-.5,4.5]/wholeNative+Doc+Viewer/original72KModel16assetrev0siblingUVretained. HeldSourceRGBA/history/camera/onehistory/structuralUndoRedo/freshrefs/newassetrev1/Escape/foreignsubscriberSTALE/genuineINTERVAL/full-domainCOPY/1440-1000/genuinefilescoldCanvasreedit passed. FIRST3builds0/11producthashesunchanged; FIRSTsourceheaded001+FIRSTpubliccompiled001PASS5/process0/noerrors/samecleanHEAD/maps12/11/consumer0/noFallback.81distfiles1210575Bcopiedsecondread/mapsunchanged. CachedReactguardcallbacks synthetic/DOMcaptureactual, noNativecapacitycampaign/FaceTrim/Solid/globalcert. VisualcoincidentSurfaceoverlapobserved; exactGPUcause notinferred/existingIsolateinspectionavailable. See [Surface Region](CAD-Editor-Surface-Region). Completion6106818036/finalindependentverificationhandoffnext; actualadoption/currentRootrelease separate.
+
+
+FinalindependentverificationSHA256c9bc1011fc8694d02a991a73a977398f854ef519b23c2bc5f624e190d1154fb4 afterALLWRITESSTOP. Exact12paths/1952protected/all399SDKsources406outputs match/publicmaps12runtime11decl/consumer0/noFallback. Immutablehandoff-1504-f5de9c32.json SHA256d8bff8ce369eb6407e97bf24ac9bb0de270294b298546f68d2134c15b0126f0b. Nativequalified; adoption/currentRootacceptancepending.
+
+
+## Next ready Canvas Curve split — #1510
+
+Before-code frozen exact12 paths/1956protected at nativef5de9c32. Existing #624 constructor+wholeDocument/readiness supportedimmutableJoinfixture PASS3/actualNode0, native pairSource in one newasset+two bodies; original2full72K/Model16 assets/revs2/5 retained. First16body→18 genuineBUDGET and wrapperfailure preserved. See [Persistent Curve Split](CAD-Editor-Persistent-Curve-Split). Three transient helpers own Root4/React5/flow1; primary styles/README2. One sameclean source/publiccompiled realCanvas/history/file flow. No fullSolid/highdegree/currentRoot/release claim. Continue without Integration wait.
+
+
+## Actual local adoption — #1504
+
+Native983109b0→f5de9c32 adoptedat49dd0620b27baa5b4b1a0006a2d842b1bf2384cf, actualmergeparentd1a52b89b615c8e0e1acb4038ae12de838477510. Read-onlyONEscopedtree independently verified exact12paths/allnativeblobs/1952protectedunchanged across actualmerge. Receipt evidence-cad-editor-surface-region/adoption-locally-verified.json SHA256 f945ea21fdbbe016818f23ff157a23e072e676624fec3dc496e42bbc5fceb3d4. No nativegate replay/routineACK/secondhandoff. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release and fullSolid remain separate. OwnednextCurveSplit1510 continues fromnativef5de while all priorproofs/dist remain preserved.
