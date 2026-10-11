@@ -65,3 +65,19 @@ All12 independent primitive positives,derivatives,3corrections and6native/2refer
 ### Durable numeric packet layout
 
 For each positive, retain original input and actual independently before comparison; flatten their numeric leaves by lexicographically sorted full JSON paths (arrays in numeric index order inside a path). Save the explicit ordered path list, F64 little-endian bytes and all negative-zero paths captured before JSON serialization. Decoder restores only those signs to numeric JSON before Object.is/bytes/hash checks. This raw evidence records the native result; it is not an independently predicted bit-exact certificate. Guard NaN inputs retain a declared nonfinite marker and original native input raw rather than being silently changed to JSONnull. Unexpected unknown values remain in local error custody and are not normalized into reference actual.
+
+## Before-FIRST source-only clarification
+
+Reference input refusal keeps the EXACT5 errors object with all values null, expected80/120 null and the selected input error. If finite differences fail before actual is read, retain expected80/120, FDfalse and all unreached actual error fields null. This resolved failure is INDEPENDENT_DERIVATIVE_NO_GO inside aggregate KERNEL_NO_GO, not native physics failure or IO failure. Late actual discrepancy remains a separately labelled resolved numerical failure. No null is coerced to zero.
+
+FD72locations means3states×12coordinates×2epsilons PER precision; the two precisions produce144location records/432individual CH/CD/U derivative comparisons from288perturbed-position evaluations/864scalar outputs. Derive top-level24 is separate from288FD position evaluations. These are planned maxima; actual reached prefix must be counted.
+
+External18 native API calls are directly counted by the harness. The three internal evaluate calls are SOURCE-INFERRED from exactly one evaluation inside each reached returned project call. Total21 includes that inference; there is no separate instrumentation export or claim of observed subcall telemetry.
+
+Before-FIRST static fixes preserve coplanar rest by changing the fourth-nodeZ to the original first-three plane; correction reference packets retain rounded-constant rest drift. IO parse/closed failure must reject the active request and stop before any subsequent native call. Source/schema fixes here occurred before all numerical/import/control/reference calls and are not an executed failure repair.
+
+## Clean source freeze before FIRST
+
+Base726266ac→contracteae250db→source10d73d033a726932535f9daa86295a17b05bf3c6,15ownedpaths. All13065 inherited tracked files retain their original bytes. Native6modules/Python3/harness4 and2documents are pinned. Node22.22.0 grammar10 and Python3.13.5 ast.parse3 pass; model/native/reference/import calls0. Full5311B source/baseline/runtime ledger SHA37134d654ec94a6dbe05e09953fd8809dd399f9a438500f90056592a71bd8c44. Baseline2789596B/SHA321766928ce0dffe17bdf64953ef9ae2007d032034c842d607e9c25fda19cf6d.
+
+Pre-FIRST source fixes: actualtet0/coplanar guard, exact5-null refusal errors, earlyFD reached/null disposition, active IO parse rejection and transport-stop ordering. No executed numerical failure was repaired. Source commit message was corrected locally before publication/execution without changing file bytes;10d73d03 is the authoritative measured source. No product build/emitted/browser is implied.
