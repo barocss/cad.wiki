@@ -1,3 +1,7 @@
+## #1505 source contract corrected before reader selection
+
+Actual CAD1499 at3527c952428d1fb0ed5771a3d496296dab3d06ea has direct CurveD1/SurfaceD1 objects, not a tagged refusal/null union. Whole7→independentREPORT; options5required/no defaults; originalModels3+3 remain source_a/source_b qualified with objectIndex1/2. MAIN/EDITED preserve4numericnegativezeros each, including unrendered siblings. [Corrected plan](Loader-Complete-Exact-Paired-Curved-Surface-Intersection-Result-Plan). Existing10paths/4MiB1M budget and4originalfiles54416B remain planned; reader author/private/public UNSELECTED/UNRUN. Root staticsourceaudit only/no producer replay.
+
 ## Loader1342: measured private readiness and selected public Band inspection
 
 Actual private Chrome155/WebGL2 Source FIRST0 retains three complete exact native11 results, separately copied reports, original Source0/Models5 and signed values. Twenty original SDK geometry/material pairs are released once,9live SDK-host/transport refusals retain wholeRGBA/camera/caller; fouracceptedPNG saved and viewed. Browserwholevalidation0 in thisPRIVATE flow is not public qualification. Pure saved-file targetauditFIRST0 checks264comparisons/274790values/555negativezeros/19,660,800RGBAbytes/6frames/9controls/actual219sourcefiles; it executes no native/SDK/browser replay.
