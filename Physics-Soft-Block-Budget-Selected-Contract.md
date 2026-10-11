@@ -1,3 +1,15 @@
+## #826 clean source freeze before FIRST
+
+Actual parent90d63717332e27ff565d8dcdf8535ac463697ef5→source **afd0b8d8b3d26299132f70c492bb9a56b4b07ce4**, exactly47NEW Physics example paths. All13046 inherited tracked files retained. Contract04db5116; immutable39 donor files match source1c37c160 bytes. Full source freeze `/tmp/physics-826-budget-source-freeze.json` SHA36a8ee351a4e5683c2c4cf355b0a79fbbac90d9c9c87f25b52a756a6e8a48e93. Node22.22.0; all five authored JS grammar gates passed. Product/package builds are not required for these plainESM research files. Semantic controls/model/trial/decoder calls remain0 at publication.
+
+Pre-FIRST static corrections: partial CPU pass requires complete/full480 timing samples; decoder includes new position/velocity bounds while comparing ONLY the original donor check keys. Final recovery and transientfirst-failure correspondence stay separate. Refinement wire has EXACT4 fields{passed,matchedLength,maxNodalDifferenceM,maximumAtBaseStep}; matchedLength is actual common-frame count (integer, complete481); passed requires complete numerical+CPU+position agreement. No law/gate retuning. Warmup p95/cpu null.
+
+Exact private new constructor error RangeError/`Unsupported trial iteration count` after unchanged timestep guard. Existing six error messages and unknown Error/object/null identity stay. Frozen controls predict28constructor refusals,48step refusals and490accepted control steps (one original+489candidate),538total step attempts; actual ledger remainsUNRUN. A separate480candidate16 cap flow is included in thosecontrols, outside eight timed-campaign baseflows. Cap.lastAccepted preserves the full actual prefix. Exposed legacy world.mesh is NOT claimed immutable or protected against caller mutation.
+
+Actual campaign run will use fresh `/tmp/physics-soft-budget-826-first`, one warmup+three serial480-step trials per8/16 profile. Full481raw p/v frames/signs, actualprojectioncounts and all480timing samples retained. Existing8x8 qualityNO_GO is an expectedbaseline, not harnessfailure. Stop unexpectedprovenance/ref/repeat/retention/IO failure preservingprefix. Refinement/Chromium conditional. ResearchNO_GO may be structurally qualified and does not become publicsoftGO. No f401 adoption/public1489/Viewer/release claim. No successfulpopulation replay occurred.
+
+---
+
 # #826 selected soft-block work-budget experiment
 
 Status: SELECTED. Publish in existing Issue826 and Physics Wiki before executable writing. Root owns execution; no public soft-body GO yet.

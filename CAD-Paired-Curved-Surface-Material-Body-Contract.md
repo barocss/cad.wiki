@@ -295,3 +295,6 @@ The useful deliverable is a REAL restricted closed material Body with all six ac
 
 
 Selected polynomial basis clarification (samefields/scope): all tensor grids are[first][second][axis]. FaceImage.nativeUVPower uses actualPOWER in declaredchartVariables, padded5×2×2; actualCartesian/expectedCartesian/residuals use Bernstein4×1 normalized on firstdomain actualUAwindow orunit forxends andseconddomainunit. Source profile/sourceResiduals are originalU/originalV CartesianPOWER grids. Geometry/nativeCurves are not elevated or parameterretagged by this proof-only representation.
+
+
+Same-field profile basis clarification: sourceResiduals concatenates originalA rows thenoriginalB rows, each row[originalVpower0,1][XYZ]. Each source contributes actualdegreeU+1 rows; all entries are zero residuals after unit-axis/forbidden-term checks. bYPower is actualoriginalUB POWER; aZPower is actualoriginalUA/originalVA POWER. No geometry, cap, count or schema field is changed.

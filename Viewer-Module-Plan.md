@@ -1,3 +1,7 @@
+## Current owned next task — selected original Curve length
+
+[#1530](https://github.com/barocss/barocss/issues/1530) is frozen before code at native f171e7d8. [Exact contract](Viewer-Original-Native-Selected-Curve-Length). Current File/IGES selected-Curve whole native-mm length estimate and heuristic error; real whole-source document/ref composition through existing public CAD APIs. Four example-only paths; no SDK/provider/solver/new geometry. Source/ALLpublish actual CPU/UI/loss/fatal-retention gates still UNRUN. #1518 exact source adoption independently qualified; currentRoot1254/674 runtime/release remains separate.
+
 ## #1518 exact source adoption independently qualified
 
 Actual SoleIntegration **8b9e58c1bc5813a82373f2d53c6ebb1dfe626c18**, direct parent **1616443f67e8601069f448d8e49f391316a998f1**, adopts native **714af00b99b27be198da4e84204fc19158fabb52 → f171e7d8490cb3b25ef6e0814f42e77d37c0d02a**.

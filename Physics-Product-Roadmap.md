@@ -11,7 +11,7 @@
 
 [최근 실제 World 결과](Physics-Hinge-World-Native-Result), [기록 Viewer 결과](Physics-Hinge-World-Recorded-Viewer-Result), [스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap), [엔진 목표 계약](Physics-3D-Engine-Target), [상위 이슈#1179](https://github.com/barocss/barocss/issues/1179).
 
-현재 관찰 Integrationddbd947에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
+최근 확인 Integration88e5d437에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
 
 ## 다음 공개 엔진 작업: #1489 — 계획
 
@@ -32,6 +32,18 @@
 ## #1489 저장 입력과 독립 참조 준비 완료
 
 [선택한3개 입력 인증](Physics-Public-Disjoint-Hinge-Saved-Input-Authentication)이 통과했다. FIRST의 비대칭 과거 내부 입력과 LIMIT/FINAL의 source cursor·raw·기존 부모 증거 위치를 분리했다. [선택 참조 계약](Physics-Public-Disjoint-Hinge-Saved-Reference-Contract)은 actual보다 먼저 원래 whole independent80/120 예상값을 계산한다. 새 native phase는 POSTCONTACT projection/report만 수행하는 계획이다. 원래 reply는 historical proof이며 새 계산으로 표시하지 않는다. 새 public numeric 메시지와 내부 모듈 경계도 고정했다. 이 완료는 DATA/계약 준비이며 #1489/#1490의 모델·구현 GO가 아니다. 새 World/model/reference/build/browser는0회다.
+
+## #826 다음 준비: 저장된 변형 위치를 고정
+
+[저장 자료 위치 분석](Physics-Soft-Block-Budget-Strain-Localisation)에서 두 profile의 최대 신장이 같은edge263/node59·64(+X측면 중간층)에 있음을 확인했다.8반복은step122,16반복은step121이다. 모든22raw파일 해시·두profile4회stream 일치를 보존했고, 새World/솔버/reference실행은0이다. 원인은확정하지않았다. 다음모델계약은 원래rest부터 whole480steps를 검증하며 이edge/incidenttet의 같은시각 관찰도 필수로한다. 현재#826OPEN/1003–1006계획,1489/1490시작조건을유지한다.
+
+## #826 계산량 실험 완료: 반복 증가만으로 변형 기준을 만족하지 못함
+
+[실제 native 결과](Physics-Soft-Block-Budget-Native-Result), [이슈 영수증](https://github.com/barocss/barocss/issues/826#issuecomment-6107951605). 소스afd0b8d8에서8×8/8×16 각각480단계·warmup1+trial3을 실행했다. 최대 edge 신장은30.226%→32.890%로 증가했고25% 기준을 둘 다 넘었다. 최대 local volume 오차는13.332%→11.125%로 줄었다. 따라서 **NO_GO**다. 기준·재질·법칙을 바꾸거나32반복을 임의로 시험하지 않는다.
+
+CPU p95는8×16 세 trial에서5.912/6.035/8.101ms로 이번 로컬8.33ms 기준을 통과했다. 프로세스 성공·최종 복구·CPU 통과가 압축 중 품질 통과를 뜻하지 않는다. Controls538attempt/490accepted와 전체8flow3840단계, raw22파일/23,100,610B의 독립 판독이 통과했다. refinement·Chromium·공개 soft-body는 실행하지 않았다.
+
+정확한 새87경로/3커밋 범위90d63717→4dcd457c를 보존했다. Integration88e5d437에는 새 경로0개다. 현재코드채택은 미확인이고#826은OPEN, 공개1003–1006은PLANNED다. 다음은 저장된 상태의 신장 위치를 분리하고, 근거 있는 새 모델 질문을 같은826에 고정하는 작업이다. 공개 힌지#1489/f401과1490의 시작 조건은 유지한다.
 
 ## 실행 가능한 독립 작업: #826 계산량 실험
 
