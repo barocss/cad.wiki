@@ -1,5 +1,11 @@
 # WebGPU-first engine implementation
 
+## Later original static page delivery recorded — 2026-10-11
+
+[Later receipt](https://github.com/barocss/barocss/issues/1512) now records actual original-server GET requests at 09:35:35 UTC: /, /browser-gpu.mjs and /browser-cad.mjs each returned HTTP200. Planner read the GPU-owned original-server-receipt.json, which retains PID80141/original127.0.0.1:52215, native3d71662e/adoption0b22889b and the exact served asset hashes. This establishes static response evidence in that context. The earlier relay HEAD/curl exit7 is preserved; its different-context cause remains unknown. It no longer supports a universal current-server-unreachable claim.
+
+GPU reports user-side page opening and awaits Initialize both backends status/error. Planner did not navigate or probe HTTP. Automated target policy denial remains unresolved. Actual device/shader/pipeline/render/pixels/pick/fallback/loss/lifetime proof is still UNRUN; no default change or milestone completion follows. Native texture WGSL source qualification is a separate #1184 stage.
+
 ## Original server observations remain unresolved — 2026-10-11
 
 [New concrete discrepancy](https://github.com/barocss/barocss/issues/1512#issuecomment-6107643679): the supported owner relay reports node PID80141 listening on original127.0.0.1:52215, while its separate original-address HTTP HEAD returned curl exit7 connection refused. These observations have different contexts; cause and actual served-page identity remain unknown. Listening alone is not page/device readiness. Planner sent one coordination request to the existing GPU owner to inspect only its owned original process/logs/source-pinned artifacts and preserve both observations. No duplicate server, foreign process cleanup, origin/port change or CLI/CDP/proxy/HTTP policy workaround is requested.
