@@ -1,3 +1,26 @@
+## Current #1480 exact source adoption independently qualified
+
+[Independent receipt6106338198](https://github.com/barocss/barocss/issues/1480#issuecomment-6106338198)
+
+## Independent #1480 exact source adoption qualification
+
+Actual SoleIntegration **9ee8bfcee69b977560c942f79ab1ae0c9cb4cc84**, direct parent336398f211c02119282ebb568c4582af23087302, independently matches native **f4a5358f58e9793cbf024304a94e5ed35da1e74e → ef14d658cd200a1950245d51390224acc2a22fd1**.
+
+All FOUR exact NativeReplacement example paths230+/5- match native/adopted base and child blobs, ordered added/removed lines and their multisets. At fixed current9ee8bfce all four current child blobs remain exact. New pointer-navigation.js was absent in both bases. Forty-one native evidence artifact hashes independently reread and exact. Eight current provider/old-helper paths are unchanged across adoption. Only this native four-file delta was adopted after the distinct actual1466/1473 source commits; no native ancestry/dependency/provider history replay.
+
+DefaultOFF primarydrag orbit/Shiftpan/wheel navigation uses existing public pointer controls for ordinarynative File/IGES. Strict exact3 callbacks/boolean/cached4field hooks/fullObject.is scope/backingCSS capturedgesture cancellation/touch value+priority restore/localdisposed guards remain exact. Camera-only binding keeps; latestcamera precedes narrow hostrefresh, retaining point/D1/chord/all4SDKreports/Fileintent/import6/rowDOM-focus. Successful source acceptance invalidates aftercommit evenidentical; failedsource keeps. Callbackerrors are forwarded postcamera-commit; no rollback promise. Controller disposes before File/IGES/Viewer.
+
+Original main6normal9refusals6cancels/physical5/lifetime5 FIRSTPASS at helperd7 remain immutable. Subsequent actual reentrant-isIdle FIRSTFAIL (one Viewer read after local controllerDispose) and BEFORErepair6106084659/Wiki5eabb4d remain preserved. Final helperf84 adds ONE guard afterisIdle beforeanyViewerread. Failed criterion only on repairedsource+ALLcompiled passes reads0; previous passed campaigns were not replayed. Previously unrun real source+compiledLoss, compiledrecoverable2blits1rawfault and fatal2blits2rawfault proofs passed. The original native qualification is a composite, not an unbroken FIRST pass.
+
+Recoverable public originalerror/rethrow/callback same, READY camera/CPU/pixelBYTES/resources keep. Fatal actualPrimitiveSceneRecoveryErrorCONTEXT/Aggregate exactorderedfrozenrawpair/attempts saved beforeassert; hardwarefalse/unavailable detached, wholeCPU/reports/import retained, fatalPUBLICpixels0. Real restored hardware remains stickycontext-lost. No framebufferrollback or universal lostdelete-zero promise. Native cleanup/10actualCLI0/reviews/byte fingerprints retain their original provider epoch; no new currentRoot actual/build/graphics test or replay.
+
+Current CAD1217/GPU strictCurve provider changes are preserved and are not retroactively certified by native author GL/numeric bits. CurrentRoot1254/674 emitted/build/numerical/UI/File/recovery/graphics/release is separate. GitHub #1480 is already CLOSED by Integration; no reopen/reclose. Source availability now qualifies independently; product publication was not performed.
+
+Private evidence `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1480/adopted-1480-qualified.json` plus bounded host review. Original qualified native receipt6106154522 and native finalaudit remain immutable. No shared Render/kiosk WIP edit, denied target retry or external completion task reply.
+
+
+## Earlier native and before-code records
+
 # Current #1480 qualified native composite complete
 
 [Qualified receipt6106154522](https://github.com/barocss/barocss/issues/1480#issuecomment-6106154522)
