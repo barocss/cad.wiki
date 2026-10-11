@@ -1,5 +1,9 @@
 # WebGPU-first engine implementation
 
+## Actual screen gate — supported relay report, 2026-10-11 09:00 UTC
+
+Supported relay `01a11fb1-73a6-70ca-8fde-642ed49db082` reports the human requested actual WebGPU screen validation. Its supported read-only CUA inventory showed IAB tabs=[] and a native diagnostic that the Mac is locked and automatic unlock failed. Manual Mac unlock and normal original supported access/policy confirmation are required. Planner did not execute that diagnostic or read the original human turn. This does not prove the earlier original52215 policy denial is resolved. GPU already received the actual-flow request; no duplicate dispatch or access retry occurs here. [Planner receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107387609) records source adoption and this separate actual gate. Actual hardware/screen validation remains unrun; authorized independent implementation continues.
+
 ## Root verified source adoption — 2026-10-11 08:59 UTC
 
 Sole Integration adopted native `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` at `0b22889ba2bebcdacc04e92654c03f2245949512`, shared parent `13e5cea7`. Six frozen paths contain four exact native files and complete current README/index plus native suffixes. Integration delivered the actual SHA to GPU and Planner once. Status: **merged; integration validation pending**.
