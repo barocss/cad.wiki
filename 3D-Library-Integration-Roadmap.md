@@ -66,6 +66,18 @@ Latest #1506 focused Native viewport shortcuts and #1504 Surface region extracti
 
 New #1508 one authored EngineUV texture sampler compiler/IR/text profile is adopted and scoped CLOSED. Exact1184decodeSRGB helper reused; ABI sampler association is not texture-unit allocation. Old profiles/declarations stay. Actual binder/resourcejoin/imageeval/GL/frame/lifetime/consumer and currentRoot acceptance remain separate.
 
+## Latest execution priority — WebGPU first, 2026-10-11
+
+[Implementation #1512](https://github.com/barocss/barocss/issues/1512), milestone1, is the highest current priority: WebGPU first with explicit WebGL2 fallback. [GPU implementation plan](GPU-WebGPU-First-Implementation-Plan) retains the preserved WebGL2 baseline and common scene/material/validated IR. The earlier #undefined handoff is superseded by the actual #1512 Issue.
+
+The supported owner relay quotes the human: “많이 걸려? 진행해줘 많이 걸리면 다른 execute 중단하고 gpu 만 남겨서 돌려도 좋아 이게 제일 중요한 것 같아” at2026-10-11 08:05UTC. Integration read the relay's original output through supported thread tools. The source durable task returned no readable turns; this is retained relay evidence, not a claimed direct original-turn read.
+
+GPU owns the bounded native backend/WGSL implementation. Integration remains the sole serial product/shared/root/lock writer and prioritizes its ready immutable code; authors propose concrete shared/type/lock requirements after scope freeze. Existing 3D owners remain active unless actual contention warrants a safe checkpoint and pause. No blanket shutdown or loss of dirty/native/proof data follows. Render, Render Stream, UI Compiler and UI Runtime remain human-paused; Render Editor stays a distinct active 3D owner.
+
+The first bounded milestone needs an actual existing saved scene/common IR through WGSL and real WebGPU device/screen evidence, admitted parameter/camera/selection/material/light scope, preserved WebGL2 comparison, initialization, cleanup and bounded failure proof. Compilation alone is not backend completion. Unsupported features must refuse or explicitly select an admitted WebGL2 fallback. Startup fallback differs from switching during device loss. Default selection changes only after its named evidence. Existing denials and proof targets remain; no bypass or product publication.
+
+Current #1508 at1ce68ccd is compiler/IR/GLSL text availability, not texture resource join or WebGPU rendering. Current Root #1254/#674 global acceptance remains pending. The newly authorized bounded #1512 runtime proof is distinct from unrelated deferred broad numerical/performance/parity campaigns.
+
 ## Earlier owner instruction — retained history
 
 Execute Integration maintains this execution roadmap and verified progress. After each Issue closes, select the next suitable existing Issue. If none exists, find an unmet requirement in the product roadmaps, check duplicates, create one bounded Issue and continue it. Notify Planner only of new Issue numbers and titles. Routine work does not wait for Planner assignment or approval.
