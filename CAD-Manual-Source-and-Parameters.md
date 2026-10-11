@@ -61,3 +61,8 @@ Source: 256 KiB UTF-8. Native geometry: 1..16 objects. Source2: at most 64 param
 [#543 compiler](https://github.com/barocss/barocss/issues/543) · [#545 parameters](https://github.com/barocss/barocss/issues/545). API reference: `packages/barocss-cad/README.md`, `src/model-compiler.ts`, `src/parameter-semantics.ts`.
 
 Existing examples: `examples/cad-nurbs/parameter-line-v2.css`, `parameter-curved-v2.css`, `parameter-demo.mjs`.
+
+
+## Typed generation language owner audit — 2026-10-11
+
+[Current code, dependencies and staged extensions](CAD-Typed-Generation-Language-Plan). Source2 length/scalar units/arithmetic/references/cycle/rangedIR2 lowering are already implemented under CLOSED543/545. Native964 bounded linear pattern is also implemented; it is not for syntax. New pure-function/call/default AST, conditional generation and DSL repetition remain PLANNED under542, with additional angle/frame/parameter metadata and533/1442 graph mapping as explicit dependencies. Existing source dialects/native limits remain unchanged. One child must freeze grammar/resources/source maps and execute actual model/file/re-edit flow before support is claimed.1437 native Split/publiccodec and1446 actual Editor consumers are preserved; this audit changes no code or execution order.

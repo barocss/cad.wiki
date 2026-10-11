@@ -1,3 +1,13 @@
+## #1427 bounded completion: exact local adoption verified
+
+Native **ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc → 97054d8ee460eaa0c428adbaf95086d8b2fafc50**. Actual local adoption **ff21085e2a7394ebb54056f675c64123e8da4365 → 515aabfe4b848f9eb6e9e45ba94b1e21724bfce7**. Root inspected immutable Git blobs: exact15path delta,13new files byte-exact, ALL47development/published maps retained→48, othermanifest fields unchanged, FULL218457B README prefix+exact1899B suffix. Actualaudit1427-public-exact-adoption-audit.json. Integration reported scoped adoption; transport stream failure did not replay product work.
+
+Actual native author SOURCE and emitted FIRST0 each12success15refusal27attempt15eligible/getter0/newPID3/36+3independent mutable pairs. Full370088B signed summaries byte/SHA identical. Own198SOURCE or198DIST/188strictDTS diagnostics0/no sourcefallback/five affectedgates FIRST0. Pure artifact FIRST1 wrong baseline lookup retained; ONLY audit map-path repair retry1PASS0/8489Object.is/87negativezeros. Every15ownedpin/12197unownedtrackedSHA/nineoriginal75408B/518compiledfiles preserved. Exact adoption check is a pure Git/file audit; no additional native/provider/build/browser campaign was run or inferred.
+
+This saved whole Source Line width Face reader Issue meets its bounded native and exact-adoption criteria. Full Read4/native7/Models3·3·5/WorldUVUse/source-qualified bindings and original reports remain authoritative. Composed #1254/#674 UI/SaveOpen/recovery remains UNRUN; #801 HELD. npm/PR/deployment/release and renderer/globalSolid/manufacturing scopes remain separate. ONE6746103903114 is updated in place. Root continues existing #1383 private actual Pixi3D flow; planned #1450 complete Split Body reader retains its own start contract.
+
+Historical pending and before-code records below remain as history.
+
 # Loader 제품 로드맵
 
 ## 현재 결과
@@ -8,7 +18,7 @@
 
 ## 최근 병렬 작업
 
-최대 4개(Root+하위 에이전트3개)로 진행했다. #1398 공개 구현과 SOURCE·emitted·실제 새PID·strictDTS·5gates·전체 산출물 감사, 정확한 로컬 채택646ab8ee와 bounded Issue 종료를 완료했다. #1427은 private 실제 FIRST와 전체 파일 감사 PASS0 후 [공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft)의 독립 검토를 완료했다. 공개 실제 부모ac2c051b/12199tracked/47→48maps/fullREADME218457B+1899Bsuffix를 최종 [시작 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract)에 고정했다. 실제 SOURCE FIRST0/5gates FIRST0/emitted FIRST0/strictselectedDTS0/새PID3를 완료했다. pureartifact FIRST1 감사baseline경로 오류를 보존하고 두 경로만 수정했다. retry1PASS0/8489Object.is87negativezero 후 native97054d8e/15files712insertions를 완료하고 Integration에 인계했다. 정확한 채택을 기다린다. #1436은 원본 전체2개·requestDATA2개와10개소유경로의 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan)을 사전에 생성했다.
+최대 4개(Root+하위 에이전트3개)로 진행했다. #1398 공개 구현과 SOURCE·emitted·실제 새PID·strictDTS·5gates·전체 산출물 감사, 정확한 로컬 채택646ab8ee와 bounded Issue 종료를 완료했다. #1427은 private 실제 FIRST와 전체 파일 감사 PASS0 후 [공개 계약 초안](Loader-Source-Line-Width-Face-Public-Contract-Draft)의 독립 검토를 완료했다. 공개 실제 부모ac2c051b/12199tracked/47→48maps/fullREADME218457B+1899Bsuffix를 최종 [시작 계약](Loader-Source-Line-Width-Face-Public-Selected-Contract)에 고정했다. 실제 SOURCE FIRST0/5gates FIRST0/emitted FIRST0/strictselectedDTS0/새PID3를 완료했다. pureartifact FIRST1 감사baseline경로 오류를 보존하고 두 경로만 수정했다. retry1PASS0/8489Object.is87negativezero 후 native97054d8e/15files712insertions를 완료하고 Integration에 인계했다. 정확adoption515aabfe/15paths/13newblobs/전체maps+README를 확인했고 bounded 종료 기준을 충족했다. #1436은 원본 전체2개·requestDATA2개와10개소유경로의 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan)을 사전에 생성했다.
 
 완료된 공개1390 reader는 GPU1391의 실제 source·emitted raw-file→CPU frame 흐름에서 사용됐다. 소유자 영수증 flowFIRST0/6outer admissions8refusals/실제 새PID4행과 exact CPU native 채택6e6a91df를 확인했다. 첫 compiled prerequisite 실패와494파일 archive 복구도 기록했다. GL·전체1391 Issue 종료는 대기 상태다. Root는 해당 GPU 실행을 재수행하지 않았다.
 
@@ -29,7 +39,7 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | native 구현·작성자 검증 완료, 정확 채택 대기 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. actualpublicparentac2c/47→48maps/15paths/native97054d8e. SOURCE/emitted/188DTS/5gates0; pureauditFIRST1→retry1PASS0. 현재통합본 검증 별도 |
+| 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | bounded 완료, exact adoption515aabfe 확인 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. actualpublicparentac2c/47→48maps/15paths/native97054d8e. SOURCE/emitted/188DTS/5gates0; pureauditFIRST1→retry1PASS0. actualadopt ff21085e→515aabfe pureGit 확인; 현재composed1254/674 UNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | private 계약 고정·병렬 작성 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | actualprivateauthore7bd5b93/12201tracked/current47/Node22install0/ownDIST없음. peer7.2.4/2.5.0 설치 확인. 최종6104341238/43904B d929e4fa/카메라·컨텍스트·5externalpaths·24isolatedFace 계약 고정. source/GPU FIRST와 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
@@ -37,7 +47,7 @@ flowchart LR
 | 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
 | 7 | [#1436 complete saved Convex Planar Face extrusion](https://github.com/barocss/barocss/issues/1436) | 사전 생성, native 채택 확인·실행부모 대기 | fullResult6 전체2개·requestDATA2개689564B | actualnative6817→6eff/adoptfd0def8e/leafcc70128c/10paths/4MiB1M·request2MiB. FullFace·walls4·Shell6assets12pairs·namespace 유지. private/publicUNRUN |
 | 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | 사전 생성, native 채택 확인 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private/publicUNSELECTEDUNRUN |
-| 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, exact native 채택 대기 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private/publicUNSELECTEDUNRUN |
+| 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, CAD 채택c361993b 확인; reader 미선정 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/adopt653cbeb2→c361993b/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private/publicUNSELECTEDUNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 

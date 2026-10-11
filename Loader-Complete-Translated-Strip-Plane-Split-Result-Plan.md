@@ -1,3 +1,31 @@
+### CAD dependency is locally available; Loader reader remains PLANNED
+
+Root verified exact local Integration adoption for CAD #1437:
+
+- Native range: `4d3ea53641428cc3e414a4efabf4bae64dbc27ea` → `3505af21fa1e563e1aec848b4452432baf4cf0f2`.
+- Actual integrated parent → child: `653cbeb2b439ce8c56cfb14ca52b197e5ae6e9b0` → `c361993b8222304f40d79f78a7f717dd98228d3f`.
+- Exact scope: four paths; new native leaf and demo blobs are byte-exact with the immutable native handoff. Index/README new entries are present.
+
+Paths:
+
+1. `examples/cad-nurbs/translated-strip-plane-split-demo.mjs`, new blob `0c132c08ba67a14d4d4b02233babe699fbd8b320`.
+2. `packages/barocss-cad/README.md`.
+3. `packages/barocss-cad/src/index.ts`.
+4. `packages/barocss-cad/src/translated-strip-plane-split.ts`, new blob `1e2fdcda04c899852689989704ad73049193ce33`.
+
+This is pure local Git/source availability evidence. It does not execute the native split builder/parser/validator, Loader reader, codec, provider, editor or viewer. It is not a CAD #1437 closure record, Editor #1446 acceptance, Viewer/GPU result or valid-envelope overflow/limit revalidation.
+
+The previous `exact scoped adoption pending` dependency statement is historical and is superseded for **current code availability** by this exact adoption receipt. Loader #1450 stays **PLANNED**. Actual reader author/branch/baseline/installation/full maps/README/private codec/profile/functions/public source/emitted/DTS are still **UNSELECTED/UNRUN**. This dependency update does not authorize product code or choose the next author.
+
+The existing contract remains unchanged: full Result6/Request3/options4; complete original Body, cutModel3, two full output Bodies and source-qualified lineage/proofs; two whole-positive files plus six request/edit/authored DATA files, 5,688,499 B; fourteen proposed owned paths; dedicated 12MiB/4M ingestion proposal; REPORT-only whole validation; existing source/Body limits preserved. Stored native restricted certificates and all false flags stay intact. No new renderer/mesher/Source0/URL/serializer/Body operation is added.
+
+Next real start condition: Root selects a clean immutable Loader author containing this adopted leaf/export, checks full source/metadata baseline and own DIST absence, then publishes the bounded private contract before executable writers. Private/public reader functions and their gates require separate actual receipts. Existing #1383 work remains active; #801 remains HELD. Current #674/#1254 composed validation and publication remain separate.
+
+Evidence: `translated-strip-plane-split-exact-adopted-availability.json` SHA256 `a08a8be8ef2fdba340ee9f29e206d9cf35a849f2da6c14dd9614a87149295664`; scope `Root pureGit availability proof, no native/provider/consumer replay`.
+
+
+Historical plan follows.
+
 # Loader complete saved translated Strip plane split result plan
 
 [Issue1450](https://github.com/barocss/barocss/issues/1450), PLANNED. Actualnative1437 available; exactscopedadoption/private-publicauthor/functionsUNSELECTEDUNRUN.
@@ -6,7 +34,7 @@
 
 ## State and user result
 
-PLANNED. Native CAD1437 is complete locally, exact scoped adoption pending. Consumer author/private code/profile/codec/publicSDK/functions/source/emitted/DTS are UNSELECTED and UNRUN. Root is already implementing existing1383 Pixi3D; this is a subsequent roadmap card, not a new active implementation claim or approval gate.
+PLANNED. Native CAD1437 is complete locally, actual local adoption653cbeb2→c361993b verified; reader author remainsUNSELECTED. Consumer author/private code/profile/codec/publicSDK/functions/source/emitted/DTS are UNSELECTED and UNRUN. Root is already implementing existing1383 Pixi3D; this is a subsequent roadmap card, not a new active implementation claim or approval gate.
 
 An external consumer can read the complete saved restricted Split Body receipt and retain its two real qualified Bodies, exact conservation/material/lineage proofs, full original and cut sources and source-qualified output topology. Public reader does not execute an authored recipe API, accept only a compact request, reconstruct a generic imported Solid, generate a mesh or attach two engine roots. A future display wrapper may use1348/1325 only after its own input/meshing/ownership contract. CAD1437/Editor1446 and generic cuts535/536 remain separate scopes.
 
