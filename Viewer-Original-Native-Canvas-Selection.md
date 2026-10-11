@@ -1,3 +1,21 @@
+## #1503 exact source adoption independently qualified
+
+Actual SoleIntegration `0ce0126a8ae57dfd266e6e3920759d8b5f47d6c4`, direct parent `99920a621903eb3aa22404beabf638c95fcc3972`, adopts native `1bb18f578b618770640cfbcf756db1e522e7422d` → `714af00b99b27be198da4e84204fc19158fabb52`.
+
+EXACT THREE existing NativeReplacement app.js/index.html/README.md paths, **192 insertions / 9 deletions**. Independent checks confirm all native-base/adopt-base blobs, native-child/adopted/fixed-current blobs, ordered added/removed sequences and multisets. Correct fixed CURRENT SoleIntegration checkout `/Users/user/.barocss-ai/v3/integration`, commit `0390792e99e97f6e16fab8ee7d13970ab41a267d`, has all three child blobs and no scoped working dirt. No adapted mismatch, parent/provider history replay or shared product edit.
+
+All **422 recorded provider guards** are unchanged across the adoption and at this fixed current tree. All **26 linked immutable native artifact hashes** match, including the TWO original failed TEST receipts and their same-page remaining-only results. Protected Render/kiosk working hashes and current lock match the adoption record. Native #1503 composite receipt [6107174953](https://github.com/barocss/barocss/issues/1503#issuecomment-6107174953) retains its original scope; it is not an unbroken FIRST pass or current Root numerical/GL certificate.
+
+The host remains opt-in approximate public picker → current full tagged visible ref → public selection, with no approximate UV/t assignment to original parameter drafts. Whole source/view/backing/CSS pin, default prevention after public success, narrow original report/cache/File/row lifetime and local disposal guards are exact. Error and postcommit boundaries remain as frozen. This is source availability only.
+
+Root initially queried the ordinary main cwd branch `91f027ce...`, which lacks these Viewer paths. That was a read-only metadata checkout error. It was corrected BEFORE this qualified receipt and is not current feature absence or provider drift. Own current app/HTML/README contain next #1518 uncommitted additive work; they are valid own successors, not the fixed SoleIntegration blobs used here.
+
+Fresh GitHub #1503 is **already CLOSED by Integration**. No reopen/reclose action. Current Root build/UI/flow/recovery/numerical/graphics/release remain UNRUN or separately tracked in #1254/#674; the adoption record explicitly has currentBuildExecuted=false/currentFlowExecuted=false. Author-to-Root provider differences stay separate. No old campaign or provider build replay, external task reply, Planner repeat, product push/PR/npm or denied-target retry.
+
+Evidence: `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1503/adopted-1503-qualified.json` plus independent core/host/evidence reviews and actual `/Users/user/.barocss-ai/v3/merge-first-20261010/1503/merge.json`.
+
+Independent source receipt: https://github.com/barocss/barocss/issues/1503#issuecomment-6107521245
+
 ## #1503 native canvas selection — composite complete
 
 Native commit **714af00b99b27be198da4e84204fc19158fabb52**, direct parent **1bb18f578b618770640cfbcf756db1e522e7422d**, branch `codex/issue-1503-native-canvas-selection`. Clean own checkout. EXACT THREE existing NativeReplacement paths: `app.js`, `index.html`, `README.md`; **192 insertions / 9 deletions**. No new module, SDK/provider/old helper/server/config/fixture changes. No product push, PR or npm publication.

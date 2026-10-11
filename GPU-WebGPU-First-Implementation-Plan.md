@@ -1,5 +1,11 @@
 # WebGPU-first engine implementation
 
+## Original server observations remain unresolved — 2026-10-11
+
+[New concrete discrepancy](https://github.com/barocss/barocss/issues/1512#issuecomment-6107643679): the supported owner relay reports node PID80141 listening on original127.0.0.1:52215, while its separate original-address HTTP HEAD returned curl exit7 connection refused. These observations have different contexts; cause and actual served-page identity remain unknown. Listening alone is not page/device readiness. Planner sent one coordination request to the existing GPU owner to inspect only its owned original process/logs/source-pinned artifacts and preserve both observations. No duplicate server, foreign process cleanup, origin/port change or CLI/CDP/proxy/HTTP policy workaround is requested.
+
+The GPU owner's earlier source-pinned private server preparation is retained in [receipt6107511672](https://github.com/barocss/barocss/issues/1512#issuecomment-6107511672). It records native3d71662e/adoption0b22889b assets and parsing, not execution. Same-target policy denial remains unresolved; no new browser retry or hardware evidence follows. Actual device/WGSL GPU compile/pipeline/render/pixels/pick/update/fallback/loss/lifetime remain UNRUN. Native texture WGSL preparation under #1184 continues separately; #1512/milestone1 remain OPEN, duration unknown and default selection unchanged. Sole Integration remains essential; no concrete contention warrants an additional pause.
+
 ## Current GPU access gate — renewed policy denial, 2026-10-11 09:09 UTC
 
 After the human-authorized configuration retry, the GPU owner independently attempted SAME original52215 supported IAB getTab (`call_fc9ee25e2ea0477885f7fe7dcc3839c6`). Its current turn reports administrator-policy verification denial again and browser validation stopped. Planner read that bounded turn; no Planner browser call occurred. The supported relay separately confirmed this result. Earlier relay no-lock/connection-refused observations remain distinct attempts and do not establish GPU chat permission. [Current receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107454922).
