@@ -1,3 +1,16 @@
+## CURRENT1503 FIRST source TEST observation failure; remaining-only correction
+
+## #1503 FIRST source observation failure and remaining-only correction
+
+Original SOURCE FIRST driver e1479b6584e75852177759dda7a7840c4b46133e778d791652600070efbaf4bc ran one OFF ignored tap and one genuine ON Surface action, then failed its composite observation assertion. Original55257-byte source-main-FIRST.json SHA741baf1684f07cbdee1269e7857e79c2c453eff1a581edcdcda963179a316265, script/raw CLI/actualnativeconsole0 remain immutable. No failed-flow cleanup-zero is claimed.
+
+Saved ON Surface components show actual top-levelpick1/select1; readonly picker fullCPU/pixelBYTES/GPU/resource flags alltrue; selectedsupport_patch_native, original midpointU=V1.5, fullCPUexceptselection/chord4cache/File/rowDOM retained, native highlightpixelschanged/defaultpreventedtrue/errorcount0. The failed additional presentations.length1 predicate observed an empty array because the TEST looked for proof.PrimitiveSceneRendererV2/PrimitiveViewport. Those class hooks are not exported by this host; its loop silently skipped. This is a TEST observation assumption, not failed user selection, GPU/API absence or a product defect.
+
+BEFORE remaining: correct ONLY private observation code to read old CPU before/after the actual public WebGL blit call returns, then accepted selection after the public selectGeometry returns. Do not claim this narrower point as a full GPU renderer updateFrame-return certificate. No product export, provider, helper, server, fixture or input change. Stable app6c5a3f42/HTML1b479ade/INITIAL products remain exact.
+
+SAME retained source page continues ONLY the previously unrun next same-ref dirtydraft action and remaining Curve/ambiguity/miss/stale-scope/heldFile/query-source/ClearDispose tail. Do not replay OFF or first Surface tap/setup/public oracle prefix. The first Surface's saved substantive components remain observations; its original overall FIRST stays failedpartial. Remaining proof is separate. Compiled physical and all loss/fault gates are entirely unrun and may use corrected private assumptions before FIRST. Original product/core/host pre-FIRST finalization and raw-error proof seam remain separate chronology.
+
+
 ## CURRENT #1493 exact source adopted; NEXT #1503 canvas selection frozen before code
 
 #1493 actualSoleIntegrationfc7a5c48ece64852be7cf721b0981a570bdfc046 adoptsnativeef14→1bb THREEexistingexamplepaths104+/3-/allbase-child-currentblobs/orderedaddedremoved/multisets EXACT.45nativeartifacthashes/sixFIRSTreceipts exact/12currentprovider-helper guards preserved. [Independentqualified6106678746](https://github.com/barocss/barocss/issues/1493#issuecomment-6106678746). GHalreadyCLOSEDIntegration/no reopenreclose/authorcampaign-build-browser replay. CurrentCAD1217mathD1/GPUstrictCurve/Viewerassemblyloss guards retained; oldnativeGL/numericpins notcurrentRoot1254/674 emitted-build-numerical-UI-File-recovery-graphics-release. Sourceonly/evidence-viewer-next-after-1493/adopted-1493-qualified.json+evidencereview; ownclean1bb/sharedRenderkioskWIP preserved.

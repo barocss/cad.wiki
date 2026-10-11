@@ -1,3 +1,14 @@
+## #1503 FIRST source observation failure and remaining-only correction
+
+Original SOURCE FIRST driver e1479b6584e75852177759dda7a7840c4b46133e778d791652600070efbaf4bc ran one OFF ignored tap and one genuine ON Surface action, then failed its composite observation assertion. Original55257-byte source-main-FIRST.json SHA741baf1684f07cbdee1269e7857e79c2c453eff1a581edcdcda963179a316265, script/raw CLI/actualnativeconsole0 remain immutable. No failed-flow cleanup-zero is claimed.
+
+Saved ON Surface components show actual top-levelpick1/select1; readonly picker fullCPU/pixelBYTES/GPU/resource flags alltrue; selectedsupport_patch_native, original midpointU=V1.5, fullCPUexceptselection/chord4cache/File/rowDOM retained, native highlightpixelschanged/defaultpreventedtrue/errorcount0. The failed additional presentations.length1 predicate observed an empty array because the TEST looked for proof.PrimitiveSceneRendererV2/PrimitiveViewport. Those class hooks are not exported by this host; its loop silently skipped. This is a TEST observation assumption, not failed user selection, GPU/API absence or a product defect.
+
+BEFORE remaining: correct ONLY private observation code to read old CPU before/after the actual public WebGL blit call returns, then accepted selection after the public selectGeometry returns. Do not claim this narrower point as a full GPU renderer updateFrame-return certificate. No product export, provider, helper, server, fixture or input change. Stable app6c5a3f42/HTML1b479ade/INITIAL products remain exact.
+
+SAME retained source page continues ONLY the previously unrun next same-ref dirtydraft action and remaining Curve/ambiguity/miss/stale-scope/heldFile/query-source/ClearDispose tail. Do not replay OFF or first Surface tap/setup/public oracle prefix. The first Surface's saved substantive components remain observations; its original overall FIRST stays failedpartial. Remaining proof is separate. Compiled physical and all loss/fault gates are entirely unrun and may use corrected private assumptions before FIRST. Original product/core/host pre-FIRST finalization and raw-error proof seam remain separate chronology.
+
+
 ## #1503 proof seam refinement before implementation and FIRST execution
 
 The frozen original-error-once identity gate needs an observation seam because selectGeometry has no SDK onError callback option. Within the SAME THREE existing app/HTML/README paths, add TWO test-only getter properties on the existing window.__viewerReplacementProof object: nativeObjectSelectionLastError returns the last original raw Error reference received by the host error reporter; nativeObjectSelectionErrorCount returns its local report count. These local diagnostics read no Viewer state, including after local disposal, and are never used as selection/source authority. No factory, arbitrary callback, direct coordinate-selection command, SDK/API/provider or snapshot-field addition.
