@@ -1,0 +1,27 @@
+# GPU source and Material language roadmap
+
+Direct human language request; source/compiler authoring proceeds independently of unrelated graphics consumers. Owner GPU maintains grammar/IR/trusted shader/provider contracts; CAD owns dimensional construction/native topology, Render/Viewer owns saved intent/node/TEN/history/adoption. Current source is authoritative; no external syntax imported. Preserve interaction1443 and light-object1445 scope.
+
+| Deliverable | Actual existing provider | Current implementation stage / missing gate |
+|---|---|---|
+| Typed/unit parameters | Material float uniforms declared min/max/default, typed float/color locals; Scene0/1/2 literal lengths and Source1 explicit degree rotations | Typed dimensional scene parameters and unit arithmetic PLANNED. Exact length/angle/dimensionless units, original source, range and display conversion once must be selected. No reinterpretation of old numbers. |
+| Calculations | Material scalar +/-/*/literal division, color/scalar mix, eleven builtins including smoothstep/pow; Source2 explicit scale | Material existing source capability; scene expression generation PLANNED and needs real refused input/control, dimensions, canonical IR and source-mapping contract. |
+| Reusable pure functions | Builtins and16 inline locals already work; actual two-local U/V reuse-control accepted; parameterized @fn refused | READY1454 selected narrow expression sugar into existing IR, original source retained. No general function system. See exact selected contract. |
+| Conditional generation | No generation statements; existing nested mix/clamp composes continuous values | PLANNED bounded constant generation conditions with all branches checked, reachability, collision/source ranges and generated IDs. Material discrete value choice separately planned, continuous mix already available. |
+| Finite loops | Scene32 objects, source4096 ASTnodes/65536tokens, Material256 expanded work already bounded | PLANNED fixed integer count/end semantics and nested product caps before expansion. Stable source/index IDs separate from native topology; no while/recursion/data-dependent creation. |
+| Material vector calculations | Existing distinct linear RGB color type/hex/rgb, scalar calculations | PLANNED vec2/3/4 scope and operations/component ranges/zero normals/type compatibility; color is not general vector authority. |
+| mix and smoothstep | Existing typed scalar/color mix; literal ordered smoothstep edges/reciprocal<=1000, canonical expansion | Existing native/adopted source capabilities reused. No duplicate card. Actual GL qualification follows selected consumer. |
+| Noise | Existing explicit sin/cos waves | PLANNED exact algorithm/seed/domain/range/precision/derivative/work, no CPU F64/GPU F32 bit-parity claim. Need actual requested source failure before one bounded issue. |
+| Texture sampling |1184 generic CPU texture catalog/companion; language no sampler expression | PLANNED source resource IDs/colorspace/UV/sampler stage/derivatives/copies/dimensions/filter/mips/errors plus actual texture/frame lifetime; generic catalog is not native sampling support. |
+| Material functions/layers | Existing builtin/locals/nested color mix; READY1454 pure float functions | Opaque named composition/layer sugar PLANNED after concrete need/control. Separate BSDF/alpha/pass/depth/PBR, no layered physical claim. |
+| Value selection | Existing continuous scalar/color mix/clamp | PLANNED discrete comparison/selection semantics/range join/both-side type/work admission; no fake lazy unavailable texture branch. |
+
+## Provider and compatibility stages
+
+1432 nativeUV grammar,1434 full native geometry,1439 binding,1441 reflective cause ownership and1449 trusted shader strings are CPU native/code adopted separately.1449 native50b2ce8b/adoptff21085e, root6104449193. Attribute2 upload/program/frame/TEN/pixels/loss/resources remain missing; original denied52215 is not retried. Generic Engine evaluator1331 has its actual existing profile set; nativeUV evaluator is not claimed. Scene Source0/1/2 are literal ranged source families with distinct opt-in schemas/profiles, not native CAD generation. Original native F64/control/knot/rawUV/IDs stay separate from derived display/F32 buffers.
+
+## Exact future gates
+
+Before each selected implementation: actual accepted/rejected authoring source and existing composition control, all-state duplicates, exact syntax/types/units/IR/version/profile/frame/identity/copies/work/error/compatibility plus one acceptance. Then native implementation, affected build and ONE source/API/file/cold flow; immutable clean parent/head/result receipt to soleIntegration/actualconsumer once. Adoption does not prove linked shaders, rendered pixels, editor/history or publication. No broad campaign/version publication/newWork/kernel replacement.
+
+One1454 acceptance uses independently authored U/V formula expansion, typed declarations and actual fresh reconstruction. Later conditional/loop acceptance must prove stable generated IDs and bounds at source IR before rendering. Texture/noise/layers each need their own exact selected provider; specifications are PLANNED until those actual dependencies and source controls exist. General records/dynamic arrays/imports/BSDF closures deferred.
