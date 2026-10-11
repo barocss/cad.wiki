@@ -1,3 +1,14 @@
+## Correction to FIRST source failure classification before remaining execution
+
+The prior before-remaining receipt6106926893 stated that PrimitiveSceneRendererV2/PrimitiveViewport proof hooks were absent. That statement was an inference from an empty interception list and is incorrect. Keep that original receipt and failure unchanged; this correction supersedes only that explanation.
+
+A separate public read-only check on the SAME failed page confirms both constructors are functions and their public prototypes expose update and updateFrame. Stable app source also exports them. The FIRST TEST intercepted updateFrame, while the actual ordinary no-material selectGeometry→Viewer.present route calls public renderer.update. Therefore presentations[] is a WRONG METHOD interception, not missing constructors, SDK/provider/graphics absence or a product failure. OriginalSurface query/selection/fullCPU/cache/parameter/pixel observations remain valid, with original overall FIRST still failedpartial.
+
+Before remaining, private observation code may intercept the actually used public update method plus actual WebGL blit return and public selectGeometry return. These are separately labeled boundaries; do not relabel update as updateFrame or infer unsupported routes. No product, class export, provider, server, fixture or input change. The read-only class/method observation is saved at failed-FIRST-public-class-method-readonly.log; no GPU operation/campaign was run.
+
+Only previously unrun same-ref and remaining actions continue on the SAME retained page. No OFF/Surface prefix or setup replay. Compiled physical is still UNEXECUTED; necessary scroll/current-public-witness coordinate corrections are made before its FIRST and original draft is preserved. No firstfailedcleanup0 or unbrokenFIRSTpass claim.
+
+
 ## #1503 FIRST source observation failure and remaining-only correction
 
 Original SOURCE FIRST driver e1479b6584e75852177759dda7a7840c4b46133e778d791652600070efbaf4bc ran one OFF ignored tap and one genuine ON Surface action, then failed its composite observation assertion. Original55257-byte source-main-FIRST.json SHA741baf1684f07cbdee1269e7857e79c2c453eff1a581edcdcda963179a316265, script/raw CLI/actualnativeconsole0 remain immutable. No failed-flow cleanup-zero is claimed.
