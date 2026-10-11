@@ -1,3 +1,11 @@
+## #1540 original remaining FIRST TEST eligibility assertion failure — before tail
+
+[Exact component classification](https://github.com/barocss/barocss/issues/1540#issuecomment-6108529247). Originalsamepage remainingFIRST FAILED156013B SHAfa840e75 afterTWOnewmixed90captures passed andwhole3poses/hide retained. ONEtrustedEscape actuallyselectednull/keptwholeangle-first-vertex-cache4-File/clearedpointD1drafts. TEST wholeoldchordsnapshot equality failedONLYenabled true→false; separateREADONLY Object.is EVERYstoredchordfieldkeep confirmed. No productrepair/firstfailedcleanup0. BOTHoriginal failuresimmutable. ONLYSAMEPAGE failedcriterion fromretainedbefore/currentrecords thenUNRUNIGES/Help/ClearDispose tail; NOEscape/13passedcapture/presentationhide/Filecache setup replay/reload/weakening. Compositeproofpending/notunbrokenFIRST.
+
+## #1540 physical FIRST TEST label failure — classified before remaining
+
+[Original failure classification](https://github.com/barocss/barocss/issues/1540#issuecomment-6108487589). CompiledphysicalFIRST FAILED after11passedcases: TEST searched lowercase Selected native u; actual unchanged accessible labels U/V uppercase. Original217925B SHA6d66e974 and fb928driver immutable. Readonlysamepage READY/full643Source0/3Model/selectedSurface/retainedCurveFIRST t.25 [0,5,0]; nativeCLI0beforefurtheractions. No productrepair or firstfailedcleanup0 claim. ONLY SAMEPAGE failedSurfaceinput+unrun vertex-third/viewEscapehide/IGES/Help-ClearDispose willcontinue withcorrecttestlabels; no11prefix/File/cache setup replay/reload/weakening. Four otheractualFIRSTfamilies separatelypassed; compositeNativecompleteNOTyet.
+
 # Original native three-point captured angle — #1540
 
 [#1540](https://github.com/barocss/barocss/issues/1540) is the next actual ordinary Source0/File/IGES angle user task. Exact contract published before product code. All new execution gates UNRUN.

@@ -1,5 +1,20 @@
 # Current own CAD manual gateway — 2026-10-08
 
+## Restricted paired material Body World points — #1537
+
+Use the COMPLETE admitted paired material Body result, with original Sources/Models/UVs and material/topology certificate. This measures original source-defined World mm before display poses; it does not consume GPU hits or a bare topology object.
+
+```ts
+const result = classifyPairedSurfaceMaterialBodyWorldPoints(
+  wholePairedBodyResult,
+  [{ queryId: "point_a", pointMM: [0, -0.25, 1 / 64] }],
+  { evaluationId: "world_query", maximumQueries: 16 },
+);
+```
+
+`validatePairedSurfaceMaterialBodyWorldPointClassification` is the matching whole-result validator. Maximum16/abs10000 are fixed; all incident boundary Faces and original point bits are retained. Source/build/file/cold/public evidence is [qualified](https://github.com/barocss/barocss/issues/1537#issuecomment-6108336974); exact adoption1d449551 releases the code. Current integrated execution/display remain pending. Classification is exact only within the restricted Body profile; it adds no arbitrary Solid, raycast, projection, mass or general Boolean API. Full CAD requirements remain open; source-defined World mm is not a universal renderer frame conversion.
+
+
 [CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
 ## Current requirement coverage —845
