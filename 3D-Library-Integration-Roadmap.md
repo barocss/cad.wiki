@@ -34,13 +34,15 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 
 ## Current local checkpoint — 2026-10-11
 
-Fixed local develop **a7c0278cdc94fd5d0634609fa0860b3bc638855a**. The continuation now contains **118 adopted scopes** and **90 distinct bounded CLOSED Issues**. The merged-code table has **401 rows**, including 220 deliveries since `02bf0206` and 152 since `c07e56a2`. Counts describe this tracked continuation.
+Fixed local develop **de287be9a4e54bf4e919fdee3f350a6c67420136**. The continuation now contains **127 adopted scopes** and **99 distinct bounded CLOSED Issues**. The merged-code table has **410 rows**, including 229 deliveries since `02bf0206` and 161 since `c07e56a2`. Counts describe this tracked continuation.
 
-All 34 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
+All 43 exact deliveries after `646ab8ee` are listed below. Their author build, native flow and first-failure records remain preserved. Root checked immutable ranges, current bases, owned paths, provider compatibility, dirty overlap and protected hashes. Each actual merge SHA was sent promptly to its author and Planner. Delivery acceptance and recipient acknowledgment are separate records.
 
 The Render author passed scoped adopted checks for #1338/#1339. The Runtime author passed scoped adopted checks for #1457/#1459. Global integrated acceptance in #1254 under #674 remains pending. Full #1179/#660/#1247/#1437 remain OPEN. Physics #1399 remains WORLD_NO_GO; CAD #1433/#1442 produce abstract Shells without Solid, embedding or volume certification.
 
 Unused-worktree cleanup remains 34 removed paths with original refs and required evidence preserved. Protected Render/kiosk files, lock SHA `9b79810634b95187308e753e0fcb6419f7a86328d79e607fbf7b7a40b020118c`, paused #629 and held #801 remain as recorded.
+
+The new active capture-loss witness closes the bounded #1447/#1461 delivery. Both original INCOMPLETE records remain unchanged. Native Viewer numeric and GUI evidence predates current D0/Source3/Curve providers and is not current Root proof.
 
 ## Earlier owner instruction — retained history
 
@@ -620,9 +622,18 @@ This table is distinct from Verified local completion above. Current executed pa
 | [#1442](https://github.com/barocss/barocss/issues/1442) | `705ea16d17d23492900b92b3ff1e19e07125ef01` | Authored Line-width and extrusion graph; abstract Shell | [evidence](https://github.com/barocss/barocss/issues/1442#issuecomment-6105393202) | Scoped CLOSED; global integrated validation pending |
 | [#1443](https://github.com/barocss/barocss/issues/1443) | `f8a30694c299f47e49ec223fbb396382f7981c42` | Native Surface display poses and shared Source gizmo | [native evidence](https://github.com/barocss/barocss/issues/1443#issuecomment-6105415792) | Scoped CLOSED; global integrated validation pending |
 | [#1247](https://github.com/barocss/barocss/issues/1247) | `8acc6f43354abffdb58b7f9464a3373a80d0ad94` | Editable radial SVG manual example with frozen gradient export profile | [native evidence](https://github.com/barocss/barocss/issues/1247#issuecomment-6105396572) | Parent OPEN; manual increment only |
-| [#1447 + #1461](https://github.com/barocss/barocss/issues/1447) | `a82802642fb2f070b58326c6b3e2ef22b18ba64a` | Partial pointer-path code and retained failed-capture evidence | [native evidence](https://github.com/barocss/barocss/issues/674#issuecomment-6105455186) | Both OPEN; real lostpointercapture causal check UNPROVED |
+| [#1447 + #1461](https://github.com/barocss/barocss/issues/1447) | `a82802642fb2f070b58326c6b3e2ef22b18ba64a` | Partial pointer-path code and retained failed-capture evidence | [native evidence](https://github.com/barocss/barocss/issues/674#issuecomment-6105455186) | Original partial stage retained; later scoped CLOSED with2041a56f witness |
 | [#1460 Compiler](https://github.com/barocss/barocss/issues/1460) | `4dc211ada8bdba54cbb8f708362445b5148b31c5` | Opt-in v2 CSS digest; default v1 literal shape | [native evidence](https://github.com/barocss/barocss/issues/1460#issuecomment-6105449603) | Shared OPEN; owner-paused Runtime and combined validation |
 | [#1446](https://github.com/barocss/barocss/issues/1446) | `a7c0278cdc94fd5d0634609fa0860b3bc638855a` | Standalone CPU Split session, history and native files | [native evidence](https://github.com/barocss/barocss/issues/1446#issuecomment-6105461355) | Full OPEN; display/GL/selection/recovery pending |
+| [#1430](https://github.com/barocss/barocss/issues/1430) | `862d794661e2b2a575e1c9643c4535747dd3bfd6` | Viewer assembly context-loss retirement | [evidence](https://github.com/barocss/barocss/issues/1430#issuecomment-6105556226) | Scoped CLOSED; current Root integrated validation pending |
+| [#1453](https://github.com/barocss/barocss/issues/1453) | `4f93558d77c980fcb4e04ea21d76589466839c47` | Opt-in CAD Source3 quantity functions | [evidence](https://github.com/barocss/barocss/issues/1453#issuecomment-6105556615) | Scoped CLOSED; current Root integrated validation pending |
+| [#1418](https://github.com/barocss/barocss/issues/1418) | `da71aeda7fee8c1e7737c808d4a7974245bff92d` | Assembly host with adopted context-loss prerequisite | [evidence](https://github.com/barocss/barocss/issues/1418#issuecomment-6105603645) | Scoped CLOSED; current Root integrated validation pending |
+| [#1462](https://github.com/barocss/barocss/issues/1462) | `82344b023c9cea3e4857b454170c78682ef047b6` | Typed literal GPU Scene parameters; CPU compiler | [evidence](https://github.com/barocss/barocss/issues/1462#issuecomment-6105604058) | Scoped CLOSED; current Root integrated validation pending |
+| [#1461](https://github.com/barocss/barocss/issues/1461) | `2041a56f440242a02151ffd7dc39164eca0e7eaa` | Active native capture-loss cancellation evidence | [evidence](https://github.com/barocss/barocss/issues/1461#issuecomment-6105604876) | Scoped CLOSED; current Root integrated validation pending |
+| [#1421](https://github.com/barocss/barocss/issues/1421) | `022e060d88b4e6607f8439b3813c0c508f13eb04` | Authentic IGES file-open Viewer host | [evidence](https://github.com/barocss/barocss/issues/1421#issuecomment-6105605311) | Scoped CLOSED; current Root integrated validation pending |
+| [#1458](https://github.com/barocss/barocss/issues/1458) | `4941ad05cd9cdbae5b78f62ba393af1513d94c29` | Selected original native D0 Viewer consumer | [evidence](https://github.com/barocss/barocss/issues/1458#issuecomment-6105605724) | Scoped CLOSED; current Root integrated validation pending |
+| [#1247](https://github.com/barocss/barocss/issues/1247) | `953319f1596f55e6795acf25a692961bb03aa119` | Reusable float/color shader function guide | [evidence](https://github.com/barocss/barocss/issues/1247#issuecomment-6105556756) | Parent OPEN; bounded Manual increment only |
+| [#1464](https://github.com/barocss/barocss/issues/1464) | `de287be9a4e54bf4e919fdee3f350a6c67420136` | Document Curve interval controls and file workflow | [evidence](https://github.com/barocss/barocss/issues/1464#issuecomment-6105640994) | Scoped CLOSED; current Root integrated validation pending |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -2493,3 +2504,33 @@ The tracked continuation has 118 adopted scopes and 90 distinct bounded CLOSED I
 Each actual SHA was sent immediately to its author and Planner. Compiler availability was also sent to Runtime before the later verified human pause; no paused owner was woken after that direction. Root current-head acceptance remains pending under #1254/#674.
 
 Next 3D audits are existing CAD Source3 #1453, GPU literal Scene parameters #1462 and Viewer #1458 with its predecessor scopes. Existing source-backed Issues are available; no duplicate new Issue was created. Cleanup remains 34 preserved removals. No product publication occurred.
+
+## Nine further 3D deliveries — fixed de287be9 checkpoint
+
+Counts are 127 tracked adopted scopes and 99 distinct bounded CLOSED Issues, with 410 table rows/229 since 02bf0206/161 since c07e56a2. Nine real commits follow the previous a7c0278c fixed checkpoint. The shared #1460 Compiler/Runtime gate remains owner-paused, not closed.
+
+### Viewer dependency chain
+
+Exact order #1430 → #1418 → #1421 → #1458 is now available. Viewer retirement `862d7946` and assembly host `da71aeda` preserve the old noisy loss failures and later remaining-only source/published proof. Metadata Stage 0..32 and Apply 1..4 display remain distinct. Authentic file-open host `022e060d` reuses the existing aligned IGES importer without replaying its CAD ancestors. Selected original native D0 consumer `4941ad05` retains original failed Model/Motion, remaining-only source/published and physical-file records.
+
+Current D0 constant-coordinate restoration, Source3 compiler and GPU/Interop Curve admission guards differ from those native pins. Old numerical/GUI bits are not reclassified as current Root evidence. Code availability and later current-head qualification remain separate.
+
+### Source language stages
+
+CAD #1453 at `4f93558d` adds opt-in Source3 length/scalar functions, preserving old 0/1/2 controls. First four TS errors and flow NOT RUN are retained; the narrow type repair and same retry actual native/public flow are separate. It adds no document codec migration, general geometry or Solid proof.
+
+GPU #1462 at `82344b02` adds typed literal parameters with scalar/Scene-length/degree units. Scene length is not CAD mm. Original source spelling, unit and -0 text remain, while parameter.value normalizes to +0. Native CPU source/emitted/file/cold proof is separate from GL/frame/editor acceptance. Existing affine API/profile and current exports are preserved.
+
+### Qualified active capture-loss increment
+
+Canvas #1461 at `2041a56f` adds only four new evidence paths on unchanged original 22 code. Trusted gotpointercapture and native hasCapture true were observed before one native release; trusted lostpointercapture and target cancellation were observed at the same stage/pointer. Scene/history/asset/frame and terminal cleanup were retained. No synthetic loss, direct product cancellation, accepted producer or original file-flow replay occurred.
+
+Together with already adopted `a8280264` creation/edit/files/cleanup, this completes the bounded #1447/#1461 delivery. Both are CLOSED. Original INCOMPLETE_ORIGINAL_DRIVER and INCOMPLETE_NATIVE_LOSS_CAUSAL_CASE receipts remain immutable. The earlier pending-activation timeout explanation is still inference. This does not qualify every pointer/platform, WebGL loss or Root global acceptance.
+
+### Guide and Editor consumer
+
+Manual #1247 at `953319f1` adds a reusable float/color shader function example with frozen 363 profile 279 Git blobs. Actual focused CPU three RGB references, dev/prod controls/clock/report/reset/mobile and JPEG/build evidence remain. Catalog 39 is metadata, not 39 executed samples. Parent #1247 stays OPEN; no new IR/API/generation/Scene parameter or global gallery qualification is asserted.
+
+CAD Editor #1464 at `de287be9` allows genuine document OR matching Focus Curve interval controls. Original whole 16-object Source, 65 D0 stations, release history, actual native interval, refusal/UndoRedo and physical Download→fresh pickerOpen→re-edit→secondDownload records are retained from first source/public compiled GUI flows. Native degree 1..5, document display 1..3 and optional Focus 4-object/64KiB caps remain separate. The bounded leaf is CLOSED; full #1446/#1440 and global Root acceptance remain OPEN.
+
+Every actual merge SHA was sent immediately to its 3D author and Planner. Human-paused Render/Stream/Compiler/Runtime roles were not woken. No author build/browser/numerical campaign was replayed by Root. Cleanup remains 34 preserved removals; no product push or release occurred. Existing Canvas #1451 partial SVG arc evidence is next under audit, with old session-loss and cleanup debt preserved.
