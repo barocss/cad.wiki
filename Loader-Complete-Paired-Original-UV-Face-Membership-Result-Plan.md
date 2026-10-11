@@ -1,0 +1,78 @@
+[Issue #1527](https://github.com/barocss/barocss/issues/1527). Advance plan; native code available, reader unselected/unrun.
+
+# Read complete saved paired original-UV Face membership results
+
+## State and product need
+
+Advance plan. The native classifier is available. The Loader reader, author, private/public contract and functional acceptance are not selected or executed.
+
+A consumer must load the entire saved membership receipt and retain its authority. Existing #1517 reads original-A complementary Faces. #1525 reads original-B complementary Faces. #1505 reads their parent intersection. None reads the new request, 16 classifications, predicate proof and report. Reuse #1522 as the native provider. Fresh all-state searches found no matching Loader issue.
+
+Root manages this Issue and its Wiki plan. Integration alone adopts product deltas and edits shared develop/root/lock/policy. Planner receives new Issue and major results. Do not request a task assignment or Wiki edit from Planner.
+
+## Verified dependency and start conditions
+
+Native single parent `1d4caf5abd117916741444b561ee567fb5f3406f` → `cbdd54e4d80533387754d85b717a3a70d54ec0cf` is adopted at actual `92ce4d5ede41d99c8de0d7f65406ecf66cde11d2` → `94927a11dcba4fe0a1195abb4f6105346d7978b9`. Root's immutable Git audit verifies exactly five paths, three new files byte/mode equal, and the complete actual CAD index/README plus exact native suffixes. Evidence: `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1522-loader-exact-availability-audit.json`.
+
+The native author reports FIRST build0 and one source flow0 with 31 refusals. Those receipts are preserved; Loader did not rerun them. Code availability does not certify this consumer or integrated UI.
+
+Start after Root selects a clean, installed, integrated author that contains this exact provider. Record fixed parent, tracked file hashes, all current export maps, full README, Node22, no own DIST, and four original input pins. Publish the selected private contract in Issue AND Wiki before executable writers. Existing #1517 is the current implementation priority; this is a separate advance card. #1517/#1525 Loader entries are not native prerequisites: the native validator reconstructs and validates the full embedded parents itself.
+
+## Complete authority and meaning
+
+Use only the matching `validatePairedSurfaceUVFaceClassification(input: PairedSurfaceUVFaceResult): PairedSurfaceUVFaceReport`. It returns a separate REPORT, not the result. Its declared parameter is a Result, not unknown. Safe copying and schema checks precede the future reader's typed native call.
+
+- Result has exactly four fields: request, classifications, proof, report.
+- Request has exactly four fields: a, b, queries, options. Keep complete A/B Face results11, each complete intersection parent7, both original Sources, Models3+3 and siblings, World, both original UVs, child receipts, topology, observations and flags.
+- Query has exactly queryId, assetIndex, u, v. Query coordinates are original dimensionless UV values, not World XYZ.
+- Options are required evaluationId and maximumQueries16. No defaults.
+- Report discriminator is `barocss-paired-surface-uv-face-classification`, version0. Do not invent a root schema.
+- Native Query/Options/Report/Result types exist. Request is private; use `PairedSurfaceUVFaceResult['request']` instead of inventing an exported Request type.
+
+Source IDs and asset/object positions qualify repeated Model and Surface names. Keep original-A U[-1,.5], V[-.5,1.5] and original-B U[2,3.5], V[-.25,1.25]. The B affine map offset3/scale1 retains the shared original-A parameter. Preserve every query bit, rational predicate value, original/normalized parameter, stored degree4 evaluation proof, cut sign, null, source reference, Face ID and orientation.
+
+Each of 16 classifications stores window status and ordered boundary labels, cutRelation, and two Face outcomes inside/outside/boundary. Outside-window classification has priority. Exact cut and natural boundary equality uses no tolerance or World projection. Two edited B queries change membership after the real parent pole edit; A query outcomes remain unchanged. Preserve per-case authority rather than imposing cross-case equality. Orientation reversal changes orientation metadata while preserving membership; the owner reverse file is supporting DATA, not a third positive admission.
+
+UV Face membership does not certify occupied 3D material. Preserve true exact membership/full parents/original bits/orientation-independent flags and all false World-point membership, sewn manifold, Body/Solid, Boolean, physical area, global error, manufacturing and publication flags. Native predicate sampler/float counts0 are separate from real inherited parent validation work. Stored counters are DATA, not new consumer telemetry.
+
+## Four authentic input files
+
+Donor `/Users/user/.barocss-ai/v3/evidence-paired-uv-face-classification-cad2/demo-output`. Exactly four files total1,057,804B. Two whole results are positive admissions; two requests are comparison DATA. Each file has ten numeric negative zeros: eight in parent Models and two in q3. Preserve them with Object.is and signed JSON save. Keep lexical Sources and key/array order. Raw file SHA differs from the owner's runtime resultHash.
+
+| File | Bytes | Raw SHA256 |
+| --- | ---: | --- |
+| main-result.json | 276245 | 81d0c0bd5283674cf3d646fc5d7c7ed9fa2de8a7708d19c05c4c30f86a7a1b0c |
+| edited-result.json | 280787 | 5b50e0c733fea25c7e2fe2d927d97c33db6f779775d446af0da40c2ba40ea1fc |
+| main-request.json | 248201 | bff61f3e994f743e312ab4c18b9eda0238a2df6a0bb5bd2018f128460168b552 |
+| edited-request.json | 252571 | b478dc9c1690c9102509feacde5594fa15c561cb426ba0a1a6d90f5502c2ef93 |
+
+Root verified literal bytes/SHA/signs without native/codec execution. Receipt `1522-loader-original-literal-pins.json`. Saved MAIN cut relations are below5/on3/above4/not-applicable4; EDITED below7/on2/above3/not-applicable4. These are saved observations, not newly recomputed predicate results.
+
+## Proposed API and ownership
+
+Optional entry `@barocss/cad-interop/paired-surface-uv-face-classification-result`. Propose parse/readBaroCadPairedSurfaceUVFaceClassificationResult and actual Read/Error/diagnostic types. Read contains native, validationReport, profile, sourceText. Complete native and report are independent mutable values. Only truthful metadata is readonly/frozen. Source text is exact admitted text or null for owned input.
+
+Strict decode or safe own copy → exact four fields/report schema/version → one matching native call → separate report copy. Catch only the native call; preserve its real cause/context. Dedicated strict451 codec changes only selected family names/messages and raw UTF8/UTF16/canonical16MiB plus4M per-pass values. Other depth64/array8192/record64/string262144/key128 and number/Unicode/duplicate/descriptors/sign/alias/cycle rules stay unchanged. Native request8MiB/query16/coordinate bound10000/rational200k/8192bits/inherited Source caps stay unchanged. Aggregate cap edges remain untested until explicitly measured.
+
+Exactly ten proposed paths under `packages/barocss-cad-interop/`:
+
+1. src/paired-surface-uv-face-classification-result.ts
+2. src/paired-surface-uv-face-classification-result-json.ts
+3. examples/paired-surface-uv-face-classification-result-verify.mjs
+4. examples/paired-surface-uv-face-classification-result-contract.ts
+5. examples/paired-surface-uv-face-classification-result-data/main-result.json
+6. examples/paired-surface-uv-face-classification-result-data/edited-result.json
+7. examples/paired-surface-uv-face-classification-result-data/main-request.json
+8. examples/paired-surface-uv-face-classification-result-data/edited-request.json
+9. package.json — append only the optional entry; retain complete current maps
+10. README.md — append the bounded API, verified flow and limits
+
+No shared codec, CAD/kernel, root barrel, lock/policy or dependency change. No new classifier, serializer, URL/byte API, renderer or editor bridge.
+
+## Proof and completion criteria
+
+Private proposal: two complete originals; decode and independent A/B copies; one matching validator and independent report per result; full ordered Object.is/sign/ref/request comparison; two signed byte-exact saves and same-process cold decode with no new native calls. Freeze three same-shape MAIN controls with unchanged complete request: classifications[0].faces[0].classification inside→outside; proof.queries[0].cutSign -1→1; report.quality.worldPointMembershipCertified false→true. Save actual error class/code/message/context/cause before assertions. Native context uses phase/assetIndex/queryIndex/directCounts. Do not borrow another family's context or assume all causes are absent. Seven strict codec controls include getter0 and one fixed measured budget witness. Do not replay the producer's31-control campaign or regenerate queries.
+
+After actual private proof and a pure saved-file audit, freeze public names/profile/guards and counts. Run Source before own build, five affected gates, actual published JS and physical strict DTS with no source fallback and all current maps. A genuine fresh PID reads two actual saved files. Compare full native4/report/request/16 outcomes/proof/profile/sourceText/signs/errors/refsets between Source and emitted runs. Use real CAD indexed types; do not mirror DTOs. Preserve full maps/README/unowned hashes/live compiled files and exact parent→child plus first failure/repair in this Issue and one #674 record. Integration adoption is a separate exact commit check.
+
+Completion of a neutral reader does not close #1254/#674 composed screen/SaveOpen/recovery/context/lifetime. #801 remains HELD. Product push/PR/npm/deploy/release remain unauthorized.

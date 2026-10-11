@@ -1,3 +1,9 @@
+## Advance #1527: complete original-UV Face membership receipt
+
+[Issue1527](https://github.com/barocss/barocss/issues/1527), [detailed plan](Loader-Complete-Paired-Original-UV-Face-Membership-Result-Plan). Native1522 exact adoption92ce4d5e→94927a11 independently verified across5paths/new3bytes+mode/fullactualCADindexREADME. Preserve complete result4/request4/full A+B parents/16 queries/outcomes/exact predicate proof/report, original UV frames and orientation. Four authentic files1057804B eachretain10 numeric-0 values; literalRootpins verified. Planned optionalRead4/10paths/16MiB4M codec, actual8MiBnative request, private proof/error contexts/source→emitted/freshPID/type/scope acceptance and start conditions are specified. No duplicate:1517A Faces11/1525B Faces11/1505intersection7 are separate authorities. Native provider available; consumer author/functions UNSELECTED/UNRUN. Existing1517 private implementation remains current. Root manages roadmap and Issues; Planner receives new card/major result only. Composed1254/674pending/801HELD/no productpublication.
+
+---
+
 ## #1517 private contract selected before executable code
 
 [Selected private contract](Loader-Paired-Surface-UV-Split-Faces-Private-Selected-Contract) fixes installedclean92ce4d5e/13028trackedpins/51maps/fullREADME228928B, fullwhole11/taggedD1/bothSources/Models/UVs and REPORT-only validator. Root corrected original numeric-0 metadata before code: allfour frozenfiles eachretain4 signs, same297032B/SHA. Private population2originalwhole positives+3same-shape native+7codeccontrols,16MiB4Mcodec/512×8192RECORD quota, signed2byteexactsamecoldnative0, fullreference/retention/rawerrors/baseline and purefileaudit. Separate three writers, Root soleFIRST execution; allprivate/publicfunctionsunrun at publication. Actual1505 exactadoption91e6b7c9/CLOSED verified, composed1254/674pending/801HELD;1525Bremainsadvance. Parent stays earlier92ce,1505optionalentrynotaprerequisite.
