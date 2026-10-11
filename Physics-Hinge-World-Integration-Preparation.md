@@ -1,3 +1,13 @@
+## 2026-10-11: #1179 누락된 단계의 실행 계약 확정
+
+Root는 `d743c836`에서 누락 단계 계약과 실제 데이터 감사(SHA256 `80efbd1690a34af6f6a3cc8cf0902daee17a01fbd958516d8aa6380c59ef0fae`)를 먼저 기록했다. 에이전트 3개가 저장된 자료의 인증·부호 복원, 기존 소비자의 REST 완료 함수, 독립 참조와 로그 코드를 분리해 작성·검토한다. 새 소스 전체 고정과 실행 전 산출물 기록 전에는 계산하지 않는다.
+
+SOURCE genuine의 통과 기록은 그대로 사용한다. 후보나 독립 참조를 다시 호출하지 않는다. REST는 저장된 실제 출력과 raw로 실패한 독립 평가만 한 번 한다. 통과하면 원래 고정 입력의 case3..14를 진행한다. REST가 수치 불일치면 그 결과를 보존하고 다음 SOURCE 사례를 실행하지 않는다. 독립 참조가 답을 주지 않으면 실행 오류로 기록한다. 원래 실패 기록은 별도 자료로 유지한다.
+
+논리 SOURCE 사례 수와 새 호출 수를 나눠 기록한다. 전부 통과할 경우 과거 native2 + 새 native12 = 논리14, 과거 완료 참조1 + 새 참조13 = 완료14다. 원래 실패한 참조 요청1도 이력에 남는다. 아직 실행하지 않은 native guards·독립 protocol controls와 repeat·genuine compiled prefix는 각각 처음 실행한다. 전체 JSON/raw를 비교한 뒤에만 같은 자료의 저장 alias를 쓴다. 원래 build/types/548개 실제 산출물의 출처는 새 소비자 소스와 구분한다. 물리 모델·입력·cap·수치 기준은 그대로다.
+
+현재는 코드 작성 단계다. 전체14개 통과, World·Viewer·공개 엔진·발행 결과는 아직 없다.
+
 ## 2026-10-11: #1179 genuine 보고 의미 통과, REST 독립 참조 오류 보존
 
 원래 genuine 입력의 실제 첫 검사는 통과했다. 모터는 remembered0.8에서 차단됐고 j0이다. Projected B의 correction report KB=[0,0,0.032042209723911974]N·m·s가 strict0.01 cap을 넘었다. Copied report-ready callback은 한 번이며 cap 전 attempt.error=null이다. 실제 cap 오류와 독립 CAP_REFUSAL 결과가 일치한다. **Accepted output/World GO가 아니라 report 의미 검사1개의 통과다.**

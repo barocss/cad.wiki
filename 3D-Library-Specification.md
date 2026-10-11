@@ -1,3 +1,17 @@
+## #1383 Pixi3D private BEFORE-CODE 고정 — 2026-10-11
+
+## Current private source verification contract selected — 2026-10-11
+
+[Final before-code contract6104341238](https://github.com/barocss/barocss/issues/1383#issuecomment-6104341238), [selected Wiki contract](https://github.com/barocss/barocss/wiki/Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Private-Selected-Contract). Root selects exact immutable e7bd5b937b57fd3d0a7085975248824488ce0a0e /clean codex/issue-1383-qualified-body-pixi3d-private/12201tracked/current47/Node22installFIRST0/ownDISTabsent. Actual peer7.2.4/2.5.0; sixoriginal11288189B. Camera fixedF32/5273/Chrome loader-1383-private-first1/Read5/native8/one-neutral-pereligible. Privateprototype1+host3+runner1 disjoint externalwriters; RootFIRSTserial. Actual source/GPU/shader/U32/frame/lifetime UNRUN atselection; publicSDK/emitted/types stillseparatelatercontract.
+
+Fourwhole admissions MAINread→4guards→EDITEDparse→SINGLEparse→freshSINGLEparse→borrow→doublecleanup. Expected24sets/caller0/peak12/24isolatedFacechecks measured beforeclaims. Static18Faces non-edge-on is not realGPUproof. Public14path proposal amendment: observer.mjs replaces contract.ts, strictDTS source inline in verifier; no productcode yet. Originalcontexterrors/exactSignedfullnative/Sources/Model16+2/C0nullableD1/UVF64/U32 copiedonce .001 retained.
+
+Currentcomposed1254/674UNRUN;801HELD/publicationUNRUN. Root owns Wiki/roadmap and Issue, Planner onlymajorresults; no approvalgate.
+
+## Current native result — 2026-10-11
+
+Native ac2c051b→97054d8e, exact15files/712insertions; [actual Issue receipt](https://github.com/barocss/barocss/issues/1427#issuecomment-6104301812). SOURCE/emitted/strict188DTS/five gates passed. Pure savedartifact FIRST1 auditbaselinepathbug preserved, narrow audit repair/retry1PASS0 (8489Object.is/87negativezero). Native implementation complete; exact scoped adoption pending. Full currentcomposed1254/674 UI/SaveOpen/recovery UNRUN;801HELD/publicationUNRUN.
+
 ## 신규 #1444 saved paired Surface branch 계약 계획
 
 [상세계획](Loader-Complete-Paired-Surface-Intersection-Branch-Plan). 실제 CAD1426 adopt e7bd5b93/leaf faceeca2/51200B. 전체Result4/Request4/Options6/양쪽Source·Model3+3/originalUV/station·correction·chart·normal·tangent·report 유지. 원본whole3+actual1147editDATA2/221431B/11paths. Reader4MiB1M제안·existing2MiBcodec불변. sampled localbranch만: exacttrim/pcurve/turning/contact/topology/Body/Solid/globalcert 없음. Rootauthor/functionsUNSELECTEDUNRUN. 기존#1427/#1383우선, 코드전별도contract 필요.
