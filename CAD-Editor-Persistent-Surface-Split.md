@@ -37,3 +37,8 @@ Final independent verification after writers STOP: d9f454bd3a6bd251ced9d4108e432
 
 Completion: https://github.com/barocss/barocss/issues/1513#issuecomment-6107168717
 Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-surface-split/handoff-1513-db758ae6.json SHA256 a558c594acfc0c2cd484eb7cef5db93e5a007d427d578f8a8d634877df6013c2. ONE Integration delivery follows.
+
+
+## Actual local adoption — #1513
+
+Native a0baf526→db758ae6 adopted at e11deb7a5852121e7d06043e493ede68a801c6b0, actual first merge parent0b22889ba2bebcdacc04e92654c03f2245949512. Read-only fixed Git trees verify exact12 changed paths/allnativeownedblobs and1960protected unchanged across actualmerge. Separate adoption-locally-verified.json SHA14e5a423727e8218e50998d5680bebdbece4677b77d03ce16815d06ad3d0216b. Existing immutable nativehandoff/qualification remain unchanged; no gatereplay/routineACK/secondhandoff. Merged; integrationvalidationpending/currentRoot1254/674/recovery/release unrun. Next1515nativecomplete and1520ownedimplementation proceed without integrationwait.

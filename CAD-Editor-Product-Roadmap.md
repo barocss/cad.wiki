@@ -2787,3 +2787,8 @@ Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-object-labels/h
 ## Next Canvas reversed Curve copy — #1520
 
 1515native9a57f8dqualified/ONEhandoff delivered; actualadoption/integratedacceptance separate. ExistingNativewide reverse+wholevalidator FIRSTCPUa93b5271PASS2/actual0/fullboth72KModel16Sources/revs2&5retained/newSource232B independentassetbody. Before-code9paths/1967protected; private discretecommand/nativeparameterendpointdirection overlay/currentwholeViewport/atomicstructuralhistory/files. See [Reversed Curve copy](CAD-Editor-Reversed-Curve-Copy). Root4/React2/flow1/primary2 threehelpers; continuewithoutadoptionwait. NoSource-inplace reversal/automaticJoin/reparameterization/highdegree/Solid/currentRoot/release claim.
+
+
+## Actual local adoption — #1513
+
+Native a0baf526→db758ae6 adopted at e11deb7a5852121e7d06043e493ede68a801c6b0, actual first merge parent0b22889ba2bebcdacc04e92654c03f2245949512. Read-only fixed Git trees verify exact12 changed paths/allnativeownedblobs and1960protected unchanged across actualmerge. Separate adoption-locally-verified.json SHA14e5a423727e8218e50998d5680bebdbece4677b77d03ce16815d06ad3d0216b. Existing immutable nativehandoff/qualification remain unchanged; no gatereplay/routineACK/secondhandoff. Merged; integrationvalidationpending/currentRoot1254/674/recovery/release unrun. Next1515nativecomplete and1520ownedimplementation proceed without integrationwait.
