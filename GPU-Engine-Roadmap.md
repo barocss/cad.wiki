@@ -909,3 +909,8 @@ Immediatelynextowned calculationprobe usesactual1462nativeemittedprovider: indep
 ## Prepared1467 typed product coefficient child
 
 [1467](https://github.com/barocss/barocss/issues/1467) / [[GPU-Scene-Quantity-Products-Selected-Contract]] is PLANNED pending actual1462adoption/currentparent. Actual native1462probe manualradius1 admits; calc($extent * $gain) refusesTYPE[124,136]. Minimumtwo-reference multiplication atom only; scalar×scalar/scene-length/deg (eitherorder), no otheroperators/nesting/physicalconversion. Distinctopt-inAPI/profile/authoredAST, existingnumericScene2/shaders, oldliteralentry/profileunchanged, source/ranges/frozenownership/shared4096work+3productnodes/16params/1536uses/2MiB andONEfuturemanual-source/file/cold flow frozen beforecode. FivefutureGPU/examplepaths exact; no fakeAPIavailability orliteralflow replay. Native1462immutablehandoffcompleted, nextownedimplementationreadytransitionrequiresrealproviderreceipt; unrelatedconsumer/GL/Physics/Shell do notblocksource-stagework. CADSource3purefunctions are separatelyadopted4f93558d and remain distinctnativeunits/IR/kernel/ownership.
+
+
+##1462 codeadopted;1467 READY beforecode
+
+Actual82344b02 has allfive native4c863a2d blobs, rootauditonce/no passedgate replay. [[GPU-Scene-Quantity-Products-Selected-Contract]] transitionsREADY on realaccepted82344b02. Rootsharedtypedpipeline+publicbarrel/docs/evidence, separateproductwrapper/flow/auditor; exactfivepaths. OldliteralAPI staysliteral-only, newoptinproductAPI+distinctschema/profile131namespace. Native source authoring doesnotwaitforRootGL/pausedRenderUI; actualconsumerpause respectedonfuturehandoff.
