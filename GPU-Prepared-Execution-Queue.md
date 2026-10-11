@@ -2,6 +2,19 @@
 
 This page turns the roadmap into prepared work while runtime dependencies are pending. The order is chosen from actual readiness and ownership, not a fixed FIFO. A planning row is not an available API. Reuse linked cards; create a new card only for a missing bounded deliverable.
 
+## Execute GPU continuation checkpoint — 2026-10-11
+
+Root and three scoped helpers completed two independent bounded deliverables, with explicit disjoint file ownership and root-owned final evidence:
+
+- #1479 native directional light shader source: clean3833ded7→6c723297, native receipt6106059685, actual adoptionf86ed2ad from5fa4a4b5, exact five-blob read-only audit6106102295. FIRST build/syntax/ONE source/API/file/cold flow passed;22 admissions/34 refusals/22 cold. Once-only Integration and active Viewer handoffs delivered. CPU shader strings/ABI are available; GL program/upload/frame/lifetime and integrated UI remain separate. Retain `/Users/user/.barocss-ai/v3/wt/gpu-directional-light-shader-source` as an actual reused provider.
+- #1482 typed conditional Scene objects: cleanf86ed2ad→a0ea09c0, native receipt6106164235, once-only immutable Integration handoff delivered; actual Issue remains OPEN and adoption pending at this checkpoint. FIRST build passed; one static pre-flow diagnostic mismatch was repaired and affected rebuild passed. FIRST syntax/ONE source/API/file/cold flow passed;24 admissions/68 refusals/24 cold. No executed gate failure or flow retry. Retain `/Users/user/.barocss-ai/v3/wt/gpu-scene-conditional-object`, its pending handoff, branch, ignored build bytes and evidence.
+
+Immediately subsequent NEW mixed-generation controls pass manual composition through both existing entries with identical Scene2/shaders, and refuse combined repeat/conditional syntax. [[GPU-Scene-Bounded-Generation-Preparation]] records the concrete missing joint contracts and one future acceptance; stage PLANNED until actual1482 adoption and exact composition freeze. The language roadmap's current table now reflects actual delivered parameters, arithmetic, functions, repeats and native conditions. [[GPU-Native-Surface-UV01-Frame-Next-Preparation]] and the native light selected contract retain their independent graphics/provider/resource gates. Unrelated consumers do not block source authoring.
+
+Read-only cleanup inventory: managed attachment checkout paths `gpu-mixed-depth-1059/barocss`, `gpu-qualified-faces-1072/barocss`, and `gpu-degree4-section-1082/barocss` under `/Users/user/.codex/worktrees` are absent; each parent contains only `.codex-worktree-name`, no `.git`. Current clean/dirty/ignored checkout state cannot be established. No checkout, marker, attachment, archive, branch or proof was removed. Active/reused providers, pending deltas and original browser proof history remain retained; this is an inventory result, not a successful archive claim.
+
+Latest Integration checkout observed atddbd947b852fa709e91b2f7c9510c0061e35ce86 (#1475 adoption), while #1482 still has no adoption receipt. Do not replay producer gates or resend handed-off deltas on a timer. Held Render/Stream/Compiler/Runtime remain held; preserve original52215 denial/restoration evidence, user scenes, paused629, inherited render/kiosk and Release0.12.2. No product push, PR, release, new permanent Work, model or cadence change.
+
 ## Current queue and exact start gates
 
 | Card | Preparation already available | Missing start gate | Next owned deliverable | One implementing acceptance |
