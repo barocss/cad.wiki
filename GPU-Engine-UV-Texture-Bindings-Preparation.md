@@ -266,3 +266,45 @@ Sole Integration adopted the exact native87b2ad3f -> c576e045 aggregate at **b80
 Stage: **merged; integration validation pending**. Native source and final CPU/source/public-refusal/file/cold qualification remain complete. Actual merged build/device/modules/pipelines/uploads/render/pixels/physical generic pick/update/retention/loss/cleanup/screen/console/consumers/publication remain UNRUN. Generic fallback is UNSUPPORTED and1184 stays OPEN. First custody failure/unknown actor/shell continuation/repair are retained in the original receipts.
 
 The exact selected320x240 original files, source hashes, independent eight-window oracle, resource accounting and ordered acceptance sequence remain frozen in6108348385. The code dependency is now available at the actual adopted SHA; original-target browser policy restoration and server ownership remain concrete missing gates. Preserve1512 pending manual JSON/server52215/user tab and automatic denial. No alternate browser/tool/origin/port/HTTP retry, repeated owner question, held consumer wake or publication. No new source contract or consumer requirement justifies another grammar card at this checkpoint; completed preparation remains intact.
+
+
+---
+work_id: 1184
+artifact_type: selected_contract
+status: ready_for_build
+owner_role: Execute GPU
+source_request: Parallel implementation of the selected actual WebGPU acceptance example
+last_updated: 2026-10-11
+---
+
+## Existing #1184: runnable acceptance example preparation
+
+The adopted runtime b803640306acf130aeb6274df8ae12d6cda6f8d8 is available. The selected actual flow6108348385 currently has original files and an independent oracle but no reusable runnable example implementing its buttons, physical pointer event route, complete original files and downloadable observations. The earlier private1512 Surface UI uses a different runtime/fixture and cannot supply this generic proof. This is a concrete missing execution tool within existing1184, not a new GPU capability or duplicate grammar card. Direct owner requests parallel implementation now; original target policy and pending1512 proof remain preserved.
+
+### Exact ownership and compatibility
+
+Clean isolated branch codex/gpu-engineuv-webgpu-proof at /Users/user/.barocss-ai/v3/wt/gpu-engineuv-webgpu-proof from actual adopted b8036403. Exactly FOUR NEW paths under examples/gpu-scene: engine-uv-webgpu-proof-fixture.mjs (Root), engine-uv-webgpu-proof-client.mjs (B), engine-uv-webgpu-proof.mjs (C), engine-uv-webgpu-proof.md (Root). A independently assesses existing source cards and then audits the fixture/runner boundary read-only. No shared package/root/lock/manifest/policy or existing renderer/core/example edits. All workers are not alone and preserve other files. Root owns final evidence. No permanent Work.
+
+No public API/DTO/schema/version/frame/units/profile changes. The example calls actual public compileEngineUVTextureMaterial and mountEngineUVTextureWebGPUViewport/updateFrame/resize/readPixels/pick/select/dispose. Generic fallback remains unsupported. Original F64/signed-zero/CSS/UV/IDs/scene-unit authority and standard texture/output transfer remain as previously frozen. New JSON files are explicitly private example proof envelopes, not a public codec.
+
+### Shared example contract
+
+Pure fixture exports createEngineUVProofFixture(phase=0) and serializeEngineUVProofOriginals(value). Function returns fresh ordinary {phase,scene,textureBindings,authoredMaterials,options,oracle}. authoredMaterials entries {materialId,source,uniforms}; exact public options {width,height}. oracle {samples,background,identities,tolerance,resources}; sample {nodeId,center:[x,y],radius,rgba}; identity {point:[x,y],ref:null|{sceneId,nodeId,geometryId}}. All original files and initial predictions match6108348385; serialization preserves -0, rejects nonfinite values, has no shared product authority.
+
+Phases0..5: original320x240; left amount.75; additionally bottom-left image red64->96; additionally left source literal#204080->#102030; resize320x256; additionally hideleft_instance. Each derives afresh from exact initial originals. Independently derive windows/colors and logical resources from authored coefficients, not product evaluation or observed pixels. Eight initial radius1 windows and background/tolerance3RGB/alpha255 fixed before observations. Recompute and check every pixel-center UV on resized phases before API readback. Identity after hiding reflects only actual visible source ordering; original IDs remain unchanged. Invalid reference absent_image =>REFERENCE; near0 =>SCENE with nested actual scene CAMERA cause. No prepared frame/WGSL/private CPU import in fixture or client.
+
+### Browser client
+
+Plain DOM controls: initialize required WebGPU, read declared windows, next authored update/resize, hide selected source, refuse inputs and compare complete accepted frame, save complete originals, reopen a real user-selected saved file, dispose each actual viewport twice, download observation receipt. Separate current status, predicted windows and real observed results. Buttons are serialized; failed operations do not advance phase or generation. Initial physical pointer actions must hit both source-qualified refs and background; require event.isTrusted, convert observed DOM rect coordinates to backing pixels, then actual pick/select. Never accept CPU/bounds/programmatic select as physical-click proof. Hiding requires left_instance selected through an actual click.
+
+Complete original material IR is compiled from both complete CSS sources in the browser. On updates compare generation increments and retained originals. Refusals compare fullRGBA bytes, size/generation/selection and original triple. Files store complete signed scene/catalog/CSS/overrides/options/phase; reopen through File.text and real recompilation/mount, label same-page remount honestly. Local source files <=256KiB, downloadable receipt<=4MiB; bounded plain error/console details<=1024 characters each and maximum128 entries per log. No arbitrary imported script/HTML/eval/private prepared shortcut. Actual viewport references remain until double disposal status recorded; no null no-op proof. Physical driver cleanup/loss/lateGPUfailure/fresh browser remain unclaimed.
+
+Build-only manifest is read from ./manifest.json on actual future page; only declared same-origin assets. No external fetch. Preserve live errors/warnings in receipt with clear observed vs native console distinction. actualGPU startsfalse and becomestrue only after real required backend ready; stage-specific pass/fail/UNRUN fields prevent partial evidence being called completion. Receipt holds actual physical events, independent expected samples versus measured bytes, source metadata/generations/pixel digests, typed errors/causes, save/reopen/disposal observations and exact preparation manifest.
+
+### Runner and ONE offline source/file gate
+
+Node22 CLI ONLY --output ABS_FRESH --build-only; refuses existing output. It never serves or probes a port, starts a browser or accesses a GPU. Browser/ESM/es2022 bundle uses repository absWorkingDir, actual ordinary GPU source and explicit local CAD source alias. Audit all package source inputs against fixed b8036403 bytes, reject dist/node_modules provider fallback; record example input hashes separately. Output fixed index.html/client.mjs/manifest.json/oracle.json/original-scene.json/original-texture-bindings.json/original-authored-materials.json and two original CSS files. Manifest contains fixedparent/source graph and all asset byte/SHA256 pins, stagePREPARED_ONLY, actualGPUfalse. HTML contains only a module script and client-owned root; no source injection or assertion of runtime pass.
+
+Root runs affected new-example syntax/bundle and ONE fresh offline build/file flow: reopen exact signed originals, compare all initial byte pins with existing saved originals, check all six independently constructed phases/oracle UV windows/resource arithmetic and exact package graph against b803, verify output asset hashes/whitelist and absence of server/browser/device side effects. No package rebuild or old producer correctness campaign. This proves runnable assets/source/file preparation ONLY. Actual same-target device/screen/physical selection/pixels/refusal/file-remount/disposal and integration acceptance stay UNRUN until genuinely executed. Preserve first failures/repairs, exact clean parent/head and immutable handoff once.
+
+Original1512 manual JSON/server52215/user tab and automatic policy denial remain untouched. No browser retry/tool/origin/port/CLI/CDP/proxy workaround. Future serving requires restored actual original-target policy and server ownership coordination. No product merge/push/PR/release/publication, model or cadence change. Existing #1184 remains open; no new Issue/Planner creation notice.
