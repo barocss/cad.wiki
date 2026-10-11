@@ -1,5 +1,13 @@
 # CAD Product Roadmap
 
+## Root native checkpoint — original B complementary Faces, 2026-10-11 09:09 UTC
+
+[#1519 native receipt](https://github.com/barocss/barocss/issues/1519#issuecomment-6107432486) qualifies immutable `67f8a943bcc2e2eeb3361ca9752eb4ef97aa427c` → `1d4caf5abd117916741444b561ee567fb5f3406f`. Root's bounded read-only audit matched five native modes/blobs and 59 artifact sizes/hashes. FIRST affected build and one actual source/API/file/cold lifecycle passed (0/0), without repair or replay. Full paired A/B Sources, Models and both UVs remain. Original B XZ complementary Faces bind Model8/6V/7E/2F/8Uses; all seven stored World/UV/original-B compositions have exact zero residual. Shared cut keeps UA[-1,.5], natural boundaries keep UB[2,3.5].
+
+Actual A edit changes the B cut while original B remains exact. UV areas 3/4 + 3/2 = 9/4 and 4083/5120 + 7437/5120 = 9/4 are dimensionless, not physical area. Each case has 105 root D1 evaluations/zero refusals; each inherited interval separately retains 12 attempts, 11 evaluations and one actual C0 refusal. Negative-map parent admission then child SUPPORT, precision proof refusal and earlier full-domain parent refusal retain real causes. There are 35 refusals, 18 owned controls and getter0; aggregate/work/ownership cap witnesses remain untested.
+
+Status: **native qualified; serial adoption and named consumers pending**. CAD2 delivered native availability to GPU, Loader and Integration once; tool delivery is not consumer acceptance. This completes only original-B complementary embedded disks on the declared proper window. Sewing, Body/Solid, physical volume and material Boolean remain open under #535/#536/#537. All 129 requirements and eight stages, including later fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange, remain intact. No duplicate Issue or producer campaign is needed; WebGPU priority remains.
+
 ## Root direction checkpoint — original B paired Faces, 2026-10-11 08:59 UTC
 
 CAD2 selected existing [#1519](https://github.com/barocss/barocss/issues/1519) and published its [before-code contract](https://github.com/barocss/barocss/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). It advances the original UV trim/split Face stage after adopted A-side #1511: actual original B XZ projection, positive original UB map, two complementary embedded Faces and native parameter binding. Shared cut remains parameterized by UA; B boundary Curves retain UB. Full original A/B sources, Models and both UVs remain authority. Static UV fractions are dimensionless diagnostics; native build/flow is unrun at this checkpoint.
