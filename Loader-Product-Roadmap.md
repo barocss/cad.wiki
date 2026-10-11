@@ -1,3 +1,19 @@
+## #1383 preserved checkpoint and resumed artifact work — 2026-10-11
+
+Actual private author **e7bd5b937b57fd3d0a7085975248824488ce0a0e**, clean codex/issue-1383-qualified-body-pixi3d-private/12201tracked/current47maps/ownCAD+InteropDISTabsent. All product paths remain unchanged; private code is external. Before-code contract6104341238/Wikib2838d95 remains authoritative.
+
+Root actual first SOURCE attempt reached server-ready but browser module linking failed: Vite optimizeDeps could not resolve two peers from the external root; the raw url module lacked named format export. DataGET0/disabledUI/host-native-GPU acceptance UNRUN in that attempt. Requested Vite SIGTERM returned code143/signalnull and the initial supervisor rejected it. Own CLI generated two untracked logs, so after-clean inspection also failed. First logs/reviews/sources remain intact. Root moved ONLY its two generated CLI files outside the author, byte/SHA exact, then separately verified all12201trackedSHA/full47manifest/fiveprivatepins unchanged. No root policy/ignore edits.
+
+Narrow repairs: actual managed Vite root plus exact external HTML mount/normal transformIndexHtml; no package aliases or ownDIST fallback. Only actual owned Root-requested SIGTERM permits Vite code143; fresh browser-session metadata validated. Browser capture cwd moved outside product. Earlier static findings (Sphere arguments, extraction finally, child-outcome race, descriptor-vs-active-shader reporting) and original source revisions are preserved.
+
+Root actual SOURCE **retry1** used fresh headed Chrome **loader-1383-private-retry1/PID20266**, source serverPID20123, at evidence-body-mesh-pixi3d-loader-plan/1383-private-source-retry1. Ordered MAIN→guards→EDITED→SINGLE→freshSINGLE→borrow→cleanup1→cleanup2 completed, errornull. Four eligible whole admissions; fourroots/24originalMesh+geometry+material sets/peak12/live0, everyoriginaldelegateonce/callback5, caller8resource counts0/hostRTdestroy1. Four guards JSON/INPUT/INPUT/OWNED retained entire accepted native/CPU/target/frame, getter0. Genuine WebGL2 U32drawtype5125/indexbuffer-program association, linked program/real active attributes and separate normalbuffer evidence were measured. All24 isolated Face contributions (18unique originalFaces+cold6) had positive pixels/nonedgeon; restoration/fullRGBA checks passed. MAIN/EDITED/CLEANUP PNGs saved AND viewed. Cold completeRead equality is actual host witness; full coldRead is not separately duplicated in the export, while cold targets and frames are saved in full.
+
+Complete real browser evidence download **47136011B SHA cbd1f9a0a42b0fcfac3820a9dc6930f4a35aa6ca73267b84631ec1a3e683aed1**. Three complete normative Read5/native8/request/report/profile/sourceText/projection and three signednative strings; four complete target sets, nativeUV/remaps/gaps and six fullRGBA buffers. Final console errors0/warnings1 (actual no-stencil context warning; masks not exercised), runtime/GLerrors0. Own browser and exact supervisor closed; runnerexit0/actual requestedVite143. No passed browser/provider/firstgate replay.
+
+Subagents stopped on account usage exhaustion while starting pure saved-file audits/public prose. Following the supported owner continuation relay, Root rechecked clean local Git/current Issue/Wiki, preserved all passed files/firstfailures, and resumed three disjoint lanes: native/CPU saved-file audit author, graphics/frame saved-file audit author, public contract draft. Root will run the two pure audits serially after grammar/static review. **Those audits are pending; public SDK/author/profile/types/maps/README/emitted/DTS and public-browser acceptance remain UNSELECTED/UNRUN.** Private browser success is not public/package acceptance. Issue remains OPEN; current1254/674composedUNRUN,801HELD; no productpush/PR/npm/release.
+
+Historical selected contract follows.
+
 ## #1427 bounded completion: exact local adoption verified
 
 Native **ac2c051bb7b0ae0eddda27eaaf3b0130d6bd54bc → 97054d8ee460eaa0c428adbaf95086d8b2fafc50**. Actual local adoption **ff21085e2a7394ebb54056f675c64123e8da4365 → 515aabfe4b848f9eb6e9e45ba94b1e21724bfce7**. Root inspected immutable Git blobs: exact15path delta,13new files byte-exact, ALL47development/published maps retained→48, othermanifest fields unchanged, FULL218457B README prefix+exact1899B suffix. Actualaudit1427-public-exact-adoption-audit.json. Integration reported scoped adoption; transport stream failure did not replay product work.
@@ -12,9 +28,9 @@ Historical pending and before-code records below remain as history.
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **16개**다. 기능 Issue 9개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
-최근 완료: #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
+최근 완료: #1427 Source Line width Face 전체 reader, #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 최근 병렬 작업
 
@@ -40,7 +56,7 @@ flowchart LR
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
 | 1 | [#1427 complete saved Source Line width Face](https://github.com/barocss/barocss/issues/1427) | bounded 완료, exact adoption515aabfe 확인 | whole7필드 결과3개·request/coldModel DATA6개 | actualCAD1417 native6817bbae/adopt07dcddff/leaf6ab8d35e/9pins75408B/15paths. Model3·3·5와원본/ruled/Facesource 구분. width5→8forward·별도reverse. actualprivateauthor6e6/12162/current46/install0/ownDIST없음/9pins. actualpublicparentac2c/47→48maps/15paths/native97054d8e. SOURCE/emitted/188DTS/5gates0; pureauditFIRST1→retry1PASS0. actualadopt ff21085e→515aabfe pureGit 확인; 현재composed1254/674 UNRUN |
-| 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | private 계약 고정·병렬 작성 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | actualprivateauthore7bd5b93/12201tracked/current47/Node22install0/ownDIST없음. peer7.2.4/2.5.0 설치 확인. 최종6104341238/43904B d929e4fa/카메라·컨텍스트·5externalpaths·24isolatedFace 계약 고정. source/GPU FIRST와 공개 실행 UNRUN |
+| 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | private Source browser retry1 통과; 파일 감사 병렬 진행 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | actualprivateauthore7bd5b93/12201tracked/current47/Node22install0/ownDIST없음. peer7.2.4/2.5.0 설치 확인. 최종6104341238/43904B d929e4fa/카메라·컨텍스트·5externalpaths·24isolatedFace 계약 고정. FIRST dependency linking 실패 보존→retry1 실제4admissions/24Faces/24sets peak12live0/47MB 전체저장; pureaudit pending/publicUNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
 | 5 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
