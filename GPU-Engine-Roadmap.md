@@ -945,3 +945,10 @@ Immutablehandoff delivered onceIntegration+actualRenderconsumer afterlatesthuman
 Actual1445consumer6105683890 now supplies NativeCanvas1049/source/lightIDs/worldYup/linearRGB/relativeintensity choices. [[GPU-Native-Directional-Lights-Selected-Contract]]/[1472](https://github.com/barocss/barocss/issues/1472) chooses boundedCPUcatalogstage fromaccepted0a7b174a, independent1470nativecodeadoption. Newauthoredsourceauthority/copies+normalizeddirections with0..4disabledincluded, sourceId/revisiontags and4paths; hostjoinsnativeTEN/currentframe separately. ExistingMeshLighting internalcontrolvalid, newlightinventoryactualrefused, no3Drendererretag orpublishedavailability.
 
 Pausecorrection: Integration supplies lateroriginalhumanpause records01a12940-ca9f/caf3 afterolderRendercontinueturn01a1293f. Root1470readturn1hadshownoldresume/activestate; thatisnotsufficienttorevokealaterpause. PreserveRender/Stream/Compiler/Runtimeholduntilneweroriginalhumanresume. Prior1470handoffwasdeliveredonce; nativeCPUproofunchanged. New1472consumerreceiptsstaycanonicalIssues/Wikiwithoutwakingheldlanes; GPU3Dcontinuationindependent.
+
+
+##1470 actualadoption audit;1472 firstbuild
+
+ActualIntegrationb98440be59489edf354e9d4de76777cd4319833b hasparent0a7b174a and ALL FIVE exactnative6f41cdd0 pathblobs. Rootreadonlyaudit[6105807454](https://github.com/barocss/barocss/issues/1470#issuecomment-6105807454) preservedfirstaudit1: incorrectnativeancestorassertiononserialadoption. Repairedonlyauditusingactualparent/blobs; no product/API/build/flow replay. NativeheadisNOTancestorofadoption, codepreservationnotconflatedwithGitmergetopology. CPUcodeavailable; actualintegratedGL/editor/file/TEN/lifetime/publicationpending. Originalhumanpausecorrection6105797983 preserved.
+
+1472exactcore/barrel/manualbuiltFIRST0/992.4KiB. ONEnewcatalogfile/coldflow andindependentstaticreviewinprogress; not yetnativecompletion/adoption/rendering. Coreworker/flowworker/privateauditor have disjointownedpaths; rootfinalevidence. ActualsourceID/currentTENjoinremainhostresponsibility, no shader/renderer supportinferred.
