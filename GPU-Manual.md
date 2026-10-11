@@ -1,5 +1,11 @@
 # GPU feature manual
 
+## Actual human initial rendering and selection — 2026-10-11
+
+[#1512 human receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107700919) records the owner using the original Codex in-app browser at127.0.0.1:52215. Pinned native `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` and audited adoption `0b22889ba2bebcdacc04e92654c03f2245949512` produced primary WebGPU ready/generation1 and explicit WebGL2 ready/generation1. Saved screenshots visibly show the same original gray Surface in both canvases. Six trusted actual identity hits select `material_authoring_native/original_rational_panel`; seven later trusted background misses clear to null. Host Clear is recorded separately. Root's read-only audit matched both complete pasted outputs, all three screenshot hashes and served asset hashes; it inspected the saved images without navigating or probing the target.
+
+This qualifies bounded initial mount, visible rendering and physical Surface selection/background clear from human-driven evidence. Reported limits are browser values, not Root device queries or saturation tests. The blank third canvas is not fallback proof. Raw pixel/tolerance, parameter/material/camera/light/pose updates, resize/invalid-frame retention, original-file reopen/recompile/remount, genuine startup fallback, loss/late failure, lifetime/driver cleanup, fresh browser and named consumers remain UNRUN. Automated same-target policy denial and the separate relay HEAD refusal remain preserved; successful manual use does not restore automated access. #1512/milestone1 stay OPEN, default/profile/support remain unchanged and publication is unqualified. Earlier static UNRUN banners and dated status blocks are preparation history; these exact observed stages are now qualified.
+
 ## Current indexed RoundedBox function — 2026-10-11
 
 [Usage, example and actual limits](GPU-RoundedBox-Geometry): #1414 is locally adopted at d48d9728 with native CPU/Scene/ray/source/file evidence. Original parameters, sampled triangle authority and mutable execution buffers remain separate. Actual rendered consumer and full validation are not complete; Render #1236 needs its own parameter profile. This current entry adds no build or browser campaign.
