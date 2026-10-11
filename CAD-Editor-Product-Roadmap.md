@@ -2630,3 +2630,21 @@ Next independent candidate is body-only original Curve/Surface Move: existing na
 ## #1483 body-only Move before-code freeze
 
 Actual adopted ddbd947b parent, exact eight owned paths with disjoint Root/session/React/flow ownership. See [Body-only Move](CAD-Editor-Body-Only-Move). Existing native affine/Source translation is reused; control-hull box center is display-only, no new pivot/kernel. Contract fixes one final source/public compiled Canvas/file flow and preserves all previous receipts. Full Solid1446, highdegree1440 and Root acceptance remain separate.
+
+
+## #1483 body-only Move native completion
+
+Actually adopted parentddbd947b -> clean native5f3e5105f803e6f3da8bcb070e2859f6e7306d29, two commits/eight owned paths/1933 protected unchanged. Existing native whole Source translation now accepts logical Body without pole; actual bounds box center is display-only. Curve axis and Surface plane captures/held accepted frame/one history/UndoRedo/nullpole/native zeroNoOp/refusal/foreignraw/Escape/hiddenfields/layout/nativeDownload/coldfreshboundary/re-Move/secondfile verified. FIRST three builds0; final headedsource002 + FIRSTpubliccompiled001 eachPASS5/actualprocess0/no pageErrors/same cleanchild,12runtime11decl/consumer0/nofallback. Firstsource001 nonexistentSurfaceaxis test selector preserved; sole latercommit fixesrunnerbutton only, allsevenbuiltproductbytes unchanged. Independent verification0c552c4a confirms all389source/396output SDKhashes, SDKreceiptf2917268.74 Editorfiles1109186B preserved/secondreadmatch. Source1705e886/compiledaed6aacb; both modes'files287ea1a3/aebfc5b1 exact. See [Body-only Move](CAD-Editor-Body-Only-Move). Native ready for one Integration handoff; actual adoption/currentRoot1254/674/release remain separate. GeneralSolid1446/degree1440 adapters and denied1119/1183 retain actual boundaries. Parallel read-only next-ready modeling assessment continues without replaying passed gates.
+
+
+#1483 final immutable verification receipt is SHA256 55adecdd1b42c02c08713aa19cfbcc642ac318082078dff69f07e31aa0de4d28 after verifier confirmed actual process exits0 and stopped writing. Earlier paragraph's0c552c4a was an intermediate snapshot captured during artifact writing, not the delivered verification hash. Native code/gates unchanged. Immutable handoff-1483-5f3e5105.json SHA25609fc625fabb0cdeaeefa3515ada8d12a6adde043f4ff26dbeeb151b9aa662888 captures the final55adecdd receipt. Completion https://github.com/barocss/barocss/issues/1483#issuecomment-6106274373.
+
+
+## #1483 actual local adoption
+
+Native ddbd947b ->5f3e5105 was adopted at120e4e1b43e0771bff8f18675879ebdbce47e4ad, actualmergeparent9bd8d1c47cb7f00fff006074c2e14c00a0e44610. Read-only reconciliation confirms exactly eight mergepaths and all eight nativeblobs;1933protected paths unchanged across actualmerge. Original native receipts/handoff retained and no gate replay. Localadoption receipt09ac0049ce60f2ec71ab0b7a28908e0798b75e24bc13598cbe8d99fbbc0060eb. Stage merged; integration validation pending. CurrentRoot1254/674/recovery/release remain separate. Owned clean authorcheckout remains at5f3e5105; no reset/rebase of active authors. Next C0 Curve join external existing-capability probe is underway before any productfreeze/code. Higher-degree and wholeSolid display adapters remain actual dependencies.
+
+
+## #1491 persistent native Curve Join before-code freeze
+
+Existing667join/wholevalidator and actual nativecapacityreadinessPASS3, preservedfirstpreNativepathfailure; originaltwoSource72K/Model16 each retained/newthirdCurveassetbody/wholeDoc+codecreconstruction. Actualadopted120e4e1b parent, exactlynineownedpaths/disjointRoot/React/fixtureflow/primaryownership. See [Persistent Curve Join](CAD-Editor-Persistent-Curve-Join). C0independentsnapshot only, parentSourcesnotreplacementauthority, noSolid/highdegreeadapter/globalcertclaim. Onefrozenfinalsource/public/fileflow andoldproofs/mapsprotected.

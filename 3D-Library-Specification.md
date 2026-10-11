@@ -1,3 +1,19 @@
+## #1450 private contract selected before code
+
+Existing Issue1450 now selects fixedparent ddbd947b852fa709e91b2f7c9510c0061e35ce86, clean installed source-onlyauthor12868/full49/noDIST. [Private selected contract](Loader-Translated-Strip-Plane-Split-Private-Selected-Contract): wholeResult6/report-only,8originals5688499B/2positive+DATA6, dedicated12MiB4M strictcodec and4native+7codec controls. Preserve source-qualified original and two output Bodies/proofs/topology/numeric signs. Exact per-original ordered preservation is separate from key-membership Object.is DATA association because actual saved association keys have different order; no normalization.
+
+Root publishes IssueANDWiki before executable writers, then disjoint codec/consumer/runner and independent static review; Root executes FIRST serially. Private/public functions remain UNRUN at selection. #1444 exactadopt98fa9c1e scopedCLOSED/530compiledkept; #1487 dependencyavailable/planned; #801HELD/composed1254/674UNRUN. OpenLoader15=8feature+7test.
+
+## #1444 scoped adoption complete; integrated qualification pending
+
+Native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580** adopted at actual local **8c2f2985b32ccbbf80e82e684810489a930ec796 → 98fa9c1eb0a61224dfb8dab636e2bea100621af9**. Issue CLOSED 2026-10-11T06:31:20Z, [Integration closure](https://github.com/barocss/barocss/issues/1444#issuecomment-6106266871).
+
+Root pure immutable-Git audit verified exact11-path delta, all9 new files byte-exact, full current49 development/published maps preserved→50 with one actual matching pair, every other manifest field preserved, full currentREADME222680B plus exact2439B suffix SHA3c5a63ad. No successful runtime/build/type/codec/native/browser flow was replayed. Author Source/emitted FIRST0, five affected FIRST gates0, 192publishedDTS and 530compiledfiles remain the original bounded receipts. Original private comparison-key audit FIRST1 and comparison-only retry1 remain preserved.
+
+The complete original Result4 and independent REPORT copy are code-available. Current composed#1254/#674 UI/SaveOpen/recovery qualification remains UNRUN; #801HELD. No productpush/PR/npm/deploy/release. Root updates the Loader contract/spec/roadmap directly. Next existing#1450 fixedauthor ddbd947/12868tracked/full49/noDIST/installFIRST0 is preparing its private selected contract; #1487 is planned with available native1474.
+
+Older pending headers below are immutable stage history.
+
 ## Native1474 dependency available — reader still unselected
 
 Actual local Integration **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → cfd3e827e4656a3cfa9eeee7c68e7452940fe634**, native **823bb697064a3e45edcfa14138bbd31e74a6889b → 2e85f26a8398ea2004df00b61b915811d212f89e**. Root pure Git verified exact5path delta and three new CAD/internal/demo blobs byte-exact. Integration/Planner supplied scoped append-only aggregate/index README reconciliation receipt separately.

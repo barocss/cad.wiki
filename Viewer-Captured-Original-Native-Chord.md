@@ -1,3 +1,26 @@
+## Current #1466 exact source adoption independently qualified
+
+[Independent receipt6106325930](https://github.com/barocss/barocss/issues/1466#issuecomment-6106325930)
+
+## Independent #1466 exact source adoption qualification
+
+Actual SoleIntegration **9bd8d1c47cb7f00fff006074c2e14c00a0e44610**, direct parent38e3dc1dfda2f034a1a8fcc69275a2ced70db6aa, independently matches native **1e86fc104918488a497f9734220ab65bc0edd41c → 0a65381e6071e1f8f7664d4a59f7f3f0e28f3b8b**.
+
+All FOUR exact NativeReplacement example paths246+/5- have matching native/adopted base blobs, matching child blobs, ordered added/removed lines and added/removed multisets. At fixed current120e4e1b43e0771bff8f18675879ebdbce47e4ad all four child blobs remain exact. New captured-native-chord.js was absent in both bases. No provider/dependency/history replay.
+
+Thirty-three original native evidence hashes independently reread and exact. The original qualified11source/15refusals, compiledphysical3, source+compiled actualloss and compiledfatal two-error FIRST receipts remain unchanged; they were not rerun. Old1458 failure/remaining-only history remains separate.
+
+The SECOND captured point pair calls ONE existing public Viewer.measureNativePoints, intentionally committing nativeMeasurement cache; it is not whole-SDK-readonly. FIRST/nextFIRST/Reset do not call that SDK measurement. Full current Source0/Model/ref/fresh original D0/domain qualification, complete copied records/public payload, validzero, source vs view lifetime, success-only File invalidation, retained CPU after loss/unavailable and local disposed guards remain exact.
+
+The adoption preserves all current provider files. Current CAD1217 math/D1 constant restoration and stricter GPU Curve guards differ from the author proof provider epoch. CurrentRoot numerical/emitted/build/UI/File/recovery/graphics/release acceptance under1254/674 is separate and unrun in this audit. Source signature compatibility is not numerical/graphics acceptance. No build/browser/product mutation or author campaign replay was performed.
+
+GitHub #1466 is already CLOSED by Integration. This is independent source-scoped confirmation; no reopen/reclose. #1473/#1480 remain separately qualified native implementations with exact source-adoption checks pending until an actual merge exists.
+
+Private evidence: `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1480/adopted-1466-qualified.json` plus core/host independent reviews. Protected shared Render manifest/kiosk WIP and clean own ef14d658 remain unchanged.
+
+
+## Earlier native and before-code records
+
 # Viewer captured original native chord
 
 ## Qualified native completion and source adoption status — 2026-10-11

@@ -1,3 +1,26 @@
+## Current #1473 exact source adoption independently qualified
+
+[Independent receipt6106338002](https://github.com/barocss/barocss/issues/1473#issuecomment-6106338002)
+
+## Independent #1473 exact source adoption qualification
+
+Actual SoleIntegration **336398f211c02119282ebb568c4582af23087302**, direct parent120e4e1b43e0771bff8f18675879ebdbce47e4ad, independently matches native **0a65381e6071e1f8f7664d4a59f7f3f0e28f3b8b → f4a5358f58e9793cbf024304a94e5ed35da1e74e**.
+
+All FOUR exact NativeReplacement example paths194+/6- match native/adopted base and child blobs, ordered added/removed lines and their multisets. New selected-native-derivatives.js was absent in both bases. Thirty-five original native artifact hashes independently reread and exact. All seven pinned current provider/old-helper paths are preserved across this adoption. No provider/dependency/history replay.
+
+At fixed current9ee8bfcee69b977560c942f79ab1ae0c9cb4cc84, the derivative helper remains exact. Shared app/HTML/README have the separately adopted #1480 native successor, so ALL FOUR current blobs are not claimed equal to #1473 child. The exact #1473 adoption at336398f2 and subsequent #1480 native delta are checked separately.
+
+The report copies the whole public rawD1 point/du/dv or point/derivative at original SurfaceUV/Curve t, with full Source0/Model/ref/domain/parameter pins. mm per original dimensionless parameter, no normalization/displaytransform/D2/solver/cache/GPU write. Rawzero is valid; C0 native derivative errors pass unchanged. Currentselection/fullsource/mode/hide/Clear/Dispose lifetimes, same-current failure retention, success-only knownsameFile clear, retained CPU query after loss/unavailable and localdisposed-beforeViewer read remain exact.
+
+Original source FIRST8normal14refusals then collapsedFloat32 constant-Curve fixture refusal is immutable. That complete candidate was correctly refused before Viewer admission. A new authentic complete stationary198-byte Curve was first publicly preflighted and admitted; only failedzero and previously unrun samepage tail resumed2cases1refusal. Wrong remaining filename ENOENT and unexecuted physical assumptions remain preserved; no product repair or prefix replay. Source composite10normal15refusals, compiledphysical4 and source+compiled actualLoss/properfatal native proofs retain their original author provider epoch. Technical JSON text equality is distinct from native Object.is; no signedzero JSON certificate.
+
+Current CAD1217 constantD0/D1+0 and stricter GPU Curve guards differ from author proof. This source adoption does not certify currentRoot1254/674 emitted/build/numerical/UI/File/recovery/graphics/release. No current flow or build was run in this audit. No inherited shared Render/kiosk WIP edit, author replay or external completion task reply.
+
+GitHub #1473 is already CLOSED by Integration; no reopen/reclose. Private evidence `/Users/user/.barocss-ai/v3/evidence-viewer-next-after-1480/adopted-1473-qualified.json` and bounded independent core review. Native receipt6105918557 remains unchanged.
+
+
+## Earlier native and before-code records
+
 ## #1473 selected original raw D1 properties — qualified native composite complete
 
 [Qualified receipt6105918557](https://github.com/barocss/barocss/issues/1473#issuecomment-6105918557) binds clean **f4a5358f58e9793cbf024304a94e5ed35da1e74e**, direct1466native0a65381e. EXACT FOUR NativeReplacement example paths194+/6-: newselected-native-derivatives.js/appHTMLREADME. BEFORE1473/Wiki98438e0088 froze source/Model/currentselection/inputfirst strictcopies/onepublicD1/rawresult/UIlifetimes. No SDK/provider/renderer/oldhelper changes. Existing517otherGPU/CADworkspace/Face/editor derivatives remain distinct.
