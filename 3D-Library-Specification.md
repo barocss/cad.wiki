@@ -2223,3 +2223,19 @@ Artifacts: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-
 Sole Integration reconciles ONLY exact14path native delta. Current local44maps already include Babylon1382; keep all current paths and add Loft once→45, preserve complete README with exact suffix. Actual adoption is **pending**, Issue remains OPEN until bounded exact adoption record. Current composed #1254/#674 UI/SaveOpen/recovery is UNRUN/pending separately. Renderer-free CPU reader has no browser claim; no general Loft/Solid/global-shape certificate or publication claim.
 
 Next independent existing #1397 Curve interval public reader: actual clean parent0f49268ae9be87debb3a8c290c34ab6189b8f762/current44maps/12102trackedSHA/Node22offlinefrozeninstall0/newmanagedbranch prepared. Public contract and independent review precede code; no duplicate Issue. #1415 complete saved IGES result planned with detailed Wiki. #801 HELD.
+
+
+## #1397 selected public full interval reader before code
+
+[Final before-code contract](https://github.com/barocss/barocss/issues/1397#issuecomment-6103461745), [detailed specification](Loader-Complete-Source-Curve-Interval-Extraction-Plan). Actualauthor0f49268/14paths/44→45maps; full8native fields retained and actual matching validator REPORT copied independently; exactRead4/native mutable/profiledeepreadonly. Literal8files203603B; oracle2/editor2 are DATA. Dedicated2MiB1M codec59bd unchanged, minuszero/endpoints/sourcebits and nullableD1 retained. Plannedprimary12+actualnewPID4 success,15refusals/31attempts19eligible/66+6runtimepairs. Missing-fieldcontrol deletes ACTUALprovenance, not nonexistentbindings. All source/emitted/strictDTS/public provider acceptance remainsUNRUN until Root actualFIRST. Currentcomposed1254/674 and engine/global shape/Solid/publication remain separate.
+
+
+## Root exact adoption closure — #1390
+
+Native **eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → 0f9937e3c1d10b4b70c9fd80eb44b91f6d5fbd3b**. SoleIntegration **de3b6536748a9eda9e5e33a847021d7d81c940b5 → e7ab6475ffba8092b7ed265a2a83aadd83a67d8b**. Root pure immutable Git audit confirms exact14paths/new12blobs and every native SHA, ALLcurrent44 development/published pairs including Babylon retained plusLoft1→45, every other manifest field unchanged, fullcurrentREADME prefix+exact10line1425B suffix SHA13a579d9a41f22612f2bff626c49bbf419bf693e302e2e2aa1ad9a3d751099c3.
+
+Issue already CLOSED by Integration. Author source/emittedFIRST12success16refusal/28attempt16eligible/actualfreshchild3/39runtimepairs0/getter0/183strictDTS/5gates0/pureartifactFIRST0 remains the actual scope. No function/provider/codec/build/type/browser replay during adoption audit. Current composed1254/674 UI/SaveOpen/recovery remainsUNRUN/pending. No global/Solid/manufacturing/publication claim.
+
+Evidence: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-exact-adoption-audit.json and previous native6103429896. All first preparation/storage/inspection failures remain retained. Wiki native+1397 beforecode writes each first normalpush conflicted with concurrent upstream; own unpublished commits rebased then normalpush succeeded. No forced/product push.
+
+Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wiki9d912611, actualimmutableauthor0f49268/current44→45. Three disjoint agents now simultaneously implementSDKcodec2/verifier1/typeDATA9; Rootmetadata2/actualFIRST/gates/commit. Actual1397execution remainsUNRUN; it neither depends on1390 nor borrows its proofs. Later actualaggregate must preserve ALLcurrent45 including Loft and addinterval→46. RootdirectWiki/roadmapmanagement, #1415 detailedfutureIGESsavedresult planned/#801HELD/noPRnpmrelease.

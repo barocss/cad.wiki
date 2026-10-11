@@ -1,3 +1,18 @@
+# Current complete-source operation consumers — 2026-10-11
+
+This table supersedes older pending snapshots below while preserving their original evidence. Exact source availability is distinct from actual target use, renderer pixels and current integrated-head qualification. Native1401/1403/1395 availability was already sent to both GPU and Loader once; do not repeat unchanged notices.
+
+| Native own CAD operation | Exact local provider availability | Actual GPU consumer | Loader / other consumer status |
+| --- | --- | --- | --- |
+| #1395 complete authored knot-recipe Loft graph | `1614fdf964806f2ab76f018145b33323bfdaf73c`, immutable native4129877d→317fdf24 | #1405 CLOSED, native1614fdf9→f6b9f435, adoption `e43885c90a922db3e9ea0aa1178d51a52a3adb44`. Actual authored parse/update/file/cold source+emitted CPU flow retained: 9 admissions/10 refusals/four cold rows; complete source/recipes/by-ID children. | #1408 complete current/update graph reader remains planned. #1390 terminal Loft result reader is distinct and now adopted `e7ab6475ffba8092b7ed265a2a83aadd83a67d8b`; it does not read the graph by implication. |
+| #1401 complete-source Surface U/V axis elevation | `6ad37b27526ea7e755120dad3d968851f54c9caf`, immutable native317fdf24→6d60a508 | #1409 CLOSED, native911c094c→bc623132, adoption `74333e3d79781183224389676836941c7ef96c3f`. Actual original/elevated/generated-pole edit frames, source+emitted and four fresh file-only rows. First reflection-oracle failure and example-only repair preserved. | #1411 complete saved eight-field elevation-result reader planned/unrun. Actual GPU source-frame composition does not depend on this future raw-result codec. |
+| #1403 bounded current-writer IGES Curve/Surface import | `b63a851fb3aa3decb921ec6c80538d7c18d485d3`, immutable native6d60a508→7ec31c6c | Existing Source0 route is available; actual IGES-specific GPU consumer use is not yet proved. Both complete Model/source and original IGES receipt must remain. | #1415 saved six-field import-result JSON reader planned/unrun; #1421 Viewer original raw File/Open/all admitted native objects/provenance planned/unrun. These are separate consumer contracts, no second importer. |
+| #1147 complete-source wide Surface point/weight edit | Public wide writer/validator are present at currentRoot e7ab6475; retain exact #1147 native/adoption record below | GPU #1149 existing wide source-frame route remains a separately qualified subset. Elevation #1409 uses genuine wide generated-pole editing within its receipt. | CAD Editor #1423 now active to use public wide editor degree1..5/full original Model; own Canvas/transform/Undo/file flow still unrun. Affine958 transform coordinate guards remain separate from wide pole-edit limits. |
+
+Use the exact original retained receipts: [GPU1405 native](https://github.com/barocss/barocss/issues/1405#issuecomment-6101401116), [GPU1405 scoped adoption](https://github.com/barocss/barocss/issues/1405#issuecomment-6101446201), [GPU1409 native](https://github.com/barocss/barocss/issues/1409#issuecomment-6101662373), [GPU1409 scoped adoption](https://github.com/barocss/barocss/issues/1409#issuecomment-6103314326), [CAD1403 adoption](https://github.com/barocss/barocss/issues/1403#issuecomment-6103340692). This read-only bookkeeping audit ran no product build, provider flow or browser. Current #1254/#674 composed acceptance, general topology/numerical/performance/device quality and commercial/release completion remain separate and unproved. No publication authorization follows.
+
+---
+
 # CAD native and consumer adoption ledger
 
 ## Current delivery stages — 2026-10-10

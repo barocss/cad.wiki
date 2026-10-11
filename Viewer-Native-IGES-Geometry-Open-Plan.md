@@ -1,6 +1,6 @@
 # Open original IGES geometry in the Viewer
 
-Status: planned consumer; no new implementation or runtime result. Owner: Execute Viewer, under #665 and CAD exchange #539. Viewer chooses when this ready candidate follows active #1418. This plan does not replace that claim or impose a sequence.
+Tracking: [#1421](https://github.com/barocss/barocss/issues/1421). Status: planned consumer; no new implementation or runtime result. Owner: Execute Viewer, under #665 and CAD exchange #539. Viewer chooses when this ready candidate follows active #1418. This plan does not replace that claim or impose a sequence.
 
 ## Product outcome and actual dependencies
 

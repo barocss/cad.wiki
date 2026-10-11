@@ -1,5 +1,9 @@
 # GPU feature manual
 
+## Current indexed RoundedBox function — 2026-10-11
+
+[Usage, example and actual limits](GPU-RoundedBox-Geometry): #1414 is locally adopted at d48d9728 with native CPU/Scene/ray/source/file evidence. Original parameters, sampled triangle authority and mutable execution buffers remain separate. Actual rendered consumer and full validation are not complete; Render #1236 needs its own parameter profile. This current entry adds no build or browser campaign.
+
 ## Current own Shell and source-authoring consumers — 2026-10-09
 
 [Native Shell CPU buffers](GPU-Manual-Native-Shell-Buffers) are locally integrated under #904 at `60734bb81999163918078e9461e6345a15344fef`. Own filled Shell renderer [#908](https://github.com/barocss/barocss/issues/908#issuecomment-6079171142) is now CLOSED and locally integrated at `38ff3bcc1bfa16aa979e80f050cf8a36ed152892`, with authentic five-file actual WebGL2, true-edge, refusal/context-loss/disposal evidence. Selected native assembly example [#874](https://github.com/barocss/barocss/issues/874#issuecomment-6079202709) is CLOSED and integrated at `5e79457b37817d2a855940ab9b15b1c351e5be4d`, with four explicitly selected instances from six and six actual GL captures. Prior access-denial records remain history; same-target actual access succeeded after the owner's permission change/app reopen. A failure to verify policy did not prove deliberate administrator blocking.

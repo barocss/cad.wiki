@@ -2,9 +2,9 @@
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **14개**다. 기능 Issue 7개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
-최근 완료: #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
+최근 완료: #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 제품 구조
 
@@ -23,15 +23,13 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1390 complete-source Loft](https://github.com/barocss/barocss/issues/1390) | native 구현·첫 검증 완료, 정확 채택 대기 | 전체 원본·정렬 Source 3개와 child insertion/Loft/binding/report | native eecc8583→0f9937e3/14paths/43→44maps. source·emitted FIRST 각12성공16거부/새PID3read/183DTS/5gates/순수파일감사 통과. Integration 정확채택 대기 |
+| 1 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | 공개 계약 고정, 3명 병렬 구현 시작 | 전체 degree1..5 interval 결과4개·actual1134 DATA | actualCAD1378 adopt0f17/2MiB1M/14paths/원본8파일203603B. author0f49268/current44→45maps/공개계약6103461745. source·emitted 각16성공15거부/새PID4/66+6refs 계약, 실제실행UNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
-| 4 | [#1397 complete-source Curve interval](https://github.com/barocss/barocss/issues/1397) | private FIRST 통과, 공개 계약 준비 | 전체 degree1..5 interval 결과4개·actual1134 DATA | actualCAD1378 adopt0f17/2MiB1M/14paths/원본8파일203603B. 새공개 계약과 actual부모 먼저고정 |
-| 5 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 생성, 계획됨 | 전체 degree1..4→2..5 결과4개·proof·actual1134 DATA | actualCAD1385 adoptb946/2MiB1M/14paths/원본8파일144846B. lower-multiplicity 확대 없음 |
-| 6 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
-| 7 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
-
-| 8 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체 request/source/model/metadata/entities/report 6필드. 원본 결과2개와 raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges 경로만 1MiB인 전용 codec 측정과 코드 전 계약 고정 필요. 생성된 Source0 geometry와 전체 저장 결과를 구분. 공개 실행 UNRUN |
+| 4 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | 사전 생성, 계획됨 | 전체 degree1..4→2..5 결과4개·proof·actual1134 DATA | actualCAD1385 adoptb946/2MiB1M/14paths/원본8파일144846B. lower-multiplicity 확대 없음 |
+| 5 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
+| 6 | [#1411 complete-source Surface axis degree elevation](https://github.com/barocss/barocss/issues/1411) | 사전 생성, 계획됨 | U/V선택축 전체결과4개+oracleDATA3+actual1147DATA2 | actualCAD1401 adopt6ad37/4MiB1M/15paths/원본9파일833271B. 실제capacity11×16→16×16/5span/Model3과 APIcaps 구분. 공개실행UNRUN |
+| 7 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체 request/source/model/metadata/entities/report 6필드. 원본 결과2개와 raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges 경로만 1MiB인 전용 codec 측정과 코드 전 계약 고정 필요. 생성된 Source0 geometry와 전체 저장 결과를 구분. 공개 실행 UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
 
@@ -57,6 +55,7 @@ SDK 작성 후 소비자 파일을 두 작성자로 나눴다. 한 작성자는 
 
 | Issue | 작성자 커밋 | 정확한 로컬 반영 | 검증 범위 |
 | --- | --- | --- | --- |
+| [#1390](https://github.com/barocss/barocss/issues/1390) | eecc8583 → 0f9937e3 | de3b6536 → e7ab6475 | source·emitted FIRST각12성공16거부/새PID3/183DTS/5gates/전체파일대조/exact14path·45maps 채택 |
 | [#1382](https://github.com/barocss/barocss/issues/1382) | eecc8583 → eff01fcdf | f967c472 → c5e009d6 | public source/emitted Node·실제 WebGL2·18Faces·24자원·184DTS·5gates·6fullRGBA·exact14path audit |
 | [#1381](https://github.com/barocss/barocss/issues/1381) | 0f4ae421 → b257126c | 85cf445b → a0022425 | source/emitted 실제 WebGL2·18Faces·24자원·180DTS·5 gates, scoped Git audit |
 | [#1325](https://github.com/barocss/barocss/issues/1325) | aa25a365 → 314de8f3 | 256714a2 → bb6f234b | 중립 전체 reader/source/emitted/파일/타입, 별도 private Three 실제 화면, scoped Git audit |
@@ -194,3 +193,19 @@ Next independent existing #1397 Curve interval public reader: actual clean paren
 ## 완료된 자체 작업 폴더 보관
 
 #1340/#1321/#1330/#1333은 clean/native/adopt/CLOSED와 실행중 의존성 없음 확인 후 앱 archive_worktree로 복구 가능한 보관을 마쳤다. active #1390 재사용 폴더와 신규 #1397 폴더는 유지했다. ignored compiled1,794파일16,808,758B를 외부tar.gz3,971,987B로 보존하고 EVERY복구path/byte/SHA 일치를 검증했다. 각 native branch, 원본실행·실패·채택 증거는 유지했다. summary와 Root완료영수증은 evidence-loader-forward-plans/completed-worktree-archives/ 및 completed-worktree-root-archive-completion.json이다. free10,816,065,536→14,212,186,112B를 관찰했다. 동시 타소유자 작업도 포함하므로 이 증가를 전부 자체정리 효과로 주장하지 않는다. tool queued 후1333 cleanup전 최초 exists검사는 실패했고, 다음검사에서4개 원래경로 모두 없어짐과 archived attachment를 확인했다. 제품함수 재실행 없음.
+
+
+## #1397 public before-code freeze and parallel ownership
+
+Root selected contract https://github.com/barocss/barocss/issues/1397#issuecomment-6103461745, SHA dd71da072b42fa99fd4072e7bc28606f1944d179b19315e90d1ec3001022ae88. Independent review corrected a draft-only wrong missing-field name to actual provenance; no product/runtime failure occurred. Actual immutable author0f49268/current44maps/clean12102SHA/Node22offlineFIRSTinstall0/ownDISTabsent recorded. New managed source-curve-interval-loader-1397 branch permits three disjoint product authors: SDKcodec2, verifier1, typedcontract+unchangedrawDATA9. Rootmetadata2/actualFIRST/build/type/commit stays serial. Primary12+actualnewPID4 successful reads/15refusals/31attempts19eligible/66+6runtimepairs, 2MiB1M/oldcodecunchanged/whole8/report-only ownership. Public execution stillUNRUN; private readiness4+3+7 is recorded separately. Latest1390 adoption notice e7ab6475 is available; Root pure exact adoption confirmation and closure updates follow separately. The fixed1397parent does not depend on1390 or borrow its passed gates. #801HELD/nopushPRnpmrelease.
+
+
+## Root exact adoption closure — #1390
+
+Native **eecc8583c61046e6dd60887f35a7a91d1f7a74b9 → 0f9937e3c1d10b4b70c9fd80eb44b91f6d5fbd3b**. SoleIntegration **de3b6536748a9eda9e5e33a847021d7d81c940b5 → e7ab6475ffba8092b7ed265a2a83aadd83a67d8b**. Root pure immutable Git audit confirms exact14paths/new12blobs and every native SHA, ALLcurrent44 development/published pairs including Babylon retained plusLoft1→45, every other manifest field unchanged, fullcurrentREADME prefix+exact10line1425B suffix SHA13a579d9a41f22612f2bff626c49bbf419bf693e302e2e2aa1ad9a3d751099c3.
+
+Issue already CLOSED by Integration. Author source/emittedFIRST12success16refusal/28attempt16eligible/actualfreshchild3/39runtimepairs0/getter0/183strictDTS/5gates0/pureartifactFIRST0 remains the actual scope. No function/provider/codec/build/type/browser replay during adoption audit. Current composed1254/674 UI/SaveOpen/recovery remainsUNRUN/pending. No global/Solid/manufacturing/publication claim.
+
+Evidence: /Users/user/.barocss-ai/v3/evidence-loader-complete-loft-plan/public-exact-adoption-audit.json and previous native6103429896. All first preparation/storage/inspection failures remain retained. Wiki native+1397 beforecode writes each first normalpush conflicted with concurrent upstream; own unpublished commits rebased then normalpush succeeded. No forced/product push.
+
+Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wiki9d912611, actualimmutableauthor0f49268/current44→45. Three disjoint agents now simultaneously implementSDKcodec2/verifier1/typeDATA9; Rootmetadata2/actualFIRST/gates/commit. Actual1397execution remainsUNRUN; it neither depends on1390 nor borrows its proofs. Later actualaggregate must preserve ALLcurrent45 including Loft and addinterval→46. RootdirectWiki/roadmapmanagement, #1415 detailedfutureIGESsavedresult planned/#801HELD/noPRnpmrelease.
