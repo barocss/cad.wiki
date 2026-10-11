@@ -2256,3 +2256,8 @@ Next EXISTING#1397 interval public reader selected BEFOREcode Issue6103461745/Wi
 
 
 #1427 dependency update: actualCAD1417 adopted07dcddff. PureGit checked exactnative/adoptedleaf6ab8d35e/SHA47fbc8af32032B and8publicnames, no function/build replay. Consumerauthorparent/functions remainUNRUN. Issuebody/detailWiki/roadmap updated; not newpubliccodec/renderer/FaceExtrude/Solid acceptance.
+
+
+## Loader #1398 actual private prerequisite complete
+
+Beforecode6103581295/edd6172→actualprivateFIRST0/pureartifactFIRST0 atclean0f492. Fourfullnative8+actualindependentREPORT,3fixedOWNED/no causes,7codec/getter0/8decode19copy/all11decode23copy/7matching. Alloriginal8pins144846/cold4byteSHA/-0/C0bothD1null/AST4/fullcoefficientoracle-editDATA preserved. Ordinary194CADsource/0Interop/0peers/0DIST/all12102trackedSHA/current44maps unchanged. PublicAPI/emitted/DTS/freshprocess UNRUN; finalcontract next, no providerreplay. [Actual record](https://github.com/barocss/barocss/issues/1398#issuecomment-6103660754), ONE6746103660927.

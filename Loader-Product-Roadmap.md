@@ -23,7 +23,7 @@ flowchart LR
 
 | 순서 | Issue | 현재 상태 | 실제 입력과 결과 | 시작·완료 조건 |
 | --- | --- | --- | --- | --- |
-| 1 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | private 계약 고정, 2명 병렬 작성·독립 검토 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/4+3+7/외부5파일. 실제FIRST와public UNRUN |
+| 1 | [#1398 complete-source Curve degree elevation](https://github.com/barocss/barocss/issues/1398) | private 실제 검증 완료, 공개 계약 준비 | 전체 degree1..4→2..5 결과4개·DATA4 | actual0f492/current44/clean12102/Node22install0/원본8파일144846B. C0+4.000→5/actual4positive3native7codec/getter0/8decode19copy/cold4sameprocess0native/194source+wholeaudit0. public UNRUN |
 | 2 | [#1383 Pixi3D](https://github.com/barocss/barocss/issues/1383) | 계획됨 | qualified Body 전체 결과 → Container3D와 Uint32 Mesh | peer 수명·borrowed pointers·실제 GL index·Camera/Lighting 환경 확인. 공개 실행 UNRUN |
 | 3 | [#1342 Surface band Three](https://github.com/barocss/barocss/issues/1342) | 계획됨 | 전체 band proof·Model5·원본 Surface와 Curve | degree4/count129 기존 uniform path 사용. 전체 native proof 유지, 실제화면 UNRUN |
 | 4 | [#1408 whole knot-recipe Loft graph](https://github.com/barocss/barocss/issues/1408) | 계획됨, whole current/update 입력 감사 | current7필드와 update2필드+transaction | actualCAD1395 adopt1614/current16MiB4M/update32MiB8M. authored parse와 savedwhole reader 구분. 상세FIRST 계약은코드전고정 |
