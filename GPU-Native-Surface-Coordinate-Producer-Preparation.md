@@ -191,3 +191,7 @@ before-code decisions still open; renderer/consumer are PLANNED with actual
 missing gates. No new Issue, permanent Work or ready producer availability
 invented. Continue owned source/compiler authoring through actual frozen stages,
 keeping uniform1049,1018/1019,1391 raw and original graphics refusals separate.
+
+## #1434 READY source-qualified native Surface UV01 geometry CPU
+
+[Issue1434](https://github.com/barocss/barocss/issues/1434) now freezes [[GPU-Native-Surface-UV01-Geometry-Selected-Contract]] before code: original complete Source0/Surface selector -> actual domain/D0 packet -> copied original native authority and normalized Number then owned Float32. Actual probe238B/U[-3,7]/V[2,5]/81V128T/648B confirms existing arithmetic; unique newseam source revalidation/identity/domain/data boundary for1049, no arbitrarypacket normalizer. Parent646ab8ee91a23cb762fb4d54f948cdde7c2c3585. FOURisolatedGPU/example paths/root+disjointworkers. No1432runtime dependency;119+2nativeexports121. Binder/frame/attribute/link/GL/consumer/publication remainPLANNED. Old plannedproducer decisions are superseded only by this exact selectedCPUcontract.
