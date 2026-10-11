@@ -292,3 +292,9 @@ A useful source-backed height refusal, if inside the selected first profile, is 
 Full prefix/final snapshot and signed-zero JSON+newline UTF16/UTF8 envelopes need owner-selected caps and a measured first gate. Every old Source262144/Model16/native-degree/grid/Curve cap remains unchanged. Test one reachable source/input limit only; mark aggregate/result/own/work maxima untested instead of forcing overflow or stripping parents. Existing closure native degrees2/1 fit their degree≤3 providers statically; their exact floating coefficient binding remains subject to actual first admission.
 
 The useful deliverable is a REAL restricted closed material Body with all six actual source images, not another lineage wrapper. General Body/Boolean, mesh, arbitrary intersection discovery, manufacturing/Viewer/release remain outside this first profile. READY; external plan saved and all writes stopped.
+
+
+Selected polynomial basis clarification (samefields/scope): all tensor grids are[first][second][axis]. FaceImage.nativeUVPower uses actualPOWER in declaredchartVariables, padded5×2×2; actualCartesian/expectedCartesian/residuals use Bernstein4×1 normalized on firstdomain actualUAwindow orunit forxends andseconddomainunit. Source profile/sourceResiduals are originalU/originalV CartesianPOWER grids. Geometry/nativeCurves are not elevated or parameterretagged by this proof-only representation.
+
+
+Same-field profile basis clarification: sourceResiduals concatenates originalA rows thenoriginalB rows, each row[originalVpower0,1][XYZ]. Each source contributes actualdegreeU+1 rows; all entries are zero residuals after unit-axis/forbidden-term checks. bYPower is actualoriginalUB POWER; aZPower is actualoriginalUA/originalVA POWER. No geometry, cap, count or schema field is changed.
