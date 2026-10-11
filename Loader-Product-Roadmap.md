@@ -72,9 +72,9 @@ Historical pending and before-code records below remain as history.
 
 ## 현재 결과
 
-기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **16개**다. 기능 Issue 9개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
+기준: 2026-10-11. Loader 제목을 가진 열린 Issue는 **15개**다. 기능 Issue 8개와 검증 Issue 7개다. 이 수는 GitHub Issue 상태다. 구현, 통합 검증, 배포 상태는 아래에서 따로 기록한다.
 
-최근 완료: #1427 Source Line width Face 전체 reader, #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
+최근 완료: #1383 Pixi3D qualified Body mesh loader, #1427 Source Line width Face 전체 reader, #1398 complete-source Curve degree elevation reader, #1397 complete-source Curve interval reader, #1390 complete-source Loft reader, #1382 Babylon public Body mesh loader, #1381 Three public Body mesh loader, #1325 중립 Body mesh reader, #1340 wide Surface 표시, #1362 Curve knot reader, #1345 interval Boolean reader. 각 Issue의 작성자 검증과 정확한 로컬 반영 기록이 있다. 현재 통합본의 전체 build, 화면, 저장·복구 검증은 #1254/#674에서 관리하며 UNRUN 상태를 유지한다.
 
 ## 최근 병렬 작업
 
@@ -107,7 +107,7 @@ flowchart LR
 | 6 | [#1415 complete saved IGES import result](https://github.com/barocss/barocss/issues/1415) | 사전 생성, 계획됨 | 전체6필드 결과2개·raw/edit/cold DATA7개 | actualCAD1403 adoptb63a/15paths/원본9파일80368B. request.iges경로만1MiB 전용codec 측정과코드전계약 필요. 공개실행UNRUN |
 | 7 | [#1436 complete saved Convex Planar Face extrusion](https://github.com/barocss/barocss/issues/1436) | 사전 생성, native 채택 확인·실행부모 대기 | fullResult6 전체2개·requestDATA2개689564B | actualnative6817→6eff/adoptfd0def8e/leafcc70128c/10paths/4MiB1M·request2MiB. FullFace·walls4·Shell6assets12pairs·namespace 유지. private/publicUNRUN |
 | 8 | [#1444 complete saved paired Surface intersection branches](https://github.com/barocss/barocss/issues/1444) | private 계약 등록, 구현 시작 | fullResult4 전체3개·actual1147edit DATA2개221431B | actualnative6eff→4d3e/adopte7bd5b93/leaf51200B faceeca2/11paths/4MiB1M·request2MiB. 양쪽원본Model3+3/UV/교정·chart·접선기록 전부유지. sampled branch만, trimCurve/Body인증없음. private selected c052 / functionsUNRUN; publicUNSELECTEDUNRUN |
-| 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, CAD 채택c361993b 확인; reader 미선정 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/adopt653cbeb2→c361993b/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private selected c052 / functionsUNRUN; publicUNSELECTEDUNRUN |
+| 9 | [#1450 complete saved translated Strip plane split](https://github.com/barocss/barocss/issues/1450) | 사전 생성, CAD 채택c361993b 확인; reader 미선정 | fullResult6 전체2개·request/edit/authored DATA6개5688499B | native4d3e→3505af21/adopt653cbeb2→c361993b/leaf1e2fdcda/14paths/전용12MiB4M제안. 전체2Bodies/4Models/390+650→520+520/원본roof·qualifiedlineage유지. authoredcodec와whole reader구분. private/publicUNSELECTEDUNRUN |
 | 10 | [#1463 saved Line width/extrusion graph + update](https://github.com/barocss/barocss/issues/1463) | 사전 생성, native 채택 확인; reader 미선정 | current6 전체2개·update2 전체3개·authoredDATA1/1174421B | actualnative3505→fe946/adopt8c451→705ea/leafe3f5342c. current8MiB2M/update16MiB4M 별도codec/12paths. 원본Source·widthFace·abstractShell·suppression/null·revision·selective/priorcounts 전부유지. authoredcodec와whole-reader구분. Source2lowering/Solid/embedding/volumeCertified FALSE 유지; 실행UNRUN |
 
 Three, Babylon, Pixi3D의 코드는 서로 다른 optional entry를 소유한다. 중립 reader가 준비되면 각 엔진 준비와 작성은 병렬로 진행할 수 있다. 공유 package.json/README 반영과 실제 첫 검증은 Root가 순서대로 처리한다. Integration만 공유 develop/root/lock/policy를 수정한다.
@@ -308,3 +308,10 @@ ActualIntegratione72716b0→646ab8ee/exact14paths12newblobs/ALL46→47/fullREADM
 #1427 actualRootFIRST0+fullartifactFIRST0/native6=3positive3negative+7codec/getter0/6decode15copy/9decode19copy/cold3sameprocess0native/195CADsource/9pins75408B/wholeModel3·3·5/6958values87signedzero/12162tracked46maps불변. [실제기록6104002186](https://github.com/barocss/barocss/issues/1427#issuecomment-6104002186). [Publicdraft](Loader-Source-Line-Width-Face-Public-Contract-Draft) 검토완료·author/최종실행계약미선정/publicUNRUN. 다음코드준비범위는 이Issue의 공개reader다.
 
 #1436은 canonicalALLstate중복확인후실제1433fullsixfield요구로미리생성했다. actualadoptedfd0def8e/whole2+requestDATA2/689564B/10paths를 고정한 [상세계획](Loader-Complete-Convex-Planar-Face-Extrusion-Plan). 설치·실행부모미선정/소비자UNRUN. 이미준비한IGES·SurfaceAxis·wholeLoftgraph·enginecards를중복생성하지않는다. 표의진행중1427을앞에두고계획항목을그뒤에관리한다. Root+helpers3 병렬작성·독립검토, RootFIRST/metadata/Git serial. #801HELD/current1254/674composedUNRUN/noPRnpmrelease.
+
+
+## #1440 기존 후속 계약: 혼합 문서의 degree4/5 Curve 표시
+
+[#1440의 기존 consumer 기록](https://github.com/barocss/barocss/issues/1440#issuecomment-6105631777)을 사용한다. 같은 간극을 새 Issue로 만들지 않는다. native sampler는4096구간/4097점까지 허용한다. 현재 ordinary Interop 문서 경로는 이전 sampler와 전체4092구간/4096점 한도를 사용한다. Viewer의 별도 native-scene 경로는4097점을 받을 수 있다. 경로별 계약을 구분한다.
+
+입력은 전체 Source0와 Model16이다. 실행 영수증의 실제 weighted degree5 Curve는 비단위 도메인,3span,27leaf,28native점과 원본 Surface·14Curve 형제를 포함한다. 새 결과를 이전 sampling DTO로 강제 변환하지 않는다. 후속 구현 전에 원본 전체 권한, 결과 adapter, 문서 전체 sampling/aggregate budget, 오류 순서, source-qualified 식별자, 실제 frame 입력과 소유 경로를 고정한다. 통합 sampler 제공 여부와 Loader·Viewer의 실제 표시 성공은 별도 기록이다. broad global error, trim, split Face, Solid 인증을 추가하지 않는다. 현재 #1444 구현을 유지하며, 이 항목의 새 adapter·브라우저 검증은 UNSELECTED/UNRUN이다.
