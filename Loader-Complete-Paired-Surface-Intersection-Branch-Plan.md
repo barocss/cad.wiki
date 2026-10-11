@@ -1,3 +1,13 @@
+## #1444 scoped adoption complete; integrated qualification pending
+
+Native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580** adopted at actual local **8c2f2985b32ccbbf80e82e684810489a930ec796 → 98fa9c1eb0a61224dfb8dab636e2bea100621af9**. Issue CLOSED 2026-10-11T06:31:20Z, [Integration closure](https://github.com/barocss/barocss/issues/1444#issuecomment-6106266871).
+
+Root pure immutable-Git audit verified exact11-path delta, all9 new files byte-exact, full current49 development/published maps preserved→50 with one actual matching pair, every other manifest field preserved, full currentREADME222680B plus exact2439B suffix SHA3c5a63ad. No successful runtime/build/type/codec/native/browser flow was replayed. Author Source/emitted FIRST0, five affected FIRST gates0, 192publishedDTS and 530compiledfiles remain the original bounded receipts. Original private comparison-key audit FIRST1 and comparison-only retry1 remain preserved.
+
+The complete original Result4 and independent REPORT copy are code-available. Current composed#1254/#674 UI/SaveOpen/recovery qualification remains UNRUN; #801HELD. No productpush/PR/npm/deploy/release. Root updates the Loader contract/spec/roadmap directly. Next existing#1450 fixedauthor ddbd947/12868tracked/full49/noDIST/installFIRST0 is preparing its private selected contract; #1487 is planned with available native1474.
+
+Older pending headers below are immutable stage history.
+
 ## #1444 public native implementation complete — exact adoption pending
 
 Immutable native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580**, clean **codex/issue-1444-paired-surface-branch-public**, managed **/Users/user/.codex/worktrees/paired-surface-branch-loader-1444/barocss**. One commit, **11 owned paths/9 new files/647 insertions**. Before-code Issue6105948396/Wiki631e2c7. Three disjoint writers implemented SDK2/verifier1/type+DATA6; Root metadata2 and all actual functions/gates/Git serially.

@@ -1,3 +1,9 @@
+## #1450 private contract selected before code
+
+Existing Issue1450 now selects fixedparent ddbd947b852fa709e91b2f7c9510c0061e35ce86, clean installed source-onlyauthor12868/full49/noDIST. [Private selected contract](Loader-Translated-Strip-Plane-Split-Private-Selected-Contract): wholeResult6/report-only,8originals5688499B/2positive+DATA6, dedicated12MiB4M strictcodec and4native+7codec controls. Preserve source-qualified original and two output Bodies/proofs/topology/numeric signs. Exact per-original ordered preservation is separate from key-membership Object.is DATA association because actual saved association keys have different order; no normalization.
+
+Root publishes IssueANDWiki before executable writers, then disjoint codec/consumer/runner and independent static review; Root executes FIRST serially. Private/public functions remain UNRUN at selection. #1444 exactadopt98fa9c1e scopedCLOSED/530compiledkept; #1487 dependencyavailable/planned; #801HELD/composed1254/674UNRUN. OpenLoader15=8feature+7test.
+
 ### CAD dependency is locally available; Loader reader remains PLANNED
 
 Root verified exact local Integration adoption for CAD #1437:
