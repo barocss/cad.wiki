@@ -1,3 +1,15 @@
+## 2026-10-11: #1399 누락된 반복·컴파일 검증만 실행
+
+최초 저장 오류와 세 SOURCE 품질 실패, JSON의 -0 비교 오류를 모두 보존했다. 새 코드 `2461f26342f8e48b944d881f10b5430df8c62c0a` → 전체 고정 `a1b9e0a500857abb30708cb7d29b6bf427bfa18c`, 소스732개 SHA256 `1ff2eee714833940b61fdb35571e7e06c68c0f0bee89f05ebdb1609d3cb4c3a0`. 기존730개 소스는 그대로다. 새 코드는 원래 JSON 표현을 바이트로 비교한다. 수치 실패가 나온9행 시작 결과는 하네스 오류로 바꾸지 않고 그대로 보관한다.
+
+실제 원래542개 빌드 산출물의 새 소비자 ledger SHA256 `1d223c226258ccbbeb1045f42688716a82673591b0b1fb2234c2b1584d7b995e`를 실행 전에 공개했다. 성공한 빌드·타입 검증은 재실행하지 않았다. [실행 전 영수증](https://github.com/barocss/barocss/issues/1399#issuecomment-6103704235).
+
+새 출력 `/tmp/physics-1399-parity-completion`에서 source-repeat9행·세 월드와 genuine compiled controls·9행·세 월드만 한 번 실행 중이다. 완료된 SOURCE 월드·controls·9행과 repeat controls는 보존된 실제 결과를 사용한다. 원본 월드 raw/JSON 전체 바이트 비교와 모든 기존 물리 기준은 그대로다. 전체 반복 일치 결과와 정확한 통합은 아직 없다. #1399/#1179/#660은 OPEN이다.
+
+## 이전 9ca19dd4 실행의 종료 기록
+
+아래는 최초 continuation의 종료 기록이다. 위의 새 missing-stage 실행과 구분한다.
+
 # Current #1399 continuation result — physical NO-GO and separate reporting failure
 
 Actual process is terminal. `/tmp/physics-1399-world-continuation/consumer.receipt.json` records Node22 continuation exit1 and385.08475595898926seconds; PIDs59161/controller59149 are absent. The last short chat's running wording is stale. [Exact terminal evidence](https://github.com/barocss/barocss/issues/1399#issuecomment-6103679430). No Planner physics trial or restart occurred.
