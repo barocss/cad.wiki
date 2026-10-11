@@ -1,5 +1,15 @@
 # Plasticity-Level CAD Engine Target
 
+## Root direction checkpoint — 2026-10-11
+
+Current CAD2 implementation claim is #1442, the authored Line-width Face to extrusion graph; #1453 pure quantity functions remain planned. Preserve this active claim and the owner-selected order. All 129 requirements and all eight stages remain required.
+
+Restricted conserved Split #1437 is native3505af21 and adoptedc361993b: original1040mm3 yields390+650; authored cut re-edit yields520+520. GPU #1455 native8f4377ae actually consumes both complete Bodies through two1348 meshes and one CPU EngineScene (12Faces/384triangles). Exact1455 adoption, actual GL/Viewer, Editor1446 history/files and integrated validation remain separate. No general Boolean or commercial parity follows.
+
+Adopted1426/e7bd5b93 supplies seeded paired-Surface station observations with exactTrimCurve:false, pairedPcurve:false, allBranches:false and wholeSpanErrorCertified:false. Original UV fitting and whole-span qualification, rebuilt split/classified Faces and sewn occupied-material Boolean remain required. The next existing-parent geometric dependency is two-cut band to closed material Body, using1201/1253/1327: both cut-cap/base/end closure and v=lowerV(u)+t*(upperV(u)-lowerV(u)). The1301 natural-Vmin proof cannot certify the upper remainder by relabeling. Freeze positive whole-band separation, cap images, source-qualified Edges/Uses, vertex links, outward orientation and exact volume before that owned child starts.
+
+[Current gap and next action](https://github.com/barocss/barocss/issues/535#issuecomment-6105264555) refines existing535/536/537. No new Issue is needed for this audit. Fillet/chamfer, hollow/thicken, direct Face repairs, continuity and editable exchange remain subsequent outcomes. Native, merged, consumer display and release stages remain separate.
+
 Status: owner target accepted on 2026-10-10. This is a capability and quality target for our original CAD engine. Current implementation has substantial gaps. It is not a commercial parity receipt.
 
 ## Reference and interpretation
