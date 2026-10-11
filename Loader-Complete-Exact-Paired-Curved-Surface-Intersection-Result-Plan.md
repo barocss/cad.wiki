@@ -1,3 +1,7 @@
+## #1505 next private reader contract selected before executable code
+
+Actual clean isolated parent13e5cea743d80763841661d0230eb647a040d352/codex/issue-1505-paired-curved-surface-private:12967trackedpins/51fullmaps/README227174B32ccce7d/Node22offlinefrozenFIRST0/noownDIST/oldcodec451unchanged. [Selected private contract](Loader-Exact-Paired-Curved-Surface-Intersection-Result-Private-Selected-Contract) freezes mechanical4MiB1M strictcodec/2completeoriginalpositives+3native+7codecguards/5matchingattempts/whole7+independentREPORT/directD1/Models3+3/2signedbyteexactcoldfiles/0coldnative. Source-only externalprivatecode; Root soleFIRSTexecution, two disjointhelperwriters+independentreview/purefileaudit. Issue ANDWiki publication precedes writers. Actualprivate/public functions/gates/acceptance remainUNRUN; future10path optionalpublicentry selected only aftermeasuredprivateproof. #1342 nativehandoffa50fcc25immutable/adoptionpending;1517advanceUNSELECTED;1254composedUIfileRecoverypending/801HELD/no productpushPRnpmrelease.
+
 # #1505 — 실제 CAD1499 소스 기준 정정
 
 이 문구는 기존 Issue1505와 `Loader-Complete-Exact-Paired-Curved-Surface-Intersection-Result-Plan`의 아래 항목을 정정한다. 이전 계획과 실행 기록은 이력으로 보존한다. 새 Issue나 API 범위를 추가하지 않는다.

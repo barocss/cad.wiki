@@ -2764,3 +2764,31 @@ Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-surface-split/h
 ## Next compact Objects clarity — #1515
 
 SurfaceSplit1513native db758ae6 qualified/ONEhandoff sent; adoption pending separately. Before-code four owned paths/1969 protected, reuse actual Native flow/full72K fixture and explicitly authored old-name file input. Stable presentation-only ordinals and axis-qualified generated names, no extra row/card. See [Compact Objects labels](CAD-Editor-Compact-Objects-Labels). Curve reversal readiness a93b5271 FIRSTCPU PASS2 in parallel, product not started.
+
+
+## Compact Objects names native completion — #1515
+
+Objects now distinguishes repeated names with stable ordinals from the complete accepted document order, including hidden bodies. New Surface split bodies use U/V-qualified default names. Long duplicate names keep a separate visible ordinal at1000px while the authored name ellipsizes. Full row text/title/select and visibility aria use the same label. Selected header and incoming chooser use the same map as static code facts. Stored names, IDs, native Source, handlers, row spacing and Canvas remain unchanged by presentation; no schema or automatic old-file rename.
+
+Native parentdb758ae608bcf0419aeeb1b7c9ef92f21ee4c2d8 -> clean child9a57f8d546e69f55b222bb55b9037ab82ef09fc4, branchcodex/cad-editor-object-labels. Two commits5aa3f75c0286b04f0f818e8c6f66c76ba2b3218f/9a57f8d, exact4 frozen owned paths/1969 protected. Before-code Wiki2b8c781. Three transient helpers authored Rootname/app/flow concurrently; independent cross-reviews clear after concrete repair.
+
+FIRSTtypecheck/library/app exited0. Source001 on5aa failed stage6 after five passed events: existing responsive CSS padding gives30.5px at1440 and28.5px at1000, so the cross-viewport height oracle was wrong. First receipt/log/PNG/actualexit1 preserved. Actual1000 pixels separately showed the appended ordinal clipped; app-only nonshrinking suffix repaired that product defect. Only affected app rebuilt002 TypeScript+Vite actual0; unchangedRoothelper/README first build hashes preserved, no unnecessary library replay. Final source002headed52194 and FIRSTfull-public-compiled001headless52196 each PASS6 on the same clean9a57 child/pageErrors[]/actualexit0. All405SDK source+412outputs independently match/runtime12decl11/publicmaps12/consumer0/noSourceFallback; final app source independently checked outside package manifest.
+
+Actual firstfive stages preserve full original72KModel16/rev0/UV, fresh-original native U/V pairs, wholeViewer approval, atomicUndoRedo, realCanvas and coldchildXedit/files. New U/V names checked at creation/history/visibility/layout/cold. Sixth bounded OLD-file input explicitly changes ONLYfour child authored names in the actual second saved file to repeated LowerSurface/UpperSurface, through native author validation/codec; sources/assets/revisions/IDs exact. Freshbrowser genuinefilepickerOpen, actual ID selection/visibility, full-document ordinals1/2 even for hidden pair2, nativeSource/history retained, duplicate suffix rectangles and actual text ranges inside button/clipping ancestors at1440/1000. Real Download stores the original unsuffixed duplicate names and exact whole Source. Label reads retain accepted history/frame; visibility is explicitly a real display change, not an unchanged-pixel claim. No new committed fixture/native API/bodycapacity campaign. Header and chooser caption consistency have static code evidence, not separate browser text assertions.
+
+Independent final verification3ffe045bf5c4810edcf20898c226333f96d279aaaf30c049224db0bc2c8ba876 after allwriters STOP. Preserved87Editor dist1,322,399B/source-copy-second hashes exact/maps untouched; preservation798608b442b10377ab39e78b3658ee8c27fa0beabac9416163853ad88fdfd092. Source/public four saved-file SHA pairs match. Original/child Surface overlap colors are inherited; exactGPUcause or offset workaround unclaimed. Native completion does not qualify generalSolid/highdegree/global/manufacturing/OSIME/recovery/currentRoot1254/674/release; full CAD goal remains open.
+
+Next ready work is Canvas Make reversed Curve copy, audited existing-capability CPU readinessa93b5271 PASS2/actual0 with both original72KModel16Sources/revs2&5 retained. Discrete command and native endpoint direction markers, no fake continuous reverse drag. Scope will be frozen before code after this completion. ONE immutable Integration handoff follows; actual adoption/integrated acceptance remain separate, and next owned work continues without waiting.
+
+Completion: https://github.com/barocss/barocss/issues/1515#issuecomment-6107357078
+Immutable handoff /Users/user/.barocss-ai/v3/evidence-cad-editor-object-labels/handoff-1515-9a57f8d5.json SHA256 a4d2ece67ca6bc3b7d70887c3a0b071eda0451ebd9c5b762a0230d261ec90146. ONE Integration delivery follows.
+
+
+## Next Canvas reversed Curve copy — #1520
+
+1515native9a57f8dqualified/ONEhandoff delivered; actualadoption/integratedacceptance separate. ExistingNativewide reverse+wholevalidator FIRSTCPUa93b5271PASS2/actual0/fullboth72KModel16Sources/revs2&5retained/newSource232B independentassetbody. Before-code9paths/1967protected; private discretecommand/nativeparameterendpointdirection overlay/currentwholeViewport/atomicstructuralhistory/files. See [Reversed Curve copy](CAD-Editor-Reversed-Curve-Copy). Root4/React2/flow1/primary2 threehelpers; continuewithoutadoptionwait. NoSource-inplace reversal/automaticJoin/reparameterization/highdegree/Solid/currentRoot/release claim.
+
+
+## Actual local adoption — #1513
+
+Native a0baf526→db758ae6 adopted at e11deb7a5852121e7d06043e493ede68a801c6b0, actual first merge parent0b22889ba2bebcdacc04e92654c03f2245949512. Read-only fixed Git trees verify exact12 changed paths/allnativeownedblobs and1960protected unchanged across actualmerge. Separate adoption-locally-verified.json SHA14e5a423727e8218e50998d5680bebdbece4677b77d03ce16815d06ad3d0216b. Existing immutable nativehandoff/qualification remain unchanged; no gatereplay/routineACK/secondhandoff. Merged; integrationvalidationpending/currentRoot1254/674/recovery/release unrun. Next1515nativecomplete and1520ownedimplementation proceed without integrationwait.

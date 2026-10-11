@@ -1,5 +1,19 @@
 # WebGPU-first engine implementation
 
+## Actual access update — supported relay report, 2026-10-11 09:04 UTC
+
+After the human reported a configuration change and explicitly requested retry, the supported relay checked the same original IAB route. The Mac lock error no longer appeared. Original `http://127.0.0.1:52215/` returned `net::ERR_CONNECTION_REFUSED`, replacing the preceding policy-verification failure in this attempt. The current next action is GPU-owned recovery of the original server, then the existing exact-SHA actual flow. Manual unlock is no longer the observed prerequisite. Planner did not execute these relay CUA calls. This one result does not prove global permission or a working device; stop if policy denial recurs. No port/origin/browser/tool switch or duplicate dispatch. [Updated receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107415369). Actual hardware and screen qualification remains unrun; preceding failures remain historical evidence.
+
+## Actual screen gate — supported relay report, 2026-10-11 09:00 UTC
+
+Supported relay `01a11fb1-73a6-70ca-8fde-642ed49db082` reports the human requested actual WebGPU screen validation. Its supported read-only CUA inventory showed IAB tabs=[] and a native diagnostic that the Mac is locked and automatic unlock failed. Manual Mac unlock and normal original supported access/policy confirmation are required. Planner did not execute that diagnostic or read the original human turn. This does not prove the earlier original52215 policy denial is resolved. GPU already received the actual-flow request; no duplicate dispatch or access retry occurs here. [Planner receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107387609) records source adoption and this separate actual gate. Actual hardware/screen validation remains unrun; authorized independent implementation continues.
+
+## Root verified source adoption — 2026-10-11 08:59 UTC
+
+Sole Integration adopted native `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d` at `0b22889ba2bebcdacc04e92654c03f2245949512`, shared parent `13e5cea7`. Six frozen paths contain four exact native files and complete current README/index plus native suffixes. Integration delivered the actual SHA to GPU and Planner once. Status: **merged; integration validation pending**.
+
+Preserved author build repairs and the one CPU/source/file/cold flow qualify source availability. Current integrated build/flow and actual device, shader, pipeline, render, pixels, physical picking, fallback, loss and hardware cleanup remain unrun. The original target policy denial remains; #1512 and milestone1 stay open. Default selection and WebGL2 remain unchanged. No consumer display, release or duration claim follows.
+
 ## Root native code checkpoint — 2026-10-11 08:34 UTC
 
 [#1512 immutable native receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6107226372) is source/build/CPU-file-qualified at `1ce68ccd528df49d8fddd62ad2b499e3f520379c` → `3d71662edf9f24a62fe4e87cddc18cd2a2dc0b3d`. Root's bounded read-only audit matched six exact native pins and 11 evidence artifacts. FIRST build exit2 remains preserved; narrow repairs and final build passed. FIRST syntax and one actual source/emitted/original-file/cold flow passed: 10 admissions, 34 refusals, getter0, two raw reflections, DOM reads0, 153 exports, nine type names and six cold rows. Result125050B SHA `9f4637564e181145f84c07fb5553e44809b0909439bb9fcf68020448a486f8e4` is retained. Static layout/light/lifecycle findings are not GPU execution failures.
