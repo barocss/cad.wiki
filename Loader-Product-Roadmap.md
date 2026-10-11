@@ -1,3 +1,15 @@
+## #1525 CLOSED — exact local adoption verified (2026-10-11)
+
+Actual single adoption **b803640306acf130aeb6274df8ae12d6cda6f8d8 → e750cc389449c4bfbd72d62e38ee0cd7a6c43337** reconciles immutable native **88e5d43758074358dd9887d9b14a1c2634d8c15a → decc5dfbd0c2d269b73f2bb556e2444d28613249**. Issue1525 is CLOSED for its scoped reader. Root independently audited ten Git paths: new eight bytes and modes equal, all unowned paths retained, full actual README233363+2421→235784B SHA67a51fa62766aeb1114684d08fa5b16feb5bafb61226f3562d49485155c93cf2, and all prior53 development/published maps, order and non-map fields retained→54 including1505,1517A and new1525B. Develop contains the adoption. Native570 compiled files5808171B remain live.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-loader-forward-plans/1525-exact-adoption-audit.json`. This FIRST0 is a pure immutable Git/file audit. It does not rerun successful native, codec, Source/emitted reader, build, type or browser flows. Preserved author proof: each Source/emitted23 attempts,8 accepted/15 refused/11 eligible ledger calls, genuine fresh signed files; strict204 own DTS/108 map pins/no fallback; five gates0; whole parity1086487 checks/337 comparisons/320679 Object.is/184 signs. Metadata-only first errors, narrow repairs, inherited lint warning and raw errors remain preserved in immutable native handoff77d950f9.
+
+Complete original-B native11 and independent REPORT, original Sources/Models3+3/UVs, properUB/fullV/sharedUA, exact UV area, XZ normal proof DATA, tagged35/direct-parentD1 and original signs remain authoritative. No new A split, renderer, physical area or Body/Solid. Current integrated #1254/#674 Source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains pending; #801 HELD.
+
+Next existing #1527 is selected at fixed clean installed eccd0e99 with its own full Result4/16 original-UV query contract before code. #1536 whole occupied MaterialBody reader stays separately planned, native1528 available/restrictedSolidTRUE. Native1537 World XYZ membership is a distinct advance candidate with actual adoption pending. Root manages roadmap and Wiki; Planner receives major results and new Issues only. No product push/PR/npm/deploy/release.
+
+Earlier state entries below are history; this entry is current.
+
 ## #1527 next full original-UV membership reader author prepared
 
 Selected existing #1527, not a new duplicate. Clean managed author `/Users/user/.codex/worktrees/paired-uv-membership-loader-1527/barocss`, branch `codex/issue-1527-paired-uv-membership-private`, fixed integrated parent **eccd0e99a337821df25cb83e3a31113f09fd1624**. Native1522 classification leaf2fc02e29 available; shared451 unchanged. Parent includes adopted1517 A reader and1505; native matching validates fullA/Bparents itself and doesnotrequireunadopted1525Breader.
