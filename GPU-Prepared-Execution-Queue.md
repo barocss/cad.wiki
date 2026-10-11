@@ -1059,3 +1059,8 @@ ActualIntegrationc052fcd0714a6396e34a49b0328f6446051d9118 fivepathdelta checkeda
 ## READY1470 flat same-quantity sums/differences
 
 [1470](https://github.com/barocss/barocss/issues/1470) / [[GPU-Scene-Flat-Arithmetic-Selected-Contract]] selects actualnext source gap: manualradius3 fromlength2+margin1 admits, calc($base + $margin) refusesSYNTAXat+[121,122]. Actual1467adoptc052fcd0 iscleanselectedparent; nativepreviousreceiptsnotreplayed. Newoptin arithmeticAPI/profile/AST retainsoldliteral/product APIs, flatTWOrefs/ONE+,-,* only, matchingquantityfor+/- andscalar×quantityfor*. Whitespace/commentseparationrequiredaround+/- avoids hyphen-nameambiguity; * existingcompactallowed. Same originalASTsix rawtokens/operandspans/privatecomputedatom, sourceUnits/caps4096+3+use/1536/16/2M/shape/nativekernel. Fivepaths rootpipeline/barrel/docs/evidence, newwrapper/flowworkers/privateauditor, onefutureliteralcontrol/sharededit/source-emitted-file-cold gate. No callback/importedAST/generalcalculator/nativeCADgeometry oractualGL/editoravailability claimed.
+
+
+## Physical checkout routing after cleanup — 2026-10-11
+
+The cleanup receipt `/Users/user/.barocss-ai/v3/cleanup-unused-20261011-second/summary.json` records the former `gpu-directional-light-shader-source` checkout among32 removed unmanaged paths. Earlier retention wording is historical. Native Git refs and ignored build/proof archives remain under `/Users/user/.barocss-ai/v3/native-archives/20261011-unused-second/`; do not assume that old physical checkout still exists. Restore explicitly if a later consumer actually needs its physical bytes. Pending #1482 conditional checkout remains protected. No producer failure, new acceptance or adoption follows from this routing change.

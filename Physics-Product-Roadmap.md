@@ -1,3 +1,30 @@
+# 현재 목표와 상태 — 2026-10-11
+
+목표는 **렌더러와 독립된, 재사용 가능한 3D 강체 월드**다. 한 공개 World에서 접촉·관절·빠른 물체를 함께 구성하고, 실패하면 마지막 승인 상태를 유지해야 한다. Box3D는 기능과 품질의 비교 기준이다. 현재 동등한 엔진이나 성능을 입증한 상태는 아니다.
+
+| 항목 | 현재 확인된 결과 | 남은 조건 |
+| --- | --- | --- |
+| 지정된 두 힌지 쌍 | private World 소스·반복·실제 컴파일 경로에서 각각1,200단계/10초 통과. native f40123da. | 정확한 코드 채택. 공개 World는 원래4물체/2관절 구성을 아직 거절한다. |
+| 기록 재생 화면 | source·compiled Viewer의 실제 자세·픽셀·재생·복구·자원 해제 통과. 실행9330df8f, 증거ba4f0683. | 현재 Integration 화면·저장·열기·복구는 별도#674/#1254. |
+| 스택 접촉 안정성 | #1399 원래 장면의 이동·기울기·유한 바닥 실패를 보존. 물리 품질 NO-GO. | 지지·회전·접촉 간격·lever-arm의 원인을 구분하고, 새 모델 계약과 독립 참조 GO 후 구현. |
+| 재사용 가능한 공개 엔진 | #1179/#660 OPEN. 제한된 프로파일의 결과만 있다. | 접촉/관절 조합, 충돌 형상 범위, CCD, 재현성,16→256→1,024물체 비용 기준을 순서대로 검증. |
+
+[최근 실제 World 결과](Physics-Hinge-World-Native-Result), [기록 Viewer 결과](Physics-Hinge-World-Recorded-Viewer-Result), [스택 안정성 질문](Physics-Rigid-Stack-Stability-Gap), [엔진 목표 계약](Physics-3D-Engine-Target), [상위 이슈#1179](https://github.com/barocss/barocss/issues/1179).
+
+현재 관찰 Integrationddbd947에는 f401의 정확한 채택이 아직 없다. 화면 검증만을 이유로 코드 시작을 막지 않는다. 모델 GO·필요한 인터페이스·소유 경로와 각 이슈의 시작 조건은 계속 필요하다. 완료한 실험을 반복하거나 기준을 낮춰 통과로 만들지 않는다.
+
+## 다음 공개 엔진 작업: #1489 — 계획
+
+[공개 분리 힌지 계약](Physics-Public-Disjoint-Hinge-Plan)을 새 [#1489](https://github.com/barocss/barocss/issues/1489)로 만들었다. 중복 검색에서 공개 HINGE2 입력·단계 채택 이슈는 찾지 못했다. #1279는 private 참조, #1073은 단일 관절 Viewer이므로 대체하지 않는다.
+
+첫 소비자는 공개 createPhysicsWorld다. 원래4구체/2관절의 물리 값과 상한을 유지한다. 이름과 입력 순서를 바꾼 구성의 지원은 아직 미측정이며, 별도 제한된 모델·매핑 검증을 먼저 요구한다. 제품 솔버에 실험 fixture ID를 하드코딩하지 않는다. 기존 단일 관절·고정/정적 경로는 유지한다. 연결된 관절망·임의 좌표/질량·접촉 혼합·CCD·규모 확대는 다음 모델 계약이다.
+
+실제 f401 채택, public ABI·단계·명령·오류·참조·실행 전 전체 소스/산출물 고정 후에만 구현과 새 실행을 시작한다. 현재는 계약 준비다. 일반 파서 상한32물체/8관절을 지원 실적으로 표시하지 않는다. Planner에는 새 번호와 제목만 전달했다.
+
+## 이전 준비와 실행 기록
+
+아래의 미측정·OPEN·채택 대기 표시는 각 기록 당시의 상태다. 현재 결과는 위 표와 연결된 최신 결과를 따른다. 기존 최초 실패와 원래 자료는 유지한다.
+
 ## 2026-10-11: 새 HINGE2 World 작성·자체 빌드 완료; 초기 참조 오류 복구
 
 실제 반영 기준 `a59eaf87`의 새 Physics 작업 공간에서 구현을 작성했다. 코드 전 계약 `2ef344eb`, 구현 `9f7d32c3`, 전체507개 소스 고정 SHA `906a68f937b454f1c3f1a1ff5e91fc54b032e377527b2c8d5e94973b0945d986`다. 단계/진단, World/store/query/controls, 독립 참조를3에이전트가 분리했다. Physics/CAD/Viewer package와 shared/root/lock은 수정하지 않았다.
@@ -1242,3 +1269,9 @@ Owner finishes native provenance/handoff, then freezes the existing two-hinge Wo
 ### Recorded HINGE2 Viewer execution selected — 2026-10-11
 
 #1179 continues with an independent saved-frame Viewer consumer after native numerical GO. Separate worktree at f401 protects the pending immutable native handoff. Only new viewer subdirectory files, existing public Viewer APIs and authenticated frames; no World calls. [Selected execution contract and gates](Physics-Hinge-World-Recorded-Viewer-Preparation). Actual native adoption and #674/#1254 composed validation remain pending; source/compiled screen flow is not yet measured.
+
+## 2026-10-11 기록 재생 Viewer 검증 완료
+
+[기존 #1179의 실제 화면 결과](Physics-Hinge-World-Recorded-Viewer-Result)가 소스와 실제 컴파일 의존성에서 모두 통과했다. 원래 물체4개·관절2개의 기록을 표시한다. 자세5개와 픽셀3개, 1,200프레임 재생, 일시 정지·한 프레임·처음, 실제 WebGL 손실·복구·명시적 초기화, 자원 해제를 확인했다. 물리 계산은 재실행하지 않았다.
+
+실제 실행9330df8f, 최종 증거ba4f06835ffc47438378712246295f152603b4f5다. f401 이후4커밋·신규viewer경로73개이며, 기존 World9커밋·133경로는 그대로 유지한다. Integrationddbd947에는 f401 채택이 아직 없다. 공개 World의 HINGE2 거절과 전체#1179/#660 OPEN은 유지한다. 현재 통합 화면·저장·열기·복구는#674/#1254의 후속 검증이다. 새 중복 이슈는 만들지 않았다.

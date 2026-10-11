@@ -1,3 +1,18 @@
+## Native1474 dependency available — reader still unselected
+
+Actual local Integration **ddbd947b852fa709e91b2f7c9510c0061e35ce86 → cfd3e827e4656a3cfa9eeee7c68e7452940fe634**, native **823bb697064a3e45edcfa14138bbd31e74a6889b → 2e85f26a8398ea2004df00b61b915811d212f89e**. Root pure Git verified exact5path delta and three new CAD/internal/demo blobs byte-exact. Integration/Planner supplied scoped append-only aggregate/index README reconciliation receipt separately.
+
+This makes native code available for the planned #1487 fullResult6 reader; private/public author/profile/functions remain UNSELECTED/UNRUN. No producer/native/body/codec/build/browser/file flow was replayed. CurrentRoot integrated screen/file/recovery is pending. #801HELD. Source-backed inputs4/2817320B/10ownedpaths/8MiB4M proposed and unchanged oldSource/Body quotas remain as planned. Root keeps next active #1450 source-onlyauthor fixedddbd947 rather than changing its parent after selection.
+
+Historical pending-native paragraphs below are creation-time history.
+
+
+## 다음 Loader 작업과 사전 계획
+
+#1444 native3280dc23 구현·작성자검증 완료, 정확한 채택 기록 대기. 다음 기존 #1450을 선택했고, 실제 통합 부모ddbd947b의 source-only 새 격리 작업 공간12868파일/전체49맵/Node22offline설치FIRST0/추적파일무변경/noDIST를 확인했다. private 계약과 함수를 등록하기 전 상태다.
+
+새 [#1487 계획](Loader-Complete-Rectangular-Face-Extrusion-Material-Body-Plan)을 생성했다. 입력4개2817320B, 전체 operation6필드, 소유10경로, native1474의 정확한 채택, 8MiB4M전용입력한도, 시작·완료조건을 사전에 기록했다. 일반 Solid·원래Shell승격·renderer 검증을 추가하지 않는다.
+
 ## #1444 public native implementation complete — exact adoption pending
 
 Immutable native **c052fcd0714a6396e34a49b0328f6446051d9118 → 3280dc236f70d5740bd6d797d42af47987ae7580**, clean **codex/issue-1444-paired-surface-branch-public**, managed **/Users/user/.codex/worktrees/paired-surface-branch-loader-1444/barocss**. One commit, **11 owned paths/9 new files/647 insertions**. Before-code Issue6105948396/Wiki631e2c7. Three disjoint writers implemented SDK2/verifier1/type+DATA6; Root metadata2 and all actual functions/gates/Git serially.

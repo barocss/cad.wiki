@@ -168,3 +168,14 @@ Admission is limited to forward unit-chart XY rectangles at base Z0 with positiv
 Native availability notices to Integration and Planner were tool-accepted. Actual local adoption remains pending. KEEP #1474 OPEN until fixed local adoption is independently verified; parents #534/#536/#503 remain open. No product push, PR, publication, dependency or release change.
 
 [Native receipt](https://github.com/barocss/barocss/issues/1474#issuecomment-6106118635).
+
+
+# #1474 exact local adoption independently verified
+
+Native `823bb697064a3e45edcfa14138bbd31e74a6889b` → `2e85f26a8398ea2004df00b61b915811d212f89e` adopted once at local develop `cfd3e827e4656a3cfa9eeee7c68e7452940fe634`. Actual Integration acknowledgement received. Fixed local Git independently verifies all three new files, preserved additive index/README and all15 inherited providers:20/20 checks passed. No native validation replay.
+
+FIRST native build and ONE real source/API/file flow passed0/0. Real full source width Face→extrusion→fresh existing restricted material Body has exact volumes5000/9600mm³ and whole six Face/twelve Edge/eight corner correspondence. Old abstract Shell flags remain false. Full raw sources/requests/owned/cold/emitted public8 names,31refusals/18non-noopowned/getter0,179outputs/202CADsourceinputs/406runtime/400inherited unchanged remain preserved. [Native receipt](https://github.com/barocss/barocss/issues/1474#issuecomment-6106118635).
+
+Scope is complete as a native bounded leaf after actual local adoption. Root global build/UI/file/recovery, Viewer/Editor, generic/curved/rotated Solid, valid aggregate overflow and release are separate and unclaimed. Parents #534/#536/#503 stayOPEN. New #1485 authored three-node materialBody graph is isolated four-path WIP, not yet built/run. Both verified availability notices were tool-accepted. Current author checkout, branches,1485WIP and all previous receipts remain preserved. No product push/PR/publication/release.
+
+[Verified adoption receipt](https://github.com/barocss/barocss/issues/1474#issuecomment-6106238834).
