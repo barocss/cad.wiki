@@ -34,9 +34,9 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 
 ## Current local checkpoint — 2026-10-11
 
-Fixed local develop **f36e7b8a9a446281fb308b6e1d754ce2375d4e8e**. The continuation now contains **210 adopted scopes** and **168 distinct bounded CLOSED Issues**. The merged-code table has **493 rows**, including 312 deliveries since `02bf0206` and 244 since `c07e56a2`. Counts describe this tracked continuation.
+Fixed local develop **97cd2fc33bea302c3649400a1827c2515c925a75**. The continuation now contains **212 adopted scopes** and **170 distinct bounded CLOSED Issues**. The merged-code table has **495 rows**, including 314 deliveries since `02bf0206` and 246 since `c07e56a2`. Counts describe this tracked continuation.
 
-All 126 exact deliveries after `646ab8ee` are listed below. Author build, meaningful native flow, first failures and immutable files remain preserved. Root checked native ranges, current owned bases, actual providers, metadata composition, dirty overlap and protected hashes. Every actual SHA was sent immediately to its author and Planner. Delivery-tool acceptance and recipient acknowledgment remain separate.
+All 128 exact deliveries after `646ab8ee` are listed below. Author build, meaningful native flow, first failures and immutable files remain preserved. Root checked native ranges, current owned bases, actual providers, metadata composition, dirty overlap and protected hashes. Every actual SHA was sent immediately to its author and Planner. Delivery-tool acceptance and recipient acknowledgment remain separate.
 
 Recent completed leaves include #1474 restricted rectangular material Body, #1482 typed conditional Scene CPU generation, #1481 native Surface body Duplicate, #1444 complete paired-Surface public reader and #1478 Canvas fill RGB editing. Current Interop maps are 54, with all prior 53 pairs preserved. CAD #1433/#1442 still produce abstract Shells; #1474 creates a separate fresh restricted qualified Body and does not retroactively certify old Shells.
 
@@ -96,7 +96,10 @@ Latest #1528 restricted occupied Body, #1531 Render Editor Native framing and #1
 Latest #1535 Native pivot selection, #1532 Canvas icon rail, #1525 whole B Face reader and #1537 restricted WorldXYZ membership are adopted and scoped CLOSED. Current Interop54 retains all53 prior maps and order. Full1184 generic WebGPU runtime source is adopted and remains OPEN; actual device/module/render/upload/pick/update/loss/cleanup/consumer remain unrun. Original initial custody failure and repair are preserved. #1538 rational ruled-Surface work is adopted and scoped CLOSED; other authors continue independently. Cleanup42/source refs/ignored proof archives and newest Manual9266/52948 remain protected.
 
 
-Editor1538 and Canvas1539 are adopted and scoped CLOSED. Original Source/file/guard/first-failure records stay. Small viewport/all operator modes/successful Lower/mixed/current Root acceptance remain unrun. Existing next1542 settings and other author scopes continue independently. Cleanup42/activeGPUruntime/Manual9266 are protected.
+Editor1538 and Canvas1539 are adopted and scoped CLOSED. Original Source/file/guard/first-failure records stay. Small viewport/all operator modes/successful Lower/mixed/current Root acceptance remain unrun. Canvas settings1542 is now adopted and scoped CLOSED; existing next1545 Inspector icons and other author scopes continue independently. Cleanup42/activeGPUruntime/Manual9266 are protected.
+
+
+Render Editor1541 original Native Surface pole Properties and CAD Editor1542 on-demand Canvas settings are adopted and scoped CLOSED. Source/native emitted flows and genuine native Save/Open files retain their original proof boundaries. First failures and verifier-only diagnostics remain. Current Root runtime/global acceptance is unrun. Fourth cleanup audit found0 additional safe candidates; live Render52131/52133/52135, Manual52948/52949, GPU runtime1512/1184 and unknown-use Loader1525 remain protected. This request remains42 normally removed or owner-archived worktrees with durable ignored-proof archives. Latest no-deletion audit: /Users/user/.barocss-ai/v3/cleanup-unused-20261011-fourth/summary.json.
 
 ## Latest execution priority — WebGPU first, 2026-10-11
 
@@ -795,6 +798,9 @@ This table is distinct from Verified local completion above. Current executed pa
 
 | [#1538](https://github.com/barocss/barocss/issues/1538) | `1796a4e7ba774c31a6dbda0d7facc60656f2a461` | Rational ruled Surface between original Curves | [receipt](https://github.com/barocss/barocss/issues/1538) | Scoped CLOSED; current Root acceptance pending |
 | [#1539](https://github.com/barocss/barocss/issues/1539) | `f36e7b8a9a446281fb308b6e1d754ce2375d4e8e` | Authored Canvas child order Raise with history retention | [receipt](https://github.com/barocss/barocss/issues/1539#issuecomment-6108463733) | Scoped CLOSED; current Root acceptance pending |
+
+| [#1541](https://github.com/barocss/barocss/issues/1541) | `7be88a234002d4b75b334c8eafe0eeadc3dda00d` | Original Native Surface control point editing | [receipt](https://github.com/barocss/barocss/issues/1541) | Scoped CLOSED; current Root acceptance pending |
+| [#1542](https://github.com/barocss/barocss/issues/1542) | `97cd2fc33bea302c3649400a1827c2515c925a75` | On-demand Canvas settings and gesture feedback | [receipt](https://github.com/barocss/barocss/issues/1542) | Scoped CLOSED; current Root acceptance pending |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -3132,5 +3138,26 @@ Editor1538 exactone9paths uses actualbuildAlignedRationalRuledSurface+wholevalid
 Canvas1539 exact8paths reuse808publicParent.setChildIndex; library/order-render-hit kernel/profile/Observe/counters stay. Other50functions/top-level source are unchanged outside declaredhelpers/show/listeners/facade/indexbuttons. FIRST243843Bbuild/types0/ONEactualRaiseQ onlychildorder/raw72.00-50.0/selectedQ/pinkC->blueQ/Undo/boundaryLowerfalse retention/Redoexactframe remain. Eightnativepixels/threehandles/screenshotbeforeinvalid0/fullterminalbeforeownclose/fiveGL35product/capture0/commits1/native0 stay. NeworderDISPOSED surfaced versus selectcaughtfalse are separate. Driver/index/genuine/API custody and firstnativeproof frozen. API2845order snapshot is notUISave/newgenuine/secondOpen. SuccessfulLower/othercounts/pending/mixed/1451oldgap/1425INCOMPLETE/separate1435/STOP-defer-paused authorities remain unrun; noolder86replay.
 
 Cleanup additional9 normally removed after archive/all1628entry readback hashes; nativebranches/backuprefs and primary/integration WIP/HEAD/index remained. Prior33+9 total42. ActiveGPUruntime/1512/affine-xyz/curve-loss/paused/dirty/unadopted/locked/unknowns and Manual9266/52948 are kept. Receipt /Users/user/.barocss-ai/v3/cleanup-unused-20261011-third/summary.json; restore /Users/user/.barocss-ai/v3/native-archives/20261011-unused-third/RESTORE.md. No Root server stop/restart.
+
+Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains UNRUN in #1254 under #674. WebGPU #1512 remains highest priority and OPEN; #1184 and full #1247 remain OPEN. Current Interop54 preserves all prior53 pairs. Protected Render/kiosk/lock, four human-paused roles, Runtime7d7 unadopted, paused629/held801/Release0.12.2, active Manual replacement and cleanup42 durable archives remain. Authors continue independent bounded Issues without waiting for integrated acceptance. No product push, PR, deployment or release.
+
+## Native delivery — fixed 97cd2fc3
+
+2 native delivery scope(s) were adopted once after [previous checkpoint](https://github.com/barocss/barocss/issues/1254#issuecomment-6108482792). Full actual SHAs were sent immediately to authors and Planner. Tool delivery is distinct from recipient acknowledgment.
+
+Tracked continuation: **212 adopted scopes / 170 distinct bounded CLOSED Issues / 495 rows**, with 314 deliveries since02bf0206 and 246 sincec07e56a2.
+
+| Issue | Local merge | Native receipt | State |
+|---|---|---|---|
+| [#1541](https://github.com/barocss/barocss/issues/1541) | `7be88a234002d4b75b334c8eafe0eeadc3dda00d` | [native](https://github.com/barocss/barocss/issues/1541#issuecomment-6108525974) | [state](https://github.com/barocss/barocss/issues/1541) |
+| [#1542](https://github.com/barocss/barocss/issues/1542) | `97cd2fc33bea302c3649400a1827c2515c925a75` | [native](https://github.com/barocss/barocss/issues/1542#issuecomment-6108534822) | [state](https://github.com/barocss/barocss/issues/1542) |
+
+#1541: exact14 paths/one native commit, original accepted Surface XYZ mm/weight via actual CAD Wide literal-span editing and complete allTEN refresh. Shared assets require explicit Duplicate. ONE Apply/history preserves raw correction, frame/pivot, camera/pose/material/light. Native repair2 source377/dist0 and emitted source0/dist239 pass21 refusals/getter0/browser-global0; actual IAB Open35/Apply36/Undo37/Redo38/FIRST38 then Open/Apply39/SECOND39 genuine7382B files are separately qualified. Independent midpoint Y−550→−475→−450. Original fixture-only first failures/repair1/repair2 and precommit receipt HEAD5f74 retained. No responsive, viewport pole handles or generic mesh/topology qualification.
+
+#1542: exact8 paths; contextual36px settings button opens the three mounted inputs, preserves raw corrections/errors and removes idle prose. Native FIRST3 builds exit0; FIRST source and public compiled desktop1440 flows each5/exit0 on the frozen child. Actual SurfaceUV11X2 snap, held old Source Escape, single wide writer Apply/Undo, full16/15siblings and fresh-picker genuine second Canvas file remain scoped. Human small-screen gate deferred; zero-axis fallback is static-only. Two verifier-only lookup diagnostics remain, with no native/gate failure claim. SDK/dist immutable preservation is native evidence, not a new Root campaign.
+
+Cleanup: fourth read-only audit found7 newly matched adoption heads and0 immediately safe removal candidates. Render frame/pivot servers52131/52133 and native-poles52135 are retained. Loader1525 is clean/adopted/no observed external uses, but owner-unused evidence is pending; it stays. GPU generic runtime, sharedCAD2, dirtyManual52948/52949, four paused roles and unknown/pinned/held trees remain. No new deletion/server/ref mutation occurred in this pass. Prior42 removals, hash-readback archives and native refs remain.
+
+#1542 current GPU mesh-material/material-evaluation blobs differ from its native parent; exact current providers are guarded and retained. The author native flow is frozen native evidence, not qualification of the changed current Root graph. Next dependencies: CAD Editor1545 follows1542; CAD1544 followsadopted1537. Canvas1547/1548/1549 are disjoint8/9/8-path source lanes, not completed handoffs. Loader1543 reader and Viewer1540 tail remain unready.
 
 Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains UNRUN in #1254 under #674. WebGPU #1512 remains highest priority and OPEN; #1184 and full #1247 remain OPEN. Current Interop54 preserves all prior53 pairs. Protected Render/kiosk/lock, four human-paused roles, Runtime7d7 unadopted, paused629/held801/Release0.12.2, active Manual replacement and cleanup42 durable archives remain. Authors continue independent bounded Issues without waiting for integrated acceptance. No product push, PR, deployment or release.
