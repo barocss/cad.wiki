@@ -1,3 +1,7 @@
+## NEXT #1518 selected native display framing — frozen before code
+
+Clean native1503 parent714af00b. THREE completed private readiness reviews identify genuine529UI02 current-selected native File/IGES frame gap. Existing publicfitGeometry source/emitted is ready; no duplicate owned unimplemented leaf. [#1518](https://github.com/barocss/barocss/issues/1518) freezes exactly three existing NativeReplacement app/HTML/README paths, current full native selected-visible idleREADY target pin/ONE public fitGeometry/camera-only reportdraft-chord4cacheFile-rowfocus keep/local disposed0reads/raw error and required actual gates. [Full contract](Viewer-Original-Native-Selected-Framing). Code and actual proof UNRUN until this freeze is remote confirmed. No SDK/newhelper/provider/server/fixture change or old campaign replay. Native1503 completion and unqualified source adoption remain separate; Root1254/674 release not borrowed.
+
 ## #1503 native canvas selection — composite complete
 
 Native commit **714af00b99b27be198da4e84204fc19158fabb52**, direct parent **1bb18f578b618770640cfbcf756db1e522e7422d**, branch `codex/issue-1503-native-canvas-selection`. Clean own checkout. EXACT THREE existing NativeReplacement paths: `app.js`, `index.html`, `README.md`; **192 insertions / 9 deletions**. No new module, SDK/provider/old helper/server/config/fixture changes. No product push, PR or npm publication.
