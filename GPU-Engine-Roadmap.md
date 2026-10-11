@@ -871,3 +871,10 @@ ResultSHA a1925abeb747b34d77fb7daf802e780dfec67b1c6763c5028465ddb77835afb5, immu
 ##1454 codeadopted;1456 READY beforecode
 
 ActualIntegrationb1ee4444 sourceadoption/all3native2f4a3091blobsequal/ancestryandREADME auditedonce; no passedgatesreplayed. Prepared [[GPU-Material-Color-Return-Functions-Selected-Contract]] transitionsREADY on selectedcleanparentb1ee4444. Rootparser/README, workernewcolorflow/auditorprivate, exact3paths. No RootGLvalidationwait orunrelatedconsumer gate. Native1455 pairedBodyCPU receipt remainsseparate/pendingadoption; no12FaceGPUrenderer/readinessinvented.
+
+
+## Actual1455 adoption / maintained next source specifications
+
+Rootadopt [6105318419](https://github.com/barocss/barocss/issues/1455#issuecomment-6105318419) confirms actual6b86e45e exacttwo native8f4377ae blobs, parent515+1454adoptb1ee ancestry. No passedgates replay; CPU12Faces/groups/qualifiedray remainsseparatefromactualGL/Viewer1446/Root/editor/publication. READY1456 compilerimplementationnowusesacceptedb1ee provider (FIRSTGPUbuild0/933.1KiB; actualpaletteflownotyetrunatthisspeccheckpoint).
+
+[[GPU-Scene-Typed-Parameter-Preparation]] deepens scalar/scene-length/deg proposals and origin-range/unit/copy/capacity decisions. ActualexistingSource2literalSphere/Torus .25sharedcoefficientcontrol accepts; proposedparameterdeclaration refusesUnsupportedscene UTF16[33,34]. Alternateproposedsyntaxnotfrozen/Sceneparametercodeunavailable. [[GPU-Scene-Bounded-Generation-Preparation]] freezesnothingbutlists precisefinitecount/branchall-check/cumulativebefore-expansion/generatedID/provenance/coldflowchoices; no runtime/nativeCADgenerationclaim. Existing [[GPU-Engine-Textures]] nowrecordsactualCPUcatalog/isolatedunqualifiedrenderer and authoringsamplerresource/UV/colorspace/work/lifetime gaps/onefutureacceptance; no duplicated1184card, nativeUVtextureavailability ornewshaderkernel. These are meaningfulpreparedspecifications while actualconsumer/providergates stayseparate, nottimerbacklog.
