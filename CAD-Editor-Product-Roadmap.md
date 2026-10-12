@@ -1,3 +1,11 @@
+## Current Solid software versus product acceptance — 2026-10-12
+
+Solid editor #1446 has adopted [dedicated-worker software](https://github.com/barocss/barocss/issues/536#issuecomment-6118628793) and [draft-only Canvas cut-grip software](https://github.com/barocss/barocss/issues/536#issuecomment-6118998429). Real browser/GPU pixels, physical grip interaction and native Download/fresh file Open/re-edit acceptance remain UNRUN for this increment; #1446 and #1437 remain OPEN. CPU/native evidence does not establish the complete two-Body/twelve-Face product workflow.
+
+The 28 existing CE requirement codes and all commercial UX goals remain intact and separate from the engine’s 129 required IDs. The adopted native constraint and convex-Solid increments in [CAD Feature Backlog](CAD-Feature-Backlog) are providers, not completed Editor tools. General sketch/constraint UI, Boolean/detail workflows and integrated #1254/#674 acceptance remain open. This status correction changes no execution priority or ownership. Earlier dated sections preserve their original evidence.
+
+---
+
 ## 2026-10-11 검토 체크포인트: 모델링 진전과 편집기 완성 조건
 
 상용 CAD 편집기 수준이라는 전체 목표는 계속 OPEN이다. 이번 검토는 기존 로드맵과 증거를 보존하면서 현재 진전과 다음 사용자 결과를 구분한다. [상세 검토 #1029](https://github.com/barocss/barocss/issues/1029#issuecomment-6110013944).
@@ -2402,8 +2410,4 @@ Candidate optional `curveInterval?:SourceCurveIntervalExtractionResult` and `cle
 Snapshot mandatory `lastCurveInterval:SourceCurveIntervalExtractionResult|null` initiallynull, copied, transient only.
 No new public stateless interval method, standalone session, persistence/schema/native revision fields.
 
-Pending uses existing partialRecord so current selection/Open/history/file/recovery/draft guards observe it. Private original-body/reference/fullsource/Curve/domain/both epochs binding on first changed interval stage; require matching selected actual Curve in matching focus and Control point editTarget='pole', even when curveSelection isnull. Resolve actual current body qualifiedreference through native API, not old selectedpole. Reject mixing interval with XYZ/weight/translation/rotation/scale raw. Other stage methods refuse interval raw instead of silently clearing or applying it. Existing resolved-draft guard behavior remains; discardPending clears its intervalbinding. One field reset preserves other raw. Scalar max128 finite decimal/exponent/trim/-0 Object.is; no clamp/sort/normalization/truncation/coordinate-MM cap on parameters. Equal actual boundary stage may clear that raw; prepareApply emptydraft returnsnull EDITOR no-op only. Native full-domain request is INTERVAL refusal; no fabricated native noOp flag.
-
-Real request EXACT `{source:COMPLETE accepted asset source,sourceVersion:0,curveId:actual geometry.id,interval:[min,max],maximumObservations:256}`. Whole native validate. Replace only that asset source, asset revision+1/document revision+1 via real canonical createCadDocument/validation/serialization and current real revision guards. Keep Body/asset/Curve IDs/names/otherassets/whole siblings and native untouched source spans. No promote samples to coefficients, discard-context/source extraction, trimmedFace/Solid/parametricrecipe. Native temporary/output≤64poles/knots70/degree1..5/selectedcoord±10000/weights1e-6..1e6/Model16/source262144UTF8+UTF16/wrapper2MiB/observations256 actual independent limits. Actual error BUDGET→BUDGET; othersNATIVE cause retained. No guessed nativeSTALE/REVISION.
-
-Private history.intervalBoundary{bodyId} before/after accepted interval. Same-inventory history already restores complete sources; on interval accept and traversing this boundary clear obsolete affected Curve pole, RETAIN logical selectedBodyId/focused view/count/current subset/tool. Do not clamp/defaultselectindex0 or resetbyOpen. Other selected body/unchangedCurve selection rebind normally. Existing duplicateBoundary behavior untouched. After Undo original8poles, selectingindex7 thenRedo restricted7 MUSTsucceed andclearoldpole. Actual high-water doc/asset fresh revisions, editor gene
+Pending uses existing partialRecord so current selection/Open/history/file/recovery/draft guards observe it. Private original-body/reference/fullsource/Curve/domain/both epochs binding on first changed inte
