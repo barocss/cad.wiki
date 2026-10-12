@@ -1,9 +1,24 @@
-## 2026-10-11 CAD2 엔진 검토: 실제 기능 확장과 다음 경계
+## Current requirement coverage and bounded adoption — 2026-10-12
+
+All **129/129 engine requirement IDs** in the full inventory are registered in the existing **15 epics #528–#542**. No missing requirement or duplicate Issue is introduced. Registration is separate from implementation and product acceptance; broad checkboxes and scopes are preserved. The Editor’s **28 CE codes** are a separate product inventory.
+
+The initial nine cards now have verified GitHub states: **#543–#546 CLOSED; #547–#551 OPEN**. All 15 epics and all nine initial cards have no GitHub milestone assigned at this audit; that is an organizational gap, not missing requirement coverage or permission to change priorities. The nearest-card table below is synchronized to these states.
+
+- Variable-floor World membership is now adopted for the specified paired-roof difference family: [#1576 native/adoption receipt](https://github.com/barocss/barocss/issues/1576#issuecomment-6117142660) at `5ee1e4819326a857e095262b47fca90e354fbebe`. It does not implement arbitrary Body membership, general Boolean or UI/GPU/Loader acceptance.
+- Bounded native constraint increments are adopted: [#1587 exact affine](https://github.com/barocss/barocss/issues/1587#issuecomment-6120050484), [#1588 signed angle/length](https://github.com/barocss/barocss/issues/1588#issuecomment-6120282602) and [#1590 radius/interior segment-circle tangency](https://github.com/barocss/barocss/issues/1590#issuecomment-6120677239). General nonlinear/global solver, interactive drag and full constraint authoring remain open under #532/#549/#550.
+- The adopted native chain now includes [#1586 orthogonal Boolean composition](https://github.com/barocss/barocss/issues/1586#issuecomment-6120144186), [#1589 convex planar qualification](https://github.com/barocss/barocss/issues/1589#issuecomment-6120527050), [#1591 exact plane Split](https://github.com/barocss/barocss/issues/1591#issuecomment-6121026197), [#1592 authored sketch prism](https://github.com/barocss/barocss/issues/1592#issuecomment-6121113729) and [#1593 test-only sketch → prism → Split composition](https://github.com/barocss/barocss/issues/1593#issuecomment-6121225749). [#1594 two-convex-Solid intersection](https://github.com/barocss/barocss/issues/1594#issuecomment-6121567867) is adopted at `dfd07128bee9f308b0a8365ad560ea17a5aa37e4`; source/emitted/cold and independent evidence establish its bounded 2176 → edited 1408 mm³ result. General curved/nonconvex Boolean, union/subtraction outside the admitted families, sewing, fillet/chamfer and persistent naming remain open.
+- Solid editor #1446 has adopted [dedicated-worker software](https://github.com/barocss/barocss/issues/536#issuecomment-6118628793) and [draft-only Canvas cut-grip software](https://github.com/barocss/barocss/issues/536#issuecomment-6118998429). Real browser/GPU pixels, physical grip interaction and native Download/fresh file Open/re-edit acceptance remain UNRUN for this increment; #1446 and #1437 remain OPEN. CPU/native evidence does not establish the complete two-Body/twelve-Face product workflow.
+
+Native completion, remote adoption, actual consumer/UI acceptance and repository CI remain separate. Existing inherited CAD lint failures are not relabeled as green CI. Module ownership and current execution priorities are unchanged. Dated checkpoints below retain their historical evidence; this summary supersedes their stale present-tense status only.
+
+---
+
+## Historical 2026-10-11 CAD2 review (current status above)
 
 전체 129개 요구사항과 기존 8단계 상용 CAD 로드맵은 유지한다. 이 추가 기록은 CAD2의 제한된 곡면/위상 성과를 반영하며, 엔진 아키텍처나 모듈 책임을 다시 정의하지 않는다. [#535 상세 검토](https://github.com/barocss/barocss/issues/535#issuecomment-6110037358)와 #503의 현재 요약을 함께 읽는다.
 
 - 제한된 native/채택 사슬 #1499 → #1511/#1519 → #1522 → #1528 → #1537 → #1544는 단순 표시 변경이 아니다. 원본 UV 교차, 상보적 Face, UV/World membership, occupied Body 및 엄격히 양수인 paired-roof difference가 각 지원 프로파일 안에서 진전했다. 개별 native 결과와 Integration 채택, 현재 통합 qualification은 구분하며, 일반 곡면 교차·임의 Boolean·상용 CAD 전체 완료로 확장하지 않는다.
-- 다음 명시적 간극은 가변 바닥의 World membership: Z − A_lower.Z(X,Y)이다. 상수 바닥 #1537이나 reader #1561만으로 이 요구가 해결되었다고 읽지 않는다. 다음 실행 child는 실제 새 지원 사례 또는 제거하는 한계를 명시하고, 원본 source → 계산/위상 결과의 실행 증거로 닫아야 한다.
+- 당시 간극이었던 가변 바닥 World membership은 이제 #1576의 제한된 paired-roof native 범위에서 채택되었다. 위 현재 요약과 채택 증거를 따르며, 임의 Body·일반 Boolean·소비자 완료로 확대하지 않는다.
 - 작성자가 선택한 STL #1559의 최신 source 290 vertices / 576 triangles는 아직 UNRUN이다. 입력 규모나 계약 자체를 새 실행 결과로 계산하지 않는다. 진행 중 선택과 원래 증거를 보존한다.
 - 일반 contact/tangency/복수 branch, 원본 UV trim의 완전성, split/classified Face 및 봉합된 전체 occupied material, fillet/chamfer/hollow/thicken/direct Face edit와 교환·수치·성능 품질은 기존 요구사항에서 계속 추적한다. 제한된 leaf 성공으로 상위 요구를 닫지 않는다.
 
@@ -751,15 +766,15 @@ Within each existing lane: one claim, highest-priority eligible feature, exact p
 
 | Feature | Issue | Status / dependency |
 |---|---|---|
-| compiler | [#543](https://github.com/barocss/barocss/issues/543) | RUNNING CAD native compiler |
-| native-spec | [#544](https://github.com/barocss/barocss/issues/544) | DONE documented current native baseline and adapter boundary |
-| parameters | [#545](https://github.com/barocss/barocss/issues/545) | READY isolated native implementation at verified930a143; final integration gated543 |
-| box-tool | [#546](https://github.com/barocss/barocss/issues/546) | PLANNED; #526 |
-| sketch-lines | [#547](https://github.com/barocss/barocss/issues/547) | PLANNED; #546 |
-| sketch-arcs | [#548](https://github.com/barocss/barocss/issues/548) | PLANNED; #547 |
-| dimensions | [#549](https://github.com/barocss/barocss/issues/549) | PLANNED; #545, #547, #548 |
-| linear-constraints | [#550](https://github.com/barocss/barocss/issues/550) | PLANNED; #549 |
-| feature-tree | [#551](https://github.com/barocss/barocss/issues/551) | PLANNED; #543, #545, #549 |
+| compiler | [#543](https://github.com/barocss/barocss/issues/543) | CLOSED; bounded compiler receipt retained in #543 |
+| native-spec | [#544](https://github.com/barocss/barocss/issues/544) | CLOSED; documented current native baseline and adapter boundary |
+| parameters | [#545](https://github.com/barocss/barocss/issues/545) | CLOSED; bounded typed-parameter implementation in #545 |
+| box-tool | [#546](https://github.com/barocss/barocss/issues/546) | CLOSED; bounded Box prototype in #546; broad PART-01 acceptance remains separate |
+| sketch-lines | [#547](https://github.com/barocss/barocss/issues/547) | OPEN; original dependency references: #546 |
+| sketch-arcs | [#548](https://github.com/barocss/barocss/issues/548) | OPEN; original dependency references: #547 |
+| dimensions | [#549](https://github.com/barocss/barocss/issues/549) | OPEN; original dependency references: #545, #547, #548 |
+| linear-constraints | [#550](https://github.com/barocss/barocss/issues/550) | OPEN; original dependency references: #549 |
+| feature-tree | [#551](https://github.com/barocss/barocss/issues/551) | OPEN; original dependency references: #543, #545, #549 |
 
 Current linked implementation foundations: #500 nativeNURBS/IGES,#505 extrusion,#507D1,#509boundaries,#513workspace,#516orbit,#521creation,#522localprojects,#523shell. #524restrictedsolid and #525history still carry their own final native/current-host gates. #527 research does not itself complete product STEP export.
 
@@ -830,11 +845,11 @@ Related bounded foundations/current tasks: #521, #522, #525. These do not imply 
 
 [Epic#532](https://github.com/barocss/barocss/issues/532) · Owner:CAD solver; GPU UI · Product priority:P2
 
-- [ ] **CON-01** Driving linear dimensions — [#549](https://github.com/barocss/barocss/issues/549)
-- [ ] **CON-02** Radius/diameter and angular dimensions — [#549](https://github.com/barocss/barocss/issues/549) — Current partial coverage: Integrated radius-driven circle and parameter/profile lifecycle subsets606/608/609; general diameter/angular dimension solver remains open. [#606](https://github.com/barocss/barocss/issues/606), [#608](https://github.com/barocss/barocss/issues/608), [#609](https://github.com/barocss/barocss/issues/609)
+- [ ] **CON-01** Driving linear dimensions — [#549](https://github.com/barocss/barocss/issues/549) — Additional bounded native evidence: [#1587 adopted exact-affine subset](https://github.com/barocss/barocss/issues/1587#issuecomment-6120050484). Full requirement remains open.
+- [ ] **CON-02** Radius/diameter and angular dimensions — [#549](https://github.com/barocss/barocss/issues/549) — Current partial coverage: Integrated radius-driven circle and parameter/profile lifecycle subsets606/608/609; general diameter/angular dimension solver remains open. [#606](https://github.com/barocss/barocss/issues/606), [#608](https://github.com/barocss/barocss/issues/608), [#609](https://github.com/barocss/barocss/issues/609) — Additional bounded native evidence: [#1588 adopted bounded signed-angle/length](https://github.com/barocss/barocss/issues/1588#issuecomment-6120282602); [#1590 adopted radius/tangency subset](https://github.com/barocss/barocss/issues/1590#issuecomment-6120677239). Full requirement remains open.
 - [ ] **CON-03** Coincident, horizontal, vertical and fixed constraints — [#550](https://github.com/barocss/barocss/issues/550)
 - [ ] **CON-04** Parallel/perpendicular and equal-length constraints
-- [ ] **CON-05** Tangent, concentric and symmetry constraints
+- [ ] **CON-05** Tangent, concentric and symmetry constraints — Additional bounded native evidence: [#1590 adopted interior segment-circle tangency subset](https://github.com/barocss/barocss/issues/1590#issuecomment-6120677239). Full requirement remains open.
 - [ ] **CON-06** Under/over/fully constrained diagnostics — [#550](https://github.com/barocss/barocss/issues/550)
 - [ ] **CON-07** Bounded solve, degeneracy and contradiction detection — [#550](https://github.com/barocss/barocss/issues/550)
 - [ ] **CON-08** Interactive drag with accepted-state rollback — [#550](https://github.com/barocss/barocss/issues/550)
@@ -881,7 +896,7 @@ Related bounded foundations/current tasks: #524, #526. These do not imply full c
 - [ ] **BREP-02** Curve-curve and curve-surface intersections — Additional actual subset: [#644](https://github.com/barocss/barocss/issues/644#issuecomment-6040941282) integrates coplanar degree1/2 Curve versus a native finite Line with bounded overlap/original parameter bindings. General Curve-Curve and curved Surface intersections remain open. — Current partial coverage: Integrated wide degree1/2 Curve-affine Plane727 and single/wide cubic781/793 subsets. Coincident support/UV/ambiguity policies are explicit; general Curve-Curve/curved Surface intersections remain open. [#727](https://github.com/barocss/barocss/issues/727), [#781](https://github.com/barocss/barocss/issues/781), [#793](https://github.com/barocss/barocss/issues/793)
 - [ ] **BREP-03** Surface-surface intersection and trim curves
 - [ ] **BREP-04** Trimmed-face/pcurve ownership and orientation
-- [ ] **BREP-05** Solid union/subtraction/intersection — [#881](https://github.com/barocss/barocss/issues/881#issuecomment-6069084692) integrates native coplanar linear-face Boolean regions; [#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) integrates filled raw-mesh preview with true-boundary provenance; actual target display remains separate. Solid Boolean remains open.
+- [ ] **BREP-05** Solid union/subtraction/intersection — [#881](https://github.com/barocss/barocss/issues/881#issuecomment-6069084692) integrates native coplanar linear-face Boolean regions; [#887](https://github.com/barocss/barocss/issues/887#issuecomment-6069538470) integrates filled raw-mesh preview with true-boundary provenance; actual target display remains separate. Solid Boolean remains open. — Additional bounded native evidence: [#1586 adopted orthogonal composition](https://github.com/barocss/barocss/issues/1586#issuecomment-6120144186); [#1594 adopted convex-planar intersection](https://github.com/barocss/barocss/issues/1594#issuecomment-6121567867). Full requirement remains open.
 - [ ] **BREP-06** Topology sewing/join with explicit policy
 - [ ] **BREP-07** Manifold, self-intersection and degeneracy validation
 - [ ] **BREP-08** Persistent edge/face naming and geometric matching
