@@ -1,3 +1,19 @@
+## #1543 public implementation selected — 2026-10-13
+
+Private readiness passed. Historical Mac FIRST/audit files were recovered; all222 source input pins match immutable86b Git or retained external bytes. The old author directory is absent. Separate Cloud private PASS at23e6615a/2048MiB remains a distinct reported result; its archive is unavailable here. This preserves both histories and adds no runtime replay.
+
+New clean installed author81f4a57da2c0b4dc811601b421637e973ffd6f58, codex/issue-1543-world-result-public, captures13220 tracked hashes/full56maps/fullREADME240759B8528bb70/noownDIST/Node22.22.0/frozenofflineinstallFIRST0. [Selected public contract](Loader-Paired-Material-Body-World-XYZ-Public-Selected-Contract) freezes exacttenpaths/fullWorldResult4+Body10/actualtypedReport-only matching/privateRequest/Read4/frozenprofile18/byteequal12171Ba474 codec/4original2189519B/sign10/56→57maps/README+2800B94ae/three disjoint product writers. PublicSource/emitted/DTS/fivegates/pureaudit/nativecommit/adoption remain UNRUN. Selected future heap2048MiB/actualmemoryadmission3216MiB; no universalRSS guarantee.
+
+| Scope | State | Required next result |
+| --- | --- | --- |
+| #1536 whole MaterialBody reader | CLOSED, exact44620adoption | Integrated acceptance stays in1254/674. |
+| #1543 whole World XYZ reader | Public contract selected; private READY | Actual source+emitted, physical types, five gates, pure audit, native handoff, exact adoption. |
+| #1561 whole roof-difference reader | Planned; native1544 available | Pin author and contracts; preserve one genuine result plus three DATA files. |
+| #801 packed consumer | HELD | Explicit resume condition. |
+| #1254/#674 composed UI/files/recovery | Pending | Actual integrated evidence only. |
+
+Root manages this roadmap and specs directly. Planner receives new Issue numbers and major results. No productpushPRnpmdeploymentrelease. Sharedroot and dirty Integration Render/kiosk paths remain untouched. This current summary supersedes older status wording below; immutable histories remain.
+
 ## #1536 CLOSED — exact local Integration adoption verified
 
 Root independently audited actual SINGLE **86b1d7aeba0591eda0d09e79225af6ed20bdf9e8 → 44620c7264718844f9d651508de802a6e5c8ac54**, native SINGLE **4d7d4d7b5934d4a60ba1795e39c05ca53eb07582 → db542f4eaf6e86292bd402fca9d1a0fc3a93eded**. Exact10paths/new8byte+mode equal; whole actual55development+publishedmaps/order/nonmapmetadata preserved→56, including1527UV/1517A/1525B/1505. WholeactualREADME238322+exact2437native suffix→240759B SHA8528bb704c95e7049127b951dc3d4d725e1dd63bb2e17af6a453c2b39df2dfff. AllunownedGitpaths unchanged, actualadoptionancestor oflocaldevelop, native586compiledfiles6004223B retained live. Pure immutable Git/file audit FIRST0 E/1536-exact-adoption-audit.json; no native/codec/reader/type/build/browser replay.
