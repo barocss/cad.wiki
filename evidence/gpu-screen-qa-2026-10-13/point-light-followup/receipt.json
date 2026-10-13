@@ -1,0 +1,256 @@
+{
+  "test": "Execute Tester point Light real browser follow-up",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "ea249b0de2de79b6de4bc6db063de7692e87848b",
+    "route": "/material.html?workbench=lights&light=point",
+    "fixture": "apps/render-editor/public/reference-panel.barocad"
+  },
+  "environment": {
+    "browser": "HeadlessChrome/155.0.0.0",
+    "host": "macOS Apple M3 Max",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3"
+    },
+    "viewport_css": [
+      1280,
+      720
+    ]
+  },
+  "fixed_scene": {
+    "body_preview_a_position_mm": [
+      -500,
+      0,
+      0
+    ],
+    "body_preview_b_position_mm": [
+      900,
+      0,
+      0
+    ],
+    "ambient_strength": 0,
+    "point_position_scene": [
+      0,
+      -1,
+      2
+    ],
+    "point_intensity": 1,
+    "camera": "unchanged seed scene",
+    "canvas_screenshot_css": [
+      745,
+      466
+    ]
+  },
+  "steps": [
+    {
+      "name": "default_seed_on_vs_off",
+      "finding": "The default Y=1 point and Y=-0.55 Surface showed byte-identical Canvas screenshots when enabled was toggled. This is not used as a point pixel pass.",
+      "images": [
+        "point-baseline.png",
+        "point-applied-disabled.png"
+      ]
+    },
+    {
+      "name": "front_enabled_vs_disabled",
+      "finding": "With point Y=-1, range 10 and white light, toggling enabled changed only Surface pixels. Undo and Redo restored exact prior PNG bytes.",
+      "changed_pixels": 24002,
+      "changed_bbox_inclusive": [
+        240,
+        195,
+        547,
+        280
+      ],
+      "images": [
+        "point-front-enabled.png",
+        "point-front-disabled.png",
+        "point-front-undo.png",
+        "point-front-redo.png"
+      ]
+    },
+    {
+      "name": "range_cutoff",
+      "finding": "Enabled point with range 0.1 yielded PNG bytes identical to the disabled frame.",
+      "images": [
+        "point-range-short.png"
+      ]
+    },
+    {
+      "name": "red_color",
+      "finding": "Enabled point with range 10 and linear RGB [1,0,0] changed visible Surface pixels to red while sampled background stayed unchanged.",
+      "images": [
+        "point-red.png"
+      ]
+    },
+    {
+      "name": "physical_canvas_pick",
+      "finding": "Mouse down/up on right and left Surface pixels switched the pressed outliner body_preview_b and body_preview_a respectively, with Accepted count unchanged at 11.",
+      "images": [
+        "point-picked-b-page.png"
+      ]
+    }
+  ],
+  "pixel_samples_rgba": {
+    "300,250": {
+      "point-front-enabled.png": [
+        85,
+        91,
+        94,
+        255
+      ],
+      "point-front-disabled.png": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "point-range-short.png": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "point-red.png": [
+        85,
+        0,
+        0,
+        255
+      ]
+    },
+    "450,250": {
+      "point-front-enabled.png": [
+        57,
+        0,
+        95,
+        255
+      ],
+      "point-front-disabled.png": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "point-range-short.png": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "point-red.png": [
+        57,
+        0,
+        0,
+        255
+      ]
+    },
+    "200,250": {
+      "point-front-enabled.png": [
+        6,
+        10,
+        15,
+        255
+      ],
+      "point-front-disabled.png": [
+        6,
+        10,
+        15,
+        255
+      ],
+      "point-range-short.png": [
+        6,
+        10,
+        15,
+        255
+      ],
+      "point-red.png": [
+        6,
+        10,
+        15,
+        255
+      ]
+    }
+  },
+  "images": {
+    "point-baseline.png": {
+      "bytes": 3410,
+      "width": 745,
+      "height": 466,
+      "sha256": "b1ae9628707d6800c2f8dd6eb7eb7baff702fd6f18f46df7aa75a82cd57d99ca"
+    },
+    "point-applied-disabled.png": {
+      "bytes": 3410,
+      "width": 745,
+      "height": 466,
+      "sha256": "b1ae9628707d6800c2f8dd6eb7eb7baff702fd6f18f46df7aa75a82cd57d99ca"
+    },
+    "point-front-enabled.png": {
+      "bytes": 10576,
+      "width": 745,
+      "height": 466,
+      "sha256": "98be1fecaba04f778abe6b5083490e0eb781dabc152e97f55a0d6db1bf6f3b3e"
+    },
+    "point-front-disabled.png": {
+      "bytes": 2866,
+      "width": 745,
+      "height": 466,
+      "sha256": "51ba3e800e233f769a20b0858b64f438a1ecd5b2929eff908f4f9c1155c903d7"
+    },
+    "point-front-undo.png": {
+      "bytes": 10576,
+      "width": 745,
+      "height": 466,
+      "sha256": "98be1fecaba04f778abe6b5083490e0eb781dabc152e97f55a0d6db1bf6f3b3e"
+    },
+    "point-front-redo.png": {
+      "bytes": 2866,
+      "width": 745,
+      "height": 466,
+      "sha256": "51ba3e800e233f769a20b0858b64f438a1ecd5b2929eff908f4f9c1155c903d7"
+    },
+    "point-range-short.png": {
+      "bytes": 2866,
+      "width": 745,
+      "height": 466,
+      "sha256": "51ba3e800e233f769a20b0858b64f438a1ecd5b2929eff908f4f9c1155c903d7"
+    },
+    "point-red.png": {
+      "bytes": 6387,
+      "width": 745,
+      "height": 466,
+      "sha256": "833ae86c000d8e84e62bb5d2b279214f4901ed58d4c3ee036d2a481903006709"
+    },
+    "point-enabled-fields-page.png": {
+      "bytes": 95931,
+      "width": 1280,
+      "height": 720,
+      "sha256": "6c1f61364fc8f89f14b24a14f9b4f4385e55e587f867f7e1798517ae16ce48ee"
+    },
+    "point-disabled-fields-page.png": {
+      "bytes": 87938,
+      "width": 1280,
+      "height": 720,
+      "sha256": "c9cb8c9fb8e5076c73b5dc8b4d6061c7e2f0487cf3e5d07e7ec5502cdeb7d885"
+    },
+    "point-red-page.png": {
+      "bytes": 91070,
+      "width": 1280,
+      "height": 720,
+      "sha256": "982444323fc4025fbf487f0b9993ac497012be806ab6f2591c066dbdc6486cd5"
+    },
+    "point-picked-b-page.png": {
+      "bytes": 91230,
+      "width": 1280,
+      "height": 720,
+      "sha256": "987a32b8c47f423a06dbf0bf9195c2abacddb2d54d6e80089ebc05c7c16dc0c7"
+    }
+  },
+  "result": "PASS_BOUNDED_REAL_WEBGPU_POINT_PIXELS_AND_TWO_SURFACE_PICK",
+  "open_gates": [
+    "physical device loss and remount",
+    "resize and recoverable refusal on this consumer",
+    "ordinary file Save/Open",
+    "cross-device browser",
+    "full #1584 and #1512 acceptance"
+  ]
+}
