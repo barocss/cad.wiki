@@ -1,3 +1,27 @@
+## Verified delivery checkpoint — 2026-10-13, 10:44 UTC
+
+This dated checkpoint supersedes older current-status wording below and preserves all historical evidence. GitHub issue states and the exact commit CI runs were rechecked. Source adoption, bounded software qualification, immutable Manual delivery and external physical acceptance are separate stages.
+
+### Adopted milestones
+- [#1724 exact offset extrusion/top-entry pocket provider](https://github.com/barocss/barocss/issues/1724): CLOSED. Adopted [ba6ccf1d](https://github.com/barocss/barocss/commit/ba6ccf1d52667564cf69db8763f185aa8c8fab76); [CI 38375368073 SUCCESS](https://github.com/barocss/barocss/actions/runs/38375368073).
+- [#1734 Light body Duplicate/Remove](https://github.com/barocss/barocss/issues/1734): CLOSED. Adopted [59232cc6](https://github.com/barocss/barocss/commit/59232cc621a8a7851e578d1891ffcd7f931cfc54); [CI 38376080393 SUCCESS](https://github.com/barocss/barocss/actions/runs/38376080393).
+- [#1751 bracket-slot CAD editor](https://github.com/barocss/barocss/issues/1751): software adopted at [ec5a71f3](https://github.com/barocss/barocss/commit/ec5a71f38706b442bc649d994bebbe30028cf745); [CI 38378001235 SUCCESS](https://github.com/barocss/barocss/actions/runs/38378001235). Manual delivery is complete; issue remains OPEN for external browser/GPU/React/physical-file acceptance.
+- [#1791 imported offset-pocket label correction](https://github.com/barocss/barocss/issues/1791): CLOSED. Adopted [e99e8668](https://github.com/barocss/barocss/commit/e99e86688257b49bf202d6e1f16df6d0010b221b); [CI 38379029472 SUCCESS](https://github.com/barocss/barocss/actions/runs/38379029472).
+- [#1789 Light command documentation](https://github.com/barocss/barocss/issues/1789): CLOSED. Adopted [0f38e43b](https://github.com/barocss/barocss/commit/0f38e43b9962d57c860dc993126b9e765d667907); both guide/limits sections are included in the qualified Manual snapshot.
+- [#1811 Manual route-membership checker correction](https://github.com/barocss/barocss/issues/1811): CLOSED. Adopted [502aeb47](https://github.com/barocss/barocss/commit/502aeb47df601b3d3d569b23240e9c9abbdc6570); [CI 38381947031 SUCCESS](https://github.com/barocss/barocss/actions/runs/38381947031). The original stale navigation failure remains recorded.
+- [#1790 named-output massProperties](https://github.com/barocss/barocss/issues/1790): CLOSED. Adopted [7b0ba794](https://github.com/barocss/barocss/commit/7b0ba794fd6d376b5a7166908795dcd55be59a64); [CI 38382798357 SUCCESS](https://github.com/barocss/barocss/actions/runs/38382798357). This provider milestone does not imply a new editor consumer or physical acceptance.
+
+### Current work and remaining gates
+- [#1809 Light original CAD Surface import](https://github.com/barocss/barocss/issues/1809): OPEN, not adopted. Qualification on a prior base and a targeted current-base supplement are reported; one full current-base run ended with unexplained SIGKILL. No full current-base pass is claimed.
+- [#1826 top-entry pocket picker](https://github.com/barocss/barocss/issues/1826): OPEN, not adopted. Scope review accepted; implementation/source-build qualification is reported while reconciliation of the externally introduced cancellation fix remains in progress. Genuine baseline native packets and mocked operand/changed-state fixtures stay distinct.
+- [#1835 constrainedPolygon](https://github.com/barocss/barocss/issues/1835): OPEN. API design accepted and source implementation in progress; native qualification unrun.
+- Screen QA is stopped and GPU-environment research deferred at the owner's direction. No physical GPU, current pixels or physical Save/Open claim is added here.
+
+### Qualified public Manual, not moving develop
+The live Manual delivery uses immutable source [67a5636c0005858b399144785e3d98e60c5a9e9a](https://github.com/barocss/barocss/commit/67a5636c0005858b399144785e3d98e60c5a9e9a), with [Manual run 38381223465 SUCCESS](https://github.com/barocss/manual/actions/runs/38381223465). The [delivery receipt](https://github.com/barocss/barocss/issues/1712#issuecomment-6143318468) records exact artifact/source/run verification, 82 public assets, 26 downloads and 115 built crosslinks. The prior [run 38380199475 FAILURE](https://github.com/barocss/manual/actions/runs/38380199475) is retained for its stale navigation assertion. [#1712](https://github.com/barocss/barocss/issues/1712) stays OPEN: current-develop manifest parity remains unresolved. This immutable snapshot is not relabelled current develop.
+
+---
+
 ## Verified implementation checkpoint — 2026-10-13, 07:25 UTC
 
 This checkpoint reconciles the actual public develop tree, issue states, merged PRs and exact-head CI. It supersedes stale current-status wording below; all earlier evidence remains historical. The inspected head is [59b44b6f7bfa5e7135bca9c391e3ce2519aced20](https://github.com/barocss/barocss/commit/59b44b6f7bfa5e7135bca9c391e3ce2519aced20). Its [CI 38362336763](https://github.com/barocss/barocss/actions/runs/38362336763) is running at this checkpoint. Earlier exact head 6baa9a3b has [CI 38360803067 SUCCESS](https://github.com/barocss/barocss/actions/runs/38360803067); that success is not assigned to the newer head. Source adoption, bounded software tests, physical consumer acceptance and release remain separate.
