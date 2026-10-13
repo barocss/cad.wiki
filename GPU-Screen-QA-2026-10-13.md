@@ -31,6 +31,41 @@ The active screen inventory came from [GPU Product Roadmap](GPU-Product-Roadmap)
 
 ![Render Editor directional Light workbench after original control-point edit](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/render-point-after.png)
 
+## Viewer route survey at `62affc3f`
+
+All 24 discovered `examples/viewer-*/server.mjs` routes were served from their own bundled hosts and opened in Chrome. Each returned a WebGL2 context and GL error 0 on readback. Twenty-two captured canvases had pixels different from their background. `viewer-clear` ended on its intended blank frame; its page reported `ok:true`, native/posed/cleared hashes and refusal checks. `viewer-fluid-scene` ended blank after its proof disposed the Viewer; its separate [raw receipt](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-fluid-receipt.json) reports `ok:true`, 16 point draws, 16 uploads, one Canvas/context and GL error 0. `viewer-shell-scene` showed rendered pixels while the sampled status still said “Loading original native graphs”; readiness after that sample was not certified. These are entry/readback observations, not all route interactions.
+
+[Machine-readable route ledger](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-route-smoke.json). `Different pixels` counts all backing pixels whose RGB differs from the lower-left background sample by more than 9 summed channel values. It is a screen-presence check, not a geometry oracle.
+
+| Route | Different pixels | Capture |
+| --- | ---: | --- |
+| `viewer-assembly-scene` | 1,333 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-assembly-scene.png) |
+| `viewer-clear` | 0 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-clear.png) |
+| `viewer-cloth-scene` | 228,484 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-cloth-scene.png) |
+| `viewer-curve-length` | 314 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-curve-length.png) |
+| `viewer-curve-scene` | 25,235 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-curve-scene.png) |
+| `viewer-document` | 921 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-document.png) |
+| `viewer-fluid-scene` | 0 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-fluid-scene.png) |
+| `viewer-mixed-depth-scene` | 29,584 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-mixed-depth-scene.png) |
+| `viewer-mixed-material` | 13,702 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-mixed-material.png) |
+| `viewer-model-set` | 5,248 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-model-set.png) |
+| `viewer-model-set-urls` | 5,248 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-model-set-urls.png) |
+| `viewer-motion-scene` | 33,067 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-motion-scene.png) |
+| `viewer-motion-transition` | 33,067 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-motion-transition.png) |
+| `viewer-multi-material` | 24,623 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-multi-material.png) |
+| `viewer-native-bounds` | 17,566 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-native-bounds.png) |
+| `viewer-native-scene-replacement` | 707 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-native-scene-replacement.png) |
+| `viewer-object-tree` | 422 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-object-tree.png) |
+| `viewer-qualified-face-scene` | 44,135 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-qualified-face-scene.png) |
+| `viewer-scene` | 33,067 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-scene.png) |
+| `viewer-selected-uniform-curve-scene` | 202 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-selected-uniform-curve-scene.png) |
+| `viewer-shell-scene` | 9,926 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-shell-scene.png) |
+| `viewer-surface-area` | 34,222 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-surface-area.png) |
+| `viewer-surface-material` | 17,885 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-surface-material.png) |
+| `viewer-uniform-curve-scene` | 202 | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-routes/viewer-uniform-curve-scene.png) |
+
+The 24 screenshots and ledger are tied to this one commit/browser. Their entry/readback result does not prove edits, input handling, file exchange, loss recovery, cross-device output or release readiness.
+
 ## Package check
 
 At `31ad07d5`, `@barocss/gpu` built with Node 22.22.0 and pnpm. Its actual WebGL2 browser suite passed 3/3: frames/lifecycle, camera transaction, and mesh/depth/failure retention. This check is additional evidence; it does not replace a product-screen test.
