@@ -6,6 +6,8 @@ Execute Tester checked the GitHub `develop` branch in a fresh, isolated clone. N
 
 Host: macOS, Headless Chrome 147, Apple M3 Max. The browser reported WebGL2 through ANGLE Metal and a WebGPU adapter with Apple vendor and `metal-3` architecture. Local Vite or static servers served the checked-out files on `127.0.0.1`. This is one machine and one browser. It is not a cross-device, device-loss, production, or release qualification.
 
+Branch movement: at 2026-10-13 13:14 UTC, remote `develop` had advanced to `cca705f73e5337d5006425bb6bcb4b0aed1b2f9f`. That commit changed GPU, Viewer, CAD and Render files after the two tested snapshots. Those later changes were not retested here. The results below remain pinned to the stated commits.
+
 The active screen inventory came from [GPU Product Roadmap](GPU-Product-Roadmap), [GPU Engine Roadmap](GPU-Engine-Roadmap), [3D Library Progress](3D-Library-Progress), and linked issues. Historical examples and planned profiles remain separate from the tested routes below.
 
 ## Observed screen results
