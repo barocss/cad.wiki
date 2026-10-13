@@ -69,3 +69,7 @@ Initial custody copy helper used a mistyped `volume-phase-cost` directory and ex
 이번 결과는 원본 단계의 저장·복사·카운트·역사 바이트 대응을 확인한 진단이다. compliance가 20% 체적 목표를 보장한다는 주장, 물성/법칙 수리, 성능 비용 개선, public API 또는 Viewer GO가 아니다. 전체480 궤적이나 이전 kernel/reference를 재평가하지 않았다. 새 rest preparation, old World, 참조 IPC, package build, browser 호출은 모두 0이다.
 
 Next [same-law balance interpretation preparation](Physics-Soft-Continuum-Balance-Plan). Do not replay these completed2steps or decoder.
+
+## Current evidence location — 2026-10-13
+
+Originalexecutioncwd is retained in FIRSTreceipts. Thatworktree is currently absent, while native4748a03 Gitobject/branch andallcommittedproof remain. Recovered clean managedcheckout `/Users/user/.codex/worktrees/physics-volume-phase-recovered-826/barocss` is atEXACTsameSHA. All47currentpaths were checked against originalmode/type/Gitblob/byte/SHA ledger. Locationreceipt `/tmp/physics-826-volume-phase-location-receipt.json` SHA `39a88fa4b9e80a67d3e7052dc34ecb5c9af211acb0ce849353026975665b1144`;0native/decoder/reference/rest reruns. [Author result](https://github.com/barocss/barocss/issues/826#issuecomment-6138710721), [ONCE exact native handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6138711024). LatestlocalIntegration81f4a57 has0phasepaths; exactmergeunconfirmed. #826 discovery remainsOPEN.
