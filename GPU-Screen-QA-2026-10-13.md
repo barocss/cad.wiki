@@ -87,3 +87,60 @@ At `31ad07d5`, `@barocss/gpu` built with Node 22.22.0 and pnpm. Its actual WebGL
 5. [#1183](https://github.com/barocss/barocss/issues/1183): generic EngineScene WebGPU is still in separate open PRs. A complete generic product screen was not available in the tested `develop` commits. No generic EngineScene GPU verdict is implied.
 
 No issue, PR, profile, release or deployment is accepted by this page alone. See issue and PR comments for their exact linked claims.
+
+## Additional screen survey at `62affc3f`
+
+The CAD preview workspace at `/workspace.html#box` mounted a WebGL2 Canvas with GL error 0. The orange box was visible. Changing width 40→50 mm and pressing Apply changed the displayed model. [Before](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-workspace-62aff.png) · [After](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-box-width50-62aff.png). This is a bounded edit check, not a Save/Open or all-tool acceptance.
+
+The same workspace exposed ten tool modes. Each has a visual capture below. Only the Box edit was exercised above. The first automated Polygon prism probe ended with a blank screenshot and WebGL error `0x502` after the probe accessed hidden Canvases. A fresh browser session and a normal UI switch both rendered the L-shaped prism with GL error 0. The first probe is preserved as [evidence](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/polygon-prism-first-probe.png); it is not a confirmed product defect. [Mode ledger](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-mode-survey.json).
+
+| CAD workspace tool | Screen capture |
+| --- | --- |
+| `revolve` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/revolve.png) |
+| `surface` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/surface.png) |
+| `box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/box.png) |
+| `polygon-prism` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/polygon-prism.png) |
+| `cutout-prism` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/cutout-prism.png) |
+| `rectangle-features` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/rectangle-features.png) |
+| `circle-face` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/circle-face.png) |
+| `circle-prism` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/circle-prism.png) |
+| `circle-features` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/circle-features.png) |
+| `driven-circle-features` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-preview-modes/driven-circle-features.png) |
+
+The advanced examples gallery opened 25 selected GPU/CAD modes. Every selected mode mounted one WebGL2 Canvas; 25 screenshots were distinct. These are screen-entry observations. The gallery survey did not test each mode's controls, geometry accuracy, GL error readback, device loss or Save/Open. [Mode ledger](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-mode-survey.json).
+
+| Advanced example | Screen capture |
+| --- | --- |
+| `sphere` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/sphere.png) |
+| `box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/box.png) |
+| `sphere-box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/sphere-box.png) |
+| `torus` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/torus.png) |
+| `rounded-box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/rounded-box.png) |
+| `capsule` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/capsule.png) |
+| `cylinder` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cylinder.png) |
+| `rotated-box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/rotated-box.png) |
+| `cad-native-circle-shell` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-native-circle-shell.png) |
+| `cad-native-l-shell` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-native-l-shell.png) |
+| `cad-native-hole-shell` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-native-hole-shell.png) |
+| `cad-native-hole-face` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-native-hole-face.png) |
+| `native-box` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/native-box.png) |
+| `cad-triangle-region` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-triangle-region.png) |
+| `cad-l-region` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-l-region.png) |
+| `cad-triangle-prism` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-triangle-prism.png) |
+| `cad-l-prism` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-l-prism.png) |
+| `cad-cylinder` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-cylinder.png) |
+| `cad-flat_patch` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-flat_patch.png) |
+| `cad-weighted_patch` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-weighted_patch.png) |
+| `cad-wall` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-wall.png) |
+| `cad-oblique_wall` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-oblique_wall.png) |
+| `cad-multi_native` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-multi_native.png) |
+| `cad-multi_construction` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-multi_construction.png) |
+| `cad-shared_parameters` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/gallery-modes/cad-shared_parameters.png) |
+
+Two Physics water screens used the real WebGL2 Viewer at this commit. In `physics-scene/fluid-viewer`, the scene showed 256 blue particles and a CAD floor. One Step changed step 0→1 and changed the displayed position hash. [Initial](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/physics-fluid-initial.png) · [Step 1](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/physics-fluid-step1.png). In `physics-scene/fluid-cad-viewer`, the scene showed 256 particles and an original CAD Surface with a derived collision shelf. One Step changed 0→1. The source-change refusal then reported that the screen and Physics state were retained. [Initial](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/physics-cad-fluid-initial.png) · [Refusal](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/physics-cad-fluid-refused.png). Both screens had GL error 0 on sampled readback. This does not prove 120 Hz performance, collision accuracy, engineering analysis or device-loss behavior.
+
+### Routing for this survey
+
+- [#504](https://github.com/barocss/barocss/issues/504): CAD-to-GPU preview screen-entry evidence; native-source lineage and geometry tolerances are outside this gallery survey.
+- [#814](https://github.com/barocss/barocss/issues/814) and [#816](https://github.com/barocss/barocss/issues/816): bounded visual water and CAD-obstacle screen observations; no solver or release acceptance.
+- [#660](https://github.com/barocss/barocss/issues/660): family-level index to all tested routes and outstanding gates.

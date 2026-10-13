@@ -1,0 +1,183 @@
+{
+  "commit": "62affc3f5b001de0f72e71980a63fa55421517b6",
+  "browser": "Headless Chrome 147 / macOS Apple M3 Max",
+  "result": "25 selections observed; 25 distinct PNG captures",
+  "limits": "No GL error readback, interaction oracle, or loss recovery gate for this gallery",
+  "modes": [
+    {
+      "mode": "sphere",
+      "image": "gallery-modes/sphere.png",
+      "image_sha256": "111258613785fe0c85624b57ed9852283c573998d0d9719f141ebb80f5932303",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "box",
+      "image": "gallery-modes/box.png",
+      "image_sha256": "42cd52bcdd4cc8df4d8b53e8b113c0c60f1e85a657c86909f89abfd901ac87a7",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "sphere-box",
+      "image": "gallery-modes/sphere-box.png",
+      "image_sha256": "c0689ef78dcb52b2306cb8699adbfdf1941e70168fe0f13f243cdc56f482ae7b",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "torus",
+      "image": "gallery-modes/torus.png",
+      "image_sha256": "e3dbebefcfa8243ec4beefe10515086b30c34354224abe2da3d330756ea53e76",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "rounded-box",
+      "image": "gallery-modes/rounded-box.png",
+      "image_sha256": "1fd84522a5867323a16c755af21da0e3132fc2beb01baa6ba58337a124f096e0",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "capsule",
+      "image": "gallery-modes/capsule.png",
+      "image_sha256": "add468110f06aa5bf51fd70d486410220fd69722240e2ab5a2e2e70c4c1de38e",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cylinder",
+      "image": "gallery-modes/cylinder.png",
+      "image_sha256": "0b67abce1319474dcf4a63bc170565e994d2880f12ad8ff73a89394225841ca9",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "rotated-box",
+      "image": "gallery-modes/rotated-box.png",
+      "image_sha256": "9d1a9d431f259c27d45ac559dc5a92af8d944b756c878545b4047e75cb38be40",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-native-circle-shell",
+      "image": "gallery-modes/cad-native-circle-shell.png",
+      "image_sha256": "8770422ae3d0be7beae2e49f55e4c386c9d2d6f355c7b8aff4695f1d45a39108",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-native-l-shell",
+      "image": "gallery-modes/cad-native-l-shell.png",
+      "image_sha256": "a48e53c1405f5dd65652860a9495aaf38a713098f79c54e331cf845c26db7ba0",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-native-hole-shell",
+      "image": "gallery-modes/cad-native-hole-shell.png",
+      "image_sha256": "d313ff90092c6e819c79fd91f9d7755a9a5f33558f797e8cdfa54a96fc7311b8",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-native-hole-face",
+      "image": "gallery-modes/cad-native-hole-face.png",
+      "image_sha256": "a2fe7b1fa40215e850c718be10ee6383eca572dc2cc5cbc7b8115b727cc5f78a",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "native-box",
+      "image": "gallery-modes/native-box.png",
+      "image_sha256": "86f7082d39ce94c55315622862ae4cc4ec069779945caf81be8f549f26be37d0",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-triangle-region",
+      "image": "gallery-modes/cad-triangle-region.png",
+      "image_sha256": "1565985e880d32839479e65f2dcf9841c335f50638878130ad599c1c278c9f2b",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-l-region",
+      "image": "gallery-modes/cad-l-region.png",
+      "image_sha256": "aa0fa2cca9f4ce6bc240a11af5a6f8be178132605bcf4d5c1017f2ef2b3f346c",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-triangle-prism",
+      "image": "gallery-modes/cad-triangle-prism.png",
+      "image_sha256": "9b0a1c6ad13844cef7b7190f90cc31f46601148a0207b71ea98ce6681fc63349",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-l-prism",
+      "image": "gallery-modes/cad-l-prism.png",
+      "image_sha256": "b97d21fbd231d05b8d8042b857ebe4132e69dcdd487922bb3fbed99cc77dc2cb",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-cylinder",
+      "image": "gallery-modes/cad-cylinder.png",
+      "image_sha256": "7f6d697b402fa4f1b04807d61b9a625f854247040fec791cc1b0f3d2cbacd242",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-flat_patch",
+      "image": "gallery-modes/cad-flat_patch.png",
+      "image_sha256": "925b7c9cfecb577e994277c58c77d8e563a866850264cf304f72a7d992f6baa2",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-weighted_patch",
+      "image": "gallery-modes/cad-weighted_patch.png",
+      "image_sha256": "ce193d713b9f4ba0047791a9757dfc747a0d0bdbef55643e28919f68e8dbfd41",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-wall",
+      "image": "gallery-modes/cad-wall.png",
+      "image_sha256": "97ee4006693c87464639c15c1ca84fe8c701d0877d63bf1f9a364c830491cbfa",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-oblique_wall",
+      "image": "gallery-modes/cad-oblique_wall.png",
+      "image_sha256": "212a5f82ef9549852faccd1948673121147e18b712f9baac08e905861e2cecd5",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-multi_native",
+      "image": "gallery-modes/cad-multi_native.png",
+      "image_sha256": "a834b9eb32d26113c56c614e3e21bff963dd773811649213cf846eb9535a04f3",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-multi_construction",
+      "image": "gallery-modes/cad-multi_construction.png",
+      "image_sha256": "795894b96773801faed44b63bc716aaac12e3dfeca0c739b249174b0148220f6",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    },
+    {
+      "mode": "cad-shared_parameters",
+      "image": "gallery-modes/cad-shared_parameters.png",
+      "image_sha256": "ff894a39813e480c6f3cacdbf4bb3e48326c4dd645d07c21f55d3fafeed2704e",
+      "visible_canvas_webgl2": true,
+      "scope": "screen entry and screenshot only"
+    }
+  ]
+}
