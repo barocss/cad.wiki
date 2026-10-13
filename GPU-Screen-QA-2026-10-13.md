@@ -170,3 +170,18 @@ Surface A began gray; Surface B began purple. A was the destination. The UI sour
 | `redo` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-redo-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-redo-page.png) |
 
 [Raw receipt with hashes and limits](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/render-material-copy-1917-receipt.json). This is a bounded PASS for directional browser DOM event → WebGPU frame → Undo/Redo behavior. In this session, the automation tool's pointer-click command did not activate Stage and Apply, while direct DOM `button.click()` did. Normal pointer activation remains unverified; this is not a confirmed product defect. Point Light pixels, file chooser, device loss, other fixtures and release acceptance remain OPEN.
+
+## CAD Editor STL download at `ea249b0` (#1918)
+
+At exact `develop` commit `ea249b0de2de79b6de4bc6db063de7692e87848b`, the CAD Editor Modeling screen ran at `http://127.0.0.1:52010/#/model` in Headless Chrome 147 on Apple M3 Max. The actual Canvas used WebGL2 through ANGLE Metal; sampled GL error was 0. The committed `initial.cad-model.json` was selected through the page's file input and explicitly opened with replacement confirmed. Its source SHA-256 was `a11009a9be6fea93f459d7f486282fe9876ca0af10d040c42b5647bd4d817c87`. The accepted screen showed spacing 48 mm, width 40 mm, height 24 mm, and two named outputs at 6912 mm³ each. [Baseline screen](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/1918-baseline-full.png).
+
+The `STL output` selector listed `left · convex-planar` and `right · convex-planar`. The browser downloaded both selected files. The actual binary files matched the frozen hashes:
+
+| Output | Bytes | Facets | SHA-256 | File | Screen |
+| --- | ---: | ---: | --- | --- | --- |
+| `right` | 684 | 12 | `c2a8c63ec1a0ff9ea8d1cded0737bc0cb9e79ceeea9f689eeefcedb5430f7d6e` | [right.stl](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/right.stl) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/1918-right-downloaded-full.png) |
+| `left` | 684 | 12 | `69d3626394ef2dbad8e2ba0d87cdee39b74d4e20bf2fd60e22fef3a5a5a82f1d` | [left.stl](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/left.stl) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/1918-left-downloaded-full.png) |
+
+After both downloads, the accepted source hash, both output volumes and history `1 / 1` were unchanged. Staging spacing 50 mm disabled both the selector and Download STL. [Dirty draft](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/1918-dirty-draft-full.png). Discard restored 48 mm and re-enabled export. [Restored screen](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/1918-discarded-full.png). No page errors were reported. [Raw receipt](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-editor-stl-1918/receipt.json).
+
+This is a bounded PASS for the two pinned convex outputs and the draft gate. Lost-worker recovery did not occur and remains UNRUN. Other output families, slicer/manufacturing and cross-device acceptance remain OPEN. Downloading STL does not save editable model intent.
