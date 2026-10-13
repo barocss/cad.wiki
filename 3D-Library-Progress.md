@@ -1,3 +1,7 @@
+## Execute Tester screen checkpoint — 2026-10-13
+
+[GPU screen QA](GPU-Screen-QA-2026-10-13) records two exact `develop` commits, real browser images, bounded passes and remaining GPU/CAD/Render acceptance gates. It does not change the implementation or release checkpoint below.
+
 ## Verified delivery checkpoint — 2026-10-13, 10:44 UTC
 
 This dated checkpoint supersedes older current-status wording below and preserves all historical evidence. GitHub issue states and the exact commit CI runs were rechecked. Source adoption, bounded software qualification, immutable Manual delivery and external physical acceptance are separate stages.

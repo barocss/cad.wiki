@@ -1,5 +1,7 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+Execute Tester screen checkpoint (2026-10-13): [actual WebGL2/WebGPU results and open gates](GPU-Screen-QA-2026-10-13). Generic EngineScene WebGPU remains a separate issue/PR path.
+
 ## Latest owner priority — 2026-10-11
 
 WebGPU-first implementation with explicit WebGL2 fallback is now the highest priority. [Implementation plan](GPU-WebGPU-First-Implementation-Plan) supersedes the older later-planned WebGPU placement below. Current WebGL2/source/IR/native evidence remains preserved. GPU selects the first bounded actual rendering vertical scope immediately; sole Integration retains shared ownership. Source-only WGSL compilation is not backend completion.
