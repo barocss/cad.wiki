@@ -1,3 +1,18 @@
+## Verified CAD delivery checkpoint — 2026-10-13, 10:46 UTC
+
+This checkpoint supersedes older pending-status wording while preserving the complete requirement backlog and historical receipts below. No broad requirement, physical gate or commercial-quality claim is closed by these software milestones.
+
+- [#1724 exact offset extrusion and top-entry pockets](https://github.com/barocss/barocss/issues/1724) is CLOSED: [ba6ccf1d52667564cf69db8763f185aa8c8fab76](https://github.com/barocss/barocss/commit/ba6ccf1d52667564cf69db8763f185aa8c8fab76), [exact CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38375368073). The bounded provider is available to consumers.
+- [#1790 named-output massProperties](https://github.com/barocss/barocss/issues/1790) is CLOSED: [7b0ba794fd6d376b5a7166908795dcd55be59a64](https://github.com/barocss/barocss/commit/7b0ba794fd6d376b5a7166908795dcd55be59a64), [exact CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38382798357). This provider adoption does not add an unimplemented editor UI.
+- [#1751 bracket-slot editor](https://github.com/barocss/barocss/issues/1751) software and Manual delivery are complete at [ec5a71f38706b442bc649d994bebbe30028cf745](https://github.com/barocss/barocss/commit/ec5a71f38706b442bc649d994bebbe30028cf745), [exact CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38378001235). Issue remains OPEN for external browser/GPU/React/physical-file acceptance.
+- [#1791 imported offset-pocket labels](https://github.com/barocss/barocss/issues/1791) is CLOSED at [e99e86688257b49bf202d6e1f16df6d0010b221b](https://github.com/barocss/barocss/commit/e99e86688257b49bf202d6e1f16df6d0010b221b), [exact CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38379029472). Explicit imported origins retain generic labels rather than underside-only claims.
+- [#1826 top-entry pocket picker](https://github.com/barocss/barocss/issues/1826) remains OPEN and not adopted: bounded scope accepted, source/build qualification reported, reconciliation of the externally introduced cancellation fix in progress. Genuine baseline part packets and mocked operand/changed-state fixtures remain explicitly distinct.
+- [#1835 constrainedPolygon](https://github.com/barocss/barocss/issues/1835) remains OPEN: API design accepted and source implementation in progress; native qualification unrun.
+
+The public Manual is the qualified immutable [67a5636c0005858b399144785e3d98e60c5a9e9a snapshot](https://github.com/barocss/barocss/commit/67a5636c0005858b399144785e3d98e60c5a9e9a), [run 38381223465 SUCCESS](https://github.com/barocss/manual/actions/runs/38381223465), with 82 assets, 26 downloads and 115 built crosslinks verified in the [delivery receipt](https://github.com/barocss/barocss/issues/1712#issuecomment-6143318468). [#1811](https://github.com/barocss/barocss/issues/1811) corrected the stale route assertion; its adopted [502aeb47](https://github.com/barocss/barocss/commit/502aeb47df601b3d3d569b23240e9c9abbdc6570) has [CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38381947031). The failed first Manual run is preserved. [#1712](https://github.com/barocss/barocss/issues/1712) current-develop manifest parity remains OPEN; the snapshot is not current develop. Screen QA is stopped and GPU-environment research deferred; no new physical acceptance is claimed.
+
+---
+
 ## Primary model and foundation checkpoint — 2026-10-13
 
 The existing 129 engine requirement IDs and epics remain unchanged. This is a current implementation/evidence update, not broad requirement completion. Exact current-head CI and cross-package progress are in [3D Library Progress](3D-Library-Progress).
