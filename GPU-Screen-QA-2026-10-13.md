@@ -154,3 +154,19 @@ The Render Editor directional and point Light workbenches mounted with `WebGPU �
 The focused software regression for the GPU WebGPU terminal-cleanup change passed 4/4 at this commit. It is not a physical device-loss or cleanup observation.
 
 Remote `develop` later advanced again to `daf34cdb8249b90d4f48ec43c411100c7fae9140` for [#1917](https://github.com/barocss/barocss/issues/1917). The `cca705f7` observations do not cover that new Light material-copy UI.
+
+## Directional material copy at `daf34cd` (#1917)
+
+At exact `develop` commit `daf34cdb8249b90d4f48ec43c411100c7fae9140`, the Render Editor directional Light workbench opened at `material.html?workbench=lights` in Headless Chrome 147 on Apple M3 Max. Its WebGPU adapter reported vendor `apple`, architecture `metal-3`; the app reported `WebGPU · ready`. The published [reference fixture](https://raw.githubusercontent.com/barocss/barocss/daf34cdb8249b90d4f48ec43c411100c7fae9140/apps/library-docs/docs/public/examples/render-editor-directional.light-scene.json) was verified at 5,501 bytes and SHA-256 `901f9d8e48185310b4c6cf109660e041790bdb44677be09807be33b5876dda23`. The browser started from its initial directional workspace, without a file chooser.
+
+Surface A began gray; Surface B began purple. A was the destination. The UI source chooser selected B. `Stage material copy` created an unapplied draft and left the Canvas PNG byte-identical to the initial frame (SHA-256 `cc554c7cd9f075b31ebd49736c3f7da74337b4e65faf35ac92ec949d24f06311`). Apply changed A to purple while B stayed purple; the destination Inspector showed `directional-study-material`, revision 1, amount override 0.75. B still showed `native-blend-b`, revision 0, amount override 0.75. Undo restored the initial Canvas bytes. Redo restored the applied Canvas bytes (SHA-256 `ccd62443269ffa0220c1ecf0a7f768d9061ec33b81511d5bc92b9802af8ec677`). The accepted counter advanced 0→1→2→3. Selecting B and then A reset the source chooser to empty. The browser reported no page errors.
+
+| Step | Canvas | Screen |
+| --- | --- | --- |
+| `initial` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-initial-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-initial-page.png) |
+| `staged` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-staged-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-staged-page.png) |
+| `applied` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-applied-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-applied-page.png) |
+| `undo` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-undo-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-undo-page.png) |
+| `redo` | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-redo-canvas.png) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/1917-redo-page.png) |
+
+[Raw receipt with hashes and limits](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/render-material-copy-1917-receipt.json). This is a bounded PASS for directional browser DOM event → WebGPU frame → Undo/Redo behavior. In this session, the automation tool's pointer-click command did not activate Stage and Apply, while direct DOM `button.click()` did. Normal pointer activation remains unverified; this is not a confirmed product defect. Point Light pixels, file chooser, device loss, other fixtures and release acceptance remain OPEN.
