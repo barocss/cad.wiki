@@ -1,0 +1,38 @@
+{
+  "commit": "cca705f73e5337d5006425bb6bcb4b0aed1b2f9f",
+  "browser": "Headless Chrome 147, macOS Apple M3 Max",
+  "viewer_first_mount": {
+    "UV01": "WebGPU ready generation 1, two visibly distinct original Surfaces",
+    "directional": "WebGPU ready generation 1, two visibly distinct original Surfaces",
+    "limit": "These example mounts do not call the new Viewer.loadNativeSceneAppearance API"
+  },
+  "render_source_export": {
+    "directional_selected_A": {
+      "request_clicks": 1,
+      "filename": "asset-preview-a.barocad",
+      "text_chars": 322,
+      "text_sha256": "8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20"
+    },
+    "directional_selected_B": {
+      "request_clicks": 1,
+      "filename": "asset-preview_b.barocad",
+      "text_chars": 322,
+      "text_sha256": "8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20"
+    },
+    "directional_selected_B_with_unapplied_body_X_draft": {
+      "request_clicks": 1,
+      "filename": "asset-preview_b.barocad",
+      "text_chars": 322,
+      "text_sha256": "8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20",
+      "apply_enabled": true
+    },
+    "point_selected_A": {
+      "request_clicks": 1,
+      "filename": "asset-preview-a.barocad",
+      "text_chars": 322,
+      "text_sha256": "8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20"
+    },
+    "limit": "Browser DOM activation and captured Blob/anchor request. Physical OS file persistence was not verified."
+  },
+  "gpu_terminal_cleanup_native_test": "4/4 passed; not a physical device-loss test"
+}
