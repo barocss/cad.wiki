@@ -31,6 +31,12 @@ The active screen inventory came from [GPU Product Roadmap](GPU-Product-Roadmap)
 
 ![Render Editor directional Light workbench after original control-point edit](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/render-point-after.png)
 
+## CAD Editor follow-up at `62affc3f`
+
+The later `develop` commit contains the merged Enter/Escape dimension shortcut change. In a new real-browser run, the constrained plate loaded at 32×24×8 mm and displayed 6144 mm³. Enter in the width field accepted 40 mm and 7680 mm³; a Canvas click then showed `Selected part face`, including native Solid and face IDs. Escape in a staged height field restored 24 mm and kept 7680 mm³. Enter with height 16 mm accepted 5120 mm³ and cleared the old face selection. All four captures have distinct SHA-256 values. This proves the bounded keyboard/controller/selection path on the later commit; it does not prove pixel highlighting or all modeling examples.
+
+[Baseline](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-constrained-62aff-baseline-1200.png) · [Width 40 after Enter](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-constrained-62aff-width40-enter.png) · [Selected face detail](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-constrained-62aff-selected-detail.png) · [Height 16 after Enter](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/cad-constrained-62aff-height16-enter.png).
+
 ## Viewer route survey at `62affc3f`
 
 All 24 discovered `examples/viewer-*/server.mjs` routes were served from their own bundled hosts and opened in Chrome. Each returned a WebGL2 context and GL error 0 on readback. Twenty-two captured canvases had pixels different from their background. `viewer-clear` ended on its intended blank frame; its page reported `ok:true`, native/posed/cleared hashes and refusal checks. `viewer-fluid-scene` ended blank after its proof disposed the Viewer; its separate [raw receipt](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-13/viewer-fluid-receipt.json) reports `ok:true`, 16 point draws, 16 uploads, one Canvas/context and GL error 0. `viewer-shell-scene` showed rendered pixels while the sampled status still said “Loading original native graphs”; readiness after that sample was not certified. These are entry/readback observations, not all route interactions.
