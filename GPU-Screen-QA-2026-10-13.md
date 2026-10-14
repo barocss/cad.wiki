@@ -321,3 +321,25 @@ The script reads actual downloaded disk bytes and stages those bytes through the
 | supplemental-download.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/supplemental-download.png) |
 
 The default camera screenshots show a filled outer silhouette and do not expose the cavity. This run therefore does not complete #1867/#1826/#1803. Quantitative pixel retention on refusal, cavity/window discrimination, manual OS file-dialog use, fresh dependency installation, emitted-package browser consumption, device-loss and resource-count acceptance remain OPEN or UNRUN. Product code was not edited.
+
+## Pocket interior selection and measured screen map at `f7db10ea` (#1867/#1826)
+
+On 2026-10-14 KST, Execute Tester continued the same top-pocket case on exact GitHub commit `f7db10ea1fee31b7e1a450d25614cef9697a1743`, Vite `http://127.0.0.1:52386/#/model`, Chrome155 on Apple M3 Max. The browser reported WebGL2 through ANGLE Metal and sampled GL error0. Later develop commit `952d7b6b` adds pending-dimension preview; it is outside this same-source comparison. Product code edits: zero.
+
+**PASS_BOUNDED for actual interior-face selection. The visual shading gate remains unresolved.** At depth6, physical pointer clicks selected tool-contributed X-min and Y-max cavity walls. A204-point grid found12 X-wall hits and34 Y-wall hits; it did not find the floor. Using the existing numeric control to reduce depth to2 made the floor selectable: the same204-point grid found7 X-wall hits,15 Y-wall hits and24 floor hits. Reported part volume was5888 mm³ at History3/3. Undo restored depth6,5376 mm³ and History2/3.
+
+The actual UI lineage identifies original tool faces `m4b_gf0`, `m4b_gf3`, `m4b_gf4`. Their wall/floor interpretation uses the pinned [box face order](https://github.com/barocss/barocss/blob/f7db10ea1fee31b7e1a450d25614cef9697a1743/packages/barocss-cad/src/box-shell.ts): indices0/3/4 mean X-min/Y-max/Z-min. The accepted recipe places the depth6 tool at X8..24,Y8..16,Z2..8; depth2 raises its floor toZ6. This source interpretation supports the measured native lineage; it is not an independent coordinate measurement or Solid certificate.
+
+| Actual UI observation | Screenshot |
+| --- | --- |
+| Depth6 X wall, pointer(720,340) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/deep-x-wall.png) |
+| Depth6 Y wall, pointer(760,380) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/deep-y-wall.png) |
+| Depth2 X wall, pointer(730,330) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/shallow-x-wall.png) |
+| Depth2 Y wall, pointer(740,340) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/shallow-y-wall.png) |
+| Depth2 floor, pointer(730,350) | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/shallow-floor.png) |
+
+![Measured actual UI face picks; diagnostic diagram, not product pixels](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/measured-face-map.png)
+
+The diagram is a classification of actual pointer-click observations. Colored squares are measured UI lineage, not recolored product pixels or a substitute renderer. [Dense depth6 data](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/dense-picks.json) · [Depth2 data](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/shallow-picks.json) · [Complete receipt and artifact hashes](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/pocket-shape-f7db10ea/receipt.json).
+
+**Remaining product finding:** the Canvas gives plate, cavity walls and floor the same flat fill, so the pocket outline and depth are not distinguishable by ordinary screen appearance. Drag and wheel left raw Canvas PNG bytes identical, SHA-256 `38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b`; this Model workspace exposes no camera controls. Ordinary screenshots include changing Inspector text/scroll position, so their byte differences do not prove camera movement. The native face-selection information establishes interior geometry at sampled screen points, but this does not complete cavity-shading acceptance. Depth6 floor visibility remains unproven, not absent geometry. Approximate picking, one host/browser, no camera API injection, CSS relighting or renderer replacement. An initial sampling attempt stalled on an absent UI detail; it was discarded and the browser was restarted before collecting the retained data.

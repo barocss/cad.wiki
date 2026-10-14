@@ -1,0 +1,422 @@
+[
+  {
+    "x": 480,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 680,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 720,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 760,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 800,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 840,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 880,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 920,
+    "y": 300,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 480,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p5; source m4_s5, model parametric_face, surface m4_sf5. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 680,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p10; source m4_s10, model parametric_face, surface m4_sf10. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 720,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p9; source m4_s9, model parametric_face, surface m4_sf9. Contributing operand faces: b: m4b_src/m4b_gf0 (m4b_f0, m4b_s0). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 760,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p26; source m4_s26, model parametric_face, surface m4_sf26. Contributing operand faces: b: m4b_src/m4b_gf3 (m4b_f3, m4b_s3). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 800,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p28; source m4_s28, model parametric_face, surface m4_sf28. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 840,
+    "y": 340,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p28; source m4_s28, model parametric_face, surface m4_sf28. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 880,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 920,
+    "y": 340,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 480,
+    "y": 380,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 380,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 380,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p4; source m4_s4, model parametric_face, surface m4_sf4. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 640,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p19; source m4_s19, model parametric_face, surface m4_sf19. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 680,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p21; source m4_s21, model parametric_face, surface m4_sf21. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 720,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p21; source m4_s21, model parametric_face, surface m4_sf21. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 760,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p26; source m4_s26, model parametric_face, surface m4_sf26. Contributing operand faces: b: m4b_src/m4b_gf3 (m4b_f3, m4b_s3). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 800,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p26; source m4_s26, model parametric_face, surface m4_sf26. Contributing operand faces: b: m4b_src/m4b_gf3 (m4b_f3, m4b_s3). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 840,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p39; source m4_s39, model parametric_face, surface m4_sf39. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 880,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p45; source m4_s45, model parametric_face, surface m4_sf45. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 920,
+    "y": 380,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p45; source m4_s45, model parametric_face, surface m4_sf45. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 480,
+    "y": 420,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 420,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 420,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 420,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p19; source m4_s19, model parametric_face, surface m4_sf19. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 680,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p19; source m4_s19, model parametric_face, surface m4_sf19. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 720,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p21; source m4_s21, model parametric_face, surface m4_sf21. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 760,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p34; source m4_s34, model parametric_face, surface m4_sf34. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 800,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p34; source m4_s34, model parametric_face, surface m4_sf34. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 840,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p34; source m4_s34, model parametric_face, surface m4_sf34. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 880,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p38; source m4_s38, model parametric_face, surface m4_sf38. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 920,
+    "y": 420,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p43; source m4_s43, model parametric_face, surface m4_sf43. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 480,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 680,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p17; source m4_s17, model parametric_face, surface m4_sf17. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 720,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p19; source m4_s19, model parametric_face, surface m4_sf19. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 760,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p33; source m4_s33, model parametric_face, surface m4_sf33. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 800,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p34; source m4_s34, model parametric_face, surface m4_sf34. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 840,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p32; source m4_s32, model parametric_face, surface m4_sf32. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 880,
+    "y": 460,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p35; source m4_s35, model parametric_face, surface m4_sf35. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 920,
+    "y": 460,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 480,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 680,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 720,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 760,
+    "y": 500,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p33; source m4_s33, model parametric_face, surface m4_sf33. Contributing operand faces: a: m4a_src/m4a_gf2 (m4a_f2, m4a_s2). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 800,
+    "y": 500,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p32; source m4_s32, model parametric_face, surface m4_sf32. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 840,
+    "y": 500,
+    "paragraph": "Native orthogonal body m4_body0; generated panel m4_p29; source m4_s29, model parametric_face, surface m4_sf29. Contributing operand faces: a: m4a_src/m4a_gf1 (m4a_f1, m4a_s1). This is an approximate triangle hit with copied native lineage."
+  },
+  {
+    "x": 880,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 920,
+    "y": 500,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 480,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 520,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 560,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 600,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 640,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 680,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 720,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 760,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 800,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 840,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 880,
+    "y": 540,
+    "paragraph": "no hit"
+  },
+  {
+    "x": 920,
+    "y": 540,
+    "paragraph": "no hit"
+  }
+]
