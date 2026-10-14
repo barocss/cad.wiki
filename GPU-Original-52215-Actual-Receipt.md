@@ -50,3 +50,8 @@ This proof qualifies the original pinned1512 profile only. Later primitive repai
 ## Follow-up controlled actual loss and API resource retirement
 
 The later explicitly authorized [actual loss receipt6164292791](https://github.com/barocss/barocss/issues/1512#issuecomment-6164292791) and [loss contract/completion](GPU-Original-52215-Loss-Contract) now qualify controlled real-device destroy/lost/remount and tracked API resource retirement on the same original target. Original GPU/CAD bundle hashes remain unchanged; the private HTML observer is separately hashed and original HTML archived. Earlier receipt states remain dated history. This does not qualify spontaneous unknown driver loss, VRAM/native allocator counters, generic1183/currentdevelop, fresh browser, fallback or consumers.
+
+
+## Follow-up actual full byte gate
+
+[Actual full-capture receipt6164546401](https://github.com/barocss/barocss/issues/1512#issuecomment-6164546401) and [capture contract/completion](GPU-Original-52215-Full-Capture-Contract) now qualify existing strict gate with six COMPLETE actual BOTH-backend baseline/updated/refused arrays. Earlier primary-only/window-only limits are preserved as dated history. Both malformed-frame pixel/frame/generation retention now observed, existing gate pass:true. Same original bundles/source preserved; no general/latest product scope inferred.

@@ -1,8 +1,8 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
-## Next READY original-target complete byte capture — 2026-10-14
+## Actual original-target complete byte capture — 2026-10-14
 
-[Before-code capture contract](GPU-Original-52215-Full-Capture-Contract), [freeze6164466118](https://github.com/barocss/barocss/issues/1512#issuecomment-6164466118). Select the actually missing strict offline receipt gate: six complete actual baseline/updated/refused pixel arrays across WebGPU and explicit WebGL2, same pinned original52215 source/runtime. Narrow parameter/refusal capture is required for missing bytes; no prior loss/build/control campaign replay or expected/CPU bytes substituted. Existing gate remains immutable/read-only; no new product capability, Issue or Integration edit. Actual capture pending.
+[Before-code capture contract](GPU-Original-52215-Full-Capture-Contract), [freeze6164466118](https://github.com/barocss/barocss/issues/1512#issuecomment-6164466118). Select the actually missing strict offline receipt gate: six complete actual baseline/updated/refused pixel arrays across WebGPU and explicit WebGL2, same pinned original52215 source/runtime. Narrow parameter/refusal capture is required for missing bytes; no prior loss/build/control campaign replay or expected/CPU bytes substituted. Existing gate remains immutable/read-only; [FIRST actual capture/strict gate passed6164546401](https://github.com/barocss/barocss/issues/1512#issuecomment-6164546401): six complete262144-byte baseline/updated/refused arrays across both real backends, generations1→2/refused2, both complete pixel/frame/generation retention, original oracle/backend window delta0, source/F64/negative zero preserved and empty console. No new product capability, Issue or Integration edit; parent1512 still PARTIAL/OPEN for the remaining named gates. Current SAME original server14360/tab2 available.
 
 ## Actual original-target controlled loss acceptance — 2026-10-14
 

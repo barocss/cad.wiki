@@ -13,3 +13,14 @@ Failure/repair rules: preserve first actual failure; no expected-byte/data alter
 Preparation first failure: attempted to launch a command with not-yet-created working directory, tool CreateProcess ENOENT before shell execution. Repaired by creating the owned directory from its existing parent; no browser/source/capture failure or remote write had occurred.
 
 Canonical freeze: [1512/6164466118](https://github.com/barocss/barocss/issues/1512#issuecomment-6164466118). READY private capture overlay; actual execution PENDING.
+
+
+## Actual completion — 2026-10-14
+
+[Actual receipt6164546401](https://github.com/barocss/barocss/issues/1512#issuecomment-6164546401). Same original iab/browser3/tab2/127.0.0.1:52215, unchanged GPU/CAD kernels/native3d71662e/adoption0b22889b. Captured actual full public readPixels arrays for BOTH backends at baseline amount=.25 generation1, updated=.75 generation2 and independently INPUT-refused near=0 generation2. Exactly six262144-byte arrays/1572864 actualRGBA bytes, actual downloaded file5153546bytes/SHA256806d0506867b9f72086834556008a5b6dadd8a377878d1960b75ac6077ebbc53. Complete original CAD/material/F64/source-frame and negative zero preserved; only intended amount changed.
+
+Existing immutable strict evaluatePrimitiveDeviceReceipt FIRST actual-file run pass:true. BOTH advanced/retained/pixelsChanged true; expected center/background outsideTolerance0 and inter-backend maxChannelDelta0. Independent whole-array hashes: BOTH baseline95885b4506dc0e089b42845bc1482051384524b49b8ef1c9ec0c7b593840b86a; BOTH updated/refusede916c84736ce770c23ae93b299d1cf3c4baae2ea66abb06fd64a16a6980fe13b. SourceSHA UTF8(cadSource+NUL+materialSource)fc2f7b51954ea1d649cab54a2e33df85aaf599939dd58b23b26acd6d2cfb5e3b. Independent qualifier341dcc9c5317d5ce62dd166c343c143cb0bb5af065479237e1ddbbbe23eceeea; screenshot3ffaea31bc5e1622d1ffd7cdf60bbdedbc4c9db436004793d7486b1fb16c88ca. Live console empty.
+
+Preparation first ENOENT was repaired by creating the owned directory from its existing parent; before shell/browser/source/capture execution. FIRST syntax/capture/gate/qualifier passed, no actual-flow repair, data/oracle/gate changes or synthetic bytes. Original old loss/receipts archived. Only own server47142 stopped; port free, first SAME-port bind succeeded, current own PID14360/session45742 and tab2 available with final original .75 ready generations2. Private actual bytes remain owned locally, not posted.
+
+Strict full-byte offline gate and BOTH-backend full malformed-frame retention now pass for this exact pinned profile. #1512 PARTIAL/OPEN: genuine startup fallback, fresh browser process, spontaneous driver crash, opaque VRAM/native allocator reclamation, current named consumer/product/general1183/later primitive fixes remain separate unrun/unmeasured. No product defect/code delta or kernel/public/root/Integration change; subsequent code/adoption stays with Integration. Prior loss/control/build proofs not replayed.
