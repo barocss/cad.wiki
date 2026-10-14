@@ -1,0 +1,84 @@
+### Page
+- Page URL: http://127.0.0.1:53188/#/model
+- Page Title: BaroCSS CAD Editor
+- Console: 1 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [active] [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [ref=e14] [cursor=pointer]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part" [level=1] [ref=e22]
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Select a sketch or feature in the Browser
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 5" [ref=e341] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "5"
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - button "Sketch 01" [ref=e112] [cursor=pointer]
+              - listitem [ref=e117]:
+                - button "Extrude 01" [ref=e118] [cursor=pointer]
+              - listitem [ref=e258]:
+                - button "Chamfer 01" [ref=e259] [cursor=pointer]
+              - listitem [ref=e296]:
+                - button "Chamfer 02" [ref=e297] [cursor=pointer]
+              - listitem [ref=e342]:
+                - button "Split 01" [ref=e343] [cursor=pointer]
+          - group [ref=e86]:
+            - generic "› Outputs 2" [ref=e348] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "2"
+            - list [ref=e148]:
+              - listitem [ref=e349]:
+                - button "negative" [ref=e350] [cursor=pointer]
+              - listitem [ref=e354]:
+                - button "positive" [ref=e355] [cursor=pointer]
+      - main "Model viewport" [ref=e93]:
+        - generic "Trimmed prism triangles" [ref=e338]
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [ref=e98] [cursor=pointer]
+            - button "Isometric" [pressed] [ref=e99] [cursor=pointer]
+            - generic [ref=e363]: Selected positive face · approximate
+    - generic [ref=e101]: Select a feature to choose its next command
+    - navigation "Feature sequence" [ref=e103]:
+      - button "Sketch 01" [ref=e160] [cursor=pointer]
+      - button "Extrude 01" [ref=e164] [cursor=pointer]
+      - button "Chamfer 01" [ref=e264] [cursor=pointer]
+      - button "Chamfer 02" [ref=e302] [cursor=pointer]
+      - button "Split 01" [ref=e359] [cursor=pointer]
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 4 / 4
+    - status [ref=e106]:
+      - generic [ref=e107]: Accepted model
+      - generic [ref=e108]: Model · XYZ · mm
+```

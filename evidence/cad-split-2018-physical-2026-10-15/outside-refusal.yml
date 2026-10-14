@@ -1,0 +1,124 @@
+### Page
+- Page URL: http://127.0.0.1:53188/#/model
+- Page Title: BaroCSS CAD Editor
+- Console: 1 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [disabled] [ref=e14]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part ●" [level=1] [ref=e418]:
+        - text: Model a part
+        - generic "Unapplied dimensions" [ref=e419]: ●
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Split 01 selected
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 5" [ref=e341] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "5"
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - button "Sketch 01" [ref=e112] [cursor=pointer]
+              - listitem [ref=e117]:
+                - button "Extrude 01" [ref=e118] [cursor=pointer]
+              - listitem [ref=e258]:
+                - button "Chamfer 01" [ref=e259] [cursor=pointer]
+              - listitem [ref=e296]:
+                - button "Chamfer 02" [ref=e297] [cursor=pointer]
+              - listitem [ref=e342]:
+                - button "Split 01" [pressed] [ref=e343] [cursor=pointer]
+                - generic [ref=e364]: Uses Chamfer 02
+          - group [ref=e86]:
+            - generic "› Outputs 2" [ref=e348] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "2"
+            - list [ref=e148]:
+              - listitem [ref=e349]:
+                - button "negative" [ref=e350] [cursor=pointer]
+              - listitem [ref=e354]:
+                - button "positive" [ref=e355] [cursor=pointer]
+      - main "Model viewport" [ref=e93]:
+        - generic "Trimmed prism triangles" [ref=e411]
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [ref=e98] [cursor=pointer]
+            - button "Isometric" [pressed] [ref=e99] [cursor=pointer]
+        - complementary "Edit dimensions" [ref=e365]:
+          - generic [ref=e191]:
+            - heading "Edit model dimensions" [level=2] [ref=e366]
+            - button "Close options" [ref=e193] [cursor=pointer]
+          - generic [ref=e368]:
+            - heading "Named dimensions" [level=2] [ref=e369]
+            - paragraph [ref=e370]: The negative body is below splitAt on model X; the positive body is above it. Both share the original blank and bevel dimensions. Edit splitAt as an absolute coordinate; width edits do not recenter it. This split is terminal, and both requested sides must retain positive volume.
+            - generic [ref=e371]:
+              - generic [ref=e372]: backBevelDistance (mm)
+              - textbox "backBevelDistance (mm)" [ref=e373]: "2"
+            - generic [ref=e374]:
+              - generic [ref=e375]: bevelDistance (mm)
+              - textbox "bevelDistance (mm)" [ref=e376]: "1"
+            - generic [ref=e377]:
+              - generic [ref=e378]: height (mm)
+              - textbox "height (mm)" [ref=e379]: "24"
+            - generic [ref=e380]:
+              - generic [ref=e381]: splitAt · absolute model X split coordinate (mm)
+              - textbox "splitAt · absolute model X split coordinate (mm)" [ref=e382]: "40"
+            - generic [ref=e383]:
+              - generic [ref=e384]: thickness (mm)
+              - textbox "thickness (mm)" [ref=e385]: "8"
+            - generic [ref=e386]:
+              - generic [ref=e387]: width (mm)
+              - textbox "width (mm)" [ref=e388]: "32"
+          - status [ref=e420]:
+            - paragraph [ref=e421]: Preview refused; accepted model retained.
+            - generic [ref=e422]:
+              - text: "While editing Model dimensions: native · SELECTION · engine operation split. CAD model split: Selected positive split side is empty (outside; section dimension -1); it cannot be a Solid output or operation parent"
+              - paragraph [ref=e423]: Editing context is not an identified failing feature; shared dimensions may affect other features.
+              - button "Review editing target" [ref=e424] [cursor=pointer]
+          - generic [ref=e412]:
+            - generic [ref=e413]: Unapplied dimensions · accepted model retained
+            - generic [ref=e414]:
+              - button "Cancel" [ref=e415] [cursor=pointer]
+              - button "Preview dimensions" [ref=e416] [cursor=pointer]
+              - button "Apply dimensions" [ref=e417] [cursor=pointer]
+        - alert [ref=e425]: "CAD model split: Selected positive split side is empty (outside; section dimension -1); it cannot be a Solid output or operation parent"
+    - generic [ref=e101]: Edit dimensions · Enter to apply · Esc to cancel
+    - navigation "Feature sequence" [ref=e103]:
+      - button "Sketch 01" [ref=e160] [cursor=pointer]
+      - button "Extrude 01" [ref=e164] [cursor=pointer]
+      - button "Chamfer 01" [ref=e264] [cursor=pointer]
+      - button "Chamfer 02" [ref=e302] [cursor=pointer]
+      - button "Split 01" [pressed] [ref=e359] [cursor=pointer]
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 5 / 5
+    - status [ref=e106]:
+      - generic [ref=e107]: Dimension changes pending
+      - generic [ref=e108]: Split 01 · XYZ · mm
+```
