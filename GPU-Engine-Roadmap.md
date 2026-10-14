@@ -1,3 +1,29 @@
+# Review G1/G3 execution — 2026-10-15
+
+Current source inspected at **c0cf5f8618cff5e06dbf2261401235d7e33d736d**, newer than forwarded86624b25; relevant reviewed paths unchanged fromc997a35b. Read [common review](CAD-GPU-Engine-Review-2026-10-14) as evidence, not permission to replace working kernels or duplicate producer APIs.
+
+- **G1 REPRODUCED SOURCE/NUMERIC**: current emitted raw depth-0.8179998181082986 versus once-remapped0.09100009094585071. Existing native91181135/1183receipt6163060754 remains unadopted; exact current apply-check0. Sole Integration prioritizes existing two-path fix, no new GPU implementation/old acceptance replay. [Current receipt](https://github.com/barocss/barocss/issues/1183#issuecomment-6171769870).
+- **G3 REPRODUCED SOFTWARE -> NATIVE SOFTWARE COMPLETE**: two light facades mounted/configured same canvas; disposing old owner unconfigured live peer. Native **34896499eafb391c491b103a10c10161ef310320**, six GPU paths; build/lint0, FIRST one registered source/API graph14/0. [Contract](GPU-Shared-Light-Context-Claim-Contract), [receipt](https://github.com/barocss/barocss/issues/1922#issuecomment-6171769078). Adoption/physical/consumer gates pending.
+- Common context claim already works in private generic session/Canvas-once. Two public light routes now JOIN it and share pending Canvas reservations; it was not completely unused. No blanket global/cross-library claim. Prior #1922 explicit QualifiedFace handoff is already adopted2012/8665f1a2 and has separate bounded physical6170033108; preserve without replay.
+
+## Concrete shared-runtime migration stages
+
+| Current path | Shared context/canvas custody in this native | Next gate |
+|---|---|---|
+| engine-webgpu-session / engine-webgpu-canvas-once | Existing context claim consumed; native light conflict joins same module | Existing generic public33f0/resize200e adoption and exact consumer/API support |
+| native-directional-light-webgpu-viewport | Shared Canvas reservation + context claim; original/profile/gamma/format/deadline unchanged | Sole Integration adopts34896499; actual same-target owner/conflict/loss proof |
+| native-point-light-webgpu-viewport | Same shared custody; no foreign unconfigure on failed acquisition | Same adoption/physical gate |
+| webgpu-primitive-viewport | NOT migrated by34896499 | Freeze existing fallback ownership and G8 deadline behavior before change |
+| engine-uv-webgpu-viewport | NOT migrated | Preserve original texture/ownership/error contracts while joining helper |
+| multi-surface-webgpu-viewport | NOT migrated | Preserve pending/loss/failed cleanup and source caps |
+| native-surface-uv01-webgpu-viewport | NOT migrated | Preserve nativeUV01/profile/source/identity contracts |
+
+G2 culling, G5 sRGB and G6 canvas format are code findings; validate each backend/profile before common policy. G8 deadline remains plausible until a finite current-path timing control reproduces it. Next bounded migration can reuse existing1922/1512/1184/1553/1574 cards after an exact existing-capability and accepted contract check; do not invent availability or another global manager. No second CAD façade: fluent cad.model composition exists; old text grammar limits differ from public modeling capabilities.
+
+After custody migrations and actual provider adoption, prepare ONE general scene containing actual CAD geometry + existing material/lighting + highlight. Freeze source/frame/uniform/copies/identity/units/budgets/error/fallback contracts in1183 before implementation. Persistent geometry/pipeline reuse, camera-only uniform update, resize/DPR and explicit loop are successive small acceptance stages. Maintain WebGL2 contract and independently verify actual WebGPU equivalence. Camera UI package location, frame graph and reversed-Z are open needs, not all-at-once deliverables. Code/native/software/Integration/consumer/physical/publication stages remain distinct.
+
+## Preserved earlier checkpoints (historical status below)
+
 # Current GPU1922 explicit family transition — native software complete
 
 **a82d8a99 -> 8dd8f8a805255902805ff44ae0b43924af3ff0ba**, one commit / six GPU paths. QualifiedFace -> PrimitiveViewport explicit dispose-remount provider, source/geometry/shader preflight before retirement, captured lifecycle, exact staged outcome and retained CPU originals. Build/lint0 and one emitted renderer/API graph13/0 on structural driver transport. [Contract](GPU-Qualified-Face-Primitive-Handoff-Contract). Sole Integration adoption and Viewer1913 explicit consumer choice pending; no default atomic transition, global ownership, same-context hardware pixels/loss/resources or publication claimed. Existing1375 first-mount API is adopted; saved cross-runtime material IR mismatch remains its separate open gate. GPU does not duplicate that implementation or relax validation.
