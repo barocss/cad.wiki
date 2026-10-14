@@ -50,9 +50,9 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 
 ## Current local checkpoint — 2026-10-11
 
-Fixed local develop **1edc90269a2072789ff44c36c99ae06abe1a67e4**. The continuation now contains **237 adopted scopes** and **191 distinct bounded CLOSED Issues**. The merged-code table has **520 rows**, including 339 deliveries since `02bf0206` and 271 since `c07e56a2`. Counts describe this tracked continuation.
+Fixed local develop **57ad0fd09b6919e20133657c0739f87d10e81ecb**. The continuation now contains **238 adopted scopes** and **191 distinct bounded CLOSED Issues**. The merged-code table has **521 rows**, including 340 deliveries since `02bf0206` and 272 since `c07e56a2`. Counts describe this tracked continuation.
 
-All 153 exact deliveries after `646ab8ee` are listed below. Author build, meaningful native flow, first failures and immutable files remain preserved. Root checked native ranges, current owned bases, actual providers, metadata composition, dirty overlap and protected hashes. Every actual SHA was sent immediately to its author and Planner. Delivery-tool acceptance and recipient acknowledgment remain separate.
+All 154 exact deliveries after `646ab8ee` are listed below. Author build, meaningful native flow, first failures and immutable files remain preserved. Root checked native ranges, current owned bases, actual providers, metadata composition, dirty overlap and protected hashes. Every actual SHA was sent immediately to its author and Planner. Delivery-tool acceptance and recipient acknowledgment remain separate.
 
 Recent completed leaves include #1474 restricted rectangular material Body, #1482 typed conditional Scene CPU generation, #1481 native Surface body Duplicate, #1444 complete paired-Surface public reader and #1478 Canvas fill RGB editing. Current Interop maps are 54, with all prior 53 pairs preserved. CAD #1433/#1442 still produce abstract Shells; #1474 creates a separate fresh restricted qualified Body and does not retroactively certify old Shells.
 
@@ -161,6 +161,9 @@ Canvas1556Trim/1557Altcycle/1558SVGselection, CAD Editor1562quietDrivingoverlays
 
 
 #1551 adopted once at `1edc90269a2072789ff44c36c99ae06abe1a67e4` and bounded delivery CLOSED. Exact four native example blobs/current bases/FINAL proofs/API dependency guards qualified; current D0/D1 numerical graph and integrated #1254/#674 acceptance remain UNRUN. Viewer independently continues #1570. Root next ready native candidate is Manual #1247 generated-scene, full Issue stays OPEN.
+
+
+#1247 generated Scene2 native19 app-only scope adopted at `57ad0fd09b6919e20133657c0739f87d10e81ecb`. Full1247 OPEN, current numerical/emitted/UI/resource/graphics acceptance UNRUN. Fixed4dcb native profile and original failures preserved; current selected APIs/source reviewed statically only. #1551 already CLOSED. No additional cleanup/lifecycle changes. Next ready native candidates require fresh immutable receipts and disjoint scopes.
 
 ## Latest execution priority — WebGPU first, 2026-10-11
 
@@ -902,6 +905,8 @@ This table is distinct from Verified local completion above. Current executed pa
 | [#1563](https://github.com/barocss/barocss/issues/1563) | `81f4a57da2c0b4dc811601b421637e973ffd6f58` | Complete Native Surface UV01 WGSL program source compiler | [receipt](https://github.com/barocss/barocss/issues/1563#issuecomment-6109281600) | Scoped CLOSED; current Root acceptance pending |
 
 | [#1551](https://github.com/barocss/barocss/issues/1551) | `1edc90269a2072789ff44c36c99ae06abe1a67e4` | Viewer selected original Curve local curvature/radius example | [receipt](https://github.com/barocss/barocss/issues/1551#issuecomment-6161638140) | Scoped CLOSED; current Root acceptance pending |
+
+| [#1247](https://github.com/barocss/barocss/issues/1247) | `57ad0fd09b6919e20133657c0739f87d10e81ecb` | Manual generated Scene2 source and diagnostic example stage | [receipt](https://github.com/barocss/barocss/issues/1247#issuecomment-6161679956) | Native stage adopted; Issue OPEN; current Root acceptance pending |
 
 First notice evidence: both CAD Editor`01a12128-1ee0-7222-9acb-7f3433255b6c` and Planner`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f` send tools accepted exact recipient IDs immediately after d766merge. Subsequent CAD Editor1081handoff explicitly acknowledged d766 as merged/validation-pending. Planner merge-specific read acknowledgment was not yet observed. This is not a human read receipt. Exact records: `/Users/user/.barocss-ai/v3/merge-first-20261010/first-notice.json`; range/base/path manifests and batch notification results are alongside it. Each subsequent core merge sent two immediate tool-accepted notices. Additional1071source-emitter availability went to CAD Editor;1059mixed-depth to Render Editor.
 
@@ -3575,5 +3580,28 @@ Tracked continuation: **237 adopted scopes / 191 distinct bounded CLOSED Issues 
 | [#1551](https://github.com/barocss/barocss/issues/1551) | `1edc90269a2072789ff44c36c99ae06abe1a67e4` | [native](https://github.com/barocss/barocss/issues/1551#issuecomment-6109074496) | [state](https://github.com/barocss/barocss/issues/1551#issuecomment-6161638140) |
 
 Original current selected Source0/FileIGES Curve local curvature/radius at original dimensionless t in authored mm only. No Surface/Solid curvature, circle centre, marker, global precision or manufacturing claim. Native source 8 cases/37 refusals/getters0 and compiled physical 9 cases, five required FIRST families passed. Preserve original pre-RED startup failure, qualified RED and same-driver GREEN, C0 typed D2 cause and CPU-after-loss qualifications. Current CAD D0/D1 constant-coordinate restoration lies on the used curvature chain; current compiler also includes Source3 support. Exact native provider numerical bits and current integrated source/emitted/UI/file/recovery/lifetime checks were not replayed; #1254/#674 remain UNRUN. Exact four example paths, original full Source/model/reference scope and ONE public evaluateCurveCurvature query preserved. IGES original t=-1 native independent k=1.2/radius5/6mm within native tolerance; no current binary64 bit claim. Native FINAL precommit audit remains immutable. Runtime7d7 unadopted, paused roles and protected WIP unchanged.
+
+Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains UNRUN in #1254 under #674. WebGPU #1512 remains highest priority and OPEN; #1184 and full #1247 remain OPEN. Current Interop56 preserves all prior55 pairs. Protected Render/kiosk/lock, four human-paused roles, Runtime7d7 unadopted, paused629/held801/Release0.12.2, active Manual replacement and cleanup42 durable archives remain. Authors continue independent bounded Issues without waiting for integrated acceptance. No product push, PR, deployment or release.
+
+## Native delivery — fixed 57ad0fd0
+
+1 native delivery scope(s) were adopted once after [previous checkpoint](https://github.com/barocss/barocss/issues/1254#issuecomment-6161647412). Full actual SHAs were sent immediately to authors and Planner. Tool delivery is distinct from recipient acknowledgment.
+
+Tracked continuation: **238 adopted scopes / 191 distinct bounded CLOSED Issues / 521 rows**, with 340 deliveries since02bf0206 and 272 sincec07e56a2.
+
+| Issue | Local merge | Native receipt | State |
+|---|---|---|---|
+| [#1247](https://github.com/barocss/barocss/issues/1247) | `57ad0fd09b6919e20133657c0739f87d10e81ecb` | [native](https://github.com/barocss/barocss/issues/1247#issuecomment-6109203481) | [state](https://github.com/barocss/barocss/issues/1247#issuecomment-6161679956) |
+
+## Generated Scene2 Manual source available in local develop
+
+Exact native app-only delta `8306f0375634f12d2081d293d367fb8dfc4ff416..7bf12a61a8187028c275e1a2e4c15f2df559c60e` adopted once: **`57ad0fd09b6919e20133657c0739f87d10e81ecb`**. All 19 app paths match the immutable native child. Native receipt: https://github.com/barocss/barocss/issues/1247#issuecomment-6109203481.
+
+The Manual bundles fixed GPU source `4dcb0ebb67ac25f94a9f9e0b84d921f54ab468e8`. Preserved native evidence verified 294 profile blobs, 291 source inputs and zero dist inputs; its first selected CPU flow made 8 explicit generated-entry calls and 1 plain Source2 control call. Complete resolved Scene2/shader-text comparison and selected dev/production guide, image, mobile and catalog observations remain native evidence. Root performed only current-base, exact-path, selected API and check-only patch checks for this adoption. No compiler/build/CPU/browser replay or current transitive-graph acceptance follows.
+
+The display draws application diagnostic boxes, not GPU primitives or public geometry bounds. Shader text remains unexecuted. The staged 1,075,200-byte checksums do not prove all visible canvas bytes equal. The original bare `marker_0` inspector failure and `#marker_0` correction remain; no action/compile was repeated for that correction.
+
+**#1247 remains OPEN.** Integrated/runtime/resource acceptance under #1254/#674 and graphics targets remain UNRUN. No product push, release or publication acceptance. Native preview12933/52948/tab51 is a historical handoff state; its current availability was not checked. The prior author-worktree path is absent from the current Git worktree inventory; its disposition is unresolved. No server, tab or lifecycle changes were performed.
+
 
 Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains UNRUN in #1254 under #674. WebGPU #1512 remains highest priority and OPEN; #1184 and full #1247 remain OPEN. Current Interop56 preserves all prior55 pairs. Protected Render/kiosk/lock, four human-paused roles, Runtime7d7 unadopted, paused629/held801/Release0.12.2, active Manual replacement and cleanup42 durable archives remain. Authors continue independent bounded Issues without waiting for integrated acceptance. No product push, PR, deployment or release.
