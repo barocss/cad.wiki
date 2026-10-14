@@ -1,0 +1,10 @@
+{
+  "format": "barocss-render-editor-material",
+  "version": 0,
+  "profile": "mesh-opaque-fragment-v0",
+  "documentId": "directional-study-material",
+  "title": "Directional study",
+  "revision": 0,
+  "shaderSource": "@shader #directional_study { @fragment { color: #c7d5dd; } }",
+  "uniforms": {}
+}

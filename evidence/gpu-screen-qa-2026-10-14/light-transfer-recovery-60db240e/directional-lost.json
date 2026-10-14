@@ -1,0 +1,457 @@
+{
+  "text": "BaroCSS\nLight workbench \u00b7 directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nUnapplied draft\nBody\nAdd Surface\u2026\nEdit control point\u2026\nDuplicate body\nRemove body\nAn available idle scene is required.\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nPresentation unavailable (lost). Accepted data is retained.\n\nRemount accepted scene\n\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMaterial\nBack to body overview\nBody material\ndirectional-study-material \u00b7 revision 1 \u00b7 body body_preview_a\nOnly this existing body binding changes. Import copies source and overrides; other bindings are retained.\nImport material\u2026\nExport accepted material\nCopy accepted material from body\nChoose source body\u2026\nSurface B (body_preview_b)\nDestination: Surface A (body_preview_a). Copies accepted source and overrides only; materials remain independent.\nStage material copy\namount\nRange 0 to 1 \u00b7 shader default 0.25\n Override (clear to use shader default)\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 3\nWebGPU \u00b7 lost",
+  "focus": {
+    "tag": "BODY",
+    "text": "\n    BaroCSSLight workbench \u00b7 directionalFileBack to materialsNew directionalNew pointHelpImport legacy Native sceneOpenSave acceptedNative material studyUnapplied draftBodyAdd Surface\u2026Edit control point\u2026Duplicate bodyRemove bodyAn available idle scene is required.LightAdd directional Duplicate light Disable lightScene lights1 / 4 directionalLegacy directionallegacy-directionalScene bodiesChoose a row or click a visible body in the Canvas to edit its display transform and existing material.Surface Abody_preview_aSurface Bbody_preview_bOrbitPan+\u2212Frame selectedFrame allScene cameraSet scene cameraScene viewPresentation unavailable (lost). Accepted data is retained.Remount accepted sceneBodyLightCameraSceneSurface ADisplay transform and bound materialMoveRotateScaleMaterialMaterialBack to body overviewSelected bodybody_preview_aChoose Move, Rotate, Scale or Material above. Task changes and Back keep every raw draft. Select another body to return to its overview.Export accepted CAD sourceComplete original asset in native mm, including its other objects. Accepted point edits are included; scene transforms, materials and drafts are not.Stage reset transformReplaces this body's position, rotation and scale fields with origin, identity and unit scale. Other drafts stay. Apply accepts the reset.Rotate bodybody_preview_aOrigin position (mm)Body position X (mm)Body position Y (mm)Body position Z (mm)Scale (dimensionless)Body scale XBody scale YBody scale ZRotate byAxisXYZFrameLocal body axesWorld axesDegrees (\u2212360 to 360)Stage rotation\u221290\u00b0+90\u00b0About the body origin. Position and scale stay fixed. Stage adds to the current draft; Apply accepts it. Zero and full turns keep the original orientation.Advanced quaternion (read-only)0, 0, 0, 1Visibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.Body materialdirectional-study-material \u00b7 revision 1 \u00b7 body body_preview_aOnly this existing body binding changes. Import copies source and overrides; other bindings are retained.Import material\u2026Export accepted materialCopy accepted material from bodyChoose source body\u2026Surface B (body_preview_b)Destination: Surface A (body_preview_a). Copies accepted source and overrides only; materials remain independent.Stage material copyamountRange 0 to 1 \u00b7 shader default 0.25 Override (clear to use shader default)Scene titleApply to save titleAmbient strengthDirectional lightlegacy-directionalLabel EnabledDirection XDirection YDirection ZLinear RLinear GLinear BIntensityRemove lightScene cameraSaved with the scene. Apply accepts camera and light edits together.Eye (scene units)Camera eye XCamera eye YCamera eye ZTarget (scene units)Camera target XCamera target YCamera target ZUp (dimensionless)Camera up XCamera up YCamera up ZVertical FOV (degrees)Near clip (scene units)Far clip (scene units)Unapplied scene draftApply and Discard affect all scene drafts, including hidden sections.ApplyDiscardDownload requested for the accepted scene. Drafts are not saved.Accepted 3WebGPU \u00b7 lost\n    \n  \n\n",
+    "aria": null
+  },
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale X",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z",
+      "disabled": true
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local",
+      "disabled": true
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": "",
+      "disabled": true
+    },
+    {
+      "label": "Override uniform amount",
+      "value": "on",
+      "checked": true,
+      "disabled": true
+    },
+    {
+      "label": "Uniform amount",
+      "value": "0.2000",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Light enabled",
+      "value": "on",
+      "checked": true,
+      "disabled": true
+    },
+    {
+      "label": "Direction X",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Direction Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Direction Z",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear R",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear G",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear B",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Open light scene file",
+      "value": "",
+      "checked": false,
+      "disabled": false
+    },
+    {
+      "label": "Open material file",
+      "value": "",
+      "checked": false,
+      "disabled": false
+    }
+  ],
+  "buttons": [
+    {
+      "name": "Back to materials",
+      "disabled": false
+    },
+    {
+      "name": "New directional",
+      "disabled": false
+    },
+    {
+      "name": "New point",
+      "disabled": false
+    },
+    {
+      "name": "Help",
+      "disabled": false
+    },
+    {
+      "name": "Import legacy Native scene",
+      "disabled": true
+    },
+    {
+      "name": "Open",
+      "disabled": true
+    },
+    {
+      "name": "Save accepted",
+      "disabled": false
+    },
+    {
+      "name": "Undo",
+      "disabled": true
+    },
+    {
+      "name": "Redo",
+      "disabled": true
+    },
+    {
+      "name": "Add Surface\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Edit control point\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Duplicate body",
+      "disabled": true
+    },
+    {
+      "name": "Remove body",
+      "disabled": true
+    },
+    {
+      "name": "Add directional",
+      "disabled": true
+    },
+    {
+      "name": "Duplicate light",
+      "disabled": true
+    },
+    {
+      "name": "Disable light",
+      "disabled": true
+    },
+    {
+      "name": "Legacy directionallegacy-directional",
+      "disabled": false
+    },
+    {
+      "name": "Edit body body_preview_a",
+      "disabled": true
+    },
+    {
+      "name": "Edit body body_preview_b",
+      "disabled": true
+    },
+    {
+      "name": "Orbit",
+      "disabled": true
+    },
+    {
+      "name": "Pan",
+      "disabled": true
+    },
+    {
+      "name": "Zoom in",
+      "disabled": true
+    },
+    {
+      "name": "Zoom out",
+      "disabled": true
+    },
+    {
+      "name": "Frame selected",
+      "disabled": true
+    },
+    {
+      "name": "Frame all",
+      "disabled": true
+    },
+    {
+      "name": "Scene camera",
+      "disabled": true
+    },
+    {
+      "name": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "name": "Remount accepted scene",
+      "disabled": false
+    },
+    {
+      "name": "Inspect body",
+      "disabled": true
+    },
+    {
+      "name": "Inspect light",
+      "disabled": true
+    },
+    {
+      "name": "Inspect camera",
+      "disabled": true
+    },
+    {
+      "name": "Inspect scene",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Move",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Rotate",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Scale",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Material",
+      "disabled": true
+    },
+    {
+      "name": "Back to body overview",
+      "disabled": true
+    },
+    {
+      "name": "Export accepted CAD source",
+      "disabled": true
+    },
+    {
+      "name": "Stage reset transform",
+      "disabled": true
+    },
+    {
+      "name": "Stage rotation",
+      "disabled": true
+    },
+    {
+      "name": "Rotate \u221290\u00b0",
+      "disabled": true
+    },
+    {
+      "name": "Rotate +90\u00b0",
+      "disabled": true
+    },
+    {
+      "name": "Import material\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Export accepted material",
+      "disabled": true
+    },
+    {
+      "name": "Stage material copy",
+      "disabled": true
+    },
+    {
+      "name": "Remove light",
+      "disabled": true
+    },
+    {
+      "name": "Apply",
+      "disabled": true
+    },
+    {
+      "name": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": {
+    "width": 960,
+    "height": 600,
+    "rect": {
+      "x": 235,
+      "y": 166,
+      "width": 690,
+      "height": 431.25,
+      "top": 166,
+      "right": 925,
+      "bottom": 597.25,
+      "left": 235
+    },
+    "webgpu": true
+  },
+  "devices": [
+    {
+      "id": 0,
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "",
+        "description": ""
+      },
+      "features": [
+        "core-features-and-limits"
+      ],
+      "destroyCalls": 2,
+      "lost": {
+        "reason": "destroyed",
+        "message": "Device was destroyed."
+      }
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "status": "PASS",
+  "cases": {
+    "directional": {
+      "status": "PASS",
+      "outerRevisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "materialRevisions": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "donorDocumentId": "native-blend-b",
+      "destinationDocumentId": "directional-study-material",
+      "deviceLoss": {
+        "records": [
+          {
+            "id": 0,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 2,
+            "lost": {
+              "reason": "destroyed",
+              "message": "Device was destroyed."
+            }
+          },
+          {
+            "id": 1,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 0,
+            "lost": null
+          }
+        ],
+        "injected": {
+          "id": 0,
+          "operation": "real GPUDevice.destroy",
+          "reason": "bounded tester loss"
+        },
+        "dialogs": [
+          "Remount will leave unsaved changes and drafts. Continue?",
+          "Restart from retained authorship and clear Undo/Redo history?"
+        ]
+      },
+      "pixels": {
+        "directional-a-before -> directional-staged": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-a-before -> directional-applied": {
+          "changedPixels": 19695,
+          "bounds": [
+            254,
+            251,
+            456,
+            360
+          ],
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-a-before -> directional-undo": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-applied -> directional-redo": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-redo -> directional-noop": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-redo -> directional-loss-pending-draft": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-redo -> directional-recovered": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "directional-recovered -> directional-fresh-open": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        }
+      },
+      "reopenedFile": "directional-recovered.light-scene.json",
+      "reeditFile": "directional-fresh-edit.light-scene.json"
+    },
+    "point": {
+      "status": "PASS",
+      "outerRevisions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "materialRevisions": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "donorDocumentId": "native-blend-b",
+      "destinationDocumentId": "directional-study-material",
+      "deviceLoss": {
+        "records": [
+          {
+            "id": 0,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 2,
+            "lost": {
+              "reason": "destroyed",
+              "message": "Device was destroyed."
+            }
+          },
+          {
+            "id": 1,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 1,
+            "lost": {
+              "reason": "destroyed",
+              "message": "Device was destroyed."
+            }
+          },
+          {
+            "id": 2,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 2,
+            "lost": {
+              "reason": "destroyed",
+              "message": "Device was destroyed."
+            }
+          },
+          {
+            "id": 3,
+            "adapter": {
+              "vendor": "apple",
+              "architecture": "metal-3",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "core-features-and-limits"
+            ],
+            "destroyCalls": 0,
+            "lost": null
+          }
+        ],
+        "injected": {
+          "id": 2,
+          "operation": "real GPUDevice.destroy",
+          "reason": "bounded tester loss"
+        },
+        "dialogs": [
+          "Remount will leave unsaved changes and drafts. Continue?",
+          "Restart from retained authorship and clear Undo/Redo history?"
+        ]
+      },
+      "pixels": {
+        "point-a-before -> point-staged": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-a-before -> point-applied": {
+          "changedPixels": 19695,
+          "bounds": [
+            254,
+            251,
+            456,
+            360
+          ],
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-a-before -> point-undo": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-applied -> point-redo": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-redo -> point-noop": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-redo -> point-loss-pending-draft": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-redo -> point-recovered": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        },
+        "point-after-recovery-edit -> point-fresh-open": {
+          "changedPixels": 0,
+          "bounds": null,
+          "size": [
+            960,
+            600
+          ]
+        }
+      },
+      "reopenedFile": "point-after-recovery-edit.light-scene.json",
+      "reeditFile": "point-after-recovery-edit.light-scene.json"
+    }
+  },
+  "files": {
+    "point-fresh-a.material.json": {
+      "bytes": 406,
+      "sha256": "b0ef48edf87f145fdb86df9382f2da6dd7c5259535bc87e1e53d07a84ee52257"
+    },
+    "directional-staged-accepted.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "ffff7994493f193c1c335315ef58c3db272404470ca991a5950bd03ed1752013"
+    },
+    "directional-redo.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "a1ac2350e188f9bbf1019c734d4928c0e5f25a4945ab981a408eac25cf7233df"
+    },
+    "point-recovered-a.material.json": {
+      "bytes": 407,
+      "sha256": "f1a0fbe0ae55620fae7661c7dd54eeb83dfdafbafc46155f7edffefcc4c54a68"
+    },
+    "fresh-point-initial.light-scene.json": {
+      "bytes": 3721,
+      "sha256": "0dd9677d101d3634820396a92f8f948d2804286359dd447c114cadd6542ec673"
+    },
+    "directional-fresh-edit.light-scene.json": {
+      "bytes": 3849,
+      "sha256": "172b89e8133ce2fc37879c09291ab7ed9f1e963a127ddb6842ba11b7128d5cf1"
+    },
+    "directional-recovered-a.material.json": {
+      "bytes": 407,
+      "sha256": "f1a0fbe0ae55620fae7661c7dd54eeb83dfdafbafc46155f7edffefcc4c54a68"
+    },
+    "directional-fresh-a.material.json": {
+      "bytes": 407,
+      "sha256": "f1a0fbe0ae55620fae7661c7dd54eeb83dfdafbafc46155f7edffefcc4c54a68"
+    },
+    "point-redo.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "16879d65c9d80b28d2c8757cc59becadcde33ec263cda4cd3385c3bbab9e7007"
+    },
+    "fresh-directional-initial.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "ffff7994493f193c1c335315ef58c3db272404470ca991a5950bd03ed1752013"
+    },
+    "point-b.material.json": {
+      "bytes": 393,
+      "sha256": "e5415dc8b08ac2e1abaea34bbd272dcf720818d20434c08431233faaf2903bfe"
+    },
+    "point-recovered.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "16879d65c9d80b28d2c8757cc59becadcde33ec263cda4cd3385c3bbab9e7007"
+    },
+    "directional-undo.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "a9ac9afd7c2f9f50e0dec531dd6d4fabf7956165f20caca837fcd238946935e8"
+    },
+    "directional-noop.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "a1ac2350e188f9bbf1019c734d4928c0e5f25a4945ab981a408eac25cf7233df"
+    },
+    "directional-a-export-while-draft.material.json": {
+      "bytes": 300,
+      "sha256": "542ea0983acbb2dc9a2760e5ea371c38a7d7476d6c2b4425f977db868daf3ed5"
+    },
+    "directional-lost-save.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "a1ac2350e188f9bbf1019c734d4928c0e5f25a4945ab981a408eac25cf7233df"
+    },
+    "point-a-export-while-draft.material.json": {
+      "bytes": 300,
+      "sha256": "542ea0983acbb2dc9a2760e5ea371c38a7d7476d6c2b4425f977db868daf3ed5"
+    },
+    "point-undo.light-scene.json": {
+      "bytes": 3721,
+      "sha256": "657352b12fc25351e6b3c9792dc4bbb5f4725d062775fd9d32d387c47eb5e3cc"
+    },
+    "point-noop.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "16879d65c9d80b28d2c8757cc59becadcde33ec263cda4cd3385c3bbab9e7007"
+    },
+    "point-a-applied.material.json": {
+      "bytes": 407,
+      "sha256": "f1a0fbe0ae55620fae7661c7dd54eeb83dfdafbafc46155f7edffefcc4c54a68"
+    },
+    "point-staged-accepted.light-scene.json": {
+      "bytes": 3721,
+      "sha256": "0dd9677d101d3634820396a92f8f948d2804286359dd447c114cadd6542ec673"
+    },
+    "directional-a-applied.material.json": {
+      "bytes": 407,
+      "sha256": "f1a0fbe0ae55620fae7661c7dd54eeb83dfdafbafc46155f7edffefcc4c54a68"
+    },
+    "directional-baseline.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "ffff7994493f193c1c335315ef58c3db272404470ca991a5950bd03ed1752013"
+    },
+    "directional-applied.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "1f59be8cd7b60cbd2cdeff801a8dba062d4d37fff82d5733d7ca6a8035bd5886"
+    },
+    "directional-fresh-resaved.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "a1ac2350e188f9bbf1019c734d4928c0e5f25a4945ab981a408eac25cf7233df"
+    },
+    "point-applied.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "74dac6ce92665432e25b8edda75301f0fff3e0dbc98d388164c4695be12bca0b"
+    },
+    "point-fresh-resaved.light-scene.json": {
+      "bytes": 3826,
+      "sha256": "c2a323787410bd6f111d5092b0c46e223d91016937cda393c7c15a0d744eae20"
+    },
+    "point-baseline.light-scene.json": {
+      "bytes": 3721,
+      "sha256": "0dd9677d101d3634820396a92f8f948d2804286359dd447c114cadd6542ec673"
+    },
+    "point-lost-save.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "16879d65c9d80b28d2c8757cc59becadcde33ec263cda4cd3385c3bbab9e7007"
+    },
+    "point-after-recovery-edit.light-scene.json": {
+      "bytes": 3826,
+      "sha256": "c2a323787410bd6f111d5092b0c46e223d91016937cda393c7c15a0d744eae20"
+    },
+    "directional-b.material.json": {
+      "bytes": 393,
+      "sha256": "e5415dc8b08ac2e1abaea34bbd272dcf720818d20434c08431233faaf2903bfe"
+    },
+    "directional-recovered.light-scene.json": {
+      "bytes": 3850,
+      "sha256": "a1ac2350e188f9bbf1019c734d4928c0e5f25a4945ab981a408eac25cf7233df"
+    }
+  }
+}

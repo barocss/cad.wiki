@@ -1,0 +1,144 @@
+{
+  "directional": {
+    "directional-a-before -> directional-staged": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-a-before -> directional-applied": {
+      "changedPixels": 19695,
+      "bounds": [
+        254,
+        251,
+        456,
+        360
+      ],
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-a-before -> directional-undo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-applied -> directional-redo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-redo -> directional-noop": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-redo -> directional-loss-pending-draft": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-redo -> directional-recovered": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "directional-recovered -> directional-fresh-open": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    }
+  },
+  "point": {
+    "point-a-before -> point-staged": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-a-before -> point-applied": {
+      "changedPixels": 19695,
+      "bounds": [
+        254,
+        251,
+        456,
+        360
+      ],
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-a-before -> point-undo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-applied -> point-redo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-redo -> point-noop": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-redo -> point-loss-pending-draft": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-redo -> point-recovered": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    },
+    "point-after-recovery-edit -> point-fresh-open": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        960,
+        600
+      ]
+    }
+  }
+}
