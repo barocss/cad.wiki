@@ -1,3 +1,9 @@
+## Current CAD Editor dependency and browser checks — 2026-10-14
+
+The public Native extrusion preview API in [#1766](https://github.com/barocss/barocss/issues/1766) is merged through [PR #2017](https://github.com/barocss/barocss/pull/2017) at `17c1e678`; final-head CI passed. This removes the package export blocker for [#1729](https://github.com/barocss/barocss/issues/1729). The Editor-owned adapter, accepted display/history authority, browser/GPU and file proof remain in #1729. [#1803](https://github.com/barocss/barocss/issues/1803) has bounded browser evidence for First, L bracket and mounting plate; documentation publication remains. [#1653](https://github.com/barocss/barocss/issues/1653) still needs its own underside pocket/through-window browser/file proof. New [#2018](https://github.com/barocss/barocss/issues/2018) is the bounded two-bevel rail Split command on adopted engine #1631; #1446 owns a different Solid session workflow.
+
+---
+
 ## Current Solid software versus product acceptance — 2026-10-12
 
 Solid editor #1446 has adopted [dedicated-worker software](https://github.com/barocss/barocss/issues/536#issuecomment-6118628793) and [draft-only Canvas cut-grip software](https://github.com/barocss/barocss/issues/536#issuecomment-6118998429). Real browser/GPU pixels, physical grip interaction and native Download/fresh file Open/re-edit acceptance remain UNRUN for this increment; #1446 and #1437 remain OPEN. CPU/native evidence does not establish the complete two-Body/twelve-Face product workflow.

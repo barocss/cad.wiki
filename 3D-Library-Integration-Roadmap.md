@@ -1,3 +1,9 @@
+## Current Issue delivery — 2026-10-14
+
+[#1577](https://github.com/barocss/barocss/issues/1577) closed after actual Native material file/browser/GPU proof and a current-source audit. [Closure receipt](Render-Editor-Native-Material-Transfer-Closure-2026-10-14). [#1766](https://github.com/barocss/barocss/issues/1766) closed when normal [PR #2017](https://github.com/barocss/barocss/pull/2017) merged at [`17c1e678`](https://github.com/barocss/barocss/commit/17c1e678e73c6135fdd4b67b5b029ef27fde7114); [final-head CI](https://github.com/barocss/barocss/actions/runs/38579698710) and [Loader](https://github.com/barocss/barocss/actions/runs/38579698717) passed. Its public Native preview factory and four lifecycle types unblock [#1729](https://github.com/barocss/barocss/issues/1729#issuecomment-6170715226), which still owns the Editor adapter and actual UI/GPU/file acceptance. [#1803](https://github.com/barocss/barocss/issues/1803) passed First/L-bracket/mounting-plate browser paths; required documentation PR and adoption remain before closure. New [#2018](https://github.com/barocss/barocss/issues/2018) tracks the separate beveled-rail Split command after engine #1631; it does not replace #1446. GitHub listed **133 open Issues** after both closures and concurrent creation of #2018. #1653/#1570 still require their own physical checks.
+
+---
+
 ## Historical #1543 public contract selection — 2026-10-13
 
 Private readiness passed. Historical Mac FIRST/audit files were recovered; all222 source input pins match immutable86b Git or retained external bytes. The old author directory is absent. Separate Cloud private PASS at23e6615a/2048MiB remains a distinct reported result; its archive is unavailable here. This preserves both histories and adds no runtime replay.
