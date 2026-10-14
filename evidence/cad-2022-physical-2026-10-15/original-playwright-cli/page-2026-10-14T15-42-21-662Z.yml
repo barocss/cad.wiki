@@ -1,0 +1,59 @@
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [active] [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [disabled] [ref=e14]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part" [level=1] [ref=e22]
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Native operation in progress
+      - button "Cancel computation" [ref=e70] [cursor=pointer]
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 0" [ref=e80] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "0"
+            - list
+          - group [ref=e86]:
+            - generic "› Outputs 0" [ref=e87] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "0"
+            - list
+        - paragraph [ref=e92]: Building the initial model…
+      - main "Model viewport" [ref=e93]:
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [disabled] [ref=e98]
+            - button "Isometric" [disabled] [pressed] [ref=e99]
+          - paragraph [ref=e100]: View controls are unavailable while the model is busy.
+    - generic [ref=e101]: Select a feature to choose its next command
+    - navigation "Feature sequence" [ref=e103]:
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 0 / 0
+    - status [ref=e106]:
+      - generic [ref=e107]: Computing native geometry…
+      - generic [ref=e108]: Model · XYZ · mm
