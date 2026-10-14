@@ -1,0 +1,64 @@
+{
+  "issue": 1996,
+  "commit": "233fc95f0312c39234d6e6b8da532c03142a9c26",
+  "checkout": "clean detached checkout of the named merge commit",
+  "date": "2026-10-14",
+  "browser": "new Chromium session via Playwright CLI",
+  "route": "http://127.0.0.1:52996/#/model",
+  "canvas": {
+    "context": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "WebKit WebGL"
+  },
+  "flow": [
+    {
+      "viewport": [1440, 900],
+      "interiorClick": [750, 550],
+      "visibleBevel": "warm orange face distinct from blue axis faces",
+      "selection": {
+        "role": "part",
+        "solidId": "m5_kept",
+        "sourceId": "m5_cap_n",
+        "faceId": "m5_n_f6_face",
+        "originalTriangleIndex": 14,
+        "faceIndexOffset": 42,
+        "faceIndexCount": 6
+      },
+      "history": "1 / 1",
+      "screenshots": [
+        { "file": "1440x900-before-click.png", "sha256": "33387a6839d74299b9857903c4a7833f7274c7b488f4228c0c4c0b3eeaf53612" },
+        { "file": "1440x900-selected.png", "sha256": "133ec0ec349fad57921107ffec4372165f06a48049d1c5c168e83df1054eb1f8" }
+      ]
+    },
+    {
+      "viewport": [1200, 1088],
+      "interiorClick": [625, 665],
+      "selection": {
+        "role": "part",
+        "solidId": "m5_kept",
+        "sourceId": "m5_cap_n",
+        "faceId": "m5_n_f6_face",
+        "originalTriangleIndex": 14,
+        "faceIndexOffset": 42,
+        "faceIndexCount": 6
+      },
+      "history": "1 / 1",
+      "screenshots": [
+        { "file": "1200x1088-selected.png", "sha256": "46af88769ed54efb9dc157402c4a27446cf2ed2c51debc1a9daa7699485c5867" }
+      ]
+    }
+  ],
+  "preservedAcrossResize": {
+    "authoredTextSHA256": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+    "acceptedSourceSHA256": "9372c470eeadd5ecd9c3c74c2b3cb633f8e2f2fad799250a0f70d652b6b825e4",
+    "displayPacketSHA256": "1475240f650b33d3b74c08719c1f978605ae3605a2e10ae2b4e0e24ef7ae9bbd",
+    "revision": 0,
+    "historyIndex": 0,
+    "historyCount": 1
+  },
+  "errors": {
+    "initialConsole": ["favicon.ico 404"],
+    "repeatNavigationPageErrors": [],
+    "repeatNavigationConsoleErrors": []
+  },
+  "method": "Screenshots and DOM inspection prove visible color and face text. A read-only React fiber snapshot exposed the original triangle index and source/history hashes. No product source or state was modified."
+}
