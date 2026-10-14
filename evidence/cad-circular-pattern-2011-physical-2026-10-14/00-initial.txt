@@ -1,0 +1,34 @@
+← Projects
+barocss
+Model a part
+CAD model · mm
+DESIGN
+Modeling
+MODEL
+CREATE
+MODIFY
+INSPECT
+FILE
+Select a sketch or feature in the Browser
+BROWSER
+Model a part
+Features
+6
+Sketch 01
+Extrude 01
+Sketch 02
+Extrude 02
+Cut 01
+Chamfer 01
+Outputs
+2
+other
+part
+View: Isometric
+Top
+Isometric
+Select a feature to choose its next command
+Feature order · read-only
+History 1 / 1
+Accepted model
+Model · XYZ · mm

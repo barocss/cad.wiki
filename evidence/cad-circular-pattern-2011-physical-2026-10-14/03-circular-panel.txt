@@ -1,0 +1,57 @@
+← Projects
+barocss
+Model a part
+CAD model · mm
+DESIGN
+Modeling
+MODEL
+CREATE
+MODIFY
+INSPECT
+FILE
+Chamfer 02 selected
+BROWSER
+Model a part
+Features
+4
+Sketch 01
+Extrude 01
+Chamfer 01
+Chamfer 02
+Uses Chamfer 01
+Outputs
+1
+part
+View: Isometric
+Top
+Isometric
+Circular pattern
+
+Preview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.
+
+Circular pattern
+
+Bound accepted outputs: part · m3_kept · feature 4
+
+Keep part and add radialCopy1, radialCopy2 and radialCopy3 at 90, 180 and 270 degrees around world X. Axis, angle and count are fixed. All outputs share original dimensions; no later transform. Preview all four bodies before Apply.
+
+The four-rail circular pattern may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.
+
+Accepted authored rail coordinates
+
+Original rail orientation · native XYZ offsets [0, 0, 0] mm
+
+Authored rail envelope: [0, 0, 0] to [32, 24, 8] mm
+
+Derived from accepted source only, not certified native bounds. Preview does not change this readout. The camera auto-refits each result; Move may appear stationary. Six-node placement is terminal; edit existing placement dimensions instead of appending another transform.
+
+Candidate authored source
+Temporary structural options · accepted model retained
+Cancel
+Preview operation
+Apply operation
+Circular pattern · Preview → Apply · Esc to cancel
+Feature order · read-only
+History 1 / 1
+Accepted model
+Chamfer 02 · XYZ · mm

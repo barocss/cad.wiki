@@ -1,0 +1,38 @@
+[
+  {
+    "file": "output/issue-2011-physical/05-apply-accepted.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "4f01dced4a7bdcdc9a09326f95f33dea269b5b93f67a1fc97e667461cbb70c28",
+    "sampleUnique": 133,
+    "sampleNonBlackWhite": 19999,
+    "sampleCount": 20000
+  },
+  {
+    "file": "output/issue-2011-physical/07-all-outputs-scene.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "89daa3f5371666db027fa80dbc6cbcd241f6d469767201cc83020f33946c3641",
+    "sampleUnique": 215,
+    "sampleNonBlackWhite": 19999,
+    "sampleCount": 20000
+  },
+  {
+    "file": "output/issue-2011-physical/radial3-scan-isometric.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8",
+    "sampleUnique": 358,
+    "sampleNonBlackWhite": 19999,
+    "sampleCount": 20000
+  },
+  {
+    "file": "output/issue-2011-physical/14-fresh-open.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "dbc3585256d735287d285a11f24f2505c76c187d72bb16fb3a42f70ac4d5746d",
+    "sampleUnique": 357,
+    "sampleNonBlackWhite": 19999,
+    "sampleCount": 20000
+  }
+]
