@@ -51,7 +51,7 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-loader-continuation-20261014:start -->
 ## Current delivery and Loader original validation — 2026-10-14
 
-GitHub develop observed: `ff34cacf851c1e4c50f60f1e7412cfb756e19997` after CAD PR #2005. The prior `4d32b018` and `cb7298bf` snapshots remain the pinned bases of their own receipts. The earlier `cb7298bf` snapshot remains the base of the #1683 physical receipt and the two pending PRs. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+GitHub develop observed: `c233c4d17c092dcb42711839b4a07e6bfcefbb04` after Viewer PR #2006. The prior `4d32b018` and `cb7298bf` snapshots remain the pinned bases of their own receipts. The earlier `cb7298bf` snapshot remains the base of the #1683 physical receipt and the two pending PRs. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
 
 ### Newest GitHub progress
 
@@ -90,7 +90,7 @@ GitHub develop observed: `ff34cacf851c1e4c50f60f1e7412cfb756e19997` after CAD PR
 | [#1683](https://github.com/barocss/barocss/issues/1683#issuecomment-6168065274) | CLOSED. Adopted software `59b44b6f`; later [real Chromium/WebGL2 round-post receipt](CAD-Round-Post-Physical-QA-2026-10-14) at `cb7298bf` covers height/diameter edits, Undo/Redo, top-cap and wall provenance, native refusal retention, genuine 402-byte Download, fresh physical picker/Open and re-edit. Four first driver failures remain preserved. | Broader integrated #1254/#674, manufacturing and release qualification remain separate. |
 | [PR #2004](https://github.com/barocss/barocss/pull/2004) / [#1922](https://github.com/barocss/barocss/issues/1922) | GPU four-path Native teardown prerequisite normally merged at `4d32b018d04df2135437bdb6c8366c31dd72f3a5`; exact final-head mandatory CI38561136760 and independent review passed. | #1922 stays OPEN for the cross-family same-canvas transfer contract; #1913 is still blocked. No physical GPU proof is inferred. |
 | [#2002](https://github.com/barocss/barocss/issues/2002#issuecomment-6168209088) / [PR #2005](https://github.com/barocss/barocss/pull/2005) | CLOSED after exact 11-path translated Native Solid intersection normally merged at `ff34cacf851c1e4c50f60f1e7412cfb756e19997`. Updated final head `053a31925` passed mandatory full CI38562214758 and independent bounded review. | Physical CAD Editor/GPU screen and manufacturing acceptance remain separate. |
-| [PR #2006](https://github.com/barocss/barocss/pull/2006) / [#1365](https://github.com/barocss/barocss/issues/1365) | Four-path Viewer Surface iso-Curve example integration is OPEN at updated head `94ef16a32a388e36ac284fb97b268d9ccb7b08d0`; native helper blob matches the donor, current example edits are preserved, independent review found no blocker. | Mandatory final-head CI rerun and normal merge are pending; #1365 remains OPEN until adoption. #1254/#674 retain broader acceptance. |
+| [PR #2006](https://github.com/barocss/barocss/pull/2006) / [#1365](https://github.com/barocss/barocss/issues/1365) | Four-path Viewer Surface iso-Curve example normally merged at `c233c4d17c092dcb42711839b4a07e6bfcefbb04` (final head `94ef16a32a388e36ac284fb97b268d9ccb7b08d0`); native helper blob matches the donor and current example edits are preserved. Final-head full CI38563182674 and independent review passed. | [#1365](https://github.com/barocss/barocss/issues/1365#issuecomment-6168301606) is CLOSED for adoption; #1254/#674 retain broader UI/file/recovery acceptance. |
 
 ### Bounded delivery closures and next Canvas adoption
 
@@ -135,7 +135,7 @@ Nine existing completed leaves were closed after actual develop ancestry, final 
 | [#1940](https://github.com/barocss/barocss/issues/1940) CLOSED | `d9ad59276057ae890a90cf47f8a5d16589aa2a70` | [receipt](https://github.com/barocss/barocss/issues/1940#issuecomment-6162626146) |
 | [#1929](https://github.com/barocss/barocss/issues/1929) CLOSED | `a650627a67a71c19d9c92c794583508a9eb28e22` | [receipt](https://github.com/barocss/barocss/issues/1929#issuecomment-6162671247) |
 
-Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1924/#1872 and broader physical acceptance remain OPEN for actual missing scope. Current GitHub list snapshot: 146 open Issues after #2002 auto-closure, with new external Issues also counted. #1995 and #1922 remain OPEN; PR #2006 awaits refreshed final checks. This is an index count, not a declaration that every open Issue was audited.
+Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1924/#1872 and broader physical acceptance remain OPEN for actual missing scope. Current GitHub list snapshot: 145 open Issues after #1365 closure, with new external Issues also counted. #1995, #1922 and #1375 remain OPEN. No PR was open at this snapshot. This is an index count, not a declaration that every open Issue was audited.
 
 ### Validation checkout cleanup
 
