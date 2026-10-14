@@ -1,0 +1,3839 @@
+### Ran Playwright code
+```js
+await (async page => {const waiting=page.waitForEvent("download"); await page.getByRole("button",{name:"Save accepted",exact:true}).click(); const d=await waiting; await d.saveAs("/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/before-navigation.light-scene.json");})(page);
+```
+### Events
+- Downloading file native-material-study.light-scene.json ...
+- Downloaded file native-material-study.light-scene.json to ".playwright-cli/native-material-study-light-scene.json"
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/scene-baseline-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/scene-baseline-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 1\nWebGPU · ready",
+  "focus": "BUTTON",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("textbox",{name:"Light label",exact:true}).click(); await page.keyboard.press("7");})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/outside-canvas-key-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/outside-canvas-key-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nUnapplied draft\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional7\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nLegacy directional7\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 1\nWebGPU · ready",
+  "focus": "INPUT",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional7"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": false
+    },
+    {
+      "text": "Discard",
+      "disabled": false
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Discard",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("1"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("button",{name:"Scene camera",exact:true}).waitFor();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/front-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/front-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDraft discarded.\nAccepted 1\nWebGPU · ready",
+  "focus": "CANVAS",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("3"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("button",{name:"Scene camera",exact:true}).waitFor();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/right-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/right-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDraft discarded.\nAccepted 1\nWebGPU · ready",
+  "focus": "CANVAS",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("7"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("button",{name:"Scene camera",exact:true}).waitFor();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/top-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/top-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDraft discarded.\nAccepted 1\nWebGPU · ready",
+  "focus": "CANVAS",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {const waiting=page.waitForEvent("download"); await page.getByRole("button",{name:"Save accepted",exact:true}).click(); const d=await waiting; await d.saveAs("/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/after-navigation.light-scene.json");})(page);
+```
+### Events
+- Downloading file native-material-study.light-scene.json ...
+- Downloaded file native-material-study.light-scene.json to ".playwright-cli/native-material-study-light-scene.json"
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Scene camera",exact:true}).click(); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"Scene view"}).waitFor();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/scene-restored-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/scene-restored-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 1\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("1");})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/front-repeated-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/front-repeated-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 1\nWebGPU · ready",
+  "focus": "CANVAS",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Edit body body_preview_a",exact:true}).click(); await page.getByRole("button",{name:"Edit body Move",exact:true}).click();})(page);
+```
+
+### Page
+- Page URL: http://127.0.0.1:52387/material.html?workbench=lights
+- Page Title: BaroCSS Material Editor
+- Console: 0 errors, 1 warnings
+### Snapshot
+```yaml
+- main [ref=e4]:
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - strong [ref=e16]: BaroCSS
+      - generic [ref=e17]: Light workbench · directional
+    - group "File commands" [ref=e18]:
+      - generic [ref=e19]: File
+      - button "Back to materials" [ref=e20] [cursor=pointer]
+      - button "New directional" [ref=e21] [cursor=pointer]
+      - button "New point" [ref=e22] [cursor=pointer]
+      - button "Help" [ref=e23] [cursor=pointer]
+      - button "Import legacy Native scene" [ref=e24] [cursor=pointer]
+      - button "Open" [ref=e25] [cursor=pointer]
+      - button "Save accepted" [ref=e26] [cursor=pointer]
+  - generic [ref=e27]:
+    - strong [ref=e28]: Native material study
+    - generic [ref=e29]: File loaded / download requested
+    - button "Undo" [ref=e155] [cursor=pointer]
+    - button "Redo" [disabled]
+  - generic "Scene commands" [ref=e30]:
+    - group "Body commands" [ref=e31]:
+      - strong [ref=e32]: Body
+      - button "Add Surface…" [ref=e33] [cursor=pointer]
+      - button "Edit control point…" [ref=e34] [cursor=pointer]
+      - button "Duplicate body" [ref=e35] [cursor=pointer]
+      - button "Remove body" [ref=e36] [cursor=pointer]
+  - generic [ref=e37]:
+    - complementary "Light outliner" [ref=e38]:
+      - generic [ref=e39]:
+        - strong [ref=e40]: Scene lights
+        - paragraph [ref=e41]: 1 / 4 directional
+      - button "Legacy directional legacy-directional" [pressed] [ref=e42] [cursor=pointer]:
+        - text: Legacy directional
+        - generic [ref=e43]: legacy-directional
+      - region "Scene bodies" [ref=e44]:
+        - strong [ref=e45]: Scene bodies
+        - paragraph [ref=e46]: Choose a row or click a visible body in the Canvas to edit its display transform and existing material.
+        - button "Edit body body_preview_a" [pressed] [ref=e47] [cursor=pointer]:
+          - text: Surface A
+          - generic [ref=e48]: body_preview_a
+        - button "Edit body body_preview_b" [ref=e49] [cursor=pointer]:
+          - text: Surface B
+          - generic [ref=e50]: body_preview_b
+    - region "Native Surface viewport" [ref=e51]:
+      - toolbar "Viewport navigation" [ref=e52]:
+        - button "Orbit" [pressed] [ref=e53] [cursor=pointer]
+        - button "Pan" [ref=e54] [cursor=pointer]
+        - button "Zoom in" [ref=e55] [cursor=pointer]: +
+        - button "Zoom out" [ref=e56] [cursor=pointer]: −
+        - button "Frame selected" [ref=e57] [cursor=pointer]
+        - button "Frame all" [ref=e58] [cursor=pointer]
+        - button "Scene camera" [ref=e156] [cursor=pointer]
+        - button "Set scene camera" [ref=e157] [cursor=pointer]
+        - status "Viewport camera status" [ref=e59]: User view
+      - generic "Required WebGPU light scene" [ref=e61]
+    - complementary "Light inspector" [ref=e62]:
+      - generic [ref=e63]:
+        - group "Inspector target" [ref=e64]:
+          - button "Inspect body" [pressed] [ref=e65] [cursor=pointer]: Body
+          - button "Inspect light" [ref=e66] [cursor=pointer]: Light
+          - button "Inspect camera" [ref=e67] [cursor=pointer]: Camera
+          - button "Inspect scene" [ref=e68] [cursor=pointer]: Scene
+        - heading "Surface A" [level=2] [ref=e158]
+        - text: Display transform and bound material
+        - generic [ref=e70]:
+          - group "Body editing tasks" [ref=e71]:
+            - button "Edit body Move" [active] [pressed] [ref=e72] [cursor=pointer]: Move
+            - button "Edit body Rotate" [ref=e73] [cursor=pointer]: Rotate
+            - button "Edit body Scale" [ref=e74] [cursor=pointer]: Scale
+            - button "Edit body Material" [ref=e75] [cursor=pointer]: Material
+          - strong [ref=e76]: Move
+          - button "Back to body overview" [ref=e94] [cursor=pointer]
+      - region "Surface A" [ref=e159]:
+        - region "Body transform" [ref=e95]:
+          - strong [ref=e96]: Move body origin
+          - generic [ref=e97]: body_preview_a
+          - group "Origin position (mm)" [ref=e160]:
+            - generic [ref=e162]:
+              - generic [ref=e164]:
+                - text: Body position X (mm)
+                - textbox "Body position X (mm)" [ref=e165]: "-900"
+              - generic [ref=e167]:
+                - text: Body position Y (mm)
+                - textbox "Body position Y (mm)" [ref=e168]: "-0"
+              - generic [ref=e170]:
+                - text: Body position Z (mm)
+                - textbox "Body position Z (mm)" [ref=e171]: "0"
+          - generic [ref=e114]: Visibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.
+      - generic "Whole-scene draft actions" [ref=e86]:
+        - strong [ref=e87]: No unapplied changes
+        - generic [ref=e88]: Apply and Discard affect all scene drafts, including hidden sections.
+        - generic [ref=e89]:
+          - button "Apply" [disabled]
+          - button "Discard" [disabled]
+  - generic [ref=e90]:
+    - status [ref=e91]: Download requested for the accepted scene. Drafts are not saved.
+    - generic [ref=e92]: Accepted 1
+    - generic [ref=e93]: WebGPU · ready
+```
+
+### Ran Playwright code
+```js
+await (async page => {const waiting=page.waitForEvent("download"); await page.getByRole("button",{name:"Save accepted",exact:true}).click(); const d=await waiting; await d.saveAs("/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-before-navigation.light-scene.json");})(page);
+```
+### Events
+- Downloading file native-material-study.light-scene.json ...
+- Downloaded file native-material-study.light-scene.json to ".playwright-cli/native-material-study-light-scene.json"
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-scene-baseline-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-scene-baseline-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BUTTON",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("1"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-front-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-front-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("3"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-right-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-right-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("7"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).filter({hasText:"User view"}).waitFor(); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-top-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-top-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {const waiting=page.waitForEvent("download"); await page.getByRole("button",{name:"Save accepted",exact:true}).click(); const d=await waiting; await d.saveAs("/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-after-navigation.light-scene.json");})(page);
+```
+### Events
+- Downloading file native-material-study.light-scene.json ...
+- Downloaded file native-material-study.light-scene.json to ".playwright-cli/native-material-study-light-scene.json"
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Scene camera",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-scene-restored-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-scene-restored-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("1"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-front-repeated-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/tilted-front-repeated-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nLight\nAdd directional\nDuplicate light\nDisable light\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nLegacy directional\nSelected authored light\nDirectional light\nlegacy-directional\nLabel\n Enabled\nDirection X\nDirection Y\nDirection Z\nLinear R\nLinear G\nLinear B\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Edit body body_preview_a",exact:true}).click(); await page.getByRole("button",{name:"Edit body Move",exact:true}).click();})(page);
+```
+
+### Page
+- Page URL: http://127.0.0.1:52387/material.html?workbench=lights
+- Page Title: BaroCSS Material Editor
+- Console: 0 errors, 1 warnings
+### Snapshot
+```yaml
+- main [ref=e4]:
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - strong [ref=e16]: BaroCSS
+      - generic [ref=e17]: Light workbench · directional
+    - group "File commands" [ref=e18]:
+      - generic [ref=e19]: File
+      - button "Back to materials" [ref=e20] [cursor=pointer]
+      - button "New directional" [ref=e21] [cursor=pointer]
+      - button "New point" [ref=e22] [cursor=pointer]
+      - button "Help" [ref=e23] [cursor=pointer]
+      - button "Import legacy Native scene" [ref=e24] [cursor=pointer]
+      - button "Open" [ref=e25] [cursor=pointer]
+      - button "Save accepted" [ref=e26] [cursor=pointer]
+  - generic [ref=e27]:
+    - strong [ref=e28]: Native material study
+    - generic [ref=e29]: File loaded / download requested
+    - button "Undo" [ref=e155] [cursor=pointer]
+    - button "Redo" [disabled]
+  - generic "Scene commands" [ref=e30]:
+    - group "Body commands" [ref=e31]:
+      - strong [ref=e32]: Body
+      - button "Add Surface…" [ref=e33] [cursor=pointer]
+      - button "Edit control point…" [ref=e34] [cursor=pointer]
+      - button "Duplicate body" [ref=e35] [cursor=pointer]
+      - button "Remove body" [ref=e36] [cursor=pointer]
+  - generic [ref=e37]:
+    - complementary "Light outliner" [ref=e38]:
+      - generic [ref=e39]:
+        - strong [ref=e40]: Scene lights
+        - paragraph [ref=e41]: 1 / 4 directional
+      - button "Legacy directional legacy-directional" [pressed] [ref=e42] [cursor=pointer]:
+        - text: Legacy directional
+        - generic [ref=e43]: legacy-directional
+      - region "Scene bodies" [ref=e44]:
+        - strong [ref=e45]: Scene bodies
+        - paragraph [ref=e46]: Choose a row or click a visible body in the Canvas to edit its display transform and existing material.
+        - button "Edit body body_preview_a" [pressed] [ref=e47] [cursor=pointer]:
+          - text: Surface A
+          - generic [ref=e48]: body_preview_a
+        - button "Edit body body_preview_b" [ref=e49] [cursor=pointer]:
+          - text: Surface B
+          - generic [ref=e50]: body_preview_b
+    - region "Native Surface viewport" [ref=e51]:
+      - toolbar "Viewport navigation" [ref=e52]:
+        - button "Orbit" [pressed] [ref=e53] [cursor=pointer]
+        - button "Pan" [ref=e54] [cursor=pointer]
+        - button "Zoom in" [ref=e55] [cursor=pointer]: +
+        - button "Zoom out" [ref=e56] [cursor=pointer]: −
+        - button "Frame selected" [ref=e57] [cursor=pointer]
+        - button "Frame all" [ref=e58] [cursor=pointer]
+        - button "Scene camera" [ref=e156] [cursor=pointer]
+        - button "Set scene camera" [ref=e157] [cursor=pointer]
+        - status "Viewport camera status" [ref=e59]: User view
+      - generic "Required WebGPU light scene" [ref=e61]
+    - complementary "Light inspector" [ref=e62]:
+      - generic [ref=e63]:
+        - group "Inspector target" [ref=e64]:
+          - button "Inspect body" [pressed] [ref=e65] [cursor=pointer]: Body
+          - button "Inspect light" [ref=e66] [cursor=pointer]: Light
+          - button "Inspect camera" [ref=e67] [cursor=pointer]: Camera
+          - button "Inspect scene" [ref=e68] [cursor=pointer]: Scene
+        - heading "Surface A" [level=2] [ref=e158]
+        - text: Display transform and bound material
+        - generic [ref=e70]:
+          - group "Body editing tasks" [ref=e71]:
+            - button "Edit body Move" [active] [pressed] [ref=e72] [cursor=pointer]: Move
+            - button "Edit body Rotate" [ref=e73] [cursor=pointer]: Rotate
+            - button "Edit body Scale" [ref=e74] [cursor=pointer]: Scale
+            - button "Edit body Material" [ref=e75] [cursor=pointer]: Material
+          - strong [ref=e76]: Move
+          - button "Back to body overview" [ref=e94] [cursor=pointer]
+      - region "Surface A" [ref=e159]:
+        - region "Body transform" [ref=e95]:
+          - strong [ref=e96]: Move body origin
+          - generic [ref=e97]: body_preview_a
+          - group "Origin position (mm)" [ref=e160]:
+            - generic [ref=e162]:
+              - generic [ref=e164]:
+                - text: Body position X (mm)
+                - textbox "Body position X (mm)" [ref=e165]: "-900"
+              - generic [ref=e167]:
+                - text: Body position Y (mm)
+                - textbox "Body position Y (mm)" [ref=e168]: "-0"
+              - generic [ref=e170]:
+                - text: Body position Z (mm)
+                - textbox "Body position Z (mm)" [ref=e171]: "0"
+          - generic [ref=e114]: Visibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.
+      - generic "Whole-scene draft actions" [ref=e86]:
+        - strong [ref=e87]: No unapplied changes
+        - generic [ref=e88]: Apply and Discard affect all scene drafts, including hidden sections.
+        - generic [ref=e89]:
+          - button "Apply" [disabled]
+          - button "Discard" [disabled]
+  - generic [ref=e90]:
+    - status [ref=e91]: Download requested for the accepted scene. Drafts are not saved.
+    - generic [ref=e92]: Accepted 2
+    - generic [ref=e93]: WebGPU · ready
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-front-before-draft-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-front-before-draft-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nBody\nAdd Surface…\nEdit control point…\nDuplicate body\nRemove body\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BUTTON",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("textbox",{name:"Body position X (mm)",exact:true}).fill("invalid");})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-invalid-draft-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-invalid-draft-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nUnapplied draft\nBody\nAdd Surface…\nEdit control point…\nDuplicate body\nRemove body\nApply or Discard all scene drafts first.\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "INPUT",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "invalid"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": false
+    },
+    {
+      "text": "Discard",
+      "disabled": false
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("3"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click(); if(await page.getByRole("textbox",{name:"Body position X (mm)",exact:true}).inputValue()!=="invalid") throw new Error("Raw draft lost"); if(await page.getByRole("button",{name:"Set scene camera",exact:true}).isEnabled()) throw new Error("Authored camera must remain blocked by invalid draft");})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-draft-right-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-draft-right-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nUnapplied draft\nBody\nAdd Surface…\nEdit control point…\nDuplicate body\nRemove body\nApply or Discard all scene drafts first.\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "invalid"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": false
+    },
+    {
+      "text": "Discard",
+      "disabled": false
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.locator("canvas").press("Shift+7"); await page.getByRole("status",{name:"Viewport camera status",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-draft-modified-key-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-draft-modified-key-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nUnapplied draft\nBody\nAdd Surface…\nEdit control point…\nDuplicate body\nRemove body\nApply or Discard all scene drafts first.\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "invalid"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "text": "Apply",
+      "disabled": false
+    },
+    {
+      "text": "Discard",
+      "disabled": false
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Ran Playwright code
+```js
+await (async page => {const waiting=page.waitForEvent("download"); await page.getByRole("button",{name:"Save accepted",exact:true}).click(); const d=await waiting; await d.saveAs("/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/pending-body-navigation.light-scene.json");})(page);
+```
+### Events
+- Downloading file native-material-study.light-scene.json ...
+- Downloaded file native-material-study.light-scene.json to ".playwright-cli/native-material-study-light-scene.json"
+
+### Ran Playwright code
+```js
+await (async page => {await page.getByRole("button",{name:"Discard",exact:true}).click();})(page);
+```
+
+### Ran Playwright code
+```js
+await (async page => {await page.screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-discarded-page.png"}); await page.locator("canvas").screenshot({path:"/tmp/barocss-gpu-tester-wiki-20261013/evidence/gpu-screen-qa-2026-10-14/render-views-eb14c25b/body-discarded-canvas.png"});})(page);
+```
+
+### Result
+{
+  "text": "BaroCSS\nLight workbench · directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nBody\nAdd Surface…\nEdit control point…\nDuplicate body\nRemove body\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n−\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDraft discarded.\nAccepted 2\nWebGPU · ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('()=>({text:document.body.innerText,focus:document.activeElement?.tagName,fields:[...document.querySelectorAll("input,select")].map(e=>({label:e.getAttribute("aria-label"),value:e.value})),buttons:[...document.querySelectorAll("button")].filter(e=>/Undo|Redo|Apply|Discard|camera/.test(e.textContent)).map(e=>({text:e.textContent,disabled:e.disabled})),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))})');
+```
+
+### Result
+{
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": ""
+  },
+  "status": [
+    "Draft discarded.",
+    "Accepted 2",
+    "WebGPU · ready"
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('async()=>{const a=await navigator.gpu.requestAdapter(); return {ua:navigator.userAgent,adapter:a?{vendor:a.info.vendor,architecture:a.info.architecture,device:a.info.device,description:a.info.description}:null,status:document.body.innerText.split("\\n").slice(-3),canvas:[...document.querySelectorAll("canvas")].map(c=>({width:c.width,height:c.height,rect:c.getBoundingClientRect().toJSON()}))};}');
+```
+
+### Result
+Total messages: 4 (Errors: 0, Warnings: 1)
+Returning 2 messages for level "info"
+
+[INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:52387/node_modules/.vite/deps/react-dom_client.js?v=9337614a:14335
+[WARNING] WebGPU canvas configured with a different format than is preferred by this device ("bgra8unorm"). This requires an extra copy, which may impact performance. @ http://127.0.0.1:52387/material.html?workbench=lights:0
+
+### Result
+[
+  {
+    "label": "Undo",
+    "disabled": false
+  },
+  {
+    "label": "Redo",
+    "disabled": true
+  }
+]
+### Ran Playwright code
+```js
+await page.evaluate('()=>[...document.querySelectorAll("button")].filter(e=>/Undo|Redo/.test(e.getAttribute("aria-label"))).map(e=>({label:e.getAttribute("aria-label"),disabled:e.disabled}))');
+```
+

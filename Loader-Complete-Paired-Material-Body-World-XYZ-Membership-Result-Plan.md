@@ -1,3 +1,19 @@
+## #1543 public implementation selected — 2026-10-13
+
+Private readiness passed. Historical Mac FIRST/audit files were recovered; all222 source input pins match immutable86b Git or retained external bytes. The old author directory is absent. Separate Cloud private PASS at23e6615a/2048MiB remains a distinct reported result; its archive is unavailable here. This preserves both histories and adds no runtime replay.
+
+New clean installed author81f4a57da2c0b4dc811601b421637e973ffd6f58, codex/issue-1543-world-result-public, captures13220 tracked hashes/full56maps/fullREADME240759B8528bb70/noownDIST/Node22.22.0/frozenofflineinstallFIRST0. [Selected public contract](Loader-Paired-Material-Body-World-XYZ-Public-Selected-Contract) freezes exacttenpaths/fullWorldResult4+Body10/actualtypedReport-only matching/privateRequest/Read4/frozenprofile18/byteequal12171Ba474 codec/4original2189519B/sign10/56→57maps/README+2800B94ae/three disjoint product writers. PublicSource/emitted/DTS/fivegates/pureaudit/nativecommit/adoption remain UNRUN. Selected future heap2048MiB/actualmemoryadmission3216MiB; no universalRSS guarantee.
+
+| Scope | State | Required next result |
+| --- | --- | --- |
+| #1536 whole MaterialBody reader | CLOSED, exact44620adoption | Integrated acceptance stays in1254/674. |
+| #1543 whole World XYZ reader | Public contract selected; private READY | Actual source+emitted, physical types, five gates, pure audit, native handoff, exact adoption. |
+| #1561 whole roof-difference reader | Planned; native1544 available | Pin author and contracts; preserve one genuine result plus three DATA files. |
+| #801 packed consumer | HELD | Explicit resume condition. |
+| #1254/#674 composed UI/files/recovery | Pending | Actual integrated evidence only. |
+
+Root manages this roadmap and specs directly. Planner receives new Issue numbers and major results. No productpushPRnpmdeploymentrelease. Sharedroot and dirty Integration Render/kiosk paths remain untouched. This current summary supersedes older status wording below; immutable histories remain.
+
 ## #1543 next complete Body WorldXYZ membership reader author prepared
 
 Selected existing #1543 after #1536 ownednativehandoff/exact44620adoption, no duplicate card. Managed author `/Users/user/.codex/worktrees/paired-material-world-loader-1543/barocss`, clean branch codex/issue-1543-paired-material-world-private, fixed actual integrated parent **86b1d7aeba0591eda0d09e79225af6ed20bdf9e8**. Native1537 Worldpoint public47a97/privatee5db andsectionrationalf7d31/shared451 present;native1544 codealsoavailable. Keepparentfixed afterlater1536adoption; optionalneutralBodyentry notnativeprerequisite. RootGitidentityeasylogic checked; Node22offlinefrozeninstallFIRST0. Entire13183trackedhashes/full55development+publishedmaps/fullREADME238322B21c717f4/noownCADInteropDIST/clean captured. Baseline E/1543-private-author-preparation-baseline.json2054016B SHA67cc9336a510248a5d31ff7298ff46e3a912056be6e92455c9f3aff065bb0aaf. Raw1543-install-root-first receipt preserved; install6.3s/828offline reused, inheritedignoredbuildscriptsnotice retained.

@@ -1,0 +1,454 @@
+{
+  "result": "PASS_BOUNDED",
+  "dateKST": "2026-10-14",
+  "source": {
+    "repo": "https://github.com/barocss/barocss",
+    "sha": "d4a3bb3abdd4065f1ca78021772905f1a057521e",
+    "branch": "develop",
+    "clean": true,
+    "productEdits": 0,
+    "independentClone": true,
+    "sourceMode": true
+  },
+  "url": "http://127.0.0.1:52387/material.html",
+  "environment": {
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "backend": "webgl2",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0,
+    "mount": "87df2979-4ee9-4ef9-90c2-6a07d01f98a0",
+    "canvas": {
+      "width": 763,
+      "height": 562,
+      "rect": {
+        "x": 261,
+        "y": 91,
+        "width": 763,
+        "height": 561.5,
+        "top": 91,
+        "right": 1024,
+        "bottom": 652.5,
+        "left": 261
+      }
+    }
+  },
+  "freshEnvironment": {
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0,
+    "mount": "9e11d994-e3b6-4fd1-9459-5ca30beb4572"
+  },
+  "scopedIssue": 1565,
+  "relatedPR": 1822,
+  "setup": "Ordinary Create Scene generated two native Surfaces at outer revision1. Source disclosed before baseline. Surface A amount0.25, Surface B0.75. No file fixture substituted or mocked presenter.",
+  "cases": {
+    "draft": "Accepted1 unchanged. Same Canvas mount. Raw0.8000; initial locator screenshot changes included hidden transform overlays and are not raw-frame proof.",
+    "previewCancel": "First ordinary Preview/Cancel retained0.8000, accepted1, savedRevision1. Second Preview/Cancel explicitly sampled original Canvas.toDataURL with preserveDrawingBuffer=true:17262 pixels on A changed, Cancel byte-exact restored. Candidate leaves accepted, source, poses, light, camera and B unchanged.",
+    "locks": {
+      "Save": true,
+      "Open": true,
+      "Frame selected": true,
+      "Frame all": true,
+      "Edit Surface B": true,
+      "Apply scene": true,
+      "Undo change": true
+    },
+    "invalid": "Raw minus sign Preview refused DOCUMENT_INPUT. Raw, accepted1 and exact GPU PNG retained.",
+    "applyHistory": "Third main Preview/Apply moved outer1->2 and A material0->1 exactly once. Applied PNG equals sampled preview. Undo outer3/material0 returns amount0.25 and exact original pixels. Redo outer4/material1 returns0.8 and exact applied pixels.",
+    "file": "Actual disk downloads preserved. One fresh process, Create Scene then actual Open chooser upload of real redo.native-scene.json. Re-save is byte-identical5270bytes. No manual OS dialog claim.",
+    "freshReedit": "Amount0.2 Preview changed A only while accepted4; Apply moved outer5/material2. Applied GPU PNG equals preview. Same source/IDs/poses/light/camera/B throughout."
+  },
+  "pixelComparison": [
+    {
+      "before": "raw-accepted-after-cancel",
+      "after": "raw-preview-second",
+      "changedPixels": 17262,
+      "bounds": [
+        170,
+        235,
+        359,
+        337
+      ],
+      "pngExact": false,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "raw-accepted-after-cancel",
+      "after": "raw-cancel-second",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "raw-cancel-second",
+      "after": "invalid-refused",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "raw-preview-second",
+      "after": "applied08000",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "raw-accepted-after-cancel",
+      "after": "undo",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "applied08000",
+      "after": "redo",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "redo",
+      "after": "fresh-opened",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "fresh-opened",
+      "after": "fresh-preview02",
+      "changedPixels": 17262,
+      "bounds": [
+        170,
+        235,
+        359,
+        337
+      ],
+      "pngExact": false,
+      "size": [
+        763,
+        562
+      ]
+    },
+    {
+      "before": "fresh-preview02",
+      "after": "fresh-applied02",
+      "changedPixels": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        763,
+        562
+      ]
+    }
+  ],
+  "scopeLimits": [
+    "Native material route WebGL2; not Light workbench WebGPU",
+    "Uniform edit on existing blend shader/Surface A only; no shader-source edit or portable material transfer test",
+    "Read-only DOM inspection establishes metadata; Canvas.toDataURL establishes preserved rendered pixels, not calibrated colorimetry or native numeric geometry",
+    "Initial locator screenshots include app transform controls/overlays; retained without claiming full PNG equality",
+    "No device loss, restoration failure injection, owner/camera drift injection, resources/performance, other browser or whole1565/1049/release acceptance",
+    "Both browser consoles:zero errors,zero warnings"
+  ],
+  "artifacts": {
+    "applied08000-canvas.png": {
+      "bytes": 17748,
+      "sha256": "d4b7248e2cf9291e2aa850c9e5b10d19adb591567697633fa704548bef3133dc"
+    },
+    "applied08000-gpu.png": {
+      "bytes": 11234,
+      "sha256": "019d053dad588383cddfe8cb93e2d36b7e1cb17ff0c03cf1efd98d949f615c37"
+    },
+    "applied08000-page.png": {
+      "bytes": 92724,
+      "sha256": "efee20207b573c128df1b4cf2175d48471f29b496d958053d59bdd51c10107df"
+    },
+    "applied08000.json": {
+      "bytes": 35077,
+      "sha256": "9a038d2a87cf3a0ee369ce8c209caeb208b5f8282229edd8e0aa5fa910f6d992"
+    },
+    "applied08000.native-scene.json": {
+      "bytes": 5270,
+      "sha256": "271ef01c26891e8d33f61dd6efdd0c47f3baa32ab5b3e402f2ad34c517bbfc77"
+    },
+    "baseline-canvas.png": {
+      "bytes": 17716,
+      "sha256": "aeb649a0688a428669277c2a70007c8ed79fa1372eb24516c9c8f5f82223196a"
+    },
+    "baseline-page.png": {
+      "bytes": 94937,
+      "sha256": "ef5aeb1e0d9019b656b2705e80c7c7c78eea0326b64cfbab081f86c66d3e8d7c"
+    },
+    "baseline.json": {
+      "bytes": 35129,
+      "sha256": "3c15203ccfd87a3c7e1f8c2ac7d4b8a5ef2e325c898495d2c7f2bd43732dbf60"
+    },
+    "baseline.native-scene.json": {
+      "bytes": 5271,
+      "sha256": "03b75cdef0913a471450c71af2e679cff2d434bb00b7c764ca829b5cfb8c8198"
+    },
+    "cancel08000-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "cancel08000-page.png": {
+      "bytes": 91869,
+      "sha256": "a9b8ab04c2f196295b88797629a5b0f379cdd0047b666c95f3d656712b48e39f"
+    },
+    "cancel08000.json": {
+      "bytes": 35088,
+      "sha256": "d045fab305580b639c3ddd64ecbdd771e939a7a7e63e2aec54e25cb8f8ed4304"
+    },
+    "cli-transcript.log": {
+      "bytes": 733557,
+      "sha256": "83954bb8ccae1b1a2aa2b991c7b1c2197c16a865d88b52b5e4334e62c2a38b23"
+    },
+    "console.log": {
+      "bytes": 308,
+      "sha256": "ce6e441afa9bf2b0dca6af71780ddfae4bd371ca152974c7e7478946e7ec9b3d"
+    },
+    "draft08000-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "draft08000-page.png": {
+      "bytes": 91811,
+      "sha256": "bdc133bcbc97c1024b5764b726228c09167f8cef5ccf43dbcd764b2423995eb9"
+    },
+    "draft08000.json": {
+      "bytes": 35100,
+      "sha256": "dca69b8a3151bab1acf0070f11bd76ff152729bc117b098e6961616e83d9dbc7"
+    },
+    "environment.json": {
+      "bytes": 547,
+      "sha256": "0e7fa9bb1be81d6f2a91bae4102d5c406a9e2e002edfea19f3a92c2b28bc4e20"
+    },
+    "fresh-applied02-canvas.png": {
+      "bytes": 17733,
+      "sha256": "49ef1742ddbbd0f01571311c19b782000adccb43b14b0a646f82df7307053503"
+    },
+    "fresh-applied02-gpu.png": {
+      "bytes": 11236,
+      "sha256": "7364de5810a98abb0095ca5d2ac2447937db82023a57f707e270876f086175b5"
+    },
+    "fresh-applied02-page.png": {
+      "bytes": 91338,
+      "sha256": "9f806baf8747a93524e07e8598360e1559c0000de6e4985fff35da42d25fa130"
+    },
+    "fresh-applied02.json": {
+      "bytes": 35067,
+      "sha256": "d8bace6b094f0d57643680bd2d73c2f427955419ab60c5bf3d8e1bbb0c41445b"
+    },
+    "fresh-applied02.native-scene.json": {
+      "bytes": 5270,
+      "sha256": "2b0fd66de86ae1395b63cb70b9d06282b95f11d0a71446a3082a99bc56c7d629"
+    },
+    "fresh-console.log": {
+      "bytes": 308,
+      "sha256": "ce6e441afa9bf2b0dca6af71780ddfae4bd371ca152974c7e7478946e7ec9b3d"
+    },
+    "fresh-environment.json": {
+      "bytes": 295,
+      "sha256": "5771681050fc078c658e742ffcc5ff6498659e79e657ca6c1366bb9eee188b3f"
+    },
+    "fresh-opened-canvas.png": {
+      "bytes": 17748,
+      "sha256": "d4b7248e2cf9291e2aa850c9e5b10d19adb591567697633fa704548bef3133dc"
+    },
+    "fresh-opened-gpu.png": {
+      "bytes": 11234,
+      "sha256": "019d053dad588383cddfe8cb93e2d36b7e1cb17ff0c03cf1efd98d949f615c37"
+    },
+    "fresh-opened-page.png": {
+      "bytes": 92561,
+      "sha256": "8c7e466644fe6eaf349840126e479c1e66ab9ddd44a32e8a6ff301200c292cff"
+    },
+    "fresh-opened.json": {
+      "bytes": 35073,
+      "sha256": "17e15db01f414bae0f3e9b7296d7e266ab3d625fe1e80e27273261efbddbb354"
+    },
+    "fresh-preview02-canvas.png": {
+      "bytes": 14035,
+      "sha256": "474423eea5075b0bfadfd59ba8ffe3e1d781d5e3fd6bb6f5ae9522daa92d714e"
+    },
+    "fresh-preview02-gpu.png": {
+      "bytes": 11236,
+      "sha256": "7364de5810a98abb0095ca5d2ac2447937db82023a57f707e270876f086175b5"
+    },
+    "fresh-preview02-page.png": {
+      "bytes": 89153,
+      "sha256": "046efaa0d81102bfa6ff292aee0d1b41e2d5d3f603b239f45f50efa375776eb4"
+    },
+    "fresh-preview02.json": {
+      "bytes": 35408,
+      "sha256": "dccebf61bd33c37c199b90e4646bc4047897463fb2914fb1a8031a1df3f062e1"
+    },
+    "fresh-resaved.native-scene.json": {
+      "bytes": 5270,
+      "sha256": "b6ab111ec60040c6da15458fd03d3bd66cc260f5d9895229c3f1ad882a7f722f"
+    },
+    "invalid-before-preview-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "invalid-before-preview-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "invalid-before-preview-page.png": {
+      "bytes": 92308,
+      "sha256": "fece453289c2052f2644e5ed4b08bea039959f5e77c62ef2458b92ea767ef516"
+    },
+    "invalid-before-preview.json": {
+      "bytes": 35107,
+      "sha256": "402e30def830dd85545998f7db5f37d892975921e7ffc1d3f9687102e637e1be"
+    },
+    "invalid-refused-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "invalid-refused-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "invalid-refused-page.png": {
+      "bytes": 93438,
+      "sha256": "61f960d50cc859c56ac0e9605a7f70645cdd7399e0e083c5d1291c32fda093f8"
+    },
+    "invalid-refused.json": {
+      "bytes": 35183,
+      "sha256": "6640b5c826062cbac77ebaf21bc927a55de2f98fa6ced0dc8a6569bfeabf7a86"
+    },
+    "pixel-comparison.json": {
+      "bytes": 1729,
+      "sha256": "a984c770a64cea134ea1840a72cda2959ed1d71978584cef821c9cb2303c0ffb"
+    },
+    "preview08000-canvas.png": {
+      "bytes": 14035,
+      "sha256": "a3c3ae4ef1a1f320165d25925fbc6c2d78385acb66157184247f7796806fcc43"
+    },
+    "preview08000-page.png": {
+      "bytes": 91867,
+      "sha256": "c0ef790b8496e269e9553e966978ac7b0e017b5379073d56941ce265fdfdde9a"
+    },
+    "preview08000.json": {
+      "bytes": 35450,
+      "sha256": "b22e8c97c24733a5ed751ce53367d8103d2d2bbdf97b639f6267798784212ef1"
+    },
+    "raw-accepted-after-cancel-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "raw-accepted-after-cancel-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "raw-accepted-after-cancel-page.png": {
+      "bytes": 91869,
+      "sha256": "a9b8ab04c2f196295b88797629a5b0f379cdd0047b666c95f3d656712b48e39f"
+    },
+    "raw-accepted-after-cancel.json": {
+      "bytes": 35088,
+      "sha256": "d045fab305580b639c3ddd64ecbdd771e939a7a7e63e2aec54e25cb8f8ed4304"
+    },
+    "raw-cancel-second-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "raw-cancel-second-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "raw-cancel-second-page.png": {
+      "bytes": 91869,
+      "sha256": "a9b8ab04c2f196295b88797629a5b0f379cdd0047b666c95f3d656712b48e39f"
+    },
+    "raw-cancel-second.json": {
+      "bytes": 35088,
+      "sha256": "d045fab305580b639c3ddd64ecbdd771e939a7a7e63e2aec54e25cb8f8ed4304"
+    },
+    "raw-preview-second-canvas.png": {
+      "bytes": 14035,
+      "sha256": "a3c3ae4ef1a1f320165d25925fbc6c2d78385acb66157184247f7796806fcc43"
+    },
+    "raw-preview-second-gpu.png": {
+      "bytes": 11234,
+      "sha256": "019d053dad588383cddfe8cb93e2d36b7e1cb17ff0c03cf1efd98d949f615c37"
+    },
+    "raw-preview-second-page.png": {
+      "bytes": 91849,
+      "sha256": "6debff73559ba39088688a9a006212a9a4469ddeaca499c50b7c434695c409bc"
+    },
+    "raw-preview-second.json": {
+      "bytes": 35450,
+      "sha256": "b22e8c97c24733a5ed751ce53367d8103d2d2bbdf97b639f6267798784212ef1"
+    },
+    "redo-canvas.png": {
+      "bytes": 17748,
+      "sha256": "d4b7248e2cf9291e2aa850c9e5b10d19adb591567697633fa704548bef3133dc"
+    },
+    "redo-gpu.png": {
+      "bytes": 11234,
+      "sha256": "019d053dad588383cddfe8cb93e2d36b7e1cb17ff0c03cf1efd98d949f615c37"
+    },
+    "redo-page.png": {
+      "bytes": 93031,
+      "sha256": "abb661f5924e8f1f5cfb9bc7cc663e915591dd417a6e3cd7f88b98519dc82879"
+    },
+    "redo.json": {
+      "bytes": 35081,
+      "sha256": "3be0d72caeff955e3eceb632f990e1b910e2b08b2d98ee3774d22ecfb659d32f"
+    },
+    "redo.native-scene.json": {
+      "bytes": 5270,
+      "sha256": "b6ab111ec60040c6da15458fd03d3bd66cc260f5d9895229c3f1ad882a7f722f"
+    },
+    "undo-canvas.png": {
+      "bytes": 17716,
+      "sha256": "aeb649a0688a428669277c2a70007c8ed79fa1372eb24516c9c8f5f82223196a"
+    },
+    "undo-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "undo-page.png": {
+      "bytes": 93110,
+      "sha256": "10999aeec05813af765c1b6a6515f1a6f7d6cbb7dd8187f1ec93d84561c2503b"
+    },
+    "undo.json": {
+      "bytes": 35083,
+      "sha256": "efb9553a2688de96248fb64fcede3c82c0244bcf521a1dc477514618730993e1"
+    },
+    "undo.native-scene.json": {
+      "bytes": 5271,
+      "sha256": "931e1c813f062a41ca47ad71f1e4b7d878f01400c4adf2ace321b81871c0f3ab"
+    }
+  }
+}

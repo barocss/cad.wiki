@@ -1,0 +1,111 @@
+[
+  {
+    "before": "raw-accepted-after-cancel",
+    "after": "raw-preview-second",
+    "changedPixels": 17262,
+    "bounds": [
+      170,
+      235,
+      359,
+      337
+    ],
+    "pngExact": false,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "raw-accepted-after-cancel",
+    "after": "raw-cancel-second",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "raw-cancel-second",
+    "after": "invalid-refused",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "raw-preview-second",
+    "after": "applied08000",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "raw-accepted-after-cancel",
+    "after": "undo",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "applied08000",
+    "after": "redo",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "redo",
+    "after": "fresh-opened",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "fresh-opened",
+    "after": "fresh-preview02",
+    "changedPixels": 17262,
+    "bounds": [
+      170,
+      235,
+      359,
+      337
+    ],
+    "pngExact": false,
+    "size": [
+      763,
+      562
+    ]
+  },
+  {
+    "before": "fresh-preview02",
+    "after": "fresh-applied02",
+    "changedPixels": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      763,
+      562
+    ]
+  }
+]

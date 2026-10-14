@@ -1,3 +1,21 @@
+## 현재 Viewer 결과와 남은 수용 · 2026-10-11
+
+이 체크포인트는 아래의 오래된 상태 문구만 대체합니다. 원래 계약·실패·미완료 항목은 그대로 남기며, native 완료를 정확한 채택이나 현재 화면 완료로 바꾸지 않습니다.
+
+| 범위 | 현재 상태 | 남은 조건과 근거 |
+| --- | --- | --- |
+| 길이·면적·각도 | #1518/#1530/#1534/#1540은 채택 후 닫혔습니다. | 과거 구현 대기 문구는 이력입니다. 현재 통합 화면·파일·복구 수용은 별도입니다. [실행 인덱스 #660](https://github.com/barocss/barocss/issues/660) |
+| 원본 Curve radius #1551 | native b3df8d1c가 완료됐고 exact audit와 1회 handoff가 있습니다. 정확한 채택은 대기입니다. | [native 증거](https://github.com/barocss/barocss/issues/1551#issuecomment-6109074496) · [audit](https://github.com/barocss/barocss/issues/1551#issuecomment-6109268090). 독립 다음 계약 [#1570](https://github.com/barocss/barocss/issues/1570)은 RED이며 최종 결과가 없습니다. |
+| iso #1365 | native 32fcf36d 완료, 정확한 채택 대기입니다. | [완료 증거](https://github.com/barocss/barocss/issues/1365#issuecomment-6099994926) |
+| 기존 open 흐름 | #987→#1020 및 #1087의 채택 공백, #1080 원본 third-allocation 유지 이상이 남아 있습니다. | [#1087](https://github.com/barocss/barocss/issues/1087) · [#1080](https://github.com/barocss/barocss/issues/1080). 과거 성공 일부로 원본 미완료를 닫지 않습니다. |
+| mounted 변경 #1369 | CPU 880e2373과 mounted 0c2bfb5f가 채택됐습니다. | Fresh mount·backend switch는 별도이며 처음 거부된 graphics는 미검증입니다. [#1369](https://github.com/barocss/barocss/issues/1369) |
+
+다음 유한한 사용자 결과는 current-source/fresh-emitted의 **open → select/frame → measure → source-change → refusal-retention → loss/dispose** 한 흐름을 원래 계약대로 확정하는 것입니다. 정확한 채택 공백과 원본 유지 이상을 먼저 명시하고, [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674)에 현재 통합 수용 결과를 연결합니다.
+
+Ordinary wholeSource0/IGES Surface+Curve와 Face/tree/document 계약은 분리합니다. 지원 degree/count/unit, full pins, 이전 완료 parameter, 성공 시 무효화·실패 시 유지, loss 뒤 CPU와 정상 disposal 조건을 낮추지 않습니다. 담당자는 integrated UI를 기다리지 않고 자기 범위의 독립 작업을 계속 선택합니다. [#665](https://github.com/barocss/barocss/issues/665)는 닫힌 과거 prototype이며 현 운영 인덱스는 #660입니다. 이 문서 정리는 runtime pass나 WebGPU backend 완료가 아닙니다.
+
+---
+
 ## #1530/#1534/#1540 exact SOURCE adoptions — 2026-10-11
 
 Distinctactualadoptions527d641a(length280+/14-),47ec4632(area278+/14-),04f7b933(angle293+/12-), EACHexactfour nativebase-child/adoptbase-adopted/fixedcurrent delta independentlyqualified. [1530 source](https://github.com/barocss/barocss/issues/1530#issuecomment-6108878542), [1534 source](https://github.com/barocss/barocss/issues/1534#issuecomment-6108889631), [1540 source](https://github.com/barocss/barocss/issues/1540#issuecomment-6108889893). Allnativeartifact hashes11/14/17 andreceipts5/5/7 intact; angleTWOoriginalphysicalFAILEDrecords remainfailed/compositetail notunbrokenFIRST. Laterarea/anglehostfiles validsuccessors ofolderlength/area, notexpectedolderwholefileequality. ProtectedRender-kiosk-lock/providerdifferences preserved; no native/providercampaign/build/browserreplay. GH alreadyCLOSEDIntegration/no reopenreclose/taskreply. CurrentRoot1254/674 numerical/UI/File/recovery/graphics-release UNRUN, sourceavailability only. #1551 radius exactbeforecodecontract3866155/meaningfulRED9cfdae saved andfour-pathminimalimplementationACTIVE; fullnewacceptanceUNRUN.

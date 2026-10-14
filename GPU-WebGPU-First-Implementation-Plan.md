@@ -1,3 +1,20 @@
+## 현재 WebGPU 실행 기준 · 2026-10-11
+
+[#1512](https://github.com/barocss/barocss/issues/1512)가 최고 우선순위입니다. 이 요약은 아래의 오래된 상태 표시만 대체하며, 원래 수용 계약과 실패 기록은 보존합니다.
+
+| 범위 | 확인된 상태 | 다음 유한한 결과와 남은 조건 |
+| --- | --- | --- |
+| 단일 Surface #1512 | native 3d71662e → 채택 0b22889b. 사람 조작으로 초기 WebGPU·명시적 WebGL2 화면, 실제 히트 6회와 배경 선택 해제를 확인했습니다. | amount=0.75 변경, 사전 선언 픽셀 비교, 잘못된 프레임 후 유지와 JSON 증거를 같은 원본 흐름에서 확정합니다. [초기 증거](https://github.com/barocss/barocss/issues/1512#issuecomment-6107700919) · [후속 대기](https://github.com/barocss/barocss/issues/1512#issuecomment-6107737014) |
+| Generic texture #1184 | runtime b8036403, 예제 4d7d4d7b, immutable selector d95dd592가 채택됐습니다. | 원본 320×240 fixture의 실제 GPU·UV 픽셀·identity·update·refusal·file·disposal·consumer는 UNRUN입니다. Generic fallback은 UNSUPPORTED입니다. [#1184](https://github.com/barocss/barocss/issues/1184) |
+| Multi-Surface #1553 | 1–4 Surface/0–4 legacy material 소스가 f5604d85로 채택됐습니다. | 실제 device·pixels·picking·update·file·lifecycle·consumer는 UNRUN입니다. Native 고정 qualifier를 현재 통합 실행으로 읽지 않습니다. [#1553](https://github.com/barocss/barocss/issues/1553) |
+| Native UV01 #1552 → #1563 → #1569 | shader source/compiler의 bounded leaf #1563만 81f4a57d로 채택 후 닫혔습니다. #1569는 source-derived frame/checked packing READY 계약입니다. | #1569의 구현·채택·명시적 runtime 연결과 실제 GPU/consumer 결과가 남았습니다. [#1563](https://github.com/barocss/barocss/issues/1563) · [#1569](https://github.com/barocss/barocss/issues/1569) |
+
+단일 Surface의 다음 증거 뒤에도 원래 camera·light·pose·resize·파일 재구성/재마운트·초기 fallback·lifecycle 조건은 그대로 남습니다. 원래 52215의 자동 접근 정책 거부는 해결되지 않았으며, 사람의 수동 성공은 자동 접근 복구를 뜻하지 않습니다. 프로필별 지원 범위를 합치거나 startup fallback을 device-loss switching으로 확대하지 않습니다.
+
+모듈의 작업 선택 자율성과 Integration의 직렬 exact-SHA 채택·즉시 통지를 유지합니다. [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674)의 현재 composed consumer/default 수용은 별도 대기입니다. #1512·milestone1은 OPEN이며 default 변경, 전체 renderer 전환, 출시 완료를 주장하지 않습니다.
+
+---
+
 # WebGPU-first engine implementation
 
 ## Actual human initial rendering and selection — 2026-10-11

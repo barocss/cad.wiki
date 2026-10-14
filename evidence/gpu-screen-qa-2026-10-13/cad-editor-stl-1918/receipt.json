@@ -1,0 +1,45 @@
+{
+  "commit": "ea249b0de2de79b6de4bc6db063de7692e87848b",
+  "url": "http://127.0.0.1:52010/#/model",
+  "browser": "Headless Chrome 147.0.0.0, macOS Apple M3 Max",
+  "gpu_backend": "WebGL2 via ANGLE Metal Renderer: Apple M3 Max",
+  "gl_error": 0,
+  "source_fixture": "packages/barocss-cad/test/modeling-stl-evidence/initial.cad-model.json",
+  "source_sha256": "a11009a9be6fea93f459d7f486282fe9876ca0af10d040c42b5647bd4d817c87",
+  "accepted_dimensions_mm": {
+    "spacing": 48,
+    "width": 40,
+    "height": 24
+  },
+  "output_volumes_mm3": {
+    "left": 6912,
+    "right": 6912
+  },
+  "history_before_after": "1 / 1",
+  "downloads": {
+    "right": {
+      "filename": "right.stl",
+      "bytes": 684,
+      "facets": 12,
+      "sha256": "c2a8c63ec1a0ff9ea8d1cded0737bc0cb9e79ceeea9f689eeefcedb5430f7d6e",
+      "stl_expected_bytes": 684
+    },
+    "left": {
+      "filename": "left.stl",
+      "bytes": 684,
+      "facets": 12,
+      "sha256": "69d3626394ef2dbad8e2ba0d87cdee39b74d4e20bf2fd60e22fef3a5a5a82f1d",
+      "stl_expected_bytes": 684
+    }
+  },
+  "dirty_draft": {
+    "spacing_mm": 50,
+    "stl_selector_disabled": true,
+    "download_button_disabled": true,
+    "after_discard_spacing_mm": 48,
+    "accepted_source_sha256_unchanged": true,
+    "download_button_reenabled": true
+  },
+  "page_errors": [],
+  "limits": "Only two pinned convex outputs checked. Lost-worker recovery, slicer/manufacturing, other output families and cross-device results unrun."
+}

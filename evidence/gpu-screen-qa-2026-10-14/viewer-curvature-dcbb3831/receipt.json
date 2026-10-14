@@ -1,0 +1,127 @@
+{
+  "test": "Execute Tester selected original Surface curvature in real WebGL2 Viewer screen",
+  "date_kst": "2026-10-14",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "dcbb3831a2513bb13954ba5009a38058eb1cac23",
+    "route": "http://127.0.0.1:53061/",
+    "fixture": "served original native asset support_patch_native in source-default example"
+  },
+  "environment": {
+    "browser": "Headless Chrome 155",
+    "host": "macOS Apple M3 Max",
+    "canvas_backend": "WebGL2",
+    "unmasked_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "canvas_backing": [
+      640,
+      480
+    ],
+    "canvas_css_rect_after_scroll": [
+      90,
+      0.09375,
+      642,
+      482
+    ],
+    "sampled_gl_error_before_loss": 0,
+    "console_errors": 0,
+    "console_warnings": 0,
+    "product_source_edits": false
+  },
+  "observations": [
+    {
+      "name": "selected_surface_curvature",
+      "result": "PASS_BOUNDED",
+      "details": "Load original native asset, select support_patch_native, then Inspect Surface curvature. At original U=1.5 V=1.5, mean=1.54374922212e-17 1/mm, Gaussian=-1.92276359894e-36 1/mm², principal=(-6.21506675427e-20,3.09371351099e-17) 1/mm. The viewport showed the original Surface."
+    },
+    {
+      "name": "invalid_and_selection",
+      "result": "PASS_BOUNDED",
+      "details": "U=10 outside domain [-2,5] refused with Native D2 input error; prior U=1.5 report stayed. U=2 produced a new report. Selecting guide_path_native Curve cleared and disabled the Surface curvature report."
+    },
+    {
+      "name": "synthetic_context_loss",
+      "result": "PASS_BOUNDED",
+      "details": "The example Lose context button made WebGL2 isContextLost() true; selection and new graphics controls disabled. The prior CPU Surface report stayed and a fresh U=2 CPU curvature query succeeded. This is the example-triggered context-loss path, not a physical device failure."
+    },
+    {
+      "name": "status_after_loss",
+      "result": "FOLLOW_UP",
+      "details": "After a successful CPU curvature query while WebGL2 remained lost, the single global status read Original Surface curvature ready for support_patch_native instead of Context lost. This may hide graphics unavailability in the global status; retain as an issue triage observation."
+    },
+    {
+      "name": "dispose_after_loss",
+      "result": "PASS_BOUNDED",
+      "details": "Dispose viewer after context loss reported status disposed, all seven tracked GL resource classes at zero, errors/warnings empty. glErrors contained 37442 (CONTEXT_LOST_WEBGL), expected after synthetic loss."
+    },
+    {
+      "name": "physical_canvas_pick",
+      "result": "PASS_BOUNDED",
+      "details": "After a fresh page load and original native asset load, Select native objects enabled. Actual pointer down/up on the visible yellow Surface at page (435,245) selected support_patch_native; Inspect Surface curvature then produced the same U=1.5 V=1.5 report."
+    }
+  ],
+  "images": {
+    "curvature-u1_5-panel.png": {
+      "bytes": 44162,
+      "width": 636,
+      "height": 295,
+      "sha256": "ba1cc77c3f784d83f936db24165db0f13d904f8a7e2931ef8e80c87be18d4598"
+    },
+    "curvature-u2-panel.png": {
+      "bytes": 44181,
+      "width": 636,
+      "height": 295,
+      "sha256": "b813de4b10efe11195a4a2fcfcb7b64f73cf5580bbd1a19ba2ead1ffb20b209f"
+    },
+    "disposed-resource-status.png": {
+      "bytes": 23212,
+      "width": 1100,
+      "height": 325,
+      "sha256": "08568fc780c943f08a4a89827f48ca825380dc5a4bce559a836c0b13a093c50f"
+    },
+    "invalid-u-retained-panel.png": {
+      "bytes": 44162,
+      "width": 636,
+      "height": 295,
+      "sha256": "ba1cc77c3f784d83f936db24165db0f13d904f8a7e2931ef8e80c87be18d4598"
+    },
+    "original-surface-canvas.png": {
+      "bytes": 2956,
+      "width": 642,
+      "height": 483,
+      "sha256": "96a84b3fb581b834d1d6aee210ebc4f5691e65de929f94d72857e50ebf9b1cd3"
+    },
+    "pointer-selected-canvas.png": {
+      "bytes": 2956,
+      "width": 642,
+      "height": 483,
+      "sha256": "96a84b3fb581b834d1d6aee210ebc4f5691e65de929f94d72857e50ebf9b1cd3"
+    },
+    "pointer-selected-curvature-panel.png": {
+      "bytes": 44140,
+      "width": 636,
+      "height": 294,
+      "sha256": "4eb54bfe87fda830bec6c730ab40ee02d7fb303bdbf8b05a356f51da8cf17c51"
+    },
+    "post-loss-cpu-u2-panel.png": {
+      "bytes": 43177,
+      "width": 636,
+      "height": 295,
+      "sha256": "4dad6e16cce7ac31fb6e8988d79feac8040240d15e8930e19b3ee32014591454"
+    },
+    "pre-loss-panel.png": {
+      "bytes": 44162,
+      "width": 636,
+      "height": 295,
+      "sha256": "ba1cc77c3f784d83f936db24165db0f13d904f8a7e2931ef8e80c87be18d4598"
+    }
+  },
+  "limits": [
+    "one host/browser and one source-default original asset",
+    "approximate Canvas pick only",
+    "example button triggered synthetic WebGL context loss, not physical device loss",
+    "no caller-restored context, compiled distribution, normal file input or IGES repetition",
+    "near-zero values on this Surface are not a numerical accuracy certificate",
+    "no full #1570 or release acceptance"
+  ]
+}

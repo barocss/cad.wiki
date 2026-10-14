@@ -1,0 +1,180 @@
+{
+  "text": "BaroCSS\nLight workbench \u00b7 directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nNative material study\nFile loaded / download requested\nBody\nAdd Surface\u2026\nEdit control point\u2026\nDuplicate body\nRemove body\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nUser view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDraft discarded.\nAccepted 2\nWebGPU \u00b7 ready",
+  "focus": "BODY",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900"
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0"
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0"
+    },
+    {
+      "label": "Body scale X",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1"
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1"
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z"
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local"
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90"
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": ""
+    },
+    {
+      "label": "Scene title",
+      "value": "Native material study"
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2"
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional"
+    },
+    {
+      "label": "Light enabled",
+      "value": "on"
+    },
+    {
+      "label": "Direction X",
+      "value": "1"
+    },
+    {
+      "label": "Direction Y",
+      "value": "-1"
+    },
+    {
+      "label": "Direction Z",
+      "value": "1"
+    },
+    {
+      "label": "Linear R",
+      "value": "1"
+    },
+    {
+      "label": "Linear G",
+      "value": "1"
+    },
+    {
+      "label": "Linear B",
+      "value": "1"
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7"
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0"
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6"
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4"
+    },
+    {
+      "label": "Camera target X",
+      "value": "0"
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55"
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0"
+    },
+    {
+      "label": "Camera up X",
+      "value": "0"
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1"
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0"
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50"
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01"
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100"
+    },
+    {
+      "label": "Open light scene file",
+      "value": ""
+    },
+    {
+      "label": "Open material file",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Set scene camera",
+      "disabled": false
+    },
+    {
+      "text": "Apply",
+      "disabled": true
+    },
+    {
+      "text": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}

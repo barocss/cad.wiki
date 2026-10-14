@@ -1,0 +1,234 @@
+{
+  "source_sha": "e5b805ac7de595dd5d3f44e6cacd25dc96e1f59d",
+  "date_kst": "2026-10-14",
+  "result": "PASS_BOUNDED_STRUCTURAL_SOURCE_HISTORY_AND_FILE; PARTIAL_SLOT_PIXELS",
+  "main_environment": {
+    "url": "http://127.0.0.1:52386/#/model",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0,
+    "width": 1050,
+    "height": 476
+  },
+  "fresh_environment": {
+    "url": "http://127.0.0.1:52386/#/model",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0
+  },
+  "backend": "WebGL2",
+  "host": "Apple M3 Max",
+  "product_code_edits": false,
+  "startup_note": "Server/CLI startup was asynchronous. One snapshot reported browser-not-open before the original open finished; waited for that same session. No native authoring command was repeated.",
+  "cases": [
+    {
+      "step": 1,
+      "result": "PASS_BOUNDED",
+      "details": "Visible New32x8x8: UI volume2048, two authored nodes, History1/1."
+    },
+    {
+      "step": 2,
+      "result": "PASS_BOUNDED",
+      "details": "Arm0/0/8/24 Preview: candidates arm1536,part2048; accepted tree2 and history1/1. Single Apply: four nodes, arm/part outputs, history2/2."
+    },
+    {
+      "step": 3,
+      "result": "PASS_BOUNDED",
+      "details": "Union explicitly names and consumes arm/part. Preview3072 with accepted history2/2. Single Apply: five nodes, sole part,3072,history3/3."
+    },
+    {
+      "step": 4,
+      "result": "PARTIAL_VISUAL",
+      "details": "Slot16/2/8/4 Preview2816 retains accepted history3/3. Single Apply produces eight nodes,sole part,2816,history4/4. Observed UI feature counts5->8, no6/7. Candidate/accepted Canvas identical to unslotted union; slot shape not discriminated by pixels."
+    },
+    {
+      "step": 5,
+      "result": "PASS_BOUNDED_SOURCE_HISTORY",
+      "details": "Undo once: exact five-node union source,3072,history3/4. Redo once: exact eight-node slot source,2816,history4/4. PNG equality proves frame retention but not slot/union distinction."
+    },
+    {
+      "step": 6,
+      "result": "PASS_BOUNDED_FILE",
+      "details": "One actual disk download, then automated actual chooser upload of that same file in a fresh browser process/context. Explicit replacement/Open restores exact source,eight nodes,sole part,2816,history1/1."
+    }
+  ],
+  "first_verification_gap": {
+    "stage": "post-capture slot pixel comparison",
+    "observed": "Union, slot Preview, slot Apply and fresh-slot raw PNGs are byte-identical. No further native execution followed this finding.",
+    "classification": "Visual acceptance remains unproven; not evidence of missing geometry."
+  },
+  "first_console_error": "favicon.ico404 in each context; no application exception observed",
+  "download": {
+    "filename": "part.cad.json",
+    "bytes": 1231,
+    "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a",
+    "nodes": 8,
+    "parameters": {
+      "armHeight": 24,
+      "armWidth": 8,
+      "armX": 0,
+      "armY": 0,
+      "height": 8,
+      "slotHeight": 4,
+      "slotWidth": 8,
+      "slotX": 16,
+      "slotY": 2,
+      "thickness": 8,
+      "width": 32
+    }
+  },
+  "pixel_observation": {
+    "base_to_arm_changed": 31265,
+    "base_to_arm_bbox": [
+      353,
+      149,
+      711,
+      392
+    ],
+    "union_slot_identical": true,
+    "union_slot_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+  },
+  "limits": [
+    "Source pinned to requested SHA, not moving develop.",
+    "Preview accepted state uses visible tree/history and hidden Inspector DOM; no file export during preview.",
+    "MutationObserver records UI batches, not every internal worker/controller intermediate state.",
+    "Fixed camera/flat fill cannot discriminate this slot; pixel gate remains partial.",
+    "Automated chooser, not manually operated OS dialog.",
+    "UI-reported volumes are not independent numerical/manufacturing certification.",
+    "Only integer omitted-from Z0..8 slab. No slot-width12 edit, STL, arbitrary thickness, resource or device-loss campaign."
+  ],
+  "artifacts": {
+    "arm-accepted-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "arm-accepted.cad.json": {
+      "bytes": 721,
+      "sha256": "9c3d3e70a85181c1251bcbcce3ba5a344289f1c12cbd9bd87345635aac573920"
+    },
+    "arm-accepted.png": {
+      "bytes": 57400,
+      "sha256": "26e52bb26e8fea43a4b427c99c97094dee1cd27cb4a54c29af8b2d05433c0244"
+    },
+    "arm-preview-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "arm-preview.png": {
+      "bytes": 84398,
+      "sha256": "9a0e880ccf0bfdaacb50bae4e8a9886993ff7a1ff7ab8bd4c2b101f8e4e9c320"
+    },
+    "base2048-canvas.png": {
+      "bytes": 13871,
+      "sha256": "a7f0fdaad8caae77d38bd912a3a032a84c49af3eb7bb9b1e5487efd08c3c485c"
+    },
+    "base2048-inspect.png": {
+      "bytes": 52779,
+      "sha256": "710a3293fbaeac9d4de8c95e3df1e5632cb81ac5f8ad19590657533b1a601770"
+    },
+    "base2048.cad.json": {
+      "bytes": 331,
+      "sha256": "85099e025d635d7f07cb4bab4de40fc666d2bf482dbe9b2bfac9f1212963439b"
+    },
+    "before-download.png": {
+      "bytes": 100460,
+      "sha256": "222d65446b2348888b2aa4c5b633305cc201d8fd6b2711ef954078278cb7e1ad"
+    },
+    "fresh-open-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "fresh-opened-slot.png": {
+      "bytes": 60268,
+      "sha256": "7343756ce69af4a125e0a5d203225ceccef11b4f183c58fac9796808a5808ef4"
+    },
+    "fresh-staged-file.png": {
+      "bytes": 98562,
+      "sha256": "805d68f1fa24862b01ed2aca34eb23c8cba23f6f4aa8f9db092cd9f0bd891678"
+    },
+    "new-part-inputs.png": {
+      "bytes": 77220,
+      "sha256": "200fc54d6e5913aa7ac79e76efd9a8a627e8d0b829dda97cc088109b579062c1"
+    },
+    "observations.json": {
+      "bytes": 21429,
+      "sha256": "78f6dbba6e76b9e865eaaa3853d48faccc8d252d6cb4f6504a4e5dcc6c0e0db4"
+    },
+    "part.cad.json": {
+      "bytes": 1231,
+      "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a"
+    },
+    "redo-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "redo-inspect.png": {
+      "bytes": 60720,
+      "sha256": "abf914f1b91eb8bc28edc3c90e483d541621960bb0f645a9d54b6fa76532edfa"
+    },
+    "redo.cad.json": {
+      "bytes": 1231,
+      "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a"
+    },
+    "slot-accepted-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "slot-accepted.cad.json": {
+      "bytes": 1231,
+      "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a"
+    },
+    "slot-accepted.png": {
+      "bytes": 60720,
+      "sha256": "abf914f1b91eb8bc28edc3c90e483d541621960bb0f645a9d54b6fa76532edfa"
+    },
+    "slot-inputs.png": {
+      "bytes": 76208,
+      "sha256": "2457c4c5e82022e1d89bceaf2a5c171170b3dfc398afbeba7bf741690c0a6330"
+    },
+    "slot-preview-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "slot-preview.png": {
+      "bytes": 86175,
+      "sha256": "c9876117f48960e878b89823a1374365ecf3babdd23117b0ad399e78e9dde6dd"
+    },
+    "undo-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "undo-inspect.png": {
+      "bytes": 56955,
+      "sha256": "5d981cc893a3c6861e9cabba5612f5183790072d85c1c516a2acbea2dfc730fc"
+    },
+    "undo.cad.json": {
+      "bytes": 773,
+      "sha256": "aa63b4f190f3bbb47e6c4f665cf836cd6d33a9264725b5802fe90815b9ff0dd7"
+    },
+    "union-accepted-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "union-accepted.cad.json": {
+      "bytes": 773,
+      "sha256": "aa63b4f190f3bbb47e6c4f665cf836cd6d33a9264725b5802fe90815b9ff0dd7"
+    },
+    "union-accepted.png": {
+      "bytes": 56855,
+      "sha256": "901d1674e7225effab7f383700f5f5fc5feb839f2a5344bad964afad60b55570"
+    },
+    "union-preview-canvas.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "union-preview.png": {
+      "bytes": 96717,
+      "sha256": "0270835bef05f572dd1e5d6c0587351279f37867a48702cc96a86c8637111099"
+    },
+    "union-targets.png": {
+      "bytes": 84631,
+      "sha256": "9b243dca3cab9c6e17524deaaf2c4fda168d51f37ae011ef667a6e4ce4d13c74"
+    }
+  }
+}

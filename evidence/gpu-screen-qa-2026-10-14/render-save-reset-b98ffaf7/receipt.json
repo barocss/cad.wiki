@@ -1,0 +1,195 @@
+{
+  "source_sha": "b98ffaf761a1e2c697f3f1b2920993d19f8aba6c",
+  "date_kst": "2026-10-14",
+  "result": "PASS_BOUNDED_TITLE_AND_SELECTED_TRANSLATION_RESET; FAIL_DELAYED_OPEN_CHOOSER",
+  "environment": {
+    "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "device": "",
+      "description": ""
+    },
+    "text": "BaroCSS\nLight workbench \u00b7 directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nGPU QA \ud55c\uae00 \u00b7 2026-10-14\nFile loaded / download requested\nBody\nAdd Surface\u2026\nEdit control point\u2026\nDuplicate body\nRemove body\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 6\nWebGPU \u00b7 ready"
+  },
+  "adapter_note": "Separate navigator.gpu.requestAdapter probe; app UI reports WebGPU ready. No private renderer adapter access.",
+  "product_code_edits": false,
+  "scope": "Directional Light workspace only; two browser sessions",
+  "cases": {
+    "title": "Pending Save exact baseline bytes; empty Apply DOCUMENT_INPUT atAccepted0; exact Unicode/whitespace title appliesAccepted1, Undo2, Redo3. Native source/material/poses/camera/light values preserved; outer and light catalog revisions advance.",
+    "reset": "Selected A translation-900 to0 staged atAccepted3 with same Canvas; pending Save excludes reset. Apply4 changes15919 pixels, Undo5 exact original PNG, Redo6 exact applied PNG. B unchanged, native source/material/camera/light values unchanged.",
+    "fresh_open": "Real browser confirmation and filechooser through CLI upload. Fast actual dialog acceptance succeeds. Real reset-redo file reopened, title/pose retained, Undo/Redo disabled, acceptedrevision6. Fresh Save byte-identical to imported file.",
+    "delayed_open": "Two attempts lose chooser user activation after delayed native confirmation, no chooser opens, Inspector targets remain disabled. Second explicitly waited at least6.5 seconds. Exact warning and screenshots retained; bug1961."
+  },
+  "pixel_comparison": {
+    "changed": 15919,
+    "bbox": [
+      200,
+      198,
+      456,
+      285
+    ],
+    "canvas_size": [
+      756,
+      474
+    ],
+    "title_same_layout_sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5",
+    "reset_baseline_sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40",
+    "reset_applied_sha256": "2fcfe7af997feede7fa98f35202f267594ec06763f36fb8115822ee12e566ad9"
+  },
+  "limits": [
+    "Scene target and Body target canvases differ by1 CSS pixel in height; no cross-layout title pixel equality claim.",
+    "Actual filechooser controlled through browser automation; manual OS dialog use and OS IME untested.",
+    "Initial reset rotation/scale already identity/unit; nonidentity rotation/scale reset not tested.",
+    "Point-light kind, device loss, numerical certification and release acceptance untested.",
+    "WebGPU format warning mentions extra copy; no performance measurement."
+  ],
+  "bug_url": "https://github.com/barocss/barocss/issues/1961",
+  "artifacts": {
+    "baseline-canvas.png": {
+      "bytes": 3456,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "baseline-page.png": {
+      "bytes": 107188,
+      "sha256": "ac98854cf49c6cae1e4a3b6cd3e05340f52d41c46691a9d80d7d4f78ffe07909"
+    },
+    "baseline.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "ffff7994493f193c1c335315ef58c3db272404470ca991a5950bd03ed1752013"
+    },
+    "delayed-open-observation.json": {
+      "bytes": 3972,
+      "sha256": "bf43e9339b32f55f226273c75c7dbbfd89ef184dc21de99aeaa994efac9c664b"
+    },
+    "delayed-open-picker-blocked-canvas.png": {
+      "bytes": 3254,
+      "sha256": "e6ad0f52b0dbe32378810ea1fec445afb2e2376f48485be2bd8201a65a889eda"
+    },
+    "delayed-open-picker-blocked.png": {
+      "bytes": 79753,
+      "sha256": "adf157e2989302c59989773b730ae5e777d41e559a08319dcfed75de8b2a9c02"
+    },
+    "empty-title-refused-canvas.png": {
+      "bytes": 3448,
+      "sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5"
+    },
+    "empty-title-refused-page.png": {
+      "bytes": 91017,
+      "sha256": "693caaf65f20d11ffebc53fed7a1616fcd7d1acda4472b84b1c3dd187b6889bc"
+    },
+    "environment.json": {
+      "bytes": 1585,
+      "sha256": "39f230da53b783e4c35ced466f918b60d7c7d8c8e56c32c03e41e3102a07d26d"
+    },
+    "first-open-picker-blocked.png": {
+      "bytes": 108101,
+      "sha256": "d08706dc2ae432b408a6db0ca3a0cb250bdde53469879dcec19092e3b24e1037"
+    },
+    "fresh-reopened-canvas.png": {
+      "bytes": 3262,
+      "sha256": "2fcfe7af997feede7fa98f35202f267594ec06763f36fb8115822ee12e566ad9"
+    },
+    "fresh-reopened-page.png": {
+      "bytes": 106923,
+      "sha256": "0bf5a98189e9a01924e21dcb38434a8e321d24c2fdb0d2b2ded2e6b39235fe7a"
+    },
+    "fresh-resaved.light-scene.json": {
+      "bytes": 3750,
+      "sha256": "c42d523ca054bef21e582d0e1504b940987b196f48e8c0952800fe8ca1be4eee"
+    },
+    "fresh-title-fields.png": {
+      "bytes": 79493,
+      "sha256": "be66f36db38232346b9a9de57fbe017696b93696e4af2c3a08037b9c3a6f683a"
+    },
+    "pending-reset-save.light-scene.json": {
+      "bytes": 3754,
+      "sha256": "ede46b69bf7ae67bfa7a52b62a2478d2216b9ed0aacecafd3e0f8f1db66d65b0"
+    },
+    "pending-title-save.light-scene.json": {
+      "bytes": 3744,
+      "sha256": "ffff7994493f193c1c335315ef58c3db272404470ca991a5950bd03ed1752013"
+    },
+    "reopen-console.log": {
+      "bytes": 1222,
+      "sha256": "03128f8bc27400c9a1746b3222264edeaa640689d8870efb4679d5e69fe06d11"
+    },
+    "reset-applied-canvas.png": {
+      "bytes": 3262,
+      "sha256": "2fcfe7af997feede7fa98f35202f267594ec06763f36fb8115822ee12e566ad9"
+    },
+    "reset-applied-page.png": {
+      "bytes": 97997,
+      "sha256": "3e294d2d21e14bd7d39ea287f0b70ff6df8fb65c57c78eaee563cf04e6d11909"
+    },
+    "reset-redo-canvas.png": {
+      "bytes": 3262,
+      "sha256": "2fcfe7af997feede7fa98f35202f267594ec06763f36fb8115822ee12e566ad9"
+    },
+    "reset-redo-page.png": {
+      "bytes": 98297,
+      "sha256": "2f1b86869565f53c8f079f12fea383772d571919e34fa8b457aa0868234b9860"
+    },
+    "reset-redo.light-scene.json": {
+      "bytes": 3750,
+      "sha256": "c42d523ca054bef21e582d0e1504b940987b196f48e8c0952800fe8ca1be4eee"
+    },
+    "reset-staged-canvas.png": {
+      "bytes": 3456,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "reset-staged-move-page.png": {
+      "bytes": 102613,
+      "sha256": "e60e8c442ba87442145573b7b5a64e9f38cf860db169cdbe5b864d0a2d5895b2"
+    },
+    "reset-staged-page.png": {
+      "bytes": 110575,
+      "sha256": "941df8f250187c2722bc29cc855b3e6c39c1ffe2c88d75c03790e9be39dcd0c6"
+    },
+    "reset-undo-canvas.png": {
+      "bytes": 3456,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "reset-undo-page.png": {
+      "bytes": 98747,
+      "sha256": "cfb094f47fc89b51cfb0df270ffb1f7a06439f6c3dd7ccea578135b405d371e6"
+    },
+    "title-applied-canvas.png": {
+      "bytes": 3448,
+      "sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5"
+    },
+    "title-applied-page.png": {
+      "bytes": 78007,
+      "sha256": "42c72307a9353d487cc54f508b22a6217580805e00a8929e94d01a1a684a5961"
+    },
+    "title-draft-canvas.png": {
+      "bytes": 3448,
+      "sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5"
+    },
+    "title-draft-page.png": {
+      "bytes": 80278,
+      "sha256": "d9d827dce476705ce9f5422a23b5331bff90e435376c0abba834508577b5c2d0"
+    },
+    "title-redo-canvas.png": {
+      "bytes": 3448,
+      "sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5"
+    },
+    "title-redo-page.png": {
+      "bytes": 78045,
+      "sha256": "0b94ba0911e331b2c78a415e67b746493e48f1ae8b08d39bf2115d522bd2aa0b"
+    },
+    "title-redo.light-scene.json": {
+      "bytes": 3754,
+      "sha256": "ede46b69bf7ae67bfa7a52b62a2478d2216b9ed0aacecafd3e0f8f1db66d65b0"
+    },
+    "title-undo-canvas.png": {
+      "bytes": 3448,
+      "sha256": "e3b66a14edfe5bf297460f769cee29b47d31df0577387bb4030511c280587aa5"
+    },
+    "title-undo-page.png": {
+      "bytes": 76626,
+      "sha256": "cd0d7348b4fb1e5053d8d71a1b760b18dbe1d0457e113bb23379bb438ed839ba"
+    }
+  }
+}

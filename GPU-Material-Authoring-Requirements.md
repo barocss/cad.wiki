@@ -1,3 +1,20 @@
+## 현재 Material 구현 경계 · 2026-10-11
+
+이 체크포인트가 아래의 오래된 pending/later 표시를 대체합니다. 기존 문법·수치·소유권·실패 유지 계약은 그대로 보존합니다.
+
+| 범위 | 현재 상태 | 남아 있는 사용자 결과와 근거 |
+| --- | --- | --- |
+| float/color 함수 | #1454/#1456 소스가 채택됐습니다. #1456 채택은 363f583c입니다. | 예전 pending #1454 문구는 이력입니다. [#1456](https://github.com/barocss/barocss/issues/1456) |
+| select / CPU sampler | #1498 d3af43cf와 #1502 23321ac5가 채택됐으며 sampler의 select 의존성은 해소됐습니다. | CPU discrete sampler 결과를 실제 texture GPU 결과로 확대하지 않습니다. [#1502](https://github.com/barocss/barocss/issues/1502) |
+| EngineUV sampler | #1508 compiler/IR/trusted shader source가 1ce68ccd로 채택됐습니다. | Resource join은 NOT STARTED이며 #1512 우선순위 때문에 보류입니다. Runtime·consumer·픽셀 완료가 아닙니다. [#1508](https://github.com/barocss/barocss/issues/1508) |
+| 제품·편집기 방향 | #1507의 두 담당자 assessment가 완료됐습니다. 기존 고정 WebGL2 기준선은 과거 증거로 유지됩니다. | Internal workspace first는 추천이며 제품 승인 결과가 아닙니다. 빠진 material preview/cancel 계약을 먼저 유한하게 정합니다. [#1507](https://github.com/barocss/barocss/issues/1507) |
+
+다음 화면 결과는 [#1512](https://github.com/barocss/barocss/issues/1512)의 원래 단일 Surface에서 amount=0.75 변경·선언된 픽셀 비교·잘못된 프레임 후 유지 증거를 확정하는 것입니다. 사람의 초기 화면·선택 성공만 확인됐으며 자동 접근 정책 거부와 후속 JSON 대기는 남아 있습니다. WebGPU-later라는 과거 순서는 [현재 WebGPU 계획](GPU-WebGPU-First-Implementation-Plan)으로 대체합니다.
+
+저장한 재질의 source/IR, resource binding, 실제 GPU, 명명된 consumer, 현재 통합 #1254/#674 수용은 각 단계의 정확한 증거로만 판정합니다. 모듈은 독립적으로 작업을 선택하고 Integration은 immutable delta를 직렬 채택하여 즉시 알립니다. 현재 문서 정리는 runtime 실행이나 default 변경이 아닙니다.
+
+---
+
 # GPU authored opaque material requirements
 
 ## Actual language support and extension stages — 2026-10-11

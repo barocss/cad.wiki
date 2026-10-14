@@ -1,6 +1,6 @@
-# #826 original volume-phase diagnostic — source frozen, FIRST pending
+# #826 original volume-phase diagnostic — COMPLETE native; physical NO_GO
 
-Actual source `ca9f72e2cd453ad72ad01f9ee63f7da80cfb8034`, before-code contract `da851def516922b2f57ea0ccd51576187cc587aa`, base `9eacb14c9675119fa310892170a6c8685328b9f0`.18sourcefiles/14Node22syntax checks passed;13,377inheritedfiles and6providers unchanged. Full freeze SHA `dc570d7fa085885a8f2fe289c275fcbec9fc6ff8d24bff06a6926d98cf3c3993`. Three authors completed source only. New model/reference/World/browser execution0 so far. Root now performs exactly2NEWdetachedsteps and onefiledecoder.
+Actual source `ca9f72e2cd453ad72ad01f9ee63f7da80cfb8034`, before-code contract `da851def516922b2f57ea0ccd51576187cc587aa`, base `9eacb14c9675119fa310892170a6c8685328b9f0`.18sourcefiles/14Node22syntax checks passed;13,377inheritedfiles and6providers unchanged. Full freeze SHA `dc570d7fa085885a8f2fe289c275fcbec9fc6ff8d24bff06a6926d98cf3c3993`. Three authors completed source only. The exactly2NEWdetachedsteps and FIRSTfiledecoder now completed. [Native result](Physics-Soft-Continuum-Volume-Phase-Native-Result) records49152blocks/49768events/8rationalDATA samples. No oldWorld/rest/reference/browser rerun. This selected contract is retained history and does not authorize repeating a completed campaign.
 
 # #826 SELECTED volume-phase diagnostic contract
 
