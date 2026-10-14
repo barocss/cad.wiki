@@ -1,0 +1,15 @@
+{
+  "comparison": "accepted8 baseline vs unapplied preview12",
+  "pixel_count_changed": 8809,
+  "bbox_canvas_pixels": [
+    353,
+    137,
+    714,
+    405
+  ],
+  "canvas_size": [
+    1050,
+    476
+  ],
+  "notes": "Actual Canvas PNG pixels. Candidate volume is UI-reported; this is not numerical certification."
+}
