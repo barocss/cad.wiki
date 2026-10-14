@@ -51,11 +51,11 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-github-delivery-20261014:start -->
 ## Current GitHub delivery — 2026-10-14
 
-Actual GitHub develop observed: `ad81470fb29827ea074c193e53aba3fd299185a2`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is MERGED to GitHub develop at `ad81470fb29827ea074c193e53aba3fd299185a2`.
+Actual GitHub develop observed: `78e84bf55391cc82b9552b3bec84559a2be388bf`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is MERGED to GitHub develop at `ad81470fb29827ea074c193e53aba3fd299185a2`.
 
 Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 remains held for original-fixture Native acceptance and required CI.
 
-[PR #1972](https://github.com/barocss/barocss/pull/1972) is OPEN; normal auto-merge requested on reviewed updated head `239270abe81070903bdda4ebd7d7fb4e5023683f`; protected CI pending. Original native `27095ae54c9ecda982d16faf4fc8b3b427b53dc5` → `c43edf67a1a03a2efd0d89be3f564222e8217f7e`, ONE commit/TWO disjoint GPU render-pass/test paths, reuses the existing standard linear-to-sRGB encoder on admitted background values with alpha1. Original source values and native power2.2/direct-background routes remain intact. Latest1970 dependency and both native child blobs are preserved. First native GPU build/lint and five local emitted structural controls passed; no physical pixels/adapter/device/loss proof follows. #1183/#1512 remain OPEN.
+[PR #1972](https://github.com/barocss/barocss/pull/1972) is MERGED to GitHub develop at `78e84bf55391cc82b9552b3bec84559a2be388bf`. Original native `27095ae54c9ecda982d16faf4fc8b3b427b53dc5` → `c43edf67a1a03a2efd0d89be3f564222e8217f7e`, ONE commit/TWO disjoint GPU render-pass/test paths, reuses the existing standard linear-to-sRGB encoder on admitted background values with alpha 1. Original source values and native power2.2/direct-background routes remain intact. The adopted #1970 dependency and both native child blobs are preserved. First native GPU build/lint and five local emitted structural controls passed; no physical pixels/adapter/device/loss proof follows. #1183/#1512 remain OPEN.
 
 Completed published leaves were reconciled separately from the historical local continuation:
 
@@ -67,9 +67,9 @@ Completed published leaves were reconciled separately from the historical local 
 | [#1701](https://github.com/barocss/barocss/issues/1701) CLOSED | `f5b41f69ce2db5d3d722571826115d8ecd4d112d` | [receipt](https://github.com/barocss/barocss/issues/1701#issuecomment-6161811676) |
 | [#1882](https://github.com/barocss/barocss/issues/1882) CLOSED | `afc6f95f98caf358e87c18f4717e698305eb8a2d` | [receipt](https://github.com/barocss/barocss/issues/1882#issuecomment-6161899309) |
 
-Documentation leaves1920/1945/1946 satisfy focused source/render/prose/shared publication contracts. Native dependency-planning1701 and Light toggle1882 satisfy their frozen implementation/normal-CI slices. Preserved timeout/URL denial/physical-deferred evidence remains; full product/device/file/release acceptance is separate.
+Documentation Issues #1920, #1945 and #1946 satisfy focused source/render/prose/shared publication contracts. Native dependency planning #1701 and Light toggle #1882 satisfy their frozen implementation/normal-CI slices. Preserved timeout/URL denial/physical-deferred evidence remains; full product/device/file/release acceptance is separate.
 
-Fresh cleanup examined ten registered worktrees and one separate Physics candidate: zero safe removals. Active/dirty/unknown/proof-held/recovery checkouts stay; nine historical paths were already absent. No current server/tab/ref/archive/remove action ran. Prior42 removals are historical, not new work.
+Fresh cleanup examined ten registered worktrees and one separate Physics candidate: zero safe removals. Active/dirty/unknown/proof-held/recovery checkouts stay; nine historical paths were already absent. No current server/tab/ref/archive/remove action ran. The final registry check found nine registered worktrees. GPU and CAD contain new work files and remain active. The Manual recovery path is absent; its removal cause is unresolved. Root performed no removal. The prior 42 removals are historical.
 
 Historical local `57ad0fd09b6919e20133657c0739f87d10e81ecb` remains a distinct checkout; its238 scopes/191 bounded CLOSED/521 rows are not a current public-develop inventory and are not incremented by these remote closures. Protected dirty Render/kiosk files remain intact. Current integrated #1254/#674 numerical/UI/file/recovery/graphics/lifetime acceptance stays pending. The former Planner route is archived; no archived task was resumed. Independent module implementation continues without integrated UI waiting.
 
