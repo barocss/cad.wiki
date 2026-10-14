@@ -1,0 +1,83 @@
+{
+  "inputSHA256": "29457c0ec62d7f7fbe415c5b8ab239daa1e851b4b829a7b5c43c4a97483f6d40",
+  "authoredCount": 4,
+  "bodies": [
+    {
+      "name": "part",
+      "solidId": "m3_kept",
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        32,
+        24,
+        8
+      ],
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "triangles": 20,
+      "solid": true
+    },
+    {
+      "name": "railCopy1",
+      "solidId": "m4_i1_solid",
+      "min": [
+        44,
+        0,
+        0
+      ],
+      "max": [
+        76,
+        24,
+        8
+      ],
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "triangles": 20,
+      "solid": true
+    },
+    {
+      "name": "railCopy2",
+      "solidId": "m4_i2_solid",
+      "min": [
+        88,
+        0,
+        0
+      ],
+      "max": [
+        120,
+        24,
+        8
+      ],
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "triangles": 20,
+      "solid": true
+    },
+    {
+      "name": "railCopy3",
+      "solidId": "m4_i3_solid",
+      "min": [
+        132,
+        0,
+        0
+      ],
+      "max": [
+        164,
+        24,
+        8
+      ],
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "triangles": 20,
+      "solid": true
+    }
+  ],
+  "reopenedSaveEqual": true
+}
