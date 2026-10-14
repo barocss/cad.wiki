@@ -3010,3 +3010,8 @@ Beforecode existing-native-readiness receipts: CPU311196639f2db29dcf4e65384c5cb9
 - #1554 Driving Sketch constraint command icons: exact4paths, before-code scope frozen; previous#1550 completed/durable95dist/ONEhandoffaccepted; ordinary1440 only, samehandlers/Root/projections.
 
 - #1562 QuietDrivingCanvas: exact4/noCSS/statusJSXonly, idleexplanationhidden/actualgestureexistinglocaldelta; Source/publiccompiled1440, originalseed/file/Canvas movement preserved; beforecodefreeze after1554ONEhandoff.
+
+- #1562 Native complete c88953c2: quietidleDrivingCanvas/existingactive localdelta, exact4/12,926protected/FIRST3build0/FIRSTSource+publiccompiled1440PASS5actual0; originalwholeintent/nativeanchor/files preserved; allSDK413/420 and95dist1,447,083B durable. Integration adoption pending; noadoptionwait.
+- #1554 actualIntegrationadoption8bf089dd independentlyverified exact4/all13,188 actualparentprotected; original12,925NativehistoricalSHA/existing89Integrationdifferences/proof95durabledist/sharedWIP unchanged. Integratedruntime UNRUN.
+
+- #1564 compact original-document Open/Download/Fit/Fitselected icons: exact4paths fromc88953c2, installedicons only/exactaria-title/nativefile-camera-Canvas behavior retained; beforecodefreeze, actual1440 Source/publiccompiled required; previous1562ALLSTOP/durable95dist/ONEhandoffaccepted.
