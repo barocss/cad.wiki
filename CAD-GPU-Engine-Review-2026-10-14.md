@@ -722,3 +722,5 @@ No general tool exists: no sketch drawing, no extrude of a picked profile, no ho
 **Dependency on the engine work:** items 1–3 and 5–8 can start now. Item 4's Extrude-of-any-profile and general Hole/Chamfer/Fillet need the general B-rep and tolerance policy from section 9 — until then the editor should show honestly which sizes/shapes are supported, at the point of input, instead of failing after a 10 s preview.
 
 **Next step:** a redesign proposal (home, part workspace, sketch mode, extrude with live preview, fillet on selected edges with in-context limits, measure/section/rebuild errors) has been drafted as a design canvas for the owner; implementation is planned as a separate new app so it does not collide with ongoing cad-editor work.
+
+**Update (2026-10-15):** the owner chose the viewport-first direction and a working prototype now exists — see [CAD Studio prototype](CAD-Studio-Prototype).
