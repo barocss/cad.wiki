@@ -25,3 +25,7 @@ Native/current API source pin `f4c5c08b7142467fa1f377e65c25a6bfb45bdc76`; all268
 Normal PR #1980 merged into develop at `e66ff338b9af6d30a35e25a5572960117d938114` on2026-10-14 after final head `fc9de52c27b765db4db80a70d7e86f812c8331d6` passed [full CI38527427839](https://github.com/barocss/barocss/actions/runs/38527427839), including Test and Build. Exact base `845ce6080f820c17fd2bd17dd32e8a34f82d8ebd` and tested head are merge parents. Issue #1979 is closed.
 
 No CAD Editor/GPU/Viewer/Loader/Physics/Render Editor implementation is authored by this PR. Physical consumer, browser, STL/mass/manufacturing and broad commercial requirements remain separate.
+
+## Later count4 extension
+
+[Full cardinal circular pattern #1986](CAD-Circular-Full-Pattern-1986) subsequently adds original-inclusive count4 at 0/90/180/270 degrees, while preserving this count3 API and complete stored results. Its fresh actual count3 compatibility load matches this retained baseline. This page remains the historical #1979 checkpoint; broader counts/angles/axis origins and physical consumer acceptance remain open.
