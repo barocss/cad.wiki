@@ -1,6 +1,6 @@
 # Review G1/G3 execution — 2026-10-15
 
-Multiple Surface G3 continuation: [bounded pre-code contract](GPU-Multi-Surface-Shared-Claim-Contract), existing #1553, READY after native b3158e4d. Separate native/software, Integration, consumer, physical and publication stages.
+Multiple Surface G3 continuation: [bounded contract](GPU-Multi-Surface-Shared-Claim-Contract), existing #1553, **NATIVE SOFTWARE COMPLETE** at clean b3158e4d -> **76bfaa7a4e3839c89f15add24d7f054fa7b76c92**; [#1553 receipt](https://github.com/barocss/barocss/issues/1553#issuecomment-6172428891). Build/lint exit 0, one registered actual Source0 CAD/public multi-Surface API software graph 18/0. Adopt serially after earlier G3 children; integrated, consumer, physical and publication stages remain separate.
 
 EngineUV G3 continuation: [bounded contract](GPU-EngineUV-Shared-Claim-Contract), existing #1184, **NATIVE SOFTWARE COMPLETE** at clean 7ce5aab8 -> **b3158e4d723b0c038935edc3a66626b6b2a51756**. Build/lint exit 0; one registered authored EngineUV scene/texture/material public-API graph 5/0, including loss/recovery and failed-first-mount ownership. [Exact receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6172362376). Integration must adopt 34896499, then 7ce5aab8, then this child. Physical, Viewer consumer and publication stages are pending.
 

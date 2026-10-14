@@ -1,6 +1,6 @@
 # Multiple Surface shared WebGPU claim — bounded G3 migration
 
-Status: READY on native GPU b3158e4d; Integration adoption pending.
+Status: NATIVE SOFTWARE COMPLETE at `b3158e4d723b0c038935edc3a66626b6b2a51756` -> `76bfaa7a4e3839c89f15add24d7f054fa7b76c92`; Integration adoption pending. [#1553 native receipt](https://github.com/barocss/barocss/issues/1553#issuecomment-6172428891).
 
 ## #1553 / review G3: bounded multi-Surface Canvas/context ownership continuation (pre-code freeze)
 
