@@ -51,7 +51,7 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-loader-continuation-20261014:start -->
 ## Current delivery and Loader original validation — 2026-10-14
 
-GitHub develop observed: `44633efff7658a308c0b7da96690665b7a3547cb`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+GitHub develop observed: `b4321beeae5e2dbe99340cd3424f8a06e5182936`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
 
 ### Newest GitHub progress
 
@@ -76,6 +76,8 @@ GitHub develop observed: `44633efff7658a308c0b7da96690665b7a3547cb`. The histori
 | [#1670](https://github.com/barocss/barocss/issues/1670#issuecomment-6164646680) | CLOSED. Earlier #1674 lint repair plus [PR #1993](https://github.com/barocss/barocss/pull/1993) regression normally merged at `b4321beeae5e2dbe99340cd3424f8a06e5182936`; final head `a0cfa838` passed mandatory full CI. Node22 GPU test274 PASS; mock-device failure/cleanup/timeout and a separate real WebGPU initial pixel/pick smoke recorded. | Physical failure injection, later browser phases and broader #1184/#1512 remain OPEN. |
 | [#1989](https://github.com/barocss/barocss/issues/1989#issuecomment-6164593536) | Owner-adopted opposite-edge bevel product `e991c187`/metadata `a2746e2e` is on develop; exact-source CI38536923969 is terminal SUCCESS. Root archived superseded duplicate WIP locally at `25174fa3` and removed its checkout without merging it. | Manual delivery and reduced actual second-bevel/history screen flow remain pending; #1989 OPEN. #1990 face readability is independent. |
 | [#1990](https://github.com/barocss/barocss/issues/1990#issuecomment-6164663673) | Bounded face-material/original-lineage proposal and exact seven-script compatibility impact recorded. Isolated source/test lane has CPU 30 checks/166 ray pairs/18 bevel hits on genuine two-bevel packets; no physical acceptance yet. | Finish bounded legacy assertions and one actual browser bevel/pointer/resize flow; shared docs/API metadata Root-owned. |
+| [#1918](https://github.com/barocss/barocss/issues/1918#issuecomment-6164726548) | CLOSED. Adopted selected-output STL download plus actual Chrome 147/WebGL2 left/right downloads: each 684 bytes, 12 facets and exact pinned SHA-256. Accepted source/history remained stable; draft blocked export. Descendant full CI succeeded. | Lost-worker recovery in actual browser, other devices and manufacturing fitness remain unqualified. |
+| [#1865](https://github.com/barocss/barocss/issues/1865#issuecomment-6164732041) | CLOSED. Adopted constrained-plate numeric controls, PR #1935 full CI, Manual 28-download delivery and real Chrome 147/WebGL2 width/height, Enter/Escape, Undo/Redo and selected-face metadata passed. | Pixel-level selected-face highlight and other physical file/device paths remain separate. |
 
 The former Planner chat is archived; it was not resumed for these notices. #1954 is counted only after its actual protected merge above. Root remains the serial GitHub writer for this integration lane.
 
@@ -110,7 +112,7 @@ Nine existing completed leaves were closed after actual develop ancestry, final 
 | [#1940](https://github.com/barocss/barocss/issues/1940) CLOSED | `d9ad59276057ae890a90cf47f8a5d16589aa2a70` | [receipt](https://github.com/barocss/barocss/issues/1940#issuecomment-6162626146) |
 | [#1929](https://github.com/barocss/barocss/issues/1929) CLOSED | `a650627a67a71c19d9c92c794583508a9eb28e22` | [receipt](https://github.com/barocss/barocss/issues/1929#issuecomment-6162671247) |
 
-Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1670/#1924/#1872/#1712/#1918/#1950/#1961/#1944/#1947 remain OPEN for actual missing scope. Current list snapshot:177 open Issues; this is an index snapshot, not a declaration that every open Issue was audited.
+Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1924/#1872/#1950 and broader physical acceptance remain OPEN for actual missing scope. Current GitHub list snapshot: 163 open Issues after closing #1918 and #1865; this is an index snapshot, not a declaration that every open Issue was audited.
 
 ### Validation checkout cleanup
 
