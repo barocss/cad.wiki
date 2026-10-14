@@ -51,7 +51,7 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-github-delivery-20261014:start -->
 ## Current GitHub delivery — 2026-10-14
 
-Actual GitHub develop observed: `27095ae54c9ecda982d16faf4fc8b3b427b53dc5`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is OPEN; normal auto-merge requested on exact updated head `3398f6fcfeb56d841da1575d59fb90144b0fd938`. Required CI pending.
+Actual GitHub develop observed: `ad81470fb29827ea074c193e53aba3fd299185a2`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is MERGED to GitHub develop at `ad81470fb29827ea074c193e53aba3fd299185a2`.
 
 Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 remains held for original-fixture Native acceptance and required CI.
 
