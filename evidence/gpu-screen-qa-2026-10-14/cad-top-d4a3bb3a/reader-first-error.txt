@@ -1,0 +1,2 @@
+Read-only metadata helper failed: textarea has HTML Label association, not aria-label. Source property was absent. No camera switch occurred and no native operation was repeated. Corrected to read the exact label-associated DOM element.
+Final read-only FILE navigation initially timed out on an over-strict summary text regex. Corrected to the observed FILE summary text, then Show saved model refreshed current accepted source. No additional Open or native edit was performed.

@@ -1,0 +1,331 @@
+{
+  "result": "PASS_BOUNDED",
+  "sourceSha": "d4a3bb3abdd4065f1ca78021772905f1a057521e",
+  "dateKST": "2026-10-14",
+  "repo": "https://github.com/barocss/barocss",
+  "sourceMode": true,
+  "isolatedCleanCheckout": true,
+  "productEdits": 0,
+  "url": "http://127.0.0.1:52386/#/model",
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "backend": "WebGL2",
+  "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "input": {
+    "bytes": 1231,
+    "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a",
+    "openCount": 1,
+    "fileChooser": "Actual Choose model file and automated chooser upload; replacement consent and Open saved model once"
+  },
+  "camera": {
+    "Top": {
+      "displayDirection": [
+        0,
+        1,
+        0
+      ],
+      "displayUp": [
+        0,
+        0,
+        -1
+      ],
+      "interpretation": "Native +Z, native X screen-right and native Y screen-up; perspective"
+    },
+    "Isometric": {
+      "displayDirection": [
+        1,
+        0.75,
+        1
+      ],
+      "displayUp": [
+        0,
+        1,
+        0
+      ]
+    },
+    "authority": "Pinned modeling-scene.ts259-262; selection button and real pixels observed. No private camera injected."
+  },
+  "cases": {
+    "open": "Eight features, sole part output,2816/1mm3,History1/1",
+    "Top": "Rectangular enclosed background region is visibly distinguishable in original GPU PNG",
+    "isometricReturn": "Initial Isometric and returned Isometric PNG byte-identical. It does not reveal the through opening.",
+    "TopReturn": "Top and repeated Top PNG byte-identical",
+    "resize": "One viewport resize1280x720->1440x800. Top retained; backing1050x476->1210x556; enclosed opening2310background pixels,bounds605/344..681/373",
+    "materialPointer": {
+      "page": [
+        805,
+        510
+      ],
+      "canvas": [
+        575,
+        358
+      ],
+      "result": "Selected part face approximate; generated panel m7_p20; original operand m4a_gf5, immediate parent m4_p13"
+    },
+    "openingPointer": {
+      "page": [
+        873,
+        510
+      ],
+      "canvas": [
+        643,
+        358
+      ],
+      "result": "No face selected; previous selected-part-face indication cleared"
+    },
+    "source": "All stage canonical source checks match verified input. Final Show saved model refresh matches input byte-exact. Nodes8/volume2816/history1/1 retained.",
+    "workerBoundary": "Pinned controller setView560-574 calls prepareModelingScene/updateScene and has no Worker request/history/source mutation. Actual UI/source/pixels retained; private Worker messages were not directly counted."
+  },
+  "pixelComparison": [
+    {
+      "before": "top",
+      "after": "isometric",
+      "pixelsChanged": 30256,
+      "bounds": [
+        353,
+        124,
+        675,
+        391
+      ],
+      "pngExact": false,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "opened-isometric",
+      "after": "isometric",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "top",
+      "after": "top-repeated",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "top-resized",
+      "after": "material-pick",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1210,
+        556
+      ]
+    },
+    {
+      "before": "top-resized",
+      "after": "opening-pick",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1210,
+        556
+      ]
+    }
+  ],
+  "limits": [
+    "One retained scene and host/browser only; no wholeCAD/release acceptance",
+    "Volumes are UI reports; picking is approximate triangle/native lineage, not certified geometry",
+    "No authoring,dimension edit,Preview/Apply,Undo/Redo,STL,orbit or native replay; only startup and one Open reconstruction",
+    "No private camera injection or substitute image renderer",
+    "First read-only source selector lacked aria-label; corrected HTML label association before any view switch. Later strict FILE regex timeout corrected without native work. Both retained as tool errors, not native model failures.",
+    "Console favicon404 only; no app exception; sampled GL error0 across all stages",
+    "Raw Canvas PNGs exclude UI overlays; full screenshots also retained"
+  ],
+  "artifacts": {
+    "cli-transcript.log": {
+      "bytes": 306104,
+      "sha256": "1ee4a918a201560eb9c768aea49ce7885428006108320b0903adf6b8554fb698"
+    },
+    "console.log": {
+      "bytes": 434,
+      "sha256": "d76e713e46dbd46fb207d6a34eacbf32f3eb11ab18a30f176600f5cb9557c3bb"
+    },
+    "file-staged.png": {
+      "bytes": 100043,
+      "sha256": "69a3c79cc248142b38bb41bcbbe25895aaa7024a270e919354e48bf290dc24af"
+    },
+    "final-accepted-source-canvas.png": {
+      "bytes": 19301,
+      "sha256": "14764fd8dac5034f7eacaa7c61cae1e5a97a48118df5727002ca11641bd6235c"
+    },
+    "final-accepted-source-gpu.png": {
+      "bytes": 15507,
+      "sha256": "153e0617b6cb82d4815028385fea62723b51c0dc7f16fb53e645fca5204ac48a"
+    },
+    "final-accepted-source-page.png": {
+      "bytes": 60388,
+      "sha256": "67a42cf01b9ef1362036a0f1903fd641f0ee7959d81385088fed9d45cd914ed2"
+    },
+    "final-accepted-source.json": {
+      "bytes": 10166,
+      "sha256": "4baed6cc0bd6a608bdda03e874e27908e02773bc37b2948ea75c43918705cfdf"
+    },
+    "final-accepted.cad.json": {
+      "bytes": 1231,
+      "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a"
+    },
+    "final-refreshed-source-canvas.png": {
+      "bytes": 66306,
+      "sha256": "e6ac935005d421886f633c8c48dcb44719afb461f6c08d51da5f3157e450aad0"
+    },
+    "final-refreshed-source-gpu.png": {
+      "bytes": 15507,
+      "sha256": "153e0617b6cb82d4815028385fea62723b51c0dc7f16fb53e645fca5204ac48a"
+    },
+    "final-refreshed-source-page.png": {
+      "bytes": 107787,
+      "sha256": "8a7b08af666d73cc182e453c6313b1f57728b9b2a46522094278a9549580aecd"
+    },
+    "final-refreshed-source.json": {
+      "bytes": 10794,
+      "sha256": "1856b5a99da023a4ba1ac61fc020d774196f8666378bb99987747383333216a6"
+    },
+    "isometric-canvas.png": {
+      "bytes": 20208,
+      "sha256": "c18bcee0cad28a12b94322e094bb2673362d89e2a7f7be3e65b750a15cf77718"
+    },
+    "isometric-gpu.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "isometric-page.png": {
+      "bytes": 59883,
+      "sha256": "f56a9449fe5e00fde50234b4d37c2c5529a24806914bdcbeac3b3cf1f1fb54c2"
+    },
+    "isometric.json": {
+      "bytes": 10178,
+      "sha256": "b681689869f06f0f289cef646d3120d550201cee67d1b9d47ba46191acc5d871"
+    },
+    "material-pick-canvas.png": {
+      "bytes": 22886,
+      "sha256": "27195a857951395234314de41e2fe27a8405134de91cce53a2f8fb401ed994d8"
+    },
+    "material-pick-gpu.png": {
+      "bytes": 15507,
+      "sha256": "153e0617b6cb82d4815028385fea62723b51c0dc7f16fb53e645fca5204ac48a"
+    },
+    "material-pick-page.png": {
+      "bytes": 63791,
+      "sha256": "fcc928fbd9d27ba45a2a4e638b62552c67311987a4827befd24db0a31e791bd1"
+    },
+    "material-pick.json": {
+      "bytes": 10572,
+      "sha256": "ce45f82a31ea8258f9c21d722c939cd0595e91eea8a224c7b509935fe49ebcbf"
+    },
+    "opened-isometric-canvas.png": {
+      "bytes": 20079,
+      "sha256": "491c4287dc9d064af268b9147ee3e4c2157c6e17dfcd647745a63d45e625b089"
+    },
+    "opened-isometric-first-reader.json": {
+      "bytes": 8684,
+      "sha256": "2f50961f51c630b450834c9aef4981e5338fc57ea091cf3b31eeda463b786936"
+    },
+    "opened-isometric-gpu.png": {
+      "bytes": 13631,
+      "sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "opened-isometric-page.png": {
+      "bytes": 59750,
+      "sha256": "5e1da90a1d9316a06fbc7cc9ab184290b5ce963d5e033cbce714c6a8b2e4525f"
+    },
+    "opened-isometric.json": {
+      "bytes": 10178,
+      "sha256": "b681689869f06f0f289cef646d3120d550201cee67d1b9d47ba46191acc5d871"
+    },
+    "opening-pick-canvas.png": {
+      "bytes": 19301,
+      "sha256": "14764fd8dac5034f7eacaa7c61cae1e5a97a48118df5727002ca11641bd6235c"
+    },
+    "opening-pick-gpu.png": {
+      "bytes": 15507,
+      "sha256": "153e0617b6cb82d4815028385fea62723b51c0dc7f16fb53e645fca5204ac48a"
+    },
+    "opening-pick-page.png": {
+      "bytes": 60388,
+      "sha256": "67a42cf01b9ef1362036a0f1903fd641f0ee7959d81385088fed9d45cd914ed2"
+    },
+    "opening-pick.json": {
+      "bytes": 10166,
+      "sha256": "4baed6cc0bd6a608bdda03e874e27908e02773bc37b2948ea75c43918705cfdf"
+    },
+    "part.cad.json": {
+      "bytes": 1231,
+      "sha256": "c4285a0403cacffaf24f324f482b1cca51d64ef0d85da1c82078fa41b47cad6a"
+    },
+    "pixel-comparison.json": {
+      "bytes": 913,
+      "sha256": "be43d18396757a478fbc0f1e6bc8b67c95334f20698b6e557323aeef611a4dc8"
+    },
+    "pointer-plan.json": {
+      "bytes": 228,
+      "sha256": "80468810626cd9c06bf30f40c40238d373d048c753bc8ea41b2e8b54c6b5150a"
+    },
+    "reader-first-error.txt": {
+      "bytes": 478,
+      "sha256": "7c38c5f0ef3d4c97d1c2eaf204c9f6592af159542eb4a373449e477c5fcf2dfb"
+    },
+    "top-canvas.png": {
+      "bytes": 18881,
+      "sha256": "683617c62b7da37750ff186c340f2bc03d21564a1430be04435bf65a44b552dd"
+    },
+    "top-gpu.png": {
+      "bytes": 11918,
+      "sha256": "9fb094ffed5b585d89f9e6d9f36cf3cbbf8c9eaa510c590d7b8aa58e6e4d59d4"
+    },
+    "top-page.png": {
+      "bytes": 58595,
+      "sha256": "34abff1006517290c44c36e20cc37d1464d675bd72a8dad6612e5afa47e28532"
+    },
+    "top-repeated-canvas.png": {
+      "bytes": 18881,
+      "sha256": "683617c62b7da37750ff186c340f2bc03d21564a1430be04435bf65a44b552dd"
+    },
+    "top-repeated-gpu.png": {
+      "bytes": 11918,
+      "sha256": "9fb094ffed5b585d89f9e6d9f36cf3cbbf8c9eaa510c590d7b8aa58e6e4d59d4"
+    },
+    "top-repeated-page.png": {
+      "bytes": 58595,
+      "sha256": "34abff1006517290c44c36e20cc37d1464d675bd72a8dad6612e5afa47e28532"
+    },
+    "top-repeated.json": {
+      "bytes": 10166,
+      "sha256": "226ac69ca94f627b2b0420e742d36465efaf4c25dca299289775130f19dd811e"
+    },
+    "top-resized-canvas.png": {
+      "bytes": 19301,
+      "sha256": "14764fd8dac5034f7eacaa7c61cae1e5a97a48118df5727002ca11641bd6235c"
+    },
+    "top-resized-gpu.png": {
+      "bytes": 15507,
+      "sha256": "153e0617b6cb82d4815028385fea62723b51c0dc7f16fb53e645fca5204ac48a"
+    },
+    "top-resized-page.png": {
+      "bytes": 60388,
+      "sha256": "67a42cf01b9ef1362036a0f1903fd641f0ee7959d81385088fed9d45cd914ed2"
+    },
+    "top-resized.json": {
+      "bytes": 10166,
+      "sha256": "4baed6cc0bd6a608bdda03e874e27908e02773bc37b2948ea75c43918705cfdf"
+    },
+    "top.json": {
+      "bytes": 10166,
+      "sha256": "226ac69ca94f627b2b0420e742d36465efaf4c25dca299289775130f19dd811e"
+    }
+  }
+}
