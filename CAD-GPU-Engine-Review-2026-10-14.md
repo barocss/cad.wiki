@@ -6,7 +6,7 @@ Independent review of `@barocss/cad` and `@barocss/gpu` against the owner goal: 
 - **Method:** build, lint, type-check and test of both packages; eight parallel read-only reviews (CAD numeric core, CAD solids/documents, GPU WebGPU runtime, GPU scene/compiler/CAD bridge, language + API design, CAD capability, GPU capability, wiki roadmap); key claims re-run by hand.
 - **Evidence tags:** **[reproduced]** = executed and observed in this review; **[code]** = confirmed by reading code; **[plausible]** = likely, not executed.
 - This page is an analysis input for the Planner and Execute Integration. It does not change ownership, scope or priority by itself.
-- **Follow-up (2026-10-15):** sections 9–10 add a CAD deep dive (numeric strategy and performance, real usage, core convergence, trajectory, 15-part scenario test) and GPU usage and trajectory. Remaining GPU scenario/performance/fuzz and CAD fuzz results will be appended when complete.
+- **Follow-up (2026-10-15):** sections 9–11 add a CAD deep dive (numeric strategy and performance, real usage, core convergence, trajectory, 15-part scenario test) and GPU usage and trajectory. Section 11 reviews the CAD editor app. GPU frame-cost / performance results will be appended when complete.
 
 ---
 
@@ -27,6 +27,7 @@ Independent review of `@barocss/cad` and `@barocss/gpu` against the owner goal: 
 | Notes | Tests import `dist/`; without a prior build **81 of 85 files fail** | Same build prerequisite. **15 test files are not referenced by any package script** |
 
 - The CAD failure: about 10 `examples/cad-nurbs/*-demo.mjs` scripts assert `process.versions.node === '22.23.3'`. The root `package.json` has no `engines` and there is no `.nvmrc`, so any other Node patch version fails. **[reproduced]**
+- **Correction (2026-10-15, see 10.4):** of these 15 files, 10 already run because other test files import them; only 5 are truly unwired.
 - The 15 unwired GPU test files mostly pass when run directly. Failures are harness issues: they need CAD `dist`, and four files import `engine-webgpu-canvas-once.test.mjs`, whose 101 tests are re-registered as nested subtests and cancelled.
 
 ---
@@ -396,6 +397,31 @@ All refusals are "pcurve lift is not exact" or "pole chart composition refused" 
 2. **Acceptance by scenario with a tolerance policy.** Gate on the roadmap's own plate-minus-cylinder at random radius and position plus one non-cardinal rotated operand, measured as an admission rate on a random corpus — not as a bounded "qualified" receipt.
 3. **Issue rules.** Every Issue names the limit/admission it relaxes or the isolated module it wires in. Merge wide / complete-source variants back into one API. Drop separate "expose contract" and double-replay commits.
 
+### 9.7 Fuzzing, mesh watertightness and test efficacy
+
+Measured against `packages/barocss-cad/dist` built from `c997a35b` (2 s watchdog, 768 MB heap per input).
+
+| target | execs | accepted | typed refusal | untyped crash | hang / OOM | accepted-but-invalid |
+|---|---|---|---|---|---|---|
+| `importIGES` (15 seeds) | 491,657 | 54,362 | 437,295 | 0 | 0 / 0 | 609 (one cause: −0) |
+| `cad.load` (15 seeds) | 2,019 | 438 | 1,581 | 0 | 0 / 0 | 0 |
+| `compileCadModel` (42 seeds) | 1,002,413 | 372,269 | 630,144 | 0 | 0 / 0 | 322 (long IDs) |
+| 10 document parsers | ~1,470 each | ~20% | rest | 0 | 0 / 0 | 0 |
+
+- **No crashes, hangs or memory blowups** across ~1.5 M inputs — the fail-closed design holds on untrusted input.
+- IGES `-0` survives import but `exportIGES` writes `0` (`src/iges.ts:40`), so import → export → import is not stable for signed zero.
+- The compiler accepts IDs (e.g. 300 characters) that `exportIGES` then rejects with an untyped `RangeError` (`iges.ts:122`, `iges.ts:46`).
+- Error types are inconsistent: five document parsers throw plain `Error` without a code; others wrap `SyntaxError` in a typed error.
+
+**Mesh watertightness (weld 1e-6; 2-manifold, T-junctions, orientation, signed volume vs native):** every convex/planar family (box, polygon, cut, intersect, split, chamfer, rotate, mirror, scale, patterns, translate), union / pocket / through-slot panels and the circle prism are closed and correctly oriented, with signed volume equal to the native value. **The hole-plate preview is not closed:** 32/48/80 boundary edges at 2/4/8 segments per quarter and 8 T-junctions — `src/own-plate-circular-hole-preview.ts:142` puts extra vertices on the cap's outer edge while `:145` draws each side wall as a single quad, leaving a crack along all 8 outer plate edges.
+
+**Test efficacy:**
+- Node coverage on `dist`: 17.5% lines / 90.1% branches / 34.1% functions (lower bound — 34 of 101 test files load esbuild bundles as `data:` URLs that V8 coverage does not report). 22 modules (4,925 lines) never run; `iges-import` ~3%, `axis-box-boolean` 3%, `convex-planar-solid-split` 4%, `convex-planar-solid-mass` 5%, `modeling-stl-internal` 6%.
+- **Golden data:** 69 MB / 296 evidence files under `test/`; 14.5 MB are byte-identical duplicates. **No `*.test.mjs` compares against it** (except one 36 KB file); it is written by `*-native.mjs` scripts outside `node --test`, and re-running six of them on unmodified code did not reproduce the committed files — so the goldens are not a regression oracle.
+- **Mutation spot-check:** the unit suite kills **1 of 11** realistic bugs (inertia sign flip, second-moment divisor, knot-insertion off-by-one, swapped split sides, reversed mesh winding, IGES Hollerith offset, negated STL normal, union dropping an operand, doubled chamfer distance all survive). The native scripts/demos kill 9 of 10. Main reason: tests such as `modeling-mass.test.mjs` stub the geometry engine with canned answers, so the real math is never checked.
+
+**Top improvements:** (1) run the `*-native.mjs` scripts inside `node --test` with timings/paths normalised — mutant kills go from 1/11 to 9/10; (2) real-math tests with asymmetric bodies and independently computed volume, centroid, products of inertia, normals; (3) fix the hole-preview T-junctions and add a manifold check for every mesh family; (4) consistent typed errors and ID rules across IGES import/export and the compiler, plus a seeded fuzz smoke test; (5) dedupe/trim the 69 MB of evidence, make goldens deterministic, fix coverage for bundled tests.
+
 ### 9.6 What it means
 
 - **The engine is correct but narrow.** Nothing built wrong in ~45 checked results; 4 of 15 first-week parts build as specified.
@@ -405,7 +431,7 @@ All refusals are "pcurve lift is not exact" or "pole chart composition refused" 
 
 ---
 
-## 10. Follow-up: GPU usage and trajectory (2026-10-15)
+## 10. Follow-up: GPU deep dive (2026-10-15)
 
 ### 10.1 Actual usage of the GPU public surface
 
@@ -478,4 +504,190 @@ These live only on `codex/gpu-engine-*-1183` and `codex/gpu-shared-light-context
 5. WebGL2 fallback as a backend of the core; then shadows/PBR, an explicit render loop, DPR.
 - **Stop adding:** new `mount*` entry points or per-light-type viewports, material grammar sugar, CPU-only DTOs with no renderer consumer, new WGSL copies of depth/sRGB code.
 
-_GPU scenario rendering, frame-cost/performance and fuzz/test-efficacy results, and CAD fuzz/test-efficacy results, will be appended here when complete._
+### 10.3 Scenario test: 15 first-week rendering scenarios in a real browser
+
+**Verdict: 8 of 15 work fully, 11 of 15 with workarounds, 4 fail outright (two light types together, transparency, orthographic, shadows). What renders is numerically correct — exact shading and texel values, correct picking, bit-exact WebGPU/WebGL2 parity — except two defects in the engine WebGPU path.**
+Setup (measured): Chrome 155 headless with `--enable-unsafe-webgpu`, Playwright 1.61, macOS arm64 Apple M3 Max; WebGPU adapter `apple` / `metal-3` (real hardware), preferred format `bgra8unorm`; WebGL2 on ANGLE Metal. Every number is a GPU readback checked against a CPU projection or shading calculation.
+
+| # | scenario | path | result | evidence |
+|---|---|---|---|---|
+| 1 | lit box | `mountMesh`, `mountPrimitiveBackendViewport` | **FULL** | face colours equal Lambert + ambient exactly; WebGPU = WebGL2 bit-identical |
+| 2 | coloured primitives, perspective | `mountEngineScene` (unlit only) | **FULL** | centroids within 0.3–2.1 px of projection |
+| 3 | orbit/zoom then re-render | `EngineSceneRenderer.update` | FULL, slow | no camera-only path: every change re-validates and rebuilds (~15 ms for 5.6k triangles) |
+| 4 | resize at DPR 2 | `resize()` | **FULL** | coverage 4.016×; sphere round; 4K refused (limit 2048) |
+| 5 | directional + point light together | separate light viewports | **FAIL** | each alone correct; mixing refused ("Lights[1] has missing or unsupported fields") |
+| 6 | textured plane | engine-UV texture WebGPU viewport | **FULL** | 16/16 texels exact; WebGPU only |
+| 7 | 1,000 boxes + frame time | EngineScene | APPROX | refused (32 instances / 64 nodes); merged into 16 geometries; camera change 76 ms on WebGL2 (13 fps), 381 ms on WebGPU session; ~70 ms is CPU validation in `prepareEngineScene` |
+| 8 | 200k-triangle mesh, uint32 | EngineScene | APPROX | one geometry refused (131,072-triangle cap); two meshes OK, 0 holes; mount 732 ms, update 650 ms, WebGPU mount 3.4 s |
+| 9 | transparent over opaque | – | **FAIL** | unlit material only; blending off in every pipeline |
+| 10 | click picking | CPU ray + `raycastEngineScene`; GPU `pick()` | **FULL** | 12,011 samples, 100% agree; 11.7 ms/pick |
+| 11 | selection highlight / outline | mesh viewport highlight + edge overlay | APPROX | face highlight works; no silhouette outline; `PrimitiveBackendViewport.select()` changes no pixels |
+| 12 | orthographic | – | **FAIL** | "Camera has missing or unsupported fields" |
+| 13 | shadows | – | **FAIL** | no shadow API or shader |
+| 14 | CAD model with edges | `compileCadModel` → `tessellateSurface` → `mountMesh`; `cad.model()` plate → EngineScene + edges | **FULL** | shading within 2 levels; outline matches projected corners within 0.5 px; edges WebGL2 only |
+| 15 | rAF animation 10 s | `update()` / `updateFrame` | **FULL** (small scene) | WebGL2 60.1 fps, 0 frames > 20 ms; heap 22.14 → 22.80 MB; WebGPU 2.4 ms/frame |
+| + | dispose/remount, context/device loss | both | **FULL** | 50 remounts +1.1 MB; clear errors and working remount after WebGL loss and WebGPU `device.destroy()` |
+
+Robustness (measured): other camera angles, near 0.1 / far 1000, objects at z = −500, non-square canvases, tilted 260k-triangle mesh — all pass.
+
+**Wrong renders found (measured):**
+1. **Near-plane bug G1 reproduced on real hardware.** Quads at 1.2, 1.5, 1.9 × near render 0 pixels on WebGPU vs 676 on WebGL2; 2.1 × and 3 × near render. Cutoff matches 2fn/(f+n) for near = 1 and 0.1. Fix `91181135e` exists but is not on develop.
+2. **Back-face culling differs (G2):** a quad seen from behind shows 14,400 px on WebGPU, 0 on WebGL2.
+Both are confined to the engine WebGPU path (`engineSceneWGSL` / `prepareEngineWebGPUFrame`); primitive, light, texture and multi-surface programs are correct. Note: rendering is two-sided without normal flip, so back faces get ambient only.
+
+**Three limitations blocking most scenarios**
+1. **No cheap redraw** — every camera/transform change re-validates and rebuilds the scene; hard caps compound it (32 instances, 64 nodes, 16 geometries, 131,072 triangles/geometry, canvas ≤2048, WebGPU primitive viewport ≤1024 and ≤1 MP, which rules out a full-window retina canvas).
+2. **Features split across viewports that cannot be combined** — EngineScene unlit only; lights in separate viewports; textures WebGPU only; edges WebGL2 only.
+3. **Missing basics** — transparency, shadows, orthographic camera.
+
+### 10.4 Fuzzing, shader validity and test efficacy
+
+**Fuzz (8 min per area, 2 s watchdog, measured):**
+
+| area | execs | accepted | typed refusal | untyped crash | hang | accepted-but-invalid |
+|---|---|---|---|---|---|---|
+| scene language (compileGpu v0/v1, parse/compileScene, 8 source2 entry points) | 1,482,950 | 217,447 | 1,265,503 | 0 | 0 | 0 |
+| material language (6 compilers + lowerings) | 3,985,718 | 579,817 | 3,405,901 | 0 | 0 | 0 (but 11,389 accepted at compile, refused at WGSL lowering) |
+| mesh packet / qualified face / triangle geometry / 8 generators | 407,202 | 180,703 | 226,481 | 0 | 0 | **18 with NaN** |
+
+- **R1 — NaN reaches accepted, frozen output via a Proxy that changes its answers.** `src/mesh-packet.ts:43-61` checks descriptors but returns the caller's array (line 61); later reads go through the Proxy again (`triple()` line 64, spread at 136, `.slice()` in `validatePreviewPacket`). Result: `compileGpu(...)` `ok: true` with `parameters = [NaN, …]`, or frozen `options.color = [NaN, 0.2, 0.1]`. Fix: copy values from descriptors as `gpu-data` does.
+- **R2 — a material compiles but only one backend accepts it.** `mix(#000,#fff,1e-50)` compiles; GLSL lowering emits `1e-50` (flushed to 0 in float32) while WGSL lowering throws `MeshMaterialError RANGE`. Refuse non-f32-representable coefficients at compile time.
+- Indices above 65535 correctly switch to Uint32.
+
+**Generated shader validity (real Tint via `createShaderModule` + `getCompilationInfo`, real WebGL2 compile/link, headless Chromium SwiftShader):** 1,432 unique programs (1,131 GLSL, 301 WGSL), **0 invalid**, 0 NaN/Infinity literals. Not covered: internal WGSL builders in webgpu-primitive-viewport, multi-surface and engine-UV viewport; bind-group/uniform layout agreement not checked by this method.
+
+**Test efficacy (measured):**
+- **Correction to section 1:** of the 15 test files not referenced by a package script, 10 already run because other test files import them. Only **5 are truly unwired** (engine-scene-edges, native-directional-light-webgpu-viewport, native-point-light-program-wgsl, native-point-light-webgpu-viewport, native-surface-uv01-webgpu-viewport; 105 tests, all pass). checked-present, device-loss, session and wait-budget fail only when run on their own (circular dynamic imports → `cancelledByParent`).
+- **Coverage (src, via source maps):** scripted suite **25.1% lines** / 79.0% branches / 52.9% functions; with the 5 unwired files 44.4% / 82.1% / 73.2%. Lowest-covered large modules are under 1% (native light frames/programs/viewports, multi-surface, engine-scene-renderer, all four clip modules, scene-parameter-source, boolean-shell-renderer).
+- **Real GPU execution:** only `mountScene` and `mountMesh` run on a real GPU (WebGL2 in `test:browser`, not part of `pnpm test`). **Every WebGPU mount runs only against a fake `navigator.gpu`.** 20+ public mounts/renderers are named by no test at all (BooleanShell*, EngineScene*, MeshScene/Viewport, MixedDepth*, PrimitiveScene V0/V1/V2/Frame, PrimitiveBackendViewport).
+
+**Mutation spot-check (applied to a copy, rebuilt, run against scripted suite + 5 unwired):**
+
+| mutant | result |
+|---|---|
+| point-light WGSL depth remap removed | survived |
+| primitive WGSL depth remap removed | survived |
+| Camera struct view/projection swapped | survived |
+| sRGB 1/2.4 → 1/2.2 (WGSL) | survived |
+| sRGB threshold ×10 (GLSL) | survived |
+| cullMode none → back | survived |
+| Uint16 threshold 65535 → 65536 | survived |
+| readback bytesPerRow unaligned | killed |
+| primitive bytesPerRow unaligned | survived |
+| skip `buffer.destroy()` | killed |
+| sphere normals flipped | survived |
+| camera aspect ignored | killed |
+| first point light dropped | killed only by unwired files |
+
+**9 of 13 mutants survive `pnpm test`** — the suite catches resource-lifecycle and some layout bugs but not depth, colour, culling, normals or uniform-order regressions.
+
+**Top improvements:** (1) fix R1 with a Proxy regression test; (2) wire the 5 files and remove circular test imports; (3) add a headless Chromium WebGPU (SwiftShader) lane — it works offline with `--enable-unsafe-webgpu` — with small pixel/depth probes on every WebGPU mount; (4) cross-check WGSL struct offsets against JS uniform packers, golden sRGB values, normal-vs-winding checks, 65536-vertex boundary; (5) package tests for the source2 scene family and compile-time f32 representability (R2).
+
+_GPU frame-cost / performance results will be appended here when complete._
+
+---
+
+## 11. CAD editor app review (2026-10-15)
+
+**Owner question:** the editor does not feel like a CAD program at all — why, and what would fix it? Reviewed on latest develop `373aeaf8` by using the app by hand and by a code audit.
+
+### 11.1 Hands-on session (develop `373aeaf8`, Vite dev server, 1440×900, in-app Chromium)
+
+Task attempted: the first-week part "plate 100×60×5 with a Ø6 hole near a corner", then edit and inspect it — the way a Fusion / Onshape / Plasticity user would.
+
+| step | what a CAD user expects | what happened (observed) |
+|---|---|---|
+| Find solid modeling | Home → New part | Projects page offers only a "Weighted surface" sample and Open document. Solid modeling (`#/model`) is reachable only via File → "Model a part". Hash navigation from the menu often does not re-render until a page reload. |
+| App shell | one workspace | **At least three different shells**: the document viewer (`#/documents/…`, menu bar + Objects + Inspector), the Fusion-like ribbon (`#/model`, DESIGN / CREATE / MODIFY / INSPECT / FILE + Browser tree + timeline), and the driving sketch app (`#/sketches/…`, its own header). File menu lists New Boolean extrusion / New NURBS loft / New assembly / New driving Sketch / Solid Split / Model a part as separate modes. |
+| Load time | instant | `#/model` shows "Building the initial model…" / "Computing native geometry…" for several seconds; viewport controls disabled while busy. |
+| Create plate | sketch rectangle on a plane, dimension it, extrude | **CREATE offers only "New rectangular part" / "New circular part" / "Add rectangular arm" / "Modeling examples".** New rectangular part is a numeric dialog (width, profile height, thickness) that **replaces the whole model and resets Undo history**. There is no sketch tool, plane choice, or extrude-a-profile command. |
+| See the part | grid, axes triad, view cube, black edges | Flat-shaded blue body on a dark background; **no grid, no axes, no edges/silhouettes, no dimensions, no view cube**. |
+| Orbit / zoom / pan | mouse drag and wheel | **Drag and wheel do nothing.** The modeling workspace supports exactly two views, `'isometric' | 'top'` (`packages/barocss-cad-editor/src/react/modeling-editor.tsx:93`). |
+| Select the top face | face highlights, context commands appear | No highlight, no context menu; only a status text "Selected part face · approximate". |
+| Add a hole | Hole tool → click face → place point → diameter | MODIFY → "Add through-hole" opens a numeric dialog (Center X, Center Y, Radius). No click-to-place, no preview marker. Ø6 at (6, 6) → after ~10 s: "CAD model hole: Stored plate-hole Solid: Exact whole-curve stored pole chart composition refused". **The dialog's own default (40, 20, r5) is also refused on a 100×60 plate.** |
+| Error presentation | plain language, points at the problem | Raw kernel message shown; it overflows over the input fields; **the stale error banner persists after closing the dialog and reappears inside the unrelated "Edit sketch dimensions" dialog.** |
+| Edit the sketch | enter sketch mode, drag/dimension on canvas | Selecting/double-clicking "Sketch 01" shows nothing in the viewport. MODIFY → "Edit sketch dimensions" = two number fields (Max X, Max Y) in a side panel. |
+| Other commands | general Fillet / Chamfer / Pattern / Mirror on a selection | Command names are recipes: "Chamfer front top edge", "Cut rectangular pocket", "Add rectangular arm", "Split part". INSPECT → "Capabilities & limits" states that Rotate/Move, Linear pattern, Mirror and Circular pattern each require "the exact untransformed four-node owned two-bevel rectangular rail" — i.e. they work on one example model only. |
+| Sketching | sketch tools (line, rectangle, circle, arc, constraints) | The driving sketch app shows a single line in a 3D isometric view with a constraint list in the inspector; Arc and Rectangle are "Read only"; no drawing tools; not connected to "Model a part". |
+| Wording | product language | Visible copy is full of process terms: "native model loader", "Bound accepted outputs: part · m1_solid · feature 2", "accepted model retained", "Candidate authored source", "Provider and receiver limits still apply", "Native geometry and complete display remain authoritative". |
+
+Screenshots (this review): ![Plate](images/cad-editor-plate.jpg) ![Hole refused](images/cad-editor-hole-refused.jpg) ![File menu](images/cad-editor-file-menu.jpg) ![Driving sketch](images/cad-editor-driving-sketch.jpg)
+
+### 11.2 Why: code-level audit
+
+**Short answer: `#/model` is not a modeller. It is a menu of fixed templates that rewrite the model graph, unlocked by how many nodes the graph has, shown through a fixed camera. The other routes are separate editors, each with its own session, file format and renderer.**
+
+**Eight apps under one menu.** The router (`apps/cad-editor/src/app.tsx:555`) mounts 9 mode roots and hides the inactive ones.
+
+| route | shell | engine family | what a user can do |
+|---|---|---|---|
+| `#/documents/<id>`, `#/projects` | DirectApp + CadEditor viewport | NURBS curve/surface document | control points, move/rotate/scale gizmos, curve/surface split, knot, join |
+| `#/model` | ModelingWorkspace (own header, ribbon, browser, timeline) | `cad.model()` graph | template commands (below) |
+| `#/features/*` | FeatureApp | Boolean-extrusion feature graph | extrusion height handle, face-corner edit |
+| `#/features/affine-prism`, `#/features/serial-part-v2` | PrismFeatureEditor | XY prism v0/v2 | source/result views — **no menu links; URL only** |
+| `#/solids/split` | SolidSplitEditor | convex solid split | drag a cut handle |
+| `#/lofts/*` | LoftApp | NURBS loft | section handles |
+| `#/assemblies/*` | AssemblyApp | cad-assembly | translation handles |
+| `#/sketches/*` | DrivingSketchApp | driven mixed sketch lines | anchor/dimension handles |
+
+Eight viewport-plus-panels layouts, **three renderers** (`@barocss/viewer` with orbit; `@barocss/gpu` `mountEngineScene` with a fixed camera for modeling/prism/split; `mountBooleanShellScene` for features), and no document shared between modes.
+
+**Command model in `#/model`.** Enable flags come from `getModelingStructureCapabilities` (`packages/barocss-cad-editor/src/modeling-structure.ts:502-640`), which checks the **exact node count and shape of the graph**, not the geometric selection (e.g. `:164` "Chamfer requires one unmodified rectangular part", `:183` "exact three-node front-bevel part", `:323`/`:357` `nodes.length === 5` — re-verified).
+
+| command | enabled when | input |
+|---|---|---|
+| New rectangular / circular part | always (replaces model) | numeric form |
+| Add rectangular arm / through-hole / rectangular pocket | graph has exactly 2 nodes; hole/pocket also need Extrude selected in the browser | numeric |
+| Union bodies | exactly 4 nodes | none |
+| Cut rectangular through-slot | exactly 5 nodes **and thickness exactly 8 mm** | numeric |
+| Chamfer front / opposite top edge | chamfer-plate shape match; hard-coded edge "Y=0, Z=max" | numeric distance |
+| Rotate / Move part, Linear pattern, Mirror, Circular pattern | exactly the 4/5-node "owned two-bevel rail" example | cardinal angle / numbers |
+| Split part | split-prefix match | numeric X |
+| Edit sketch / extrusion / model dimensions | that node selected in the browser | numeric fields |
+| Modeling examples | always | 15 hard-coded models (`modeling-engine.ts:56-228`) |
+
+No general tool exists: no sketch drawing, no extrude of a picked profile, no hole on a picked face, no fillet, no chamfer on picked edges, no Boolean between picked bodies. All `#/model` input is numeric text fields; the timeline is labelled "Feature order · read-only" (`modeling-workspace.tsx:193`).
+
+**Viewport.**
+
+| capability | `#/model` | `#/documents` |
+|---|---|---|
+| orbit / pan / zoom | **none** — Top and Isometric buttons only; fixed eye (`modeling-scene.ts:266`); view locked during preview | yes (`attachPointerControls`, `viewport.tsx:493`) + 7-view navigator |
+| face pick | raycast → status text "Selected X face · approximate"; drives no command, no highlight | body selection |
+| edge/vertex pick, hover, selection filters | none | none |
+| grid, triad, view cube, section, measure | none | view buttons only |
+| multiple bodies | one output shown at a time (`modeling-scene.ts:382`) | up to 4 |
+
+**Wording.** In the `#/model` code path (approximate count of literals): accepted 106, native 76, authored 57, exact 48, owned 40, refuse/refused 26, candidate 9, certified 9. `modeling-editor.tsx` alone has 67 explanatory paragraphs. Engine errors are shown raw (`modeling-controller.ts:408,466` → `role=alert` in `modeling-workspace.tsx:172,186`), up to 2,048 characters; the limits panel joins 9 reason strings into one paragraph.
+
+**Latency (from code).** Everything runs in one Worker. Structural Preview/Apply rebuilds the whole graph with `cad.load(text)` ("cold native evaluation"); dimension edits reuse the unchanged prefix. Every result is then saved, canonicalised and deep-compared, every output re-tessellated, the scene prepared on the main thread, and **a new canvas and renderer created**. After Cancel the worker is terminated, so the next action first replays the accepted model — two full evaluations. This explains the 1–10 s waits.
+
+### 11.3 Verdict and what to do
+
+**Verdict: it does not feel like CAD because it is not built around the CAD interaction loop.** A CAD user works *select geometry → choose a tool → manipulate on canvas → see it live → edit history*. `#/model` works *pick a template that the current graph shape unlocks → type numbers → wait for a full rebuild → read a status line*. The engine limits from section 9 (6 nodes, convex sketches, one hole, dyadic sizes) are visible directly as the shape of the menu, but even within those limits the editor lacks the basics that make any CAD tool feel like one.
+
+**Ranked gaps (contribution to "doesn't feel like CAD"):**
+1. No orbit / pan / zoom in `#/model` (the viewer that has it is not used there).
+2. No sketch mode: cannot draw a profile; constraints/dimensions exist only in the separate `#/sketches` app, which is not wired to Extrude.
+3. Commands are templates gated by graph shape, not tools applied to a selection; edges are hard-coded ("front top edge").
+4. Picking drives nothing: no highlight, no edge/vertex pick, no hover, no selection-driven commands.
+5. Numeric dialogs only; no drag handles in `#/model` (they exist in other modes).
+6. Read-only timeline: no rollback, reorder or edit-in-place.
+7. Process jargon and raw kernel errors everywhere; long explanatory paragraphs.
+8. Slow Apply (cold rebuild + new renderer every time), all commands blocked while it runs.
+9. Eight disconnected shells, three renderers, many file formats; some routes reachable only by URL.
+10. One output visible at a time; no grid, triad, view cube, section view or measure.
+
+**Recommended order (UI work that does not wait for the B-rep core):**
+1. **One workspace shell** for parts: keep `#/model`'s ribbon/browser/timeline layout, retire the other shells into it or behind a "Labs" menu, one document format.
+2. **Viewport basics first** (1–2 weeks): reuse `@barocss/viewer` pointer controls for orbit/pan/zoom; grid + axis triad + view cube; edge/silhouette rendering; face/edge hover and selection highlight; keep the camera live during preview.
+3. **Selection-driven commands:** commands enable from what is selected (face → Hole/Extrude/Sketch on face; edge → Chamfer; body → Pattern/Mirror/Move), with the refusal reason shown inline before Apply — not unlocked by node count.
+4. **Sketch mode inside `#/model`:** enter on a plane/face, draw line/rectangle/circle, show dimensions and constraints on canvas — bring the `#/sketches` solver in rather than keeping a separate app — then Extrude the picked profile.
+5. **On-canvas manipulation + live preview:** drag handles for extrude distance, hole position/diameter; debounce to background evaluation; show the candidate ghosted.
+6. **Editable timeline:** rollback marker, edit-in-place, suppress, reorder where legal.
+7. **Plain-language copy:** translate refusals into user terms ("Holes must be at least X mm from the edge" / "This size is not supported yet"), hide engine detail behind "Details"; remove process words (accepted, native, authored, candidate, owned, certified) from product UI.
+8. **Performance:** keep one renderer and update buffers instead of recreating canvas/renderer per result; avoid the double replay after Cancel.
+
+**Dependency on the engine work:** items 1–3 and 5–8 can start now. Item 4's Extrude-of-any-profile and general Hole/Chamfer/Fillet need the general B-rep and tolerance policy from section 9 — until then the editor should show honestly which sizes/shapes are supported, at the point of input, instead of failing after a 10 s preview.
+
+**Next step:** a redesign proposal (home, part workspace, sketch mode, extrude with live preview, fillet on selected edges with in-context limits, measure/section/rebuild errors) has been drafted as a design canvas for the owner; implementation is planned as a separate new app so it does not collide with ongoing cad-editor work.
