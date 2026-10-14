@@ -1,0 +1,7 @@
+2bee29537e83c48a2ebb5cb811d7a704e2feb9d10ee5e470fd91484a52238506  packages/barocss-cad-editor/src/react/modeling-editor.tsx
+cacb95bdc54395f03d4f09156f76a9d24c8a814eb54bcea43f6d29fab4aef146  packages/barocss-cad-editor/src/react/modeling-workspace.tsx
+41282f2bc17a930411872c7be4df44d2abfd9ca21210cc1dbb7bfb762dbf9a5c  packages/barocss-cad-editor/src/modeling-structure.ts
+83dec8a4a3a6713657a777ecb4000eb7a484454b2689bb07d046faf224c518bb  packages/barocss-cad-editor/src/modeling-controller.ts
+cdaad83c5a16aad5ac0b53f891c65b6cb4fc63fb4fb65d84f7922c3c1f6a47e2  packages/barocss-cad-editor/src/modeling-scene.ts
+0188ea96c76d033eae153f96e2e564b792cc5a6bca88eeabfd6f73c51b28b17a  packages/barocss-cad/src/modeling.ts
+f4580c124d388d5fd83500eb740f47cc532a4c5e1bff4cec80b7e8585983aa55  apps/cad-editor/src/App.tsx

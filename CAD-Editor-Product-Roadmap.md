@@ -1,4 +1,6 @@
-## Current CAD Editor dependency and browser checks — 2026-10-14
+## Current CAD Editor dependency and browser checks — 2026-10-15
+
+The bounded [#2018 rail Split physical receipt](CAD-Split-Part-Physical-QA-2026-10-15) now records the actual Editor X16 Preview/Apply, old-preview invalidation on coordinate change, two visible and separately picked native bodies, X8 dimension edit with Undo/Redo, browser Download and fresh-file Open on adopted develop `86624b25bb068b4903f7a5893e948a4717130830`. The exact-head CI passed. The accepted file, native IDs/bounds/volumes, screenshots and hashes are published. An [independent invalid-input check](CAD-Rail-Split-Physical-Progress-2026-10-15) found that the error alert covers Cancel; that UI blocker needs a fix and retest before #2018 closure.
 
 The [#2016 count-4 linear-pattern physical receipt](CAD-Linear-Pattern-Count4-Physical-QA-2026-10-14) now records the bounded actual Editor, native, WebGL2, four Canvas picks, count-change invalidation, spacing Undo/Redo and fresh-file Open on adopted develop `c997a35b7daaeacdee958920b47f50a529dcfd60`. The receipt and three screenshots are published with SHA-256 values. Count-2/count-3 Apply and WebGPU remain unrun; this development result does not close general CAD or release acceptance.
 
