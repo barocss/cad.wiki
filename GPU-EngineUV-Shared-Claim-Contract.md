@@ -1,6 +1,6 @@
 # EngineUV shared WebGPU claim — bounded G3 migration
 
-Status: READY on native GPU branch 7ce5aab8; Integration adoption is pending.
+Status: NATIVE SOFTWARE COMPLETE at `7ce5aab83ebcdf48a362b0eaacce220c580e1785` -> `b3158e4d723b0c038935edc3a66626b6b2a51756`; Integration adoption is pending. [#1184 native receipt](https://github.com/barocss/barocss/issues/1184#issuecomment-6172362376).
 
 ## #1184 / review G3: bounded EngineUV Canvas/context ownership continuation (pre-code freeze)
 
