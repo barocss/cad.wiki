@@ -1,0 +1,17 @@
+# Native Surface UV01 shared WebGPU claim — bounded G3 migration
+
+Status: READY for native software implementation on top of GPU native `34896499eafb391c491b103a10c10161ef310320`; integration is pending. Owner: Execute GPU. Parent route: #1574, review G3; related #1183 and existing #1922 handoff work. Existing route-specific `WeakSet` in `native-surface-uv01-webgpu-viewport.ts` only refuses a second native UV01 mount. The generic session and canvas-once path already use `claimEngineWebGPUContext`; native directional and point light share canvas/context claims in native 34896499. No duplicate public API or transition promise is needed.
+
+## Frozen contract
+
+- Paths: `packages/barocss-gpu/src/native-surface-uv01-webgpu-viewport.ts`, one new GPU test under `packages/barocss-gpu/tests/`, and one existing GPU test registration. Do not edit shared root, lock, static, integration checkout or other viewport paths.
+- Public mount/update/resize/readPixels/pick/select/dispose signatures, source0 native UV01 profile/version, frame units, original request bytes, F64 source/control/UV, full `(modelId,geometryId)` identity, copy/freeze guarantees, WebGPU required mode and current resource budgets/10 s waits remain unchanged. The claim helpers remain private, not exported from the GPU barrel.
+- After synchronous source/options/canvas admission and before the first async adapter request, reserve the actual canvas through the shared helper. After `getContext('webgpu')` and before configuration, reserve that context. A competing cooperating route rejects with this route's `STATE` error without configuring, unconfiguring or destroying the owner's resources. External scripts and separately loaded package copies are outside this guarantee.
+- Only a viewport that configured its own context may call `unconfigure()`. On pre-viewport failure, destroy only this mount's device, release its claims, and retain the prior canvas dimensions. A viewport releases its claims after owned resource/device cleanup on dispose, loss or terminal failure. During failed initial mount, retain claims until `abandonMount` finishes cleanup and restores initial backing. Stale release is idempotent and cannot release a successor's token.
+- No new public error code, fallback mode, backend default, schema, render format, shader, scene semantics, cross-family atomic handoff or physical GPU claim. Existing `STATE`/`INIT`/`DEVICE_LOST` and cleanup aggregation semantics remain.
+
+## One native acceptance flow
+
+From actual original native UV01 source/compiled material request, mount the public UV01 facade on controlled WebGPU transport; attempt a directional or point-light public mount on the same canvas during pending and ready states, confirm `STATE` before another adapter/configuration; dispose/loss the UV01 owner and mount the light route; verify old disposal/loss cannot unconfigure the successor, accepted native UV01 originals and full IDs are unchanged, owned resources destroyed once. Also inject a context claim and a mount failure to check owner preservation and restoration. Run affected GPU build/lint, then exactly one registered source/API test graph. This is reproducible software evidence, not real driver pixels.
+
+Stages: native source/software receipt -> sole Integration serial adoption after 34896499 -> dependent consumer acceptance as needed -> separately permitted physical device/lifecycle proof -> publication only by separate authority.

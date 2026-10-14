@@ -1,5 +1,7 @@
 # Review G1/G3 execution — 2026-10-15
 
+Native Surface UV01 G3 continuation: [bounded shared Canvas/context claim contract](GPU-Native-UV01-Shared-Claim-Contract), READY on native 34896499; #1574 is the existing route Issue. This migrates one further public route without changing native UV01 source/identity or claiming Integration/physical completion.
+
 Current source inspected at **c0cf5f8618cff5e06dbf2261401235d7e33d736d**, newer than forwarded86624b25; relevant reviewed paths unchanged fromc997a35b. Read [common review](CAD-GPU-Engine-Review-2026-10-14) as evidence, not permission to replace working kernels or duplicate producer APIs.
 
 - **G1 REPRODUCED SOURCE/NUMERIC**: current emitted raw depth-0.8179998181082986 versus once-remapped0.09100009094585071. Existing native91181135/1183receipt6163060754 remains unadopted; exact current apply-check0. Sole Integration prioritizes existing two-path fix, no new GPU implementation/old acceptance replay. [Current receipt](https://github.com/barocss/barocss/issues/1183#issuecomment-6171769870).
