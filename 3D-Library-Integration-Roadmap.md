@@ -3745,3 +3745,8 @@ The display draws application diagnostic boxes, not GPU primitives or public geo
 
 
 Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime acceptance remains UNRUN in #1254 under #674. WebGPU #1512 remains highest priority and OPEN; #1184 and full #1247 remain OPEN. Current Interop56 preserves all prior55 pairs. Protected Render/kiosk/lock, four human-paused roles, Runtime7d7 unadopted, paused629/held801/Release0.12.2, active Manual replacement and cleanup42 durable archives remain. Authors continue independent bounded Issues without waiting for integrated acceptance. No product push, PR, deployment or release.
+## #1577 Native material transfer closure — 2026-10-14
+
+[#1577](https://github.com/barocss/barocss/issues/1577) is CLOSED for selected Native Surface portable material import/export. Actual WebGL2 browser file and pixel proof at `78e84bf5` and current-source audit at `96356fc4` are recorded in the [closure receipt](Render-Editor-Native-Material-Transfer-Closure-2026-10-14). The import uses owned-copy staging and the existing Preview/Cancel/Apply authority; Export does not save the scene. Broader Render Editor device, resource, whole-workflow and release gates remain in #1565/#1049/#1254/#674. The earlier 134-open count below is its dated snapshot; the count must be refreshed after this closure.
+
+---
