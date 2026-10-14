@@ -1,0 +1,331 @@
+{
+  "source": "78e84bf55391cc82b9552b3bec84559a2be388bf",
+  "route": "Native Material/Scene Editor",
+  "status": "finite-case PASS",
+  "artifacts": {
+    "a-applied-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "a-applied-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "a-applied-page.png": {
+      "bytes": 93901,
+      "sha256": "44fea5237d6b7776ba936d0928b86b93d1177e1ba96ab2930055c5448168fec6"
+    },
+    "a-applied.json": {
+      "bytes": 34993,
+      "sha256": "ae74e2395e20ff0fa19e88e2c60257adfc3c1ddc13f43ff432a5ff0aebfaad52"
+    },
+    "a-applied.native-scene.json": {
+      "bytes": 5234,
+      "sha256": "75beebe8331f16c6c9fb2d81882c506ac04687dcf8024cf245710aa5636ff78d"
+    },
+    "a-before-import-canvas.png": {
+      "bytes": 17716,
+      "sha256": "aeb649a0688a428669277c2a70007c8ed79fa1372eb24516c9c8f5f82223196a"
+    },
+    "a-before-import-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "a-before-import-page.png": {
+      "bytes": 94098,
+      "sha256": "bfb8c6f2f1da254c74576ad95b927e9374d5539c7d410b40abeac2eab8d0271d"
+    },
+    "a-before-import.json": {
+      "bytes": 35107,
+      "sha256": "5acc0cfd55e5c0726e991a0911985adf2bf7a4c9dc13a04ae89e19867b2bfec5"
+    },
+    "a-exported-before-scene-save-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "a-exported-before-scene-save-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "a-exported-before-scene-save-page.png": {
+      "bytes": 93965,
+      "sha256": "8932f2a975fd6daa318dde20214ad1ec239d6e0bc126f774c01bac102c32ec2d"
+    },
+    "a-exported-before-scene-save.json": {
+      "bytes": 34993,
+      "sha256": "53a5145c2dac1b257a5f748ebac22a12f369877ca8f6140763902a9e8988c6df"
+    },
+    "a-import-cancel-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "a-import-cancel-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "a-import-cancel-page.png": {
+      "bytes": 91653,
+      "sha256": "0ac544174c6ba467b5a7e50733277f82d8c4f9ebc5c406d1e44ff9d8d7064690"
+    },
+    "a-import-cancel.json": {
+      "bytes": 35039,
+      "sha256": "c2e65af5f837665c45be4889656accb37ba68bef568cf990eaefcff8452ae54f"
+    },
+    "a-import-preview-canvas.png": {
+      "bytes": 14043,
+      "sha256": "1f64fbc88d30d559cd0e3b6b08193c826cf371f618cbd8eb039eaef84320ddaf"
+    },
+    "a-import-preview-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "a-import-preview-page.png": {
+      "bytes": 91585,
+      "sha256": "57568a02d04f09abb94e4fbe3c8b6c975f2ed28bcf24bdcf263368e59d18058e"
+    },
+    "a-import-preview.json": {
+      "bytes": 35368,
+      "sha256": "6ec25d9ffcc7df3c712fd8788f1e7a15de553b99508db4bab7f688d0d666143b"
+    },
+    "a-import-staged-canvas.png": {
+      "bytes": 14425,
+      "sha256": "3e5319df22b4a464124e3e537c084d5c541f75e88b9a1a650ce1319ba0ad9288"
+    },
+    "a-import-staged-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "a-import-staged-page.png": {
+      "bytes": 91386,
+      "sha256": "7c7a7ce1b00a23da1ca5af66aefd4d753246fdd9d3e01f02e150ed034a891c90"
+    },
+    "a-import-staged.json": {
+      "bytes": 35051,
+      "sha256": "1526932aa69fc38902915eacd5c5c8cdc7636df01baf935a0698f895999df97c"
+    },
+    "b-exported-canvas.png": {
+      "bytes": 17730,
+      "sha256": "38a10bf86465d1c025b44d5827bebbb530072c82875fa8cb14eb724a32cd02c9"
+    },
+    "b-exported-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "b-exported-page.png": {
+      "bytes": 95337,
+      "sha256": "ad79f675ad6884316cb1e85347ddb74ae6e8103689be08f118c90e104dacc2bc"
+    },
+    "b-exported.json": {
+      "bytes": 35119,
+      "sha256": "f3b602389797dc40e467f27a9697e3220371afdd9e3c2bc916d873ea7733cbbf"
+    },
+    "baseline-canvas.png": {
+      "bytes": 17716,
+      "sha256": "aeb649a0688a428669277c2a70007c8ed79fa1372eb24516c9c8f5f82223196a"
+    },
+    "baseline-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "baseline-page.png": {
+      "bytes": 94956,
+      "sha256": "0f268ab936750c7d7fdd1ffe49be004d997d38303a8681b50611d7055b1f9d9e"
+    },
+    "baseline.json": {
+      "bytes": 35129,
+      "sha256": "6494fbad729b47e8f512788e1977d1456b1b8bcb916cb4f21b3f22a23468091a"
+    },
+    "baseline.native-scene.json": {
+      "bytes": 5271,
+      "sha256": "d1df110c07b6d70c82667ed349e18906d32d62fbe4e4698c031ed4bb162c1779"
+    },
+    "capture-driver.py": {
+      "bytes": 2399,
+      "sha256": "8407902005bc3580d6251a24edca3ad72d224675e412080068fa48f6c9564775"
+    },
+    "cli-transcript.log": {
+      "bytes": 808673,
+      "sha256": "459c69d7872fcb4c2ca9f80b5a06b69281fdf1b98410a4d128bd83606865c903"
+    },
+    "console-fresh.txt": {
+      "bytes": 308,
+      "sha256": "ce6e441afa9bf2b0dca6af71780ddfae4bd371ca152974c7e7478946e7ec9b3d"
+    },
+    "console-main.txt": {
+      "bytes": 308,
+      "sha256": "ce6e441afa9bf2b0dca6af71780ddfae4bd371ca152974c7e7478946e7ec9b3d"
+    },
+    "dirty-file-guards.json": {
+      "bytes": 553,
+      "sha256": "4ebae25ad85776650edab2af5c4d08c0851bfbbb07ff1dc3f9ec21e59ada30c5"
+    },
+    "environment.json": {
+      "bytes": 884,
+      "sha256": "61bbe6f11693bfe2f45d459dd5cf9903835af8cc44061f5057182b642b10abf4"
+    },
+    "final-gl.json": {
+      "bytes": 19,
+      "sha256": "162526a3ac00c1cc5a89be1509cd68299fc9cb4e50c2182ac201415e810d00e2"
+    },
+    "fresh-export-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "fresh-export-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "fresh-export-page.png": {
+      "bytes": 93149,
+      "sha256": "f402602ac759f603770dd710fa1da6cb8cbd75e9d73a204fd9c2678d6253a23f"
+    },
+    "fresh-export.json": {
+      "bytes": 34973,
+      "sha256": "a7d5ec6c7f9e56d6ea2fd3a3197b49d5b2fde73df244bc949306589128d4f32e"
+    },
+    "fresh-open-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "fresh-open-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "fresh-open-page.png": {
+      "bytes": 92374,
+      "sha256": "a1ee851da8e7869d06fe8e5458f5a877c58bbe01b8b317f9d987584607d18640"
+    },
+    "fresh-open.json": {
+      "bytes": 34942,
+      "sha256": "87e0fe70d5ae92aac2c49ee8ced75dcad58ae4a72270a0d64a44c22d5fb5b657"
+    },
+    "fresh-resaved.native-scene.json": {
+      "bytes": 5234,
+      "sha256": "82e56e74d501bd287c719d271bb55412a9412df52ab3998c0d96819d68bd01b0"
+    },
+    "fresh-surface-a.material.json": {
+      "bytes": 386,
+      "sha256": "69300c36d352fa23c855816bb03055fb084e051cef2e249c58de0ff4535c9a2e"
+    },
+    "harness-first-failure.txt": {
+      "bytes": 403,
+      "sha256": "d98eae86e0f4cfbcfb60c18a65c10c9c1516c77a1409951ca52f4aa0af0a1634"
+    },
+    "identical-import-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "identical-import-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "identical-import-page.png": {
+      "bytes": 94300,
+      "sha256": "0592ccd36dcccd55fa3b7462450bf4057b5ff1dcd3a553d2bfab2ef6631ed39d"
+    },
+    "identical-import.json": {
+      "bytes": 35000,
+      "sha256": "d656af63888a2f9cc6c6f52fef4374b76391d3cfd08782a00381dd295241fe45"
+    },
+    "invalid-import-refused-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "invalid-import-refused-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "invalid-import-refused-page.png": {
+      "bytes": 95167,
+      "sha256": "9936889b8b1543cdef6c066f3197665881508bf64734d2591600105a823f08e1"
+    },
+    "invalid-import-refused.json": {
+      "bytes": 35006,
+      "sha256": "d01664f64db02512a479c50698832bad9438b0e058d3553b0c12d979ad97674d"
+    },
+    "pixel-comparison.json": {
+      "bytes": 1179,
+      "sha256": "7bcf67e673b95d01bd456ddd2475685c88fdf9104bb799caba78b20e6688e2d2"
+    },
+    "redo-canvas.png": {
+      "bytes": 17685,
+      "sha256": "78cd56751f781edc708d8b9bb5e4488d0f5e04a25fc48b65f6957c80ae7eb94a"
+    },
+    "redo-gpu.png": {
+      "bytes": 11208,
+      "sha256": "11e55bf3a3628ea0379867317c951d78123a6c68702a95343710d83b477471aa"
+    },
+    "redo-page.png": {
+      "bytes": 92479,
+      "sha256": "ffaf44e3fd4f9b79de6f9cbc518ed3e48acfa6a488c147f73b289aa01955591c"
+    },
+    "redo.json": {
+      "bytes": 34950,
+      "sha256": "d8837cc4147aef59f7f42feb6a70da27ecfa29c1d6ba565dd18d1918a25409b7"
+    },
+    "redo.native-scene.json": {
+      "bytes": 5234,
+      "sha256": "82e56e74d501bd287c719d271bb55412a9412df52ab3998c0d96819d68bd01b0"
+    },
+    "refused-unknown-uniform.material.json": {
+      "bytes": 401,
+      "sha256": "5088c5d206969cf3690ca3490d31b9ea868f95a92890eef921da4929754311a5"
+    },
+    "report.md": {
+      "bytes": 6229,
+      "sha256": "7a57eef46062f3cbeb18dec583d3337f0ec329abb5bc555f2f2dbaa509bc620d"
+    },
+    "selected-b-canvas.png": {
+      "bytes": 17730,
+      "sha256": "38a10bf86465d1c025b44d5827bebbb530072c82875fa8cb14eb724a32cd02c9"
+    },
+    "selected-b-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "selected-b-page.png": {
+      "bytes": 93900,
+      "sha256": "19c481b33d0174c2bd14a9c0fc34d7b067c890bf8b6f8ae134a00f5f5a25db35"
+    },
+    "selected-b.json": {
+      "bytes": 35079,
+      "sha256": "a3acacf76cb4646e0352274fafc230146a6d1e6c69215abec0a7c81aac72931a"
+    },
+    "source-provenance.json": {
+      "bytes": 1529,
+      "sha256": "4fe19c1696e4d8c8ed0b21805acde799476bd215b9a8f8dfcd9e1b6b86979f9f"
+    },
+    "surface-a.material.json": {
+      "bytes": 386,
+      "sha256": "69300c36d352fa23c855816bb03055fb084e051cef2e249c58de0ff4535c9a2e"
+    },
+    "surface-b.material.json": {
+      "bytes": 393,
+      "sha256": "e5415dc8b08ac2e1abaea34bbd272dcf720818d20434c08431233faaf2903bfe"
+    },
+    "undo-canvas.png": {
+      "bytes": 17716,
+      "sha256": "aeb649a0688a428669277c2a70007c8ed79fa1372eb24516c9c8f5f82223196a"
+    },
+    "undo-gpu.png": {
+      "bytes": 11234,
+      "sha256": "69ae8fb6804c3556421d7cb3325fe72d3ffa4ca00ad2adcdcc95d153e94d826a"
+    },
+    "undo-page.png": {
+      "bytes": 92972,
+      "sha256": "e40ebb54d2fbc856905d9b997eb68caaeec7c36a832eb6a643b3d4cfbdd07352"
+    },
+    "undo.json": {
+      "bytes": 35083,
+      "sha256": "420968558dd5d0af4259f8ff81287182823931a84c2ff68ae6482d0781722041"
+    },
+    "verification-driver.py": {
+      "bytes": 4251,
+      "sha256": "f71e3a0666686d46d8f3d0d4a09937965c481a35ec14ef7fc9729ac9aa95d2dd"
+    },
+    "verification.json": {
+      "bytes": 2752,
+      "sha256": "9ecf7ee26e365387ba14922a4c8f2ad852dee3fb9aa97b80cb2ca955f484a7bd"
+    }
+  }
+}

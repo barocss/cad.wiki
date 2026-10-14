@@ -1,0 +1,22 @@
+{
+  "source": "78e84bf55391cc82b9552b3bec84559a2be388bf",
+  "remoteAtFinish": "78e84bf55391cc82b9552b3bec84559a2be388bf",
+  "repository": "https://github.com/barocss/barocss",
+  "checkout": "/tmp/barocss-gpu-tester-develop-20261013",
+  "cleanBeforeAndAfter": true,
+  "startCommand": "Node 22.22.0 PATH; pnpm --filter @barocss/render-editor-app dev --port 52387 --strictPort",
+  "route": "http://127.0.0.1:52387/material.html",
+  "dependencies": "existing independent clone workspace dependencies; no install or new declaration emission",
+  "graph": "Vite source development server; not a captured complete transitive module graph",
+  "productEdits": 0,
+  "ownedEvidence": "Wiki and /tmp helpers only",
+  "hashes": {
+    "apps/render-editor/src/material-app.tsx": "4128909d4f28ab4c4a392c820f74bd716d345f47583ea2c0102e7d20b69244c3",
+    "apps/render-editor/src/native-scene-host.ts": "e95a9f744ebf679428acb18a6f7d292a338684548c2dbb0b9ebb63a22e1753ae",
+    "apps/render-editor/src/material-preview.tsx": "04c1f2ca4fb1a8891febbfd251bbe84ad3719543905025ad7f7c5a0ae3ac4868",
+    "packages/barocss-render-editor/src/material-document.ts": "7da181cb516ecb74e21c682bc02dbbc328aaf2053b61b55da0f384cd638f0459",
+    "packages/barocss-render-editor/src/material-session.ts": "81278af311dfe39c7e232fd5ef54deee6cbad675623d0eaadb97130dda901ab9",
+    "apps/render-editor/README.md": "5054e583f95cfe5f1b26220b850b6165f52f9ddc626c769a84da30ec19d813a3",
+    "pnpm-lock.yaml": "948568f276c272b9aa93a2bec47b9c580a698c97520defd89f412003065db919"
+  }
+}
