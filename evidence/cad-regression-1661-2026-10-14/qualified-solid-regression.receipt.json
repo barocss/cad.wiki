@@ -1,0 +1,24 @@
+{
+  "schema": "barocss-cad-qualified-regression-v1",
+  "caseId": "exact-axis-box-opposite-edge-use",
+  "inputs": {
+    "sourceSHA256": "3e914e94f2a853d5ba7f8788c744ac02dcf309186c021ff8125ae39623e237a5",
+    "documentSHA256": "acb9a27c2a783e9cd1ad90eab3975c2c73a12eb0c74fc84e7ef3a5e7ef6b2651"
+  },
+  "admittedFamily": "exact-axis-box-solid-v0",
+  "proofTier": "native-family-certified",
+  "positive": {
+    "outcome": "certified",
+    "volumeMM3": 30,
+    "areaMM2": 62,
+    "closed": true
+  },
+  "negative": {
+    "mutation": "duplicate-first-edge-use-sense",
+    "outcome": "refused",
+    "diagnostic": "Axis box shell gate: fixed global coordinates/reference/order/sense association failed"
+  },
+  "documentRoundtrip": "unrun",
+  "browserStatus": "unrun",
+  "loaderStatus": "unrun"
+}

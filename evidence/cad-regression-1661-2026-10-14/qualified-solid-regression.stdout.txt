@@ -1,0 +1,1 @@
+{"caseId":"exact-axis-box-opposite-edge-use","positive":"certified","negative":"refused","receiptPath":"/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.receipt.json"}
