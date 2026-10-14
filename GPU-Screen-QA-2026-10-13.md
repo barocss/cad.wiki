@@ -272,3 +272,32 @@ CREATE → Modeling examples loaded `Resize a constrained plate` with replacemen
 FILE → Save or open a model was accessible. FILE → Export accepted STL listed `part · convex-planar`; selecting it enabled Download STL. No Save/Open or STL download was performed in this case. INSPECT → Capabilities & limits said width and profile height drive the constrained sketch, extrusion thickness remains 8 mm, and the fixed lower corner stays at Y=0. [Raw receipt with all image hashes and limits](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-constrained-plate-f96a94a1/receipt.json).
 
 **Result: PASS_BOUNDED** for this named screen workflow: draft isolation, Apply, Undo/Redo and Escape. The volume values are UI reports, not independent geometry certification. No device-loss recovery, file round trip, STL binary check, cross-browser check, manufacturing or full #1943 acceptance is claimed.
+
+## CAD authoring, selected Sketch and accepted file round trip at `f7db10ea` (#1951/#1957/#1958)
+
+Exact source: `f7db10ea1fee31b7e1a450d25614cef9697a1743` from GitHub develop. Headless Chrome155 on Apple M3 Max; actual WebGL2 through ANGLE Metal in two separate browser sessions; sampled GL error0. Product source edits: zero. This finite case follows the CAD roadmap creation → selected feature editing → editable model Save/Open sequence.
+
+**PASS_BOUNDED.** New rectangular part created32×24×8 mm, output `part`, volume6144/1 mm³ and History1/1. Selected Sketch exposed literal Min X/Min Y0 read-only and named Max X/Max Y fields. Apply width40 accepted. Selected Extrude thickness8→10 accepted9600/1 mm³ at History3/3. Completed Undo restored7680 at2/3; Redo restored9600 at3/3.
+
+Width48 remained a draft. File displayed Accepted40/Pending48 and Download accepted model. One actual download contained accepted40×24×10 only. Review dimensions preserved raw48 and focused the options heading. Cancel removed that draft. A later New-part Cancel preserved9600 and History3/3; this cancellation check occurred after creation, rather than before it.
+
+A fresh browser session clicked Choose model file. The filechooser was completed using CLI upload with the actual downloaded file. The screen staged the source. After explicit replacement consent and Open, the screen showed9600/1 mm³, fresh History1/1 and named dimensions40/24/10. No file text was pasted or injected.
+
+Downloaded file: [part.cad.json](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/part.cad.json), 333 bytes, SHA-256 `a5123c128f297d453cc5370d09e803e2a1b49c9b7cd3893dc933207aaf55559e`. [Receipt and all hashes](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/receipt.json).
+
+| Evidence | Screenshot |
+| --- | --- |
+| new-part-defaults.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/new-part-defaults.png) |
+| created-inspect.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/created-inspect.png) |
+| sketch-fields.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/sketch-fields.png) |
+| extrusion-fields.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/extrusion-fields.png) |
+| undo-inspect.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/undo-inspect.png) |
+| redo-inspect.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/redo-inspect.png) |
+| accepted-pending-file.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/accepted-pending-file.png) |
+| review-pending.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/review-pending.png) |
+| cancel-retained-inspect.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/cancel-retained-inspect.png) |
+| fresh-staged-file.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/fresh-staged-file.png) |
+| fresh-open-inspect.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/fresh-open-inspect.png) |
+| fresh-open-dimensions.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/fresh-open-dimensions.png) |
+
+Both sessions reported only favicon404. Early captures during computation are retained in the receipt and do not prove accepted results. File chooser control used Playwright automation, not manual OS-dialog interaction. This case excludes STL, device-loss, preview, numerical certification and release acceptance. The three feature commits were adopted directly; [PR #1956](https://github.com/barocss/barocss/pull/1956) is the related Save/STL guide and receives a bounded Save/Open evidence note.

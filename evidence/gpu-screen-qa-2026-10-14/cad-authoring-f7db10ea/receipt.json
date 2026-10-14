@@ -1,0 +1,149 @@
+{
+  "source_sha": "f7db10ea1fee31b7e1a450d25614cef9697a1743",
+  "date_kst": "2026-10-14",
+  "url": "http://127.0.0.1:52011/#/model",
+  "browser": "HeadlessChrome/155.0.0.0",
+  "host": "macOS Apple M3 Max",
+  "backend": "WebGL2",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "sampled_gl_error_both_sessions": 0,
+  "console": "Each session: favicon.ico404 only; no application exception observed",
+  "product_source_edits": false,
+  "result": "PASS_BOUNDED",
+  "steps": [
+    {
+      "case": "new_part",
+      "result": "PASS_BOUNDED",
+      "details": "Created default 32x24x8 part through New rectangular part, Replace current model. Inspection 6144 / 1 mm³, History 1/1. New-part Cancel was checked later in this run: default fields 32/24/8; accepted 9600 and History 3/3 retained. Cancellation order differs from the proposed sequence."
+    },
+    {
+      "case": "selected_sketch",
+      "result": "PASS_BOUNDED",
+      "details": "Sketch 01 command exposed literal Min X/Min Y 0 read-only and named Max X width/Max Y height editable. Width 40 Apply closed options; actual History 2/2. Initial width40 screenshot was taken during computation and is explicitly retained as in-progress, not accepted evidence. Later completed Undo inspection proves width40/thickness8 at 7680, History2/3."
+    },
+    {
+      "case": "extrusion_history",
+      "result": "PASS_BOUNDED",
+      "details": "Extrude Height thickness 8 to10 accepted, 9600, History3/3. Completed Undo restored7680 at2/3; Redo restored9600 at3/3. Initial Undo capture was replaced after waiting for completed acceptance."
+    },
+    {
+      "case": "pending_download",
+      "result": "PASS_BOUNDED",
+      "details": "Width48 draft moved to File. Table showed Accepted40/Pending48 and Download accepted model. Actual browser download part.cad.json saved via Playwright download.saveAs. Bytes contain width40/height24/thickness10, rectangle/extrude and part output. No implicit Apply; history3/3 retained. Review dimensions preserved48 and focused Edit model dimensions heading; Cancel cleared draft."
+    },
+    {
+      "case": "fresh_file_open",
+      "result": "PASS_BOUNDED",
+      "details": "Separate browser process/session. Choose model file raised filechooser; CLI upload selected actual downloaded file. Staged UTF-8 source inspected, replacement checkbox checked, Open saved model clicked. Inspection9600/History1/1; reopened named dimensions40/24/10. No pasted or evaluated file text."
+    }
+  ],
+  "download": {
+    "file": "part.cad.json",
+    "bytes": 333,
+    "sha256": "a5123c128f297d453cc5370d09e803e2a1b49c9b7cd3893dc933207aaf55559e",
+    "parameters": {
+      "height": 24,
+      "thickness": 10,
+      "width": 40
+    }
+  },
+  "artifacts": {
+    "accepted-pending-file.png": {
+      "bytes": 82295,
+      "width": 1280,
+      "height": 720,
+      "sha256": "60b5dab75fcc05400c59d1cd001efe62f68bbe013f11b8544bf71f5b77ce2678"
+    },
+    "cancel-retained-inspect.png": {
+      "bytes": 58548,
+      "width": 1280,
+      "height": 720,
+      "sha256": "8be77a12259e34e13f00298dfa2156b0f5927900694f1725cb1c9a18f4357fb1"
+    },
+    "created-inspect.png": {
+      "bytes": 52873,
+      "width": 1280,
+      "height": 720,
+      "sha256": "3b1ec00b9e321e067e28c6742896246f93d53fb9d0cc393cc2b15ea76d543b30"
+    },
+    "downloaded-pending.png": {
+      "bytes": 82311,
+      "width": 1280,
+      "height": 720,
+      "sha256": "986fe33196c05789df02f3db192a8de381354ee2a2ec7a5aea8367689132a39c"
+    },
+    "extrusion-fields.png": {
+      "bytes": 68287,
+      "width": 1280,
+      "height": 720,
+      "sha256": "5afbdeb1b98590f96b8a7b9b5350a005648ed3d740d8382204e16ac02e1f538f"
+    },
+    "fresh-open-dimensions.png": {
+      "bytes": 55475,
+      "width": 1280,
+      "height": 720,
+      "sha256": "c1d5eb0ec3ebacafef661d1fe055e02ee6fb15b198071c9f951fc018a7191ea4"
+    },
+    "fresh-open-inspect.png": {
+      "bytes": 53024,
+      "width": 1280,
+      "height": 720,
+      "sha256": "a15b411740fe3abbe049c006afe807c24e2177e1316d592f6f1ef714d0c243e6"
+    },
+    "fresh-staged-file.png": {
+      "bytes": 93089,
+      "width": 1280,
+      "height": 720,
+      "sha256": "9a312baf941844b46c96899b2434b62ea965cbda5f953d07bfc0c4f16d4c9153"
+    },
+    "new-part-defaults.png": {
+      "bytes": 72572,
+      "width": 1280,
+      "height": 720,
+      "sha256": "f730abce1ceef9fcf3c4425bb8f5816847673ae484fc530d9f64ab5cb523209d"
+    },
+    "redo-inspect.png": {
+      "bytes": 58548,
+      "width": 1280,
+      "height": 720,
+      "sha256": "8be77a12259e34e13f00298dfa2156b0f5927900694f1725cb1c9a18f4357fb1"
+    },
+    "review-pending.png": {
+      "bytes": 57972,
+      "width": 1280,
+      "height": 720,
+      "sha256": "cc5251414669eebf16037553f9104b8d128499c76a5ee2f11ae117018eb21ca0"
+    },
+    "sketch-fields.png": {
+      "bytes": 80378,
+      "width": 1280,
+      "height": 720,
+      "sha256": "957c7adeb544b34ecc178256d2d0a9a81720b977195b19b7487f1ebdd70e5482"
+    },
+    "thickness10-inspect.png": {
+      "bytes": 62199,
+      "width": 1280,
+      "height": 720,
+      "sha256": "9557eaab56027c303ddc8b4e4fe9c09bed11f3cab5b92d411b190b1125ddfaaf"
+    },
+    "undo-inspect.png": {
+      "bytes": 58497,
+      "width": 1280,
+      "height": 720,
+      "sha256": "20607b79ae1b7d85836ee5a5f9dbff1d03362dba4c2e5088901f5fcba2537b10"
+    },
+    "width40-in-progress.png": {
+      "bytes": 62099,
+      "width": 1280,
+      "height": 720,
+      "sha256": "5b4f8e9745077be0e6252166510f58c7df1f78dcd5af9531cf126e9d58824139"
+    }
+  },
+  "limits": [
+    "One host/browser; two separate sessions.",
+    "Browser automation controls chooser through Playwright filechooser; OS dialog manual interaction not tested.",
+    "Downloaded browser file bytes are preserved; no arbitrary user folder persistence claim.",
+    "No STL, preview, device-loss, numerical certification or full release acceptance.",
+    "UI reported volumes only."
+  ]
+}
