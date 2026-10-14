@@ -1,0 +1,62 @@
+{
+  "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n8\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nSketch 03\nExtrude 03\nDifference 01\nOutputs\n1\npart\nView: Top\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 1 / 1\nAccepted model\nModel · XYZ · mm",
+  "fullText": "← ProjectsbarocssModel a partCAD model · mmDESIGNModelingMODELCREATE New rectangular partModeling examplesAuthor a rectangular part or load a supported exampleMODIFY Edit model dimensionsModel selectedINSPECT Inspect selectionOutput bodiesCapabilities & limitsFILE Save or open a modelExport accepted STLSelect a sketch or feature in the BrowserBROWSERModel a partFeatures 8Sketch 01Extrude 01Sketch 02Extrude 02Union 01Sketch 03Extrude 03Difference 01Outputs 1partView: TopTopIsometricSave or open a modelCreate your own origin-zero rectangular sketch and extrusion. All three sizes become named editable model parameters.These are temporary creation settings. The accepted viewport stays unchanged until Create succeeds.Width (mm)Profile height (mm)Thickness (mm)The native loader may refuse unsupported precision or geometry. A refusal keeps the current document and history.Replace current model: creating this part replaces the accepted document and resets its Undo history. Download the accepted model first if you need to keep it. No file is saved automatically.The target document changed. Reopen New rectangular part before replacing it.Authored model source{\n  \"format\": \"barocss-cad-model\",\n  \"schema\": 1,\n  \"units\": \"mm\",\n  \"parameters\": {\n    \"width\": 32,\n    \"height\": 24,\n    \"thickness\": 8\n  },\n  \"nodes\": [\n    {\n      \"kind\": \"sketch\",\n      \"profile\": \"rectangle\",\n      \"min\": [\n        0,\n        0\n      ],\n      \"max\": [\n        {\n          \"parameter\": \"width\"\n        },\n        {\n          \"parameter\": \"height\"\n        }\n      ]\n    },\n    {\n      \"kind\": \"extrude\",\n      \"sketch\": 0,\n      \"height\": {\n        \"parameter\": \"thickness\"\n      }\n    }\n  ],\n  \"outputs\": {\n    \"part\": {\n      \"node\": 1,\n      \"side\": \"solid\"\n    }\n  }\n}\nThis sketch command is stale because the accepted model or output view changed. Reopen Edit sketch dimensions for the current selection. Pending dimensions are retained.Review model dimensionsNamed dimensionsarmHeight (mm)armWidth (mm)armX (mm)armY (mm)height (mm)slotHeight (mm)slotWidth (mm)slotX (mm)slotY (mm)thickness (mm)width (mm)This extrusion command is stale because the accepted model or output view changed. Reopen Edit extrusion for the current selection. Pending dimensions are retained.Review model dimensionsModeling examplesChoose an exampleCut and chamfer a partIntersect two extrusionsSplit a partTwo chamfers on a partSplit a beveled partKeep a beveled split centeredSplit a 45° XY miterConfigure rail finishesCut a slot in a bracketCreate a round postCut an underside pocketResize a constrained plateCut a top-entry pocketFuse an L-bracketMounting plate with a through-holeCut a through-slab from a part, then chamfer one supported edge. Both outside components remain named outputs. Replace accepted model and discard its history and pending dimensionsLoad exampleNamed output bodies · trimmed native triangles · 1 scene unit = 1 mm · approximate face selectionVisible output bodyChoose one output to inspectpart · orthogonal-cellVisible: part · orthogonal-cell. Other outputs are hidden, not removed.Changing this view preserves saved outputs, pending dimensions and model history. Opening a file selects its last saved output. The mounting-plate, union and pocket presets explicitly select plate, bracket and part respectively. The chooser changes only the view, not authored outputs.Export accepted geometrySTL outputChoose an accepted outputpart · orthogonal-cellDownload STLChoose the output independently of visible bodies or a selected face. Only primary convex outputs are supported. Apply or discard pending dimensions first. Export validates and encodes the accepted native body.Binary STL uses approximate Float32 facets and an mm convention (STL stores no unit). At most40 facets; no coordinate conversion. Save the model separately to retain editable intent. Manufacturing and slicer acceptance require separate checks.Save or open a modelSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.Choose model fileShow saved modelDownload modelDownload contains the accepted authored model. Staged file text below is not included.Saved model data{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"slotX\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotWidth\"}},{\"left\":{\"parameter\":\"slotY\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotHeight\"}}],\"min\":[{\"parameter\":\"slotX\"},{\"parameter\":\"slotY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":5},{\"kind\":\"difference\",\"parent\":{\"node\":4,\"side\":\"solid\"},\"tool\":{\"node\":6,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":7,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"slotHeight\":4,\"slotWidth\":8,\"slotX\":16,\"slotY\":2,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n Replace accepted model and discard its history and pending dimensionsOpen saved modelChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.Output bodiespart2816 / 1 mm³History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.The eight-step union → slot workflow retains exact integer-cell volume and both original-box and immediate-parent panel lineage. This preview supports a common Z=0..8 slab, at most5 X/Y coordinate planes,16 cells and64 complete panels per body. Empty or disconnected results are refused. Opening selects the last saved output; the preset explicitly selects slotted.Select a feature to choose its next commandFeature order · read-onlyHistory 1 / 1Accepted modelModel · XYZ · mm\n",
+  "source": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"slotX\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotWidth\"}},{\"left\":{\"parameter\":\"slotY\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotHeight\"}}],\"min\":[{\"parameter\":\"slotX\"},{\"parameter\":\"slotY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":5},{\"kind\":\"difference\",\"parent\":{\"node\":4,\"side\":\"solid\"},\"tool\":{\"node\":6,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":7,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"slotHeight\":4,\"slotWidth\":8,\"slotX\":16,\"slotY\":2,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+  "canvas": {
+    "attrs": [
+      [
+        "aria-label",
+        "Model output part (orthogonal-cell)"
+      ],
+      [
+        "width",
+        "1210"
+      ],
+      [
+        "height",
+        "556"
+      ],
+      [
+        "style",
+        "width: 100%; height: 100%; position: absolute; inset: 0px; visibility: visible;"
+      ]
+    ],
+    "width": 1210,
+    "height": 556,
+    "rect": {
+      "x": 230,
+      "y": 152,
+      "width": 1210,
+      "height": 556,
+      "top": 152,
+      "right": 1440,
+      "bottom": 708,
+      "left": 230
+    }
+  },
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "glError": 0,
+  "buttons": [
+    {
+      "name": "Undo",
+      "pressed": null,
+      "disabled": true
+    },
+    {
+      "name": "Redo",
+      "pressed": null,
+      "disabled": true
+    },
+    {
+      "name": "Top",
+      "pressed": "true",
+      "disabled": false
+    },
+    {
+      "name": "Isometric",
+      "pressed": "false",
+      "disabled": false
+    }
+  ]
+}

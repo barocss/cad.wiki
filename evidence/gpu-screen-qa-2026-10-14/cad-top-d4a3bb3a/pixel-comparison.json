@@ -1,0 +1,62 @@
+[
+  {
+    "before": "top",
+    "after": "isometric",
+    "pixelsChanged": 30256,
+    "bounds": [
+      353,
+      124,
+      675,
+      391
+    ],
+    "pngExact": false,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "opened-isometric",
+    "after": "isometric",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "top",
+    "after": "top-repeated",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "top-resized",
+    "after": "material-pick",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1210,
+      556
+    ]
+  },
+  {
+    "before": "top-resized",
+    "after": "opening-pick",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1210,
+      556
+    ]
+  }
+]
