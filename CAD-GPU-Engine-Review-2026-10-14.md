@@ -6,7 +6,7 @@ Independent review of `@barocss/cad` and `@barocss/gpu` against the owner goal: 
 - **Method:** build, lint, type-check and test of both packages; eight parallel read-only reviews (CAD numeric core, CAD solids/documents, GPU WebGPU runtime, GPU scene/compiler/CAD bridge, language + API design, CAD capability, GPU capability, wiki roadmap); key claims re-run by hand.
 - **Evidence tags:** **[reproduced]** = executed and observed in this review; **[code]** = confirmed by reading code; **[plausible]** = likely, not executed.
 - This page is an analysis input for the Planner and Execute Integration. It does not change ownership, scope or priority by itself.
-- **Follow-up (2026-10-15):** sections 9–11 add a CAD deep dive (numeric strategy and performance, real usage, core convergence, trajectory, 15-part scenario test) and GPU usage and trajectory. Section 11 reviews the CAD editor app. GPU frame-cost / performance results will be appended when complete.
+- **Follow-up (2026-10-15):** sections 9–11 add a CAD deep dive (numeric strategy and performance, real usage, core convergence, trajectory, 15-part scenario test) and GPU usage and trajectory. Section 11 reviews the CAD editor app.
 
 ---
 
@@ -583,7 +583,38 @@ Both are confined to the engine WebGPU path (`engineSceneWGSL` / `prepareEngineW
 
 **Top improvements:** (1) fix R1 with a Proxy regression test; (2) wire the 5 files and remove circular test imports; (3) add a headless Chromium WebGPU (SwiftShader) lane — it works offline with `--enable-unsafe-webgpu` — with small pixel/depth probes on every WebGPU mount; (4) cross-check WGSL struct offsets against JS uniform packers, golden sRGB values, normal-vs-winding checks, 65536-vertex boundary; (5) package tests for the source2 scene family and compile-time f32 representability (R2).
 
-_GPU frame-cost / performance results will be appended here when complete._
+### 10.5 Frame cost and performance strategy
+
+**Verdict: the GPU is not the limit — the CPU path is.** Every update (camera, transform, colour, resize) runs full scene admission/validation on the CPU and then rebuilds all GPU resources. At the largest admitted scene (1.03M triangles) the routes run at **1.2 fps**; a persistent-resource WebGPU loop drawing the same triangles on the same machine finishes in **0.7 ms**.
+Setup (measured): Apple M3 Max, Chrome headless `--enable-unsafe-webgpu`, adapter apple/metal-3; key numbers re-run at low system load and agreed within 5%.
+
+**What an update does (code, counts measured):** all WebGPU viewports route `updateFrame`/`resize` through `replace()` → `create()`: new shader module + `getCompilationInfo`, `createRenderPipelineAsync`, all vertex/index/uniform buffers, bind groups and three render targets; render offscreen, await `onSubmittedWorkDone`, `copyTextureToTexture` to the swapchain, await again. WebGL2 `EngineSceneRenderer.update` re-runs `prepareEngineScene`, relinks the program, re-uploads all buffers, recreates FBO/targets and does a full synchronous `readPixels`. **Only the SDF `SceneRenderer.setCamera` has a real camera fast path.**
+
+| route / scene | mount ms | camera update ms (median/p95) | rAF loop |
+|---|---|---|---|
+| EngineScene WebGL2, 2 nodes, 1024×768 | 14 | 4.5 / 6.0 | 60 fps |
+| EngineScene, 32 × 64² grid (254k tris) | 236 | 202 / 207 | 4.9 fps |
+| EngineScene, 32 × 128² (1.03M tris) | 840 | 788 / 803 | **1.2 fps** |
+| EngineUV WebGPU, 1.03M tris, 8 materials | 880 | 804 / 824 | 1.2 fps |
+| same + one 1024² texture | 1,947 | 1,866 / 1,934 | 0.5 fps |
+| Primitive WebGPU, 4,096 verts (cap) | 28 | 9.7 / 11.3 | 59.5 fps |
+| SDF, 32 objects, `setCamera`, 2048² | 9–18 | 6.1 (CPU 0.1) | 61 fps |
+
+- **CPU breakdown (sampling profiler):** `prepareEngineScene` is 95% of update time at max size; inside it `transformedBounds` is 86% (every vertex of every instance transformed twice, f64 and f32, with small temporary arrays), `validateMeshGeometry` 15%. GL work under 2%. Admission alone is 783 ms of the 788 ms update.
+- No leak (≈ +0.1 MB heap over 1,000 updates), but every update allocates throwaway objects.
+- **What fails first against commercial targets:** 60 fps frame time; then object count (32 instances / 64 nodes, ~300× under 10k objects); triangles (≈1M admitted but not interactive; 4,096 vertices on single-surface routes; 512 triangles mixed-depth); canvas (WebGPU routes ≤1024 px / 1 MP, so a retina 1440p canvas is refused while the adapter allows 16,384); ≤4 lights; textures ≤1024² re-validated each update (~1.06 s).
+
+**Reference baseline (measured, same machine):** persistent resources, one 64-byte camera write per frame, direct swapchain present, no waits — 1.03M tris / 32 draws: 0.7 ms; 10k instanced (980k tris): 0.9 ms; 10k separate draws with dynamic offsets: 4.3 ms; all 60 fps.
+
+**Strategy, in migration order**
+1. **Camera-only path on every route** (as SDF `setCamera`): write the uniform, draw, keep the accepted scene — estimated 788 → ~5 ms immediately, < 1 ms once resources persist.
+2. **Validate once per geometry revision**, not per instance per frame; bounds from the transformed local box; full validation in debug builds; transform/colour as per-node uniform writes (estimated ≥100× on admission).
+3. **Persistent device and resources:** pipeline cache keyed by program hash + vertex layout + target formats with parallel async compile; long-lived geometry buffers keyed by id/revision with sub-range writes; uniform ring with 256-byte dynamic offsets; bind-group reuse; targets kept until resize; textures as typed arrays uploaded once per revision.
+4. **Present directly** to `getCurrentTexture()`; drop the copy and both waits; read back only on demand (1-pixel pick ring); error scopes at creation/debug only.
+5. **rAF scheduler** with dirty flag, on-demand mode and latest-wins coalescing instead of refusing with BUSY.
+6. **Instancing/batching** by geometry id (`engine-draw-batches.ts` exists), then raise caps to device limits (≥10k instances via storage buffer, canvas up to `maxTextureDimension2D` with DPR).
+Steps 1–2 give interactive orbit; 3 removes per-frame churn; 4–5 hold 60 fps at large canvases; 6 meets 10k objects / 1M triangles — achievable on this hardware per the baseline.
+
 
 ---
 
