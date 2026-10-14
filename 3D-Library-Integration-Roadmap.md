@@ -48,12 +48,56 @@ Authenticated user message `Sentinel_23f7733188748191ab659a36051f9322` was suppl
 
 Check exact immutable ranges/owned paths/current bases/dirty overlap/real dependencies/minimum compatibility, then merge once. Immediately send exact SHA/native range/scope/code availability to assigned Execute(s) and Planner. Keep native author build/actual flow proof separate. Code availability does not wait for unrun integrated UI checks; pending validation is not passed or release acceptance. Track every integrated screen/file/recovery follow-up in open[#674](https://github.com/barocss/barocss/issues/674) and the queue below. No new permanent Work, unrelated messaging, barocss-editor scope, model/monitor cadence/publication change. Historical successful/failed/denied receipts remain.
 
+<!-- root-loader-continuation-20261014:start -->
+## Current delivery and Loader original validation — 2026-10-14
+
+GitHub develop observed: `f34a841a9d535a3134d0ae43b188d9eb7368f5d7`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+
+### Completed normal merges
+
+| PR | Actual develop merge | Scope and limits |
+|---|---|---|
+| [#1975](https://github.com/barocss/barocss/pull/1975) | `1c182d5727b9ca5b5c0c2d60a8254a309374f933` | Ten GPU paths; deadline/late completion ownership. Final protected CI passed. Original58 local assertions remain distinct from physical device/pixel acceptance. #1183/#1512 stay OPEN. |
+| [#1976](https://github.com/barocss/barocss/pull/1976) | `f34a841a9d535a3134d0ae43b188d9eb7368f5d7` | Twenty-one CAD/tests/docs/evidence paths; three bounded linear-pattern instances. Final full CI passed. Source1/emitted6 evaluations, two previews and fresh cold parity preserved; original D1 covariance test-oracle failure remains. #1973 CLOSED; #534/#551 and physical Editor/GPU goals stay OPEN. |
+
+Actual merge SHAs were sent to GPU and CAD immediately. Message-tool delivery does not assert recipient acknowledgment. The former Planner route remains archived and was not resumed.
+
+### PR1954 original-file verification completed
+
+Exact head `2003b941d43f30b488eacc621ff04f0ab6744abf` was checked in an isolated checkout. All four authentic original files retain their fixed SHA256 and2,189,519 total bytes. Original preflight, four Native parse/read successes, three authoritative-data mutation refusals and thirteen early guards passed. Actual required retry exit0 took81.14s; the interrupted first attempt remains INCONCLUSIVE, with no product repair or fixture regeneration. CAD/Loader builds, codec and both declaration contracts passed. The runner uses emitted Interop plus bundled actual CAD SOURCE; it does not establish no-source publishConfig parity.
+
+[Validation receipt](https://github.com/barocss/barocss/pull/1954#issuecomment-6162579235). Targeted Loader CPU/types38521964978 succeeded. Mandatory full CI38521964825 failed because workspace manifest changes require all application lint: existing CAD app227 errors/164 warnings. [#1978](https://github.com/barocss/barocss/issues/1978) now tracks that concrete debt with unchanged lint rules and required coverage. PR1954 remains OPEN/blocked; successful focused checks do not replace failed mandatory checks. Full #1543 still requires its remaining SOURCE/emitted/signed-file/fresh-process/saved-audit acceptance.
+
+### Completed Issue reconciliation
+
+Nine existing completed leaves were closed after actual develop ancestry, final or qualified-descendant CI and frozen-scope evidence were checked. This is remote completion bookkeeping, not nine new local code adoptions.
+
+| Issue | Existing adoption | Closure receipt |
+|---|---|---|
+| [#1881](https://github.com/barocss/barocss/issues/1881) CLOSED | `68c40b1ef56895e99a04103b21c99d80eea265bc` | [receipt](https://github.com/barocss/barocss/issues/1881#issuecomment-6162509139) |
+| [#1901](https://github.com/barocss/barocss/issues/1901) CLOSED | `cacb097763dedac8fbed97574db8510eef69c17c` | [receipt](https://github.com/barocss/barocss/issues/1901#issuecomment-6162510646) |
+| [#1861](https://github.com/barocss/barocss/issues/1861) CLOSED | `975ed3deb288d39e8d2d1c9212fc5010acc6ad7b` | [receipt](https://github.com/barocss/barocss/issues/1861#issuecomment-6162512402) |
+| [#1927](https://github.com/barocss/barocss/issues/1927) CLOSED | `dc8321298926dc36cede3d335eec4a4e28eaf52e` | [receipt](https://github.com/barocss/barocss/issues/1927#issuecomment-6162513878) |
+| [#1917](https://github.com/barocss/barocss/issues/1917) CLOSED | `daf34cdb8249b90d4f48ec43c411100c7fae9140` | [receipt](https://github.com/barocss/barocss/issues/1917#issuecomment-6162515545) |
+| [#1942](https://github.com/barocss/barocss/issues/1942) CLOSED | `d9042615a75ce78fa71b5675c703e8d999d60f1a` | [receipt](https://github.com/barocss/barocss/issues/1942#issuecomment-6162516861) |
+| [#1933](https://github.com/barocss/barocss/issues/1933) CLOSED | `263e596200cafe33ad04add728735f8df419a5fb` | [receipt](https://github.com/barocss/barocss/issues/1933#issuecomment-6162624961) |
+| [#1940](https://github.com/barocss/barocss/issues/1940) CLOSED | `d9ad59276057ae890a90cf47f8a5d16589aa2a70` | [receipt](https://github.com/barocss/barocss/issues/1940#issuecomment-6162626146) |
+| [#1929](https://github.com/barocss/barocss/issues/1929) CLOSED | `a650627a67a71c19d9c92c794583508a9eb28e22` | [receipt](https://github.com/barocss/barocss/issues/1929#issuecomment-6162671247) |
+
+Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1670/#1924/#1872/#1712/#1918/#1950/#1961/#1944/#1947 remain OPEN for actual missing scope. Current search snapshot:178 open Issues; this is an index snapshot, not a declaration that every open Issue was audited.
+
+### Validation checkout cleanup
+
+The Root-created loader1954-validate managed worktree was archived after the validation ended. Its730 affected compiled files were saved to a1,545,970-byte private archive and all extracted-file hashes were verified before removal. Logs, immutable source head and original donor files remain. This request removed one temporary checkout; prior42 removals remain historical. Active module worktrees and their new WIP remain held. Current integrated #1254/#674 numerical/UI/file/recovery/graphics/lifetime gates remain pending.
+
+<!-- root-loader-continuation-20261014:end -->
+
 <!-- root-github-delivery-20261014:start -->
-## Current GitHub delivery — 2026-10-14
+## Earlier GitHub delivery — 2026-10-14
 
 Actual GitHub develop observed: `78e84bf55391cc82b9552b3bec84559a2be388bf`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is MERGED to GitHub develop at `ad81470fb29827ea074c193e53aba3fd299185a2`.
 
-Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 remains held for original-fixture Native acceptance and required CI.
+Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 original-file Native verification is now complete at2003b941; mandatory full CI remains blocked by CAD app lint debt #1978. See the current continuation above.
 
 [PR #1972](https://github.com/barocss/barocss/pull/1972) is MERGED to GitHub develop at `78e84bf55391cc82b9552b3bec84559a2be388bf`. Original native `27095ae54c9ecda982d16faf4fc8b3b427b53dc5` → `c43edf67a1a03a2efd0d89be3f564222e8217f7e`, ONE commit/TWO disjoint GPU render-pass/test paths, reuses the existing standard linear-to-sRGB encoder on admitted background values with alpha 1. Original source values and native power2.2/direct-background routes remain intact. The adopted #1970 dependency and both native child blobs are preserved. First native GPU build/lint and five local emitted structural controls passed; no physical pixels/adapter/device/loss proof follows. #1183/#1512 remain OPEN.
 
