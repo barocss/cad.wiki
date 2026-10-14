@@ -1,6 +1,6 @@
 # Native Surface UV01 shared WebGPU claim — bounded G3 migration
 
-Status: READY for native software implementation on top of GPU native `34896499eafb391c491b103a10c10161ef310320`; integration is pending. Owner: Execute GPU. Parent route: #1574, review G3; related #1183 and existing #1922 handoff work. Existing route-specific `WeakSet` in `native-surface-uv01-webgpu-viewport.ts` only refuses a second native UV01 mount. The generic session and canvas-once path already use `claimEngineWebGPUContext`; native directional and point light share canvas/context claims in native 34896499. No duplicate public API or transition promise is needed.
+Status: NATIVE SOFTWARE COMPLETE at `34896499eafb391c491b103a10c10161ef310320` -> `7ce5aab83ebcdf48a362b0eaacce220c580e1785`; integration is pending. Owner: Execute GPU. Parent route: #1574, review G3; related #1183 and existing #1922 handoff work. Existing route-specific `WeakSet` in `native-surface-uv01-webgpu-viewport.ts` only refuses a second native UV01 mount. The generic session and canvas-once path already use `claimEngineWebGPUContext`; native directional and point light share canvas/context claims in native 34896499. No duplicate public API or transition promise is needed.
 
 ## Frozen contract
 
