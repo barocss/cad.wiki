@@ -1,5 +1,9 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+## Ready original-target controlled loss acceptance — 2026-10-14
+
+The human now directly requests remaining real device loss/remount/resource cleanup on SAME52215. [Frozen private overlay contract](GPU-Original-52215-Loss-Contract) and [Issue freeze](https://github.com/barocss/barocss/issues/1512#issuecomment-6164087840). GPU/CAD bundles and original scene remain pinned; a private UI observer/actual-device destroy trigger is READY, actual execution PENDING. No fake lost Promise or replacement kernel. Destroy/unmap/owner references can establish API retirement; driver VRAM/spontaneous crash/fresh browser are separate unobservable/unrun limits. Integration owns any actual later product fixes/adoption.
+
 ## Original-target actual receipt — 2026-10-14
 
 Owner-authorized original52215 restoration succeeded with unchanged native3d71662e/adoption0b22889b HTML/GPU/CAD asset hashes. SAME CUA iab/browser3/tab2 now has bounded actual ready WebGPU/explicitWebGL2, trusted original-ID pick, amount=.75 generations1→2, predeclared center/background RGBA delta0, primary full-pixel/frame/generation malformed-frame retention, saved-original recompilation/remount, camera/light/pose/resize and actual repeated-dispose/remount receipts. [Exact current receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6163908130) and [scope/remaining gates](GPU-Original-52215-Actual-Receipt). Earlier denial/refusal receipts remain historical evidence; current success is bounded to the same permitted target and is not a global access guarantee.
