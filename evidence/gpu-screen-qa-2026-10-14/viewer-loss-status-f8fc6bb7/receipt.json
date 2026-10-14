@@ -1,0 +1,109 @@
+{
+  "source_sha": "f8fc6bb7836df1624692fbe39cd181f2247d3f6d",
+  "date_kst": "2026-10-14",
+  "result": "PASS_BOUNDED",
+  "target": "PR1952 post-loss CPU Surface curvature global status",
+  "environment": {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "url": "http://127.0.0.1:53652/",
+    "backend": "WebGL2",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0
+  },
+  "bundle_mode": "source-default",
+  "source_modules": 421,
+  "dist_modules": 0,
+  "product_code_edits": false,
+  "observations_file": "observations.json",
+  "before_loss": {
+    "status": "ready",
+    "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm \u00b7 Gaussian -1.92276359894e-36 1/mm\u00b2 \u00b7 principal -6.21506675427e-20, 3.09371351099e-17 1/mm"
+  },
+  "after_loss_cpu_query": {
+    "viewer_status": "context-lost",
+    "context_lost": true,
+    "global_status": "Original Surface curvature ready for support_patch_native. CPU inspection only; WebGL2 context is lost and GPU presentation remains unavailable.",
+    "output": "Original Surface local curvature at U=2 V=1.5: mean -1.10077881727e-18 1/mm \u00b7 Gaussian -7.80802692875e-36 1/mm\u00b2 \u00b7 principal -4.10406717061e-18, 1.90250953607e-18 1/mm"
+  },
+  "retention": {
+    "native_source_state_equal": true,
+    "selected_geometry_equal": true,
+    "camera_equal": true,
+    "prior_report_retained_until_query": true
+  },
+  "controls": {
+    "selection_disabled": true,
+    "navigation_disabled": true,
+    "cpu_curvature_enabled": true
+  },
+  "cleanup": {
+    "state": "disposed",
+    "resources": {
+      "Buffer": 0,
+      "Program": 0,
+      "VertexArray": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0,
+      "Shader": 0
+    },
+    "errors": [],
+    "warnings": [],
+    "contextLost": true
+  },
+  "console": "No host errors/warnings observed; browser showed no console errors",
+  "limits": [
+    "Loss triggered by example Lose context / WEBGL_lose_context; not a physical device fault.",
+    "Source-default host bundle only; compiled distribution consumer not tested.",
+    "CPU U/V report is separate from unavailable GPU presentation; no context restoration claim.",
+    "GL error0 sampled before loss only.",
+    "Tracked resource counters0 after Dispose do not prove process memory reclamation.",
+    "No file/IGES, numerical certification, other hosts or release acceptance."
+  ],
+  "artifacts": {
+    "before-loss-canvas.png": {
+      "bytes": 2956,
+      "sha256": "96a84b3fb581b834d1d6aee210ebc4f5691e65de929f94d72857e50ebf9b1cd3"
+    },
+    "before-loss-curvature-full.png": {
+      "bytes": 396364,
+      "sha256": "f1b4b26274eb3ef59891417ac43daf58529617ddd1b1f9bbe12f217211a79b05"
+    },
+    "before-loss-curvature-status.png": {
+      "bytes": 4893,
+      "sha256": "60e17f0a0de47191e9cc27048cd3c8ed8f80ae10cfc64d728e9c125e2b011150"
+    },
+    "context-lost-full.png": {
+      "bytes": 393114,
+      "sha256": "fc13aacae9d7a2bf563b2211002ff6dfe30df0def872071814c425f793d8bd30"
+    },
+    "context-lost-status.png": {
+      "bytes": 5380,
+      "sha256": "c855bc5fdd3e0cb086642ffa67f4d27bf4a4a6c13bcac2bde0fdb9c29b6a1771"
+    },
+    "cpu-query-after-loss-full.png": {
+      "bytes": 396456,
+      "sha256": "74d454505dcadfedc4de0d0564f8786c28cf98820bcc45ca229e6bce92a0e41e"
+    },
+    "cpu-query-after-loss-panel.png": {
+      "bytes": 43170,
+      "sha256": "67b4ee141fee2f2189c8231d330857045da1d300b4bc481053c05da8fcee31bf"
+    },
+    "cpu-query-after-loss-status.png": {
+      "bytes": 8581,
+      "sha256": "c4ecb2353cfd58af185966d3558646611469a4cf6ce754487d15e75bd1406ec1"
+    },
+    "disposed-status.png": {
+      "bytes": 22921,
+      "sha256": "7164404de8bea03dc9f214064a5b694ff76b3e5be347deffe324dbcf2cb82819"
+    },
+    "observations.json": {
+      "bytes": 1329643,
+      "sha256": "ed0036df5bcd780239d778f3dc99f774e39a76bebb687c73bf648c026b55c0fd"
+    },
+    "source-audit.json": {
+      "bytes": 52177,
+      "sha256": "3ca28ba8705ec81a375fba515f7b7386faabf1384a12628739e81a4d441c8855"
+    }
+  }
+}
