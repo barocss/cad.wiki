@@ -1,5 +1,11 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
+## Original-target actual receipt — 2026-10-14
+
+Owner-authorized original52215 restoration succeeded with unchanged native3d71662e/adoption0b22889b HTML/GPU/CAD asset hashes. SAME CUA iab/browser3/tab2 now has bounded actual ready WebGPU/explicitWebGL2, trusted original-ID pick, amount=.75 generations1→2, predeclared center/background RGBA delta0, primary full-pixel/frame/generation malformed-frame retention, saved-original recompilation/remount, camera/light/pose/resize and actual repeated-dispose/remount receipts. [Exact current receipt](https://github.com/barocss/barocss/issues/1512#issuecomment-6163908130) and [scope/remaining gates](GPU-Original-52215-Actual-Receipt). Earlier denial/refusal receipts remain historical evidence; current success is bounded to the same permitted target and is not a global access guarantee.
+
+#1512 remains PARTIAL/OPEN: unexpected device loss/remount, genuine fallback, late GPU failure, driver cleanup, fresh browser process, strict full-array offline gate and consumer acceptance remain UNRUN. No device-loss trigger exists in the unchanged original UI; no injected/fake loss. This original pinned runtime does not qualify later primitive fixes, general1183 public mount/clip/resize or current develop. Sole Integration retains native91181135/33f0a043/200e03bf adoption; actual develop54947a66 still lacks the public generic viewport. Product code/default/publication/release unchanged.
+
 Execute Tester screen checkpoint (2026-10-13): [actual WebGL2/WebGPU results and open gates](GPU-Screen-QA-2026-10-13). Generic EngineScene WebGPU remains a separate issue/PR path.
 
 ## Latest owner priority — 2026-10-11
@@ -12,7 +18,7 @@ WebGPU is the first backend for new substantive GPU engine work. Existing WebGL2
 
 | Order | Existing owned Issue | Current bounded deliverable and actual gate |
 |---|---|---|
-| 1 | [#1512](https://github.com/barocss/barocss/issues/1512) | First WebGPU native Surface runtime with explicit compatible WebGL2 fallback. Native3d71662e/adopted0b22889b. Human initial ready/visible dual render/physical select/background clear observed6107700919. Pixel/control/invalid-frame retention receipt pending6107737014; automatic Root access remains denied. |
+| 1 | [#1512](https://github.com/barocss/barocss/issues/1512) | First WebGPU native Surface runtime with explicit compatible WebGL2 fallback. Native3d71662e/adopted0b22889b. Human initial receipt6107700919 preserved. Current SAME-target automatic actual receipt6163908130 confirms amount=.75 pixels/control/primary refusal retention/file remount/dispose. Unexpected loss/fallback/driver/fresh-process/consumer gates remain UNRUN; PARTIAL/OPEN. |
 | 2 | [#1184](https://github.com/barocss/barocss/issues/1184) | Generic authored UV texture path for WebGPU. CPUjoin adopted d24e465a and typed WGSL adopted1616443f. Complete authored UNLIT trusted program source/position+UV/frame128/material64/draw80/uint identity/standard output encoding frozen6107848179; native00fce559 source implementation and FIRST build/ONE new source-file-cold gate0 complete6107947012; immutable handoff once and actual program adoption87b2ad3f qualified6107997442. Generic runtime nativec576e045 (two preserved commits) is actually adoptedb8036403/receipt6108385138 after source-custody repair1 qualification6108291826. The six-path code dependency is available; actual module/device/pixels/lifetime remain UNRUN. |
 | 3 | Same #1184 continuation | Actual complete-program adoption87b2ad3f releases the exact original-source runtime contract6108069699: atomic originals/resources/updates, source-qualified uint identity, thirteen actual device limits, error/terminal-loss/disposal rules and a planned ONE generic device/UV-quarter flow. The source-native gate cannot qualify device execution. No invented generic WebGL2 fallback or provider availability. Existing #1183 isolated WebGL2 work remains evidence, not the primary new backend. |
 
