@@ -1,4 +1,4 @@
-## #1543 public implementation selected — 2026-10-13
+## Historical #1543 public contract selection — 2026-10-13
 
 Private readiness passed. Historical Mac FIRST/audit files were recovered; all222 source input pins match immutable86b Git or retained external bytes. The old author directory is absent. Separate Cloud private PASS at23e6615a/2048MiB remains a distinct reported result; its archive is unavailable here. This preserves both histories and adds no runtime replay.
 
@@ -12,7 +12,7 @@ New clean installed author81f4a57da2c0b4dc811601b421637e973ffd6f58, codex/issue-
 | #801 packed consumer | HELD | Explicit resume condition. |
 | #1254/#674 composed UI/files/recovery | Pending | Actual integrated evidence only. |
 
-Root manages this roadmap and specs directly. Planner receives new Issue numbers and major results. No productpushPRnpmdeploymentrelease. Sharedroot and dirty Integration Render/kiosk paths remain untouched. This current summary supersedes older status wording below; immutable histories remain.
+Root manages this roadmap and specs directly. The later 2026-10-14 delivery section below records the implemented PR, original-file validation and current CI state. This historical contract selection does not describe current completion. Sharedroot and dirty Integration Render/kiosk paths remain untouched.
 
 # Integration roadmap and continuous delivery
 
@@ -51,7 +51,19 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-loader-continuation-20261014:start -->
 ## Current delivery and Loader original validation — 2026-10-14
 
-GitHub develop observed: `f34a841a9d535a3134d0ae43b188d9eb7368f5d7`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+GitHub develop observed: `d86f39b1b1def3b8785e57c90c5dbd9b6cd3ae5f`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+
+### Newest GitHub progress
+
+| Item | Verified state | Remaining dependency |
+|---|---|---|
+| [PR #1980](https://github.com/barocss/barocss/pull/1980) | Other CAD owner merged cardinal Native circular pattern at `e66ff338b9af6d30a35e25a5572960117d938114`; #1979 auto CLOSED. | #534/#551 and physical Editor/GPU acceptance remain separate. |
+| [PR #1982](https://github.com/barocss/barocss/pull/1982) | Root merged CAD app lint repair at `d86f39b1b1def3b8785e57c90c5dbd9b6cd3ae5f`; exact final-head full CI passed. [#1978](https://github.com/barocss/barocss/issues/1978#issuecomment-6163297311) CLOSED. | PR #1954 needs its own fresh full CI. |
+| [#1977](https://github.com/barocss/barocss/issues/1977#issuecomment-6163182255) | CLOSED after exact `845ce608` CI and actual headed browser create 17.5×5, edit 6/16, Undo/Redo, accepted Download and fresh-process Open with byte-identical native file. | Broader manufacturing/device/browser goals remain open. |
+| [PR #1954](https://github.com/barocss/barocss/pull/1954) | Updated to head `d15a4751af5c85dbb5346ac379e5825d2b2ec06b` on `d86f39b1`; all Loader package/workflow bytes match validated head `2003b941`. | Fresh mandatory full CI and normal merge PENDING. Original four-file validation already PASS and is not replayed. |
+| [PR #1981](https://github.com/barocss/barocss/pull/1981) | GPU native device-loss/readback/session adoption updated to `18c9a55abbf7d6e9d82f66cd940a44aeab9a377c`; all GPU package bytes match native `5ab9e4bd`, registered structural tests157 PASS. | Fresh required affected CI and normal merge PENDING; #1183/#1512 physical/public goals stay OPEN. |
+
+The former Planner chat is archived; it was not resumed for these notices. Neither pending PR is counted as a develop merge. Root is the serial GitHub writer for these two PRs.
 
 ### Completed normal merges
 
@@ -66,7 +78,7 @@ Actual merge SHAs were sent to GPU and CAD immediately. Message-tool delivery do
 
 Exact head `2003b941d43f30b488eacc621ff04f0ab6744abf` was checked in an isolated checkout. All four authentic original files retain their fixed SHA256 and2,189,519 total bytes. Original preflight, four Native parse/read successes, three authoritative-data mutation refusals and thirteen early guards passed. Actual required retry exit0 took81.14s; the interrupted first attempt remains INCONCLUSIVE, with no product repair or fixture regeneration. CAD/Loader builds, codec and both declaration contracts passed. The runner uses emitted Interop plus bundled actual CAD SOURCE; it does not establish no-source publishConfig parity.
 
-[Validation receipt](https://github.com/barocss/barocss/pull/1954#issuecomment-6162579235). Targeted Loader CPU/types38521964978 succeeded. Mandatory full CI38521964825 failed because workspace manifest changes require all application lint: existing CAD app227 errors/164 warnings. [#1978](https://github.com/barocss/barocss/issues/1978) now tracks that concrete debt with unchanged lint rules and required coverage. PR1954 remains OPEN/blocked; successful focused checks do not replace failed mandatory checks. Full #1543 still requires its remaining SOURCE/emitted/signed-file/fresh-process/saved-audit acceptance.
+[Validation receipt](https://github.com/barocss/barocss/pull/1954#issuecomment-6162579235). Targeted Loader CPU/types38521964978 succeeded. Its prior mandatory full CI38521964825 failed because workspace manifest changes require all application lint: CAD app227 errors/164 warnings. [#1978](https://github.com/barocss/barocss/issues/1978#issuecomment-6163297311) repaired that tracked app debt through PR #1982 without weakening rules or coverage. PR1954's new head is running its own required CI; the prior focused success does not replace that gate. Full #1543 still requires its remaining SOURCE/emitted/signed-file/fresh-process/saved-audit acceptance.
 
 ### Completed Issue reconciliation
 
@@ -84,7 +96,7 @@ Nine existing completed leaves were closed after actual develop ancestry, final 
 | [#1940](https://github.com/barocss/barocss/issues/1940) CLOSED | `d9ad59276057ae890a90cf47f8a5d16589aa2a70` | [receipt](https://github.com/barocss/barocss/issues/1940#issuecomment-6162626146) |
 | [#1929](https://github.com/barocss/barocss/issues/1929) CLOSED | `a650627a67a71c19d9c92c794583508a9eb28e22` | [receipt](https://github.com/barocss/barocss/issues/1929#issuecomment-6162671247) |
 
-Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1670/#1924/#1872/#1712/#1918/#1950/#1961/#1944/#1947 remain OPEN for actual missing scope. Current search snapshot:178 open Issues; this is an index snapshot, not a declaration that every open Issue was audited.
+Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1670/#1924/#1872/#1712/#1918/#1950/#1961/#1944/#1947 remain OPEN for actual missing scope. Current list snapshot:177 open Issues; this is an index snapshot, not a declaration that every open Issue was audited.
 
 ### Validation checkout cleanup
 
