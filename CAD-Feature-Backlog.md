@@ -911,7 +911,7 @@ Related bounded foundations/current tasks: #505, #508, #512. These do not imply 
 - [ ] **PART-05** Loft feature — Current partial coverage: Integrated compatible/independent-weight/degree-matched two-section ruled Surface subsets616/630/631; not a general multi-section loft feature or solid. [#616](https://github.com/barocss/barocss/issues/616), [#630](https://github.com/barocss/barocss/issues/630), [#631](https://github.com/barocss/barocss/issues/631) #952 adds integrated exactly-compatible2..15-section native loft; #954 is separately integrated Babylon adoption.
 - [ ] **PART-06** Additive/subtractive profile operations
 - [ ] **PART-07** Linear/circular feature patterns
-- [ ] **PART-08** Mirror and transformed feature copies
+- [ ] **PART-08** Mirror and transformed feature copies — Bounded primary native Solid copies adopted: [cardinal rotation #1949](https://github.com/barocss/barocss/wiki/CAD-Cardinal-Rotation-1949), [cardinal-plane mirror #1962](https://github.com/barocss/barocss/wiki/CAD-Cardinal-Mirror-1962), [uniform scale0.5/2 #1967](https://github.com/barocss/barocss/wiki/CAD-Uniform-Scale-1967). General transforms, chaining, patterns and physical consumer acceptance remain open.
 - [ ] **PART-09** Reusable primitive/feature presets
 - [ ] **PART-10** Multi-body feature results with identity and rebuild
 
