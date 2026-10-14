@@ -1,0 +1,865 @@
+{
+  "initial": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on O",
+  "top": {
+    "view": "Top",
+    "seen": [
+      "part",
+      "radialCopy1",
+      "radialCopy2"
+    ],
+    "count": 66,
+    "radial3": [],
+    "points": [
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.25,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.25,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.25,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.25,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.25,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.2917,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.2917,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.2917,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.2917,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.2917,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.3333,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.3333,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.3333,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.3333,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.3333,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.375,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.375,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.375,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.375,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.375,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Top",
+        "x": 0.375,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.625,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.375,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.625,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.375,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.625,
+        "y": 0.5833,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.4167,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.4583,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5417,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Top",
+        "x": 0.5833,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      }
+    ],
+    "screenshot": {
+      "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/radial3-scan-top.png",
+      "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+    }
+  },
+  "iso": {
+    "view": "Isometric",
+    "seen": [
+      "radialCopy1",
+      "part",
+      "radialCopy2",
+      "radialCopy3"
+    ],
+    "count": 66,
+    "radial3": [
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.5833,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.625,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.6667,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.6667,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.7083,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.7083,
+        "selected": "radialCopy3"
+      }
+    ],
+    "points": [
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.25,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.25,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.2917,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.2917,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.2917,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.2917,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.3333,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.3333,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.3333,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.3333,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.3333,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.375,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.375,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.375,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.375,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.375,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.4167,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.4167,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.4167,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.4167,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.4167,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.625,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.6667,
+        "y": 0.4167,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.4583,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.4583,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.4583,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.4583,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.625,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.6667,
+        "y": 0.4583,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.375,
+        "y": 0.5,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.5,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.5,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.5,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.625,
+        "y": 0.5,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.3333,
+        "y": 0.5417,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.375,
+        "y": 0.5417,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.5417,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.5417,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.5417,
+        "selected": "radialCopy1"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.5417,
+        "selected": "part"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.3333,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.375,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.5833,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.5833,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.375,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.625,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.625,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4167,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.6667,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.6667,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.6667,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.4583,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5,
+        "y": 0.7083,
+        "selected": "radialCopy2"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5417,
+        "y": 0.7083,
+        "selected": "radialCopy3"
+      },
+      {
+        "view": "Isometric",
+        "x": 0.5833,
+        "y": 0.7083,
+        "selected": "radialCopy3"
+      }
+    ],
+    "screenshot": {
+      "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/radial3-scan-isometric.png",
+      "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+    }
+  }
+}

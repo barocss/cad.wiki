@@ -1,0 +1,48 @@
+← Projects
+barocss
+Model a part
+CAD model · mm
+DESIGN
+Modeling
+MODEL
+CREATE
+MODIFY
+INSPECT
+FILE
+Select a sketch or feature in the Browser
+BROWSER
+Model a part
+Features
+4
+Sketch 01
+Extrude 01
+Chamfer 01
+Chamfer 02
+Outputs
+1
+part
+View: Isometric
+Top
+Isometric
+Save or open a model
+Save or open a model
+
+Save authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.
+
+Choose model file
+Show saved model
+Download model
+
+Download contains the accepted authored model. Staged file text below is not included.
+
+Saved model data
+ Replace accepted model and discard its history and pending dimensions
+Open saved model
+
+Choose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.
+
+Select a feature to choose its next command
+Feature order · read-only
+History 1 / 1
+Accepted model
+Model · XYZ · mm

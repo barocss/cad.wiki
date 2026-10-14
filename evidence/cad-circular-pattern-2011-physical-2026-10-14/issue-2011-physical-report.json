@@ -1,0 +1,2351 @@
+{
+  "issue": 2011,
+  "base": "d4040baebdf23ba58e75fa08595ed471b758294d",
+  "url": "http://127.0.0.1:52010/?flow#/model",
+  "stages": [
+    {
+      "name": "00-initial",
+      "at": "2026-10-14T13:28:07.216Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n6\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nCut 01\nChamfer 01\nOutputs\n2\nother\npart\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/00-initial.png",
+        "sha256": "76a3ed83a5801b5a6cf37500d5e1ce95f36e79ad91499889ac2fd9b0484eaef7"
+      },
+      "outputsFromText": {},
+      "logCount": 3
+    },
+    {
+      "name": "01-open-exact-source",
+      "at": "2026-10-14T13:28:07.996Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/01-open-exact-source.png",
+        "sha256": "ed1ab175972896660c71f855addc0d5b66c8913c96f8c0c5f918a9e0c17d7462"
+      },
+      "outputsFromText": {},
+      "logCount": 5
+    },
+    {
+      "name": "02-select-feature-3",
+      "at": "2026-10-14T13:28:08.093Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nChamfer 02 selected\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nUses Chamfer 01\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nChamfer 02 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nChamfer 02 \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/02-select-feature-3.png",
+        "sha256": "03abedfa0278a003ba4a77ea24160c27b833e18e690cc6dbea3f4c7127efef67"
+      },
+      "outputsFromText": {},
+      "logCount": 5
+    },
+    {
+      "name": "03-circular-panel",
+      "at": "2026-10-14T13:28:08.200Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nChamfer 02 selected\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nUses Chamfer 01\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\nCircular pattern\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nCircular pattern\n\nBound accepted outputs: part \u00b7 m3_kept \u00b7 feature 4\n\nKeep part and add radialCopy1, radialCopy2 and radialCopy3 at 90, 180 and 270 degrees around world X. Axis, angle and count are fixed. All outputs share original dimensions; no later transform. Preview all four bodies before Apply.\n\nThe four-rail circular pattern may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nAccepted authored rail coordinates\n\nOriginal rail orientation \u00b7 native XYZ offsets [0, 0, 0] mm\n\nAuthored rail envelope: [0, 0, 0] to [32, 24, 8] mm\n\nDerived from accepted source only, not certified native bounds. Preview does not change this readout. The camera auto-refits each result; Move may appear stationary. Six-node placement is terminal; edit existing placement dimensions instead of appending another transform.\n\nCandidate authored source\nTemporary structural options \u00b7 accepted model retained\nCancel\nPreview operation\nApply operation\nCircular pattern \u00b7 Preview \u2192 Apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nChamfer 02 \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/03-circular-panel.png",
+        "sha256": "eb123d332e7eaec542090115585d20708818ec015e5ab68fe15baac5f566a166"
+      },
+      "outputsFromText": {},
+      "logCount": 5
+    },
+    {
+      "name": "04-preview-ready",
+      "at": "2026-10-14T13:28:09.658Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nChamfer 02 selected\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nUses Chamfer 01\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\n\nApply or cancel the preview to change view. Choose Top before previewing.\n\nCircular pattern\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nCircular pattern\n\nBound accepted outputs: part \u00b7 m3_kept \u00b7 feature 4\n\nKeep part and add radialCopy1, radialCopy2 and radialCopy3 at 90, 180 and 270 degrees around world X. Axis, angle and count are fixed. All outputs share original dimensions; no later transform. Preview all four bodies before Apply.\n\nThe four-rail circular pattern may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nAccepted authored rail coordinates\n\nOriginal rail orientation \u00b7 native XYZ offsets [0, 0, 0] mm\n\nAuthored rail envelope: [0, 0, 0] to [32, 24, 8] mm\n\nDerived from accepted source only, not certified native bounds. Preview does not change this readout. The camera auto-refits each result; Move may appear stationary. Six-node placement is terminal; edit existing placement dimensions instead of appending another transform.\n\nCandidate authored source\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 6064/1 mm\u00b3\n\nradialCopy1 preview volume: 6064/1 mm\u00b3\n\nradialCopy2 preview volume: 6064/1 mm\u00b3\n\nradialCopy3 preview volume: 6064/1 mm\u00b3\n\nTemporary structural options \u00b7 accepted model retained\nCancel\nPreview operation\nApply operation\nCircular pattern \u00b7 Preview \u2192 Apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 1 / 1\nUnapplied draft preview visible\nChamfer 02 \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/04-preview-ready.png",
+        "sha256": "19762d8f331b71e37da59dceda226dc026589147ef3f64941f76c05bff36b110"
+      },
+      "outputsFromText": {},
+      "logCount": 7
+    },
+    {
+      "name": "05-apply-accepted",
+      "at": "2026-10-14T13:28:09.876Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/05-apply-accepted.png",
+        "sha256": "4f01dced4a7bdcdc9a09326f95f33dea269b5b93f67a1fc97e667461cbb70c28"
+      },
+      "outputsFromText": {},
+      "logCount": 9
+    },
+    {
+      "name": "06-inspect-output-volumes",
+      "at": "2026-10-14T13:28:10.007Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nInspect selection\nOutput bodies\npart\n6064 / 1 mm\u00b3\nradialCopy1\n6064 / 1 mm\u00b3\nradialCopy2\n6064 / 1 mm\u00b3\nradialCopy3\n6064 / 1 mm\u00b3\n\nHistory 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/06-inspect-output-volumes.png",
+        "sha256": "61bd418b9fc31bfd26f17cae9eca05131f240257037e6c8e8f1d5cb59bca4aa5"
+      },
+      "outputsFromText": {
+        "part": "6064/1",
+        "radialCopy1": "6064/1",
+        "radialCopy2": "6064/1",
+        "radialCopy3": "6064/1"
+      },
+      "logCount": 9
+    },
+    {
+      "name": "08-output-selection-after-picks",
+      "at": "2026-10-14T13:28:32.433Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nInspect selection\nOutput bodies\npart\n6064 / 1 mm\u00b3\nradialCopy1\n6064 / 1 mm\u00b3\nradialCopy2\n6064 / 1 mm\u00b3\nradialCopy3\n6064 / 1 mm\u00b3\n\nHistory 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/08-output-selection-after-picks.png",
+        "sha256": "0541ad267e5bbd209cd89daed03c3a675da1ed396828511d8aa607cce9b2ce9e"
+      },
+      "outputsFromText": {
+        "part": "6064/1",
+        "radialCopy1": "6064/1",
+        "radialCopy2": "6064/1",
+        "radialCopy3": "6064/1"
+      },
+      "logCount": 9
+    },
+    {
+      "name": "09-edit-bevel-draft",
+      "at": "2026-10-14T13:28:32.604Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nEdit model dimensions\nNamed dimensions\n\nFour rails share the original dimensions at 0, 90, 180 and 270 degrees around world X. This pattern is terminal; select outputs for inspection or edit shared Model dimensions.\n\nbackBevelDistance (mm)\nbevelDistance (mm)\nheight (mm)\nthickness (mm)\nwidth (mm)\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply dimensions\nEdit dimensions \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 2 / 2\nDimension changes pending\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/09-edit-bevel-draft.png",
+        "sha256": "b44873fd0199af70d158d1d331a7a9327bd0b33835ca3a5e2c9820fcb2f75baf"
+      },
+      "outputsFromText": {},
+      "logCount": 9
+    },
+    {
+      "name": "10-dimension-preview",
+      "at": "2026-10-14T13:28:34.130Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\n\nApply or cancel the preview to change view. Choose Top before previewing.\n\nEdit model dimensions\nNamed dimensions\n\nFour rails share the original dimensions at 0, 90, 180 and 270 degrees around world X. This pattern is terminal; select outputs for inspection or edit shared Model dimensions.\n\nbackBevelDistance (mm)\nbevelDistance (mm)\nheight (mm)\nthickness (mm)\nwidth (mm)\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 6044/1 mm\u00b3\n\nradialCopy1 preview volume: 6044/1 mm\u00b3\n\nradialCopy2 preview volume: 6044/1 mm\u00b3\n\nradialCopy3 preview volume: 6044/1 mm\u00b3\n\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply dimensions\nEdit dimensions \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 2 / 2\nUnapplied draft preview visible\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/10-dimension-preview.png",
+        "sha256": "36980f80018949d004e1d9e4d1e06b24b9ae4aea67bf5fc1ea987e545296659d"
+      },
+      "outputsFromText": {},
+      "logCount": 11
+    },
+    {
+      "name": "11-dimension-applied",
+      "at": "2026-10-14T13:28:34.339Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/11-dimension-applied.png",
+        "sha256": "90d2708a8779eb2c2f4b5c328e35b2fd89dcb35c7de7a4b2365443fe95259263"
+      },
+      "outputsFromText": {},
+      "logCount": 13
+    },
+    {
+      "name": "12-undo",
+      "at": "2026-10-14T13:28:35.889Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 2 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/12-undo.png",
+        "sha256": "acfa024d6e490ab16f6f4a629875e8bd01c0b12d2d57e73f5e969e329daeb644"
+      },
+      "outputsFromText": {},
+      "logCount": 15
+    },
+    {
+      "name": "13-redo",
+      "at": "2026-10-14T13:28:37.404Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/13-redo.png",
+        "sha256": "90d2708a8779eb2c2f4b5c328e35b2fd89dcb35c7de7a4b2365443fe95259263"
+      },
+      "outputsFromText": {},
+      "logCount": 17
+    },
+    {
+      "name": "14-download-requested",
+      "at": "2026-10-14T13:28:37.704Z",
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/14-download-requested.png",
+        "sha256": "7c348f1918d469e29910af5ae31cdcef19f45340697353c96975f70d4ca3c065"
+      },
+      "outputsFromText": {},
+      "logCount": 17
+    }
+  ],
+  "failures": [
+    {
+      "kind": "console-error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "automationFailuresPreserved": [
+    {
+      "kind": "automation-first-failure",
+      "message": "Strict locator matched two replacement confirmation checkboxes; scoped to files panel for rerun."
+    },
+    {
+      "kind": "automation-second-failure",
+      "message": "Expected visible-output chooser did not exist for this model; switched to whole-scene output/pick validation."
+    }
+  ],
+  "downloads": [
+    {
+      "suggestedFilename": "part.cad.json",
+      "path": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/part.cad.json",
+      "sha256": "666958fab01e74fa98fed1d109de4eedc3756cd74ecd6b38738556c1d32ba9dc",
+      "size": 922
+    }
+  ],
+  "picks": [
+    {
+      "role": "part",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "part"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "radialCopy1",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "part"
+        },
+        {
+          "x": 0.5,
+          "y": 0.38,
+          "selected": "part"
+        },
+        {
+          "x": 0.38,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "radialCopy2",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "part"
+        },
+        {
+          "x": 0.5,
+          "y": 0.38,
+          "selected": "part"
+        },
+        {
+          "x": 0.38,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.62,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "selected": "radialCopy2"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "role": "radialCopy3",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "part"
+        },
+        {
+          "x": 0.5,
+          "y": 0.38,
+          "selected": "part"
+        },
+        {
+          "x": 0.38,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.62,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "selected": "radialCopy2"
+        },
+        {
+          "x": 0.5,
+          "y": 0.72,
+          "selected": "radialCopy2"
+        }
+      ],
+      "passed": false
+    },
+    {
+      "role": "radialCopy3",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.38,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.38,
+          "y": 0.5,
+          "selected": "radialCopy2"
+        },
+        {
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.62,
+          "y": 0.5,
+          "selected": "part"
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "selected": "radialCopy2"
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "selected": "radialCopy2"
+        }
+      ],
+      "passed": false
+    },
+    {
+      "role": "radialCopy3",
+      "found": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "selected": "part"
+        },
+        {
+          "x": 0.5,
+          "y": 0.38,
+          "selected": "part"
+        },
+        {
+          "x": 0.38,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.62,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "selected": "radialCopy2"
+        },
+        {
+          "x": 0.5,
+          "y": 0.72,
+          "selected": "radialCopy2"
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "outputViews": [
+    {
+      "name": "all-scene",
+      "webgl2": {
+        "hasCanvas": true,
+        "webgl2": true,
+        "size": {
+          "width": 1210,
+          "height": 756,
+          "clientWidth": 1210,
+          "clientHeight": 756
+        }
+      },
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/07-all-outputs-scene.png",
+        "sha256": "89daa3f5371666db027fa80dbc6cbcd241f6d469767201cc83020f33946c3641"
+      }
+    }
+  ],
+  "timestamps": {
+    "start": "2026-10-14T13:28:05.157Z",
+    "end": "2026-10-14T13:28:40.624Z"
+  },
+  "sourceSha256": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+  "workerConciseAfterApply": [
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "other",
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "sketch",
+        "extrude",
+        "cut",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "other",
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "sketch",
+        "extrude",
+        "cut",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "kind",
+        "binding",
+        "operation",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    }
+  ],
+  "nativeSummaryAfterApply": {
+    "documentId": "cad_model",
+    "revision": 1,
+    "source": "model",
+    "parameters": {
+      "backBevelDistance": 2,
+      "bevelDistance": 1,
+      "height": 24,
+      "thickness": 8,
+      "width": 32
+    },
+    "features": [
+      {
+        "kind": "sketch",
+        "index": 0,
+        "dependencies": []
+      },
+      {
+        "kind": "extrude",
+        "index": 1,
+        "dependencies": [
+          0
+        ]
+      },
+      {
+        "kind": "chamfer",
+        "index": 2,
+        "dependencies": [
+          1
+        ]
+      },
+      {
+        "kind": "chamfer",
+        "index": 3,
+        "dependencies": [
+          2
+        ]
+      },
+      {
+        "kind": "circular-pattern",
+        "index": 4,
+        "dependencies": [
+          3
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "part",
+        "solidId": "m3_kept",
+        "volumeMM3": {
+          "numerator": "6064",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy1",
+        "solidId": "m4_i1_solid",
+        "volumeMM3": {
+          "numerator": "6064",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy2",
+        "solidId": "m4_i2_solid",
+        "volumeMM3": {
+          "numerator": "6064",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy3",
+        "solidId": "m4_i3_solid",
+        "volumeMM3": {
+          "numerator": "6064",
+          "denominator": "1"
+        }
+      }
+    ]
+  },
+  "outputVolumesAfterApply": {
+    "part": "6064/1",
+    "radialCopy1": "6064/1",
+    "radialCopy2": "6064/1",
+    "radialCopy3": "6064/1"
+  },
+  "solidIdsAfterApply": {
+    "part": "m3_kept",
+    "radialCopy1": "m4_i1_solid",
+    "radialCopy2": "m4_i2_solid",
+    "radialCopy3": "m4_i3_solid"
+  },
+  "pickRolesSeen": [
+    "part",
+    "radialCopy1",
+    "radialCopy2",
+    "radialCopy3"
+  ],
+  "freshOpen": {
+    "passed": true,
+    "outputsFromText": {},
+    "screenshot": {
+      "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/14-fresh-open.png",
+      "sha256": "dbc3585256d735287d285a11f24f2505c76c187d72bb16fb3a42f70ac4d5746d"
+    },
+    "textFile": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/14-fresh-open.txt"
+  },
+  "workerConciseFinal": [
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "other",
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "sketch",
+        "extrude",
+        "cut",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "other",
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "sketch",
+        "extrude",
+        "cut",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "kind",
+        "binding",
+        "operation",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "kind",
+        "binding",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data",
+      "keys": [
+        "id",
+        "ok",
+        "text",
+        "summary",
+        "display"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    },
+    {
+      "path": "data.summary",
+      "keys": [
+        "documentId",
+        "revision",
+        "source",
+        "parameters",
+        "features",
+        "outputs"
+      ],
+      "outputNames": [
+        "part",
+        "radialCopy1",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "features": [
+        "sketch",
+        "extrude",
+        "chamfer",
+        "chamfer",
+        "circular-pattern"
+      ]
+    }
+  ],
+  "finalText": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+  "nativeSummaryFinal": {
+    "documentId": "cad_model",
+    "revision": 4,
+    "source": "model",
+    "parameters": {
+      "backBevelDistance": 2,
+      "bevelDistance": 1.5,
+      "height": 24,
+      "thickness": 8,
+      "width": 32
+    },
+    "features": [
+      {
+        "kind": "sketch",
+        "index": 0,
+        "dependencies": []
+      },
+      {
+        "kind": "extrude",
+        "index": 1,
+        "dependencies": [
+          0
+        ]
+      },
+      {
+        "kind": "chamfer",
+        "index": 2,
+        "dependencies": [
+          1
+        ]
+      },
+      {
+        "kind": "chamfer",
+        "index": 3,
+        "dependencies": [
+          2
+        ]
+      },
+      {
+        "kind": "circular-pattern",
+        "index": 4,
+        "dependencies": [
+          3
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "part",
+        "solidId": "m3_kept",
+        "volumeMM3": {
+          "numerator": "6044",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy1",
+        "solidId": "m4_i1_solid",
+        "volumeMM3": {
+          "numerator": "6044",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy2",
+        "solidId": "m4_i2_solid",
+        "volumeMM3": {
+          "numerator": "6044",
+          "denominator": "1"
+        }
+      },
+      {
+        "name": "radialCopy3",
+        "solidId": "m4_i3_solid",
+        "volumeMM3": {
+          "numerator": "6044",
+          "denominator": "1"
+        }
+      }
+    ]
+  },
+  "pass": {
+    "webgl2": true,
+    "fourOutputsVisible": true,
+    "fourNativeOutputs": true,
+    "distinctSolidIds": true,
+    "volume6064AllApply": true,
+    "picksAllOutputs": true,
+    "downloadAndFreshOpen": true
+  },
+  "radial3TargetedScan": {
+    "initial": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nCircular-pattern 01\nOutputs\n4\npart\nradialCopy1\nradialCopy2\nradialCopy3\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on O",
+    "top": {
+      "view": "Top",
+      "seen": [
+        "part",
+        "radialCopy1",
+        "radialCopy2"
+      ],
+      "count": 66,
+      "radial3": [],
+      "points": [
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.25,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.25,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.25,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.25,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.25,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.2917,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.2917,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.2917,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.2917,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.2917,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.3333,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.3333,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.3333,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.3333,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.3333,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.375,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.375,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.375,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.375,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.375,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Top",
+          "x": 0.375,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.625,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.375,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.625,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.375,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.625,
+          "y": 0.5833,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.4167,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.4583,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5417,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Top",
+          "x": 0.5833,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        }
+      ],
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/radial3-scan-top.png",
+        "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+      }
+    },
+    "iso": {
+      "view": "Isometric",
+      "seen": [
+        "radialCopy1",
+        "part",
+        "radialCopy2",
+        "radialCopy3"
+      ],
+      "count": 66,
+      "radial3": [
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.5833,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.625,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.6667,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.6667,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.7083,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.7083,
+          "selected": "radialCopy3"
+        }
+      ],
+      "points": [
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.25,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.25,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.2917,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.2917,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.2917,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.2917,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.3333,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.3333,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.3333,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.3333,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.3333,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.375,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.375,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.375,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.375,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.375,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.4167,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.4167,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.4167,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.4167,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.4167,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.625,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.6667,
+          "y": 0.4167,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.4583,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.4583,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.4583,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.4583,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.625,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.6667,
+          "y": 0.4583,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.375,
+          "y": 0.5,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.5,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.5,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.5,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.625,
+          "y": 0.5,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.3333,
+          "y": 0.5417,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.375,
+          "y": 0.5417,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.5417,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.5417,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.5417,
+          "selected": "radialCopy1"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.5417,
+          "selected": "part"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.3333,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.375,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.5833,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.5833,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.375,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.625,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.625,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4167,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.6667,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.6667,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.6667,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.4583,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5,
+          "y": 0.7083,
+          "selected": "radialCopy2"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5417,
+          "y": 0.7083,
+          "selected": "radialCopy3"
+        },
+        {
+          "view": "Isometric",
+          "x": 0.5833,
+          "y": 0.7083,
+          "selected": "radialCopy3"
+        }
+      ],
+      "screenshot": {
+        "file": "/private/tmp/barocss-issue-2011-physical-22366/output/issue-2011-physical/radial3-scan-isometric.png",
+        "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+      }
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "output/issue-2011-physical/00-initial-worker-tail.json",
+      "size": 169554,
+      "sha256": "19b5c8639899ec428829ee431f2a68c6ca73b55f84a4bbbeb11ca3f680bfdc95"
+    },
+    {
+      "path": "output/issue-2011-physical/00-initial.png",
+      "size": 51228,
+      "sha256": "76a3ed83a5801b5a6cf37500d5e1ce95f36e79ad91499889ac2fd9b0484eaef7"
+    },
+    {
+      "path": "output/issue-2011-physical/00-initial.txt",
+      "size": 402,
+      "sha256": "8eefc3f1d5b5ae404e482088951752258cba63a71e1b4f5c2a766d1f0da449d6"
+    },
+    {
+      "path": "output/issue-2011-physical/01-open-exact-source-worker-tail.json",
+      "size": 283377,
+      "sha256": "66b524cc765b9dd650edea7334a661f5cda26f8cdcc1ebe84e04f5cf5fc46bf0"
+    },
+    {
+      "path": "output/issue-2011-physical/01-open-exact-source.png",
+      "size": 123753,
+      "sha256": "ed1ab175972896660c71f855addc0d5b66c8913c96f8c0c5f918a9e0c17d7462"
+    },
+    {
+      "path": "output/issue-2011-physical/01-open-exact-source.txt",
+      "size": 1156,
+      "sha256": "88488972fb5b5e474e42d204aa40142bf82010515b586ce91c6cee46aefcfc1b"
+    },
+    {
+      "path": "output/issue-2011-physical/02-select-feature-3-worker-tail.json",
+      "size": 283377,
+      "sha256": "66b524cc765b9dd650edea7334a661f5cda26f8cdcc1ebe84e04f5cf5fc46bf0"
+    },
+    {
+      "path": "output/issue-2011-physical/02-select-feature-3.png",
+      "size": 125212,
+      "sha256": "03abedfa0278a003ba4a77ea24160c27b833e18e690cc6dbea3f4c7127efef67"
+    },
+    {
+      "path": "output/issue-2011-physical/02-select-feature-3.txt",
+      "size": 1150,
+      "sha256": "dc259b79084cec5c971824faa6b6049057ebfa8471536e475f1ba715ded94b66"
+    },
+    {
+      "path": "output/issue-2011-physical/03-circular-panel-worker-tail.json",
+      "size": 283377,
+      "sha256": "66b524cc765b9dd650edea7334a661f5cda26f8cdcc1ebe84e04f5cf5fc46bf0"
+    },
+    {
+      "path": "output/issue-2011-physical/03-circular-panel.png",
+      "size": 124810,
+      "sha256": "eb123d332e7eaec542090115585d20708818ec015e5ab68fe15baac5f566a166"
+    },
+    {
+      "path": "output/issue-2011-physical/03-circular-panel.txt",
+      "size": 1559,
+      "sha256": "65db7384dc36ba504c9ecb700dfcff9c4d92bd6b00132434ba6066750391d9f9"
+    },
+    {
+      "path": "output/issue-2011-physical/04-preview-ready-worker-tail.json",
+      "size": 746448,
+      "sha256": "0006a3c2583fc426b99df80245d71ff4d28a6bcc133493da07924b50c1565c4e"
+    },
+    {
+      "path": "output/issue-2011-physical/04-preview-ready.png",
+      "size": 152367,
+      "sha256": "19762d8f331b71e37da59dceda226dc026589147ef3f64941f76c05bff36b110"
+    },
+    {
+      "path": "output/issue-2011-physical/04-preview-ready.txt",
+      "size": 1919,
+      "sha256": "c974d0101e686290161c4be93b20911c7213418cbf185f53766960d7d13907a7"
+    },
+    {
+      "path": "output/issue-2011-physical/05-apply-accepted-worker-tail.json",
+      "size": 748618,
+      "sha256": "c00ea5b63a1a94286c8348af2ee3626de02b8ae9e2dcfeb3500334f3f533f0bd"
+    },
+    {
+      "path": "output/issue-2011-physical/05-apply-accepted.png",
+      "size": 54006,
+      "sha256": "4f01dced4a7bdcdc9a09326f95f33dea269b5b93f67a1fc97e667461cbb70c28"
+    },
+    {
+      "path": "output/issue-2011-physical/05-apply-accepted.txt",
+      "size": 435,
+      "sha256": "89df7eedd3a48ca64ea124a6f64c2af36f756e49ababbee61a0127102e1e9a96"
+    },
+    {
+      "path": "output/issue-2011-physical/06-inspect-output-volumes-worker-tail.json",
+      "size": 748618,
+      "sha256": "c00ea5b63a1a94286c8348af2ee3626de02b8ae9e2dcfeb3500334f3f533f0bd"
+    },
+    {
+      "path": "output/issue-2011-physical/06-inspect-output-volumes.png",
+      "size": 74779,
+      "sha256": "61bd418b9fc31bfd26f17cae9eca05131f240257037e6c8e8f1d5cb59bca4aa5"
+    },
+    {
+      "path": "output/issue-2011-physical/06-inspect-output-volumes.txt",
+      "size": 675,
+      "sha256": "858f62eaf4f731bf400dcd3734a9868d7196b4578a477a2dae047f36fbb06732"
+    },
+    {
+      "path": "output/issue-2011-physical/07-all-outputs-scene.png",
+      "size": 70597,
+      "sha256": "89daa3f5371666db027fa80dbc6cbcd241f6d469767201cc83020f33946c3641"
+    },
+    {
+      "path": "output/issue-2011-physical/08-output-selection-after-picks-worker-tail.json",
+      "size": 748618,
+      "sha256": "c00ea5b63a1a94286c8348af2ee3626de02b8ae9e2dcfeb3500334f3f533f0bd"
+    },
+    {
+      "path": "output/issue-2011-physical/08-output-selection-after-picks.png",
+      "size": 74901,
+      "sha256": "0541ad267e5bbd209cd89daed03c3a675da1ed396828511d8aa607cce9b2ce9e"
+    },
+    {
+      "path": "output/issue-2011-physical/08-output-selection-after-picks.txt",
+      "size": 675,
+      "sha256": "858f62eaf4f731bf400dcd3734a9868d7196b4578a477a2dae047f36fbb06732"
+    },
+    {
+      "path": "output/issue-2011-physical/09-edit-bevel-draft-worker-tail.json",
+      "size": 748618,
+      "sha256": "c00ea5b63a1a94286c8348af2ee3626de02b8ae9e2dcfeb3500334f3f533f0bd"
+    },
+    {
+      "path": "output/issue-2011-physical/09-edit-bevel-draft.png",
+      "size": 88707,
+      "sha256": "b44873fd0199af70d158d1d331a7a9327bd0b33835ca3a5e2c9820fcb2f75baf"
+    },
+    {
+      "path": "output/issue-2011-physical/09-edit-bevel-draft.txt",
+      "size": 845,
+      "sha256": "260bcece127e1511c5be6fe1b601ab47bbb7e50d04e1a1dd22819f75616883b1"
+    },
+    {
+      "path": "output/issue-2011-physical/10-dimension-preview-worker-tail.json",
+      "size": 1209809,
+      "sha256": "48a7e751ee09c497955cf7cb4e4ba2173dd99d9c503329c8c80c2f6a6011f73c"
+    },
+    {
+      "path": "output/issue-2011-physical/10-dimension-preview.png",
+      "size": 115404,
+      "sha256": "36980f80018949d004e1d9e4d1e06b24b9ae4aea67bf5fc1ea987e545296659d"
+    },
+    {
+      "path": "output/issue-2011-physical/10-dimension-preview.txt",
+      "size": 1194,
+      "sha256": "56e794dc8e553c34e69766afe3c8ec89bc63dd615e5dac56eb8b863f5f658a57"
+    },
+    {
+      "path": "output/issue-2011-physical/11-dimension-applied-worker-tail.json",
+      "size": 1210891,
+      "sha256": "f2126e1644a1d275193fa9b98db0aa07e4fdd06bd4c1b78f6a7e5d3c7fc39b62"
+    },
+    {
+      "path": "output/issue-2011-physical/11-dimension-applied.png",
+      "size": 54208,
+      "sha256": "90d2708a8779eb2c2f4b5c328e35b2fd89dcb35c7de7a4b2365443fe95259263"
+    },
+    {
+      "path": "output/issue-2011-physical/11-dimension-applied.txt",
+      "size": 435,
+      "sha256": "09672873096e6d4b36ee35d2a07a9a84b37ae0f45af78c8aa0dd1d535226f3bf"
+    },
+    {
+      "path": "output/issue-2011-physical/12-undo-worker-tail.json",
+      "size": 1671267,
+      "sha256": "6dd02d24861170332c3a6906e8987d751053e62bcd7a42700ba6e8d4097fc99e"
+    },
+    {
+      "path": "output/issue-2011-physical/12-undo.png",
+      "size": 54232,
+      "sha256": "acfa024d6e490ab16f6f4a629875e8bd01c0b12d2d57e73f5e969e329daeb644"
+    },
+    {
+      "path": "output/issue-2011-physical/12-undo.txt",
+      "size": 435,
+      "sha256": "b2a777130e21408ca64822b4290d2f1f8e4895705d0075bfb2f37cbff72accc7"
+    },
+    {
+      "path": "output/issue-2011-physical/13-redo-worker-tail.json",
+      "size": 2131906,
+      "sha256": "a933344886cdde1e928717441f4af1e948c291168ccb4ef5ad3c5cf86c382ccf"
+    },
+    {
+      "path": "output/issue-2011-physical/13-redo.png",
+      "size": 54208,
+      "sha256": "90d2708a8779eb2c2f4b5c328e35b2fd89dcb35c7de7a4b2365443fe95259263"
+    },
+    {
+      "path": "output/issue-2011-physical/13-redo.txt",
+      "size": 435,
+      "sha256": "09672873096e6d4b36ee35d2a07a9a84b37ae0f45af78c8aa0dd1d535226f3bf"
+    },
+    {
+      "path": "output/issue-2011-physical/14-download-requested-worker-tail.json",
+      "size": 2131906,
+      "sha256": "a933344886cdde1e928717441f4af1e948c291168ccb4ef5ad3c5cf86c382ccf"
+    },
+    {
+      "path": "output/issue-2011-physical/14-download-requested.png",
+      "size": 129574,
+      "sha256": "7c348f1918d469e29910af5ae31cdcef19f45340697353c96975f70d4ca3c065"
+    },
+    {
+      "path": "output/issue-2011-physical/14-download-requested.txt",
+      "size": 1212,
+      "sha256": "350381825b298330cf51a8877f474cfc9bce7e1dd16a228c8dedd0796e22a065"
+    },
+    {
+      "path": "output/issue-2011-physical/14-fresh-open.png",
+      "size": 132543,
+      "sha256": "dbc3585256d735287d285a11f24f2505c76c187d72bb16fb3a42f70ac4d5746d"
+    },
+    {
+      "path": "output/issue-2011-physical/14-fresh-open.txt",
+      "size": 1212,
+      "sha256": "887d2b5bb7d74937c85d5f06e856499bbdad869bfab687fe823c6174b0f5da95"
+    },
+    {
+      "path": "output/issue-2011-physical/after-apply-worker-full.json",
+      "size": 748618,
+      "sha256": "c00ea5b63a1a94286c8348af2ee3626de02b8ae9e2dcfeb3500334f3f533f0bd"
+    },
+    {
+      "path": "output/issue-2011-physical/failure-state-worker-tail.json",
+      "size": 748566,
+      "sha256": "f289019542989c2fc5033db65cbd1023e7bde6fe75d24de410b7b82001fd166c"
+    },
+    {
+      "path": "output/issue-2011-physical/failure-state.png",
+      "size": 99744,
+      "sha256": "ff16aaa40da479244ee5ee70f284c5f9b34f1ad6ca82d6a3d50c38297e3320d3"
+    },
+    {
+      "path": "output/issue-2011-physical/failure-state.txt",
+      "size": 1194,
+      "sha256": "cc37355a23ae6fcada83635d41b7e61ad1a2ec5ee5de96746e5c47b09d26b5c1"
+    },
+    {
+      "path": "output/issue-2011-physical/issue-2011-physical-report.json",
+      "size": 69886,
+      "sha256": "ad59c8c3642a9c4b89f3cd456e7e78b29a00e3c69b0a23b6696e69d8b35cb2b4"
+    },
+    {
+      "path": "output/issue-2011-physical/part.cad.json",
+      "size": 922,
+      "sha256": "666958fab01e74fa98fed1d109de4eedc3756cd74ecd6b38738556c1d32ba9dc"
+    },
+    {
+      "path": "output/issue-2011-physical/pixel-stats.json",
+      "size": 1118,
+      "sha256": "f1a6660a563552e3ee5a55a08c81d9bae49be793599fd692ec21e1c5440c454d"
+    },
+    {
+      "path": "output/issue-2011-physical/radial3-pick-scan.json",
+      "size": 17898,
+      "sha256": "43802e1764bfa31d5a3b7773c0593764909802f3ae64ebbcea4a4d50b5f10386"
+    },
+    {
+      "path": "output/issue-2011-physical/radial3-scan-isometric.png",
+      "size": 131483,
+      "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+    },
+    {
+      "path": "output/issue-2011-physical/radial3-scan-top.png",
+      "size": 131483,
+      "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8"
+    },
+    {
+      "path": "output/issue-2011-physical/source-rail.json",
+      "size": 686,
+      "sha256": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+    }
+  ],
+  "pixelStats": [
+    {
+      "file": "output/issue-2011-physical/05-apply-accepted.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "4f01dced4a7bdcdc9a09326f95f33dea269b5b93f67a1fc97e667461cbb70c28",
+      "sampleUnique": 133,
+      "sampleNonBlackWhite": 19999,
+      "sampleCount": 20000
+    },
+    {
+      "file": "output/issue-2011-physical/07-all-outputs-scene.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "89daa3f5371666db027fa80dbc6cbcd241f6d469767201cc83020f33946c3641",
+      "sampleUnique": 215,
+      "sampleNonBlackWhite": 19999,
+      "sampleCount": 20000
+    },
+    {
+      "file": "output/issue-2011-physical/radial3-scan-isometric.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "192258608b73058147bcf9901944d9afb071c329c56513b7e40dcfc2610c04e8",
+      "sampleUnique": 358,
+      "sampleNonBlackWhite": 19999,
+      "sampleCount": 20000
+    },
+    {
+      "file": "output/issue-2011-physical/14-fresh-open.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "dbc3585256d735287d285a11f24f2505c76c187d72bb16fb3a42f70ac4d5746d",
+      "sampleUnique": 357,
+      "sampleNonBlackWhite": 19999,
+      "sampleCount": 20000
+    }
+  ]
+}
