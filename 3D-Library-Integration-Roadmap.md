@@ -3585,7 +3585,7 @@ Current global source/emitted/type/UI/SaveOpen/recovery/context/lifetime accepta
 
 ## Native delivery — fixed 57ad0fd0
 
-1 native delivery scope(s) were adopted once after [previous checkpoint](https://github.com/barocss/barocss/issues/1254#issuecomment-6161647412). Full actual SHAs were sent immediately to authors and Planner. Tool delivery is distinct from recipient acknowledgment.
+1 native delivery scope(s) were adopted once after [previous checkpoint](https://github.com/barocss/barocss/issues/1254#issuecomment-6161647412). Full actual SHA was sent immediately to the Manual author. The former Planner notice failed because its thread was archived. No archived thread was resumed, and no recipient acknowledgment is claimed.
 
 Tracked continuation: **238 adopted scopes / 191 distinct bounded CLOSED Issues / 521 rows**, with 340 deliveries since02bf0206 and 272 sincec07e56a2.
 
