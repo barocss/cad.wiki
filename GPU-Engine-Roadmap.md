@@ -1,5 +1,7 @@
 # Review G1/G3 execution — 2026-10-15
 
+EngineUV G3 continuation: [bounded pre-code contract](GPU-EngineUV-Shared-Claim-Contract), existing #1184, READY on native 7ce5aab8. This is one further public route; no Integration, physical or consumer acceptance inferred.
+
 Native Surface UV01 G3 continuation: [bounded shared Canvas/context claim contract](GPU-Native-UV01-Shared-Claim-Contract), **NATIVE SOFTWARE COMPLETE** at clean 34896499 -> **7ce5aab83ebcdf48a362b0eaacce220c580e1785**; [#1574 receipt](https://github.com/barocss/barocss/issues/1574#issuecomment-6172270714). Build/lint exit 0 and one registered original-source/public-API software graph 17/0 after the recorded test-harness device-loss-promise repair. Integration must adopt shared-light 34896499 before child 7ce5aab8. Native UV01 source/identity and public API stay unchanged; integrated, consumer, physical and publication evidence are pending. Other public specialized WebGPU routes remain uncoordinated with this shared claim, so the review G3 migration is not globally closed.
 
 Current source inspected at **c0cf5f8618cff5e06dbf2261401235d7e33d736d**, newer than forwarded86624b25; relevant reviewed paths unchanged fromc997a35b. Read [common review](CAD-GPU-Engine-Review-2026-10-14) as evidence, not permission to replace working kernels or duplicate producer APIs.
