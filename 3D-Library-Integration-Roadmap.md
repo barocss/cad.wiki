@@ -55,6 +55,8 @@ Actual GitHub develop observed: `ad81470fb29827ea074c193e53aba3fd299185a2`. [PR 
 
 Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 remains held for original-fixture Native acceptance and required CI.
 
+[PR #1972](https://github.com/barocss/barocss/pull/1972) is OPEN; normal auto-merge requested on reviewed updated head `239270abe81070903bdda4ebd7d7fb4e5023683f`; protected CI pending. Original native `27095ae54c9ecda982d16faf4fc8b3b427b53dc5` → `c43edf67a1a03a2efd0d89be3f564222e8217f7e`, ONE commit/TWO disjoint GPU render-pass/test paths, reuses the existing standard linear-to-sRGB encoder on admitted background values with alpha1. Original source values and native power2.2/direct-background routes remain intact. Latest1970 dependency and both native child blobs are preserved. First native GPU build/lint and five local emitted structural controls passed; no physical pixels/adapter/device/loss proof follows. #1183/#1512 remain OPEN.
+
 Completed published leaves were reconciled separately from the historical local continuation:
 
 | Issue | Existing GitHub adoption | Completion receipt |
