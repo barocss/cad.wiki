@@ -19,7 +19,7 @@ Current source inspected at **c0cf5f8618cff5e06dbf2261401235d7e33d736d**, newer 
 | engine-webgpu-session / engine-webgpu-canvas-once | Existing context claim consumed; native light conflict joins same module | Existing generic public33f0/resize200e adoption and exact consumer/API support |
 | native-directional-light-webgpu-viewport | Shared Canvas reservation + context claim; original/profile/gamma/format/deadline unchanged | Sole Integration adopts34896499; actual same-target owner/conflict/loss proof |
 | native-point-light-webgpu-viewport | Same shared custody; no foreign unconfigure on failed acquisition | Same adoption/physical gate |
-| webgpu-primitive-viewport | PLANNED: shared claim not yet joined | Freeze `webgpu` / `webgl2` / `auto` startup fallback ownership, double cleanup and device-loss behavior before code |
+| webgpu-primitive-viewport | [PLANNED #1512 contract](GPU-Primitive-Shared-Claim-Preparation): shared claim not yet joined | Freeze `webgpu` / `webgl2` / `auto` fallback ownership, context configuration/double cleanup and loss token lifetime before code |
 | engine-uv-webgpu-viewport | Native b3158e4d shared Canvas/context claim; software5/0 | Integration serial adoption, then physical/consumer proof |
 | multi-surface-webgpu-viewport | Native 76bfaa7a shared Canvas/context claim; software18/0 | Integration serial adoption, then physical/consumer proof |
 | native-surface-uv01-webgpu-viewport | Native 7ce5aab8 shared Canvas/context claim; software17/0 | Integration serial adoption, then physical/consumer proof |
