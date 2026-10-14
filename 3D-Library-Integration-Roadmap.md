@@ -51,7 +51,7 @@ Check exact immutable ranges/owned paths/current bases/dirty overlap/real depend
 <!-- root-loader-continuation-20261014:start -->
 ## Current delivery and Loader original validation — 2026-10-14
 
-GitHub develop observed: `d86f39b1b1def3b8785e57c90c5dbd9b6cd3ae5f`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
+GitHub develop observed: `95f4de93e8e6adedd0d2c96ad097fb6b4e2aa7fb`. The historical local57ad0fd0 checkout and its238/191/521 continuation counters remain separate.
 
 ### Newest GitHub progress
 
@@ -60,10 +60,13 @@ GitHub develop observed: `d86f39b1b1def3b8785e57c90c5dbd9b6cd3ae5f`. The histori
 | [PR #1980](https://github.com/barocss/barocss/pull/1980) | Other CAD owner merged cardinal Native circular pattern at `e66ff338b9af6d30a35e25a5572960117d938114`; #1979 auto CLOSED. | #534/#551 and physical Editor/GPU acceptance remain separate. |
 | [PR #1982](https://github.com/barocss/barocss/pull/1982) | Root merged CAD app lint repair at `d86f39b1b1def3b8785e57c90c5dbd9b6cd3ae5f`; exact final-head full CI passed. [#1978](https://github.com/barocss/barocss/issues/1978#issuecomment-6163297311) CLOSED. | PR #1954 needs its own fresh full CI. |
 | [#1977](https://github.com/barocss/barocss/issues/1977#issuecomment-6163182255) | CLOSED after exact `845ce608` CI and actual headed browser create 17.5×5, edit 6/16, Undo/Redo, accepted Download and fresh-process Open with byte-identical native file. | Broader manufacturing/device/browser goals remain open. |
-| [PR #1954](https://github.com/barocss/barocss/pull/1954) | Updated to head `d15a4751af5c85dbb5346ac379e5825d2b2ec06b` on `d86f39b1`; all Loader package/workflow bytes match validated head `2003b941`. | Fresh mandatory full CI and normal merge PENDING. Original four-file validation already PASS and is not replayed. |
-| [PR #1981](https://github.com/barocss/barocss/pull/1981) | GPU native device-loss/readback/session adoption updated to `18c9a55abbf7d6e9d82f66cd940a44aeab9a377c`; all GPU package bytes match native `5ab9e4bd`, registered structural tests157 PASS. | Fresh required affected CI and normal merge PENDING; #1183/#1512 physical/public goals stay OPEN. |
+| [#1971](https://github.com/barocss/barocss/issues/1971#issuecomment-6163460562) | CLOSED after source-pinned Chrome physical Pocket command, edits, Undo/Redo, accepted file Download and fresh Open; native volumes 5632/5376/3840/4224 mm³ and visible cavity recorded. | #1974 presentation, #1867 preset matrix and manufacturing acceptance remain separate. |
+| [#1974](https://github.com/barocss/barocss/issues/1974#issuecomment-6163532448) | CLOSED after source-pinned Top/Isometric real pixels and original native rim/floor/wall face picks, resized wall pick, edits, Undo/Redo and fresh Open. | #1867 preset matrix, quantitative readback and metrology remain separate. |
+| [PR #1954](https://github.com/barocss/barocss/pull/1954) | Updated to head `d15a4751af5c85dbb5346ac379e5825d2b2ec06b` on `d86f39b1`; all Loader package/workflow bytes match validated head `2003b941`. Targeted Loader check PASS. | Mandatory full CI failed on tracked Render Editor app lint, now [#1985](https://github.com/barocss/barocss/issues/1985). Fix, rerun full CI, then normal merge. Original four-file validation already PASS and is not replayed. |
+| [PR #1981](https://github.com/barocss/barocss/pull/1981) | Root normally merged GPU native device-loss/readback/session adoption at `95f4de93e8e6adedd0d2c96ad097fb6b4e2aa7fb`; final-head affected CI PASS, GPU package bytes match native `5ab9e4bd`, registered structural tests157 PASS. | #1183/#1512 physical/public goals stay OPEN. |
+| [PR #1987](https://github.com/barocss/barocss/pull/1987) | Render Editor tracked app lint repair for #1985, source `540a1ce3`, final head `d5526a7e` on `95f4de93`; 66 errors to zero, original40 warnings retained, app build PASS, independent review no blocker. | Mandatory full CI and normal auto-merge PENDING; then update #1954 and rerun its full gate. |
 
-The former Planner chat is archived; it was not resumed for these notices. Neither pending PR is counted as a develop merge. Root is the serial GitHub writer for these two PRs.
+The former Planner chat is archived; it was not resumed for these notices. Pending PR #1954 and PR #1987 are not counted as develop merges. Root is the serial GitHub writer for these PRs.
 
 ### Completed normal merges
 
@@ -78,7 +81,7 @@ Actual merge SHAs were sent to GPU and CAD immediately. Message-tool delivery do
 
 Exact head `2003b941d43f30b488eacc621ff04f0ab6744abf` was checked in an isolated checkout. All four authentic original files retain their fixed SHA256 and2,189,519 total bytes. Original preflight, four Native parse/read successes, three authoritative-data mutation refusals and thirteen early guards passed. Actual required retry exit0 took81.14s; the interrupted first attempt remains INCONCLUSIVE, with no product repair or fixture regeneration. CAD/Loader builds, codec and both declaration contracts passed. The runner uses emitted Interop plus bundled actual CAD SOURCE; it does not establish no-source publishConfig parity.
 
-[Validation receipt](https://github.com/barocss/barocss/pull/1954#issuecomment-6162579235). Targeted Loader CPU/types38521964978 succeeded. Its prior mandatory full CI38521964825 failed because workspace manifest changes require all application lint: CAD app227 errors/164 warnings. [#1978](https://github.com/barocss/barocss/issues/1978#issuecomment-6163297311) repaired that tracked app debt through PR #1982 without weakening rules or coverage. PR1954's new head is running its own required CI; the prior focused success does not replace that gate. Full #1543 still requires its remaining SOURCE/emitted/signed-file/fresh-process/saved-audit acceptance.
+[Validation receipt](https://github.com/barocss/barocss/pull/1954#issuecomment-6162579235). Targeted Loader CPU/types38521964978 succeeded. Its prior mandatory full CI38521964825 failed because workspace manifest changes require all application lint: CAD app227 errors/164 warnings. [#1978](https://github.com/barocss/barocss/issues/1978#issuecomment-6163297311) repaired that tracked app debt through PR #1982 without weakening rules or coverage. PR1954's new full CI38529137585 then passed CAD app lint and failed on Render Editor app lint with66 errors/40 warnings. [#1985](https://github.com/barocss/barocss/issues/1985) tracks that repair. The focused Loader success does not replace the required full gate. Full #1543 still requires its remaining SOURCE/emitted/signed-file/fresh-process/saved-audit acceptance.
 
 ### Completed Issue reconciliation
 
