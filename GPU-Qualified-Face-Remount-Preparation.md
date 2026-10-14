@@ -1,3 +1,7 @@
+# QualifiedFace -> PrimitiveViewport: native explicit boundary implemented
+
+Current native **8dd8f8a805255902805ff44ae0b43924af3ff0ba** implements the exact [public contract](GPU-Qualified-Face-Primitive-Handoff-Contract). Teardown and complete first-mount dependencies are on develop a82d8a99. GPU build/lint0 and emitted renderer/API software flow13/0. Integration adoption pending; Viewer1913 default atomic refusal remains. Existing1375 saved material cross-runtime IR mismatch is independently unresolved and still refuses strictly before retirement. Other families, cross-family atomic rollback, legacy global ownership, consumer policy and physical GPU evidence remain unsupported or pending. Historical PLANNED text below records the decisions before this implementation; it is not the current dependency gate.
+
 # QualifiedFace→PrimitiveViewport boundary — #1922 PLANNED
 
 ## Actual need and current producer receipts

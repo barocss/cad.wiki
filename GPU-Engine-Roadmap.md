@@ -1,3 +1,7 @@
+# Current GPU1922 explicit family transition — native software complete
+
+**a82d8a99 -> 8dd8f8a805255902805ff44ae0b43924af3ff0ba**, one commit / six GPU paths. QualifiedFace -> PrimitiveViewport explicit dispose-remount provider, source/geometry/shader preflight before retirement, captured lifecycle, exact staged outcome and retained CPU originals. Build/lint0 and one emitted renderer/API graph13/0 on structural driver transport. [Contract](GPU-Qualified-Face-Primitive-Handoff-Contract). Sole Integration adoption and Viewer1913 explicit consumer choice pending; no default atomic transition, global ownership, same-context hardware pixels/loss/resources or publication claimed. Existing1375 first-mount API is adopted; saved cross-runtime material IR mismatch remains its separate open gate. GPU does not duplicate that implementation or relax validation.
+
 # Own GPU engine roadmap — Three.js capability horizon
 
 ## Native QualifiedFace teardown prerequisite complete — #1922 / 2026-10-14
