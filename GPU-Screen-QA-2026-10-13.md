@@ -301,3 +301,23 @@ Downloaded file: [part.cad.json](https://raw.githubusercontent.com/wiki/barocss/
 | fresh-open-dimensions.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/cad-authoring-f7db10ea/fresh-open-dimensions.png) |
 
 Both sessions reported only favicon404. Early captures during computation are retained in the receipt and do not prove accepted results. File chooser control used Playwright automation, not manual OS-dialog interaction. This case excludes STL, device-loss, preview, numerical certification and release acceptance. The three feature commits were adopted directly; [PR #1956](https://github.com/barocss/barocss/pull/1956) is the related Save/STL guide and receives a bounded Save/Open evidence note.
+
+## Headed top-entry pocket workflow at `f7db10ea` (#1867/#1826, PR #1910)
+
+Execute Tester ran the adopted repository browser flow on clean GitHub develop commit `f7db10ea1fee31b7e1a450d25614cef9697a1743`. Node22.22.0, headed Google Chrome155.0.8059.40, source-mode Vite URL `http://127.0.0.1:52386/#/model`. Default Playwright browser launch was UNRUN because its expected binary was absent. Retrying with installed Chrome executed all seven stages without product source edits or page exceptions. The affected app type/build command passed, with module-directive and chunk-size warnings.
+
+**PASSED_BROWSER for the finite workflow; visual cavity acceptance remains PARTIAL.** Preset selected `part` and retained native outputs part/plate/tool. Depth4→6 changed reported part volume5632→5376 mm³. Undo/Redo restored exact accepted source hashes and respective volumes. The two-body8/0/24 edit refused and retained accepted source5376. One physical download contained738 bytes, SHA-256 `3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007`. Cold-context filechooser staging did not replace geometry; explicit Open selected tool initially, and explicit part reselection restored part. Re-edit depth5 gave5504 mm³. Malformed UTF-8 and262145-byte selection refused while retaining accepted source and volume.
+
+The script reads actual downloaded disk bytes and stages those bytes through the filechooser buffer in the cold context. A separate same-source headed browser downloaded depth6 again; identical738-byte bytes are retained below. That supplemental browser reported actual WebGL2 on ANGLE Metal Apple M3 Max and sampled GL error0; only favicon404 occurred. Adapter sampling was not built into the original seven-stage flow.
+
+[Public receipt, steps and hashes](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/receipt.json) · [Actual retained download](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/part.cad.json).
+
+| State | Evidence |
+| --- | --- |
+| baseline.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/baseline.png) |
+| depth-6.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/depth-6.png) |
+| refused-two-body.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/refused-two-body.png) |
+| cold-reedit-5.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/cold-reedit-5.png) |
+| supplemental-download.png | [PNG](https://raw.githubusercontent.com/wiki/barocss/barocss/evidence/gpu-screen-qa-2026-10-14/top-pocket-f7db10ea/supplemental-download.png) |
+
+The default camera screenshots show a filled outer silhouette and do not expose the cavity. This run therefore does not complete #1867/#1826/#1803. Quantitative pixel retention on refusal, cavity/window discrimination, manual OS file-dialog use, fresh dependency installation, emitted-package browser consumption, device-loss and resource-count acceptance remain OPEN or UNRUN. Product code was not edited.
