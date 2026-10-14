@@ -1,0 +1,943 @@
+{
+  "result": "PASS_BOUNDED",
+  "dateKST": "2026-10-14",
+  "issue": 1966,
+  "source": {
+    "repo": "https://github.com/barocss/barocss",
+    "sha": "4f4c1cb3fc0bd1b395a6de15de434d8eaeb234a4",
+    "independentCleanCheckout": true,
+    "productEdits": 0,
+    "sourceMapping": {
+      "head": "4f4c1cb3fc0bd1b395a6de15de434d8eaeb234a4",
+      "clean": true,
+      "mapping": "Vite source-default workspace imports; CAD_EDITOR_COMPILED_MAP omitted. Observed browser timing URLs contain own source files. Timing sample capped at250; not a complete build graph.",
+      "observedResourceCount": 250,
+      "observedOwnSourceCount": 220,
+      "observedOwnDistCount": 0,
+      "observedOwnSourceURLs": [
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/styles.css",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/index.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/index.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/index.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/types.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/lib/utils.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/viewport.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/inspector.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/curve-interval.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/surface-knot.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/curve-knot.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/surface-isocurve.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/nurbs-loft-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/surface-region.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/curve-split.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/use-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/surface-split.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/feature-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/assembly-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/use-feature-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/export-review.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/body-rename.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/geometry-analysis.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/driving-sketch-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/solid-split-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/prism-feature-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/react/modeling-editor.tsx",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/feature-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/loft-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/assembly-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/driving-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/split-session.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/prism-feature-controller.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/prism-feature-scene.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad-editor/src/modeling-controller.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/types.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/math.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/iges.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/packet.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/extrusion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/boundary.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/derivatives.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/adjacency.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/box-shell.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/orthogonal-adjacency.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/box-solid.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/model-compiler.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-profile.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-arc.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-rectangle-extrusion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-rectangle-feature-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-linear-sketch.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-region.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-planar-face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-shell-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-shell.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-ray-query.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-planar-face-hole.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-planar-face-hole-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-shell-hole-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-shell-hole.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-hole-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-polygon-prism-shell-hole-ray-query.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-sketch-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/workplane-sketch-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-circle-planar-face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-arc-sketch-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-circle-planar-face-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-circle-prism-shell.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-circle-prism-shell-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-circle-prism-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/sketch-circle-feature-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/sketch-rectangle-feature-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/driven-sketch-circle-feature-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/z-axis-revolved-surface.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/z-axis-revolve-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/z-axis-revolve-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/compatible-ruled-surface.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-knot-insertion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-control-net.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-isocurve.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-knot-insertion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-parameter-split.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-parameter-split.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-control-polygon.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/bezier-curve-degree-elevation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-bezier-axis-degree-elevation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/rational-ruled-surface.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/degree-matched-bezier-ruled.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-plate-circular-hole.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-plate-circular-hole-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-plane-cylinder-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-plane-cylinder-clipped.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-curve-plane-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-multispan-curve-plane.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-plane-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-coincident-plane-clip.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-curve-line-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-loop-clip.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face-holes.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face-holes-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face-holes-ray.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-convex-planar-face-holes-preview.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-adaptive-sampling.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-join.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-reversal.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-interval-extraction.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-region.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-refinement.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-axis-reversal.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-adaptive-sampling.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-bezier-spans.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-document-reference.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-document-compatibility.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-document-export.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/own-cubic-curve-plane-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-cubic-plane-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-control-polygon.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-wide-reversal.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-document-bounds.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/three-section-loft.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-curve-arc-length.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-surface-area.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-assembly-instance-point.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-assembly.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-assembly-members.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/cad-assembly-part-replacement.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean-mesh.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean-extrusion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean-extrusion-mesh.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/boolean-extrusion-feature-graph-serde.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/boolean-extrusion-feature-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/boolean-extrusion-parameter-lifecycle.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/boolean-extrusion-feature-lifecycle.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean-extrusion-properties.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translational-sweep-surface.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-interpolation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/surface-interpolation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-parameterization.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/weighted-curve-interpolation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/multi-section-loft.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/affine-geometry-transform.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/linear-geometry-pattern.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/circular-geometry-pattern.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/second-derivatives.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/local-curvature.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-planar-face-material.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/coplanar-face-boolean-extrusion-mass.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/extrusion-principal-inertia.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/section-knot-alignment.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/exact-boundary-face-adjacency.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/quintic-hermite-curve.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/curve-endpoint-continuity.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/closed-exact-patch-shell.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/vlinear-plane-section.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-surface-control-net.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-surface-control-net-wide.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-curve-control-polygon.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/piecewise-rational-loft.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/vlinear-plane-trim.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/vlinear-plane-trim-classification.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-boolean.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-point-classification.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-solid-mass.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-principal-inertia.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-mass-frame.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/axis-box-solid-feature-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-angle-arc.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/mixed-workplane-sketch-document.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/driven-mixed-sketch-lines.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/stored-plate-hole-solid.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/xy-angle-arc-artifact.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/stored-plate-hole-point-classification.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/multispan-vlinear-plane-section.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/multispan-vlinear-plane-trim.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/multispan-vlinear-plane-trim-classification.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-section-plane-cap.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/section-exact-surface-binding.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/exact-surface-lower-trim.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-surface-base-face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-surface-strip-volume.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-surface-end-faces.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/qualified-translated-strip-body.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-surface-strip-world-points.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/nurbs-source-loft-feature-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/exact-surface-band-trim.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-strip-interval-boolean.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/qualified-translated-strip-body-mesh.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-curve-knot-insertion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-surface-knot-insertion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-curve-interval-extraction.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-knot-aligned-loft.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-curve-degree-elevation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-knot-recipe-loft-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-surface-degree-elevation.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/iges-import.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-line-width-face.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/convex-planar-face-extrusion.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-surface-intersection-branch.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/translated-strip-plane-split.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-line-width-extrusion-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-curve-adaptive-sampling.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/rectangular-face-extrusion-body.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/exact-paired-vlinear-surface-intersection.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-surface-uv-split-faces.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-surface-b-uv-split-faces.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-surface-uv-face-classification.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/source-line-width-material-body-graph.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/paired-surface-material-body-world-points.ts",
+        "http://127.0.0.1:52386/@fs/private/tmp/barocss-gpu-tester-develop-20261013/packages/barocss-cad/src/qualified-strip-binary-stl.ts"
+      ],
+      "files": {
+        "apps/cad-editor/vite.config.ts": "bab7a28ddea7bb1f790168d90084ae5fd7e950eebdace192fd80a9ba4087bbcc",
+        "apps/cad-editor/src/main.tsx": "5c9adef8ccbc1e98e825166673dc64795ece706342913504c551b9b38b196d89",
+        "packages/barocss-cad-editor/src/react/modeling-editor.tsx": "029913a40184c5fb6a8cf96f92305ccd0a5575ee37fb9ed819f9d5c65ff9ea76",
+        "packages/barocss-cad-editor/src/modeling-controller.ts": "83dec8a4a3a6713657a777ecb4000eb7a484454b2689bb07d046faf224c518bb",
+        "packages/barocss-cad-editor/src/modeling-engine.ts": "2da88536c2baa46184c0e4f00f0857e75586b7aa1ec992cba6d4b68db00749d5",
+        "packages/barocss-cad-editor/src/modeling-scene.ts": "5013401eabc80619bf0e7610e557e9f252e26a80c0521e56e12e30f875827c74",
+        "packages/barocss-cad-editor/src/modeling-structure.ts": "85a53c513a299496544c1705f2437fb1f439b6d95521da389d815948838892d9",
+        "packages/barocss-cad-editor/src/modeling-worker.ts": "77981294318a01f4d999b8a7685b133961678115faf5db5e0eef4715181efd04"
+      },
+      "compiledMapEnvironment": null,
+      "remoteDevelopAtEnd": "27095ae54c9ecda982d16faf4fc8b3b427b53dc5"
+    },
+    "scope": "Exact requested normal command; not newer moving develop."
+  },
+  "runtime": {
+    "url": "http://127.0.0.1:52386/#/model",
+    "launch": "Node22.22.0 pnpm --filter @barocss/cad-editor-app dev --port52386 --strictPort",
+    "mode": "source-default Vite,existing dependencies,compiled map unset",
+    "environment": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "highEntropy": {
+        "brands": [
+          {
+            "brand": "Google Chrome",
+            "version": "155"
+          },
+          {
+            "brand": "Chromium",
+            "version": "155"
+          },
+          {
+            "brand": "Not(A:Brand",
+            "version": "24"
+          }
+        ],
+        "fullVersionList": [
+          {
+            "brand": "Google Chrome",
+            "version": "155.0.8059.40"
+          },
+          {
+            "brand": "Chromium",
+            "version": "155.0.8059.40"
+          },
+          {
+            "brand": "Not(A:Brand",
+            "version": "24.0.0.0"
+          }
+        ],
+        "mobile": false,
+        "platform": "macOS",
+        "platformVersion": "15.6.1",
+        "uaFullVersion": "155.0.8059.40"
+      },
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+      "glError": 0,
+      "backing": [
+        1050,
+        476
+      ],
+      "url": "http://127.0.0.1:52386/#/model"
+    },
+    "freshEnvironment": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "highEntropy": {
+        "brands": [
+          {
+            "brand": "Google Chrome",
+            "version": "155"
+          },
+          {
+            "brand": "Chromium",
+            "version": "155"
+          },
+          {
+            "brand": "Not(A:Brand",
+            "version": "24"
+          }
+        ],
+        "fullVersionList": [
+          {
+            "brand": "Google Chrome",
+            "version": "155.0.8059.40"
+          },
+          {
+            "brand": "Chromium",
+            "version": "155.0.8059.40"
+          },
+          {
+            "brand": "Not(A:Brand",
+            "version": "24.0.0.0"
+          }
+        ],
+        "mobile": false,
+        "platform": "macOS",
+        "platformVersion": "15.6.1",
+        "uaFullVersion": "155.0.8059.40"
+      },
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+      "glError": 0,
+      "backing": [
+        1050,
+        476
+      ],
+      "url": "http://127.0.0.1:52386/#/model"
+    }
+  },
+  "cases": [
+    {
+      "step": 1,
+      "result": "PASS",
+      "operation": "CREATE New rectangular part80/40/8,explicit Replace current model,Top",
+      "acceptedNodes": 2,
+      "history": "1/1",
+      "uiBlankVolumeMM3": 25600
+    },
+    {
+      "step": 2,
+      "result": "PASS",
+      "operation": "Select Extrude01->MODIFY Add through-hole40/20/r5->one Preview operation",
+      "acceptedNodes": 2,
+      "history": "1/1",
+      "openingPixels": 1156,
+      "sourceBoundary": "Baseline Show saved model canonical text remained in the hidden file DOM; visible accepted feature tree/history stayed2/1-of-1. Hidden DOM is separate from visible candidate pixels."
+    },
+    {
+      "step": 3,
+      "result": "PASS",
+      "operation": "Apply operation once",
+      "acceptedNodes": 3,
+      "namedParameters": 6,
+      "outputs": {
+        "part": {
+          "node": 2,
+          "side": "solid"
+        }
+      },
+      "history": "2/2",
+      "holeVolume": "Certified volume unavailable. Native volume/mass unavailability disclosed; no numeric hole-volume or mass result produced.",
+      "stl": "part hole-family option and Download STL disabled; no export attempted"
+    },
+    {
+      "step": 4,
+      "result": "PASS",
+      "operation": "Edit model dimensions holeRadius2.5 Apply once; Undo once; Redo once",
+      "histories": [
+        "3/3",
+        "2/3",
+        "3/3"
+      ],
+      "radii": [
+        2.5,
+        5,
+        2.5
+      ],
+      "openingPixels": [
+        288,
+        1156,
+        288
+      ],
+      "sourceUndoRedoExact": true,
+      "pixelsUndoRedoExact": true
+    },
+    {
+      "step": 5,
+      "result": "PASS",
+      "operation": "One actual Download model; one fresh browser process; actual chooser upload/replacement consent/Open saved model once;Top",
+      "fileBytes": 537,
+      "fileSha256": "9ee5bc4dfdf90cdc352c86e390f7b9b539deaaf31fb5dfca1bfdf09edfc4b7f6",
+      "fileDrivers": {
+        "height": 40,
+        "holeCenterX": 40,
+        "holeCenterY": 20,
+        "holeRadius": 2.5,
+        "thickness": 8,
+        "width": 80
+      },
+      "acceptedNodes": 3,
+      "history": "1/1",
+      "freshSourceExact": true,
+      "freshTopPngExact": true,
+      "manualOSDialog": false
+    }
+  ],
+  "pixelComparison": [
+    {
+      "before": "blank-top",
+      "after": "hole-inputs",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "blank-top",
+      "after": "radius5-preview",
+      "pixelsChanged": 1156,
+      "bounds": [
+        506,
+        219,
+        543,
+        256
+      ],
+      "pngExact": false,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "radius5-preview",
+      "after": "radius5-applied",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "radius5-applied",
+      "after": "radius25-draft",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "radius5-applied",
+      "after": "radius25-applied",
+      "pixelsChanged": 868,
+      "bounds": [
+        506,
+        219,
+        543,
+        256
+      ],
+      "pngExact": false,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "radius5-applied",
+      "after": "undo-radius5",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "radius25-applied",
+      "after": "redo-radius25",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    },
+    {
+      "before": "redo-radius25",
+      "after": "fresh-top",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        1050,
+        476
+      ]
+    }
+  ],
+  "errors": {
+    "nativeFailure": null,
+    "mainConsole": "favicon.ico404 only;zero warnings;no app exception",
+    "freshConsole": "favicon.ico404 only;zero warnings;no app exception",
+    "sampledGlErrors": "0 every phase",
+    "testFailure": null
+  },
+  "limits": [
+    "One finite normal-command workflow, two contexts, one host/browser",
+    "Preview accepted-source evidence is pre-refreshed hidden file field plus visible accepted tree/history; private Worker state/counts not instrumented",
+    "Raw preserved Canvas PNGs are unmodified browser output; pixel counts are display evidence, not certified dimensions/volume/mass",
+    "Existing package dependencies; not fresh install/build or emitted-package graph acceptance",
+    "Browser resource-timing sample capped250;220 own-src URLs and0 own-dist URLs in that sample,not complete module inventory",
+    "No second hole,STL export,manufacturing,device loss,resource/performance,broad suite or wholeCAD/release acceptance",
+    "Automated file chooser distinct from manual OS dialog",
+    "Earlier local radius2.5 fixture replay remains software-only; this flow used genuine ordinary native evaluation/reconstruction and original GPU pixels"
+  ],
+  "artifacts": {
+    "blank-top-canvas.png": {
+      "bytes": 18779,
+      "sha256": "25299a693e99e72e2887a3dd50243245c947cfac7d8a373944b5ebfa112f1941"
+    },
+    "blank-top-gpu.png": {
+      "bytes": 11821,
+      "sha256": "19abad505ddefb705c0d25d51292d15ca47bbabfb3ce602bd518418bf3395e21"
+    },
+    "blank-top-page.png": {
+      "bytes": 50798,
+      "sha256": "aff4867f8f38be36ef92477382e425793a1668663a64eb75bb23b9219f45295c"
+    },
+    "blank-top.json": {
+      "bytes": 43492,
+      "sha256": "4007488a93ede3ddff26cab6b54c041907ea7c37838981aaedaa74a2ad2aaac9"
+    },
+    "blank.cad.json": {
+      "bytes": 332,
+      "sha256": "6c2883e1269ddd6aae898acc322eed17d246ebe454b634e24630387f9f2875b0"
+    },
+    "cli-transcript.log": {
+      "bytes": 1379067,
+      "sha256": "b2669a8054a96cc77a48f957944127c15ccd3d214d66c3943dfb551053c0b1dc"
+    },
+    "console.log": {
+      "bytes": 434,
+      "sha256": "d76e713e46dbd46fb207d6a34eacbf32f3eb11ab18a30f176600f5cb9557c3bb"
+    },
+    "downloaded-source-canvas.png": {
+      "bytes": 56953,
+      "sha256": "850a8fbdb237d097451226b627653a0daa65d7db69eb6f4ba761532112b8a396"
+    },
+    "downloaded-source-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "downloaded-source-page.png": {
+      "bytes": 90780,
+      "sha256": "b1fbc153a0cb30ff1c6a21f6f211c85f028d44347f78be1ca7b75d8cbc024683"
+    },
+    "downloaded-source.json": {
+      "bytes": 46031,
+      "sha256": "cb1fd14e81ff8d00e1181632dbb8e73c4f3321b1cae54c489723ca0e620e9cb6"
+    },
+    "environment.json": {
+      "bytes": 991,
+      "sha256": "dba4472776bdbe992d57971ed16cec6e30712c85943fe67c07cfec035b3e6826"
+    },
+    "fresh-accepted-source-canvas.png": {
+      "bytes": 58978,
+      "sha256": "9c4fc701eb1d265e116709f728a51d923225231e839eff64c84f58b970a14ce5"
+    },
+    "fresh-accepted-source-gpu.png": {
+      "bytes": 13962,
+      "sha256": "1b3b9dc4fd6466121cab442e7d05017636799bd02d8bb4008ca3de58b23e0e6f"
+    },
+    "fresh-accepted-source-page.png": {
+      "bytes": 92500,
+      "sha256": "1fd466dacb11a007da25913849327e71cbb80c07ba4e4740bf6b726ba457fafe"
+    },
+    "fresh-accepted-source.json": {
+      "bytes": 45962,
+      "sha256": "d95a8f111dc8c19030aee4f8f7b90190f7af158a04282318db68bc06f8f94a6f"
+    },
+    "fresh-accepted.cad.json": {
+      "bytes": 537,
+      "sha256": "9ee5bc4dfdf90cdc352c86e390f7b9b539deaaf31fb5dfca1bfdf09edfc4b7f6"
+    },
+    "fresh-console.log": {
+      "bytes": 434,
+      "sha256": "d76e713e46dbd46fb207d6a34eacbf32f3eb11ab18a30f176600f5cb9557c3bb"
+    },
+    "fresh-dimensions-canvas.png": {
+      "bytes": 26231,
+      "sha256": "e8f6f27b9a830425cdf0f999fe7d24664156327f14602e9bc45c6cbd1e51b75f"
+    },
+    "fresh-dimensions-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "fresh-dimensions-page.png": {
+      "bytes": 59680,
+      "sha256": "9b54f8cd209eaf84d2f395c9a29a5f122902edfe54439f54d8eeee7f5732509f"
+    },
+    "fresh-dimensions.json": {
+      "bytes": 45803,
+      "sha256": "3a454749e9bc831cba7a2da070650e543629a411d54f479c057ac0b72f911612"
+    },
+    "fresh-environment.json": {
+      "bytes": 991,
+      "sha256": "dba4472776bdbe992d57971ed16cec6e30712c85943fe67c07cfec035b3e6826"
+    },
+    "fresh-file-staged-canvas.png": {
+      "bytes": 60766,
+      "sha256": "1632d984aa0aaedc7598b5b7ec3faa31aaa5b3e7f55c0b03d82d51a1e4fdec10"
+    },
+    "fresh-file-staged-gpu.png": {
+      "bytes": 13630,
+      "sha256": "b2fc4c7d101f273d9fe5bd69ac9628fe63554b605b8c2debda8f8559b5834a03"
+    },
+    "fresh-file-staged-page.png": {
+      "bytes": 98734,
+      "sha256": "44e82ab5e5208c6e8977b5a6ebb145d4374e42322bbd1cd4d57c2cecbbe5a39b"
+    },
+    "fresh-file-staged.json": {
+      "bytes": 45881,
+      "sha256": "ca19894fa83993ac90e145168d0cf96de980e020e9a5c8086129a785de264127"
+    },
+    "fresh-opened-file-canvas.png": {
+      "bytes": 60839,
+      "sha256": "f65af25151347fbb773ef33ea22dc6db3f6c6b792f67ec253feeb2e3fbc28956"
+    },
+    "fresh-opened-file-gpu.png": {
+      "bytes": 13962,
+      "sha256": "1b3b9dc4fd6466121cab442e7d05017636799bd02d8bb4008ca3de58b23e0e6f"
+    },
+    "fresh-opened-file-page.png": {
+      "bytes": 94239,
+      "sha256": "bab64ff0291d0c8f0763f756391aeea23c9e876712d11c5f79882c83a9ede47a"
+    },
+    "fresh-opened-file.json": {
+      "bytes": 45962,
+      "sha256": "d95a8f111dc8c19030aee4f8f7b90190f7af158a04282318db68bc06f8f94a6f"
+    },
+    "fresh-top-canvas.png": {
+      "bytes": 5054,
+      "sha256": "088e2c84b578df530592dd5fffe86aad59f6909334e0aa435b9c3fe1ab39ff2b"
+    },
+    "fresh-top-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "fresh-top-inspect-canvas.png": {
+      "bytes": 19474,
+      "sha256": "46d8de3792bf1d589505a1ae8db210cd3d3de2943812f72a88b3fa777383a8ac"
+    },
+    "fresh-top-inspect-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "fresh-top-inspect-page.png": {
+      "bytes": 52549,
+      "sha256": "f51e73089f30d507049edb437fc93cf9bb85954076e82ad70c3ecda789af7156"
+    },
+    "fresh-top-inspect.json": {
+      "bytes": 45343,
+      "sha256": "ea8cafaf5c77ebe3796f8077aa7c402ac05d915e917d270c51c135dba3ac2b7c"
+    },
+    "fresh-top-page.png": {
+      "bytes": 38333,
+      "sha256": "ccaddc15efbe9da6fe9deea13c9dd28f873187ee60e801f918a513542d45de99"
+    },
+    "fresh-top.json": {
+      "bytes": 45143,
+      "sha256": "eb48c5a081b883266d3c5531c680f629b830c6a4f23b6aca439840d0b544742a"
+    },
+    "hole-inputs-canvas.png": {
+      "bytes": 45300,
+      "sha256": "bdf0f9c211bd5f8bcd282258e3672667cd8d209873bc1637d93b5e21e98d778c"
+    },
+    "hole-inputs-gpu.png": {
+      "bytes": 11821,
+      "sha256": "19abad505ddefb705c0d25d51292d15ca47bbabfb3ce602bd518418bf3395e21"
+    },
+    "hole-inputs-page.png": {
+      "bytes": 78705,
+      "sha256": "8e4db2a20668fdf5577f850e48bcf9b2c61ea67be698a59f435c0493ebd95e2d"
+    },
+    "hole-inputs.json": {
+      "bytes": 46742,
+      "sha256": "856621dab73b9c84a1d0dd742744415d902eac788071cc9c572846f5966d2f18"
+    },
+    "new-part-inputs.png": {
+      "bytes": 77055,
+      "sha256": "81e8462c4eb0f9f61da06eefe28e5db0addcbcdcbab888e84cf1e5a6391f910d"
+    },
+    "part.cad.json": {
+      "bytes": 537,
+      "sha256": "9ee5bc4dfdf90cdc352c86e390f7b9b539deaaf31fb5dfca1bfdf09edfc4b7f6"
+    },
+    "pixel-comparison.json": {
+      "bytes": 1530,
+      "sha256": "731c2e97677e03abd9606230a48428d22386ac36560c78461320ee48fb222863"
+    },
+    "radius25-applied-canvas.png": {
+      "bytes": 4754,
+      "sha256": "edc08c8e3bf6ea4c2ccd40305362beaa6b38369911b096a3286d9bb3c6d6ce3a"
+    },
+    "radius25-applied-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "radius25-applied-page.png": {
+      "bytes": 38305,
+      "sha256": "1a9f103c098dcaee9b06eec5aa208580d7f541b1f17da59c3d989a55d914580c"
+    },
+    "radius25-applied.json": {
+      "bytes": 45218,
+      "sha256": "74ff0499b014b15cd9c6f1ba2fcdece5912e2e432374bc874ff03a5e0cba11c5"
+    },
+    "radius25-draft-canvas.png": {
+      "bytes": 27090,
+      "sha256": "042786b6d26f84f5e85081fbf3780e50a466f9c0dd3710e04869f0c475a15a13"
+    },
+    "radius25-draft-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius25-draft-page.png": {
+      "bytes": 61147,
+      "sha256": "ee98a24faa7bb9130842573ad89799e852b7a916d23d387232b282a6d1576a15"
+    },
+    "radius25-draft.json": {
+      "bytes": 46547,
+      "sha256": "cad146443dc1bd0dcf0ebf61183044a295203b3e770bdd1d06fc1595d1e7f689"
+    },
+    "radius25-source-canvas.png": {
+      "bytes": 57257,
+      "sha256": "bca85967e908293393db9d2b915769c2db77ddd5b3824769d4d751456cb0f9c9"
+    },
+    "radius25-source-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "radius25-source-page.png": {
+      "bytes": 91071,
+      "sha256": "087fcae3a9184586625f1f2e20898cccffc10ef52781b901e1617f78c60f229e"
+    },
+    "radius25-source.json": {
+      "bytes": 46031,
+      "sha256": "cb1fd14e81ff8d00e1181632dbb8e73c4f3321b1cae54c489723ca0e620e9cb6"
+    },
+    "radius25.cad.json": {
+      "bytes": 537,
+      "sha256": "9ee5bc4dfdf90cdc352c86e390f7b9b539deaaf31fb5dfca1bfdf09edfc4b7f6"
+    },
+    "radius5-accepted-source-canvas.png": {
+      "bytes": 53010,
+      "sha256": "cb6e203fdf73c9707b9c868a248d05dbc31329a46d752d1c6aaf4ffbac82bfa6"
+    },
+    "radius5-accepted-source-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius5-accepted-source-page.png": {
+      "bytes": 86230,
+      "sha256": "22b3945a8dfac4de3ddeebcfa913c70ee8cfe5758b180877dc18ff01e654c24c"
+    },
+    "radius5-accepted-source.json": {
+      "bytes": 46023,
+      "sha256": "650a43464cff1330a870ff9eab2ee06608a81faf2b0800a3e96df5a3ee314711"
+    },
+    "radius5-applied-canvas.png": {
+      "bytes": 4832,
+      "sha256": "53fd9baad2beddb5d692c0c96ee8bf4960e52fd8342743af1e43e00413e22c36"
+    },
+    "radius5-applied-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius5-applied-page.png": {
+      "bytes": 38207,
+      "sha256": "474592456ce746c3456e8f6124fe2b2374f9b2b82a7305b0bd7a648f10730271"
+    },
+    "radius5-applied.json": {
+      "bytes": 44505,
+      "sha256": "ac284bb0d1adcc41d03cec5db59064fc290acb7bc567765e2087b44f1e4419c8"
+    },
+    "radius5-inspect-canvas.png": {
+      "bytes": 19704,
+      "sha256": "65f2f348d430549cb27a585ae8966059e82333ce33ee25e5bbed4a9353ac05dd"
+    },
+    "radius5-inspect-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius5-inspect-page.png": {
+      "bytes": 52846,
+      "sha256": "a69dc94ef952706e45b2cd910f1030003054d9a59ab41720ace855f16dc02673"
+    },
+    "radius5-inspect.json": {
+      "bytes": 45416,
+      "sha256": "a8bfefa3b58415ec4391fcb5342665f635d53c8cfc4824d87038c0ccd8317725"
+    },
+    "radius5-preview-canvas.png": {
+      "bytes": 59111,
+      "sha256": "1e9af70ad56df7f0e57a2d356e9c8f0c5b64228ad9445a81280aa796b256e25d"
+    },
+    "radius5-preview-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius5-preview-page.png": {
+      "bytes": 93463,
+      "sha256": "2208c8c6c93df1507e9e35d3c7a93416b547c03b366d0181eeff9b2ccd1ec4df"
+    },
+    "radius5-preview.json": {
+      "bytes": 47242,
+      "sha256": "8d8b9e728f7e936a77aedd78be511449ad87221bd2a6e1f9f6eda9a030a39371"
+    },
+    "radius5-stl-unavailable-canvas.png": {
+      "bytes": 49414,
+      "sha256": "a89109daf57c7fa8a21ae79079c34d093634c1c21f84a893cc8051565bc4845d"
+    },
+    "radius5-stl-unavailable-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "radius5-stl-unavailable-page.png": {
+      "bytes": 82138,
+      "sha256": "edb1573507dd815a079840b49ab168f458a9aeded1418c2b64bf1e111bc6c961"
+    },
+    "radius5-stl-unavailable.json": {
+      "bytes": 46391,
+      "sha256": "132128d8a941c0d527d453f7341b092ffcb93fe32e3d42a2bc0a5e983319d26d"
+    },
+    "radius5.cad.json": {
+      "bytes": 535,
+      "sha256": "3a607b93d221cbe20f39bfc44c393fbb51251110d81241d90be2168bb4df3086"
+    },
+    "redo-radius25-canvas.png": {
+      "bytes": 4754,
+      "sha256": "edc08c8e3bf6ea4c2ccd40305362beaa6b38369911b096a3286d9bb3c6d6ce3a"
+    },
+    "redo-radius25-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "redo-radius25-page.png": {
+      "bytes": 38305,
+      "sha256": "1a9f103c098dcaee9b06eec5aa208580d7f541b1f17da59c3d989a55d914580c"
+    },
+    "redo-radius25.json": {
+      "bytes": 45218,
+      "sha256": "74ff0499b014b15cd9c6f1ba2fcdece5912e2e432374bc874ff03a5e0cba11c5"
+    },
+    "redo-source-canvas.png": {
+      "bytes": 57257,
+      "sha256": "bca85967e908293393db9d2b915769c2db77ddd5b3824769d4d751456cb0f9c9"
+    },
+    "redo-source-gpu.png": {
+      "bytes": 11969,
+      "sha256": "6fd3b6db210fb7c3918ca734460b80aa9ad2b4e3da691965c4f9be78acd9d3a4"
+    },
+    "redo-source-page.png": {
+      "bytes": 91071,
+      "sha256": "087fcae3a9184586625f1f2e20898cccffc10ef52781b901e1617f78c60f229e"
+    },
+    "redo-source.json": {
+      "bytes": 46031,
+      "sha256": "cb1fd14e81ff8d00e1181632dbb8e73c4f3321b1cae54c489723ca0e620e9cb6"
+    },
+    "redo.cad.json": {
+      "bytes": 537,
+      "sha256": "9ee5bc4dfdf90cdc352c86e390f7b9b539deaaf31fb5dfca1bfdf09edfc4b7f6"
+    },
+    "source-mapping.json": {
+      "bytes": 31319,
+      "sha256": "37024886229e0aa4edf72e7515fc89c127424ad68f851a04310bcc0f65beff19"
+    },
+    "stl-controls.json": {
+      "bytes": 426,
+      "sha256": "e2c1bce59d51de8451372f169f3958764a3120372342f840113543f84cc3d190"
+    },
+    "undo-radius5-canvas.png": {
+      "bytes": 4832,
+      "sha256": "53fd9baad2beddb5d692c0c96ee8bf4960e52fd8342743af1e43e00413e22c36"
+    },
+    "undo-radius5-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "undo-radius5-page.png": {
+      "bytes": 38423,
+      "sha256": "41b2e3a212cec526b34f8afd3c4e09d7afccb426d327e3f345e1784544d84169"
+    },
+    "undo-radius5.json": {
+      "bytes": 45223,
+      "sha256": "cfcdcabaa9a733d0046f4fb41c1ca6ce9dc1ee619f61a4190432a3ea6bc333df"
+    },
+    "undo-source-canvas.png": {
+      "bytes": 57340,
+      "sha256": "a6049ea1e85114fe084d6cd9aff52e4d6882c73d74effbec5d4fa52caa38b55f"
+    },
+    "undo-source-gpu.png": {
+      "bytes": 12057,
+      "sha256": "1274f158764e9e0ee6b21be6cd040dedbf38fb0ac300b6cddfc45ceef726fbbc"
+    },
+    "undo-source-page.png": {
+      "bytes": 91080,
+      "sha256": "c31eb3bbb2f1565e4aa28c662c86080fda6754e7237438724e2df26c473a149f"
+    },
+    "undo-source.json": {
+      "bytes": 46024,
+      "sha256": "590f45c91769e9324f28052dfaf9915ca487a6f0214943a7f4a0b3f8b1e589b7"
+    },
+    "undo.cad.json": {
+      "bytes": 535,
+      "sha256": "3a607b93d221cbe20f39bfc44c393fbb51251110d81241d90be2168bb4df3086"
+    }
+  }
+}

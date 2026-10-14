@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Choose one output to inspect",
+    "options": [
+      {
+        "text": "part \u00b7 stored-rational-plate-hole",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "label": "STL output",
+    "options": [
+      {
+        "text": "Choose an accepted output",
+        "disabled": false
+      },
+      {
+        "text": "part \u00b7 stored-rational-plate-hole",
+        "disabled": true
+      }
+    ]
+  }
+]
