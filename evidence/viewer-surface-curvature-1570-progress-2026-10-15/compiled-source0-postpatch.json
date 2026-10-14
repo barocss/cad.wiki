@@ -1,0 +1,3185 @@
+{
+  "mode": "compiled-checkpoint",
+  "ok": true,
+  "fileOpened": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": null,
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": null,
+      "report": null,
+      "enabled": false,
+      "disposed": false,
+      "output": ""
+    },
+    "details": "",
+    "output": "",
+    "target": "Select an original native Surface.",
+    "resetEnabled": false,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "inspected": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": {
+        "version": 0,
+        "scope": {
+          "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+          "model": {
+            "name": "authored_part",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "curve",
+                "id": "guide_path_native",
+                "degree": 2,
+                "knots": [
+                  -3,
+                  -3,
+                  -3,
+                  1,
+                  1,
+                  7,
+                  7,
+                  7
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    2
+                  ],
+                  [
+                    5,
+                    -2,
+                    4
+                  ],
+                  [
+                    6,
+                    1,
+                    5
+                  ]
+                ],
+                "weights": [
+                  1,
+                  2,
+                  0.75,
+                  1.5,
+                  1
+                ]
+              },
+              {
+                "kind": "surface",
+                "id": "support_patch_native",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  -2,
+                  -2,
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  0,
+                  0,
+                  3,
+                  3
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  [
+                    [
+                      4,
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3,
+                      3
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1.25
+                  ],
+                  [
+                    0.75,
+                    1.5
+                  ]
+                ]
+              },
+              {
+                "kind": "curve",
+                "id": "skip_path_native",
+                "degree": 1,
+                "knots": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    5,
+                    0
+                  ]
+                ],
+                "weights": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "ref": {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          }
+        },
+        "parameters": {
+          "u": 1.5,
+          "v": 1.5
+        },
+        "domain": {
+          "u": [
+            -2,
+            5
+          ],
+          "v": [
+            0,
+            3
+          ]
+        },
+        "curvature": {
+          "derivatives": {
+            "point": [
+              2,
+              1.8333333333333333,
+              1.6111111111111112
+            ],
+            "du": [
+              0.5714285714285714,
+              0.04761904761904762,
+              0.30158730158730157
+            ],
+            "dv": [
+              0.14814814814814817,
+              0.9506172839506173,
+              0.3909465020576131
+            ],
+            "duu": [
+              0,
+              0,
+              0
+            ],
+            "duv": [
+              -6.1679056923619804e-18,
+              -0.014109347442680782,
+              -0.0047031158142269314
+            ],
+            "dvv": [
+              -0.04389574759945131,
+              -0.2816643804298125,
+              -0.11583600060966313
+            ]
+          },
+          "unitNormal": [
+            -0.42857142857142855,
+            -0.2857142857142857,
+            0.8571428571428571
+          ],
+          "normalizedMetric": {
+            "cosineUV": 0.36834220264888856,
+            "determinant": 0.8643240217477651,
+            "tangentNormsMM": [
+              0.6478835438717,
+              1.0384894134349458
+            ]
+          },
+          "normalizedSecondFormPerMM": {
+            "uu": 0,
+            "uv": -1.2891434236365398e-18,
+            "vv": 2.573629886824018e-17
+          },
+          "meanCurvaturePerMM": 1.543749222118297e-17,
+          "gaussianCurvaturePerMM2": -1.922763598939203e-36,
+          "principalCurvaturesPerMM": [
+            -6.215066754269082e-20,
+            3.0937135109908626e-17
+          ],
+          "umbilicDiscriminant": {
+            "scalePerMM": 2.573629886824018e-17,
+            "rawScaled": 0.36270304513513013,
+            "roundoffBoundScaled": 4.1234562233413514e-14,
+            "clampedToZero": false
+          }
+        },
+        "lengthUnit": "mm",
+        "coordinateFrame": "native-authored",
+        "certification": "not-certified"
+      },
+      "enabled": true,
+      "disposed": false,
+      "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm"
+    },
+    "details": "{\n  \"version\": 0,\n  \"scope\": {\n    \"source\": \"@model authored_part {\\n  version: 0;\\n  length-unit: mm;\\n  @curve #guide_path_native {\\n    type: nurbs;\\n    degree: 2;\\n    knots: [-3,-3,-3,1,1,7,7,7];\\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\\n    weights: [1,2,0.75,1.5,1];\\n  }\\n  @surface #support_patch_native {\\n    type: nurbs;\\n    degree-u: 1;\\n    degree-v: 1;\\n    knots-u: [-2,-2,5,5];\\n    knots-v: [-0,-0,3,3];\\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\\n    weights: [[1,1.25],[0.75,1.5]];\\n  }\\n  @curve #skip_path_native {\\n    type: nurbs;\\n    degree: 1;\\n    knots: [0,0,1,1];\\n    control-points: [[-2,5,0],[6,5,0]];\\n    weights: [1,1];\\n  }\\n}\\n\",\n    \"model\": {\n      \"name\": \"authored_part\",\n      \"version\": 0,\n      \"lengthUnit\": \"mm\",\n      \"objects\": [\n        {\n          \"kind\": \"curve\",\n          \"id\": \"guide_path_native\",\n          \"degree\": 2,\n          \"knots\": [\n            -3,\n            -3,\n            -3,\n            1,\n            1,\n            7,\n            7,\n            7\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              0,\n              0\n            ],\n            [\n              0,\n              3,\n              1\n            ],\n            [\n              3,\n              0,\n              2\n            ],\n            [\n              5,\n              -2,\n              4\n            ],\n            [\n              6,\n              1,\n              5\n            ]\n          ],\n          \"weights\": [\n            1,\n            2,\n            0.75,\n            1.5,\n            1\n          ]\n        },\n        {\n          \"kind\": \"surface\",\n          \"id\": \"support_patch_native\",\n          \"degreeU\": 1,\n          \"degreeV\": 1,\n          \"knotsU\": [\n            -2,\n            -2,\n            5,\n            5\n          ],\n          \"knotsV\": [\n            0,\n            0,\n            3,\n            3\n          ],\n          \"controlPoints\": [\n            [\n              [\n                0,\n                0,\n                0\n              ],\n              [\n                0,\n                3,\n                1\n              ]\n            ],\n            [\n              [\n                4,\n                0,\n                2\n              ],\n              [\n                4,\n                3,\n                3\n              ]\n            ]\n          ],\n          \"weights\": [\n            [\n              1,\n              1.25\n            ],\n            [\n              0.75,\n              1.5\n            ]\n          ]\n        },\n        {\n          \"kind\": \"curve\",\n          \"id\": \"skip_path_native\",\n          \"degree\": 1,\n          \"knots\": [\n            0,\n            0,\n            1,\n            1\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              5,\n              0\n            ],\n            [\n              6,\n              5,\n              0\n            ]\n          ],\n          \"weights\": [\n            1,\n            1\n          ]\n        }\n      ]\n    },\n    \"ref\": {\n      \"kind\": \"surface\",\n      \"modelId\": \"authored_part\",\n      \"surfaceId\": \"support_patch_native\"\n    }\n  },\n  \"parameters\": {\n    \"u\": 1.5,\n    \"v\": 1.5\n  },\n  \"domain\": {\n    \"u\": [\n      -2,\n      5\n    ],\n    \"v\": [\n      0,\n      3\n    ]\n  },\n  \"curvature\": {\n    \"derivatives\": {\n      \"point\": [\n        2,\n        1.8333333333333333,\n        1.6111111111111112\n      ],\n      \"du\": [\n        0.5714285714285714,\n        0.04761904761904762,\n        0.30158730158730157\n      ],\n      \"dv\": [\n        0.14814814814814817,\n        0.9506172839506173,\n        0.3909465020576131\n      ],\n      \"duu\": [\n        0,\n        0,\n        0\n      ],\n      \"duv\": [\n        -6.1679056923619804e-18,\n        -0.014109347442680782,\n        -0.0047031158142269314\n      ],\n      \"dvv\": [\n        -0.04389574759945131,\n        -0.2816643804298125,\n        -0.11583600060966313\n      ]\n    },\n    \"unitNormal\": [\n      -0.42857142857142855,\n      -0.2857142857142857,\n      0.8571428571428571\n    ],\n    \"normalizedMetric\": {\n      \"cosineUV\": 0.36834220264888856,\n      \"determinant\": 0.8643240217477651,\n      \"tangentNormsMM\": [\n        0.6478835438717,\n        1.0384894134349458\n      ]\n    },\n    \"normalizedSecondFormPerMM\": {\n      \"uu\": 0,\n      \"uv\": -1.2891434236365398e-18,\n      \"vv\": 2.573629886824018e-17\n    },\n    \"meanCurvaturePerMM\": 1.543749222118297e-17,\n    \"gaussianCurvaturePerMM2\": -1.922763598939203e-36,\n    \"principalCurvaturesPerMM\": [\n      -6.215066754269082e-20,\n      3.0937135109908626e-17\n    ],\n    \"umbilicDiscriminant\": {\n      \"scalePerMM\": 2.573629886824018e-17,\n      \"rawScaled\": 0.36270304513513013,\n      \"roundoffBoundScaled\": 4.1234562233413514e-14,\n      \"clampedToZero\": false\n    }\n  },\n  \"lengthUnit\": \"mm\",\n  \"coordinateFrame\": \"native-authored\",\n  \"certification\": \"not-certified\"\n}",
+    "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "dirty": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": {
+        "version": 0,
+        "scope": {
+          "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+          "model": {
+            "name": "authored_part",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "curve",
+                "id": "guide_path_native",
+                "degree": 2,
+                "knots": [
+                  -3,
+                  -3,
+                  -3,
+                  1,
+                  1,
+                  7,
+                  7,
+                  7
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    2
+                  ],
+                  [
+                    5,
+                    -2,
+                    4
+                  ],
+                  [
+                    6,
+                    1,
+                    5
+                  ]
+                ],
+                "weights": [
+                  1,
+                  2,
+                  0.75,
+                  1.5,
+                  1
+                ]
+              },
+              {
+                "kind": "surface",
+                "id": "support_patch_native",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  -2,
+                  -2,
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  0,
+                  0,
+                  3,
+                  3
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  [
+                    [
+                      4,
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3,
+                      3
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1.25
+                  ],
+                  [
+                    0.75,
+                    1.5
+                  ]
+                ]
+              },
+              {
+                "kind": "curve",
+                "id": "skip_path_native",
+                "degree": 1,
+                "knots": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    5,
+                    0
+                  ]
+                ],
+                "weights": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "ref": {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          }
+        },
+        "parameters": {
+          "u": 1.5,
+          "v": 1.5
+        },
+        "domain": {
+          "u": [
+            -2,
+            5
+          ],
+          "v": [
+            0,
+            3
+          ]
+        },
+        "curvature": {
+          "derivatives": {
+            "point": [
+              2,
+              1.8333333333333333,
+              1.6111111111111112
+            ],
+            "du": [
+              0.5714285714285714,
+              0.04761904761904762,
+              0.30158730158730157
+            ],
+            "dv": [
+              0.14814814814814817,
+              0.9506172839506173,
+              0.3909465020576131
+            ],
+            "duu": [
+              0,
+              0,
+              0
+            ],
+            "duv": [
+              -6.1679056923619804e-18,
+              -0.014109347442680782,
+              -0.0047031158142269314
+            ],
+            "dvv": [
+              -0.04389574759945131,
+              -0.2816643804298125,
+              -0.11583600060966313
+            ]
+          },
+          "unitNormal": [
+            -0.42857142857142855,
+            -0.2857142857142857,
+            0.8571428571428571
+          ],
+          "normalizedMetric": {
+            "cosineUV": 0.36834220264888856,
+            "determinant": 0.8643240217477651,
+            "tangentNormsMM": [
+              0.6478835438717,
+              1.0384894134349458
+            ]
+          },
+          "normalizedSecondFormPerMM": {
+            "uu": 0,
+            "uv": -1.2891434236365398e-18,
+            "vv": 2.573629886824018e-17
+          },
+          "meanCurvaturePerMM": 1.543749222118297e-17,
+          "gaussianCurvaturePerMM2": -1.922763598939203e-36,
+          "principalCurvaturesPerMM": [
+            -6.215066754269082e-20,
+            3.0937135109908626e-17
+          ],
+          "umbilicDiscriminant": {
+            "scalePerMM": 2.573629886824018e-17,
+            "rawScaled": 0.36270304513513013,
+            "roundoffBoundScaled": 4.1234562233413514e-14,
+            "clampedToZero": false
+          }
+        },
+        "lengthUnit": "mm",
+        "coordinateFrame": "native-authored",
+        "certification": "not-certified"
+      },
+      "enabled": true,
+      "disposed": false,
+      "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm"
+    },
+    "details": "{\n  \"version\": 0,\n  \"scope\": {\n    \"source\": \"@model authored_part {\\n  version: 0;\\n  length-unit: mm;\\n  @curve #guide_path_native {\\n    type: nurbs;\\n    degree: 2;\\n    knots: [-3,-3,-3,1,1,7,7,7];\\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\\n    weights: [1,2,0.75,1.5,1];\\n  }\\n  @surface #support_patch_native {\\n    type: nurbs;\\n    degree-u: 1;\\n    degree-v: 1;\\n    knots-u: [-2,-2,5,5];\\n    knots-v: [-0,-0,3,3];\\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\\n    weights: [[1,1.25],[0.75,1.5]];\\n  }\\n  @curve #skip_path_native {\\n    type: nurbs;\\n    degree: 1;\\n    knots: [0,0,1,1];\\n    control-points: [[-2,5,0],[6,5,0]];\\n    weights: [1,1];\\n  }\\n}\\n\",\n    \"model\": {\n      \"name\": \"authored_part\",\n      \"version\": 0,\n      \"lengthUnit\": \"mm\",\n      \"objects\": [\n        {\n          \"kind\": \"curve\",\n          \"id\": \"guide_path_native\",\n          \"degree\": 2,\n          \"knots\": [\n            -3,\n            -3,\n            -3,\n            1,\n            1,\n            7,\n            7,\n            7\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              0,\n              0\n            ],\n            [\n              0,\n              3,\n              1\n            ],\n            [\n              3,\n              0,\n              2\n            ],\n            [\n              5,\n              -2,\n              4\n            ],\n            [\n              6,\n              1,\n              5\n            ]\n          ],\n          \"weights\": [\n            1,\n            2,\n            0.75,\n            1.5,\n            1\n          ]\n        },\n        {\n          \"kind\": \"surface\",\n          \"id\": \"support_patch_native\",\n          \"degreeU\": 1,\n          \"degreeV\": 1,\n          \"knotsU\": [\n            -2,\n            -2,\n            5,\n            5\n          ],\n          \"knotsV\": [\n            0,\n            0,\n            3,\n            3\n          ],\n          \"controlPoints\": [\n            [\n              [\n                0,\n                0,\n                0\n              ],\n              [\n                0,\n                3,\n                1\n              ]\n            ],\n            [\n              [\n                4,\n                0,\n                2\n              ],\n              [\n                4,\n                3,\n                3\n              ]\n            ]\n          ],\n          \"weights\": [\n            [\n              1,\n              1.25\n            ],\n            [\n              0.75,\n              1.5\n            ]\n          ]\n        },\n        {\n          \"kind\": \"curve\",\n          \"id\": \"skip_path_native\",\n          \"degree\": 1,\n          \"knots\": [\n            0,\n            0,\n            1,\n            1\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              5,\n              0\n            ],\n            [\n              6,\n              5,\n              0\n            ]\n          ],\n          \"weights\": [\n            1,\n            1\n          ]\n        }\n      ]\n    },\n    \"ref\": {\n      \"kind\": \"surface\",\n      \"modelId\": \"authored_part\",\n      \"surfaceId\": \"support_patch_native\"\n    }\n  },\n  \"parameters\": {\n    \"u\": 1.5,\n    \"v\": 1.5\n  },\n  \"domain\": {\n    \"u\": [\n      -2,\n      5\n    ],\n    \"v\": [\n      0,\n      3\n    ]\n  },\n  \"curvature\": {\n    \"derivatives\": {\n      \"point\": [\n        2,\n        1.8333333333333333,\n        1.6111111111111112\n      ],\n      \"du\": [\n        0.5714285714285714,\n        0.04761904761904762,\n        0.30158730158730157\n      ],\n      \"dv\": [\n        0.14814814814814817,\n        0.9506172839506173,\n        0.3909465020576131\n      ],\n      \"duu\": [\n        0,\n        0,\n        0\n      ],\n      \"duv\": [\n        -6.1679056923619804e-18,\n        -0.014109347442680782,\n        -0.0047031158142269314\n      ],\n      \"dvv\": [\n        -0.04389574759945131,\n        -0.2816643804298125,\n        -0.11583600060966313\n      ]\n    },\n    \"unitNormal\": [\n      -0.42857142857142855,\n      -0.2857142857142857,\n      0.8571428571428571\n    ],\n    \"normalizedMetric\": {\n      \"cosineUV\": 0.36834220264888856,\n      \"determinant\": 0.8643240217477651,\n      \"tangentNormsMM\": [\n        0.6478835438717,\n        1.0384894134349458\n      ]\n    },\n    \"normalizedSecondFormPerMM\": {\n      \"uu\": 0,\n      \"uv\": -1.2891434236365398e-18,\n      \"vv\": 2.573629886824018e-17\n    },\n    \"meanCurvaturePerMM\": 1.543749222118297e-17,\n    \"gaussianCurvaturePerMM2\": -1.922763598939203e-36,\n    \"principalCurvaturesPerMM\": [\n      -6.215066754269082e-20,\n      3.0937135109908626e-17\n    ],\n    \"umbilicDiscriminant\": {\n      \"scalePerMM\": 2.573629886824018e-17,\n      \"rawScaled\": 0.36270304513513013,\n      \"roundoffBoundScaled\": 4.1234562233413514e-14,\n      \"clampedToZero\": false\n    }\n  },\n  \"lengthUnit\": \"mm\",\n  \"coordinateFrame\": \"native-authored\",\n  \"certification\": \"not-certified\"\n}",
+    "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "refused": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": {
+        "version": 0,
+        "scope": {
+          "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+          "model": {
+            "name": "authored_part",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "curve",
+                "id": "guide_path_native",
+                "degree": 2,
+                "knots": [
+                  -3,
+                  -3,
+                  -3,
+                  1,
+                  1,
+                  7,
+                  7,
+                  7
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    2
+                  ],
+                  [
+                    5,
+                    -2,
+                    4
+                  ],
+                  [
+                    6,
+                    1,
+                    5
+                  ]
+                ],
+                "weights": [
+                  1,
+                  2,
+                  0.75,
+                  1.5,
+                  1
+                ]
+              },
+              {
+                "kind": "surface",
+                "id": "support_patch_native",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  -2,
+                  -2,
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  0,
+                  0,
+                  3,
+                  3
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  [
+                    [
+                      4,
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3,
+                      3
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1.25
+                  ],
+                  [
+                    0.75,
+                    1.5
+                  ]
+                ]
+              },
+              {
+                "kind": "curve",
+                "id": "skip_path_native",
+                "degree": 1,
+                "knots": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    5,
+                    0
+                  ]
+                ],
+                "weights": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "ref": {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          }
+        },
+        "parameters": {
+          "u": 1.5,
+          "v": 1.5
+        },
+        "domain": {
+          "u": [
+            -2,
+            5
+          ],
+          "v": [
+            0,
+            3
+          ]
+        },
+        "curvature": {
+          "derivatives": {
+            "point": [
+              2,
+              1.8333333333333333,
+              1.6111111111111112
+            ],
+            "du": [
+              0.5714285714285714,
+              0.04761904761904762,
+              0.30158730158730157
+            ],
+            "dv": [
+              0.14814814814814817,
+              0.9506172839506173,
+              0.3909465020576131
+            ],
+            "duu": [
+              0,
+              0,
+              0
+            ],
+            "duv": [
+              -6.1679056923619804e-18,
+              -0.014109347442680782,
+              -0.0047031158142269314
+            ],
+            "dvv": [
+              -0.04389574759945131,
+              -0.2816643804298125,
+              -0.11583600060966313
+            ]
+          },
+          "unitNormal": [
+            -0.42857142857142855,
+            -0.2857142857142857,
+            0.8571428571428571
+          ],
+          "normalizedMetric": {
+            "cosineUV": 0.36834220264888856,
+            "determinant": 0.8643240217477651,
+            "tangentNormsMM": [
+              0.6478835438717,
+              1.0384894134349458
+            ]
+          },
+          "normalizedSecondFormPerMM": {
+            "uu": 0,
+            "uv": -1.2891434236365398e-18,
+            "vv": 2.573629886824018e-17
+          },
+          "meanCurvaturePerMM": 1.543749222118297e-17,
+          "gaussianCurvaturePerMM2": -1.922763598939203e-36,
+          "principalCurvaturesPerMM": [
+            -6.215066754269082e-20,
+            3.0937135109908626e-17
+          ],
+          "umbilicDiscriminant": {
+            "scalePerMM": 2.573629886824018e-17,
+            "rawScaled": 0.36270304513513013,
+            "roundoffBoundScaled": 4.1234562233413514e-14,
+            "clampedToZero": false
+          }
+        },
+        "lengthUnit": "mm",
+        "coordinateFrame": "native-authored",
+        "certification": "not-certified"
+      },
+      "enabled": true,
+      "disposed": false,
+      "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm"
+    },
+    "details": "{\n  \"version\": 0,\n  \"scope\": {\n    \"source\": \"@model authored_part {\\n  version: 0;\\n  length-unit: mm;\\n  @curve #guide_path_native {\\n    type: nurbs;\\n    degree: 2;\\n    knots: [-3,-3,-3,1,1,7,7,7];\\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\\n    weights: [1,2,0.75,1.5,1];\\n  }\\n  @surface #support_patch_native {\\n    type: nurbs;\\n    degree-u: 1;\\n    degree-v: 1;\\n    knots-u: [-2,-2,5,5];\\n    knots-v: [-0,-0,3,3];\\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\\n    weights: [[1,1.25],[0.75,1.5]];\\n  }\\n  @curve #skip_path_native {\\n    type: nurbs;\\n    degree: 1;\\n    knots: [0,0,1,1];\\n    control-points: [[-2,5,0],[6,5,0]];\\n    weights: [1,1];\\n  }\\n}\\n\",\n    \"model\": {\n      \"name\": \"authored_part\",\n      \"version\": 0,\n      \"lengthUnit\": \"mm\",\n      \"objects\": [\n        {\n          \"kind\": \"curve\",\n          \"id\": \"guide_path_native\",\n          \"degree\": 2,\n          \"knots\": [\n            -3,\n            -3,\n            -3,\n            1,\n            1,\n            7,\n            7,\n            7\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              0,\n              0\n            ],\n            [\n              0,\n              3,\n              1\n            ],\n            [\n              3,\n              0,\n              2\n            ],\n            [\n              5,\n              -2,\n              4\n            ],\n            [\n              6,\n              1,\n              5\n            ]\n          ],\n          \"weights\": [\n            1,\n            2,\n            0.75,\n            1.5,\n            1\n          ]\n        },\n        {\n          \"kind\": \"surface\",\n          \"id\": \"support_patch_native\",\n          \"degreeU\": 1,\n          \"degreeV\": 1,\n          \"knotsU\": [\n            -2,\n            -2,\n            5,\n            5\n          ],\n          \"knotsV\": [\n            0,\n            0,\n            3,\n            3\n          ],\n          \"controlPoints\": [\n            [\n              [\n                0,\n                0,\n                0\n              ],\n              [\n                0,\n                3,\n                1\n              ]\n            ],\n            [\n              [\n                4,\n                0,\n                2\n              ],\n              [\n                4,\n                3,\n                3\n              ]\n            ]\n          ],\n          \"weights\": [\n            [\n              1,\n              1.25\n            ],\n            [\n              0.75,\n              1.5\n            ]\n          ]\n        },\n        {\n          \"kind\": \"curve\",\n          \"id\": \"skip_path_native\",\n          \"degree\": 1,\n          \"knots\": [\n            0,\n            0,\n            1,\n            1\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              5,\n              0\n            ],\n            [\n              6,\n              5,\n              0\n            ]\n          ],\n          \"weights\": [\n            1,\n            1\n          ]\n        }\n      ]\n    },\n    \"ref\": {\n      \"kind\": \"surface\",\n      \"modelId\": \"authored_part\",\n      \"surfaceId\": \"support_patch_native\"\n    }\n  },\n  \"parameters\": {\n    \"u\": 1.5,\n    \"v\": 1.5\n  },\n  \"domain\": {\n    \"u\": [\n      -2,\n      5\n    ],\n    \"v\": [\n      0,\n      3\n    ]\n  },\n  \"curvature\": {\n    \"derivatives\": {\n      \"point\": [\n        2,\n        1.8333333333333333,\n        1.6111111111111112\n      ],\n      \"du\": [\n        0.5714285714285714,\n        0.04761904761904762,\n        0.30158730158730157\n      ],\n      \"dv\": [\n        0.14814814814814817,\n        0.9506172839506173,\n        0.3909465020576131\n      ],\n      \"duu\": [\n        0,\n        0,\n        0\n      ],\n      \"duv\": [\n        -6.1679056923619804e-18,\n        -0.014109347442680782,\n        -0.0047031158142269314\n      ],\n      \"dvv\": [\n        -0.04389574759945131,\n        -0.2816643804298125,\n        -0.11583600060966313\n      ]\n    },\n    \"unitNormal\": [\n      -0.42857142857142855,\n      -0.2857142857142857,\n      0.8571428571428571\n    ],\n    \"normalizedMetric\": {\n      \"cosineUV\": 0.36834220264888856,\n      \"determinant\": 0.8643240217477651,\n      \"tangentNormsMM\": [\n        0.6478835438717,\n        1.0384894134349458\n      ]\n    },\n    \"normalizedSecondFormPerMM\": {\n      \"uu\": 0,\n      \"uv\": -1.2891434236365398e-18,\n      \"vv\": 2.573629886824018e-17\n    },\n    \"meanCurvaturePerMM\": 1.543749222118297e-17,\n    \"gaussianCurvaturePerMM2\": -1.922763598939203e-36,\n    \"principalCurvaturesPerMM\": [\n      -6.215066754269082e-20,\n      3.0937135109908626e-17\n    ],\n    \"umbilicDiscriminant\": {\n      \"scalePerMM\": 2.573629886824018e-17,\n      \"rawScaled\": 0.36270304513513013,\n      \"roundoffBoundScaled\": 4.1234562233413514e-14,\n      \"clampedToZero\": false\n    }\n  },\n  \"lengthUnit\": \"mm\",\n  \"coordinateFrame\": \"native-authored\",\n  \"certification\": \"not-certified\"\n}",
+    "output": "Original Surface local curvature at U=1.5 V=1.5: mean 1.54374922212e-17 1/mm · Gaussian -1.92276359894e-36 1/mm² · principal -6.21506675427e-20, 3.09371351099e-17 1/mm",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "reset": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": null,
+      "enabled": true,
+      "disposed": false,
+      "output": ""
+    },
+    "details": "",
+    "output": "",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "beforeLoss": {
+    "state": "ready",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": {
+        "version": 0,
+        "scope": {
+          "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+          "model": {
+            "name": "authored_part",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "curve",
+                "id": "guide_path_native",
+                "degree": 2,
+                "knots": [
+                  -3,
+                  -3,
+                  -3,
+                  1,
+                  1,
+                  7,
+                  7,
+                  7
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    2
+                  ],
+                  [
+                    5,
+                    -2,
+                    4
+                  ],
+                  [
+                    6,
+                    1,
+                    5
+                  ]
+                ],
+                "weights": [
+                  1,
+                  2,
+                  0.75,
+                  1.5,
+                  1
+                ]
+              },
+              {
+                "kind": "surface",
+                "id": "support_patch_native",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  -2,
+                  -2,
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  0,
+                  0,
+                  3,
+                  3
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  [
+                    [
+                      4,
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3,
+                      3
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1.25
+                  ],
+                  [
+                    0.75,
+                    1.5
+                  ]
+                ]
+              },
+              {
+                "kind": "curve",
+                "id": "skip_path_native",
+                "degree": 1,
+                "knots": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    5,
+                    0
+                  ]
+                ],
+                "weights": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "ref": {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          }
+        },
+        "parameters": {
+          "u": 2,
+          "v": 1.5
+        },
+        "domain": {
+          "u": [
+            -2,
+            5
+          ],
+          "v": [
+            0,
+            3
+          ]
+        },
+        "curvature": {
+          "derivatives": {
+            "point": [
+              2.285714285714286,
+              1.8571428571428572,
+              1.7619047619047619
+            ],
+            "du": [
+              0.5714285714285714,
+              0.04761904761904762,
+              0.30158730158730157
+            ],
+            "dv": [
+              0.14512471655328799,
+              0.9433106575963718,
+              0.3869992441421013
+            ],
+            "duu": [
+              0,
+              0,
+              0
+            ],
+            "duv": [
+              -0.012093726379440697,
+              -0.015117157974300842,
+              -0.011085915847820624
+            ],
+            "dvv": [
+              -0.046071338588345404,
+              -0.29946370082424506,
+              -0.1228569029022544
+            ]
+          },
+          "unitNormal": [
+            -0.4285714285714285,
+            -0.2857142857142857,
+            0.8571428571428571
+          ],
+          "normalizedMetric": {
+            "cosineUV": 0.36652451838249067,
+            "determinant": 0.8656597774244832,
+            "tangentNormsMM": [
+              0.6478835438717,
+              1.0298857194155715
+            ]
+          },
+          "normalizedSecondFormPerMM": {
+            "uu": 0,
+            "uv": 2.5998259274932645e-18,
+            "vv": 0
+          },
+          "meanCurvaturePerMM": -1.1007788172714402e-18,
+          "gaussianCurvaturePerMM2": -7.808026928750135e-36,
+          "principalCurvaturesPerMM": [
+            -4.104067170610767e-18,
+            1.9025095360678866e-18
+          ],
+          "umbilicDiscriminant": {
+            "scalePerMM": 2.5998259274932645e-18,
+            "rawScaled": 1.3344598839214419,
+            "roundoffBoundScaled": 1.5171052426938353e-13,
+            "clampedToZero": false
+          }
+        },
+        "lengthUnit": "mm",
+        "coordinateFrame": "native-authored",
+        "certification": "not-certified"
+      },
+      "enabled": true,
+      "disposed": false,
+      "output": "Original Surface local curvature at U=2 V=1.5: mean -1.10077881727e-18 1/mm · Gaussian -7.80802692875e-36 1/mm² · principal -4.10406717061e-18, 1.90250953607e-18 1/mm"
+    },
+    "details": "{\n  \"version\": 0,\n  \"scope\": {\n    \"source\": \"@model authored_part {\\n  version: 0;\\n  length-unit: mm;\\n  @curve #guide_path_native {\\n    type: nurbs;\\n    degree: 2;\\n    knots: [-3,-3,-3,1,1,7,7,7];\\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\\n    weights: [1,2,0.75,1.5,1];\\n  }\\n  @surface #support_patch_native {\\n    type: nurbs;\\n    degree-u: 1;\\n    degree-v: 1;\\n    knots-u: [-2,-2,5,5];\\n    knots-v: [-0,-0,3,3];\\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\\n    weights: [[1,1.25],[0.75,1.5]];\\n  }\\n  @curve #skip_path_native {\\n    type: nurbs;\\n    degree: 1;\\n    knots: [0,0,1,1];\\n    control-points: [[-2,5,0],[6,5,0]];\\n    weights: [1,1];\\n  }\\n}\\n\",\n    \"model\": {\n      \"name\": \"authored_part\",\n      \"version\": 0,\n      \"lengthUnit\": \"mm\",\n      \"objects\": [\n        {\n          \"kind\": \"curve\",\n          \"id\": \"guide_path_native\",\n          \"degree\": 2,\n          \"knots\": [\n            -3,\n            -3,\n            -3,\n            1,\n            1,\n            7,\n            7,\n            7\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              0,\n              0\n            ],\n            [\n              0,\n              3,\n              1\n            ],\n            [\n              3,\n              0,\n              2\n            ],\n            [\n              5,\n              -2,\n              4\n            ],\n            [\n              6,\n              1,\n              5\n            ]\n          ],\n          \"weights\": [\n            1,\n            2,\n            0.75,\n            1.5,\n            1\n          ]\n        },\n        {\n          \"kind\": \"surface\",\n          \"id\": \"support_patch_native\",\n          \"degreeU\": 1,\n          \"degreeV\": 1,\n          \"knotsU\": [\n            -2,\n            -2,\n            5,\n            5\n          ],\n          \"knotsV\": [\n            0,\n            0,\n            3,\n            3\n          ],\n          \"controlPoints\": [\n            [\n              [\n                0,\n                0,\n                0\n              ],\n              [\n                0,\n                3,\n                1\n              ]\n            ],\n            [\n              [\n                4,\n                0,\n                2\n              ],\n              [\n                4,\n                3,\n                3\n              ]\n            ]\n          ],\n          \"weights\": [\n            [\n              1,\n              1.25\n            ],\n            [\n              0.75,\n              1.5\n            ]\n          ]\n        },\n        {\n          \"kind\": \"curve\",\n          \"id\": \"skip_path_native\",\n          \"degree\": 1,\n          \"knots\": [\n            0,\n            0,\n            1,\n            1\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              5,\n              0\n            ],\n            [\n              6,\n              5,\n              0\n            ]\n          ],\n          \"weights\": [\n            1,\n            1\n          ]\n        }\n      ]\n    },\n    \"ref\": {\n      \"kind\": \"surface\",\n      \"modelId\": \"authored_part\",\n      \"surfaceId\": \"support_patch_native\"\n    }\n  },\n  \"parameters\": {\n    \"u\": 2,\n    \"v\": 1.5\n  },\n  \"domain\": {\n    \"u\": [\n      -2,\n      5\n    ],\n    \"v\": [\n      0,\n      3\n    ]\n  },\n  \"curvature\": {\n    \"derivatives\": {\n      \"point\": [\n        2.285714285714286,\n        1.8571428571428572,\n        1.7619047619047619\n      ],\n      \"du\": [\n        0.5714285714285714,\n        0.04761904761904762,\n        0.30158730158730157\n      ],\n      \"dv\": [\n        0.14512471655328799,\n        0.9433106575963718,\n        0.3869992441421013\n      ],\n      \"duu\": [\n        0,\n        0,\n        0\n      ],\n      \"duv\": [\n        -0.012093726379440697,\n        -0.015117157974300842,\n        -0.011085915847820624\n      ],\n      \"dvv\": [\n        -0.046071338588345404,\n        -0.29946370082424506,\n        -0.1228569029022544\n      ]\n    },\n    \"unitNormal\": [\n      -0.4285714285714285,\n      -0.2857142857142857,\n      0.8571428571428571\n    ],\n    \"normalizedMetric\": {\n      \"cosineUV\": 0.36652451838249067,\n      \"determinant\": 0.8656597774244832,\n      \"tangentNormsMM\": [\n        0.6478835438717,\n        1.0298857194155715\n      ]\n    },\n    \"normalizedSecondFormPerMM\": {\n      \"uu\": 0,\n      \"uv\": 2.5998259274932645e-18,\n      \"vv\": 0\n    },\n    \"meanCurvaturePerMM\": -1.1007788172714402e-18,\n    \"gaussianCurvaturePerMM2\": -7.808026928750135e-36,\n    \"principalCurvaturesPerMM\": [\n      -4.104067170610767e-18,\n      1.9025095360678866e-18\n    ],\n    \"umbilicDiscriminant\": {\n      \"scalePerMM\": 2.5998259274932645e-18,\n      \"rawScaled\": 1.3344598839214419,\n      \"roundoffBoundScaled\": 1.5171052426938353e-13,\n      \"clampedToZero\": false\n    }\n  },\n  \"lengthUnit\": \"mm\",\n  \"coordinateFrame\": \"native-authored\",\n  \"certification\": \"not-certified\"\n}",
+    "output": "Original Surface local curvature at U=2 V=1.5: mean -1.10077881727e-18 1/mm · Gaussian -7.80802692875e-36 1/mm² · principal -4.10406717061e-18, 1.90250953607e-18 1/mm",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "afterLoss": {
+    "state": "context-lost",
+    "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+    "selected": {
+      "kind": "surface",
+      "modelId": "authored_part",
+      "surfaceId": "support_patch_native"
+    },
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643,
+        "sha256": "fd56ec156a531211dfa903f08d1347d60da7b6817927cc20ae8ebbb551d0dc3a",
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "modelId": "authored_part",
+        "refs": [
+          {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "guide_path_native"
+          },
+          {
+            "kind": "curve",
+            "modelId": "authored_part",
+            "curveId": "skip_path_native"
+          }
+        ]
+      },
+      "pending": false,
+      "disposed": false,
+      "error": null,
+      "openEnabled": false,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": {
+        "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+        "model": {
+          "name": "authored_part",
+          "version": 0,
+          "lengthUnit": "mm",
+          "objects": [
+            {
+              "kind": "curve",
+              "id": "guide_path_native",
+              "degree": 2,
+              "knots": [
+                -3,
+                -3,
+                -3,
+                1,
+                1,
+                7,
+                7,
+                7
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0,
+                  2
+                ],
+                [
+                  5,
+                  -2,
+                  4
+                ],
+                [
+                  6,
+                  1,
+                  5
+                ]
+              ],
+              "weights": [
+                1,
+                2,
+                0.75,
+                1.5,
+                1
+              ]
+            },
+            {
+              "kind": "surface",
+              "id": "support_patch_native",
+              "degreeU": 1,
+              "degreeV": 1,
+              "knotsU": [
+                -2,
+                -2,
+                5,
+                5
+              ],
+              "knotsV": [
+                0,
+                0,
+                3,
+                3
+              ],
+              "controlPoints": [
+                [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    4,
+                    0,
+                    2
+                  ],
+                  [
+                    4,
+                    3,
+                    3
+                  ]
+                ]
+              ],
+              "weights": [
+                [
+                  1,
+                  1.25
+                ],
+                [
+                  0.75,
+                  1.5
+                ]
+              ]
+            },
+            {
+              "kind": "curve",
+              "id": "skip_path_native",
+              "degree": 1,
+              "knots": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "controlPoints": [
+                [
+                  -2,
+                  5,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  0
+                ]
+              ],
+              "weights": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "ref": {
+          "kind": "surface",
+          "modelId": "authored_part",
+          "surfaceId": "support_patch_native"
+        }
+      },
+      "report": {
+        "version": 0,
+        "scope": {
+          "source": "@model authored_part {\n  version: 0;\n  length-unit: mm;\n  @curve #guide_path_native {\n    type: nurbs;\n    degree: 2;\n    knots: [-3,-3,-3,1,1,7,7,7];\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\n    weights: [1,2,0.75,1.5,1];\n  }\n  @surface #support_patch_native {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-2,-2,5,5];\n    knots-v: [-0,-0,3,3];\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\n    weights: [[1,1.25],[0.75,1.5]];\n  }\n  @curve #skip_path_native {\n    type: nurbs;\n    degree: 1;\n    knots: [0,0,1,1];\n    control-points: [[-2,5,0],[6,5,0]];\n    weights: [1,1];\n  }\n}\n",
+          "model": {
+            "name": "authored_part",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "curve",
+                "id": "guide_path_native",
+                "degree": 2,
+                "knots": [
+                  -3,
+                  -3,
+                  -3,
+                  1,
+                  1,
+                  7,
+                  7,
+                  7
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    3,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    2
+                  ],
+                  [
+                    5,
+                    -2,
+                    4
+                  ],
+                  [
+                    6,
+                    1,
+                    5
+                  ]
+                ],
+                "weights": [
+                  1,
+                  2,
+                  0.75,
+                  1.5,
+                  1
+                ]
+              },
+              {
+                "kind": "surface",
+                "id": "support_patch_native",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  -2,
+                  -2,
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  0,
+                  0,
+                  3,
+                  3
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      3,
+                      1
+                    ]
+                  ],
+                  [
+                    [
+                      4,
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      3,
+                      3
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1.25
+                  ],
+                  [
+                    0.75,
+                    1.5
+                  ]
+                ]
+              },
+              {
+                "kind": "curve",
+                "id": "skip_path_native",
+                "degree": 1,
+                "knots": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "controlPoints": [
+                  [
+                    -2,
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    5,
+                    0
+                  ]
+                ],
+                "weights": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "ref": {
+            "kind": "surface",
+            "modelId": "authored_part",
+            "surfaceId": "support_patch_native"
+          }
+        },
+        "parameters": {
+          "u": 2.5,
+          "v": 1.5
+        },
+        "domain": {
+          "u": [
+            -2,
+            5
+          ],
+          "v": [
+            0,
+            3
+          ]
+        },
+        "curvature": {
+          "derivatives": {
+            "point": [
+              2.5714285714285716,
+              1.8809523809523812,
+              1.9126984126984128
+            ],
+            "du": [
+              0.5714285714285714,
+              0.04761904761904762,
+              0.30158730158730157
+            ],
+            "dv": [
+              0.13605442176870744,
+              0.9355001259763165,
+              0.3798605862097926
+            ],
+            "duu": [
+              0,
+              0,
+              0
+            ],
+            "duv": [
+              -0.02418745275888136,
+              -0.0161249685059209,
+              -0.017468715881414305
+            ],
+            "dvv": [
+              -0.04607133858834538,
+              -0.31678311144171567,
+              -0.12863003977474458
+            ]
+          },
+          "unitNormal": [
+            -0.4285714285714286,
+            -0.2857142857142858,
+            0.8571428571428571
+          ],
+          "normalizedMetric": {
+            "cosineUV": 0.35883318372165784,
+            "determinant": 0.8712387462601789,
+            "tangentNormsMM": [
+              0.6478835438717,
+              1.0188058482066977
+            ]
+          },
+          "normalizedSecondFormPerMM": {
+            "uu": 0,
+            "uv": 1.314049973508021e-17,
+            "vv": 4.011055202289334e-17
+          },
+          "meanCurvaturePerMM": 1.76071469751108e-17,
+          "gaussianCurvaturePerMM2": -1.9819221083640565e-34,
+          "principalCurvaturesPerMM": [
+            -4.9362297781522106e-18,
+            4.015052372837381e-17
+          ],
+          "umbilicDiscriminant": {
+            "scalePerMM": 4.011055202289334e-17,
+            "rawScaled": 0.31587893153540714,
+            "roundoffBoundScaled": 3.591127682914329e-14,
+            "clampedToZero": false
+          }
+        },
+        "lengthUnit": "mm",
+        "coordinateFrame": "native-authored",
+        "certification": "not-certified"
+      },
+      "enabled": true,
+      "disposed": false,
+      "output": "Original Surface local curvature at U=2.5 V=1.5: mean 1.76071469751e-17 1/mm · Gaussian -1.98192210836e-34 1/mm² · principal -4.93622977815e-18, 4.01505237284e-17 1/mm"
+    },
+    "details": "{\n  \"version\": 0,\n  \"scope\": {\n    \"source\": \"@model authored_part {\\n  version: 0;\\n  length-unit: mm;\\n  @curve #guide_path_native {\\n    type: nurbs;\\n    degree: 2;\\n    knots: [-3,-3,-3,1,1,7,7,7];\\n    control-points: [[-2,-0,-0],[0,3,1],[3,0,2],[5,-2,4],[6,1,5]];\\n    weights: [1,2,0.75,1.5,1];\\n  }\\n  @surface #support_patch_native {\\n    type: nurbs;\\n    degree-u: 1;\\n    degree-v: 1;\\n    knots-u: [-2,-2,5,5];\\n    knots-v: [-0,-0,3,3];\\n    control-points: [[[-0,-0,-0],[0,3,1]],[[4,-0,2],[4,3,3]]];\\n    weights: [[1,1.25],[0.75,1.5]];\\n  }\\n  @curve #skip_path_native {\\n    type: nurbs;\\n    degree: 1;\\n    knots: [0,0,1,1];\\n    control-points: [[-2,5,0],[6,5,0]];\\n    weights: [1,1];\\n  }\\n}\\n\",\n    \"model\": {\n      \"name\": \"authored_part\",\n      \"version\": 0,\n      \"lengthUnit\": \"mm\",\n      \"objects\": [\n        {\n          \"kind\": \"curve\",\n          \"id\": \"guide_path_native\",\n          \"degree\": 2,\n          \"knots\": [\n            -3,\n            -3,\n            -3,\n            1,\n            1,\n            7,\n            7,\n            7\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              0,\n              0\n            ],\n            [\n              0,\n              3,\n              1\n            ],\n            [\n              3,\n              0,\n              2\n            ],\n            [\n              5,\n              -2,\n              4\n            ],\n            [\n              6,\n              1,\n              5\n            ]\n          ],\n          \"weights\": [\n            1,\n            2,\n            0.75,\n            1.5,\n            1\n          ]\n        },\n        {\n          \"kind\": \"surface\",\n          \"id\": \"support_patch_native\",\n          \"degreeU\": 1,\n          \"degreeV\": 1,\n          \"knotsU\": [\n            -2,\n            -2,\n            5,\n            5\n          ],\n          \"knotsV\": [\n            0,\n            0,\n            3,\n            3\n          ],\n          \"controlPoints\": [\n            [\n              [\n                0,\n                0,\n                0\n              ],\n              [\n                0,\n                3,\n                1\n              ]\n            ],\n            [\n              [\n                4,\n                0,\n                2\n              ],\n              [\n                4,\n                3,\n                3\n              ]\n            ]\n          ],\n          \"weights\": [\n            [\n              1,\n              1.25\n            ],\n            [\n              0.75,\n              1.5\n            ]\n          ]\n        },\n        {\n          \"kind\": \"curve\",\n          \"id\": \"skip_path_native\",\n          \"degree\": 1,\n          \"knots\": [\n            0,\n            0,\n            1,\n            1\n          ],\n          \"controlPoints\": [\n            [\n              -2,\n              5,\n              0\n            ],\n            [\n              6,\n              5,\n              0\n            ]\n          ],\n          \"weights\": [\n            1,\n            1\n          ]\n        }\n      ]\n    },\n    \"ref\": {\n      \"kind\": \"surface\",\n      \"modelId\": \"authored_part\",\n      \"surfaceId\": \"support_patch_native\"\n    }\n  },\n  \"parameters\": {\n    \"u\": 2.5,\n    \"v\": 1.5\n  },\n  \"domain\": {\n    \"u\": [\n      -2,\n      5\n    ],\n    \"v\": [\n      0,\n      3\n    ]\n  },\n  \"curvature\": {\n    \"derivatives\": {\n      \"point\": [\n        2.5714285714285716,\n        1.8809523809523812,\n        1.9126984126984128\n      ],\n      \"du\": [\n        0.5714285714285714,\n        0.04761904761904762,\n        0.30158730158730157\n      ],\n      \"dv\": [\n        0.13605442176870744,\n        0.9355001259763165,\n        0.3798605862097926\n      ],\n      \"duu\": [\n        0,\n        0,\n        0\n      ],\n      \"duv\": [\n        -0.02418745275888136,\n        -0.0161249685059209,\n        -0.017468715881414305\n      ],\n      \"dvv\": [\n        -0.04607133858834538,\n        -0.31678311144171567,\n        -0.12863003977474458\n      ]\n    },\n    \"unitNormal\": [\n      -0.4285714285714286,\n      -0.2857142857142858,\n      0.8571428571428571\n    ],\n    \"normalizedMetric\": {\n      \"cosineUV\": 0.35883318372165784,\n      \"determinant\": 0.8712387462601789,\n      \"tangentNormsMM\": [\n        0.6478835438717,\n        1.0188058482066977\n      ]\n    },\n    \"normalizedSecondFormPerMM\": {\n      \"uu\": 0,\n      \"uv\": 1.314049973508021e-17,\n      \"vv\": 4.011055202289334e-17\n    },\n    \"meanCurvaturePerMM\": 1.76071469751108e-17,\n    \"gaussianCurvaturePerMM2\": -1.9819221083640565e-34,\n    \"principalCurvaturesPerMM\": [\n      -4.9362297781522106e-18,\n      4.015052372837381e-17\n    ],\n    \"umbilicDiscriminant\": {\n      \"scalePerMM\": 4.011055202289334e-17,\n      \"rawScaled\": 0.31587893153540714,\n      \"roundoffBoundScaled\": 3.591127682914329e-14,\n      \"clampedToZero\": false\n    }\n  },\n  \"lengthUnit\": \"mm\",\n  \"coordinateFrame\": \"native-authored\",\n  \"certification\": \"not-certified\"\n}",
+    "output": "Original Surface local curvature at U=2.5 V=1.5: mean 1.76071469751e-17 1/mm · Gaussian -1.98192210836e-34 1/mm² · principal -4.93622977815e-18, 4.01505237284e-17 1/mm",
+    "target": "Current Surface support_patch_native · Model authored_part · original closed domain {\"u\":[-2,5],\"v\":[0,3]}",
+    "resetEnabled": true,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 0,
+      "Program": 0,
+      "VertexArray": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0,
+      "Shader": 0
+    },
+    "glErrors": [
+      37442
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "cleanup": {
+    "status": "disposed",
+    "resources": {
+      "Buffer": 0,
+      "Program": 0,
+      "VertexArray": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "contextCount": 1,
+    "errors": [],
+    "warnings": []
+  },
+  "audit": {
+    "mode": "compiled-checkpoint",
+    "inputs": [
+      "packages/barocss-cad/dist/types.js",
+      "packages/barocss-cad/dist/math.js",
+      "packages/barocss-cad/dist/iges.js",
+      "packages/barocss-cad/dist/packet.js",
+      "packages/barocss-cad/dist/preview.js",
+      "packages/barocss-cad/dist/extrusion-validation.js",
+      "packages/barocss-cad/dist/extrusion.js",
+      "packages/barocss-cad/dist/derivatives.js",
+      "packages/barocss-cad/dist/boundary.js",
+      "packages/barocss-cad/dist/face.js",
+      "packages/barocss-cad/dist/adjacency.js",
+      "packages/barocss-cad/dist/orthogonal-adjacency.js",
+      "packages/barocss-cad/dist/box-shell.js",
+      "packages/barocss-cad/dist/box-solid.js",
+      "packages/barocss-cad/dist/expression-parser.js",
+      "packages/barocss-cad/dist/source-ast.js",
+      "packages/barocss-cad/dist/data-copy.js",
+      "packages/barocss-cad/dist/parameter-semantics.js",
+      "packages/barocss-cad/dist/function-quantity-semantics.js",
+      "packages/barocss-cad/dist/semantic-model.js",
+      "packages/barocss-cad/dist/lower-model.js",
+      "packages/barocss-cad/dist/model-compiler.js",
+      "packages/barocss-cad/dist/curve-source.js",
+      "packages/barocss-cad/dist/xy-profile.js",
+      "packages/barocss-cad/dist/xy-arc.js",
+      "packages/barocss-cad/dist/axis-rectangle-extrusion.js",
+      "packages/barocss-cad/dist/axis-rectangle-feature-document.js",
+      "packages/barocss-cad/dist/xy-linear-sketch.js",
+      "packages/barocss-cad/dist/xy-polygon-region.js",
+      "packages/barocss-cad/dist/xy-polygon-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-document.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-ray-query.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face-hole.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face-hole-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-hole-document.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole-ray-query.js",
+      "packages/barocss-cad/dist/xy-sketch-document.js",
+      "packages/barocss-cad/dist/workplane-sketch-frame-internal.js",
+      "packages/barocss-cad/dist/xy-circle-planar-face.js",
+      "packages/barocss-cad/dist/xy-circle-prism-shell.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-intersection-internal.js",
+      "packages/barocss-cad/dist/affine-geometry-transform.js",
+      "packages/barocss-cad/dist/workplane-sketch-document.js",
+      "packages/barocss-cad/dist/xy-arc-sketch-document.js",
+      "packages/barocss-cad/dist/xy-circle-planar-face-preview.js",
+      "packages/barocss-cad/dist/xy-circle-prism-shell-preview.js",
+      "packages/barocss-cad/dist/xy-circle-prism-document.js",
+      "packages/barocss-cad/dist/circle-graph-internal.js",
+      "packages/barocss-cad/dist/sketch-circle-feature-graph.js",
+      "packages/barocss-cad/dist/sketch-rectangle-feature-graph.js",
+      "packages/barocss-cad/dist/driven-sketch-circle-feature-graph.js",
+      "packages/barocss-cad/dist/z-axis-revolved-surface.js",
+      "packages/barocss-cad/dist/z-axis-revolve-document.js",
+      "packages/barocss-cad/dist/z-axis-revolve-preview.js",
+      "packages/barocss-cad/dist/compatible-ruled-surface.js",
+      "packages/barocss-cad/dist/curve-knot-insertion.js",
+      "packages/barocss-cad/dist/surface-control-net.js",
+      "packages/barocss-cad/dist/surface-knot-insertion.js",
+      "packages/barocss-cad/dist/surface-isocurve.js",
+      "packages/barocss-cad/dist/surface-parameter-split.js",
+      "packages/barocss-cad/dist/curve-parameter-split.js",
+      "packages/barocss-cad/dist/curve-control-polygon.js",
+      "packages/barocss-cad/dist/bezier-curve-degree-elevation.js",
+      "packages/barocss-cad/dist/surface-bezier-axis-degree-elevation.js",
+      "packages/barocss-cad/dist/rational-ruled-surface.js",
+      "packages/barocss-cad/dist/degree-matched-bezier-ruled.js",
+      "packages/barocss-cad/dist/own-plate-circular-hole.js",
+      "packages/barocss-cad/dist/own-plate-circular-hole-preview.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-intersection.js",
+      "packages/barocss-cad/dist/own-homogeneous-bernstein-roots.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-clipped.js",
+      "packages/barocss-cad/dist/own-curve-plane-intersection.js",
+      "packages/barocss-cad/dist/own-multispan-curve-plane.js",
+      "packages/barocss-cad/dist/curve-adaptive-sampling.js",
+      "packages/barocss-cad/dist/curve-wide-adaptive-sampling.js",
+      "packages/barocss-cad/dist/curve-bezier-spans.js",
+      "packages/barocss-cad/dist/curve-wide-plane-intersection.js",
+      "packages/barocss-cad/dist/own-coincident-plane-clip.js",
+      "packages/barocss-cad/dist/own-curve-line-intersection.js",
+      "packages/barocss-cad/dist/section-rational-internal.js",
+      "packages/barocss-cad/dist/exact-affine-plane-internal.js",
+      "packages/barocss-cad/dist/own-affine-plane-loop-internal.js",
+      "packages/barocss-cad/dist/own-convex-loop-clip.js",
+      "packages/barocss-cad/dist/own-convex-planar-face.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-intersection.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-intersection.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-preview.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-ray.js",
+      "packages/barocss-cad/dist/curve-join.js",
+      "packages/barocss-cad/dist/curve-reversal.js",
+      "packages/barocss-cad/dist/curve-interval-extraction.js",
+      "packages/barocss-cad/dist/surface-region.js",
+      "packages/barocss-cad/dist/curve-wide-refinement.js",
+      "packages/barocss-cad/dist/surface-axis-reversal.js",
+      "packages/barocss-cad/dist/cad-document.js",
+      "packages/barocss-cad/dist/cad-document-reference.js",
+      "packages/barocss-cad/dist/cad-document-compatibility.js",
+      "packages/barocss-cad/dist/cad-document-export.js",
+      "packages/barocss-cad/dist/own-cubic-bernstein-roots.js",
+      "packages/barocss-cad/dist/own-cubic-curve-plane-intersection.js",
+      "packages/barocss-cad/dist/curve-wide-cubic-plane-intersection.js",
+      "packages/barocss-cad/dist/curve-wide-control-polygon.js",
+      "packages/barocss-cad/dist/curve-wide-reversal.js",
+      "packages/barocss-cad/dist/three-section-loft.js",
+      "packages/barocss-cad/dist/cad-document-bounds.js",
+      "packages/barocss-cad/dist/cad-curve-arc-length.js",
+      "packages/barocss-cad/dist/cad-surface-area.js",
+      "packages/barocss-cad/dist/cad-assembly.js",
+      "packages/barocss-cad/dist/cad-assembly-instance-point.js",
+      "packages/barocss-cad/dist/cad-assembly-members.js",
+      "packages/barocss-cad/dist/cad-assembly-part-replacement.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-arrangement.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-mesh-triangulation.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-mesh.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-geometry.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-mesh.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-graph.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-graph-serde.js",
+      "packages/barocss-cad/dist/boolean-extrusion-parameter-lifecycle.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-lifecycle.js",
+      "packages/barocss-cad/dist/native-extrusion-preview-acceptance-v1.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-properties.js",
+      "packages/barocss-cad/dist/translational-sweep-surface.js",
+      "packages/barocss-cad/dist/curve-interpolation-kernel-internal.js",
+      "packages/barocss-cad/dist/curve-interpolation.js",
+      "packages/barocss-cad/dist/surface-interpolation.js",
+      "packages/barocss-cad/dist/curve-parameterization.js",
+      "packages/barocss-cad/dist/weighted-curve-interpolation.js",
+      "packages/barocss-cad/dist/multi-section-loft.js",
+      "packages/barocss-cad/dist/linear-geometry-pattern.js",
+      "packages/barocss-cad/dist/circular-geometry-pattern.js",
+      "packages/barocss-cad/dist/second-derivatives.js",
+      "packages/barocss-cad/dist/local-curvature.js",
+      "packages/barocss-cad/dist/curve-planar-face-material.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-mass.js",
+      "packages/barocss-cad/dist/extrusion-principal-inertia.js",
+      "packages/barocss-cad/dist/section-knot-alignment.js",
+      "packages/barocss-cad/dist/exact-boundary-face-adjacency.js",
+      "packages/barocss-cad/dist/quintic-hermite-curve.js",
+      "packages/barocss-cad/dist/curve-endpoint-continuity.js",
+      "packages/barocss-cad/dist/closed-exact-patch-shell.js",
+      "packages/barocss-cad/dist/vlinear-plane-section.js",
+      "packages/barocss-cad/dist/source-surface-control-net.js",
+      "packages/barocss-cad/dist/source-surface-control-net-wide.js",
+      "packages/barocss-cad/dist/source-curve-control-polygon.js",
+      "packages/barocss-cad/dist/piecewise-rational-loft.js",
+      "packages/barocss-cad/dist/vlinear-plane-trim.js",
+      "packages/barocss-cad/dist/vlinear-plane-trim-classification.js",
+      "packages/barocss-cad/dist/axis-box-boolean.js",
+      "packages/barocss-cad/dist/axis-box-point-classification.js",
+      "packages/barocss-cad/dist/axis-box-solid-mass.js",
+      "packages/barocss-cad/dist/axis-box-principal-inertia.js",
+      "packages/barocss-cad/dist/axis-box-mass-frame.js",
+      "packages/barocss-cad/dist/axis-box-solid-feature-document.js",
+      "packages/barocss-cad/dist/xy-angle-arc.js",
+      "packages/barocss-cad/dist/mixed-workplane-sketch-document.js",
+      "packages/barocss-cad/dist/driven-mixed-sketch-lines.js",
+      "packages/barocss-cad/dist/stored-plate-hole-solid.js",
+      "packages/barocss-cad/dist/xy-angle-arc-artifact.js",
+      "packages/barocss-cad/dist/stored-plate-hole-point-classification.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-section.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-trim.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-trim-classification.js",
+      "packages/barocss-cad/dist/paired-section-plane-cap.js",
+      "packages/barocss-cad/dist/section-exact-surface-binding.js",
+      "packages/barocss-cad/dist/exact-surface-lower-trim.js",
+      "packages/barocss-cad/dist/translated-surface-base-face.js",
+      "packages/barocss-cad/dist/translated-surface-strip-volume.js",
+      "packages/barocss-cad/dist/translated-surface-end-faces.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-material-internal.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body.js",
+      "packages/barocss-cad/dist/translated-surface-strip-world-points.js",
+      "packages/barocss-cad/dist/nurbs-source-loft-feature-graph.js",
+      "packages/barocss-cad/dist/exact-surface-band-trim.js",
+      "packages/barocss-cad/dist/translated-strip-interval-boolean-construction-internal.js",
+      "packages/barocss-cad/dist/translated-strip-interval-boolean.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body-mesh-domain-internal.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body-mesh.js",
+      "packages/barocss-cad/dist/source-curve-knot-insertion.js",
+      "packages/barocss-cad/dist/source-surface-knot-insertion.js",
+      "packages/barocss-cad/dist/source-curve-interval-extraction.js",
+      "packages/barocss-cad/dist/source-knot-aligned-loft.js",
+      "packages/barocss-cad/dist/curve-c0-degree-elevation-internal.js",
+      "packages/barocss-cad/dist/source-curve-degree-elevation.js",
+      "packages/barocss-cad/dist/source-knot-recipe-loft-graph.js",
+      "packages/barocss-cad/dist/source-surface-degree-elevation.js",
+      "packages/barocss-cad/dist/iges-import.js",
+      "packages/barocss-cad/dist/source-line-width-face.js",
+      "packages/barocss-cad/dist/convex-planar-face-extrusion.js",
+      "packages/barocss-cad/dist/paired-surface-intersection-branch.js",
+      "packages/barocss-cad/dist/translated-strip-plane-split.js",
+      "packages/barocss-cad/dist/source-line-width-extrusion-graph.js",
+      "packages/barocss-cad/dist/curve-bezier-subdivision-internal.js",
+      "packages/barocss-cad/dist/source-curve-adaptive-sampling.js",
+      "packages/barocss-cad/dist/rectangular-extrusion-cube-correspondence-internal.js",
+      "packages/barocss-cad/dist/rectangular-face-extrusion-body.js",
+      "packages/barocss-cad/dist/source-line-width-material-body-graph.js",
+      "packages/barocss-cad/dist/exact-paired-vlinear-polynomial-internal.js",
+      "packages/barocss-cad/dist/exact-paired-vlinear-surface-intersection.js",
+      "packages/barocss-cad/dist/paired-surface-uv-split-faces-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-uv-split-faces.js",
+      "packages/barocss-cad/dist/paired-surface-b-uv-split-faces-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-b-uv-split-faces.js",
+      "packages/barocss-cad/dist/paired-surface-uv-face-classification-internal.js",
+      "packages/barocss-cad/dist/paired-surface-uv-face-classification.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-material-body.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-world-points-internal.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-world-points.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-construction-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-proof-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body.js",
+      "packages/barocss-cad/dist/qualified-strip-binary-stl-encoding-internal.js",
+      "packages/barocss-cad/dist/qualified-strip-binary-stl.js",
+      "packages/barocss-cad/dist/paired-roof-body-split-proof-internal.js",
+      "packages/barocss-cad/dist/paired-roof-body-split.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-world-points-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-world-points.js",
+      "packages/barocss-cad/dist/xy-affine-sketch-internal.js",
+      "packages/barocss-cad/dist/xy-affine-sketch.js",
+      "packages/barocss-cad/dist/orthogonal-solid-boolean-internal.js",
+      "packages/barocss-cad/dist/orthogonal-solid-boolean.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch-admission-internal.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch-solver-internal.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch.js",
+      "packages/barocss-cad/dist/convex-planar-solid-proof-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-admission-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-solver-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-native-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch.js",
+      "packages/barocss-cad/dist/convex-planar-solid-split-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-split.js",
+      "packages/barocss-cad/dist/xy-affine-sketch-prism.js",
+      "packages/barocss-cad/dist/convex-planar-solid-intersection-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-intersection.js",
+      "packages/barocss-cad/dist/convex-planar-slab-subtraction-internal.js",
+      "packages/barocss-cad/dist/convex-planar-slab-subtraction.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-chamfer-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-chamfer.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mass-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mass.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mesh.js",
+      "packages/barocss-cad/dist/stored-circle-prism-solid.js",
+      "packages/barocss-cad/dist/modeling-box-internal.js",
+      "packages/barocss-cad/dist/modeling-translation-internal.js",
+      "packages/barocss-cad/dist/modeling-rotation-internal.js",
+      "packages/barocss-cad/dist/modeling-mirror-internal.js",
+      "packages/barocss-cad/dist/modeling-scale-internal.js",
+      "packages/barocss-cad/dist/modeling-linear-pattern-internal.js",
+      "packages/barocss-cad/dist/modeling-circular-pattern-internal.js",
+      "packages/barocss-cad/dist/modeling-stl-internal.js",
+      "packages/barocss-cad/dist/modeling-regeneration-internal.js",
+      "packages/barocss-cad/dist/modeling-dimension-internal.js",
+      "packages/barocss-cad/dist/modeling.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document-v2.js",
+      "packages/barocss-cad/dist/public-api.js",
+      "packages/barocss-cad/dist/index.js",
+      "packages/barocss-cad-interop/dist/packet.js",
+      "packages/barocss-cad-interop/dist/native-face.js",
+      "packages/barocss-cad-interop/dist/glb.js",
+      "packages/barocss-cad-interop/dist/transport.js",
+      "packages/barocss-cad-interop/dist/native.js",
+      "packages/barocss-cad-interop/dist/document.js",
+      "packages/barocss-cad-interop/dist/model-set.js",
+      "packages/barocss-gpu/dist/index.js",
+      "packages/barocss-viewer/dist/cloth-frame.js",
+      "packages/barocss-viewer/dist/native-scene-appearance.js",
+      "packages/barocss-viewer/dist/mounted-native-scene-appearance.js",
+      "packages/barocss-viewer/dist/assembly.js",
+      "packages/barocss-cad-interop/dist/boolean-extrusion-feature-selection.js",
+      "packages/barocss-cad-interop/dist/boolean-extrusion-feature-mesh.js",
+      "packages/barocss-viewer/dist/shell-graph.js",
+      "packages/barocss-viewer/dist/screen-triangle.js",
+      "packages/barocss-viewer/dist/shell-pick.js",
+      "packages/barocss-viewer/dist/mixed-depth.js",
+      "packages/barocss-viewer/dist/qualified-faces.js",
+      "packages/barocss-viewer/dist/qualified-face-fit.js",
+      "packages/barocss-viewer/dist/qualified-face-measurement.js",
+      "packages/barocss-viewer/dist/qualified-face-projection.js",
+      "packages/barocss-viewer/dist/qualified-face-pick.js",
+      "packages/barocss-viewer/dist/qualified-face-native-sample.js",
+      "packages/barocss-viewer/dist/native-directional-light-candidate.js",
+      "packages/barocss-viewer/dist/native-directional-light-webgpu.js",
+      "packages/barocss-viewer/dist/native-surface-uv01-candidate.js",
+      "packages/barocss-viewer/dist/native-surface-uv01-webgpu.js",
+      "packages/barocss-viewer/dist/native-point-light-candidate.js",
+      "packages/barocss-viewer/dist/native-point-light-webgpu.js",
+      "packages/barocss-viewer/dist/index.js",
+      "packages/barocss-cad-interop/dist/assembly.js",
+      "packages/barocss-physics/dist/types.js",
+      "packages/barocss-physics/dist/cloth/profile.js",
+      "packages/barocss-physics/dist/cloth/admission.js",
+      "packages/barocss-physics/dist/cloth/metrics.js",
+      "packages/barocss-physics/dist/cloth/constraints.js",
+      "packages/barocss-physics/dist/cloth/solver.js",
+      "packages/barocss-physics/dist/cloth/topology.js",
+      "packages/barocss-physics/dist/cloth/world.js",
+      "packages/barocss-physics/dist/cloth.js",
+      "examples/viewer-native-scene-replacement/native-file-open.js",
+      "examples/viewer-native-scene-replacement/iges-file-open.js",
+      "examples/viewer-native-scene-replacement/selected-native-point.js",
+      "examples/viewer-native-scene-replacement/selected-native-derivatives.js",
+      "examples/viewer-native-scene-replacement/selected-native-length.js",
+      "examples/viewer-native-scene-replacement/selected-native-curvature.js",
+      "examples/viewer-native-scene-replacement/selected-native-surface-curvature.js",
+      "examples/viewer-native-scene-replacement/selected-native-area.js",
+      "examples/viewer-native-scene-replacement/pointer-navigation.js",
+      "examples/viewer-native-scene-replacement/captured-native-chord.js",
+      "examples/viewer-native-scene-replacement/captured-native-angle.js",
+      "examples/viewer-native-scene-replacement/native-source-download.js",
+      "examples/viewer-native-scene-replacement/mounted-appearance.js",
+      "examples/viewer-native-scene-replacement/app.js"
+    ],
+    "ownSourceCount": 0,
+    "ownDistCount": 310,
+    "ownSource": [],
+    "ownDist": [
+      "packages/barocss-cad/dist/types.js",
+      "packages/barocss-cad/dist/math.js",
+      "packages/barocss-cad/dist/iges.js",
+      "packages/barocss-cad/dist/packet.js",
+      "packages/barocss-cad/dist/preview.js",
+      "packages/barocss-cad/dist/extrusion-validation.js",
+      "packages/barocss-cad/dist/extrusion.js",
+      "packages/barocss-cad/dist/derivatives.js",
+      "packages/barocss-cad/dist/boundary.js",
+      "packages/barocss-cad/dist/face.js",
+      "packages/barocss-cad/dist/adjacency.js",
+      "packages/barocss-cad/dist/orthogonal-adjacency.js",
+      "packages/barocss-cad/dist/box-shell.js",
+      "packages/barocss-cad/dist/box-solid.js",
+      "packages/barocss-cad/dist/expression-parser.js",
+      "packages/barocss-cad/dist/source-ast.js",
+      "packages/barocss-cad/dist/data-copy.js",
+      "packages/barocss-cad/dist/parameter-semantics.js",
+      "packages/barocss-cad/dist/function-quantity-semantics.js",
+      "packages/barocss-cad/dist/semantic-model.js",
+      "packages/barocss-cad/dist/lower-model.js",
+      "packages/barocss-cad/dist/model-compiler.js",
+      "packages/barocss-cad/dist/curve-source.js",
+      "packages/barocss-cad/dist/xy-profile.js",
+      "packages/barocss-cad/dist/xy-arc.js",
+      "packages/barocss-cad/dist/axis-rectangle-extrusion.js",
+      "packages/barocss-cad/dist/axis-rectangle-feature-document.js",
+      "packages/barocss-cad/dist/xy-linear-sketch.js",
+      "packages/barocss-cad/dist/xy-polygon-region.js",
+      "packages/barocss-cad/dist/xy-polygon-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-document.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-ray-query.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face-hole.js",
+      "packages/barocss-cad/dist/xy-polygon-planar-face-hole-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole-preview.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-hole-document.js",
+      "packages/barocss-cad/dist/xy-polygon-prism-shell-hole-ray-query.js",
+      "packages/barocss-cad/dist/xy-sketch-document.js",
+      "packages/barocss-cad/dist/workplane-sketch-frame-internal.js",
+      "packages/barocss-cad/dist/xy-circle-planar-face.js",
+      "packages/barocss-cad/dist/xy-circle-prism-shell.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-intersection-internal.js",
+      "packages/barocss-cad/dist/affine-geometry-transform.js",
+      "packages/barocss-cad/dist/workplane-sketch-document.js",
+      "packages/barocss-cad/dist/xy-arc-sketch-document.js",
+      "packages/barocss-cad/dist/xy-circle-planar-face-preview.js",
+      "packages/barocss-cad/dist/xy-circle-prism-shell-preview.js",
+      "packages/barocss-cad/dist/xy-circle-prism-document.js",
+      "packages/barocss-cad/dist/circle-graph-internal.js",
+      "packages/barocss-cad/dist/sketch-circle-feature-graph.js",
+      "packages/barocss-cad/dist/sketch-rectangle-feature-graph.js",
+      "packages/barocss-cad/dist/driven-sketch-circle-feature-graph.js",
+      "packages/barocss-cad/dist/z-axis-revolved-surface.js",
+      "packages/barocss-cad/dist/z-axis-revolve-document.js",
+      "packages/barocss-cad/dist/z-axis-revolve-preview.js",
+      "packages/barocss-cad/dist/compatible-ruled-surface.js",
+      "packages/barocss-cad/dist/curve-knot-insertion.js",
+      "packages/barocss-cad/dist/surface-control-net.js",
+      "packages/barocss-cad/dist/surface-knot-insertion.js",
+      "packages/barocss-cad/dist/surface-isocurve.js",
+      "packages/barocss-cad/dist/surface-parameter-split.js",
+      "packages/barocss-cad/dist/curve-parameter-split.js",
+      "packages/barocss-cad/dist/curve-control-polygon.js",
+      "packages/barocss-cad/dist/bezier-curve-degree-elevation.js",
+      "packages/barocss-cad/dist/surface-bezier-axis-degree-elevation.js",
+      "packages/barocss-cad/dist/rational-ruled-surface.js",
+      "packages/barocss-cad/dist/degree-matched-bezier-ruled.js",
+      "packages/barocss-cad/dist/own-plate-circular-hole.js",
+      "packages/barocss-cad/dist/own-plate-circular-hole-preview.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-intersection.js",
+      "packages/barocss-cad/dist/own-homogeneous-bernstein-roots.js",
+      "packages/barocss-cad/dist/own-plane-cylinder-clipped.js",
+      "packages/barocss-cad/dist/own-curve-plane-intersection.js",
+      "packages/barocss-cad/dist/own-multispan-curve-plane.js",
+      "packages/barocss-cad/dist/curve-adaptive-sampling.js",
+      "packages/barocss-cad/dist/curve-wide-adaptive-sampling.js",
+      "packages/barocss-cad/dist/curve-bezier-spans.js",
+      "packages/barocss-cad/dist/curve-wide-plane-intersection.js",
+      "packages/barocss-cad/dist/own-coincident-plane-clip.js",
+      "packages/barocss-cad/dist/own-curve-line-intersection.js",
+      "packages/barocss-cad/dist/section-rational-internal.js",
+      "packages/barocss-cad/dist/exact-affine-plane-internal.js",
+      "packages/barocss-cad/dist/own-affine-plane-loop-internal.js",
+      "packages/barocss-cad/dist/own-convex-loop-clip.js",
+      "packages/barocss-cad/dist/own-convex-planar-face.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-intersection.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-intersection.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-preview.js",
+      "packages/barocss-cad/dist/own-convex-planar-face-holes-ray.js",
+      "packages/barocss-cad/dist/curve-join.js",
+      "packages/barocss-cad/dist/curve-reversal.js",
+      "packages/barocss-cad/dist/curve-interval-extraction.js",
+      "packages/barocss-cad/dist/surface-region.js",
+      "packages/barocss-cad/dist/curve-wide-refinement.js",
+      "packages/barocss-cad/dist/surface-axis-reversal.js",
+      "packages/barocss-cad/dist/cad-document.js",
+      "packages/barocss-cad/dist/cad-document-reference.js",
+      "packages/barocss-cad/dist/cad-document-compatibility.js",
+      "packages/barocss-cad/dist/cad-document-export.js",
+      "packages/barocss-cad/dist/own-cubic-bernstein-roots.js",
+      "packages/barocss-cad/dist/own-cubic-curve-plane-intersection.js",
+      "packages/barocss-cad/dist/curve-wide-cubic-plane-intersection.js",
+      "packages/barocss-cad/dist/curve-wide-control-polygon.js",
+      "packages/barocss-cad/dist/curve-wide-reversal.js",
+      "packages/barocss-cad/dist/three-section-loft.js",
+      "packages/barocss-cad/dist/cad-document-bounds.js",
+      "packages/barocss-cad/dist/cad-curve-arc-length.js",
+      "packages/barocss-cad/dist/cad-surface-area.js",
+      "packages/barocss-cad/dist/cad-assembly.js",
+      "packages/barocss-cad/dist/cad-assembly-instance-point.js",
+      "packages/barocss-cad/dist/cad-assembly-members.js",
+      "packages/barocss-cad/dist/cad-assembly-part-replacement.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-arrangement.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-mesh-triangulation.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-mesh.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-geometry.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-mesh.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-graph.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-graph-serde.js",
+      "packages/barocss-cad/dist/boolean-extrusion-parameter-lifecycle.js",
+      "packages/barocss-cad/dist/boolean-extrusion-feature-lifecycle.js",
+      "packages/barocss-cad/dist/native-extrusion-preview-acceptance-v1.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-properties.js",
+      "packages/barocss-cad/dist/translational-sweep-surface.js",
+      "packages/barocss-cad/dist/curve-interpolation-kernel-internal.js",
+      "packages/barocss-cad/dist/curve-interpolation.js",
+      "packages/barocss-cad/dist/surface-interpolation.js",
+      "packages/barocss-cad/dist/curve-parameterization.js",
+      "packages/barocss-cad/dist/weighted-curve-interpolation.js",
+      "packages/barocss-cad/dist/multi-section-loft.js",
+      "packages/barocss-cad/dist/linear-geometry-pattern.js",
+      "packages/barocss-cad/dist/circular-geometry-pattern.js",
+      "packages/barocss-cad/dist/second-derivatives.js",
+      "packages/barocss-cad/dist/local-curvature.js",
+      "packages/barocss-cad/dist/curve-planar-face-material.js",
+      "packages/barocss-cad/dist/coplanar-face-boolean-extrusion-mass.js",
+      "packages/barocss-cad/dist/extrusion-principal-inertia.js",
+      "packages/barocss-cad/dist/section-knot-alignment.js",
+      "packages/barocss-cad/dist/exact-boundary-face-adjacency.js",
+      "packages/barocss-cad/dist/quintic-hermite-curve.js",
+      "packages/barocss-cad/dist/curve-endpoint-continuity.js",
+      "packages/barocss-cad/dist/closed-exact-patch-shell.js",
+      "packages/barocss-cad/dist/vlinear-plane-section.js",
+      "packages/barocss-cad/dist/source-surface-control-net.js",
+      "packages/barocss-cad/dist/source-surface-control-net-wide.js",
+      "packages/barocss-cad/dist/source-curve-control-polygon.js",
+      "packages/barocss-cad/dist/piecewise-rational-loft.js",
+      "packages/barocss-cad/dist/vlinear-plane-trim.js",
+      "packages/barocss-cad/dist/vlinear-plane-trim-classification.js",
+      "packages/barocss-cad/dist/axis-box-boolean.js",
+      "packages/barocss-cad/dist/axis-box-point-classification.js",
+      "packages/barocss-cad/dist/axis-box-solid-mass.js",
+      "packages/barocss-cad/dist/axis-box-principal-inertia.js",
+      "packages/barocss-cad/dist/axis-box-mass-frame.js",
+      "packages/barocss-cad/dist/axis-box-solid-feature-document.js",
+      "packages/barocss-cad/dist/xy-angle-arc.js",
+      "packages/barocss-cad/dist/mixed-workplane-sketch-document.js",
+      "packages/barocss-cad/dist/driven-mixed-sketch-lines.js",
+      "packages/barocss-cad/dist/stored-plate-hole-solid.js",
+      "packages/barocss-cad/dist/xy-angle-arc-artifact.js",
+      "packages/barocss-cad/dist/stored-plate-hole-point-classification.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-section.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-trim.js",
+      "packages/barocss-cad/dist/multispan-vlinear-plane-trim-classification.js",
+      "packages/barocss-cad/dist/paired-section-plane-cap.js",
+      "packages/barocss-cad/dist/section-exact-surface-binding.js",
+      "packages/barocss-cad/dist/exact-surface-lower-trim.js",
+      "packages/barocss-cad/dist/translated-surface-base-face.js",
+      "packages/barocss-cad/dist/translated-surface-strip-volume.js",
+      "packages/barocss-cad/dist/translated-surface-end-faces.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-material-internal.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body.js",
+      "packages/barocss-cad/dist/translated-surface-strip-world-points.js",
+      "packages/barocss-cad/dist/nurbs-source-loft-feature-graph.js",
+      "packages/barocss-cad/dist/exact-surface-band-trim.js",
+      "packages/barocss-cad/dist/translated-strip-interval-boolean-construction-internal.js",
+      "packages/barocss-cad/dist/translated-strip-interval-boolean.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body-mesh-domain-internal.js",
+      "packages/barocss-cad/dist/qualified-translated-strip-body-mesh.js",
+      "packages/barocss-cad/dist/source-curve-knot-insertion.js",
+      "packages/barocss-cad/dist/source-surface-knot-insertion.js",
+      "packages/barocss-cad/dist/source-curve-interval-extraction.js",
+      "packages/barocss-cad/dist/source-knot-aligned-loft.js",
+      "packages/barocss-cad/dist/curve-c0-degree-elevation-internal.js",
+      "packages/barocss-cad/dist/source-curve-degree-elevation.js",
+      "packages/barocss-cad/dist/source-knot-recipe-loft-graph.js",
+      "packages/barocss-cad/dist/source-surface-degree-elevation.js",
+      "packages/barocss-cad/dist/iges-import.js",
+      "packages/barocss-cad/dist/source-line-width-face.js",
+      "packages/barocss-cad/dist/convex-planar-face-extrusion.js",
+      "packages/barocss-cad/dist/paired-surface-intersection-branch.js",
+      "packages/barocss-cad/dist/translated-strip-plane-split.js",
+      "packages/barocss-cad/dist/source-line-width-extrusion-graph.js",
+      "packages/barocss-cad/dist/curve-bezier-subdivision-internal.js",
+      "packages/barocss-cad/dist/source-curve-adaptive-sampling.js",
+      "packages/barocss-cad/dist/rectangular-extrusion-cube-correspondence-internal.js",
+      "packages/barocss-cad/dist/rectangular-face-extrusion-body.js",
+      "packages/barocss-cad/dist/source-line-width-material-body-graph.js",
+      "packages/barocss-cad/dist/exact-paired-vlinear-polynomial-internal.js",
+      "packages/barocss-cad/dist/exact-paired-vlinear-surface-intersection.js",
+      "packages/barocss-cad/dist/paired-surface-uv-split-faces-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-uv-split-faces.js",
+      "packages/barocss-cad/dist/paired-surface-b-uv-split-faces-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-b-uv-split-faces.js",
+      "packages/barocss-cad/dist/paired-surface-uv-face-classification-internal.js",
+      "packages/barocss-cad/dist/paired-surface-uv-face-classification.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-proof-internal.js",
+      "packages/barocss-cad/dist/paired-surface-material-body.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-world-points-internal.js",
+      "packages/barocss-cad/dist/paired-surface-material-body-world-points.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-construction-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-proof-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body.js",
+      "packages/barocss-cad/dist/qualified-strip-binary-stl-encoding-internal.js",
+      "packages/barocss-cad/dist/qualified-strip-binary-stl.js",
+      "packages/barocss-cad/dist/paired-roof-body-split-proof-internal.js",
+      "packages/barocss-cad/dist/paired-roof-body-split.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-world-points-internal.js",
+      "packages/barocss-cad/dist/paired-roof-difference-body-world-points.js",
+      "packages/barocss-cad/dist/xy-affine-sketch-internal.js",
+      "packages/barocss-cad/dist/xy-affine-sketch.js",
+      "packages/barocss-cad/dist/orthogonal-solid-boolean-internal.js",
+      "packages/barocss-cad/dist/orthogonal-solid-boolean.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch-admission-internal.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch-solver-internal.js",
+      "packages/barocss-cad/dist/xy-numerical-sketch.js",
+      "packages/barocss-cad/dist/convex-planar-solid-proof-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-admission-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-solver-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch-native-internal.js",
+      "packages/barocss-cad/dist/xy-circular-numerical-sketch.js",
+      "packages/barocss-cad/dist/convex-planar-solid-split-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-split.js",
+      "packages/barocss-cad/dist/xy-affine-sketch-prism.js",
+      "packages/barocss-cad/dist/convex-planar-solid-intersection-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-intersection.js",
+      "packages/barocss-cad/dist/convex-planar-slab-subtraction-internal.js",
+      "packages/barocss-cad/dist/convex-planar-slab-subtraction.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-chamfer-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-chamfer.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mass-internal.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mass.js",
+      "packages/barocss-cad/dist/convex-planar-solid-mesh.js",
+      "packages/barocss-cad/dist/stored-circle-prism-solid.js",
+      "packages/barocss-cad/dist/modeling-box-internal.js",
+      "packages/barocss-cad/dist/modeling-translation-internal.js",
+      "packages/barocss-cad/dist/modeling-rotation-internal.js",
+      "packages/barocss-cad/dist/modeling-mirror-internal.js",
+      "packages/barocss-cad/dist/modeling-scale-internal.js",
+      "packages/barocss-cad/dist/modeling-linear-pattern-internal.js",
+      "packages/barocss-cad/dist/modeling-circular-pattern-internal.js",
+      "packages/barocss-cad/dist/modeling-stl-internal.js",
+      "packages/barocss-cad/dist/modeling-regeneration-internal.js",
+      "packages/barocss-cad/dist/modeling-dimension-internal.js",
+      "packages/barocss-cad/dist/modeling.js",
+      "packages/barocss-cad/dist/xy-affine-prism-feature-document-v2.js",
+      "packages/barocss-cad/dist/public-api.js",
+      "packages/barocss-cad/dist/index.js",
+      "packages/barocss-cad-interop/dist/packet.js",
+      "packages/barocss-cad-interop/dist/native-face.js",
+      "packages/barocss-cad-interop/dist/glb.js",
+      "packages/barocss-cad-interop/dist/transport.js",
+      "packages/barocss-cad-interop/dist/native.js",
+      "packages/barocss-cad-interop/dist/document.js",
+      "packages/barocss-cad-interop/dist/model-set.js",
+      "packages/barocss-gpu/dist/index.js",
+      "packages/barocss-viewer/dist/cloth-frame.js",
+      "packages/barocss-viewer/dist/native-scene-appearance.js",
+      "packages/barocss-viewer/dist/mounted-native-scene-appearance.js",
+      "packages/barocss-viewer/dist/assembly.js",
+      "packages/barocss-cad-interop/dist/boolean-extrusion-feature-selection.js",
+      "packages/barocss-cad-interop/dist/boolean-extrusion-feature-mesh.js",
+      "packages/barocss-viewer/dist/shell-graph.js",
+      "packages/barocss-viewer/dist/screen-triangle.js",
+      "packages/barocss-viewer/dist/shell-pick.js",
+      "packages/barocss-viewer/dist/mixed-depth.js",
+      "packages/barocss-viewer/dist/qualified-faces.js",
+      "packages/barocss-viewer/dist/qualified-face-fit.js",
+      "packages/barocss-viewer/dist/qualified-face-measurement.js",
+      "packages/barocss-viewer/dist/qualified-face-projection.js",
+      "packages/barocss-viewer/dist/qualified-face-pick.js",
+      "packages/barocss-viewer/dist/qualified-face-native-sample.js",
+      "packages/barocss-viewer/dist/native-directional-light-candidate.js",
+      "packages/barocss-viewer/dist/native-directional-light-webgpu.js",
+      "packages/barocss-viewer/dist/native-surface-uv01-candidate.js",
+      "packages/barocss-viewer/dist/native-surface-uv01-webgpu.js",
+      "packages/barocss-viewer/dist/native-point-light-candidate.js",
+      "packages/barocss-viewer/dist/native-point-light-webgpu.js",
+      "packages/barocss-viewer/dist/index.js",
+      "packages/barocss-cad-interop/dist/assembly.js",
+      "packages/barocss-physics/dist/types.js",
+      "packages/barocss-physics/dist/cloth/profile.js",
+      "packages/barocss-physics/dist/cloth/admission.js",
+      "packages/barocss-physics/dist/cloth/metrics.js",
+      "packages/barocss-physics/dist/cloth/constraints.js",
+      "packages/barocss-physics/dist/cloth/solver.js",
+      "packages/barocss-physics/dist/cloth/topology.js",
+      "packages/barocss-physics/dist/cloth/world.js",
+      "packages/barocss-physics/dist/cloth.js"
+    ],
+    "compiledResolver": "publishConfig.exports.import for every own public entry"
+  }
+}
