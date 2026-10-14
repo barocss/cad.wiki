@@ -1,0 +1,547 @@
+{
+  "result": "PASS_BOUNDED",
+  "timeUTC": "2026-10-14T03:42:40.368142+00:00",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "sha": "eb14c25bd859800b18f4abdb552a7929fb95a8cf",
+    "clean": true,
+    "productCodeEdits": 0,
+    "independentClone": true,
+    "mode": "source-default Vite app; no fresh installation or emitted-package claim"
+  },
+  "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+  "environment": {
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "device": "",
+      "description": ""
+    },
+    "status": [
+      "Draft discarded.",
+      "Accepted 2",
+      "WebGPU · ready"
+    ],
+    "canvas": [
+      {
+        "width": 960,
+        "height": 600,
+        "rect": {
+          "x": 202,
+          "y": 185.75,
+          "width": 756,
+          "height": 472.5,
+          "top": 185.75,
+          "right": 958,
+          "bottom": 658.25,
+          "left": 202
+        }
+      }
+    ]
+  },
+  "issues": [
+    1915,
+    1049
+  ],
+  "pr": 1916,
+  "cases": [
+    {
+      "case": "Outside Canvas key7",
+      "result": "PASS",
+      "observed": "Input accepted normal text key; no camera change; temporary label draft explicitly discarded; Accepted1 retained"
+    },
+    {
+      "case": "Tilted front/right/top actual keyboard presets",
+      "result": "PASS",
+      "setup": "Surface A local X30 then local Y40 accepted with light directionY=-1 at Accepted1. Initial Right was edge-on; frames retained. Additional local Z30 accepted2 exposes visible area from each view. Original CAD assets unchanged.",
+      "comparison": [
+        {
+          "a": "tilted-front",
+          "b": "tilted-right",
+          "pixelsChanged": 16426,
+          "bounds": [
+            237,
+            149,
+            467,
+            292
+          ],
+          "pngExact": false,
+          "size": [
+            756,
+            474
+          ]
+        },
+        {
+          "a": "tilted-right",
+          "b": "tilted-top",
+          "pixelsChanged": 34087,
+          "bounds": [
+            219,
+            112,
+            536,
+            306
+          ],
+          "pngExact": false,
+          "size": [
+            756,
+            474
+          ]
+        },
+        {
+          "a": "tilted-front",
+          "b": "tilted-top",
+          "pixelsChanged": 29959,
+          "bounds": [
+            219,
+            112,
+            536,
+            306
+          ],
+          "pngExact": false,
+          "size": [
+            756,
+            474
+          ]
+        }
+      ],
+      "nativeDocumentExactAcrossRefinement": true
+    },
+    {
+      "case": "Navigation preserves actual download bytes and history",
+      "result": "PASS",
+      "downloadNames": [
+        "tilted-before-navigation",
+        "tilted-after-navigation",
+        "pending-body-navigation"
+      ],
+      "byteCount": 3815,
+      "sha256": "a7b7c28d9823d55f28374f3f90116553df4951422fbbf0f2f21aa660cf3b78bd",
+      "accepted": "2 throughout clean presets and draft navigation; clean post-navigation Undo available/Redo disabled; raw draft temporarily disables Undo"
+    },
+    {
+      "case": "Scene camera reset and repeated Front",
+      "result": "PASS",
+      "comparison": [
+        {
+          "a": "tilted-scene-baseline",
+          "b": "tilted-scene-restored",
+          "pixelsChanged": 0,
+          "bounds": null,
+          "pngExact": true,
+          "size": [
+            756,
+            474
+          ]
+        },
+        {
+          "a": "tilted-front",
+          "b": "tilted-front-repeated",
+          "pixelsChanged": 0,
+          "bounds": null,
+          "pngExact": true,
+          "size": [
+            756,
+            474
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Raw invalid Body X retains correction during Right navigation",
+      "result": "PASS",
+      "raw": "invalid",
+      "setSceneCameraDisabled": true,
+      "accepted": 2,
+      "discardRestoresX": "-900"
+    },
+    {
+      "case": "Modified Shift+7 ignored on Canvas",
+      "result": "PASS",
+      "comparison": {
+        "a": "body-draft-right",
+        "b": "body-draft-modified-key",
+        "pixelsChanged": 0,
+        "bounds": null,
+        "pngExact": true,
+        "size": [
+          756,
+          474
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Directional Light workspace only, one host and one browser",
+    "App reports WebGPU ready; independent navigator.gpu probe reports Apple metal-3; no private device handle sampled",
+    "Perspective screenshots, not orthographic or independently calibrated camera measurement",
+    "Locator screenshots include CSS resampling; refined views use normal status click to blur focus; no CSS modifications or pixel recoloring",
+    "No Open, delayed native confirmation, device loss, resource counts, performance, manual OS dialog or release acceptance",
+    "WebGPU nonpreferred canvas-format warning occurred; browser console reported zero errors",
+    "Initial X30/Y40 Right was edge-on; later Z30 is recorded setup refinement, not a hidden retry of a failed transaction"
+  ],
+  "pixelComparison": [
+    {
+      "a": "tilted-front",
+      "b": "tilted-right",
+      "pixelsChanged": 16426,
+      "bounds": [
+        237,
+        149,
+        467,
+        292
+      ],
+      "pngExact": false,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "tilted-right",
+      "b": "tilted-top",
+      "pixelsChanged": 34087,
+      "bounds": [
+        219,
+        112,
+        536,
+        306
+      ],
+      "pngExact": false,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "tilted-front",
+      "b": "tilted-top",
+      "pixelsChanged": 29959,
+      "bounds": [
+        219,
+        112,
+        536,
+        306
+      ],
+      "pngExact": false,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "tilted-scene-baseline",
+      "b": "tilted-scene-restored",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "tilted-front",
+      "b": "tilted-front-repeated",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "scene-baseline",
+      "b": "outside-canvas-key",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "body-front-before-draft",
+      "b": "body-invalid-draft",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        756,
+        474
+      ]
+    },
+    {
+      "a": "body-draft-right",
+      "b": "body-draft-modified-key",
+      "pixelsChanged": 0,
+      "bounds": null,
+      "pngExact": true,
+      "size": [
+        756,
+        474
+      ]
+    }
+  ],
+  "artifacts": {
+    "after-navigation.light-scene.json": {
+      "bytes": 3816,
+      "sha256": "0b067139c0352db44da2aa43a8c2aecf18e04c99b4decd752fd056900be88857"
+    },
+    "before-navigation.light-scene.json": {
+      "bytes": 3816,
+      "sha256": "0b067139c0352db44da2aa43a8c2aecf18e04c99b4decd752fd056900be88857"
+    },
+    "body-discarded-canvas.png": {
+      "bytes": 4502,
+      "sha256": "a78d9de242a3c2103235b9560d40c3bae547aa70f24f74628c8cb305fd957836"
+    },
+    "body-discarded-page.png": {
+      "bytes": 98997,
+      "sha256": "76685508a280781fd3754b6d086d6d3f072beda8ff479e94848f34501e8baa91"
+    },
+    "body-discarded.json": {
+      "bytes": 4147,
+      "sha256": "5fbd5e37df4a402d25f8b7498af3eadf480404485a9e040ba74f62952edb1797"
+    },
+    "body-draft-modified-key-canvas.png": {
+      "bytes": 4502,
+      "sha256": "a78d9de242a3c2103235b9560d40c3bae547aa70f24f74628c8cb305fd957836"
+    },
+    "body-draft-modified-key-page.png": {
+      "bytes": 103426,
+      "sha256": "be97277ab0a58ae95e1d717e933e1086a2c2350a6205ab68a53b7d83f702b6cc"
+    },
+    "body-draft-modified-key.json": {
+      "bytes": 4225,
+      "sha256": "b12bafb0022390c98124ace542da57f8cbe3b55653da7662c03ec1ca88178671"
+    },
+    "body-draft-right-canvas.png": {
+      "bytes": 4502,
+      "sha256": "a78d9de242a3c2103235b9560d40c3bae547aa70f24f74628c8cb305fd957836"
+    },
+    "body-draft-right-page.png": {
+      "bytes": 103426,
+      "sha256": "be97277ab0a58ae95e1d717e933e1086a2c2350a6205ab68a53b7d83f702b6cc"
+    },
+    "body-draft-right.json": {
+      "bytes": 4225,
+      "sha256": "b12bafb0022390c98124ace542da57f8cbe3b55653da7662c03ec1ca88178671"
+    },
+    "body-front-before-draft-canvas.png": {
+      "bytes": 5527,
+      "sha256": "e1a24cf81b0729c04a158776f130770a85ae034116c4362ac5ae009c2e2d0065"
+    },
+    "body-front-before-draft-page.png": {
+      "bytes": 101801,
+      "sha256": "bc510a5a462e78e931205c76164cd0c233bcf2ff38c8013c657e47a260cf7299"
+    },
+    "body-front-before-draft.json": {
+      "bytes": 4197,
+      "sha256": "4de17a19941024288060d0ba05b660751c3f7b744afa3a10ce7309877a28cab6"
+    },
+    "body-invalid-draft-canvas.png": {
+      "bytes": 5527,
+      "sha256": "e1a24cf81b0729c04a158776f130770a85ae034116c4362ac5ae009c2e2d0065"
+    },
+    "body-invalid-draft-page.png": {
+      "bytes": 104606,
+      "sha256": "ce1ca2637b2462d7dfa2f6dd108b8063409750e473945c5a5019a40789f29b18"
+    },
+    "body-invalid-draft.json": {
+      "bytes": 4226,
+      "sha256": "ce9941c3a495b0c6297906b09d73a8c6aa98046e0190046b09b0f12e21bedcd6"
+    },
+    "cli-transcript.log": {
+      "bytes": 108867,
+      "sha256": "b28160132ace97696f6cd4dac074c44d5831ea5709ecc46b6d0929ebca472be6"
+    },
+    "console.log": {
+      "bytes": 533,
+      "sha256": "fe9e962dc75646760d80df7a08956bbf667ac87d29e7a9999906af5e3984b44e"
+    },
+    "environment.json": {
+      "bytes": 614,
+      "sha256": "84abb0b9f70a87ca57d69c79c6d2fddd23723db5f8f1f952a86ebead3b5db3c3"
+    },
+    "front-canvas.png": {
+      "bytes": 5328,
+      "sha256": "62214f2dbd6be533bfeec30758709c40c4b92cc0558a6cb5df027bb96c4de681"
+    },
+    "front-page.png": {
+      "bytes": 87422,
+      "sha256": "49a62f120eb3c952962e5c6924cc8fd9ee4809291611c05ee70ce70e2dcf021e"
+    },
+    "front-repeated-canvas.png": {
+      "bytes": 5328,
+      "sha256": "62214f2dbd6be533bfeec30758709c40c4b92cc0558a6cb5df027bb96c4de681"
+    },
+    "front-repeated-page.png": {
+      "bytes": 90273,
+      "sha256": "7e4d196d8024695e6e5a318378af26cc2ea21e635b4b7710ca4a30ab11a566bf"
+    },
+    "front-repeated.json": {
+      "bytes": 4005,
+      "sha256": "d18340ac8bca736023bc1dec6ffe5219dc14c1cb5d19afda3b5d0e1b434fd5d1"
+    },
+    "front.json": {
+      "bytes": 3957,
+      "sha256": "16f7fdc270df64d87518966c3732ccb65edc735780a1bd7b0a72a8a9effbed98"
+    },
+    "outside-canvas-key-canvas.png": {
+      "bytes": 7366,
+      "sha256": "e845dbc3cb19725dcf27237c46dabc6e67ebee80bd4784f70af1f3927b9cf893"
+    },
+    "outside-canvas-key-page.png": {
+      "bytes": 91530,
+      "sha256": "b15464ffcc919f87fa2a8d3426a0e77489bade096aa3c09de86ab6ec0a1f319e"
+    },
+    "outside-canvas-key.json": {
+      "bytes": 3992,
+      "sha256": "629768ba5484f5eba3c4b336fe5f7fb00a0e40f937b7c13a8a1bfd5af062b85a"
+    },
+    "pending-body-navigation.light-scene.json": {
+      "bytes": 3815,
+      "sha256": "a7b7c28d9823d55f28374f3f90116553df4951422fbbf0f2f21aa660cf3b78bd"
+    },
+    "pixel-comparison.json": {
+      "bytes": 1547,
+      "sha256": "e3b6c165bc903977df916cdce80a4541d709083c3532888bc2ee9572b53c4c20"
+    },
+    "right-canvas.png": {
+      "bytes": 4085,
+      "sha256": "7f248e8835851474d27dcf994c460ee4c4ca37fcd9fad354f51e376d178d17e0"
+    },
+    "right-page.png": {
+      "bytes": 86276,
+      "sha256": "a00d2e560d1e834a14ffe6da3bd13e1eb26313271e93c0575b1f2ad76f53d6fe"
+    },
+    "right.json": {
+      "bytes": 3957,
+      "sha256": "16f7fdc270df64d87518966c3732ccb65edc735780a1bd7b0a72a8a9effbed98"
+    },
+    "scene-baseline-canvas.png": {
+      "bytes": 7366,
+      "sha256": "e845dbc3cb19725dcf27237c46dabc6e67ebee80bd4784f70af1f3927b9cf893"
+    },
+    "scene-baseline-page.png": {
+      "bytes": 91724,
+      "sha256": "69260da778adc147d0885345db515b21f4eb877a5cbd9bb13ad32425aa8b88fa"
+    },
+    "scene-baseline.json": {
+      "bytes": 4004,
+      "sha256": "a96d2c1608d36f08601bab321248970414325e317a39ac2a84a7685ace809c67"
+    },
+    "scene-restored-canvas.png": {
+      "bytes": 7366,
+      "sha256": "e845dbc3cb19725dcf27237c46dabc6e67ebee80bd4784f70af1f3927b9cf893"
+    },
+    "scene-restored-page.png": {
+      "bytes": 91729,
+      "sha256": "1b09d62500dc3335eaa8d1204fb33b4fd3d7f7f69512885f16adc15ce152b99d"
+    },
+    "scene-restored.json": {
+      "bytes": 4002,
+      "sha256": "65491c6301edf0d49afdcdba7781810628b4f351d8cec98e9d121d6b2e52699c"
+    },
+    "tilted-after-navigation.light-scene.json": {
+      "bytes": 3815,
+      "sha256": "a7b7c28d9823d55f28374f3f90116553df4951422fbbf0f2f21aa660cf3b78bd"
+    },
+    "tilted-before-navigation.light-scene.json": {
+      "bytes": 3815,
+      "sha256": "a7b7c28d9823d55f28374f3f90116553df4951422fbbf0f2f21aa660cf3b78bd"
+    },
+    "tilted-front-canvas.png": {
+      "bytes": 5527,
+      "sha256": "e1a24cf81b0729c04a158776f130770a85ae034116c4362ac5ae009c2e2d0065"
+    },
+    "tilted-front-page.png": {
+      "bytes": 89425,
+      "sha256": "5680a7bbb8d8bbae298bf9222247ae3e09cc67c2025875d61e99d48a0b6b2e4a"
+    },
+    "tilted-front-repeated-canvas.png": {
+      "bytes": 5527,
+      "sha256": "e1a24cf81b0729c04a158776f130770a85ae034116c4362ac5ae009c2e2d0065"
+    },
+    "tilted-front-repeated-page.png": {
+      "bytes": 89413,
+      "sha256": "fdcfe7e2a130f9f00b3acf3aaeb431ec1ed3cfc0f2aa3420273946d94ec404fa"
+    },
+    "tilted-front-repeated.json": {
+      "bytes": 4003,
+      "sha256": "0b9bd928d4200540765c30ac1db4bc1372103d43e31e6ae0f9ade680d10fd9f9"
+    },
+    "tilted-front.json": {
+      "bytes": 4003,
+      "sha256": "0b9bd928d4200540765c30ac1db4bc1372103d43e31e6ae0f9ade680d10fd9f9"
+    },
+    "tilted-right-canvas.png": {
+      "bytes": 4502,
+      "sha256": "a78d9de242a3c2103235b9560d40c3bae547aa70f24f74628c8cb305fd957836"
+    },
+    "tilted-right-page.png": {
+      "bytes": 88288,
+      "sha256": "b138f087ce9dd8cc81fd026ddf67b1c521346b21743973cbda9c980bfbdcfbb0"
+    },
+    "tilted-right.json": {
+      "bytes": 4003,
+      "sha256": "0b9bd928d4200540765c30ac1db4bc1372103d43e31e6ae0f9ade680d10fd9f9"
+    },
+    "tilted-scene-baseline-canvas.png": {
+      "bytes": 7057,
+      "sha256": "758f7476224913ca955371897d5c4dffab66c684a9bf7f965835fd80ce794334"
+    },
+    "tilted-scene-baseline-page.png": {
+      "bytes": 91646,
+      "sha256": "6ecf5a065805a88dd0132ea0d359f1b6024124ad7c82d044c0c3eb88ecf61171"
+    },
+    "tilted-scene-baseline.json": {
+      "bytes": 4004,
+      "sha256": "74bcb18d670e2d29fb68e9a315af2177c18db8fc380eff14175b0b5b19110644"
+    },
+    "tilted-scene-restored-canvas.png": {
+      "bytes": 7057,
+      "sha256": "758f7476224913ca955371897d5c4dffab66c684a9bf7f965835fd80ce794334"
+    },
+    "tilted-scene-restored-page.png": {
+      "bytes": 91650,
+      "sha256": "9b8cc7b3899a9e186d14759920bbf8dc2d395d4e75e985e43c40bcaa0e5a09cd"
+    },
+    "tilted-scene-restored.json": {
+      "bytes": 4002,
+      "sha256": "42230f573e6094c267eb6533207858091534af8586678d3468bac8356ff0996f"
+    },
+    "tilted-top-canvas.png": {
+      "bytes": 6131,
+      "sha256": "12af7f81994319b34b0928a1b7aeaa07b8c90020d107334f300eab14fface96a"
+    },
+    "tilted-top-page.png": {
+      "bytes": 89760,
+      "sha256": "fa57e8d546c58f21b30782a215ad90d84739f46b34d3792d7e16f9cdd4a5abd8"
+    },
+    "tilted-top.json": {
+      "bytes": 4003,
+      "sha256": "0b9bd928d4200540765c30ac1db4bc1372103d43e31e6ae0f9ade680d10fd9f9"
+    },
+    "top-canvas.png": {
+      "bytes": 6688,
+      "sha256": "cbc76d4aac5d832bc6a986d26a099133a61646e50307c64d7181e196c0346c2f"
+    },
+    "top-page.png": {
+      "bytes": 88732,
+      "sha256": "2530b7f053658d4469c3393b42bc87c32b807682093706a32abcdafcf99c388c"
+    },
+    "top.json": {
+      "bytes": 3957,
+      "sha256": "16f7fdc270df64d87518966c3732ccb65edc735780a1bd7b0a72a8a9effbed98"
+    },
+    "final-history-buttons.txt": {
+      "bytes": 345,
+      "sha256": "d2d4545c241fa861ea7fb183f5b4c75d64e04253066582b4c1b85c819d35b975"
+    }
+  }
+}

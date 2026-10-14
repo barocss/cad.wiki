@@ -1,0 +1,105 @@
+[
+  {
+    "a": "tilted-front",
+    "b": "tilted-right",
+    "pixelsChanged": 16426,
+    "bounds": [
+      237,
+      149,
+      467,
+      292
+    ],
+    "pngExact": false,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "tilted-right",
+    "b": "tilted-top",
+    "pixelsChanged": 34087,
+    "bounds": [
+      219,
+      112,
+      536,
+      306
+    ],
+    "pngExact": false,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "tilted-front",
+    "b": "tilted-top",
+    "pixelsChanged": 29959,
+    "bounds": [
+      219,
+      112,
+      536,
+      306
+    ],
+    "pngExact": false,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "tilted-scene-baseline",
+    "b": "tilted-scene-restored",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "tilted-front",
+    "b": "tilted-front-repeated",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "scene-baseline",
+    "b": "outside-canvas-key",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "body-front-before-draft",
+    "b": "body-invalid-draft",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      756,
+      474
+    ]
+  },
+  {
+    "a": "body-draft-right",
+    "b": "body-draft-modified-key",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      756,
+      474
+    ]
+  }
+]
