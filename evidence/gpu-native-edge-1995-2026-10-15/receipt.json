@@ -1,0 +1,157 @@
+{
+  "issue": 1995,
+  "status": "OPEN_BLOCKED_NEAR_PLANE_REAR_EDGES",
+  "developHead": "e52aafadc22d6d4b615d9793169b3d0d2f3df880",
+  "sourceHashEquality": {
+    "matchedInputPaths": 26,
+    "allEqual": true,
+    "paths": [
+      "packages/barocss-cad-editor/src/prism-feature-scene.ts",
+      "packages/barocss-gpu/src/engine-scene-renderer.ts",
+      "packages/barocss-gpu/src/engine-camera-ray.ts",
+      "packages/barocss-gpu/src/engine-scene.ts",
+      "packages/barocss-gpu/src/engine-raycast.ts",
+      "packages/barocss-gpu/src/kernel-face-preview.ts",
+      "packages/barocss-cad-editor/src/prism-feature-lineage.ts",
+      "packages/barocss-gpu/src/camera.ts",
+      "packages/barocss-gpu/src/gpu-data.ts",
+      "packages/barocss-gpu/src/mesh-packet.ts",
+      "packages/barocss-gpu/src/mesh-scene-transform.ts",
+      "packages/barocss-gpu/src/triangle-geometry.ts",
+      "packages/barocss-gpu/src/engine-scene-shaders.ts",
+      "packages/barocss-gpu/src/renderer.ts",
+      "packages/barocss-gpu/src/engine-scene-edges.ts",
+      "packages/barocss-gpu/src/torus.ts",
+      "packages/barocss-gpu/src/capsule.ts",
+      "packages/barocss-gpu/src/scene-front.ts",
+      "packages/barocss-gpu/src/rounded-box.ts",
+      "packages/barocss-gpu/src/mesh-lighting.ts",
+      "packages/barocss-gpu/src/gpu-compiler.ts",
+      "packages/barocss-gpu/src/scene.ts",
+      "packages/barocss-gpu/src/scene-view.ts",
+      "packages/barocss-gpu/src/scene-types.ts",
+      "packages/barocss-gpu/src/compiler.ts",
+      "packages/barocss-gpu/src/rotation.ts"
+    ]
+  },
+  "retainedTransportSHA256": "74e9a472c54aaa5d228a23d79b083c9a7c4c539bf5de6a5f274597e5fbfba4af",
+  "device": {
+    "browser": "Chromium 155",
+    "GPU": "ANGLE Metal Renderer Apple M3 Max",
+    "WebGL": "WebGL2",
+    "DPR": 2,
+    "cssCanvas": [
+      640,
+      480
+    ],
+    "backing": [
+      1280,
+      960
+    ],
+    "screenshotPixelExtent": [
+      1280,
+      962
+    ]
+  },
+  "pixels": {
+    "near": {
+      "changedPixels": 1497,
+      "bboxTopLeft": [
+        294,
+        308,
+        972,
+        558
+      ]
+    },
+    "side": {
+      "changedPixels": 1547,
+      "bboxTopLeft": [
+        907,
+        308,
+        1279,
+        668
+      ]
+    },
+    "behind": {
+      "changedPixels": 0,
+      "bboxTopLeft": null
+    },
+    "foreground": {
+      "changedPixels": 1699,
+      "bboxTopLeft": [
+        294,
+        308,
+        817,
+        792
+      ]
+    }
+  },
+  "observations": {
+    "near": "FAIL: three retained rear native edges remain visible against background through uncapped near-plane opening; edges off removes them. This is an opening/culling presentation effect, not evidence that depth test failed on surviving fill.",
+    "side": "PASS in this synthetic view: geometry and lines clip at right edge with no visible left-edge wrap.",
+    "behind": "PASS in this synthetic view: edges-on/off screenshots identical; GPU error 0.",
+    "foreground": "PASS in this synthetic view: translated gray fill hides original native edges while exposed originals remain. CPU midpoint witness counts 4 occluded and 5 exposed.",
+    "dispose": "Actual WebGL2 instrumentation after ordinary edge-on mount: Buffer 38/38, VertexArray 14/14, Program 1/1, Shader 2/2 create/delete, zero unknown deletes, all live 0, GPU error 0."
+  },
+  "limits": [
+    "No native evaluation or source edit.",
+    "The old f4cf bundle was reused only after exact SHA equality for all 26 input sources on this develop head.",
+    "Synthetic camera and occluder probes do not prove production CAD camera behavior.",
+    "Normal-scale DPR1/2 picking was not repeated in this run; prior exact-source run remains separate.",
+    "One harness click-gate log appeared during browser interactions; no renderer/WebGL error was observed."
+  ],
+  "files": {
+    "index.html": {
+      "bytes": 796,
+      "sha256": "9174a6eb5cec937961f7733d48ecda423e71496d4589f031d6992be545000bf8"
+    },
+    "probe-browser.mjs": {
+      "bytes": 176811,
+      "sha256": "ca178451a14df24e25556598df0719a5f38ef9a950e7cff278f8c45041842d2f"
+    },
+    "retained-transport.json": {
+      "bytes": 41471,
+      "sha256": "74e9a472c54aaa5d228a23d79b083c9a7c4c539bf5de6a5f274597e5fbfba4af"
+    },
+    "cli-config.json": {
+      "bytes": 140,
+      "sha256": "b8d490e0b6e6e0b7799d859124241ede93b5c8f3aa1c3bdf784e93ae29931b50"
+    },
+    "instrument-dispose.js": {
+      "bytes": 1467,
+      "sha256": "449ea2292707c2045f498a056c87ebaf3ce6ea88c2084b2b44327e5c19b128b4"
+    },
+    "near-on.png": {
+      "bytes": 8273,
+      "sha256": "d0bf168a522b9005c5477b6a61de265796b629fff2adac20aa5bc1d07dd0ce47"
+    },
+    "near-off.png": {
+      "bytes": 6937,
+      "sha256": "65991f0b36bfdad8113ea6693edb61ff42b213b129dc6e566ea34101a6988c1e"
+    },
+    "side-on.png": {
+      "bytes": 7700,
+      "sha256": "5bff6a28647a060ca47011b5b2617e3e07cadb0a2024db7daf05208f4c5d3076"
+    },
+    "side-off.png": {
+      "bytes": 7481,
+      "sha256": "c4b1ea9d60f6d8f39f4fcfa96a6fada28216a24fc692e2a7fb74c192eed584cc"
+    },
+    "behind-on.png": {
+      "bytes": 5658,
+      "sha256": "693cd43f4a8bafb15816c7d455e5c1be9773064358a3b82428e752ebe574c163"
+    },
+    "behind-off.png": {
+      "bytes": 5658,
+      "sha256": "693cd43f4a8bafb15816c7d455e5c1be9773064358a3b82428e752ebe574c163"
+    },
+    "foreground-on.png": {
+      "bytes": 10695,
+      "sha256": "9d7f16e47bc583327aa6cd088183c95d93b1082aa1bca6605fd25bbaec7c4b61"
+    },
+    "foreground-off.png": {
+      "bytes": 10565,
+      "sha256": "b20925b659f0a2b6649bca8e3f6780e72b1e811539da044c06ee07331fefac5b"
+    }
+  }
+}
