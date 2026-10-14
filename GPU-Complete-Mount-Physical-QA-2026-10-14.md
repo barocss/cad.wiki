@@ -21,3 +21,14 @@ In the same compiled browser, a source-recompiled complete frame presented two e
 - [Compiled proof driver](evidence/gpu-complete-mount-1375-compiled-2026-10-14/compiled-webgl2-proof.mjs) and [first-frame screenshot](evidence/gpu-complete-mount-1375-compiled-2026-10-14/compiled-first-frame-fixed.png).
 
 #1375 stays OPEN for a bounded cross-runtime material IR repair and a repeat of the exact saved original frame. This does not undo the merged first-frame API or assert a cross-family transfer.
+
+## Repaired compiled original-file run and closure
+
+[PR #2010](https://github.com/barocss/barocss/pull/2010) merged at `187f6bbfb1c63b7117c4c28f1e9b27d2f0351e3a` after exact final-head CI38568832731 succeeded and independent review found zero blockers. The repair allows a `1e-15` comparison tolerance only for derived `kind: color` `linear` channels. Version, literal values and uniform bounds remain exact. The merged GPU source blob equals the physical test branch blob.
+
+The repaired package's emitted build mounted the **unchanged original saved frame** (SHA-256 `58aa98f76ee25552d515e10b9795e5c0f0b66480887ec5cb904118a1fd2eb2c7`) in actual Chromium/WebGL2. Preflight passed with two entries, two materials and 1,584 buffer bytes. The first complete presentation had two visible assets/materials and GL error zero. Malformed input was refused before target reads. Late allocation failure, first presentation failure and normal Dispose left all seven tracked GL resource classes at live zero. Context unavailable was refused; context loss was handled without a Dispose exception. Deletions after context loss remain uncountable in this compiled run. Console errors: zero.
+
+- [Repaired compiled receipt](evidence/gpu-complete-mount-1375-repaired-2026-10-14/compiled-result-fixed.json) — SHA-256 `5bf3660a6b3bd1257a248881ee791ba6be223c721d4cb46db74a992d7d8ecfb6`.
+- [Proof driver](evidence/gpu-complete-mount-1375-repaired-2026-10-14/compiled-webgl2-proof.mjs) and [first-frame screenshot](evidence/gpu-complete-mount-1375-repaired-2026-10-14/compiled-first-frame-fixed.png) — screenshot SHA-256 `52362b6a1b12934f4ffa39ffb46558bd801981c7e83317d5330633cdfcb56d43`.
+
+The earlier failing compiled receipt and its cause remain above. #1375 is complete for the bounded first-frame mount contract. Cross-family same-canvas transfer remains #1922/#1913.
