@@ -1,0 +1,21 @@
+{
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "backend": "webgl2",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "glError": 0,
+  "mount": "87df2979-4ee9-4ef9-90c2-6a07d01f98a0",
+  "canvas": {
+    "width": 763,
+    "height": 562,
+    "rect": {
+      "x": 261,
+      "y": 91,
+      "width": 763,
+      "height": 561.5,
+      "top": 91,
+      "right": 1024,
+      "bottom": 652.5,
+      "left": 261
+    }
+  }
+}
