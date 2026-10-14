@@ -1,8 +1,8 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
-## Ready original-target controlled loss acceptance — 2026-10-14
+## Actual original-target controlled loss acceptance — 2026-10-14
 
-The human now directly requests remaining real device loss/remount/resource cleanup on SAME52215. [Frozen private overlay contract](GPU-Original-52215-Loss-Contract) and [Issue freeze](https://github.com/barocss/barocss/issues/1512#issuecomment-6164087840). GPU/CAD bundles and original scene remain pinned; a private UI observer/actual-device destroy trigger is READY, actual execution PENDING. No fake lost Promise or replacement kernel. Destroy/unmap/owner references can establish API retirement; driver VRAM/spontaneous crash/fresh browser are separate unobservable/unrun limits. Integration owns any actual later product fixes/adoption.
+The human now directly requests remaining real device loss/remount/resource cleanup on SAME52215. [Frozen private overlay contract](GPU-Original-52215-Loss-Contract) and [Issue freeze](https://github.com/barocss/barocss/issues/1512#issuecomment-6164087840). GPU/CAD bundles and original scene remain pinned. [FIRST actual controlled real-device loss/remount/API cleanup passed6164292791](https://github.com/barocss/barocss/issues/1512#issuecomment-6164292791): actual lost reason destroyed, native state lost, DEVICE_LOST refusals, different-device same-canvas/frame remount,12 buffers+6textures explicitly destroyed once,2 unconfigures,zero mapped/native owned references after retirement,observer detach,original pixels delta0 and empty console. No fake lost Promise or replacement kernel. Driver VRAM/spontaneous crash/fresh browser remain unmeasured/unrun. No product defect or new product delta; Integration owns any later fixes/adoption. Parent1512 stays PARTIAL/OPEN. Same server47142/tab2 available.
 
 ## Original-target actual receipt — 2026-10-14
 
