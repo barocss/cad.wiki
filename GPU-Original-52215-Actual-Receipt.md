@@ -55,3 +55,8 @@ The later explicitly authorized [actual loss receipt6164292791](https://github.c
 ## Follow-up actual full byte gate
 
 [Actual full-capture receipt6164546401](https://github.com/barocss/barocss/issues/1512#issuecomment-6164546401) and [capture contract/completion](GPU-Original-52215-Full-Capture-Contract) now qualify existing strict gate with six COMPLETE actual BOTH-backend baseline/updated/refused arrays. Earlier primary-only/window-only limits are preserved as dated history. Both malformed-frame pixel/frame/generation retention now observed, existing gate pass:true. Same original bundles/source preserved; no general/latest product scope inferred.
+
+
+## Follow-up actual controlled startup fallback
+
+[Actual startup fallback6165244446](https://github.com/barocss/barocss/issues/1512#issuecomment-6165244446) and [fallback contract/completion](GPU-Original-52215-Fallback-Contract) now qualify the implemented auto fallback on real controlled device destruction after actual configuration, distinct fresh WebGL2 canvas, actual pixels/reason/unsupported picking and normal original restoration. Old fallback UNRUN receipts remain dated history. First private input-vs-canonical assertion mismatch is retained; authored signed phase and canonical zero distinguished. No natural absent-device/new browser process/current product certificate follows.

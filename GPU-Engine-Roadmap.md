@@ -1,8 +1,8 @@
 # Own GPU engine roadmap — Three.js capability horizon
 
-## READY controlled actual startup fallback — 2026-10-14
+## Actual controlled startup fallback — 2026-10-14
 
-[Before-code fallback contract](GPU-Original-52215-Fallback-Contract): SAME original52215, immutable GPU/CAD runtime and original source. Actual native configure then actual owned-device destroy triggers real startup failure; native auto route must choose WebGL2 on a distinct fresh canvas, nonempty real reason, actual declared pixels and unsupported identity pick. No fake device/error/native-kernel replacement. Fresh tab/reload is not fresh browser process; that separate gate stays UNRUN. Actual fallback execution PENDING; later product fixes/adoption remain Integration-owned.
+[Before-code fallback contract](GPU-Original-52215-Fallback-Contract): SAME original52215, immutable GPU/CAD runtime and original source. Actual native configure then actual owned-device destroy triggers real startup failure; native auto route must choose WebGL2 on a distinct fresh canvas, nonempty real reason, actual declared pixels and unsupported identity pick. No fake device/error/native-kernel replacement. Fresh tab/reload is not fresh browser process; that separate gate stays UNRUN. [Actual fallback6165244446](https://github.com/barocss/barocss/issues/1512#issuecomment-6165244446) passed after private comparison repair: native configure+owned-device destroy, real destroyed lost info, auto→readyWebGL2/distinct fresh canvas/nonempty native reason, declared pixelsdelta0 and UNSUPPORTED pick. Original normal WebGPU/GL2 restored. First assertion failure preserved; authored -0 and existing canonical+0 separated, no kernel/oracle/source changes. Fresh browser process/natural adapter absence/driver allocator/current consumers remain UNRUN/UNMEASURED; parent1512 OPEN. Later product fixes/adoption remain Integration-owned.
 
 ## Actual original-target complete byte capture — 2026-10-14
 
