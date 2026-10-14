@@ -19,12 +19,12 @@ Current source inspected at **c0cf5f8618cff5e06dbf2261401235d7e33d736d**, newer 
 | engine-webgpu-session / engine-webgpu-canvas-once | Existing context claim consumed; native light conflict joins same module | Existing generic public33f0/resize200e adoption and exact consumer/API support |
 | native-directional-light-webgpu-viewport | Shared Canvas reservation + context claim; original/profile/gamma/format/deadline unchanged | Sole Integration adopts34896499; actual same-target owner/conflict/loss proof |
 | native-point-light-webgpu-viewport | Same shared custody; no foreign unconfigure on failed acquisition | Same adoption/physical gate |
-| webgpu-primitive-viewport | NOT migrated by34896499 | Freeze existing fallback ownership and G8 deadline behavior before change |
-| engine-uv-webgpu-viewport | NOT migrated | Preserve original texture/ownership/error contracts while joining helper |
-| multi-surface-webgpu-viewport | NOT migrated | Preserve pending/loss/failed cleanup and source caps |
-| native-surface-uv01-webgpu-viewport | NOT migrated | Preserve nativeUV01/profile/source/identity contracts |
+| webgpu-primitive-viewport | PLANNED: shared claim not yet joined | Freeze `webgpu` / `webgl2` / `auto` startup fallback ownership, double cleanup and device-loss behavior before code |
+| engine-uv-webgpu-viewport | Native b3158e4d shared Canvas/context claim; software5/0 | Integration serial adoption, then physical/consumer proof |
+| multi-surface-webgpu-viewport | Native 76bfaa7a shared Canvas/context claim; software18/0 | Integration serial adoption, then physical/consumer proof |
+| native-surface-uv01-webgpu-viewport | Native 7ce5aab8 shared Canvas/context claim; software17/0 | Integration serial adoption, then physical/consumer proof |
 
-G2 culling, G5 sRGB and G6 canvas format are code findings; validate each backend/profile before common policy. G8 deadline remains plausible until a finite current-path timing control reproduces it. Next bounded migration can reuse existing1922/1512/1184/1553/1574 cards after an exact existing-capability and accepted contract check; do not invent availability or another global manager. No second CAD façade: fluent cad.model composition exists; old text grammar limits differ from public modeling capabilities.
+G2 culling, G5 sRGB and G6 canvas format are code findings; validate each backend/profile before common policy. G8 deadline remains plausible until a finite current-path timing control reproduces it. The remaining public primitive route uses `webgpu | webgl2 | auto`; its fallback and terminal teardown differ from required-WebGPU routes. Reuse #1512 for an exact fallback/claim/cleanup contract before code. Do not infer same-canvas WebGL2 coordination or create another global manager. No second CAD façade: fluent cad.model composition exists; old text grammar limits differ from public modeling capabilities.
 
 After custody migrations and actual provider adoption, prepare ONE general scene containing actual CAD geometry + existing material/lighting + highlight. Freeze source/frame/uniform/copies/identity/units/budgets/error/fallback contracts in1183 before implementation. Persistent geometry/pipeline reuse, camera-only uniform update, resize/DPR and explicit loop are successive small acceptance stages. Maintain WebGL2 contract and independently verify actual WebGPU equivalence. Camera UI package location, frame graph and reversed-Z are open needs, not all-at-once deliverables. Code/native/software/Integration/consumer/physical/publication stages remain distinct.
 
