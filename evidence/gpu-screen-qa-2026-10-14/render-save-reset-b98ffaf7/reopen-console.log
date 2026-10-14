@@ -1,0 +1,6 @@
+[     323ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:52387/node_modules/.vite/deps/react-dom_client.js?v=9337614a:14335
+[   15302ms] [WARNING] WebGPU canvas configured with a different format than is preferred by this device ("bgra8unorm"). This requires an extra copy, which may impact performance. @ http://127.0.0.1:52387/material.html?workbench=lights:0
+[   27626ms] [WARNING] File chooser dialog can only be shown with a user activation. @ http://127.0.0.1:52387/src/native-light-workbench.tsx:502
+[   68646ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:52387/node_modules/.vite/deps/react-dom_client.js?v=9337614a:14335
+[   69548ms] [WARNING] WebGPU canvas configured with a different format than is preferred by this device ("bgra8unorm"). This requires an extra copy, which may impact performance. @ http://127.0.0.1:52387/material.html?workbench=lights:0
+[  163077ms] [WARNING] File chooser dialog can only be shown with a user activation. @ http://127.0.0.1:52387/src/native-light-workbench.tsx:502

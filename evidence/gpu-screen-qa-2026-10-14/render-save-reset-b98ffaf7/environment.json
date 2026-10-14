@@ -1,0 +1,11 @@
+{
+  "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": ""
+  },
+  "text": "BaroCSS\nLight workbench \u00b7 directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nGPU QA \ud55c\uae00 \u00b7 2026-10-14\nFile loaded / download requested\nBody\nAdd Surface\u2026\nEdit control point\u2026\nDuplicate body\nRemove body\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMove\nBack to body overview\nMove body origin\nbody_preview_a\nOrigin position (mm)\nBody position X (mm)\nBody position Y (mm)\nBody position Z (mm)\nVisibility is retained. Display transforms do not edit CAD geometry. Apply accepts every body's draft with camera and light edits.\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 6\nWebGPU \u00b7 ready"
+}

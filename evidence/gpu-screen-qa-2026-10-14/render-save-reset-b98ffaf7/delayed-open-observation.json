@@ -1,0 +1,166 @@
+{
+  "text": "BaroCSS\nLight workbench \u00b7 directional\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nGPU QA \ud55c\uae00 \u00b7 2026-10-14\nUnapplied draft\nScene title and ambient light are authored with the complete scene.\nScene lights\n\n1 / 4 directional\n\nLegacy directional\nlegacy-directional\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nScene settings\nDocument title and ambient light\nScene title\nApply to save title\nAmbient strength\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 6\nWebGPU \u00b7 ready",
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Body scale X",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90",
+      "disabled": true
+    },
+    {
+      "label": "Scene title",
+      "value": "Delayed Open confirmation QA",
+      "disabled": true
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2",
+      "disabled": false
+    },
+    {
+      "label": "Light label",
+      "value": "Legacy directional",
+      "disabled": false
+    },
+    {
+      "label": "Light enabled",
+      "value": "on",
+      "disabled": false
+    },
+    {
+      "label": "Direction X",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Direction Y",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Direction Z",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Linear R",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Linear G",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Linear B",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7",
+      "disabled": false
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6",
+      "disabled": false
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4",
+      "disabled": false
+    },
+    {
+      "label": "Camera target X",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55",
+      "disabled": false
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Camera up X",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50",
+      "disabled": false
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01",
+      "disabled": false
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100",
+      "disabled": false
+    },
+    {
+      "label": "Open light scene file",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "label": "Open material file",
+      "value": "",
+      "disabled": false
+    }
+  ],
+  "inspectSceneDisabled": true
+}
