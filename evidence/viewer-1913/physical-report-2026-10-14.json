@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "stage": "pass",
+  "glInfo": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "vendor": "WebKit",
+    "renderer": "WebKit WebGL",
+    "unmaskedVendor": "Google Inc. (Apple)",
+    "unmaskedRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "hasLoseContext": true
+  },
+  "assertions": [
+    "viewer-qualified-face-presented",
+    "replace-refused-without-mutation",
+    "atomic-refused-without-mutation",
+    "candidate-preflight-preserves-old",
+    "dispose-remount-ready-with-successor-pixels",
+    "stale-source-aborted-after-success",
+    "clear-dispose-clean",
+    "physical-mount-failure-retains-cpu-and-disposes",
+    "device-loss-marks-context-lost-and-disposes"
+  ],
+  "counts": {
+    "success": {
+      "Program": 0,
+      "Shader": 0,
+      "VertexArray": 0,
+      "Buffer": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0
+    },
+    "mountFailure": {
+      "Program": 0,
+      "Shader": 0,
+      "VertexArray": 0,
+      "Buffer": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0
+    },
+    "deviceLoss": {
+      "Program": 0,
+      "Shader": 0,
+      "VertexArray": 0,
+      "Buffer": 0,
+      "Framebuffer": 0,
+      "Texture": 0,
+      "Renderbuffer": 0
+    }
+  },
+  "peaks": {
+    "success": {
+      "Program": 2,
+      "Shader": 2,
+      "VertexArray": 3,
+      "Buffer": 7,
+      "Framebuffer": 2,
+      "Texture": 2,
+      "Renderbuffer": 2
+    },
+    "mountFailure": {
+      "Program": 1,
+      "Shader": 2,
+      "VertexArray": 2,
+      "Buffer": 6,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1
+    },
+    "deviceLoss": {
+      "Program": 1,
+      "Shader": 2,
+      "VertexArray": 2,
+      "Buffer": 6,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1
+    }
+  },
+  "materialPixels": {
+    "qualifiedFace": 2862,
+    "primitiveViewport": 151
+  },
+  "pixelHashes": {
+    "qualifiedFace": "56d0a46d",
+    "primitiveViewport": "c616b44f"
+  },
+  "errors": [],
+  "unverified": [],
+  "browserVersion": "155.0.8059.40",
+  "url": "http://127.0.0.1:59203/",
+  "pageErrors": []
+}
