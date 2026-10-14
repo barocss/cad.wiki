@@ -86,6 +86,13 @@ GitHub develop observed: `87bd189d0ca6945fc3cdd321781546880bb17f08`. The histori
 | [#1919](https://github.com/barocss/barocss/issues/1919#issuecomment-6165736677) | CLOSED. Finished chamfer rail translation was adopted at `f6e19f62`; original CAD suite reported 412 passed, four skipped, zero failed. Original whole CI failed after a runner shutdown, but descendant develop mandatory CI38545056008 passed. | Runner cause/reliability stays open #1872. This is no exact-head CI rerun or new Editor/GPU acceptance. |
 | [#1950](https://github.com/barocss/barocss/issues/1950#issuecomment-6165747934) | CLOSED. Requested Render Editor guides and limits already shipped at `a6b193d5`. Relative links/headings were checked and the joint Manual run38483314419 deployed that source; no duplicate PR was created. | Physical UI, pointer/keyboard and GPU acceptance remain separate from prose publication. |
 
+### Bounded delivery closures and next Canvas adoption
+
+- [#1393](https://github.com/barocss/barocss/issues/1393#issuecomment-6165847349) and [#1406](https://github.com/barocss/barocss/issues/1406#issuecomment-6167314009) are CLOSED under [#1254's scoped delivery rule](https://github.com/barocss/barocss/issues/1254). Both Native Canvas2D changes were serially adopted at `3f2e2a3f`; original affected builds, source/emitted probes and historical physical browser/file flows remain distinct from current integrated-head acceptance under #1254/#674.
+- [#987](https://github.com/barocss/barocss/issues/987#issuecomment-6167318622) and [#1020](https://github.com/barocss/barocss/issues/1020#issuecomment-6167391972) are CLOSED for the adopted Viewer example functions at `23e6615a` plus their original Chromium/WebGL2 flows. Current integrated-head physical revalidation remains #1254/#674 work.
+- [#1880](https://github.com/barocss/barocss/issues/1880#issuecomment-6167367880) and [#1862](https://github.com/barocss/barocss/issues/1862#issuecomment-6167375389) are CLOSED for bounded Native CAD functions. Their original geometry campaigns passed; original exact-head whole CI failed after runner termination, while later develop `8a1716b3` mandatory CI38551175251 passed. Runner #1872 and broader CAD/Editor/GPU goals remain OPEN.
+- [#1392](https://github.com/barocss/barocss/issues/1392) remains OPEN while [PR #1998](https://github.com/barocss/barocss/pull/1998) integrates its exact 16-path Native Canvas2D delta. First final-head CI38547077969 passed; incoming develop advanced, so updated-head mandatory CI is running and normal auto-merge is queued. [#1394](https://github.com/barocss/barocss/issues/1394) has a separate prepared 17-path integration commit; shared index/README reconciliation follows #1392's actual merge.
+
 The former Planner chat is archived; it was not resumed for these notices. #1954 is counted only after its actual protected merge above. Root remains the serial GitHub writer for this integration lane.
 
 ### Completed normal merges
@@ -119,7 +126,7 @@ Nine existing completed leaves were closed after actual develop ancestry, final 
 | [#1940](https://github.com/barocss/barocss/issues/1940) CLOSED | `d9ad59276057ae890a90cf47f8a5d16589aa2a70` | [receipt](https://github.com/barocss/barocss/issues/1940#issuecomment-6162626146) |
 | [#1929](https://github.com/barocss/barocss/issues/1929) CLOSED | `a650627a67a71c19d9c92c794583508a9eb28e22` | [receipt](https://github.com/barocss/barocss/issues/1929#issuecomment-6162671247) |
 
-Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1924/#1872 and broader physical acceptance remain OPEN for actual missing scope. Current GitHub list snapshot: 158 open Issues after closing #1990, #1994, #1919 and #1950; #1995 remains OPEN and no PR is open at this snapshot. This is an index count, not a declaration that every open Issue was audited.
+Original failed runs, corrected test oracles, independent Manual workflow/product source identities, physical/file/device gaps and release limits remain unchanged. #1924/#1872 and broader physical acceptance remain OPEN for actual missing scope. Current GitHub list snapshot: 152 open Issues after the bounded closures above; #1995 and #1392 remain OPEN, and PR #1998 is pending updated-head CI. This is an index count, not a declaration that every open Issue was audited.
 
 ### Validation checkout cleanup
 
