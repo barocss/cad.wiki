@@ -356,8 +356,8 @@
       "sha256": "ce9941c3a495b0c6297906b09d73a8c6aa98046e0190046b09b0f12e21bedcd6"
     },
     "cli-transcript.log": {
-      "bytes": 108867,
-      "sha256": "b28160132ace97696f6cd4dac074c44d5831ea5709ecc46b6d0929ebca472be6"
+      "bytes": 109213,
+      "sha256": "63eb10b7655869f7f99a60cf049508d411a9027ae88177d3ae0eb47a8a891a09"
     },
     "console.log": {
       "bytes": 533,
@@ -366,6 +366,10 @@
     "environment.json": {
       "bytes": 614,
       "sha256": "84abb0b9f70a87ca57d69c79c6d2fddd23723db5f8f1f952a86ebead3b5db3c3"
+    },
+    "final-history-buttons.txt": {
+      "bytes": 345,
+      "sha256": "d2d4545c241fa861ea7fb183f5b4c75d64e04253066582b4c1b85c819d35b975"
     },
     "front-canvas.png": {
       "bytes": 5328,
@@ -538,10 +542,6 @@
     "top.json": {
       "bytes": 3957,
       "sha256": "16f7fdc270df64d87518966c3732ccb65edc735780a1bd7b0a72a8a9effbed98"
-    },
-    "final-history-buttons.txt": {
-      "bytes": 345,
-      "sha256": "d2d4545c241fa861ea7fb183f5b4c75d64e04253066582b4c1b85c819d35b975"
     }
   }
 }
