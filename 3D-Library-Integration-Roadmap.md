@@ -48,6 +48,31 @@ Authenticated user message `Sentinel_23f7733188748191ab659a36051f9322` was suppl
 
 Check exact immutable ranges/owned paths/current bases/dirty overlap/real dependencies/minimum compatibility, then merge once. Immediately send exact SHA/native range/scope/code availability to assigned Execute(s) and Planner. Keep native author build/actual flow proof separate. Code availability does not wait for unrun integrated UI checks; pending validation is not passed or release acceptance. Track every integrated screen/file/recovery follow-up in open[#674](https://github.com/barocss/barocss/issues/674) and the queue below. No new permanent Work, unrelated messaging, barocss-editor scope, model/monitor cadence/publication change. Historical successful/failed/denied receipts remain.
 
+<!-- root-github-delivery-20261014:start -->
+## Current GitHub delivery — 2026-10-14
+
+Actual GitHub develop observed: `27095ae54c9ecda982d16faf4fc8b3b427b53dc5`. [PR #1970](https://github.com/barocss/barocss/pull/1970) is OPEN; normal auto-merge requested on exact updated head `3398f6fcfeb56d841da1575d59fb90144b0fd938`. Required CI pending.
+
+Native `ff06ac5db002f042a3aa56f68e867e667721d112` → `59aeac0cec854803b8ee46b2112d51c902f45ef0`, ONE commit and seven GPU-only files, was reviewed against current bases. Normal branch updates preserve all seven native child blobs. First native GPU build/lint and 41 local emitted-handle tests passed. Protected CI covers affected lint/types/builds/artifacts; no physical GPU pixels/device loss/timeout/general consumer acceptance follows. #1183/#1512 remain OPEN. PR #1954 remains held for original-fixture Native acceptance and required CI.
+
+Completed published leaves were reconciled separately from the historical local continuation:
+
+| Issue | Existing GitHub adoption | Completion receipt |
+|---|---|---|
+| [#1920](https://github.com/barocss/barocss/issues/1920) CLOSED | `f6bf1661a0dff5bd90a04c2a75fe1975ef28400e` | [receipt](https://github.com/barocss/barocss/issues/1920#issuecomment-6161808015) |
+| [#1945](https://github.com/barocss/barocss/issues/1945) CLOSED | `74f706ed1ce74d9029181d3a7995a0a8212d14e0` | [receipt](https://github.com/barocss/barocss/issues/1945#issuecomment-6161809277) |
+| [#1946](https://github.com/barocss/barocss/issues/1946) CLOSED | `74f706ed1ce74d9029181d3a7995a0a8212d14e0` | [receipt](https://github.com/barocss/barocss/issues/1946#issuecomment-6161810415) |
+| [#1701](https://github.com/barocss/barocss/issues/1701) CLOSED | `f5b41f69ce2db5d3d722571826115d8ecd4d112d` | [receipt](https://github.com/barocss/barocss/issues/1701#issuecomment-6161811676) |
+| [#1882](https://github.com/barocss/barocss/issues/1882) CLOSED | `afc6f95f98caf358e87c18f4717e698305eb8a2d` | [receipt](https://github.com/barocss/barocss/issues/1882#issuecomment-6161899309) |
+
+Documentation leaves1920/1945/1946 satisfy focused source/render/prose/shared publication contracts. Native dependency-planning1701 and Light toggle1882 satisfy their frozen implementation/normal-CI slices. Preserved timeout/URL denial/physical-deferred evidence remains; full product/device/file/release acceptance is separate.
+
+Fresh cleanup examined ten registered worktrees and one separate Physics candidate: zero safe removals. Active/dirty/unknown/proof-held/recovery checkouts stay; nine historical paths were already absent. No current server/tab/ref/archive/remove action ran. Prior42 removals are historical, not new work.
+
+Historical local `57ad0fd09b6919e20133657c0739f87d10e81ecb` remains a distinct checkout; its238 scopes/191 bounded CLOSED/521 rows are not a current public-develop inventory and are not incremented by these remote closures. Protected dirty Render/kiosk files remain intact. Current integrated #1254/#674 numerical/UI/file/recovery/graphics/lifetime acceptance stays pending. The former Planner route is archived; no archived task was resumed. Independent module implementation continues without integrated UI waiting.
+
+<!-- root-github-delivery-20261014:end -->
+
 ## Current local checkpoint — 2026-10-11
 
 Fixed local develop **57ad0fd09b6919e20133657c0739f87d10e81ecb**. The continuation now contains **238 adopted scopes** and **191 distinct bounded CLOSED Issues**. The merged-code table has **521 rows**, including 340 deliveries since `02bf0206` and 272 since `c07e56a2`. Counts describe this tracked continuation.
