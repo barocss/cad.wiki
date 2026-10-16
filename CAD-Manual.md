@@ -17,6 +17,8 @@ const result = classifyPairedSurfaceMaterialBodyWorldPoints(
 
 [CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
+[Solidcore 표준부품·나사산 조사](Solidcore-Fasteners-Research) — 고정 커밋 근거와 단계별 제안. 현재 CAD 기능 지원이나 외부 커널 채택 결정은 아니다.
+
 ## Current requirement coverage —845
 
 Current845 roadmap reconciliation links all129 product IDs to actual limited native/integrated/consumer evidence. Sketch583/783/805, radius606/608/609, ruled616/630/631,64-pole edit804/reversal839 and cubic781/793 are subsets. General loft/sweep/Boolean/assemblies/drawings/import/professional quality remain open. Use current map and module manuals; historical priorities/kernel research below are not current operations. [Map](3D-Capability-Issue-Map) · [Backlog](CAD-Feature-Backlog) · [Actual consumer ledger](CAD-Consumer-Adoption-Ledger).
