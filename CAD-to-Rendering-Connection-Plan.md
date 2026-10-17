@@ -1,3 +1,32 @@
+---
+work_id: issue-2097
+artifact_type: source-contract-plan
+status: blocked
+owner_role: BaroCSS Planner
+source_request: https://github.com/barocss/barocss/issues/2097
+last_updated: 2026-10-17
+---
+
+# CAD → Rendering connection: current supported boundary
+
+**Implemented in bounded native profiles; full M1 remains incomplete.** [Product roadmap](Rendering-Studio-Roadmap) · [Issue/Wiki index](Rendering-Studio-Backlog-Index) · [Source Issue #2097](https://github.com/barocss/barocss/issues/2097).
+
+| Profile | Current native support | Remaining gate |
+|---|---|---|
+| cad-part-v1 | Public Part evaluation/tessellation, numeric rectangle/polygon straight extrudes, stable feature/output identity; two-Part v2 files qualified by #2106 | Wider feature families and capacity require new profiles. |
+| studio-schema1-linear-v1 | Independent bounded numeric adapter, no CAD app helper copy; source retained | Producer approval/persistent node IDs; changed sources cannot claim stable identity across insertion/reorder. |
+| native-surface-document-v1 | Actual CadDocumentV1/file version1,1..4 direct Surface bodies, original native bindings/U/V retained; explicit authored Y-up assertion | Wider topology/assemblies/body profiles require separate qualification. Embedded source language version0 is not document version0. |
+
+Part/Studio mm Z-up maps once to metres Y-up as `(x,z,-y)*.001`; normals rotate once, CCW stays. Native authored mm Y-up scales once by.001. Exact support/budgets and native/browser results are in #2097/#2098 and app README. Both source routes remain separate; GLB/display meshes do not acquire CAD authority.
+
+The first import/edit/file/refresh leaf and equal-name two-asset identity increment exist locally. CAD producer approval, wider mixed profiles, #2107 GPU failure cleanup and Integration adoption remain open. These blockers do not stop independent scene/material/light/camera/output work over already admitted Part data. CAD Studio and engine paths remain with their owners. No source-owner chat is messaged automatically.
+
+New light authoring #2113 uses the existing Part profile and an explicit new authored project copy; it must preserve original source/identity and v1/v2 files/consumer pins. See the product roadmap for its bounded sequence.
+
+
+<details>
+<summary>Original CAD connection planning specification — historical baseline</summary>
+
 > **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
 
 # CAD to Rendering connection plan
@@ -77,3 +106,5 @@ At future M2, run the affected app/provider checks and one actual import → sel
 https://github.com/barocss/barocss/issues/2097 · Parent https://github.com/barocss/barocss/issues/2096
 
 First future step. No product implementation dependency. Requires a CAD-owner producer contract and an explicit later execution decision.
+
+</details>
