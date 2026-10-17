@@ -69,3 +69,9 @@ git show 7bd82291afe9fedaedd7b92b940623604209ec70:packages/barocss-gpu/src/viewe
 ```
 
 At future M2, run the affected app/provider checks and one actual import → select → appearance edit → Save → fresh Open → CAD refresh → re-edit flow. Record exact head, input/output files, visible dimensions/orientation, picked identity, invalid-input retention, device recovery, and disposal. No such run happened in this planning task.
+
+## Planning Issue and dependencies
+
+https://github.com/barocss/barocss/issues/2097 · Parent https://github.com/barocss/barocss/issues/2096
+
+First future step. No product implementation dependency. Requires a CAD-owner producer contract and an explicit later execution decision.
