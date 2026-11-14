@@ -1,0 +1,90 @@
+{
+  "stages": [
+    {
+      "stage": "baseline",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n6144 / 1 mm\u00b3\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Output bodiespart6144 / 1 mm\u00b3History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "baseline-raw-canvas.png",
+      "canvas_sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    {
+      "stage": "preview12",
+      "body": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nEdit extrusion\nExtrude 01\n\nEditing this pinned feature. Browser selection does not retarget these options.\n\nChanges update each named model parameter wherever it is used, including other fields and dependent features.\n\nStart Z: 0 mm \u00b7 read-only authored value\n\nHeight \u00b7 thickness (mm)\nReview model dimensions\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 9216/1 mm\u00b3\n\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply extrusion\nEdit extrusion \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 1 / 1\nUnapplied draft preview visible\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart6144 / 1 mm\u00b3History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "preview12-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "cancel-restored",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart6144 / 1 mm\u00b3History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "cancel-restored-raw-canvas.png",
+      "canvas_sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    {
+      "stage": "second-preview12",
+      "body": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nEdit extrusion\nExtrude 01\n\nEditing this pinned feature. Browser selection does not retarget these options.\n\nChanges update each named model parameter wherever it is used, including other fields and dependent features.\n\nStart Z: 0 mm \u00b7 read-only authored value\n\nHeight \u00b7 thickness (mm)\nReview model dimensions\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 9216/1 mm\u00b3\n\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply extrusion\nEdit extrusion \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 1 / 1\nUnapplied draft preview visible\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart6144 / 1 mm\u00b3History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "second-preview12-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "applied12-inspect",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nSelected feature\n\nextrude \u00b7 step 2\n\nUses earlier steps 1\n\nOutput bodies\npart\n9216 / 1 mm\u00b3\n\nHistory 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "applied12-inspect-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "undo-inspect",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nSelected feature\n\nextrude \u00b7 step 2\n\nUses earlier steps 1\n\nOutput bodies\npart\n6144 / 1 mm\u00b3\n\nHistory 1 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 1 / 2\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart6144 / 1 mm\u00b3History 1 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "undo-inspect-raw-canvas.png",
+      "canvas_sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    {
+      "stage": "redo-inspect",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nSelected feature\n\nextrude \u00b7 step 2\n\nUses earlier steps 1\n\nOutput bodies\npart\n9216 / 1 mm\u00b3\n\nHistory 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "redo-inspect-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "no-op-preview",
+      "body": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nEdit extrusion\nExtrude 01\n\nEditing this pinned feature. Browser selection does not retarget these options.\n\nChanges update each named model parameter wherever it is used, including other fields and dependent features.\n\nStart Z: 0 mm \u00b7 read-only authored value\n\nHeight \u00b7 thickness (mm)\nReview model dimensions\n\nNo geometric changes. Apply clears equivalent input without a history entry.\n\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply extrusion\nEdit extrusion \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 2 / 2\nDimension changes pending\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "no-op-preview-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "no-op-applied",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "no-op-applied-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "zero-preview-refused",
+      "body": "\u2190 Projects\nbarocss\nModel a part\n\u25cf\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nEdit extrusion\nExtrude 01\n\nEditing this pinned feature. Browser selection does not retarget these options.\n\nChanges update each named model parameter wherever it is used, including other fields and dependent features.\n\nStart Z: 0 mm \u00b7 read-only authored value\n\nHeight \u00b7 thickness (mm)\nReview model dimensions\n\nPreview refused; accepted model retained.\n\nWhile editing Extrude 01: native \u00b7 PARAMETER \u00b7 engine operation extrude. CAD model extrude: Positive finite mm dimension at most 10000 required\n\nEditing context is not an identified failing feature; shared dimensions may affect other features.\n\nReview editing target\nUnapplied dimensions \u00b7 accepted model retained\nCancel\nPreview dimensions\nApply extrusion\nCAD model extrude: Positive finite mm dimension at most 10000 required\nEdit extrusion \u00b7 Enter to apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 2 / 2\nDimension changes pending\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "zero-preview-refused-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    {
+      "stage": "zero-cancel-restored",
+      "body": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nExtrude 01 selected\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nUses Sketch 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nExtrude 01 \u00b7 choose Modify or Inspect\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nExtrude 01 \u00b7 XYZ \u00b7 mm",
+      "acceptedDOM": "Selected featureextrude \u00b7 step 2Uses earlier steps 1Output bodiespart9216 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "canvas_file": "zero-cancel-restored-raw-canvas.png",
+      "canvas_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    }
+  ],
+  "env": {
+    "url": "http://127.0.0.1:52386/#/model",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0,
+    "width": 1050,
+    "height": 476
+  },
+  "source_sha": "952d7b6b04975dfc0887d35aae1757bb6ee008d1"
+}

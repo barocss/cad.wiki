@@ -1,0 +1,133 @@
+{
+  "schema": "cad-top-pocket-browser-v1",
+  "head": "f7db10ea1fee31b7e1a450d25614cef9697a1743",
+  "dirty": "",
+  "node": "v22.22.0",
+  "browser": "155.0.8059.40",
+  "port": 52386,
+  "headed": true,
+  "stages": [
+    {
+      "name": "top-pocket-preset",
+      "partVolumeMM3": 5632,
+      "selectedOutput": "part",
+      "sourceSHA256": "eaba13758f93e97a72a808e9f3d2bd54ae1a2c1d4a841c870608953abd8619da"
+    },
+    {
+      "name": "real-native-depth-4-to-6",
+      "partVolumeMM3": 5376,
+      "sourceSHA256": "3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007"
+    },
+    {
+      "name": "undo-redo-exact-source",
+      "undoSHA256": "eaba13758f93e97a72a808e9f3d2bd54ae1a2c1d4a841c870608953abd8619da",
+      "redoSHA256": "3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007"
+    },
+    {
+      "name": "refused-two-body-retains-accepted-source",
+      "sourceSHA256": "3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007"
+    },
+    {
+      "name": "physical-file-downloaded",
+      "suggestedFilename": "part.cad.json",
+      "bytes": 738,
+      "sha256": "3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007"
+    },
+    {
+      "name": "fresh-context-open-reedit",
+      "sourceSHA256": "5ab3096f4192890b75d45e7e0e7747d3da44ebb01c8d4a4b8889b72079b96bd5",
+      "partVolumeMM3": 5504
+    },
+    {
+      "name": "malformed-utf8-and-oversized-file-refusal",
+      "retainedSHA256": "5ab3096f4192890b75d45e7e0e7747d3da44ebb01c8d4a4b8889b72079b96bd5"
+    }
+  ],
+  "screenshots": [
+    {
+      "stage": "baseline",
+      "path": "baseline.png",
+      "sha256": "11957d21976bda61143b87502a13709718c03c7978fed66330ca925b217cb304",
+      "bytes": 64961,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-6",
+      "path": "depth-6.png",
+      "sha256": "1166ade577c4536217a90e26309613475b29789dbef4c701f70e5b74033b3bd7",
+      "bytes": 65159,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "refused-two-body",
+      "path": "refused-two-body.png",
+      "sha256": "77390611c21a824772c42c6f7805e0b82e6843d46f08057f9ffb07802760a6b0",
+      "bytes": 73574,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "cold-reedit-5",
+      "path": "cold-reedit-5.png",
+      "sha256": "d6a2981d7b8549c120d0c18bff6d71b5ad786855d285336fdff440342d887a7e",
+      "bytes": 65210,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    }
+  ],
+  "pageErrors": [],
+  "result": "PASSED_BROWSER",
+  "evidenceTier": "real headed/headless browser, actual downloaded file, screenshots; GPU quantitative readback not asserted",
+  "first_launch": {
+    "result": "UNRUN",
+    "reason": "Default Playwright Chromium revision1247 was absent. Retried with installed Google Chrome executable without source edits."
+  },
+  "supplemental": {
+    "mode": "separate headed CLI browser, same source, same depth6 recipe",
+    "download": "part.cad.json",
+    "bytes": 738,
+    "sha256": "3f9b4d57e4a25b7d61637f43b3a04428609566ed2f2d4e297cd3c5932061b007",
+    "browser": "Chrome/155.0.0.0",
+    "backend": "WebGL2",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "sampled_gl_error": 0,
+    "console": "favicon.ico404 only",
+    "screenshot": "supplemental-download.png",
+    "screenshot_sha256": "32f068caeb764799ac8a561d821705f625e33a6c9f8e5ddfa8c8893b6337004d"
+  },
+  "build": {
+    "result": "PASS",
+    "command": "pnpm --filter @barocss/cad-editor-app build",
+    "warnings": [
+      "use client module directive preservation",
+      "chunk size"
+    ],
+    "consumer_mode_tested": "Vite source mode; emitted-package browser consumer UNRUN"
+  },
+  "limits": [
+    "Default camera screenshots do not expose the pocket cavity; cavity/window pixel acceptance remains OPEN.",
+    "Volumes and source identity are UI/native workflow observations, not independent numerical certification.",
+    "Script proves downloaded disk bytes, then stages those bytes through filechooser buffer in cold context; manual OS dialog selection not tested.",
+    "Quantitative GPU readback, frame retention on refusal, physical device loss and cleanup handle counts remain unqualified.",
+    "Actual adapter sampled in separate same-source supplemental browser, not instrumented in original seven-stage script.",
+    "No fresh dependency installation or emitted package browser consumer was tested."
+  ]
+}

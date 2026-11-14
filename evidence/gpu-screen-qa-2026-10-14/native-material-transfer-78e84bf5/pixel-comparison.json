@@ -1,0 +1,79 @@
+{
+  "a-before-import -> a-import-staged": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "a-before-import -> a-import-preview": {
+    "changedPixels": 17262,
+    "bounds": [
+      170,
+      235,
+      359,
+      337
+    ],
+    "size": [
+      763,
+      562
+    ]
+  },
+  "a-before-import -> a-import-cancel": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "a-import-preview -> a-applied": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "a-before-import -> undo": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "a-applied -> redo": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "redo -> identical-import": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "redo -> invalid-import-refused": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  },
+  "redo -> fresh-open": {
+    "changedPixels": 0,
+    "bounds": null,
+    "size": [
+      763,
+      562
+    ]
+  }
+}

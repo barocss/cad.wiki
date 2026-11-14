@@ -1,0 +1,38 @@
+[
+  {
+    "name": "File",
+    "disabled": null
+  },
+  {
+    "name": "Edit",
+    "disabled": null
+  },
+  {
+    "name": "Object",
+    "disabled": null
+  },
+  {
+    "name": "View",
+    "disabled": null
+  },
+  {
+    "name": "New scene",
+    "disabled": null
+  },
+  {
+    "name": "Open scene\u2318O",
+    "disabled": null
+  },
+  {
+    "name": "Save scene\u2318S",
+    "disabled": null
+  },
+  {
+    "name": "Import material to selected Surface\u2026",
+    "disabled": "true"
+  },
+  {
+    "name": "Export selected material\u2026",
+    "disabled": "true"
+  }
+]

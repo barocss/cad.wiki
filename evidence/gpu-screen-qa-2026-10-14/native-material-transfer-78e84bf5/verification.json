@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "source": "78e84bf55391cc82b9552b3bec84559a2be388bf",
+  "checks": [
+    "accepted scene unchanged before Apply",
+    "source and uniform both copied to A draft",
+    "target metadata, B, original CAD, poses, lighting, camera unchanged",
+    "Apply outer 1 to 2, A material 0 to 1",
+    "export leaves savedRevision at 1",
+    "Undo outer 3, Redo outer 4",
+    "identical reimport no revision/draft/history-state change",
+    "unknown uniform refusal unchanged",
+    "same mount before fresh process",
+    "fresh scene and material downloads byte exact",
+    "raw GPU differences confined to A; restores and fresh render exact"
+  ],
+  "files": {
+    "surface-b.material.json": {
+      "bytes": 393,
+      "sha256": "e5415dc8b08ac2e1abaea34bbd272dcf720818d20434c08431233faaf2903bfe"
+    },
+    "surface-a.material.json": {
+      "bytes": 386,
+      "sha256": "69300c36d352fa23c855816bb03055fb084e051cef2e249c58de0ff4535c9a2e"
+    },
+    "redo.native-scene.json": {
+      "bytes": 5234,
+      "sha256": "82e56e74d501bd287c719d271bb55412a9412df52ab3998c0d96819d68bd01b0"
+    },
+    "fresh-resaved.native-scene.json": {
+      "bytes": 5234,
+      "sha256": "82e56e74d501bd287c719d271bb55412a9412df52ab3998c0d96819d68bd01b0"
+    },
+    "fresh-surface-a.material.json": {
+      "bytes": 386,
+      "sha256": "69300c36d352fa23c855816bb03055fb084e051cef2e249c58de0ff4535c9a2e"
+    }
+  },
+  "pixels": {
+    "a-before-import -> a-import-staged": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "a-before-import -> a-import-preview": {
+      "changedPixels": 17262,
+      "bounds": [
+        170,
+        235,
+        359,
+        337
+      ],
+      "size": [
+        763,
+        562
+      ]
+    },
+    "a-before-import -> a-import-cancel": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "a-import-preview -> a-applied": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "a-before-import -> undo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "a-applied -> redo": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "redo -> identical-import": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "redo -> invalid-import-refused": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    },
+    "redo -> fresh-open": {
+      "changedPixels": 0,
+      "bounds": null,
+      "size": [
+        763,
+        562
+      ]
+    }
+  }
+}

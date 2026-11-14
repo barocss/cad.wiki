@@ -1,0 +1,80 @@
+{
+  "issue": 2022,
+  "result": "bounded physical new-prefix GPU check passed",
+  "ackComment": "https://github.com/barocss/barocss/issues/2022#issuecomment-6172295749",
+  "source": {
+    "adoptedDevelop": "e52aafadc22d6d4b615d9793169b3d0d2f3df880",
+    "product": "c467e311cf4fa0406670f2a0780a138fd0a0ce75",
+    "reconciledWithAlertFix": "af308d82db0aa41b3a0ce73a2200d018615a1510",
+    "productSourceChanged": false,
+    "sourceHashes": "source-hashes.txt"
+  },
+  "environment": {
+    "application": "local Vite source CAD Editor",
+    "browser": "headed Chromium 155 on macOS",
+    "verifiedGpuBackend": "WebGL2, ANGLE Metal Renderer: Apple M3 Max",
+    "backendMeasurementSession": "bevel retry session",
+    "devicePixelRatio": 2,
+    "observedWebGLError": 0,
+    "directSessionGpuError": "unmeasured because that browser session later reset to about:blank"
+  },
+  "cases": {
+    "direct": {
+      "inputMM": {"width": 32, "height": 24, "thickness": 8, "splitAt": 16},
+      "selectedFeature": "Extrude 01",
+      "boundAcceptedNativeId": "m1_solid",
+      "previewVolumesMM3": {"negative": 3072, "positive": 3072},
+      "acceptedOutputs": ["negative", "positive"],
+      "topSeamVisible": true,
+      "trustedCanvasPicks": ["negative", "positive"],
+      "historyAfterApply": "2 / 2",
+      "undo": "one part, history 1 / 2",
+      "redo": "negative and positive, history 2 / 2",
+      "downloadedAuthoredFile": "direct-x16.cad-model.json",
+      "downloadSha256": "f9b9a264413aee8cec9e4aaaeed0cbdf472bd6eafb3bb4c100a4a20edf57297a",
+      "coldNative": {
+        "negative": {"solidId": "m2_neg", "volumeMM3": 3072, "boundsMM": [[0, 0, 0], [16, 24, 8]], "faces": 6, "edges": 12, "vertices": 8},
+        "positive": {"solidId": "m2_pos", "volumeMM3": 3072, "boundsMM": [[16, 0, 0], [32, 24, 8]], "faces": 6, "edges": 12, "vertices": 8}
+      }
+    },
+    "oneFrontBevel": {
+      "inputMM": {"width": 32, "height": 24, "thickness": 8, "bevelDistance": 1, "splitAt": 16},
+      "selectedFeature": "Chamfer 01",
+      "boundAcceptedNativeId": "m2_kept",
+      "chamferPreviewVolumeMM3": 6128,
+      "splitPreviewVolumesMM3": {"negative": 3064, "positive": 3064},
+      "acceptedOutputs": ["negative", "positive"],
+      "topSeamVisible": true,
+      "trustedCanvasPicks": ["negative", "positive"],
+      "historyAfterApply": "3 / 3",
+      "undo": "one chamfered part, history 2 / 3",
+      "redo": "negative and positive, history 3 / 3",
+      "downloadedAuthoredFile": "bevel-x16.cad-model.json",
+      "downloadSha256": "3e7544e93fe4dd5360448d500ab549f7b32dfa6f1d36f12c57fefa90b249d68f",
+      "coldNative": {
+        "negative": {"solidId": "m3_neg", "volumeMM3": 3064, "boundsMM": [[0, 0, 0], [16, 24, 8]], "faces": 7, "edges": 15, "vertices": 10},
+        "positive": {"solidId": "m3_pos", "volumeMM3": 3064, "boundsMM": [[16, 0, 0], [32, 24, 8]], "faces": 7, "edges": 15, "vertices": 10}
+      },
+      "rerunReason": "The first browser session reset to about:blank after the apply screenshot and before Top picks/Undo/Redo. A new independent session recreated the model and completed those checks."
+    }
+  },
+  "ci": {
+    "url": "https://github.com/barocss/barocss/actions/runs/38589793890",
+    "headSha": "e52aafadc22d6d4b615d9793169b3d0d2f3df880",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "firstFailures": [
+    "Initial local Vite port 52022 was already in use; the same source started successfully on 52042.",
+    "The first bevel browser session unexpectedly showed about:blank after applying Split. A stale element ref was the first symptom; goBack kept about:blank. The new session completed the remaining bounded checks.",
+    "The direct browser session was also about:blank when later queried for GPU error. Direct Canvas picks and screenshots had already passed; only the bevel retry session supplied a WebGL error=0 measurement.",
+    "Each initial browser load requested favicon.ico and received HTTP 404. No modeling error was observed."
+  ],
+  "limits": [
+    "Two local source Editor cases on one Chromium/WebGL2 device profile only.",
+    "Cold native checks loaded exact downloaded authored bytes; they are separate from browser canvas observations.",
+    "The halves touch at X16; no gap was claimed. Canvas face picks are approximate.",
+    "Fresh browser Open for these two new files was not repeated; #2018 supplied prior Save/Open product evidence for the existing Split command, and new-case cold native loads succeeded.",
+    "WebGPU, other axes/models, broader native/GPU campaigns, automated pixel/color/contrast acceptance, STL, device loss, cross-browser/lifecycle, deployed product and release acceptance were not run."
+  ]
+}

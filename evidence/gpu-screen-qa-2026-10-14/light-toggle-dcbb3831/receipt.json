@@ -1,0 +1,147 @@
+{
+  "test": "Execute Tester selected authored light toggle, real WebGPU Canvas",
+  "date_kst": "2026-10-14",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "dcbb3831a2513bb13954ba5009a38058eb1cac23",
+    "route": "http://127.0.0.1:52047/material.html?workbench=lights",
+    "fixture": "new directional and point workspaces from committed reference-panel.barocad seed"
+  },
+  "environment": {
+    "browser": "Headless Chrome 155",
+    "host": "macOS Apple M3 Max",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3"
+    },
+    "app_status": "WebGPU · ready",
+    "console_errors": 0,
+    "console_warnings": 2,
+    "product_source_edits": false
+  },
+  "observations": [
+    {
+      "name": "directional",
+      "result": "PASS_BOUNDED",
+      "details": "Default direction (1,1,1) enabled/disabled produced the same Canvas PNG, so no default-fixture pixel effect is claimed. After enabling and setting direction Y to -1, Apply at Accepted 2 produced distinct lit Canvas SHA. Disable light staged only enabled and kept the lit Canvas byte-identical at Accepted 2. Apply at Accepted 3 produced the baseline/off Canvas PNG. Undo at Accepted 4 restored lit PNG; after an extra Undo to Accepted 5, Redo at 6 restored lit PNG and Redo at 7 restored off PNG. WebGPU stayed ready."
+    },
+    {
+      "name": "point",
+      "result": "PASS_BOUNDED",
+      "details": "New point workspace confirmed after unsaved-change prompt. Position Y 1 to -1 applied at Accepted 1 and produced a lit Canvas. Disable light staged only enabled and kept the lit Canvas byte-identical. Apply at Accepted 2 produced baseline/off Canvas. Undo at Accepted 3 restored lit PNG; Redo at Accepted 4 restored off PNG. WebGPU stayed ready."
+    }
+  ],
+  "images": {
+    "directional-default-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "directional-default-page.png": {
+      "bytes": 87633,
+      "width": 1280,
+      "height": 720,
+      "sha256": "4da81a51c484e3f715b78fa4907387cbd93c98ec209f681f96eea1b230f58d3c"
+    },
+    "directional-default-staged-off-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "directional-redo-off-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "directional-undo-on-canvas.png": {
+      "bytes": 3558,
+      "width": 756,
+      "height": 474,
+      "sha256": "4fe1f9ee5bfa42446fe1e70dd165bf99953892c335af3c4bbe5f1a08b3999893"
+    },
+    "directional-yminus1-off-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "directional-yminus1-off-page.png": {
+      "bytes": 85628,
+      "width": 1280,
+      "height": 720,
+      "sha256": "0fb8ab3bcecc206c622379e00f4fbe46edc07d38043c65abdcdee79f405184cf"
+    },
+    "directional-yminus1-on-canvas.png": {
+      "bytes": 3558,
+      "width": 756,
+      "height": 474,
+      "sha256": "4fe1f9ee5bfa42446fe1e70dd165bf99953892c335af3c4bbe5f1a08b3999893"
+    },
+    "directional-yminus1-on-page.png": {
+      "bytes": 85348,
+      "width": 1280,
+      "height": 720,
+      "sha256": "b3955cab5d3bea073da0beac66eb5889733599d75bbfd6fd1c89bd1f799d6c50"
+    },
+    "directional-yminus1-staged-off-canvas.png": {
+      "bytes": 3558,
+      "width": 756,
+      "height": 474,
+      "sha256": "4fe1f9ee5bfa42446fe1e70dd165bf99953892c335af3c4bbe5f1a08b3999893"
+    },
+    "point-redo-off-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "point-undo-on-canvas.png": {
+      "bytes": 9328,
+      "width": 756,
+      "height": 474,
+      "sha256": "3181bf6940e8c468dc74f94bacefbefdd089bf5a6887e6c8ec081f06998d119a"
+    },
+    "point-yminus1-off-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "point-yminus1-off-page.png": {
+      "bytes": 77922,
+      "width": 1280,
+      "height": 720,
+      "sha256": "473cc90ea79531cd16cb1f20bcf0300838dc4f3533ebbfb798321125f4a057e5"
+    },
+    "point-yminus1-on-canvas.png": {
+      "bytes": 9328,
+      "width": 756,
+      "height": 474,
+      "sha256": "3181bf6940e8c468dc74f94bacefbefdd089bf5a6887e6c8ec081f06998d119a"
+    },
+    "point-yminus1-on-page.png": {
+      "bytes": 83191,
+      "width": 1280,
+      "height": 720,
+      "sha256": "dd8152bb0593401748b9efa1d5e06eff698ab73ae1d5d63a8a4d96dcf35482f9"
+    },
+    "point-yminus1-staged-off-canvas.png": {
+      "bytes": 9328,
+      "width": 756,
+      "height": 474,
+      "sha256": "3181bf6940e8c468dc74f94bacefbefdd089bf5a6887e6c8ec081f06998d119a"
+    }
+  },
+  "limits": [
+    "one host/browser",
+    "default directional fixture has no visible enabled/disabled pixel contrast",
+    "point and directional controlled positions/orientation only",
+    "no physical file Save/Open",
+    "no device loss or performance measurement",
+    "no full #1882 or release acceptance"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "format": "barocss-render-editor-material",
+  "version": 0,
+  "profile": "mesh-opaque-fragment-v0",
+  "documentId": "blend-study",
+  "title": "Blend study",
+  "revision": 1,
+  "shaderSource": "// Original Surface B blend.\n@shader #native_blend_b {\n  @uniform amount: float(0, 1, .25);\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\n}\n",
+  "uniforms": {"amount": 0.75}
+}

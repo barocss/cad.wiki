@@ -1,0 +1,12 @@
+{
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "webgl2": "WebGL2RenderingContext",
+  "vendor": "Google Inc. (Apple)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "maxTextureSize": 16384,
+  "maxRenderbufferSize": 16384,
+  "viewportDims": {
+    "0": 16384,
+    "1": 16384
+  }
+}

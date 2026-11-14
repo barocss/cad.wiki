@@ -1,0 +1,87 @@
+{
+  "issue": "https://github.com/barocss/barocss/issues/1644",
+  "pin": "c86e465702a3f57cea702943575e04f27abe53e2",
+  "adoptedCommit": "2fa6d5ce353a0f1947927e16012535de329ad883",
+  "manualRun": "https://github.com/barocss/manual/actions/runs/38309246205",
+  "ciRun": "https://github.com/barocss/barocss/actions/runs/38574774611",
+  "originalProducerArtifactSHA256": "3ee3d585448a24ad6d8fcdbc3cddd927eb6e13b399db6a707444940080fc4024",
+  "browser": "Chromium 148.0.7778.96 headed; DPR2 WebGL2 glError0",
+  "results": {
+    "topHoleCenter": "miss",
+    "topCap": "hit original native face/surface/inner-loop/edge-use",
+    "blankSwitch": "hole disappears; source bytes preserved",
+    "radius5to2_5": "accepted",
+    "radius5to4or6": "expected native refusal; accepted retained",
+    "undoRedo": "source bytes equal",
+    "download": "real browser download to physical file, 540 bytes",
+    "freshOpen": "physical on-disk file chosen in new context, staged only until confirm",
+    "freshReedit": "centerX32.5 centerY18.75 accepted",
+    "pageErrors": 0
+  },
+  "limitations": [
+    "No certified ideal-cylinder volume; preview uncertified as stated in issue",
+    "No underside camera control; Top and Isometric used",
+    "Screenshots and WebGL2/pick are physical browser evidence, not exhaustive GPU readback"
+  ],
+  "receipts": {
+    "baseline": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline/receipt.json",
+      "sha256": "3c816e494bde079ed7a62d46ef0c5d8a3a11273fed8c818d769f4100d27204e4",
+      "result": "FAILED"
+    },
+    "baseline-002": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-002/receipt.json",
+      "sha256": "794f20f9092511db8161f192de784b03ba226670a11cdb91920d0e506c22b7ff",
+      "result": "BASELINE_CAPTURED"
+    },
+    "baseline-003": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-003/receipt.json",
+      "sha256": "bf7f74cdd5e0f9fb1c25f3a71a79c31c5d91bf0fd1dba65a099e7f6b6acd8658",
+      "result": "BASELINE_CAPTURED"
+    },
+    "baseline-004": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-004/receipt.json",
+      "sha256": "2fe15115df484cd3878c708f023b7d64f8af6ee38a75b5b940782dd3c68c5401",
+      "result": "BASELINE_CAPTURED"
+    },
+    "baseline-005": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/receipt.json",
+      "sha256": "cbe58fa16e824842d8c831ebb88466f1d0d10f477b106bd90e1e071ebd041d73",
+      "result": "BASELINE_CAPTURED"
+    },
+    "full-001": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-001/receipt.json",
+      "sha256": "f83bedcc25a3476164706bd1431506270aede0d13a583fc41b7b768b25e4dc0c",
+      "result": "FAILED"
+    },
+    "full-002": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-002/receipt.json",
+      "sha256": "c3f1d011d543f72e38cb346f7c2a813875ee59d05d3b30b15b6d9f7bd70b20c8",
+      "result": "FAILED"
+    },
+    "full-003": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-003/receipt.json",
+      "sha256": "bec0b1e1d9dac3663413fc15ce07f7a389c153af6b906712c5102230de4b6d8a",
+      "result": "FAILED"
+    },
+    "full-004": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-004/receipt.json",
+      "sha256": "2fa0099c46c13ece212bc989034a33628effdcd9f6f90705c6afdd7461c9bc9d",
+      "result": "FAILED"
+    },
+    "full-005": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-005/receipt.json",
+      "sha256": "8738e14367f0c942fcfae3097fdd30e18d581916bba48a15e2f45b639e786106",
+      "result": "PASSED_BROWSER"
+    },
+    "full-006": {
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/receipt.json",
+      "sha256": "a0dffdf8ab56658d76ff7f873a7b6cfcce0b5f32002f347e6a011ef22aba2b16",
+      "result": "PASSED_BROWSER"
+    }
+  },
+  "probe": {
+    "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/modeling-mounting-plate-current-browser-probe.mjs",
+    "sha256": "29af5db083ff3bd18927346464136d9c7d6c7a4b542088daae4aa7d2e5817089"
+  }
+}

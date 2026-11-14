@@ -1,0 +1,23 @@
+{
+  "source": "60db240e10c694633506c982fa6b8b9a197e9b5c",
+  "remoteAtFinish": "58bad2dffe3406bb7b9041141640879173526cf6",
+  "repository": "https://github.com/barocss/barocss",
+  "sourceCheckout": "/tmp/barocss-gpu-tester-develop-20261013",
+  "cleanBeforeAndAfter": true,
+  "productChanges": 0,
+  "mode": "Node22.22.0 existing dependencies / Vite source server",
+  "start": "pnpm --filter @barocss/render-editor-app dev --port 52387 --strictPort",
+  "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+  "dependencyBoundary": "no fresh install, emitted declarations or full transitive resource graph claim",
+  "relevantSourceSameAtFinish": true,
+  "hashes": {
+    "apps/render-editor/src/native-light-workbench.tsx": "013f2d75a87d27720e7ba49885cd0d5ac6905d1e7a9f11d5aa39bfc6f3522797",
+    "apps/render-editor/src/native-light-fields.ts": "3422c7e9fcf0915ee1696a2c8dda6d54f96d62e8aee94039a967b95e83ec9e5d",
+    "apps/render-editor/package.json": "fc935de17f64d9939b8e21023ee53936d5afd5df4b9e6011542ba3604d8fed79",
+    "packages/barocss-render-editor/src/native-light-document.ts": "2171ef6c81ec02d96c77f8dd83b6f7ec30aebe5179b9d34f9c90e7269c6a0e8e",
+    "packages/barocss-viewer/src/native-directional-light-webgpu.ts": "760c458c749045effc75fb010626080c889eba3ce55e5177571a5062e0c75c6b",
+    "packages/barocss-viewer/src/native-point-light-webgpu.ts": "be99aba7100f31292bc991dbce2296f423ec9487abffd8e69ecbfab10c13cc43",
+    "pnpm-lock.yaml": "948568f276c272b9aa93a2bec47b9c580a698c97520defd89f412003065db919"
+  },
+  "lossMethod": "two bounded real GPUDevice.destroy calls, one per kind. Browser observation wrapper delegates native requestDevice/destroy, records devices/lost promise; no fake device, replaced renderer, dispatched contextloss event or app source edit."
+}

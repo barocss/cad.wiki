@@ -1,0 +1,4 @@
+1. Initial full worktree checkout produced excessive progress output and stalled; stopped only that new temporary checkout, then created a sparse detached worktree at the same commit. No product source changed.
+2. Playwright CLI first launch with default Node 18 failed: TypeError: Class extends value #<Object> is not a constructor or null (npm tar/read-entry.js). Retried with Node 22.22.0, succeeded.
+3. A run-code file chooser handler left the CLI modal pending. The documented playwright-cli upload command then selected the exact downloaded file; explicit Open succeeded.
+4. Each browser logged only favicon.ico HTTP 404. No app runtime error or WebGL error was observed.

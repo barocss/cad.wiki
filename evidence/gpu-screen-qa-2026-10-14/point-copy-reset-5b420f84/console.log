@@ -1,0 +1,2 @@
+[    1174ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:52387/node_modules/.vite/deps/react-dom_client.js?v=9337614a:14335
+[   38347ms] [WARNING] WebGPU canvas configured with a different format than is preferred by this device ("bgra8unorm"). This requires an extra copy, which may impact performance. @ http://127.0.0.1:52387/material.html?workbench=lights:0

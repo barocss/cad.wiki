@@ -1,0 +1,125 @@
+{
+  "test": "Execute Tester CAD constrained-plate GPU screen follow-up on pinned develop",
+  "date_kst": "2026-10-14",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "f96a94a1e98e06d26693395d6d107d3d3f925022",
+    "route": "http://127.0.0.1:52011/#/model",
+    "fixture": "CREATE > Modeling examples > Resize a constrained plate"
+  },
+  "environment": {
+    "browser": "Headless Chrome 155.0.0.0",
+    "host": "macOS Apple M3 Max",
+    "viewport": "1280x720 at devicePixelRatio 1",
+    "canvas": "1050x476 backing pixels and CSS pixels at x230,y152",
+    "canvas_backend": "WebGL2",
+    "unmasked_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "sampled_gl_error": 0,
+    "product_source_edits": false,
+    "port_note": "Port 52010 belonged to a different managed checkout. This independent pinned source used port 52011.",
+    "console_note": "One favicon.ico 404; no application exception observed."
+  },
+  "observations": [
+    {
+      "name": "preset_and_initial_inspection",
+      "result": "PASS_BOUNDED",
+      "details": "Loaded Resize a constrained plate with replacement consent. Browser showed Sketch 01, Extrude 01 and part. Edit dimensions showed Profile X width 32 mm and Profile Y height 24 mm. Inspect selection displayed part volume 6144 / 1 mm³ and History 1/1."
+    },
+    {
+      "name": "draft_and_apply",
+      "result": "PASS_BOUNDED",
+      "details": "With Sketch 01 selected, MODIFY > Edit dimensions staged width 40 mm. Screen showed Unapplied dimensions and retained History 1/1. Apply accepted the change; inspection displayed part volume 7680 / 1 mm³ and History 2/2."
+    },
+    {
+      "name": "undo_redo",
+      "result": "PASS_BOUNDED",
+      "details": "Undo returned inspection to 6144 / 1 mm³ and History 1/2. Redo restored 7680 / 1 mm³ and History 2/2."
+    },
+    {
+      "name": "escape_cancel",
+      "result": "PASS_BOUNDED",
+      "details": "A subsequent width 48 mm draft was canceled with Escape. Reopened Edit dimensions displayed width 40 mm and height 24 mm, Apply disabled, Accepted model and History 2/2."
+    },
+    {
+      "name": "inspect_file_stl_limits",
+      "result": "PASS_BOUNDED",
+      "details": "FILE > Save or open a model was accessible. FILE > Export accepted STL listed part as convex-planar. Selecting part enabled Download STL; no download was triggered. INSPECT > Capabilities & limits stated width and profile height drive the sketch, extrusion thickness remains 8 mm, and fixed lower corner stays Y=0."
+    }
+  ],
+  "images": {
+    "baseline-inspect.png": {
+      "bytes": 52892,
+      "width": 1280,
+      "height": 720,
+      "sha256": "0a12d53d24df3059d62fdb7dfb5626d1e76f9ba6eec98e77e17e77050e3d5cc2"
+    },
+    "canceled-final-dimensions.png": {
+      "bytes": 55458,
+      "width": 1280,
+      "height": 720,
+      "sha256": "2e217f6707967a7341fbc5a2fbc390e4d43b7e7143f2fc9e2b3d4544c36c3da9"
+    },
+    "capabilities.png": {
+      "bytes": 52685,
+      "width": 1280,
+      "height": 720,
+      "sha256": "34852a85f6e06ec86b23c9a46eafc887f1ec06379a68fa90e6233196c6a0ab90"
+    },
+    "file-access.png": {
+      "bytes": 68839,
+      "width": 1280,
+      "height": 720,
+      "sha256": "54d095a3e03665f25f0325016a9b3e630494850bf4529ea8c225f4ccfefdc93a"
+    },
+    "original-dimensions.png": {
+      "bytes": 55386,
+      "width": 1280,
+      "height": 720,
+      "sha256": "6217f4fc9b55598c80be9c9a75fb8b5cc74f0c8999be031f35ce132ebaf88122"
+    },
+    "redo-inspect.png": {
+      "bytes": 58253,
+      "width": 1280,
+      "height": 720,
+      "sha256": "0e6342c40024b7e1c055c750265f4808d47e4fd49a72675a3c2d1bb7243007f8"
+    },
+    "stl-supported-choice.png": {
+      "bytes": 83728,
+      "width": 1280,
+      "height": 720,
+      "sha256": "246067398064871d736174cc454264299483d02535b26daa84112c94ff51f4c4"
+    },
+    "undo-inspect.png": {
+      "bytes": 58212,
+      "width": 1280,
+      "height": 720,
+      "sha256": "d64dc5782b87f0ad9d6b8f4bf32558046bb63aa726d71a5929019a1b0da7040a"
+    },
+    "width40-applied-inspect.png": {
+      "bytes": 58253,
+      "width": 1280,
+      "height": 720,
+      "sha256": "0e6342c40024b7e1c055c750265f4808d47e4fd49a72675a3c2d1bb7243007f8"
+    },
+    "width40-draft.png": {
+      "bytes": 56974,
+      "width": 1280,
+      "height": 720,
+      "sha256": "032fbd0cfa2fc3c790dd9b82f2c855ce6996f9e096abecb83ad597af27838629"
+    },
+    "width48-draft.png": {
+      "bytes": 57032,
+      "width": 1280,
+      "height": 720,
+      "sha256": "777a24a7a9c05e478cfd056b02f44b7c0ce3d7431e6a1e03ceb7a16c78ba6b1f"
+    }
+  },
+  "limits": [
+    "One macOS host and one Headless Chrome browser; no other device or browser was checked.",
+    "Volume values are the UI-reported rational values; no independent geometric or manufacturing certification was performed.",
+    "File Save/Open and STL Download were only inspected, not executed in this constrained-plate case.",
+    "No physical device-loss or recovery test was run for this case.",
+    "This is a bounded screen pass, not full #1943 or release acceptance."
+  ]
+}

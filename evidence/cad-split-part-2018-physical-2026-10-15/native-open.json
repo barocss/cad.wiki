@@ -1,0 +1,51 @@
+{
+  "sourceFile": "output/playwright/2018-split-20261014/split-x8-accepted.cad-model.json",
+  "parameters": {
+    "backBevelDistance": 2,
+    "bevelDistance": 1,
+    "height": 24,
+    "splitAt": 8,
+    "thickness": 8,
+    "width": 32
+  },
+  "bodies": {
+    "negative": {
+      "solidId": "m4_neg",
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "bounds": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          8,
+          24,
+          8
+        ]
+      },
+      "volumeMM3": 1516
+    },
+    "positive": {
+      "solidId": "m4_pos",
+      "faceCount": 8,
+      "edgeCount": 18,
+      "vertexCount": 12,
+      "bounds": {
+        "min": [
+          8,
+          0,
+          0
+        ],
+        "max": [
+          32,
+          24,
+          8
+        ]
+      },
+      "volumeMM3": 4548
+    }
+  }
+}

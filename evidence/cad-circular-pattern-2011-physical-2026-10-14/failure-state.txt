@@ -1,0 +1,52 @@
+← Projects
+barocss
+Model a part
+CAD model · mm
+DESIGN
+Modeling
+MODEL
+CREATE
+MODIFY
+INSPECT
+FILE
+Select a sketch or feature in the Browser
+BROWSER
+Model a part
+Features
+5
+Sketch 01
+Extrude 01
+Chamfer 01
+Chamfer 02
+Circular-pattern 01
+Outputs
+4
+part
+radialCopy1
+radialCopy2
+radialCopy3
+View: Isometric
+Top
+Isometric
+Output bodies
+
+Named output bodies · trimmed native triangles · 1 scene unit = 1 mm · approximate face selection
+
+Export accepted geometry
+STL output
+Choose an accepted output
+part · convex-planar
+radialCopy1 · convex-planar
+radialCopy2 · convex-planar
+radialCopy3 · convex-planar
+Download STL
+
+Choose the output independently of visible bodies or a selected face. Only primary convex outputs are supported. Apply or discard pending dimensions first. Export validates and encodes the accepted native body.
+
+Binary STL uses approximate Float32 facets and an mm convention (STL stores no unit). At most40 facets; no coordinate conversion. Save the model separately to retain editable intent. Manufacturing and slicer acceptance require separate checks.
+
+Select a feature to choose its next command
+Feature order · read-only
+History 2 / 2
+Accepted model
+Model · XYZ · mm

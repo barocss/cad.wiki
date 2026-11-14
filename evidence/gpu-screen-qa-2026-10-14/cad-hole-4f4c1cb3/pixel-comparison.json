@@ -1,0 +1,100 @@
+[
+  {
+    "before": "blank-top",
+    "after": "hole-inputs",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "blank-top",
+    "after": "radius5-preview",
+    "pixelsChanged": 1156,
+    "bounds": [
+      506,
+      219,
+      543,
+      256
+    ],
+    "pngExact": false,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "radius5-preview",
+    "after": "radius5-applied",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "radius5-applied",
+    "after": "radius25-draft",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "radius5-applied",
+    "after": "radius25-applied",
+    "pixelsChanged": 868,
+    "bounds": [
+      506,
+      219,
+      543,
+      256
+    ],
+    "pngExact": false,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "radius5-applied",
+    "after": "undo-radius5",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "radius25-applied",
+    "after": "redo-radius25",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  },
+  {
+    "before": "redo-radius25",
+    "after": "fresh-top",
+    "pixelsChanged": 0,
+    "bounds": null,
+    "pngExact": true,
+    "size": [
+      1050,
+      476
+    ]
+  }
+]

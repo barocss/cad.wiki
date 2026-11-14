@@ -1,0 +1,189 @@
+{
+  "schema": "cad-underside-pocket-browser-v1",
+  "head": "c997a35b7daaeacdee958920b47f50a529dcfd60",
+  "dirty": "",
+  "node": "v22.22.0",
+  "browser": "155.0.8059.40",
+  "port": 52387,
+  "headed": true,
+  "stages": [
+    {
+      "name": "underside-pocket-preset",
+      "partVolumeMM3": 5632,
+      "selectedOutput": "part",
+      "sourceSHA256": "dac7b3c5b7c2e67d7783439ba0ec0957f7a434c62a74502bf47ce919c10a4e02"
+    },
+    {
+      "name": "depth-4-top-center-pick",
+      "inspect": "Output bodiespart5632 / 1 mm³plate6144 / 1 mm³tool512 / 1 mm³Selected part faceNative orthogonal body m4_body0; generated panel m4_p23; source m4_s23, model parametric_face, surface m4_sf23. Contributing operand faces: a: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). This is an approximate triangle hit with copied native lineage.History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "gl": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "error": 0
+      }
+    },
+    {
+      "name": "real-native-depth-4-to-8",
+      "partVolumeMM3": 5120,
+      "sourceSHA256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "name": "depth-8-top-center-pick",
+      "inspect": "Output bodiespart5120 / 1 mm³plate6144 / 1 mm³tool1024 / 1 mm³History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+      "gl": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "WebKit WebGL",
+        "error": 0
+      }
+    },
+    {
+      "name": "undo-redo-exact-source",
+      "undoSHA256": "dac7b3c5b7c2e67d7783439ba0ec0957f7a434c62a74502bf47ce919c10a4e02",
+      "redoSHA256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "name": "refused-two-body-retains-accepted-window",
+      "sourceSHA256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "name": "physical-file-downloaded",
+      "suggestedFilename": "part.cad.json",
+      "bytes": 762,
+      "sha256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "name": "fresh-context-open-reedit",
+      "sourceSHA256": "3e7fd7fbd32ed48564c4bfac898a065abdef925250068dcd1bf76ecb82a35fac",
+      "partVolumeMM3": 5504
+    },
+    {
+      "name": "malformed-utf8-and-oversized-file-refusal",
+      "retainedSHA256": "3e7fd7fbd32ed48564c4bfac898a065abdef925250068dcd1bf76ecb82a35fac"
+    }
+  ],
+  "screenshots": [
+    {
+      "stage": "depth-4-baseline",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-4-baseline.png",
+      "sha256": "440150eb9936854645ebcc6f41877c6bea70ce40991837706c8de7abd977c898",
+      "bytes": 65677,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-4-baseline-canvas",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-4-baseline-canvas.png",
+      "sha256": "9f6152106d6493322702b1b6f9185b02dc53c3559747e5cbab4d4b52cf5358cc",
+      "bytes": 26886,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-4-top",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-4-top.png",
+      "sha256": "cb90b68e70e3fee7b3e29cb1c5e19676bdf0084cc28bd49eedb5bed14684052f",
+      "bytes": 62012,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-4-top-canvas",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-4-top-canvas.png",
+      "sha256": "ce2ed86db43673d70f2625968c59a557b02edc7b01ea81104cba14300593de50",
+      "bytes": 23308,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-8-window",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-8-window.png",
+      "sha256": "17aca25c0fd9a9573011e58e5604daf88a0ed253b48c630643cda925810b1fba",
+      "bytes": 62298,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "depth-8-window-canvas",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-8-window-canvas.png",
+      "sha256": "11826a99044f34f219e7a2ae3dbae3af505c66f2950230b21e7c4e24f513c14a",
+      "bytes": 23520,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "refused-two-body",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/refused-two-body.png",
+      "sha256": "1aee13e8ec21d725e0e23fae76f94dfbefc0a3068da1b39a971816b0209b9c78",
+      "bytes": 70786,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "refused-two-body-canvas",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/refused-two-body-canvas.png",
+      "sha256": "08d73cf5125ab98dbcc562de1e46c4bc0e82007119c7d12acb649856848c5c17",
+      "bytes": 29799,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "cold-reedit-5",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/cold-reedit-5.png",
+      "sha256": "f078f66c3c7a56711bb7d468480f6b925a976cfe611c843259b506b3e363a470",
+      "bytes": 65941,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "cold-reedit-5-canvas",
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/cold-reedit-5-canvas.png",
+      "sha256": "0d1a9df4a54ec456b63740ee4204553147e87619c2bcb049623f9ead4849f7d0",
+      "bytes": 27074,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    }
+  ],
+  "pageErrors": [],
+  "result": "PASSED_BROWSER",
+  "evidenceTier": "real headed/headless browser, actual downloaded file, screenshots; GPU quantitative readback not asserted"
+}

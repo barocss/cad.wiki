@@ -1,0 +1,509 @@
+{
+  "text": "BaroCSS\nLight workbench \u00b7 point\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nPoint light study\nUnapplied draft\nBody\nAdd Surface\u2026\nEdit control point\u2026\nDuplicate body\nRemove body\nAn available idle scene is required.\nScene lights\n\n1 / 4 point\n\nPoint 1\npoint-1\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nPresentation unavailable (lost). Accepted data is retained.\n\nRemount accepted scene\n\nBody\nLight\nCamera\nScene\nSurface A\nDisplay transform and bound material\nMove\nRotate\nScale\nMaterial\nMaterial\nBack to body overview\nBody material\ndirectional-study-material \u00b7 revision 1 \u00b7 body body_preview_a\nOnly this existing body binding changes. Import copies source and overrides; other bindings are retained.\nImport material\u2026\nExport accepted material\nCopy accepted material from body\nChoose source body\u2026\nSurface B (body_preview_b)\nDestination: Surface A (body_preview_a). Copies accepted source and overrides only; materials remain independent.\nStage material copy\namount\nRange 0 to 1 \u00b7 shader default 0.25\n Override (clear to use shader default)\nUnapplied scene draft\nApply and Discard affect all scene drafts, including hidden sections.\nKeep the reported error in view. Select the body to correct in Scene bodies, then use Move for position, Scale for scale, or Material for uniforms. Light, Camera and Scene fields are under their inspector targets.\nMove\nScale\nMaterial\nApply\nDiscard\nDownload requested; saved marker could not be acknowledged. PRESENTATION_REFUSED: Light presentation refused or became unavailable.\nAccepted 3\nWebGPU \u00b7 lost",
+  "focus": {
+    "tag": "BUTTON",
+    "text": "Remount accepted scene",
+    "aria": null
+  },
+  "fields": [
+    {
+      "label": "Body position X (mm)",
+      "value": "-900",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body position Y (mm)",
+      "value": "-0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body position Z (mm)",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale X",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Body scale Z",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Rotation axis",
+      "value": "z",
+      "disabled": true
+    },
+    {
+      "label": "Rotation frame",
+      "value": "local",
+      "disabled": true
+    },
+    {
+      "label": "Rotate by (degrees)",
+      "value": "90",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Copy accepted material from body",
+      "value": "",
+      "disabled": true
+    },
+    {
+      "label": "Override uniform amount",
+      "value": "on",
+      "checked": true,
+      "disabled": true
+    },
+    {
+      "label": "Uniform amount",
+      "value": "0.2000",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Scene title",
+      "value": "Point light study",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Ambient strength",
+      "value": "0.2",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Light label",
+      "value": "Point 1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Light enabled",
+      "value": "on",
+      "checked": true,
+      "disabled": true
+    },
+    {
+      "label": "Position X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Position Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Position Z",
+      "value": "2",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear R",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear G",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Linear B",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Range",
+      "value": "10",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Intensity",
+      "value": "0.7",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye Y",
+      "value": "2.6",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera eye Z",
+      "value": "4",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target Y",
+      "value": "-0.55",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera target Z",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up X",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up Y",
+      "value": "1",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Camera up Z",
+      "value": "0",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Vertical FOV (degrees)",
+      "value": "50",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Near clip (scene units)",
+      "value": "0.01",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Far clip (scene units)",
+      "value": "100",
+      "checked": false,
+      "disabled": true
+    },
+    {
+      "label": "Open light scene file",
+      "value": "",
+      "checked": false,
+      "disabled": false
+    },
+    {
+      "label": "Open material file",
+      "value": "",
+      "checked": false,
+      "disabled": false
+    }
+  ],
+  "buttons": [
+    {
+      "name": "Back to materials",
+      "disabled": false
+    },
+    {
+      "name": "New directional",
+      "disabled": false
+    },
+    {
+      "name": "New point",
+      "disabled": false
+    },
+    {
+      "name": "Help",
+      "disabled": false
+    },
+    {
+      "name": "Import legacy Native scene",
+      "disabled": true
+    },
+    {
+      "name": "Open",
+      "disabled": true
+    },
+    {
+      "name": "Save accepted",
+      "disabled": false
+    },
+    {
+      "name": "Undo",
+      "disabled": true
+    },
+    {
+      "name": "Redo",
+      "disabled": true
+    },
+    {
+      "name": "Add Surface\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Edit control point\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Duplicate body",
+      "disabled": true
+    },
+    {
+      "name": "Remove body",
+      "disabled": true
+    },
+    {
+      "name": "Add point",
+      "disabled": true
+    },
+    {
+      "name": "Duplicate light",
+      "disabled": true
+    },
+    {
+      "name": "Disable light",
+      "disabled": true
+    },
+    {
+      "name": "Point 1point-1",
+      "disabled": false
+    },
+    {
+      "name": "Edit body body_preview_a",
+      "disabled": true
+    },
+    {
+      "name": "Edit body body_preview_b",
+      "disabled": true
+    },
+    {
+      "name": "Orbit",
+      "disabled": true
+    },
+    {
+      "name": "Pan",
+      "disabled": true
+    },
+    {
+      "name": "Zoom in",
+      "disabled": true
+    },
+    {
+      "name": "Zoom out",
+      "disabled": true
+    },
+    {
+      "name": "Frame selected",
+      "disabled": true
+    },
+    {
+      "name": "Frame all",
+      "disabled": true
+    },
+    {
+      "name": "Scene camera",
+      "disabled": true
+    },
+    {
+      "name": "Set scene camera",
+      "disabled": true
+    },
+    {
+      "name": "Remount accepted scene",
+      "disabled": false
+    },
+    {
+      "name": "Inspect body",
+      "disabled": true
+    },
+    {
+      "name": "Inspect light",
+      "disabled": true
+    },
+    {
+      "name": "Inspect camera",
+      "disabled": true
+    },
+    {
+      "name": "Inspect scene",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Move",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Rotate",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Scale",
+      "disabled": true
+    },
+    {
+      "name": "Edit body Material",
+      "disabled": true
+    },
+    {
+      "name": "Back to body overview",
+      "disabled": true
+    },
+    {
+      "name": "Export accepted CAD source",
+      "disabled": true
+    },
+    {
+      "name": "Stage reset transform",
+      "disabled": true
+    },
+    {
+      "name": "Stage rotation",
+      "disabled": true
+    },
+    {
+      "name": "Rotate \u221290\u00b0",
+      "disabled": true
+    },
+    {
+      "name": "Rotate +90\u00b0",
+      "disabled": true
+    },
+    {
+      "name": "Import material\u2026",
+      "disabled": true
+    },
+    {
+      "name": "Export accepted material",
+      "disabled": true
+    },
+    {
+      "name": "Stage material copy",
+      "disabled": true
+    },
+    {
+      "name": "Remove light",
+      "disabled": true
+    },
+    {
+      "name": "Review body Move",
+      "disabled": true
+    },
+    {
+      "name": "Review body Scale",
+      "disabled": true
+    },
+    {
+      "name": "Review body Material",
+      "disabled": true
+    },
+    {
+      "name": "Apply",
+      "disabled": true
+    },
+    {
+      "name": "Discard",
+      "disabled": true
+    }
+  ],
+  "canvas": {
+    "width": 960,
+    "height": 600,
+    "rect": {
+      "x": 235,
+      "y": 166,
+      "width": 690,
+      "height": 431.25,
+      "top": 166,
+      "right": 925,
+      "bottom": 597.25,
+      "left": 235
+    },
+    "webgpu": true
+  },
+  "devices": [
+    {
+      "id": 0,
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "",
+        "description": ""
+      },
+      "features": [
+        "core-features-and-limits"
+      ],
+      "destroyCalls": 2,
+      "lost": {
+        "reason": "destroyed",
+        "message": "Device was destroyed."
+      }
+    },
+    {
+      "id": 1,
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "",
+        "description": ""
+      },
+      "features": [
+        "core-features-and-limits"
+      ],
+      "destroyCalls": 1,
+      "lost": {
+        "reason": "destroyed",
+        "message": "Device was destroyed."
+      }
+    },
+    {
+      "id": 2,
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "",
+        "description": ""
+      },
+      "features": [
+        "core-features-and-limits"
+      ],
+      "destroyCalls": 2,
+      "lost": {
+        "reason": "destroyed",
+        "message": "Device was destroyed."
+      }
+    }
+  ]
+}

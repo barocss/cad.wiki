@@ -1,0 +1,117 @@
+{
+  "schema": "cad-1653-actual-browser-png-rgb-comparison-v1",
+  "source": "headed Chrome 155 WebGL2 canvas screenshots recorded by driver.mjs",
+  "dimensions": [
+    1210,
+    716
+  ],
+  "images": {
+    "depth4": {
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-4-top-canvas.png",
+      "sha256": "ce2ed86db43673d70f2625968c59a557b02edc7b01ea81104cba14300593de50"
+    },
+    "depth8": {
+      "path": "/Users/user/.codex/evidence/cad-1653-browser-2026-10-14/run/depth-8-window-canvas.png",
+      "sha256": "11826a99044f34f219e7a2ae3dbae3af505c66f2950230b21e7c4e24f513c14a"
+    }
+  },
+  "samples": [
+    {
+      "xy": [
+        605,
+        358
+      ],
+      "depth4": [
+        149,
+        200,
+        231
+      ],
+      "depth8": [
+        44,
+        53,
+        63
+      ]
+    },
+    {
+      "xy": [
+        400,
+        200
+      ],
+      "depth4": [
+        149,
+        200,
+        231
+      ],
+      "depth8": [
+        149,
+        200,
+        231
+      ]
+    },
+    {
+      "xy": [
+        440,
+        350
+      ],
+      "depth4": [
+        149,
+        200,
+        231
+      ],
+      "depth8": [
+        149,
+        200,
+        231
+      ]
+    },
+    {
+      "xy": [
+        810,
+        350
+      ],
+      "depth4": [
+        149,
+        200,
+        231
+      ],
+      "depth8": [
+        149,
+        200,
+        231
+      ]
+    },
+    {
+      "xy": [
+        605,
+        515
+      ],
+      "depth4": [
+        149,
+        200,
+        231
+      ],
+      "depth8": [
+        149,
+        200,
+        231
+      ]
+    },
+    {
+      "xy": [
+        370,
+        350
+      ],
+      "depth4": [
+        44,
+        53,
+        63
+      ],
+      "depth8": [
+        44,
+        53,
+        63
+      ]
+    }
+  ],
+  "changedPixelCount": 28137
+}

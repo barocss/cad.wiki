@@ -1,0 +1,50 @@
+← Projects
+barocss
+Model a part
+●
+CAD model · mm
+DESIGN
+Modeling
+MODEL
+CREATE
+MODIFY
+INSPECT
+FILE
+Select a sketch or feature in the Browser
+BROWSER
+Model a part
+Features
+5
+Sketch 01
+Extrude 01
+Chamfer 01
+Chamfer 02
+Circular-pattern 01
+Outputs
+4
+part
+radialCopy1
+radialCopy2
+radialCopy3
+View: Isometric
+Top
+Isometric
+Edit model dimensions
+Named dimensions
+
+Four rails share the original dimensions at 0, 90, 180 and 270 degrees around world X. This pattern is terminal; select outputs for inspection or edit shared Model dimensions.
+
+backBevelDistance (mm)
+bevelDistance (mm)
+height (mm)
+thickness (mm)
+width (mm)
+Unapplied dimensions · accepted model retained
+Cancel
+Preview dimensions
+Apply dimensions
+Edit dimensions · Enter to apply · Esc to cancel
+Feature order · read-only
+History 2 / 2
+Dimension changes pending
+Model · XYZ · mm

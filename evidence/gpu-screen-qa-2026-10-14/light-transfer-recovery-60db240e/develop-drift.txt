@@ -1,0 +1,8 @@
+M	apps/library-docs/docs/packages/cad/modeling.md
+M	apps/library-docs/evidence/current-public-api.json
+M	packages/barocss-cad-editor/README.md
+A	packages/barocss-cad-editor/scripts/fixtures/modeling-orthogonal-presentation/verification.json
+A	packages/barocss-cad-editor/scripts/modeling-orthogonal-presentation-test.mjs
+M	packages/barocss-cad-editor/src/modeling-scene.ts
+
+Render/GPU/Viewer/RenderEditor/CAD/CADInterop/root manifests and lock are unchanged between tested SHA and finish SHA. The only runtime change is CAD Editor modeling-scene.ts, with its tests/docs; Render app dependency/source scan has no @barocss/cad-editor or modeling-scene import. This is source comparison, not a second browser run at the finish SHA.

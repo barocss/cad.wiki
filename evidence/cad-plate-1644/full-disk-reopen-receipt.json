@@ -1,0 +1,160 @@
+{
+  "schema": "cad-plate-1644-browser-v1",
+  "head": "c86e465702a3f57cea702943575e04f27abe53e2",
+  "dirty": "?? apps/cad-editor/flows/modeling-mounting-plate-current-browser-probe.mjs",
+  "node": "v22.22.0",
+  "port": 52394,
+  "headed": true,
+  "browser": "148.0.7778.96",
+  "result": "PASSED_BROWSER",
+  "stages": [
+    {
+      "name": "genuine-preset",
+      "sourceSHA256": "a4376d9dfd4ff26bc29d6b633879591ae40a2f25ffe04322dd3c1814f4745c84",
+      "sourceBytes": 538,
+      "outputs": [
+        "blank",
+        "plate"
+      ],
+      "parameters": {
+        "centerX": 40,
+        "centerY": 20,
+        "depth": 40,
+        "height": 8,
+        "radius": 5,
+        "width": 80
+      },
+      "visible": "plate",
+      "inspection": "Output bodies\nblank\n25600 / 1 mm³\nplate\nCertified volume unavailable\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+    },
+    {
+      "name": "radius-2.5-result",
+      "alert": ""
+    },
+    {
+      "name": "radius-edit",
+      "sourceSHA256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46",
+      "radius": 2.5
+    },
+    {
+      "name": "undo-redo-exact-source",
+      "undoSHA256": "a4376d9dfd4ff26bc29d6b633879591ae40a2f25ffe04322dd3c1814f4745c84",
+      "redoSHA256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46"
+    },
+    {
+      "name": "display-only-choice-retains-source",
+      "sourceSHA256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46"
+    },
+    {
+      "name": "physical-download",
+      "filename": "part.cad.json",
+      "bytes": 540,
+      "sha256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/downloaded-part.cad.json"
+    },
+    {
+      "name": "file-picker-staged-only",
+      "beforeSHA256": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+      "stagedSHA256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46"
+    },
+    {
+      "name": "cold-file-open",
+      "sourceSHA256": "4e8db3325c9ac7c60b0c4520a4249729169212c896e9333b375bcffe77d62e46",
+      "selectedOutput": "plate"
+    },
+    {
+      "name": "cold-reedit",
+      "sourceSHA256": "d6f918cda78c9d1304b5d252fb65efd1b4607d5a7181edc01a88c3daffc673e5",
+      "centerX": 32.5,
+      "centerY": 18.75
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "baseline",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/baseline.png",
+      "sha256": "b27f8610a34a24dcc901b3f7824f12ebc94e8c372c7a641d321e8c280bf53c55",
+      "bytes": 156943,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "radius-2.5",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/radius-2.5.png",
+      "sha256": "7d0ca85b4cf97053e3fe663de8348fe73774f3942b22ca1db29c0e904f9d469f",
+      "bytes": 328596,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "blank-visible",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/blank-visible.png",
+      "sha256": "fd94ba851961b5aedb817a6a7686270fdd4918454eaae3991eeec372d2f92cf2",
+      "bytes": 345707,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "staged-before-confirm",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/staged-before-confirm.png",
+      "sha256": "023a826060113003aa30be46988a5db965a3c552d387520bc543c6eff85753a9",
+      "bytes": 360336,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "cold-open",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/cold-open.png",
+      "sha256": "38ed487a1fd38fabafef9c0757ae8b791d5e80a6addedc5bc870e1cb96bb90d1",
+      "bytes": 292317,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "cold-reedit",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/full-006/cold-reedit.png",
+      "sha256": "84ce8f416364499dcc1da348c09c658718ed7a09af38a95c6c4bf39a580817ce",
+      "bytes": 329760,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    }
+  ],
+  "pageErrors": [],
+  "evidenceTier": "real Chromium/WebGL2 interactions, screenshots and physical browser file; pixel hole/pick not yet independently asserted"
+}

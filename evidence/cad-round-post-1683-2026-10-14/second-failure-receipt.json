@@ -1,0 +1,132 @@
+{
+  "schema": "cad-round-post-physical-v1",
+  "issue": 1683,
+  "head": "cb7298bf3fb5cc119c2b907bb6625ad9965fa4c4",
+  "dirty": "",
+  "node": "v22.22.0",
+  "browser": "148.0.7778.96",
+  "port": 52483,
+  "runtime": "/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs",
+  "executablePath": "/Users/user/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "stages": [
+    {
+      "name": "loaded-round-post-preset",
+      "sourceSHA256": "454e12d45b60db9a6bdbf14cf9306ee58d99179e376785f33f6639e3834e0c64",
+      "outputs": [
+        "post"
+      ],
+      "parameters": {
+        "centerX": 2,
+        "centerY": -3,
+        "diameter": 8,
+        "height": 6
+      },
+      "visible": "Visible: post · stored-rational-circle-prism. Other outputs are hidden, not removed.",
+      "history": "History 1 / 1"
+    },
+    {
+      "name": "height-6-to-9-apply",
+      "sourceSHA256": "fbcc0d928d97791c45ee2ef30f56217abb240425be38af3f3851f17dda587c70",
+      "parameters": {
+        "centerX": 2,
+        "centerY": -3,
+        "diameter": 8,
+        "height": 9
+      },
+      "history": "History 2 / 2"
+    },
+    {
+      "name": "diameter-8-to-4-apply",
+      "sourceSHA256": "27d2e2b0d2923e9f4690081913ae8a09ac8da11f4dfee971c9dc58191a3a1506",
+      "parameters": {
+        "centerX": 2,
+        "centerY": -3,
+        "diameter": 4,
+        "height": 9
+      },
+      "history": "History 3 / 3"
+    },
+    {
+      "name": "undo-restores-height-only-source",
+      "sourceSHA256": "fbcc0d928d97791c45ee2ef30f56217abb240425be38af3f3851f17dda587c70",
+      "history": "History 2 / 3"
+    },
+    {
+      "name": "redo-restores-diameter-source",
+      "sourceSHA256": "27d2e2b0d2923e9f4690081913ae8a09ac8da11f4dfee971c9dc58191a3a1506",
+      "history": "History 3 / 3"
+    },
+    {
+      "name": "native-cap-and-wall-provenance-picks",
+      "capPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "text": "Output bodies\npost\nCertified volume unavailable\nSelected post face\n\nNative circle body m1_shell; face m1_shell_z_max; surface m1_shell_z_max_surface; role top-cap. This approximate sampled-triangle hit retains the original cap/wall range and closed-ring/seam lineage. It is not a certified measurement.\n\nHistory 3 / 3. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+      },
+      "wallPoint": {
+        "x": 0.55,
+        "y": 0.7,
+        "text": "Output bodies\npost\nCertified volume unavailable\nSelected post face\n\nNative circle body m1_shell; face m1_shell_wall; surface m1_shell_wall_surface; role wall. This approximate sampled-triangle hit retains the original cap/wall range and closed-ring/seam lineage. It is not a certified measurement.\n\nHistory 3 / 3. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "stage": "baseline-round-post",
+      "path": "/tmp/barocss-1683-evidence-20261014210714/baseline-round-post.png",
+      "sha256": "6d28f2250bcdae6cac4f396d01765f0553b9bdc8498a1624c4b5064230eccc63",
+      "bytes": 80067,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "height9-diameter4",
+      "path": "/tmp/barocss-1683-evidence-20261014210714/height9-diameter4.png",
+      "sha256": "6d135c2ec5820b1369a8181f09c618fe516f949c233c60954205c2b93e4169a2",
+      "bytes": 81508,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "before-invalid-diameter",
+      "path": "/tmp/barocss-1683-evidence-20261014210714/before-invalid-diameter.png",
+      "sha256": "1176ecb7a64ddfba1fc6aebb38792b8e4b9fb85eb4009cf5362e8abbf4058884",
+      "bytes": 82689,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    },
+    {
+      "stage": "after-invalid-diameter",
+      "path": "/tmp/barocss-1683-evidence-20261014210714/after-invalid-diameter.png",
+      "sha256": "4d8d048947ae7e9284560f9e6078c24082c2cd1fdd7d06ee5b4ba38afc4548f3",
+      "bytes": 92349,
+      "canvas": {
+        "width": 1210,
+        "height": 716,
+        "clientWidth": 1210,
+        "clientHeight": 716
+      }
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "result": "FAILED",
+  "failure": {
+    "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '4d8d048947ae7e9284560f9e6078c24082c2cd1fdd7d06ee5b4ba38afc4548f3'\n- '1176ecb7a64ddfba1fc6aebb38792b8e4b9fb85eb4009cf5362e8abbf4058884'\n",
+    "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '4d8d048947ae7e9284560f9e6078c24082c2cd1fdd7d06ee5b4ba38afc4548f3'\n- '1176ecb7a64ddfba1fc6aebb38792b8e4b9fb85eb4009cf5362e8abbf4058884'\n\n    at file:///private/tmp/barocss-1683-evidence-20261014210714/round-post-physical-flow.mjs:116:110"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "issue": 1661,
+  "pr": 1682,
+  "adoptedMergeCommit": "16d83133b7c70dd94180b6501fe1d854461c029d",
+  "checkout": {
+    "detached": true,
+    "head": "cb7298bf3fb5cc119c2b907bb6625ad9965fa4c4",
+    "headSubject": "Merge pull request #2003 from barocss/codex/canvas2d-1407-1410-integration",
+    "trackedStatusBeforeCleanup": "clean"
+  },
+  "runtime": {
+    "node": "v22.22.0",
+    "pnpm": "10.11.0"
+  },
+  "cliContract": {
+    "script": "packages/barocss-cad/scripts/qualified-solid-regression.mjs",
+    "requiredArguments": [
+      "six-surfaces.css",
+      "input.json",
+      "receipt.json"
+    ],
+    "actualFixtureInputs": [
+      "examples/cad-nurbs/axis-box.css",
+      "examples/cad-nurbs/box-shell-input.json",
+      "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.receipt.json"
+    ]
+  },
+  "commands": {
+    "install": "PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH pnpm install --frozen-lockfile",
+    "affectedBuild": "PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH pnpm --filter @barocss/cad build:library",
+    "receiptFlow": "PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH node packages/barocss-cad/scripts/qualified-solid-regression.mjs /private/tmp/barocss-1661-bTtj2R/examples/cad-nurbs/axis-box.css /private/tmp/barocss-1661-bTtj2R/examples/cad-nurbs/box-shell-input.json /Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.receipt.json"
+  },
+  "retainedFiles": {
+    "sourceCopy": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/axis-box.css",
+    "inputCopy": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/box-shell-input.json",
+    "receipt": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.receipt.json",
+    "buildStdout": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/build.stdout.txt",
+    "buildStderr": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/build.stderr.txt",
+    "receiptStdout": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.stdout.txt",
+    "receiptStderr": "/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.stderr.txt"
+  },
+  "hashes": {
+    "sourceSHA256": "3e914e94f2a853d5ba7f8788c744ac02dcf309186c021ff8125ae39623e237a5",
+    "documentSHA256": "acb9a27c2a783e9cd1ad90eab3975c2c73a12eb0c74fc84e7ef3a5e7ef6b2651",
+    "receiptSHA256": "cf77b4501f7293ca01ad67e3421767b51dcefd11f7fb71c0b3a685d19a089f2b",
+    "evidenceSourceSHA256": "3e914e94f2a853d5ba7f8788c744ac02dcf309186c021ff8125ae39623e237a5",
+    "evidenceDocumentSHA256": "acb9a27c2a783e9cd1ad90eab3975c2c73a12eb0c74fc84e7ef3a5e7ef6b2651"
+  },
+  "statuses": {
+    "affectedBuild": 0,
+    "receiptFlow": 0
+  },
+  "outputs": {
+    "buildStdout": "\n> @barocss/cad@0.0.0-experimental build:library /private/tmp/barocss-1661-bTtj2R/packages/barocss-cad\n> node scripts/tool.mjs build\n\n",
+    "buildStderr": "",
+    "receiptStdout": "{\"caseId\":\"exact-axis-box-opposite-edge-use\",\"positive\":\"certified\",\"negative\":\"refused\",\"receiptPath\":\"/Users/user/.codex/evidence/cad-1661-current-20261014T115820Z/qualified-solid-regression.receipt.json\"}\n",
+    "receiptStderr": ""
+  },
+  "receipt": {
+    "schema": "barocss-cad-qualified-regression-v1",
+    "caseId": "exact-axis-box-opposite-edge-use",
+    "inputs": {
+      "sourceSHA256": "3e914e94f2a853d5ba7f8788c744ac02dcf309186c021ff8125ae39623e237a5",
+      "documentSHA256": "acb9a27c2a783e9cd1ad90eab3975c2c73a12eb0c74fc84e7ef3a5e7ef6b2651"
+    },
+    "admittedFamily": "exact-axis-box-solid-v0",
+    "proofTier": "native-family-certified",
+    "positive": {
+      "outcome": "certified",
+      "volumeMM3": 30,
+      "areaMM2": 62,
+      "closed": true
+    },
+    "negative": {
+      "mutation": "duplicate-first-edge-use-sense",
+      "outcome": "refused",
+      "diagnostic": "Axis box shell gate: fixed global coordinates/reference/order/sense association failed"
+    },
+    "documentRoundtrip": "unrun",
+    "browserStatus": "unrun",
+    "loaderStatus": "unrun"
+  },
+  "measuredInvariants": {
+    "schema": "barocss-cad-qualified-regression-v1",
+    "caseId": "exact-axis-box-opposite-edge-use",
+    "admittedFamily": "exact-axis-box-solid-v0",
+    "proofTier": "native-family-certified",
+    "positiveOutcome": "certified",
+    "volumeMM3": 30,
+    "areaMM2": 62,
+    "closed": true,
+    "negativeMutation": "duplicate-first-edge-use-sense",
+    "negativeOutcome": "refused",
+    "negativeDiagnostic": "Axis box shell gate: fixed global coordinates/reference/order/sense association failed",
+    "documentRoundtrip": "unrun",
+    "browserStatus": "unrun",
+    "loaderStatus": "unrun"
+  },
+  "verdict": {
+    "issueAcceptancePasses": true,
+    "reason": "Clean current develop scoped CAD build passed; argument-driven receipt CLI accepted the authored axis-box source/input and recorded native certified positive plus corrupted edge-use refusal.",
+    "gaps": [
+      "documentRoundtrip remains unrun by this issue contract",
+      "browserStatus remains unrun by this issue contract",
+      "loaderStatus remains unrun by this issue contract"
+    ]
+  }
+}

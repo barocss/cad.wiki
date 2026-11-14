@@ -1,0 +1,1224 @@
+{
+  "inspection": {
+    "status": "ready",
+    "sourceUnit": "mm",
+    "mmToSceneUnit": 0.001,
+    "document": {
+      "document": {
+        "schema": "barocss-cad-document",
+        "version": 1,
+        "profile": "direct-geometry",
+        "documentId": "preview_document",
+        "revision": 1,
+        "units": {
+          "length": "mm",
+          "angle": "rad"
+        },
+        "nativeFrame": "authored-xyz-no-axis-conversion",
+        "assets": [
+          {
+            "id": "preview-a",
+            "revision": 2,
+            "role": "authored-native-source",
+            "sourceVersion": 0,
+            "sourceFrame": "authored-xyz-no-axis-conversion",
+            "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+          },
+          {
+            "id": "preview_b",
+            "revision": 7,
+            "role": "authored-native-source",
+            "sourceVersion": 0,
+            "sourceFrame": "authored-xyz-no-axis-conversion",
+            "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+          }
+        ],
+        "bodies": [
+          {
+            "id": "body_preview_a",
+            "name": "Surface A",
+            "kind": "direct-geometry-object",
+            "assetId": "preview-a",
+            "geometryId": "reference_panel"
+          },
+          {
+            "id": "body_preview_b",
+            "name": "Surface B",
+            "kind": "direct-geometry-object",
+            "assetId": "preview_b",
+            "geometryId": "reference_panel"
+          }
+        ],
+        "features": [],
+        "parameters": [],
+        "constraints": [],
+        "placements": [],
+        "derivedCaches": []
+      },
+      "compiledAssets": [
+        {
+          "assetId": "preview-a",
+          "sourceVersion": 0,
+          "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n",
+          "model": {
+            "name": "cloth_reference_981",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "surface",
+                "id": "reference_panel",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  "-0",
+                  "-0",
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      -700,
+                      -550,
+                      -700
+                    ],
+                    [
+                      -700,
+                      -550,
+                      700
+                    ]
+                  ],
+                  [
+                    [
+                      700,
+                      -550,
+                      -700
+                    ],
+                    [
+                      700,
+                      -550,
+                      700
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "assetId": "preview_b",
+          "sourceVersion": 0,
+          "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n",
+          "model": {
+            "name": "cloth_reference_981",
+            "version": 0,
+            "lengthUnit": "mm",
+            "objects": [
+              {
+                "kind": "surface",
+                "id": "reference_panel",
+                "degreeU": 1,
+                "degreeV": 1,
+                "knotsU": [
+                  "-0",
+                  "-0",
+                  5,
+                  5
+                ],
+                "knotsV": [
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "controlPoints": [
+                  [
+                    [
+                      -700,
+                      -550,
+                      -700
+                    ],
+                    [
+                      -700,
+                      -550,
+                      700
+                    ]
+                  ],
+                  [
+                    [
+                      700,
+                      -550,
+                      -700
+                    ],
+                    [
+                      700,
+                      -550,
+                      700
+                    ]
+                  ]
+                ],
+                "weights": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "bodyBindings": [
+        {
+          "bodyId": "body_preview_a",
+          "assetId": "preview-a",
+          "geometryId": "reference_panel",
+          "geometryKind": "surface"
+        },
+        {
+          "bodyId": "body_preview_b",
+          "assetId": "preview_b",
+          "geometryId": "reference_panel",
+          "geometryKind": "surface"
+        }
+      ],
+      "report": {
+        "schema": "barocss-cad-document-report",
+        "version": 0,
+        "fileVersion": 1,
+        "profile": "direct-geometry",
+        "sourceVersion": 0,
+        "units": {
+          "length": "mm",
+          "angle": "rad"
+        },
+        "nativeFrame": "authored-xyz-no-axis-conversion",
+        "documentId": "preview_document",
+        "revision": 1,
+        "assetCount": 2,
+        "bodyCount": 2,
+        "nativeObjectCount": 2,
+        "aggregateSourceBytes": 644,
+        "supportedDomains": [
+          "document-identity-revision",
+          "authored-native-source0-assets",
+          "qualified-direct-geometry-object-bodies"
+        ],
+        "unsupportedDomains": [
+          "feature-graphs",
+          "parameters",
+          "constraints",
+          "placements",
+          "derived-caches",
+          "brep-topology"
+        ],
+        "geometryAuthority": "authored-native-source-text",
+        "geometricValidity": "not-certified",
+        "topologyCertified": false,
+        "solid": false,
+        "quality": {
+          "sourceTextPreserved": true,
+          "sourceNumericBitsRemainInText": true,
+          "nativeModels": "actual-source0-compiler-derived-only",
+          "referenceSemantics": "geometry-id-qualified-by-asset-id",
+          "bodySemantics": "native-object-reference-not-solid-certificate",
+          "frameSemantics": "authored-xyz-no-axis-conversion",
+          "globalBinary64ErrorCertified": false,
+          "manufacturingToleranceCertified": false,
+          "ownership": "copied-cpu-data-gc-no-renderer-resources"
+        },
+        "limits": {
+          "maximumAssets": 4,
+          "maximumBodies": 16,
+          "maximumRevision": 2147483647,
+          "maximumSourceBytes": 262144,
+          "maximumSourceCodeUnits": 262144,
+          "maximumAggregateSourceBytes": 1048576,
+          "maximumFileBytes": 2097152,
+          "maximumFileCodeUnits": 2097152,
+          "inputValues": 65536,
+          "inputDepth": 12,
+          "inputArrayElements": 64,
+          "inputRecordFields": 16,
+          "snapshotValues": 262144,
+          "snapshotDepth": 24,
+          "arrayElements": 4096,
+          "recordFields": 64,
+          "sourceStringCharacters": 262144,
+          "authoredIdCharacters": 48,
+          "geometryIdCharacters": 128,
+          "nameBytes": 128
+        }
+      }
+    },
+    "documentBodies": [
+      {
+        "ref": {
+          "kind": "surface",
+          "modelId": "preview.a",
+          "surfaceId": "reference_panel"
+        },
+        "binding": {
+          "documentId": "preview_document",
+          "documentRevision": 1,
+          "nativeFrame": "authored-xyz-no-axis-conversion",
+          "bodyId": "body_preview_a",
+          "assetId": "preview-a",
+          "assetRevision": 2,
+          "sourceFrame": "authored-xyz-no-axis-conversion",
+          "modelId": "cloth_reference_981",
+          "geometryKind": "surface",
+          "geometryId": "reference_panel"
+        }
+      },
+      {
+        "ref": {
+          "kind": "surface",
+          "modelId": "preview_b",
+          "surfaceId": "reference_panel"
+        },
+        "binding": {
+          "documentId": "preview_document",
+          "documentRevision": 1,
+          "nativeFrame": "authored-xyz-no-axis-conversion",
+          "bodyId": "body_preview_b",
+          "assetId": "preview_b",
+          "assetRevision": 7,
+          "sourceFrame": "authored-xyz-no-axis-conversion",
+          "modelId": "cloth_reference_981",
+          "geometryKind": "surface",
+          "geometryId": "reference_panel"
+        }
+      }
+    ],
+    "surfaces": [
+      {
+        "modelId": "preview.a",
+        "surfaceId": "reference_panel"
+      },
+      {
+        "modelId": "preview_b",
+        "surfaceId": "reference_panel"
+      }
+    ],
+    "visibleGeometry": [
+      {
+        "kind": "surface",
+        "modelId": "preview.a",
+        "surfaceId": "reference_panel"
+      },
+      {
+        "kind": "surface",
+        "modelId": "preview_b",
+        "surfaceId": "reference_panel"
+      }
+    ],
+    "selected": null,
+    "materials": [
+      {
+        "ref": {
+          "modelId": "preview.a",
+          "surfaceId": "reference_panel"
+        },
+        "source": "// Original blend study. Red and blue are authored colors.\r\n@shader #blend_study {\r\n  @uniform amount: float(0, 1, .25);\r\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\r\n}\r\n",
+        "shaderId": "blend_study",
+        "uniforms": {
+          "amount": 0.8
+        }
+      },
+      {
+        "ref": {
+          "modelId": "preview_b",
+          "surfaceId": "reference_panel"
+        },
+        "source": "// Original Surface B blend.\n@shader #native_blend_b {\n  @uniform amount: float(0, 1, .25);\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\n}\n",
+        "shaderId": "native_blend_b",
+        "uniforms": {
+          "amount": 0.75
+        }
+      }
+    ],
+    "geometryMotion": {
+      "basis": "part-xyz-matches-rhyup",
+      "frame": {
+        "contextId": "rns:native-abc0011e-52ef-4660-9297-10407138dfba:4",
+        "timeSeconds": 0,
+        "poses": [
+          {
+            "targetId": "body:body_preview_a",
+            "translation": [
+              -900,
+              "-0",
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "targetId": "body:body_preview_b",
+            "translation": [
+              900,
+              "-0",
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "bindings": [
+        {
+          "contextId": "rns:native-abc0011e-52ef-4660-9297-10407138dfba:4",
+          "targetId": "body:body_preview_a",
+          "ref": {
+            "kind": "surface",
+            "modelId": "preview.a",
+            "surfaceId": "reference_panel"
+          }
+        },
+        {
+          "contextId": "rns:native-abc0011e-52ef-4660-9297-10407138dfba:4",
+          "targetId": "body:body_preview_b",
+          "ref": {
+            "kind": "surface",
+            "modelId": "preview_b",
+            "surfaceId": "reference_panel"
+          }
+        }
+      ],
+      "displayPoses": [
+        {
+          "ref": {
+            "kind": "surface",
+            "modelId": "preview.a",
+            "surfaceId": "reference_panel"
+          },
+          "translationMm": [
+            -900,
+            "-0",
+            0
+          ],
+          "rotationXYZW": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "ref": {
+            "kind": "surface",
+            "modelId": "preview_b",
+            "surfaceId": "reference_panel"
+          },
+          "translationMm": [
+            900,
+            "-0",
+            0
+          ],
+          "rotationXYZW": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "lighting": {
+      "ambientStrength": 0.4,
+      "directionalStrength": 0.6,
+      "direction": [
+        0.3,
+        1,
+        0.4
+      ]
+    },
+    "camera": {
+      "eye": [
+        0,
+        2.6,
+        4
+      ],
+      "target": [
+        0,
+        -0.55,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fovYDegrees": 50,
+      "near": 0.01,
+      "far": 100
+    },
+    "displayedRevision": 4,
+    "nativeScene": {
+      "accepted": {
+        "format": "barocss-render-editor-native-scene",
+        "version": 0,
+        "profile": "canonical-native-opaque-scene-v0",
+        "documentId": "native-abc0011e-52ef-4660-9297-10407138dfba",
+        "title": "Native Surface scene",
+        "revision": 4,
+        "nativeDocument": {
+          "schema": "barocss-cad-document",
+          "version": 1,
+          "profile": "direct-geometry",
+          "documentId": "preview_document",
+          "revision": 1,
+          "units": {
+            "length": "mm",
+            "angle": "rad"
+          },
+          "nativeFrame": "authored-xyz-no-axis-conversion",
+          "assets": [
+            {
+              "id": "preview-a",
+              "revision": 2,
+              "role": "authored-native-source",
+              "sourceVersion": 0,
+              "sourceFrame": "authored-xyz-no-axis-conversion",
+              "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+            },
+            {
+              "id": "preview_b",
+              "revision": 7,
+              "role": "authored-native-source",
+              "sourceVersion": 0,
+              "sourceFrame": "authored-xyz-no-axis-conversion",
+              "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+            }
+          ],
+          "bodies": [
+            {
+              "id": "body_preview_a",
+              "name": "Surface A",
+              "kind": "direct-geometry-object",
+              "assetId": "preview-a",
+              "geometryId": "reference_panel"
+            },
+            {
+              "id": "body_preview_b",
+              "name": "Surface B",
+              "kind": "direct-geometry-object",
+              "assetId": "preview_b",
+              "geometryId": "reference_panel"
+            }
+          ],
+          "features": [],
+          "parameters": [],
+          "constraints": [],
+          "placements": [],
+          "derivedCaches": []
+        },
+        "nativeOptions": {
+          "native": {
+            "sourceVersion": 0,
+            "countU": 3,
+            "countV": 3,
+            "unitsPerMillimeter": 1
+          },
+          "basis": "authored-xyz-matches-rhyup",
+          "bodyIds": [
+            "body_preview_a",
+            "body_preview_b"
+          ]
+        },
+        "display": {
+          "mmToSceneUnit": 0.001,
+          "background": [
+            0.025,
+            0.04,
+            0.06
+          ],
+          "camera": {
+            "eye": [
+              0,
+              2.6,
+              4
+            ],
+            "target": [
+              0,
+              -0.55,
+              0
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "fovYDegrees": 50,
+            "near": 0.01,
+            "far": 100
+          },
+          "lighting": {
+            "ambientStrength": 0.4,
+            "directionalStrength": 0.6,
+            "direction": [
+              0.3,
+              1,
+              0.4
+            ]
+          },
+          "visibleBodyIds": [
+            "body_preview_a",
+            "body_preview_b"
+          ],
+          "poses": [
+            {
+              "bodyId": "body_preview_a",
+              "translationMM": [
+                -900,
+                "-0",
+                0
+              ],
+              "rotationXYZW": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "bodyId": "body_preview_b",
+              "translationMM": [
+                900,
+                "-0",
+                0
+              ],
+              "rotationXYZW": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "basis": "part-xyz-matches-rhyup"
+        },
+        "surfaceMaterials": [
+          {
+            "target": {
+              "documentId": "preview_document",
+              "documentRevision": 1,
+              "bodyId": "body_preview_a",
+              "assetId": "preview-a",
+              "assetRevision": 2,
+              "modelId": "cloth_reference_981",
+              "geometryId": "reference_panel"
+            },
+            "material": {
+              "format": "barocss-render-editor-material",
+              "version": 0,
+              "profile": "mesh-opaque-fragment-v0",
+              "documentId": "blend-study",
+              "title": "Blend study",
+              "revision": 1,
+              "shaderSource": "// Original blend study. Red and blue are authored colors.\r\n@shader #blend_study {\r\n  @uniform amount: float(0, 1, .25);\r\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\r\n}\r\n",
+              "uniforms": {
+                "amount": 0.8
+              }
+            }
+          },
+          {
+            "target": {
+              "documentId": "preview_document",
+              "documentRevision": 1,
+              "bodyId": "body_preview_b",
+              "assetId": "preview_b",
+              "assetRevision": 7,
+              "modelId": "cloth_reference_981",
+              "geometryId": "reference_panel"
+            },
+            "material": {
+              "format": "barocss-render-editor-material",
+              "version": 0,
+              "profile": "mesh-opaque-fragment-v0",
+              "documentId": "native-blend-b",
+              "title": "Surface B blend",
+              "revision": 0,
+              "shaderSource": "// Original Surface B blend.\n@shader #native_blend_b {\n  @uniform amount: float(0, 1, .25);\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\n}\n",
+              "uniforms": {
+                "amount": 0.75
+              }
+            }
+          }
+        ]
+      },
+      "draftDocument": {
+        "format": "barocss-render-editor-native-scene",
+        "version": 0,
+        "profile": "canonical-native-opaque-scene-v0",
+        "documentId": "native-abc0011e-52ef-4660-9297-10407138dfba",
+        "title": "Native Surface scene",
+        "revision": 4,
+        "nativeDocument": {
+          "schema": "barocss-cad-document",
+          "version": 1,
+          "profile": "direct-geometry",
+          "documentId": "preview_document",
+          "revision": 1,
+          "units": {
+            "length": "mm",
+            "angle": "rad"
+          },
+          "nativeFrame": "authored-xyz-no-axis-conversion",
+          "assets": [
+            {
+              "id": "preview-a",
+              "revision": 2,
+              "role": "authored-native-source",
+              "sourceVersion": 0,
+              "sourceFrame": "authored-xyz-no-axis-conversion",
+              "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+            },
+            {
+              "id": "preview_b",
+              "revision": 7,
+              "role": "authored-native-source",
+              "sourceVersion": 0,
+              "sourceFrame": "authored-xyz-no-axis-conversion",
+              "source": "@model cloth_reference_981 {\n  version: 0;\n  length-unit: mm;\n  @surface #reference_panel {\n    type: nurbs;\n    degree-u: 1;\n    degree-v: 1;\n    knots-u: [-0,-0,5,5];\n    knots-v: [10,10,20,20];\n    control-points: [[[-700,-550,-700],[-700,-550,700]],[[700,-550,-700],[700,-550,700]]];\n    weights: [[1,1],[1,1]];\n  }\n}\n"
+            }
+          ],
+          "bodies": [
+            {
+              "id": "body_preview_a",
+              "name": "Surface A",
+              "kind": "direct-geometry-object",
+              "assetId": "preview-a",
+              "geometryId": "reference_panel"
+            },
+            {
+              "id": "body_preview_b",
+              "name": "Surface B",
+              "kind": "direct-geometry-object",
+              "assetId": "preview_b",
+              "geometryId": "reference_panel"
+            }
+          ],
+          "features": [],
+          "parameters": [],
+          "constraints": [],
+          "placements": [],
+          "derivedCaches": []
+        },
+        "nativeOptions": {
+          "native": {
+            "sourceVersion": 0,
+            "countU": 3,
+            "countV": 3,
+            "unitsPerMillimeter": 1
+          },
+          "basis": "authored-xyz-matches-rhyup",
+          "bodyIds": [
+            "body_preview_a",
+            "body_preview_b"
+          ]
+        },
+        "display": {
+          "mmToSceneUnit": 0.001,
+          "background": [
+            0.025,
+            0.04,
+            0.06
+          ],
+          "camera": {
+            "eye": [
+              0,
+              2.6,
+              4
+            ],
+            "target": [
+              0,
+              -0.55,
+              0
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "fovYDegrees": 50,
+            "near": 0.01,
+            "far": 100
+          },
+          "lighting": {
+            "ambientStrength": 0.4,
+            "directionalStrength": 0.6,
+            "direction": [
+              0.3,
+              1,
+              0.4
+            ]
+          },
+          "visibleBodyIds": [
+            "body_preview_a",
+            "body_preview_b"
+          ],
+          "poses": [
+            {
+              "bodyId": "body_preview_a",
+              "translationMM": [
+                -900,
+                "-0",
+                0
+              ],
+              "rotationXYZW": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "bodyId": "body_preview_b",
+              "translationMM": [
+                900,
+                "-0",
+                0
+              ],
+              "rotationXYZW": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "basis": "part-xyz-matches-rhyup"
+        },
+        "surfaceMaterials": [
+          {
+            "target": {
+              "documentId": "preview_document",
+              "documentRevision": 1,
+              "bodyId": "body_preview_a",
+              "assetId": "preview-a",
+              "assetRevision": 2,
+              "modelId": "cloth_reference_981",
+              "geometryId": "reference_panel"
+            },
+            "material": {
+              "format": "barocss-render-editor-material",
+              "version": 0,
+              "profile": "mesh-opaque-fragment-v0",
+              "documentId": "blend-study",
+              "title": "Blend study",
+              "revision": 1,
+              "shaderSource": "// Original blend study. Red and blue are authored colors.\r\n@shader #blend_study {\r\n  @uniform amount: float(0, 1, .25);\r\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\r\n}\r\n",
+              "uniforms": {
+                "amount": 0.8
+              }
+            }
+          },
+          {
+            "target": {
+              "documentId": "preview_document",
+              "documentRevision": 1,
+              "bodyId": "body_preview_b",
+              "assetId": "preview_b",
+              "assetRevision": 7,
+              "modelId": "cloth_reference_981",
+              "geometryId": "reference_panel"
+            },
+            "material": {
+              "format": "barocss-render-editor-material",
+              "version": 0,
+              "profile": "mesh-opaque-fragment-v0",
+              "documentId": "native-blend-b",
+              "title": "Surface B blend",
+              "revision": 0,
+              "shaderSource": "// Original Surface B blend.\n@shader #native_blend_b {\n  @uniform amount: float(0, 1, .25);\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\n}\n",
+              "uniforms": {
+                "amount": 0.75
+              }
+            }
+          }
+        ]
+      },
+      "nativeDirty": false,
+      "materialDirty": false,
+      "invalidLighting": false,
+      "invalidBodyPose": false,
+      "invalidBodyPoseBodyId": null,
+      "bodyPoseInputResetEpoch": 2,
+      "invalidSurfacePole": false,
+      "surfacePoleBodyId": null,
+      "surfacePoleDraftActive": false,
+      "surfacePoleInputResetEpoch": 2,
+      "selectedSurfacePole": {
+        "bodyId": "body_preview_a",
+        "uIndex": 0,
+        "vIndex": 0
+      },
+      "surfacePoleGestureActive": false,
+      "surfacePolePreview": null,
+      "surfacePoleDraftPatch": null,
+      "selectedBodyId": "body_preview_a",
+      "dirty": false,
+      "viewDirty": false,
+      "poseGestureActive": false,
+      "posePreview": null,
+      "materialPreview": null,
+      "available": true,
+      "canUndo": false,
+      "canRedo": false,
+      "savedRevision": 4
+    }
+  },
+  "mount": "9e11d994-e3b6-4fd1-9459-5ca30beb4572",
+  "fields": [
+    {
+      "label": "Material source",
+      "value": "// Original blend study. Red and blue are authored colors.\n@shader #blend_study {\n  @uniform amount: float(0, 1, .25);\n  @fragment { color: mix(#ff0000, #0000ff, amount); }\n}\n",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Position X in mm",
+      "value": "-900",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Position Y in mm",
+      "value": "-0",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Position Z in mm",
+      "value": "0",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Scale X",
+      "value": "1",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Scale Y",
+      "value": "1",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Scale Z",
+      "value": "1",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Control point X in source mm",
+      "value": "-700",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Control point Y in source mm",
+      "value": "-550",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Control point Z in source mm",
+      "value": "-700",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Control point weight",
+      "value": "1",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Ambient",
+      "value": "0.4",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Directional",
+      "value": "0.6",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Direction X",
+      "value": "0.3",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Direction Y",
+      "value": "1",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Direction Z",
+      "value": "0.4",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": "Uniform amount",
+      "value": "0.8",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": null,
+      "value": "",
+      "disabled": false,
+      "readOnly": false
+    },
+    {
+      "label": null,
+      "value": "",
+      "disabled": false,
+      "readOnly": false
+    }
+  ],
+  "buttons": [
+    {
+      "name": "File",
+      "testid": "native-file-menu",
+      "disabled": false
+    },
+    {
+      "name": "Edit",
+      "disabled": false
+    },
+    {
+      "name": "Object",
+      "disabled": false
+    },
+    {
+      "name": "View",
+      "disabled": false
+    },
+    {
+      "name": "Add Surface",
+      "testid": "native-add-surface",
+      "disabled": false
+    },
+    {
+      "name": "Duplicate",
+      "testid": "native-duplicate-body",
+      "disabled": false
+    },
+    {
+      "name": "Remove",
+      "testid": "native-remove-body",
+      "disabled": false
+    },
+    {
+      "name": "Source",
+      "testid": "native-toggle-source",
+      "disabled": false
+    },
+    {
+      "name": "Help",
+      "testid": "material-help",
+      "disabled": false
+    },
+    {
+      "name": "Light workbench",
+      "disabled": false
+    },
+    {
+      "name": "Open",
+      "testid": "material-open",
+      "disabled": false
+    },
+    {
+      "name": "Save",
+      "testid": "material-save",
+      "disabled": false
+    },
+    {
+      "name": "Undo change",
+      "testid": "material-undo",
+      "disabled": true
+    },
+    {
+      "name": "Redo change",
+      "testid": "material-redo",
+      "disabled": true
+    },
+    {
+      "name": "Apply",
+      "testid": "material-apply",
+      "disabled": true
+    },
+    {
+      "name": "Discard",
+      "testid": "material-discard",
+      "disabled": true
+    },
+    {
+      "name": "Scene camera",
+      "testid": "native-scene-camera",
+      "disabled": false
+    },
+    {
+      "name": "Set scene camera",
+      "testid": "native-set-scene-camera",
+      "disabled": true
+    },
+    {
+      "name": "Frame selected",
+      "testid": "native-frame-selected",
+      "disabled": false
+    },
+    {
+      "name": "Frame all",
+      "testid": "native-frame",
+      "disabled": false
+    },
+    {
+      "name": "Object",
+      "testid": "native-target-object",
+      "disabled": false
+    },
+    {
+      "name": "Control points",
+      "testid": "native-target-poles",
+      "disabled": false
+    },
+    {
+      "name": "Move",
+      "testid": "gizmo-mode-translate",
+      "disabled": false
+    },
+    {
+      "name": "Rotate",
+      "testid": "gizmo-mode-rotate",
+      "disabled": false
+    },
+    {
+      "name": "Scale",
+      "testid": "gizmo-mode-scale",
+      "disabled": false
+    },
+    {
+      "name": "Pivot: Bounds center",
+      "testid": "gizmo-pivot-label",
+      "disabled": false
+    },
+    {
+      "name": "Transform controls Help",
+      "testid": "gizmo-help",
+      "disabled": false
+    },
+    {
+      "name": "Edit Surface A",
+      "testid": "native-body-body_preview_a",
+      "disabled": false
+    },
+    {
+      "name": "Edit Surface B",
+      "testid": "native-body-body_preview_b",
+      "disabled": false
+    },
+    {
+      "name": "Apply scene",
+      "testid": "native-scene-apply",
+      "disabled": true
+    },
+    {
+      "name": "Discard",
+      "testid": "native-scene-discard",
+      "disabled": true
+    },
+    {
+      "name": "Use defaults",
+      "testid": "material-use-defaults",
+      "disabled": false
+    },
+    {
+      "name": "Preview draft",
+      "testid": "native-material-preview",
+      "disabled": true
+    }
+  ],
+  "text": "BaroCSS\nScene Editor\nFile\nEdit\nObject\nView\nAdd Surface\nDuplicate\nRemove\nSource\nHelp\nLight workbench\nOpen\nSave\nNative Surface scene\nredo.native-scene.json\nFile loaded / download requested\nSource\nApplied\nSurface A\nready\nScene view\nScene camera\nSet scene camera\nFrame selected\nFrame all\nObject\nControl points\nMove\nRotate\nScale\nPivot: Bounds center\nHelp\nX\nY\nZ\n\nMove world axes · Rotate and Scale local axes\n\nDrag: orbit · Shift + drag: pan · Wheel: zoom\n2 material bindings\nApplied 4\nScene and view details\nOutliner\n2 bodies\nSurface A\nSurface\nSurface B\nSurface\nSurface A\nProperties\nTransform\nBody draft\nOrigin position (mm)\nX\nY\nZ\nScale\nX\nY\nZ\n\nRotate with Canvas handles. Position describes the object origin.\n\nSource control point\nLighting\nScene draft\nAmbient\nDirectional\nX\nY\nZ\nApply scene\nDiscard\nUniforms\nUse defaults\namount\nOverride\n\n0 to 1 · default 0.25\n\nTarget: Surface A\n\nPreview draft\n\nEdit Source or a uniform to preview a draft.\n\nDiagnostics\n0\n\nNo material errors.\n\nOpened Native Surface scene.\nApplied 4\n2 bodies · mm",
+  "previewStatus": "Edit Source or a uniform to preview a draft."
+}

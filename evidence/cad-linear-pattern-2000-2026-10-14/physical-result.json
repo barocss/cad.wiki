@@ -1,0 +1,3916 @@
+{
+  "issue": 2000,
+  "head": "38a6e2e0bb0d2688deac3017471e060f1025c837",
+  "url": "http://127.0.0.1:52010/?flow#/model",
+  "exactSourceSHA256": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+  "stages": [
+    {
+      "stage": "initial-open",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n6\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nCut 01\nChamfer 01\nOutputs\n2\nother\npart\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 1 / 1\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    },
+    {
+      "stage": "exact-source-opened",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 1 / 1\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    },
+    {
+      "stage": "linear-pattern-preview",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nChamfer 02 selected\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nUses Chamfer 01\nOutputs\n1\npart\nView: Isometric\nTop\nIsometric\n\nApply or cancel the preview to change view. Choose Top before previewing.\n\nLinear pattern\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nLinear pattern\n\nBound accepted outputs: part · m3_kept · feature 4\n\nCreate three total separate rails along model +X: original part plus railCopy1 and railCopy2. Axis X and total count 3 are fixed. Pattern spacing is positive, at most 5000 mm; copies are offset by one and two spacings. Apply keeps the original part and adds the independent patternSpacing driver. Parent geometry dimensions remain shared. Native exactness and final-coordinate limits may still refuse the candidate. This is terminal and cannot continue a rotated or placed rail.\n\nPattern spacing (mm)\n\nPositive finite pattern spacing may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nAccepted authored rail coordinates\n\nOriginal rail orientation · native XYZ offsets [0, 0, 0] mm\n\nAuthored rail envelope: [0, 0, 0] to [32, 24, 8] mm\n\nDerived from accepted source only, not certified native bounds. Preview does not change this readout. The camera auto-refits each result; Move may appear stationary. Six-node placement is terminal; edit existing placement dimensions instead of appending another transform.\n\nCandidate authored source\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 6064/1 mm³\n\nrailCopy1 preview volume: 6064/1 mm³\n\nrailCopy2 preview volume: 6064/1 mm³\n\nTemporary structural options · accepted model retained\nCancel\nPreview operation\nApply operation\nLinear pattern · Preview → Apply · Esc to cancel\nFeature order · read-only\nHistory 1 / 1\nUnapplied draft preview visible\nChamfer 02 · XYZ · mm",
+        "canvasCount": 2,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "linear-pattern-applied",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 2 / 2\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "accept-source",
+          "operation": "structure",
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 4,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "spacing-edited-to-56",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 3 / 3\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "accept-source",
+          "operation": "structure",
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "prepare-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "accept-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 4,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 5,
+          "ok": true,
+          "kind": "preview",
+          "summary": {
+            "source": "model",
+            "revision": 2,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 2,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 6,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "undo-spacing",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 2 / 3\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "accept-source",
+          "operation": "structure",
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "prepare-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "accept-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "apply",
+          "parameters": {
+            "patternSpacing": 40
+          }
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 4,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 5,
+          "ok": true,
+          "kind": "preview",
+          "summary": {
+            "source": "model",
+            "revision": 2,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 2,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 6,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 7,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 3,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 3,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    },
+    {
+      "stage": "redo-spacing",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 3 / 3\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "accept-source",
+          "operation": "structure",
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "prepare-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "accept-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "apply",
+          "parameters": {
+            "patternSpacing": 40
+          }
+        },
+        {
+          "kind": "apply",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 4,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 5,
+          "ok": true,
+          "kind": "preview",
+          "summary": {
+            "source": "model",
+            "revision": 2,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 2,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 6,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 7,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 3,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 3,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 8,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 4,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 4,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    },
+    {
+      "stage": "downloaded-pattern-file",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 3 / 3\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef"
+        },
+        {
+          "kind": "prepare-source",
+          "operation": "structure",
+          "command": {
+            "kind": "linear-pattern",
+            "target": {
+              "name": "part",
+              "solidId": "m3_kept",
+              "node": 3
+            },
+            "spacing": 40
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "accept-source",
+          "operation": "structure",
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6"
+        },
+        {
+          "kind": "prepare-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "accept-preview",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        },
+        {
+          "kind": "apply",
+          "parameters": {
+            "patternSpacing": 40
+          }
+        },
+        {
+          "kind": "apply",
+          "parameters": {
+            "patternSpacing": 56
+          }
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 1,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "80f86d3965188cbc73f36af1ff941fe04165c5489720f793a93a16e13ffed0ef",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "kind": "source-preview",
+          "operation": "structure",
+          "summary": {
+            "source": "model",
+            "revision": 1,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 1,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 4,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "950b5eed-bac7-48d3-b147-803a0b0767f7",
+            "expectedRevision": 0,
+            "candidateToken": "27aba888-6a3f-4e81-8c2d-1edbc8138609",
+            "previewTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7"
+          }
+        },
+        {
+          "id": 5,
+          "ok": true,
+          "kind": "preview",
+          "summary": {
+            "source": "model",
+            "revision": 2,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 2,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 6,
+          "ok": true,
+          "kind": "preview-accepted",
+          "binding": {
+            "workerToken": "6ebd1f94-dbcd-473d-a382-0f9a73d1b0ff",
+            "acceptedTaskToken": "026b7d3e-6efc-4005-99f0-6b5b4ad269d7",
+            "expectedRevision": 1,
+            "candidateToken": "227b94a6-8511-4f2e-b755-084bb2675429",
+            "previewTaskToken": "ef995bd2-d457-414a-a802-2e1daf898202"
+          }
+        },
+        {
+          "id": 7,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 3,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 40,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 3,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "f0150690ecd12d6eff37f274a29f1d2d94b18eb7b008093b65aaf3dd012490c6",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":40,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 8,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 4,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 4,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    },
+    {
+      "stage": "fresh-physical-open",
+      "ui": {
+        "text": "← Projects\nbarocss\nModel a part\nCAD model · mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nChamfer 01\nChamfer 02\nLinear-pattern 01\nOutputs\n3\npart\nrailCopy1\nrailCopy2\nView: Isometric\nTop\nIsometric\nSave or open a model\nSave or open a model\n\nSave authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.\n\nChoose model file\nShow saved model\nDownload model\n\nDownload contains the accepted authored model. Staged file text below is not included.\n\nSaved model data\n Replace accepted model and discard its history and pending dimensions\nOpen saved model\n\nChoose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.\n\nSelect a feature to choose its next command\nFeature order · read-only\nHistory 1 / 1\nAccepted model\nModel · XYZ · mm",
+        "canvasCount": 1,
+        "webgl2": true
+      },
+      "to": [
+        {
+          "kind": "example"
+        },
+        {
+          "kind": "open",
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b"
+        }
+      ],
+      "from": [
+        {
+          "id": 1,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "height": 8,
+              "rearX": 16,
+              "upperX": 16,
+              "setback": 1
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "sketch",
+                "index": 2,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "cut",
+                "index": 4,
+                "dependencies": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 5,
+                "dependencies": [
+                  4
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "other",
+                "solidId": "m4_neg",
+                "volumeMM3": {
+                  "numerator": "2048",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "part",
+                "solidId": "m5_kept",
+                "volumeMM3": {
+                  "numerator": "3064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 2,
+            "components": [
+              {
+                "role": "other",
+                "solidId": "m4_neg",
+                "triangleCount": 36,
+                "lineage": "other"
+              },
+              {
+                "role": "part",
+                "solidId": "m5_kept",
+                "triangleCount": 48,
+                "lineage": "part"
+              }
+            ]
+          },
+          "textHash": "8d600d30e8a3c264519902c08297d8625a1efdf74962b1b3f67e7372c125c74b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"points\":[[0,0],[32,0],[32,16],[{\"parameter\":\"rearX\"},32],[0,32]],\"profile\":\"polygon\"},{\"height\":{\"parameter\":\"height\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"upperX\"},48],\"min\":[8,-16],\"profile\":\"rectangle\"},{\"height\":8,\"kind\":\"extrude\",\"sketch\":2},{\"axis\":\"x\",\"kind\":\"cut\",\"parent\":{\"node\":1,\"side\":\"solid\"},\"tool\":{\"node\":3,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"setback\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":4,\"side\":\"positive\"}}],\"outputs\":{\"other\":{\"node\":4,\"side\":\"negative\"},\"part\":{\"node\":5,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"rearX\":16,\"setback\":1,\"upperX\":16},\"schema\":1,\"units\":\"mm\"}\n"
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "summary": {
+            "source": "model",
+            "revision": 0,
+            "documentId": "cad_model",
+            "parameters": {
+              "backBevelDistance": 2,
+              "bevelDistance": 1,
+              "height": 24,
+              "patternSpacing": 56,
+              "thickness": 8,
+              "width": 32
+            },
+            "features": [
+              {
+                "kind": "sketch",
+                "index": 0,
+                "dependencies": []
+              },
+              {
+                "kind": "extrude",
+                "index": 1,
+                "dependencies": [
+                  0
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 2,
+                "dependencies": [
+                  1
+                ]
+              },
+              {
+                "kind": "chamfer",
+                "index": 3,
+                "dependencies": [
+                  2
+                ]
+              },
+              {
+                "kind": "linear-pattern",
+                "index": 4,
+                "dependencies": [
+                  3
+                ]
+              }
+            ],
+            "outputs": [
+              {
+                "name": "part",
+                "solidId": "m3_kept",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              },
+              {
+                "name": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "volumeMM3": {
+                  "numerator": "6064",
+                  "denominator": "1"
+                }
+              }
+            ]
+          },
+          "display": {
+            "profile": "model-outputs",
+            "revision": 0,
+            "componentCount": 3,
+            "components": [
+              {
+                "role": "part",
+                "solidId": "m3_kept",
+                "triangleCount": 60,
+                "lineage": "part"
+              },
+              {
+                "role": "railCopy1",
+                "solidId": "m4_i1_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy1"
+              },
+              {
+                "role": "railCopy2",
+                "solidId": "m4_i2_solid",
+                "triangleCount": 60,
+                "lineage": "railCopy2"
+              }
+            ]
+          },
+          "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+          "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "downloads": [
+    {
+      "path": "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/part.cad.json",
+      "suggestedFilename": "part.cad.json",
+      "sha256": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+      "bytes": 913,
+      "downloaded": {
+        "format": "barocss-cad-model",
+        "nodes": [
+          {
+            "kind": "sketch",
+            "max": [
+              {
+                "parameter": "width"
+              },
+              {
+                "parameter": "height"
+              }
+            ],
+            "min": [
+              0,
+              0
+            ],
+            "profile": "rectangle"
+          },
+          {
+            "height": {
+              "parameter": "thickness"
+            },
+            "kind": "extrude",
+            "sketch": 0
+          },
+          {
+            "distance": {
+              "parameter": "bevelDistance"
+            },
+            "edge": {
+              "at": {
+                "y": 0,
+                "z": "max"
+              },
+              "parallelTo": "x"
+            },
+            "kind": "chamfer",
+            "parent": {
+              "node": 1,
+              "side": "solid"
+            }
+          },
+          {
+            "distance": {
+              "parameter": "backBevelDistance"
+            },
+            "edge": {
+              "at": {
+                "y": {
+                  "parameter": "height"
+                },
+                "z": "max"
+              },
+              "parallelTo": "x"
+            },
+            "kind": "chamfer",
+            "parent": {
+              "node": 2,
+              "side": "solid"
+            }
+          },
+          {
+            "axis": "x",
+            "count": 3,
+            "kind": "linear-pattern",
+            "parent": {
+              "node": 3,
+              "side": "solid"
+            },
+            "spacing": {
+              "parameter": "patternSpacing"
+            }
+          }
+        ],
+        "outputs": {
+          "part": {
+            "node": 3,
+            "side": "solid"
+          },
+          "railCopy1": {
+            "node": 4,
+            "side": "instance1"
+          },
+          "railCopy2": {
+            "node": 4,
+            "side": "instance2"
+          }
+        },
+        "parameters": {
+          "backBevelDistance": 2,
+          "bevelDistance": 1,
+          "height": 24,
+          "patternSpacing": 56,
+          "thickness": 8,
+          "width": 32
+        },
+        "schema": 1,
+        "units": "mm"
+      }
+    }
+  ],
+  "screenshots": [
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/01-initial.png",
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/02-exact-source-opened.png",
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/03-pattern-preview.png",
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/04-pattern-applied.png",
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/05-spacing-56-applied.png",
+    "/private/tmp/barocss-issue-2000-physical-42966/output/issue-2000-physical-exact/06-fresh-open-pattern.png"
+  ],
+  "outcome": "passed",
+  "nativePatternSummary": {
+    "patternReplyCount": 5,
+    "latest": {
+      "id": 2,
+      "ok": true,
+      "summary": {
+        "source": "model",
+        "revision": 0,
+        "documentId": "cad_model",
+        "parameters": {
+          "backBevelDistance": 2,
+          "bevelDistance": 1,
+          "height": 24,
+          "patternSpacing": 56,
+          "thickness": 8,
+          "width": 32
+        },
+        "features": [
+          {
+            "kind": "sketch",
+            "index": 0,
+            "dependencies": []
+          },
+          {
+            "kind": "extrude",
+            "index": 1,
+            "dependencies": [
+              0
+            ]
+          },
+          {
+            "kind": "chamfer",
+            "index": 2,
+            "dependencies": [
+              1
+            ]
+          },
+          {
+            "kind": "chamfer",
+            "index": 3,
+            "dependencies": [
+              2
+            ]
+          },
+          {
+            "kind": "linear-pattern",
+            "index": 4,
+            "dependencies": [
+              3
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "name": "part",
+            "solidId": "m3_kept",
+            "volumeMM3": {
+              "numerator": "6064",
+              "denominator": "1"
+            }
+          },
+          {
+            "name": "railCopy1",
+            "solidId": "m4_i1_solid",
+            "volumeMM3": {
+              "numerator": "6064",
+              "denominator": "1"
+            }
+          },
+          {
+            "name": "railCopy2",
+            "solidId": "m4_i2_solid",
+            "volumeMM3": {
+              "numerator": "6064",
+              "denominator": "1"
+            }
+          }
+        ]
+      },
+      "display": {
+        "profile": "model-outputs",
+        "revision": 0,
+        "componentCount": 3,
+        "components": [
+          {
+            "role": "part",
+            "solidId": "m3_kept",
+            "triangleCount": 60,
+            "lineage": "part"
+          },
+          {
+            "role": "railCopy1",
+            "solidId": "m4_i1_solid",
+            "triangleCount": 60,
+            "lineage": "railCopy1"
+          },
+          {
+            "role": "railCopy2",
+            "solidId": "m4_i2_solid",
+            "triangleCount": 60,
+            "lineage": "railCopy2"
+          }
+        ]
+      },
+      "textHash": "56bf0f4a38ea3056bbfff10abdb7c69e97409f81124418a4a1bb43306cff6f3b",
+      "text": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[-0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"axis\":\"x\",\"count\":3,\"kind\":\"linear-pattern\",\"parent\":{\"node\":3,\"side\":\"solid\"},\"spacing\":{\"parameter\":\"patternSpacing\"}}],\"outputs\":{\"part\":{\"node\":3,\"side\":\"solid\"},\"railCopy1\":{\"node\":4,\"side\":\"instance1\"},\"railCopy2\":{\"node\":4,\"side\":\"instance2\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"patternSpacing\":56,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n"
+    },
+    "distinctSolidIds": 3,
+    "solidIds": [
+      "m3_kept",
+      "m4_i1_solid",
+      "m4_i2_solid"
+    ],
+    "roles": [
+      "part",
+      "railCopy1",
+      "railCopy2"
+    ],
+    "distinctRoles": 3,
+    "downloadedGraph": {
+      "nodes": [
+        {
+          "kind": "sketch",
+          "max": [
+            {
+              "parameter": "width"
+            },
+            {
+              "parameter": "height"
+            }
+          ],
+          "min": [
+            0,
+            0
+          ],
+          "profile": "rectangle"
+        },
+        {
+          "height": {
+            "parameter": "thickness"
+          },
+          "kind": "extrude",
+          "sketch": 0
+        },
+        {
+          "distance": {
+            "parameter": "bevelDistance"
+          },
+          "edge": {
+            "at": {
+              "y": 0,
+              "z": "max"
+            },
+            "parallelTo": "x"
+          },
+          "kind": "chamfer",
+          "parent": {
+            "node": 1,
+            "side": "solid"
+          }
+        },
+        {
+          "distance": {
+            "parameter": "backBevelDistance"
+          },
+          "edge": {
+            "at": {
+              "y": {
+                "parameter": "height"
+              },
+              "z": "max"
+            },
+            "parallelTo": "x"
+          },
+          "kind": "chamfer",
+          "parent": {
+            "node": 2,
+            "side": "solid"
+          }
+        },
+        {
+          "axis": "x",
+          "count": 3,
+          "kind": "linear-pattern",
+          "parent": {
+            "node": 3,
+            "side": "solid"
+          },
+          "spacing": {
+            "parameter": "patternSpacing"
+          }
+        }
+      ],
+      "outputs": {
+        "part": {
+          "node": 3,
+          "side": "solid"
+        },
+        "railCopy1": {
+          "node": 4,
+          "side": "instance1"
+        },
+        "railCopy2": {
+          "node": 4,
+          "side": "instance2"
+        }
+      },
+      "parameters": {
+        "backBevelDistance": 2,
+        "bevelDistance": 1,
+        "height": 24,
+        "patternSpacing": 56,
+        "thickness": 8,
+        "width": 32
+      }
+    },
+    "webgl2": true
+  }
+}

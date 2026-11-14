@@ -1,0 +1,4 @@
+
+> @barocss/cad@0.0.0-experimental build:library /private/tmp/barocss-1661-bTtj2R/packages/barocss-cad
+> node scripts/tool.mjs build
+

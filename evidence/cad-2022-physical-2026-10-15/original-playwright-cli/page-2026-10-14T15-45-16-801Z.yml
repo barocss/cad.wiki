@@ -1,0 +1,88 @@
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [disabled] [ref=e14]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part" [level=1] [ref=e22]
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Extrude 01 selected
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 2" [ref=e338] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "2"
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - button "Sketch 01" [ref=e112] [cursor=pointer]
+              - listitem [ref=e117]:
+                - button "Extrude 01" [pressed] [ref=e118] [cursor=pointer]
+                - generic [ref=e347]: Uses Sketch 01
+          - group [ref=e86]:
+            - generic "› Outputs 1" [ref=e339] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "1"
+            - list [ref=e148]:
+              - listitem [ref=e340]:
+                - button "part" [ref=e341] [cursor=pointer]
+      - main "Model viewport" [ref=e93]:
+        - generic "Trimmed prism triangles" [ref=e345]
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [ref=e98] [cursor=pointer]
+            - button "Isometric" [pressed] [ref=e99] [cursor=pointer]
+            - generic [ref=e346]: Selected part face · approximate
+        - complementary "Chamfer front top edge" [ref=e353]:
+          - generic [ref=e195]:
+            - heading "Chamfer front top edge" [active] [level=2] [ref=e354]
+            - button "Close options" [ref=e197] [cursor=pointer]
+          - generic [ref=e356]:
+            - paragraph [ref=e357]: Preview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.
+            - heading "Chamfer front top edge" [level=2] [ref=e358]
+            - paragraph [ref=e359]: "Bound accepted outputs: part · m1_solid · feature 2"
+            - paragraph [ref=e360]: Bevel the model-coordinate X-parallel edge at Y=0, Z=max of the selected rectangular extrusion. This is not a camera-relative target. Decimal distance must be positive and smaller than both the profile Y span and thickness; native exact geometry may still refuse it. The original features remain in source and Undo history. After Apply, select Chamfer 01 and use Edit model dimensions for bevelDistance or Chamfer opposite top edge; shared global edits can invalidate the edge or bevel.
+            - generic [ref=e361]:
+              - generic [ref=e362]: Bevel distance (mm)
+              - textbox "Bevel distance (mm)" [ref=e363]: "1"
+            - paragraph [ref=e364]: Finite decimal bevel dimensions may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.
+            - group [ref=e365]:
+              - generic "Candidate authored source" [ref=e366] [cursor=pointer]
+          - generic [ref=e367]:
+            - generic [ref=e368]: Temporary structural options · accepted model retained
+            - generic [ref=e369]:
+              - button "Cancel" [ref=e370] [cursor=pointer]
+              - button "Preview operation" [ref=e371] [cursor=pointer]
+              - button "Apply operation" [disabled] [ref=e372]
+    - generic [ref=e101]: Chamfer front top edge · Preview → Apply · Esc to cancel
+    - navigation "Feature sequence" [ref=e103]:
+      - button "Sketch 01" [ref=e160] [cursor=pointer]
+      - button "Extrude 01" [pressed] [ref=e164] [cursor=pointer]
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 1 / 1
+    - status [ref=e106]:
+      - generic [ref=e107]: Accepted model
+      - generic [ref=e108]: Extrude 01 · XYZ · mm

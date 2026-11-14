@@ -1,0 +1,43 @@
+# GPU material authoring consumer — #989
+
+Status: **native reference-consumer COMPLETE**, exact delta `7e4e7c7da32b2c3cfb99f2d7e4b5cc32f11cddd9` → `9f59b6892e82cb6601bc890ea8c92c96dcd95fce`, [receipt6080381120](https://github.com/barocss/barocss/issues/989#issuecomment-6080381120). No Integration receipt was present at this check; named Viewer/product/commercial editor adoption and publication remain separate. The following contract was frozen before code in [claim6080181081](https://github.com/barocss/barocss/issues/989#issuecomment-6080181081), Wiki commit `962f6cd4674e56dc5a5b967d98f4209344129e91` (published `6f3d876eaa6a94a6d97a36709ba0474a7c02c6cc`). GPU selected exact clean integrated parent **7e4e7c7da32b2c3cfb99f2d7e4b5cc32f11cddd9**, isolated codex/gpu-material-authoring at /Users/user/.barocss-ai/v3/wt/gpu-material-authoring. Dependencies #974/#975 CLOSED, Integration receipts6079333498/6079363842; existing #837 qualified Surface material API. Own ONLY examples/gpu-scene/material-authoring-flow.mjs plus fixtures/material-authoring.native.source0.css, material-authoring.locals.css and material-authoring.inline.css. No package/shared/root/lock/static/user-host changes. Root owns the three fixtures; worker owns the script. Sole Integration adopts the immutable delta.
+
+## Native and material source
+
+Native authored file: Source0 model `material_authoring_native`, Surface ID `original_rational_panel`, degrees2/2, knotsU[-2,-2,-2,6,6,6], knotsV[3,3,3,11,11,11], 3x3 poles spanning X/Z[-10,10] mm with Y0 except centreY3 mm, centre weight2 and others1; original corner Y signed-0 retained. Exact public compileCadModel(source,{sourceVersion:0}), then actual tessellateSurface with countU/countV5/revision0; original source/model/poles/knots/weights/UV/IDs remain authority. Packet/display are derived. Qualify ref {modelId:actual model.name,geometryId:packet.surfaceId}; no fabricated geometry ID or document authority.
+
+Initial authored material shader ID `editable_material`, uniform `amount:float(0,1,0.5)`, locals `ramp:float(clamp(amount,0,1))` and `shade:color(mix(#12f,#f00,ramp))`, fragmentcolor shade. Exact old inline file uses #1122FF/#FF0000 and clamp(amount,0,1) directly. Compare typed final expression/uniforms/trusted lowering while preserving intentionally different complete source text. Alternative page-source route changes literals to #0f0/#00f under the same declaration shape. Existing version0/profile/IR/uniform budgets and diagnostics remain; no new language or public API.
+
+Public routes only: compileMeshMaterial, validateMeshMaterialIR after JSON cold reopen, lowerMeshMaterial and qualified renderer.setMaterial(ref,{material,uniforms:{amount}})/setMaterial(ref,null). Do NOT call internal validateMeshMaterialBinding as a public export. Use one PrimitiveSceneRendererV2 with original rational Surface only. Explicit raw XYZ/mm scale0.05, translate0, native default color[0.7,0.5,0.3], background[0.05,0.07,0.1], camera eye[0,1.3,1.8]/target[0,0.06,0]/upY/fov45/near0.01/far10; existing explicit lighting ambientStrength1/directionalStrength0/direction[0,1,0]. Source coordinates are not converted to Z-up or fitted implicitly. Scalar amount is dimensionless and entirely caller-owned; no clock/animation/geometry mutation.
+
+## Runnable page and atomic host state
+
+Page has native canvas, editable material text, bounded amount and Apply/Reset/Run actions. Keep pending text distinct from last accepted source/material/amount. Host commits accepted metadata only after successful public GPU update; failed compile/IR/binding/GL candidate leaves accepted metadata and pixels/resources unchanged. Diagnostics use existing code/message/half-open original UTF16 spans. No full CAD editor, native pole editing, document save or selection authority is introduced.
+
+Run uses the SAME host functions as Apply/Reset and amount changes. It reads and hashes authored files, validates the new vs old normalized expression/lowering, applies exact new source at amounts0/0.5/1 and compares real center RGB to independent linear color interpolation followed by one gamma2.2 encode. Under declared ambient1 lighting, endpoints[17,34,255] and[255,0,0], midpoint independently computed from their gamma-decoded values. Source edit to green/blue is also observable. Native source/UV/coefficients/IDs and actual position/normal/index buffers stay intact while programs change.
+
+Four controls: malformed #1234 source with exact diagnostic span, forged reopened IR, out-of-range amount2, injected createProgram null. All retain accepted source/ref/binding/frame/owned handles. Reset restores byte-identical native default framebuffer; dispose twice leaves owned handles0. Capture the accepted live frame before cleanup and label any retained image as a captured frame. Run may dispose and disable editing; provide an explicit Restart action if the page offers further editing, never a hidden remount/clock. Read actual runtime/browser warning-error logs BEFORE closing the temporary tab.
+
+## One acceptance flow and reporting
+
+Node22 syntax/generated browser build for the owned example, then `node examples/gpu-scene/material-authoring-flow.mjs --output /Users/user/.barocss-ai/v3/evidence-989-gpu/run-1`, using manifest-resolved existing compiled GPU/CAD entries with hashes. SAME permitted http://127.0.0.1:52215/; temporary server/tab only. One Run flow records actual source/IR/GLSL/file hashes, cold validation, real rendered colors/native uploads/source-edit/refusal/reset/cleanup. No extra library build for unchanged package sources and no new internal binding export.
+
+Preserve first failures and narrow repairs. Native reference-consumer completion, local Integration, Viewer/product adoption and publication remain distinct. No broad unit/reader/archive/packed/parity/gallery/workspace/performance/Review campaign, dependency downloads, native solver replay or new Work/model/schedule/release authority. GPU updates its Wiki roadmap and informs Planner only of the new Issue. Immediately continue the next ready owned card after handoff.
+
+## Actual native acceptance — 2026-10-09
+
+Four claimed example/source fixture files only. Node22 example syntax check exited0; generated cached browser/public-provider module build passed first attempt. The first actual same-target UI/GL flow passed with seven captures, four retained refusals, `actualGL:true`, no functional failures, runtime errors/warnings empty, GL0 and live browser logs empty before tab closure. All tracked handles ended at0. No product build or runtime repair was needed.
+
+| Real center RGB | Independent gamma2.2 control |
+|---|---|
+| Amount0 | [17,34,255] |
+| Amount0.5 | [186,25,186] |
+| Amount1 | [255,0,0] |
+| Edited green/blue source, amount0.5 | [0,186,186] |
+| Native default/reset | [179,128,77], exact original framebuffer/hash restored |
+
+New shorthand-plus-locals source and old inline source retained their exact original text but matched typed expression, uniform layout and trusted lowering after cold IR validation. Original rational Surface source/model/poles/domains/weights/UV/IDs and actual converted position/normal/index buffers stayed unchanged. Accepted host source/binding/amount was committed only after successful GPU update; pending source remained separate. Malformed `#1234` refused SYNTAX at original UTF16 span127..132; forged reopened IR, amount2 and injected `createProgram` null retained all prior source/ref/binding/frame/pixels/resources. Injection is a controlled refusal, not physical resource exhaustion.
+
+Run used the same Apply/amount/Reset routes as the page, then deliberately disposed and disabled editing; reload/restart the temporary reference for further edits. The accepted-frame image was captured before reset/disposal. A filename discovery initially guessed absent material-compiler.ts before locating mesh-material.ts. A root patch also created an empty temporary file outside the claimed tree; its zero length was checked and that exact new file immediately removed. No out-of-scope content remained. These operational findings are recorded separately from functional acceptance.
+
+Evidence `/Users/user/.barocss-ai/v3/evidence-989-gpu/run-1` records original/source/provider hashes, normalized IR/lowering, actual results, empty warning/error log and authentic live-frame capture. Own server stopped deliberately after saved PASS (CtrlC130); temporary tab closed. The exact delta was handed to sole Integration and actual Viewer consumer once. This establishes a bounded new-source → actual GPU reference consumer, not commercial CAD editing, document/native-control editing, another product consumer, performance certification or publication.

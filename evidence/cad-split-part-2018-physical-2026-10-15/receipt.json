@@ -1,0 +1,38 @@
+{
+  "issue": 2018,
+  "result": "bounded physical Editor flow passed",
+  "source": {
+    "adoptedDevelop": "86624b25bb068b4903f7a5893e948a4717130830",
+    "productCommit": "03d4a7cd184e3602faa4b9348d32065aac175a24",
+    "productSourceChanged": false,
+    "sourceHashes": "source-hashes.txt"
+  },
+  "environment": {
+    "app": "local Vite source CAD Editor",
+    "browser": "headed Chromium 155.0.8059.40",
+    "backend": "WebGL2 via ANGLE Metal on Apple M3 Max",
+    "devicePixelRatio": 2,
+    "observedWebGLError": 0
+  },
+  "flow": {
+    "railMM": [32, 24, 8],
+    "frontBevelMM": 1,
+    "backBevelMM": 2,
+    "axis": "X",
+    "x16PreviewVolumesMM3": {"negative": 3032, "positive": 3032},
+    "changedReadyPreviewToX8": {"applyEnabled": false, "previewLabels": [], "acceptedOutputs": ["part"]},
+    "x16Apply": {"acceptedOutputs": ["negative", "positive"], "history": "4 / 4", "topSeamVisible": true, "trustedCanvasPicks": ["negative", "positive"]},
+    "x8DimensionPreviewVolumesMM3": {"negative": 1516, "positive": 4548},
+    "x8DimensionApply": {"acceptedOutputs": ["negative", "positive"], "history": "5 / 5"},
+    "undo": {"splitAtMM": 16, "history": "4 / 5"},
+    "redo": {"splitAtMM": 8, "history": "5 / 5"},
+    "file": {"action": "real browser Download then file chooser and confirmed Open in fresh browser session", "name": "split-x8-accepted.cad-model.json", "sha256": "6c550d26a2f81e5649ee81820d2471f2b102ce9df7fd87e68b0e49a33d4f7285", "freshOpenOutputs": ["negative", "positive"], "freshOpenHistory": "1 / 1", "freshOpenTrustedCanvasPicks": ["negative", "positive"]}
+  },
+  "coldNativeLoadOfDownloadedFile": {
+    "negative": {"solidId": "m4_neg", "boundsMM": [[0, 0, 0], [8, 24, 8]], "volumeMM3": 1516, "faces": 8, "edges": 18, "vertices": 12},
+    "positive": {"solidId": "m4_pos", "boundsMM": [[8, 0, 0], [32, 24, 8]], "volumeMM3": 4548, "faces": 8, "edges": 18, "vertices": 12}
+  },
+  "firstFailures": ["Both browser sessions requested favicon.ico and received HTTP 404; no modeling operation failed.", "The first screenshot code snippet had a CLI syntax error; the standard screenshot command succeeded. A cold-check massProperties call without its required density option failed; the corrected call succeeded."],
+  "ci": {"run": "https://github.com/barocss/barocss/actions/runs/38583596137", "headSha": "86624b25bb068b4903f7a5893e948a4717130830", "status": "completed", "conclusion": "success"},
+  "limits": ["This is one local source Editor model and WebGL2 backend, not a compiled or deployed product check.", "The two native bodies touch at their X boundary; no spatial gap was claimed.", "Canvas face picks are approximate.", "WebGPU, other axes/models, broad native or pixel campaigns, automated color/contrast acceptance, STL, cross-browser and lifecycle stress, Library upload, and release acceptance were not run."]
+}

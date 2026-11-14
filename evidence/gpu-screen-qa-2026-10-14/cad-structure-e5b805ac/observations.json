@@ -1,0 +1,135 @@
+{
+  "main": {
+    "stages": [
+      {
+        "stage": "base2048",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n2048 / 1 mm\u00b3\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0}],\"outputs\":{\"part\":{\"node\":1,\"side\":\"solid\"}},\"parameters\":{\"height\":8,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "base2048-canvas.png",
+        "canvas_sha256": "a7f0fdaad8caae77d38bd912a3a032a84c49af3eb7bb9b1e5487efd08c3c485c"
+      },
+      {
+        "stage": "arm-preview",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n2\nSketch 01\nExtrude 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nAdd rectangular arm\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nAdd rectangular arm\n\nBound accepted outputs: part \u00b7 m1_solid \u00b7 feature 2\n\nThe arm shares the base extrusion's thickness term. Editing a shared named thickness later changes both bodies. Union can support other integer thicknesses, but the through-slot command requires exactly 8 mm.\n\nMin X (mm)\nMin Y (mm)\nWidth (mm)\nProfile height (mm)\n\nInteger dimensions may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nCandidate authored source\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\narm preview volume: 1536/1 mm\u00b3\n\npart preview volume: 2048/1 mm\u00b3\n\nTemporary structural options \u00b7 accepted model retained\nCancel\nPreview operation\nApply operation\nAdd rectangular arm \u00b7 Preview \u2192 Apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 1 / 1\nUnapplied draft preview visible\nModel \u00b7 XYZ \u00b7 mm",
+        "hiddenAcceptedDOM": "Output bodiespart2048 / 1 mm\u00b3History 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+        "canvas_file": "arm-preview-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "arm-accepted",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nOutputs\n2\narm\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\narm\n1536 / 1 mm\u00b3\npart\n2048 / 1 mm\u00b3\n\nHistory 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 2 / 2\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2}],\"outputs\":{\"arm\":{\"node\":3,\"side\":\"solid\"},\"part\":{\"node\":1,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "arm-accepted-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "union-preview",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n4\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nOutputs\n2\narm\npart\nNative model preview \u00b7 approximate face selection\nUnion bodies\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nUnion bodies\n\nBound accepted outputs: part \u00b7 m1_solid \u00b7 feature 2; arm \u00b7 m3_solid \u00b7 feature 4\n\nUnion consumes these two output names into part. Their original feature nodes remain authored and recoverable with Undo.\n\nInteger dimensions may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nCandidate authored source\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 3072/1 mm\u00b3\n\nTemporary structural options \u00b7 accepted model retained\nCancel\nPreview operation\nApply operation\nUnion bodies \u00b7 Preview \u2192 Apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 2 / 2\nUnapplied draft preview visible\nModel \u00b7 XYZ \u00b7 mm",
+        "hiddenAcceptedDOM": "Output bodiesarm1536 / 1 mm\u00b3part2048 / 1 mm\u00b3History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+        "canvas_file": "union-preview-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "union-accepted",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n3072 / 1 mm\u00b3\n\nHistory 3 / 3. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":4,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "union-accepted-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "slot-preview",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nCut rectangular through-slot\n\nPreview evaluates a complete candidate with the native model loader. Apply adds one editable history step; Cancel retains the accepted part.\n\nCut rectangular through-slot\n\nBound accepted outputs: part \u00b7 m4_body0 \u00b7 feature 5\n\nThe slot tool and subtraction are one atomic operation. Only the existing omitted-start Z=0..8 mm slab is supported. The current output becomes part; this orthogonal result cannot export STL.\n\nMin X (mm)\nMin Y (mm)\nWidth (mm)\nProfile height (mm)\n\nInteger dimensions may still be refused by native geometry or complete preview limits. Accepted source and history remain unchanged on refusal.\n\nCandidate authored source\n\nUnapplied draft preview. Accepted source and history are retained. Apply or Cancel before selecting a face.\n\npart preview volume: 2816/1 mm\u00b3\n\nTemporary structural options \u00b7 accepted model retained\nCancel\nPreview operation\nApply operation\nCut rectangular through-slot \u00b7 Preview \u2192 Apply \u00b7 Esc to cancel\nFeature order \u00b7 read-only\nHistory 3 / 3\nUnapplied draft preview visible\nModel \u00b7 XYZ \u00b7 mm",
+        "hiddenAcceptedDOM": "Output bodiespart3072 / 1 mm\u00b3History 3 / 3. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.",
+        "canvas_file": "slot-preview-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "slot-accepted",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n8\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nSketch 03\nExtrude 03\nDifference 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n2816 / 1 mm\u00b3\n\nHistory 4 / 4. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 4 / 4\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"slotX\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotWidth\"}},{\"left\":{\"parameter\":\"slotY\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotHeight\"}}],\"min\":[{\"parameter\":\"slotX\"},{\"parameter\":\"slotY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":5},{\"kind\":\"difference\",\"parent\":{\"node\":4,\"side\":\"solid\"},\"tool\":{\"node\":6,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":7,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"slotHeight\":4,\"slotWidth\":8,\"slotX\":16,\"slotY\":2,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "slot-accepted-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "undo",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n3072 / 1 mm\u00b3\n\nHistory 3 / 4. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 4\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":4,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "undo-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      },
+      {
+        "stage": "redo",
+        "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n8\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nSketch 03\nExtrude 03\nDifference 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n2816 / 1 mm\u00b3\n\nHistory 4 / 4. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 4 / 4\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+        "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"slotX\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotWidth\"}},{\"left\":{\"parameter\":\"slotY\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotHeight\"}}],\"min\":[{\"parameter\":\"slotX\"},{\"parameter\":\"slotY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":5},{\"kind\":\"difference\",\"parent\":{\"node\":4,\"side\":\"solid\"},\"tool\":{\"node\":6,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":7,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"slotHeight\":4,\"slotWidth\":8,\"slotX\":16,\"slotY\":2,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+        "canvas_file": "redo-canvas.png",
+        "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+      }
+    ],
+    "transitions": [
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Accepted modelModel \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Computing native geometry\u2026Model \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Computing native geometry\u2026Model \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Unapplied draft preview visibleModel \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Computing native geometry\u2026Model \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 5,
+        "history": "Feature order \u00b7 read-onlyHistory 3 / 3",
+        "status": "Computing native geometry\u2026Model \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 8,
+        "history": "Feature order \u00b7 read-onlyHistory 4 / 4",
+        "status": "Accepted modelModel \u00b7 XYZ \u00b7 mm"
+      },
+      {
+        "featureCount": 8,
+        "history": "Feature order \u00b7 read-onlyHistory 4 / 4",
+        "status": "Accepted modelModel \u00b7 XYZ \u00b7 mm"
+      }
+    ],
+    "failure": null,
+    "environment": {
+      "url": "http://127.0.0.1:52386/#/model",
+      "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+      "glError": 0,
+      "width": 1050,
+      "height": 476
+    }
+  },
+  "fresh": {
+    "fresh": {
+      "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n8\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nUnion 01\nSketch 03\nExtrude 03\nDifference 01\nOutputs\n1\npart\nNative model preview \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n2816 / 1 mm\u00b3\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 1 / 1\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+      "acceptedSource": "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"armX\"},\"op\":\"add\",\"right\":{\"parameter\":\"armWidth\"}},{\"left\":{\"parameter\":\"armY\"},\"op\":\"add\",\"right\":{\"parameter\":\"armHeight\"}}],\"min\":[{\"parameter\":\"armX\"},{\"parameter\":\"armY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":2},{\"kind\":\"union\",\"left\":{\"node\":1,\"side\":\"solid\"},\"right\":{\"node\":3,\"side\":\"solid\"}},{\"kind\":\"sketch\",\"max\":[{\"left\":{\"parameter\":\"slotX\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotWidth\"}},{\"left\":{\"parameter\":\"slotY\"},\"op\":\"add\",\"right\":{\"parameter\":\"slotHeight\"}}],\"min\":[{\"parameter\":\"slotX\"},{\"parameter\":\"slotY\"}],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":5},{\"kind\":\"difference\",\"parent\":{\"node\":4,\"side\":\"solid\"},\"tool\":{\"node\":6,\"side\":\"solid\"}}],\"outputs\":{\"part\":{\"node\":7,\"side\":\"solid\"}},\"parameters\":{\"armHeight\":24,\"armWidth\":8,\"armX\":0,\"armY\":0,\"height\":8,\"slotHeight\":4,\"slotWidth\":8,\"slotX\":16,\"slotY\":2,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}\n",
+      "canvas_file": "fresh-open-canvas.png",
+      "canvas_sha256": "8bc5765e724c8c64dc80aef3cc41cf671c6df0e396d35610096b6f729fbf1337"
+    },
+    "failure": null,
+    "environment": {
+      "url": "http://127.0.0.1:52386/#/model",
+      "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+      "glError": 0
+    }
+  }
+}

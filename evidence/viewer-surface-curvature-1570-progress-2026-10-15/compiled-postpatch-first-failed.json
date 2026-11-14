@@ -1,0 +1,51 @@
+{
+  "mode": "compiled-checkpoint",
+  "ok": false,
+  "fileOpened": {
+    "state": "ready",
+    "selected": null,
+    "file": {
+      "version": 0,
+      "intent": 3,
+      "staged": {
+        "name": "whole-three-object.source0.css",
+        "bytes": 643
+      },
+      "accepted": null,
+      "pending": true,
+      "disposed": false,
+      "error": null,
+      "openEnabled": true,
+      "choiceEnabled": true,
+      "discardEnabled": true
+    },
+    "snapshot": {
+      "version": 0,
+      "scope": null,
+      "report": null,
+      "enabled": false,
+      "disposed": false,
+      "output": ""
+    },
+    "details": "",
+    "output": "",
+    "target": "Select an original native Surface.",
+    "resetEnabled": false,
+    "help": "About native Surface curvatureUse the original selected Surface U and V inputs above. The completed result reports signed mean curvature and principal curvatures in 1/mm, and Gaussian curvature in 1/mm², at that original local parameter point. These values are derived from native second derivatives and are independent of display poses and scene scale. The source U/V orientation determines normal and signed mean curvature; it is not an outward Face/Solid orientation. Unavailable continuity, singular tangents, invalid metric or unsafe arithmetic refuse without replacing a still-current prior report. Changing a draft leaves the completed report at its previous U/V. This is not a global curvature, radius, manufacturing tolerance, or engineering certificate. Other reports, drafts, source, File choices and Viewer GPU state remain unchanged.",
+    "resources": {
+      "Buffer": 5,
+      "Program": 2,
+      "VertexArray": 3,
+      "Framebuffer": 1,
+      "Texture": 1,
+      "Renderbuffer": 1,
+      "Shader": 0
+    },
+    "glErrors": [
+      0
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "error": "Error: original file bytes\n    at check (evalmachine.<anonymous>:2:49)\n    at evalmachine.<anonymous>:22:5\n    at async evalmachine.<anonymous>:3:20\n    at async /Users/user/.npm/_npx/31e32ef8478fbf80/node_modules/playwright-core/lib/coreBundle.js:69222:13\n    at async waitForCompletion (/Users/user/.npm/_npx/31e32ef8478fbf80/node_modules/playwright-core/lib/coreBundle.js:65487:15)"
+}

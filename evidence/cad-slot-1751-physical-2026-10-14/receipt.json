@@ -1,0 +1,164 @@
+{
+  "issue": 1751,
+  "result": "PASS_BOUNDED_CLOSURE_ELIGIBLE",
+  "tested_commit": "3253cbad532cbc2d31a81f2e142c4d62d23a407f",
+  "current_develop_at_final_audit": "86624b25bb068b4903f7a5893e948a4717130830",
+  "current_develop_ci": "https://github.com/barocss/barocss/actions/runs/38583596137",
+  "platform": {
+    "browser": "headed Chromium 155.0.0.0",
+    "renderer": "WebGL2 ANGLE Metal Apple M3 Max",
+    "device_pixel_ratio": 2,
+    "canvas_backing": [
+      1940,
+      1690
+    ],
+    "gl_error_initial": 0,
+    "gl_error_fresh": 0,
+    "context_lost": false,
+    "console": "favicon.ico HTTP 404 in each browser; no other errors or warnings"
+  },
+  "flow": {
+    "preset": "Cut a slot in a bracket",
+    "baseline": {
+      "slotWidth": 8,
+      "bracket_volume_mm3": 3072,
+      "slotted_volume_mm3": 2816,
+      "visible_notch": true,
+      "picked_slot_wall": "m7_body0/m7_p28/m7_s28; originalIndex 2 m7c_src/m7c_gf3; immediate parent none"
+    },
+    "edit": {
+      "slotWidth": 12,
+      "slotted_volume_mm3": 2688,
+      "visible_wider_notch": true,
+      "picked_slot_wall": "m7_body0/m7_p28/m7_s28; originalIndex 2 m7c_src/m7c_gf3; immediate parent none",
+      "picked_material": "m7_body0/m7_p20/m7_s20; originalIndex 0 m4a_src/m4a_gf5; immediate parent m4_union/m4_p13"
+    },
+    "undo": {
+      "slotted_volume_mm3": 2816,
+      "history": "1/2"
+    },
+    "redo": {
+      "slotted_volume_mm3": 2688,
+      "history": "2/2"
+    },
+    "download": {
+      "browser_event": true,
+      "suggested_filename": "part.cad.json",
+      "saved_file": "slot-width12.authored.json",
+      "bytes": 930,
+      "sha256": "b81c9245b833d45f2f72eba812ac91fec8cfbb448269d50fc07276619f90f55e",
+      "parameters": {
+        "legWidth": 8,
+        "slotSpanY": 4,
+        "slotWidth": 12,
+        "slotX": 16,
+        "slotY": 2
+      },
+      "outputs": [
+        "bracket",
+        "slotted"
+      ]
+    },
+    "fresh_browser_open": {
+      "separate_browser_pid": 56504,
+      "real_file_chooser_event": true,
+      "explicit_open": true,
+      "selected_output": "slotted",
+      "slotted_volume_mm3": 2688,
+      "history": "1/1"
+    },
+    "fresh_reedit": {
+      "slotWidth": 10,
+      "slotted_volume_mm3": 2752,
+      "history": "2/2",
+      "visible_notch": true
+    }
+  },
+  "pixel_oracle": {
+    "method": "decoded PNG RGBA crop x600 y500 width1500 height1300 from 2400x2178 full screenshots; SHA256 of raw crop bytes",
+    "baseline_sha256": "ee0a8d4e2b89544d3fa67d2c6002643c58b2598b12b03fc382126f9699db0f95",
+    "edited_width12_sha256": "1649b4db9a3a2438ec47f03840bc84bf515c5146100baa112b83d2c85b3a8bb1",
+    "fresh_open_width12_sha256": "1649b4db9a3a2438ec47f03840bc84bf515c5146100baa112b83d2c85b3a8bb1",
+    "fresh_reedit_width10_sha256": "d2f95438a751953290e864fb1d664a94a47c97e0590483e50a794b5547de64d7"
+  },
+  "source_drift": "The test worktree checked out 3253cbad (PR #2019 merged) after initial origin/develop read 17c1e678. Relevant apps/cad-editor and CAD/GPU/Viewer package tree bytes are identical between 17c1e678 and 3253cbad. Develop later advanced to 86624b25; changed CAD Editor source adds separate split-part command/UI paths and its CI succeeded. Browser proof is pinned to 3253cbad; descendant CI is separate.",
+  "limits": [
+    "One Apple M3 Max/Chromium/WebGL2 browser profile only",
+    "Actual browser file chooser event with Playwright setFiles; no OS Finder pointer navigation claim",
+    "No driver-loss, manufacturing, or broad CAD family qualification"
+  ],
+  "files": {
+    "baseline-full.png": {
+      "bytes": 125726,
+      "sha256": "4b3a150db3060f4e9fe779760cd63f9f055299383d8d658b1b0ff034130ff41f"
+    },
+    "baseline-selection.png": {
+      "bytes": 214262,
+      "sha256": "5748882c1563f8619a14d478f94608487b68307a98d1c92f59900e5a4036b315"
+    },
+    "baseline-selection.yml": {
+      "bytes": 5165,
+      "sha256": "347e62584db0ed10c1e60da6c72b3bb7b06cfdd335c89946d5deacb990cfe815"
+    },
+    "browser-fresh.txt": {
+      "bytes": 925,
+      "sha256": "1128104dd81dca841b9ff44a5c8279bbd8e5f30c69c9a66043dfe5ddfa3c69f1"
+    },
+    "browser-initial.txt": {
+      "bytes": 925,
+      "sha256": "1128104dd81dca841b9ff44a5c8279bbd8e5f30c69c9a66043dfe5ddfa3c69f1"
+    },
+    "console-fresh.txt": {
+      "bytes": 181,
+      "sha256": "a5e9a15c44cd6b803c691c41b8fc00bcd740d852dee7c8887f8fc9c1e4796771"
+    },
+    "console-initial.txt": {
+      "bytes": 181,
+      "sha256": "a5e9a15c44cd6b803c691c41b8fc00bcd740d852dee7c8887f8fc9c1e4796771"
+    },
+    "edited-parent-selection.yml": {
+      "bytes": 5176,
+      "sha256": "aff082433d2ed0bb4870a10c6202ee3ff326c7a907addd075a20b7efc15f93e0"
+    },
+    "edited-selection.yml": {
+      "bytes": 5172,
+      "sha256": "d89479aa47de1ff0da3296af3019c80136d29e6a7b4c36e173dbdc77ece511a6"
+    },
+    "edited-width12-full.png": {
+      "bytes": 126650,
+      "sha256": "2ca7156dbd97d4ce0a3f6a042df4be0e1f54781b7167434733bdec61916895cd"
+    },
+    "fresh-open-volume.yml": {
+      "bytes": 4649,
+      "sha256": "8accfc074737a1979e2ecd50829ca5ceab419755ca737e93e1f37e4a5afcae8c"
+    },
+    "fresh-open-width12-full.png": {
+      "bytes": 126150,
+      "sha256": "95335691a9795bcfe85bda15fe4bd401310077d6fe14c6d4f26211d75274ff8c"
+    },
+    "fresh-open.yml": {
+      "bytes": 6679,
+      "sha256": "c84fcdd4de1891e6e608f8a4fd3d76a888f36c626a1723174df33311cdbd5190"
+    },
+    "fresh-reedit-volume.yml": {
+      "bytes": 4656,
+      "sha256": "c81c09c53f7fc7933cc33f779b72c8d10b0de59ea1744cece9a0c50fca21d19a"
+    },
+    "fresh-reedit-width10-full.png": {
+      "bytes": 126421,
+      "sha256": "c7114cbcc0eeff0f62a1c4f0b145d63bf2b1ba940f08c05c8e46dda7e3e423e1"
+    },
+    "redo.yml": {
+      "bytes": 4647,
+      "sha256": "bb61b3d2465a0d49ebd415c17c6aa4ae92be10509bbd6e7e57ebc766840cc99e"
+    },
+    "slot-width12.authored.json": {
+      "bytes": 930,
+      "sha256": "b81c9245b833d45f2f72eba812ac91fec8cfbb448269d50fc07276619f90f55e"
+    },
+    "undo.yml": {
+      "bytes": 4647,
+      "sha256": "9007aef07302a11e38b30de11b1b97b1e79bdf200b4768aa93e1c8c521a6929a"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 0,
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "device": "",
+      "description": ""
+    },
+    "features": [
+      "core-features-and-limits"
+    ],
+    "destroyCalls": 0,
+    "lost": null
+  }
+]

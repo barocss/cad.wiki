@@ -1,0 +1,153 @@
+{
+  "source_sha": "952d7b6b04975dfc0887d35aae1757bb6ee008d1",
+  "date_kst": "2026-10-14",
+  "result": "PASS_BOUNDED",
+  "environment": {
+    "url": "http://127.0.0.1:52386/#/model",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glError": 0,
+    "width": 1050,
+    "height": 476
+  },
+  "backend": "WebGL2",
+  "device": "Apple M3 Max",
+  "product_code_edits": false,
+  "console": "favicon.ico404 only; no application exception observed",
+  "observations_file": "observations.json",
+  "pixels": {
+    "comparison": "accepted8 baseline vs unapplied preview12",
+    "pixel_count_changed": 8809,
+    "bbox_canvas_pixels": [
+      353,
+      137,
+      714,
+      405
+    ],
+    "canvas_size": [
+      1050,
+      476
+    ],
+    "notes": "Actual Canvas PNG pixels. Candidate volume is UI-reported; this is not numerical certification."
+  },
+  "equalities": {
+    "baseline_cancel_undo_sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b",
+    "preview_apply_redo_noop_refusal_cancel_sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+  },
+  "cases": [
+    "New32x24x8: accepted6144/history1",
+    "Thickness12 Preview:9216 reported candidate, acceptedDOM6144/history1",
+    "Cancel restores accepted raw PNG",
+    "Preview12 then Apply:accepted9216/history2",
+    "Undo6144/1-of-2; Redo9216/2-of-2 exact PNG restoration",
+    "Raw12.0 Preview unchanged and Apply clears input without history growth",
+    "0 Preview: native PARAMETER operation extrude; accepted9216/2-of-2 retained and Cancel restores"
+  ],
+  "diagnostic": "While editing Extrude 01: native \u00b7 PARAMETER \u00b7 engine operation extrude. CAD model extrude: Positive finite mm dimension at most 10000 required",
+  "limits": [
+    "Accepted6144 during preview is hidden Inspector DOM evidence, not visible screen text or pixel-volume measurement.",
+    "Preview9216 is UI-reported volume; changed Canvas pixels prove a different frame, not geometric certification.",
+    "Visible12 input is a draft until Apply.",
+    "No native call counts, performance, resource counters, device loss, files or STL were tested.",
+    "One Headless Chrome155 on one macOS host; final accepted Canvas backend sampled.",
+    "This finite flow does not qualify every preview protocol/recovery criterion."
+  ],
+  "artifacts": {
+    "applied12-inspect-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "applied12-inspect.png": {
+      "bytes": 57933,
+      "sha256": "4e8052d58060e346457e1bf52abf199d38ead2523e77a4810bf8c59d3a65a0ee"
+    },
+    "baseline-inspect.png": {
+      "bytes": 52892,
+      "sha256": "0a12d53d24df3059d62fdb7dfb5626d1e76f9ba6eec98e77e17e77050e3d5cc2"
+    },
+    "baseline-raw-canvas.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "cancel-restored-raw-canvas.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "cancel-restored.png": {
+      "bytes": 39992,
+      "sha256": "cb66df71dac0f80213facf4c4676501b393b92ce59f2ea0ca9c6f9bc54faab4f"
+    },
+    "no-op-applied-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "no-op-applied.png": {
+      "bytes": 40050,
+      "sha256": "3fb08d8616a2c1335379d1eb94e2be866dd73423eaac050f43c9fa71899cf924"
+    },
+    "no-op-preview-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "no-op-preview.png": {
+      "bytes": 77726,
+      "sha256": "5a98dc10c582cae77084fd7fb71252c7b47b1849faef7de81cfa86c99388863b"
+    },
+    "observations.json": {
+      "bytes": 13353,
+      "sha256": "5559ddf22d53c7dadbdcaae786769369a0b7e87a80219e40eb4d03c5734d1ac2"
+    },
+    "pixel-comparison.json": {
+      "bytes": 313,
+      "sha256": "40f60c0ca19396487b2f7341ebb303f3922276353173acb14408fd5787ec08f6"
+    },
+    "preview12-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "preview12.png": {
+      "bytes": 82581,
+      "sha256": "e37011d7df4fe2683cc453044dbaf9240ec89be0170d6a1c6b3aaecb2d9f3ddd"
+    },
+    "redo-inspect-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "redo-inspect.png": {
+      "bytes": 57933,
+      "sha256": "4e8052d58060e346457e1bf52abf199d38ead2523e77a4810bf8c59d3a65a0ee"
+    },
+    "second-preview12-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "second-preview12.png": {
+      "bytes": 82583,
+      "sha256": "059347daa3015915516ae951b47c285f7aa70088e0eda63dd0a6e65f9c91879c"
+    },
+    "undo-inspect-raw-canvas.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "undo-inspect.png": {
+      "bytes": 58215,
+      "sha256": "42f38809c1a8bb1da2eb88bdd8138f8c1b1acf8574bf1a08cda935823d35e9fe"
+    },
+    "zero-cancel-restored-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "zero-cancel-restored.png": {
+      "bytes": 40050,
+      "sha256": "3fb08d8616a2c1335379d1eb94e2be866dd73423eaac050f43c9fa71899cf924"
+    },
+    "zero-preview-refused-raw-canvas.png": {
+      "bytes": 14035,
+      "sha256": "506c49cc218c04296ac86d7870051d1572535d88f37b36299b2e2e25629b2a1e"
+    },
+    "zero-preview-refused.png": {
+      "bytes": 95495,
+      "sha256": "60625fb3c93a57c4baa948eb305e9598f9394e4982ee2e2c29dc7d64f50d2d8d"
+    }
+  }
+}

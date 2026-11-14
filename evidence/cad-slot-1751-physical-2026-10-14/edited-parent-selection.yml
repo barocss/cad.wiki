@@ -1,0 +1,103 @@
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [ref=e14] [cursor=pointer]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part" [level=1] [ref=e301]
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Select a sketch or feature in the Browser
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 8" [ref=e208] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "8"
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - button "Sketch 01" [ref=e112] [cursor=pointer]
+              - listitem [ref=e117]:
+                - button "Extrude 01" [ref=e118] [cursor=pointer]
+              - listitem [ref=e123]:
+                - button "Sketch 02" [ref=e124] [cursor=pointer]
+              - listitem [ref=e129]:
+                - button "Extrude 02" [ref=e130] [cursor=pointer]
+              - listitem [ref=e135]:
+                - button "Union 01" [ref=e209] [cursor=pointer]
+              - listitem [ref=e141]:
+                - button "Sketch 03" [ref=e210] [cursor=pointer]
+              - listitem [ref=e214]:
+                - button "Extrude 03" [ref=e215] [cursor=pointer]
+              - listitem [ref=e220]:
+                - button "Difference 01" [ref=e221] [cursor=pointer]
+          - group [ref=e86]:
+            - generic "› Outputs 2" [ref=e147] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "2"
+            - list [ref=e148]:
+              - listitem [ref=e226]:
+                - button "bracket" [ref=e227] [cursor=pointer]
+              - listitem [ref=e231]:
+                - button "slotted" [ref=e232] [cursor=pointer]
+      - main "Model viewport" [ref=e93]:
+        - generic "Model output slotted (orthogonal-cell)" [ref=e302]
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [ref=e98] [cursor=pointer]
+            - button "Isometric" [pressed] [ref=e99] [cursor=pointer]
+            - generic [ref=e303]: Selected slotted face · approximate
+        - complementary "Inspect selection" [ref=e304]:
+          - generic [ref=e191]:
+            - heading "Inspect selection" [active] [level=2] [ref=e305]
+            - button "Close options" [ref=e193] [cursor=pointer]
+          - generic [ref=e257]:
+            - heading "Output bodies" [level=2] [ref=e258]
+            - generic [ref=e259]:
+              - generic [ref=e260]:
+                - term [ref=e261]: bracket
+                - definition [ref=e262]: 3072 / 1 mm³
+              - generic [ref=e263]:
+                - term [ref=e264]: slotted
+                - definition [ref=e265]: 2688 / 1 mm³
+            - group [ref=e306]:
+              - generic "Selected slotted face" [ref=e307] [cursor=pointer]
+              - paragraph [ref=e308]: "Native orthogonal body m7_body0; generated panel m7_p20; source m7_s20, model parametric_face, surface m7_sf20. Contributing operand faces: original 0: m4a_src/m4a_gf5 (m4a_f5, m4a_s5). Immediate parent panels: m4_union/m4_p13 (m4_s13). This is an approximate triangle hit with copied native lineage."
+            - paragraph [ref=e268]: History 2 / 2. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.
+    - generic [ref=e101]: Select a feature to choose its next command
+    - navigation "Feature sequence" [ref=e103]:
+      - button "Sketch 01" [ref=e160] [cursor=pointer]
+      - button "Extrude 01" [ref=e164] [cursor=pointer]
+      - button "Sketch 02" [ref=e168] [cursor=pointer]
+      - button "Extrude 02" [ref=e172] [cursor=pointer]
+      - button "Union 01" [ref=e237] [cursor=pointer]
+      - button "Sketch 03" [ref=e238] [cursor=pointer]
+      - button "Extrude 03" [ref=e242] [cursor=pointer]
+      - button "Difference 01" [ref=e246] [cursor=pointer]
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 2 / 2
+    - status [ref=e106]:
+      - generic [ref=e107]: Accepted model
+      - generic [ref=e108]: Model · XYZ · mm

@@ -1,0 +1,130 @@
+{
+  "test": "Execute Tester real browser CAD contextual Model workspace on pinned develop",
+  "date_kst": "2026-10-14",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "f96a94a1e98e06d26693395d6d107d3d3f925022",
+    "route": "http://127.0.0.1:52011/#/model",
+    "fixture": "CREATE > Modeling examples > Create a round post"
+  },
+  "environment": {
+    "browser": "Headless Chrome 155",
+    "host": "macOS Apple M3 Max",
+    "canvas_backend": "WebGL2",
+    "unmasked_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "sampled_gl_error": 0,
+    "product_source_edits": false,
+    "port_note": "Port 52010 was occupied by a different managed checkout; the independent pinned clone was served on authorized alternate port 52011. The other server was untouched.",
+    "console_note": "One favicon.ico 404; no application exception observed."
+  },
+  "observations": [
+    {
+      "name": "round_post_loaded",
+      "result": "PASS_BOUNDED",
+      "details": "CREATE opened Modeling examples and loaded Create a round post. Browser showed Sketch 01, Extrude 01 and post; initial named dimensions diameter 8 mm and extrusion height 6 mm; history 1/1."
+    },
+    {
+      "name": "diameter_draft_cancel",
+      "result": "PASS_BOUNDED",
+      "details": "Diameter 8 to 10 mm was staged in Edit model dimensions. Escape closed the draft. Final reopen showed diameter 8 mm."
+    },
+    {
+      "name": "pinned_extrusion_edit",
+      "result": "PASS_BOUNDED",
+      "details": "Selected Extrude 01 then MODIFY > Edit extrusion. Height 6 to 10 mm was staged; selecting Sketch 01 in Browser did not retarget the open Extrude 01 editor. Apply accepted height 10 mm and history 2/2."
+    },
+    {
+      "name": "undo_redo_and_cancel",
+      "result": "PASS_BOUNDED",
+      "details": "Undo moved history 2/2 to 1/2; Redo restored 2/2. Reopen showed extrusion height 10 mm. A height 12 mm draft was canceled with Escape; final named dimensions remained diameter 8 mm and extrusion height 10 mm."
+    },
+    {
+      "name": "inspect_file_layout_pick",
+      "result": "PASS_BOUNDED",
+      "details": "INSPECT > Inspect selection showed extrude step 2 and post output; certified volume unavailable. FILE > Save or open a model was accessible, but no Save/Open action was performed. Resize 1280x720 to 1440x600 retained the post. At 1440x600, physical pointer down/up at page (830,330) changed viewport status to Selected post face; history stayed 2/2. Canvas backing and CSS rect were 1210x356 at x230,y152 after resize."
+    }
+  ],
+  "images": {
+    "diameter-draft-before-escape-page.png": {
+      "bytes": 58679,
+      "width": 1280,
+      "height": 720,
+      "sha256": "a530449f80fbc422c70d0bc547217a400d378a3551de3868b6e3413702b46a4a"
+    },
+    "extrude-draft-pinned-page.png": {
+      "bytes": 68775,
+      "width": 1280,
+      "height": 720,
+      "sha256": "ebc1e1a170a4df49919bbbf63c6780b665420eab97966269e93358cfb791514b"
+    },
+    "extrude-height10-applied-page.png": {
+      "bytes": 39707,
+      "width": 1280,
+      "height": 720,
+      "sha256": "76de1d7bda8755005474c2e9b9f5a9372f54fb03f43b820049da8d4aa3bf1362"
+    },
+    "extrude-height12-draft-before-escape-page.png": {
+      "bytes": 69169,
+      "width": 1280,
+      "height": 720,
+      "sha256": "7205655e594f0e44be93d37ea01724ca5887918ab5603c6464c0564f4b53b88f"
+    },
+    "extrude-redo-page.png": {
+      "bytes": 39707,
+      "width": 1280,
+      "height": 720,
+      "sha256": "76de1d7bda8755005474c2e9b9f5a9372f54fb03f43b820049da8d4aa3bf1362"
+    },
+    "extrude-undo-page.png": {
+      "bytes": 39714,
+      "width": 1280,
+      "height": 720,
+      "sha256": "22ad3c459144a245f280920bdd0d496927baa75e17ea427d30ac69c3cde3d184"
+    },
+    "file-access-page.png": {
+      "bytes": 68210,
+      "width": 1280,
+      "height": 720,
+      "sha256": "c35eac953a56c413ea6da064d2ee809d552f7239e4b736c57d30cef391a4f00b"
+    },
+    "final-dimensions-page.png": {
+      "bytes": 56707,
+      "width": 1440,
+      "height": 600,
+      "sha256": "a85cea71ffc3f61a5505f7ad99d8708b80baebf908a2aaafd3cea95994c8bbb8"
+    },
+    "inspect-selection-page.png": {
+      "bytes": 57985,
+      "width": 1280,
+      "height": 720,
+      "sha256": "b441596fc38a9c03e8b114dd0b160a21080b4a727a1d50fa90550e891d4cd881"
+    },
+    "round-post-baseline-page.png": {
+      "bytes": 38768,
+      "width": 1280,
+      "height": 720,
+      "sha256": "eedf6e4383623a2e516bfbae18a19bbe661670c89a35dff2d219f1284b8015e4"
+    },
+    "wide-low-before-face-page.png": {
+      "bytes": 39353,
+      "width": 1440,
+      "height": 600,
+      "sha256": "6356e54fddf164091381ac5ae1820c87d79cae7db3c3415e6080473404bc012c"
+    },
+    "wide-low-face-selected-page.png": {
+      "bytes": 39260,
+      "width": 1440,
+      "height": 600,
+      "sha256": "fe90eefc0c28e1a5e2c77429ab27c03688f9dbb1f02a90ea96cc1f63afb01d2a"
+    }
+  },
+  "limits": [
+    "one macOS host and one Headless Chrome browser",
+    "approximate face selection only",
+    "no physical file Save/Open or export in this follow-up",
+    "no certified volume for round post",
+    "no device-loss or recovery test",
+    "no manufacturing or release acceptance"
+  ]
+}

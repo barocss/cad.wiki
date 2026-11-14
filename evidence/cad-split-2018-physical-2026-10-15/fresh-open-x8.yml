@@ -1,0 +1,103 @@
+### Page
+- Page URL: http://127.0.0.1:53188/#/model
+- Page Title: BaroCSS CAD Editor
+- Console: 1 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [ref=e4]:
+  - navigation "Workspace navigation" [ref=e5]:
+    - link "← Projects" [ref=e6] [cursor=pointer]:
+      - /url: "#/projects"
+  - region "CAD model editor" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: barocss
+      - generic [ref=e13]:
+        - button "Undo" [disabled] [ref=e14]
+        - button "Redo" [disabled] [ref=e18]
+      - heading "Model a part" [level=1] [ref=e22]
+      - generic [ref=e26]: CAD model · mm
+    - navigation "Modeling commands" [ref=e27]:
+      - generic [ref=e28]:
+        - strong [ref=e32]: DESIGN
+        - generic [ref=e33]: Modeling
+      - generic [ref=e34]:
+        - generic [ref=e35]: MODEL
+        - generic [ref=e36]:
+          - group [ref=e37]:
+            - generic "CREATE" [ref=e38] [cursor=pointer]
+          - group [ref=e44]:
+            - generic "MODIFY" [ref=e45] [cursor=pointer]
+          - group [ref=e52]:
+            - generic "INSPECT" [ref=e53] [cursor=pointer]
+          - group [ref=e59]:
+            - generic "FILE" [ref=e60] [cursor=pointer]
+          - generic [ref=e69]: Select a sketch or feature in the Browser
+    - generic [ref=e71]:
+      - complementary "Model Browser" [ref=e72]:
+        - heading "BROWSER" [level=2] [ref=e73]
+        - group [ref=e74]:
+          - generic "› Model a part" [ref=e75] [cursor=pointer]
+          - group [ref=e79]:
+            - generic "› Features 5" [ref=e215] [cursor=pointer]:
+              - text: › Features
+              - generic [ref=e85]: "5"
+            - list [ref=e110]:
+              - listitem [ref=e111]:
+                - button "Sketch 01" [ref=e112] [cursor=pointer]
+              - listitem [ref=e117]:
+                - button "Extrude 01" [ref=e118] [cursor=pointer]
+              - listitem [ref=e123]:
+                - button "Chamfer 01" [ref=e216] [cursor=pointer]
+              - listitem [ref=e129]:
+                - button "Chamfer 02" [ref=e220] [cursor=pointer]
+              - listitem [ref=e135]:
+                - button "Split 01" [ref=e221] [cursor=pointer]
+          - group [ref=e86]:
+            - generic "› Outputs 2" [ref=e147] [cursor=pointer]:
+              - text: › Outputs
+              - generic [ref=e90]: "2"
+            - list [ref=e148]:
+              - listitem [ref=e222]:
+                - button "negative" [ref=e223] [cursor=pointer]
+              - listitem [ref=e227]:
+                - button "positive" [ref=e228] [cursor=pointer]
+      - main "Model viewport" [ref=e93]:
+        - generic "Trimmed prism triangles" [ref=e232]
+        - group "Model view" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: "View: Isometric"
+            - button "Top" [ref=e98] [cursor=pointer]
+            - button "Isometric" [pressed] [ref=e99] [cursor=pointer]
+        - complementary "Save or open a model" [ref=e188]:
+          - generic [ref=e189]:
+            - heading "Save or open a model" [level=2] [ref=e190]
+            - button "Close options" [ref=e191] [cursor=pointer]
+          - group [ref=e197]:
+            - generic "Save or open a model" [ref=e198] [cursor=pointer]
+            - paragraph [ref=e199]: Save authored dimensions and modeling intent. Native geometry and display caches are rebuilt on open. Supported old files are detected internally; unsupported formats are refused without conversion.
+            - generic [ref=e200]:
+              - button "Choose model file" [ref=e201] [cursor=pointer]
+              - button "Show saved model" [ref=e202] [cursor=pointer]
+              - button "Download model" [ref=e203] [cursor=pointer]
+            - paragraph [ref=e205]: Download contains the accepted authored model. Staged file text below is not included.
+            - generic [ref=e206]: Saved model data
+            - textbox "Saved model data" [ref=e207]: "{\"format\":\"barocss-cad-model\",\"nodes\":[{\"kind\":\"sketch\",\"max\":[{\"parameter\":\"width\"},{\"parameter\":\"height\"}],\"min\":[0,0],\"profile\":\"rectangle\"},{\"height\":{\"parameter\":\"thickness\"},\"kind\":\"extrude\",\"sketch\":0},{\"distance\":{\"parameter\":\"bevelDistance\"},\"edge\":{\"at\":{\"y\":0,\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":1,\"side\":\"solid\"}},{\"distance\":{\"parameter\":\"backBevelDistance\"},\"edge\":{\"at\":{\"y\":{\"parameter\":\"height\"},\"z\":\"max\"},\"parallelTo\":\"x\"},\"kind\":\"chamfer\",\"parent\":{\"node\":2,\"side\":\"solid\"}},{\"at\":{\"parameter\":\"splitAt\"},\"axis\":\"x\",\"kind\":\"split\",\"parent\":{\"node\":3,\"side\":\"solid\"}}],\"outputs\":{\"negative\":{\"node\":4,\"side\":\"negative\"},\"positive\":{\"node\":4,\"side\":\"positive\"}},\"parameters\":{\"backBevelDistance\":2,\"bevelDistance\":1,\"height\":24,\"splitAt\":8,\"thickness\":8,\"width\":32},\"schema\":1,\"units\":\"mm\"}"
+            - generic [ref=e208]:
+              - checkbox "Replace accepted model and discard its history and pending dimensions" [ref=e209]
+              - text: Replace accepted model and discard its history and pending dimensions
+            - generic [ref=e210]:
+              - button "Open saved model" [disabled]
+            - paragraph [ref=e211]: Choose model file stages its UTF-8 text for inspection; it does not replace the accepted model. Review the contents and explicitly confirm Open. Invalid files still go through native validation on Open. Actual file-picker, browser and GPU acceptance require separate device verification.
+    - generic [ref=e101]: Select a feature to choose its next command
+    - navigation "Feature sequence" [ref=e103]:
+      - button "Sketch 01" [ref=e160] [cursor=pointer]
+      - button "Extrude 01" [ref=e164] [cursor=pointer]
+      - button "Chamfer 01" [ref=e233] [cursor=pointer]
+      - button "Chamfer 02" [ref=e237] [cursor=pointer]
+      - button "Split 01" [ref=e238] [cursor=pointer]
+      - generic [ref=e104]: Feature order · read-only
+      - strong [ref=e105]: History 1 / 1
+    - status [ref=e106]:
+      - generic [ref=e107]: Accepted model
+      - generic [ref=e108]: Model · XYZ · mm
+```

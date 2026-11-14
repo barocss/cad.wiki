@@ -1,0 +1,209 @@
+{
+  "issue": 2016,
+  "result": "BOUNDED_PASS",
+  "productCommit": "c997a35b7daaeacdee958920b47f50a529dcfd60",
+  "productFeatureCommit": "00966188a047c63b19fae50ebbcfc42559d14188",
+  "sourceHashes": {
+    "packages/barocss-cad-editor/src/react/modeling-editor.tsx": "e01d06fab30606514b1e608dd51b43c148b11cb8769cb4cc7b393a868c9d9c39",
+    "packages/barocss-cad-editor/src/modeling-structure.ts": "a7845e334ef10025a4157424926b0ef68f6087bce5cec1a909d0deb31628f38d",
+    "packages/barocss-cad/src/modeling.ts": "0188ea96c76d033eae153f96e2e564b792cc5a6bca88eeabfd6f73c51b28b17a",
+    "packages/barocss-cad-editor/src/modeling-controller.ts": "83dec8a4a3a6713657a777ecb4000eb7a484454b2689bb07d046faf224c518bb"
+  },
+  "browser": {
+    "version": "Chromium 155.0.8059.40",
+    "devicePixelRatio": 2,
+    "backend": "WebGL2",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "glErrorsObserved": 0,
+    "contexts": "two separate Playwright CLI named browser sessions, headed"
+  },
+  "input": {
+    "railMM": [
+      32,
+      24,
+      8
+    ],
+    "frontBevelMM": 1,
+    "backBevelMM": 2,
+    "axis": "+X",
+    "count": 4,
+    "initialSpacingMM": 40
+  },
+  "checks": {
+    "count4Preview": {
+      "volumesMM3": [
+        6064,
+        6064,
+        6064,
+        6064
+      ],
+      "applyEnabled": true
+    },
+    "countChangeInvalidation": {
+      "transition": "count4 ready preview to count2",
+      "applyEnabled": false,
+      "previewVolumeLabels": 0,
+      "acceptedOutputCount": 1
+    },
+    "count4Apply": {
+      "outputs": [
+        "part",
+        "railCopy1",
+        "railCopy2",
+        "railCopy3"
+      ],
+      "visibleDistinctRails": 4
+    },
+    "trustedCanvasTopPicks": [
+      {
+        "x": 460,
+        "y": 570,
+        "selected": "part"
+      },
+      {
+        "x": 640,
+        "y": 570,
+        "selected": "railCopy1"
+      },
+      {
+        "x": 800,
+        "y": 570,
+        "selected": "railCopy2"
+      },
+      {
+        "x": 960,
+        "y": 570,
+        "selected": "railCopy3"
+      }
+    ],
+    "spacingEdit": {
+      "changeMM": [
+        40,
+        44
+      ],
+      "undoRestoresMM": 40,
+      "redoRestoresMM": 44,
+      "outputCountAfterUndoRedo": 4
+    },
+    "file": {
+      "downloadName": "part.cad.json",
+      "downloadSHA256": "29457c0ec62d7f7fbe415c5b8ab239daa1e851b4b829a7b5c43c4a97483f6d40",
+      "freshOpen": "new browser session, real file chooser, explicit replacement confirmation; four outputs visible and four canvas picks mapped correctly"
+    },
+    "coldNativeOpen": {
+      "inputSHA256": "29457c0ec62d7f7fbe415c5b8ab239daa1e851b4b829a7b5c43c4a97483f6d40",
+      "authoredCount": 4,
+      "bodies": [
+        {
+          "name": "part",
+          "solidId": "m3_kept",
+          "min": [
+            0,
+            0,
+            0
+          ],
+          "max": [
+            32,
+            24,
+            8
+          ],
+          "faceCount": 8,
+          "edgeCount": 18,
+          "vertexCount": 12,
+          "triangles": 20,
+          "solid": true
+        },
+        {
+          "name": "railCopy1",
+          "solidId": "m4_i1_solid",
+          "min": [
+            44,
+            0,
+            0
+          ],
+          "max": [
+            76,
+            24,
+            8
+          ],
+          "faceCount": 8,
+          "edgeCount": 18,
+          "vertexCount": 12,
+          "triangles": 20,
+          "solid": true
+        },
+        {
+          "name": "railCopy2",
+          "solidId": "m4_i2_solid",
+          "min": [
+            88,
+            0,
+            0
+          ],
+          "max": [
+            120,
+            24,
+            8
+          ],
+          "faceCount": 8,
+          "edgeCount": 18,
+          "vertexCount": 12,
+          "triangles": 20,
+          "solid": true
+        },
+        {
+          "name": "railCopy3",
+          "solidId": "m4_i3_solid",
+          "min": [
+            132,
+            0,
+            0
+          ],
+          "max": [
+            164,
+            24,
+            8
+          ],
+          "faceCount": 8,
+          "edgeCount": 18,
+          "vertexCount": 12,
+          "triangles": 20,
+          "solid": true
+        }
+      ],
+      "reopenedSaveEqual": true
+    }
+  },
+  "artifactsSHA256": {
+    "accepted-count4-spacing44.cad-model.json": "29457c0ec62d7f7fbe415c5b8ab239daa1e851b4b829a7b5c43c4a97483f6d40",
+    "accepted-count4.png": "38a2ef7475915fa7d743ba5fd3c85f017f7699aee8c30552ac0c9dd13edf7f3f",
+    "console-fresh.log": "7851241c5ba1fc9736712082ecb03b827f78fe8608ce99dfce8317015531b310",
+    "console-original.log": "84b47ba602e48534b7b675eba5f666f28906efc8ed0450ebf3e744f6d32497fc",
+    "count2-invalidated.png": "44b72f90ea0287e082691d41ccea63aa672dceda812828156c24e32777d4f2fd",
+    "fresh-open-pick-copy3.png": "3517f03fec9c3e06fac214c07ad503f8f2ceba1db3dbece36276304cbc7e359f",
+    "fresh-open-top.png": "64be6f7497b18a55f3ff2de34422701a06c9429b2d4383970ea2c8dedf67981a",
+    "native-open.json": "d326e22c501a209bb2342311ad0e5dc2ff53ff3680169b6c69639dc59db5b723",
+    "pick-part.png": "6ff884f9e499c08eff6958244586354c1bdd4662bb1650f50d1b00d7e64b5545",
+    "pick-railCopy1.png": "4b81cf79d671976588dbba64f7349181c2963ae425d09e854700a3cacf9283a6",
+    "pick-railCopy2.png": "b402725a28cfb4ca29a62ba5605c856e8e3366b9cb519d4f838fe301396b9674",
+    "pick-railCopy3.png": "3bfd86a8b2571ed86a2c328772a345e18bcdc95b7257caa1ff0edfd0506a8a43",
+    "preview-count4.png": "1e14e006f6cc5ef6913764d159b485d58dfca1d96fb82377b1a62571923ba167",
+    "redo-spacing44.png": "7d1cde60464c959129721d2ddfad89984b8754284877bd1725169a2446119448",
+    "spacing44.png": "a4fc080e42314cd86a8d177ada441f6800eee8f9fb614c7b348775634bbb245f",
+    "top-count4.png": "44b62e8f6f00695fa8c45b1c1b93a0ccf2649a34e827a8a79efa727d614a5235"
+  },
+  "firstFailures": [
+    "Both browser sessions requested favicon.ico and received HTTP 404. No modeling operation failed.",
+    "Playwright CLI intercepted file chooser during run-code. The pending chooser was completed with the CLI upload command; no second product Open attempt occurred."
+  ],
+  "notRun": [
+    "WebGPU backend",
+    "count2 or count3 Apply/native/pixel campaigns",
+    "automated pixel-diff or color/contrast acceptance",
+    "STL or manufacturing acceptance",
+    "cross-browser and lifecycle stress",
+    "Library upload helper"
+  ],
+  "proofBoundary": "Actual CAD Editor native Worker, model loader, WebGL2 canvas, trusted pointer picks, genuine browser download and fresh file chooser Open. Cold native ID and exact bounds are a separate load of the downloaded bytes. UI face selection is approximate, not exact-edge or manufacturing proof.",
+  "productSourceModified": false
+}

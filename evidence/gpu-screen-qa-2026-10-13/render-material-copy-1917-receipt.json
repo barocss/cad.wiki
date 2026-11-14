@@ -1,0 +1,53 @@
+{
+  "commit": "daf34cdb8249b90d4f48ec43c411100c7fae9140",
+  "url": "http://127.0.0.1:52047/material.html?workbench=lights",
+  "browser": "Headless Chrome 147 on macOS Apple M3 Max",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3"
+  },
+  "scope": "directional Light workbench only",
+  "reference_fixture": {
+    "url": "https://raw.githubusercontent.com/barocss/barocss/daf34cdb8249b90d4f48ec43c411100c7fae9140/apps/library-docs/docs/public/examples/render-editor-directional.light-scene.json",
+    "bytes": 5501,
+    "sha256": "901f9d8e48185310b4c6cf109660e041790bdb44677be09807be33b5876dda23"
+  },
+  "steps": [
+    {
+      "step": "initial",
+      "observed": "Surface A gray; Surface B purple; WebGPU ready; accepted 0",
+      "canvas_sha256": "cc554c7cd9f075b31ebd49736c3f7da74337b4e65faf35ac92ec949d24f06311"
+    },
+    {
+      "step": "stage B to A",
+      "observed": "unapplied draft; Apply enabled; canvas unchanged; accepted 0",
+      "canvas_sha256": "cc554c7cd9f075b31ebd49736c3f7da74337b4e65faf35ac92ec949d24f06311"
+    },
+    {
+      "step": "Apply",
+      "observed": "Surface A becomes purple like B; A material revision 1; accepted 1",
+      "canvas_sha256": "ccd62443269ffa0220c1ecf0a7f768d9061ec33b81511d5bc92b9802af8ec677"
+    },
+    {
+      "step": "Undo",
+      "observed": "A returns gray; accepted 2",
+      "canvas_sha256": "cc554c7cd9f075b31ebd49736c3f7da74337b4e65faf35ac92ec949d24f06311"
+    },
+    {
+      "step": "Redo",
+      "observed": "A returns purple; accepted 3",
+      "canvas_sha256": "ccd62443269ffa0220c1ecf0a7f768d9061ec33b81511d5bc92b9802af8ec677"
+    },
+    {
+      "step": "select away and back",
+      "observed": "source-body chooser resets to empty"
+    }
+  ],
+  "inspector": {
+    "source_B": "native-blend-b revision 0 body_preview_b, amount override 0.75",
+    "destination_A_after_redo": "directional-study-material revision 1 body_preview_a, amount override 0.75"
+  },
+  "console_page_errors": [],
+  "input_limit": "Agent-browser physical click commands for Stage/Apply did not fire in this run; DOM button.click events completed the flow. Pointer-button acceptance is unproven.",
+  "other_limits": "Point Light, file chooser, device loss, cross-device and release gates not run."
+}

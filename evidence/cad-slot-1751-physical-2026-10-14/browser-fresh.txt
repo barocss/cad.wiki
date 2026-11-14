@@ -1,0 +1,18 @@
+### Result
+{
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "dpr": 2,
+  "canvas": {
+    "width": 1940,
+    "height": 1690
+  },
+  "webgl2": true,
+  "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+  "error": 0,
+  "lost": false
+}
+### Ran Playwright code
+```js
+await page.evaluate('() => ((() => { const c = document.querySelector(\'canvas\'); const gl = c?.getContext(\'webgl2\'); const ext = gl?.getExtension(\'WEBGL_debug_renderer_info\'); return { ua: navigator.userAgent, dpr: devicePixelRatio, canvas: c && { width:c.width,height:c.height }, webgl2: !!gl, version:gl?.getParameter(gl.VERSION), renderer:ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl?.getParameter(gl.RENDERER), error:gl?.getError(), lost:gl?.isContextLost() }; })())');
+```

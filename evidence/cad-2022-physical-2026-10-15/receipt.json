@@ -1,0 +1,156 @@
+{
+  "issue": 2022,
+  "testedHead": "e52aafadc22d6d4b615d9793169b3d0d2f3df880",
+  "branch": "codex/cad-2022-split-prefixes",
+  "sourceSHA256": {
+    "packages/barocss-cad-editor/src/modeling-structure.ts": "7fcb20c0590491ec7fdcbf992f11056c38963e9b3aa3e99f77e6fccaa8e1f196",
+    "packages/barocss-cad-editor/src/react/modeling-editor.tsx": "898b6a94cb64b9da383062642cd799cf83abe253c1644ac4b9ec66200700d45a",
+    "packages/barocss-cad-editor/src/react/modeling-workspace.tsx": "7350b9d4bff46fc6f14cc508268d2d2cbf4f84af56776793ac1531eacb749045"
+  },
+  "environment": {
+    "browser": "headed Chrome 155.0.0.0 on macOS",
+    "webgl2Available": true,
+    "canvas": {
+      "backing": [
+        1940,
+        1688
+      ],
+      "client": [
+        970,
+        844
+      ]
+    },
+    "app": "http://127.0.0.1:52022/#/model",
+    "node": "22.22.0"
+  },
+  "input": {
+    "method": "actual UI New rectangular part, Replace current model; no imported or mocked fixture",
+    "originZeroXY": true,
+    "widthMM": 32,
+    "profileHeightMM": 24,
+    "thicknessMM": 8,
+    "splitAxis": "x",
+    "splitAtMM": 16
+  },
+  "blank": {
+    "previewVolumeMM3": {
+      "negative": "3072/1",
+      "positive": "3072/1"
+    },
+    "acceptedOutputNativeIDs": {
+      "negative": "m2_neg",
+      "positive": "m2_pos"
+    },
+    "separateCanvasPicks": {
+      "negative": [
+        500,
+        530
+      ],
+      "positive": [
+        850,
+        560
+      ]
+    },
+    "faceLineage": "m1_t/m1_t_f",
+    "history": [
+      "Apply 2/2, two outputs",
+      "Undo 1/2, original part",
+      "Redo 2/2, two outputs"
+    ],
+    "screenshot": "original-playwright-cli/page-2026-10-14T15-43-48-158Z.png"
+  },
+  "oneFrontChamfer": {
+    "distanceMM": 1,
+    "preSplitNativeID": "m2_kept",
+    "preSplitMeasuredVolumeMM3": "6128/1",
+    "previewVolumeMM3": {
+      "negative": "3064/1",
+      "positive": "3064/1"
+    },
+    "acceptedOutputNativeIDs": {
+      "negative": "m3_neg",
+      "positive": "m3_pos"
+    },
+    "separateCanvasPicks": {
+      "negative": [
+        500,
+        530
+      ],
+      "positive": [
+        850,
+        560
+      ]
+    },
+    "faceLineage": "m1_t/m1_t_f",
+    "history": [
+      "Apply 3/3, two outputs",
+      "Undo 2/3, original beveled part",
+      "Redo 3/3, two outputs"
+    ],
+    "screenshot": "original-playwright-cli/page-2026-10-14T15-46-03-403Z.png"
+  },
+  "console": {
+    "productErrors": 0,
+    "resourceError": "GET /favicon.ico 404",
+    "log": "original-playwright-cli/console-2026-10-14T15-42-20-437Z.log"
+  },
+  "firstFailures": [
+    "A Playwright CLI click returned stale ref e337 after Replace current model had already succeeded. Immediate fresh snapshot showed the expected blank. No product failure."
+  ],
+  "scope": "actual browser/native geometry, rendered pixels visually inspected, separate approximate Canvas face picks, Apply and Undo/Redo. No physical Save/Open rerun; prior #2018 common flow reused. No manufacturing/STL claim.",
+  "originalArtifactSHA256": {
+    "original-playwright-cli/console-2026-10-14T15-42-20-437Z.log": "2f37189f2ae6f25d91eeac06a165409059f8b77b41a43bdeb8df221e86d29bfd",
+    "original-playwright-cli/page-2026-10-14T15-42-21-662Z.yml": "b4e9355c3deead836accc6e1c0dedf1cc1ae369bc485250cec593c86d5a1ef1a",
+    "original-playwright-cli/page-2026-10-14T15-42-30-813Z.yml": "0d749d9c429f7d5a3485e0017376b33c54344d2619d3c00add86c0dd10432832",
+    "original-playwright-cli/page-2026-10-14T15-42-39-058Z.yml": "e185b024757d14971d33c371984c5ba66b4c49775e7a98793ace72606bfc95ed",
+    "original-playwright-cli/page-2026-10-14T15-42-46-762Z.yml": "26491cee02d872617cb7d0e0e237566ed3c2e8bd847e54dc536d98024a1ab55f",
+    "original-playwright-cli/page-2026-10-14T15-42-53-869Z.yml": "e8158b5704ab27e0f03b055378f21d2b05b4fe341542a4723a64d0588fd1d1d5",
+    "original-playwright-cli/page-2026-10-14T15-43-01-278Z.yml": "30cf1c32cdc8461c98cce43fe6fd8271725c353a442ef988d8bf5ffaca2b21f1",
+    "original-playwright-cli/page-2026-10-14T15-43-08-419Z.yml": "fcbcdf89b713cd073377323db915971701c93ea37b6325707e0204e94387c587",
+    "original-playwright-cli/page-2026-10-14T15-43-12-580Z.yml": "87fc90abc3efb672bd3d03f51976d660cb31495591929f07ed510b452080696f",
+    "original-playwright-cli/page-2026-10-14T15-43-19-974Z.yml": "0266536a981c00178765c5c3c15eb1bd18c1d2046b887cf041e126aff75d56b0",
+    "original-playwright-cli/page-2026-10-14T15-43-28-142Z.yml": "0525ebe961004337ecc176b3aabb702221f34ce42dcfebb5528199c34431398d",
+    "original-playwright-cli/page-2026-10-14T15-43-41-326Z.yml": "ea2bc654cf91a553e0ad5da1d508c3997637e5a162fbbd597da5201c1fca50e4",
+    "original-playwright-cli/page-2026-10-14T15-43-48-158Z.png": "75d7977188e873afb9eb2a933353ef39a68ca908f1c6921fa43584b1bab944e6",
+    "original-playwright-cli/page-2026-10-14T15-44-10-617Z.yml": "6141c7345a537c9c2c8923dab0a32a8bcfb3c29cda1781afc15d5268f04345b6",
+    "original-playwright-cli/page-2026-10-14T15-44-20-296Z.yml": "6dacac18c58092fd51b366eeda0d4851240c59bd6f6d8ae2e3d90d1f39b8add3",
+    "original-playwright-cli/page-2026-10-14T15-44-30-112Z.yml": "e9331353d3d0611d1af01f953af1bbba531836298b36dc093900575a10573bdf",
+    "original-playwright-cli/page-2026-10-14T15-44-34-617Z.yml": "7da3ce037b4fea420d03824aad075841fa89ef45e1b08d4f9938bdb8da7a2671",
+    "original-playwright-cli/page-2026-10-14T15-44-45-411Z.yml": "9fc7876cf347a051c5272d59a256c8d307b0b13648f253c6d33ce79a4966500c",
+    "original-playwright-cli/page-2026-10-14T15-44-53-993Z.yml": "4a779427ae6a300127fa99ba8b213d9958f51861edcb66e92939af2067394d34",
+    "original-playwright-cli/page-2026-10-14T15-45-10-623Z.yml": "24a0382a47e80c041416a7b250683e14fbb2f126ab41f035c2e888afd8415a83",
+    "original-playwright-cli/page-2026-10-14T15-45-11-964Z.yml": "629a8d6c6bca712e910054ca1e24bf075141fcc0b39854bcfbbac71a4229dcc7",
+    "original-playwright-cli/page-2026-10-14T15-45-16-801Z.yml": "eafa88d3fce3dee7c761b56eed40f9fc3f0080bd00c67d67d7c096539b5b16a4",
+    "original-playwright-cli/page-2026-10-14T15-45-23-747Z.yml": "1ee6d743e3109a443aed3db7731ffe1e8e83f568385456f9a92f67baf10d924f",
+    "original-playwright-cli/page-2026-10-14T15-45-29-368Z.yml": "f13e7c4654b4da4dbf5c0c037f52cc538ada932d97c6be2be2ca51c57c3a9164",
+    "original-playwright-cli/page-2026-10-14T15-45-37-293Z.yml": "7ff716dc0dcdad589be63685fc446ed06e1ff2355b0ce12fe855d53d168503c0",
+    "original-playwright-cli/page-2026-10-14T15-45-38-611Z.yml": "5cdf41d12b34713808125edfda5d0bbc8900f85597b8a34f385aafd555295ec3",
+    "original-playwright-cli/page-2026-10-14T15-45-44-244Z.yml": "efd94bda0f176dc7e50fc42912164e76f5978d25f7f66c440dba08f2c1a55033",
+    "original-playwright-cli/page-2026-10-14T15-45-51-811Z.yml": "819d41655fcc6a77b6003e27bb9a83d42bf4083f946ca7584052c2a3f875d629",
+    "original-playwright-cli/page-2026-10-14T15-46-01-744Z.yml": "2493eff70a5237a1e7dfc8f2aa28fb86dc52c84c02537742a7ed6c993f91de10",
+    "original-playwright-cli/page-2026-10-14T15-46-03-403Z.png": "808aabeae34b8a032386994b2b29b531eb83be7d930df672e7e10fc97c1204ab",
+    "original-playwright-cli/page-2026-10-14T15-46-21-279Z.yml": "b2c09e740514649a3d0eaf0ea05f844b87eb9e1bbaccd83aed30b95002ff1228",
+    "original-playwright-cli/page-2026-10-14T15-46-26-018Z.yml": "3da4304cb9cc832a48e60015dca73ec696ef433eb58abe551cc674602502572d",
+    "original-playwright-cli/page-2026-10-14T15-46-46-116Z.yml": "7f84cae458316777843b8d793d5817cce3b2b253ec858d158783302b4eaeba5c",
+    "original-playwright-cli/page-2026-10-14T15-46-51-180Z.yml": "2ce827f8bcf743d2581cdff053169206d05e03a30dcab26f6ac057f029316425",
+    "original-playwright-cli/page-2026-10-14T15-46-57-029Z.yml": "843d1abb49c6971b93e699b836763d69a852a20f77cafcbcc1707dcd8857ec10",
+    "original-playwright-cli/page-2026-10-14T15-47-03-815Z.yml": "7e8d36c3da0b6c0ee45f132c9bbd0d0cd69af28d740ce756bf2f1de0635e002c",
+    "original-playwright-cli/page-2026-10-14T15-47-07-782Z.yml": "85f5fed32b32fd57944259df3037bcfdbd890a1bd51d30dc4d7a071b00cc104c",
+    "original-playwright-cli/page-2026-10-14T15-47-12-692Z.yml": "2788e0c122f0eb9c23b29ca4084ed8542b72df3a1860cc5aec8c1990d046f5fb",
+    "original-playwright-cli/page-2026-10-14T15-47-54-457Z.yml": "1a72380836e22fd42b0981171b9cfa9a2632f17f6cf812c75e6db49da40baf19",
+    "original-playwright-cli/page-2026-10-14T15-47-59-848Z.yml": "4d58b9ee3248ccc28f8a49560b65b6a3356edd5d5f6ed330629a947b3317e419",
+    "original-playwright-cli/page-2026-10-14T15-48-07-772Z.yml": "3f959048a1844a92cbd109bbceaeb15a69028a1af9e13fcbbd691da3014cdc02",
+    "original-playwright-cli/page-2026-10-14T15-48-13-721Z.yml": "96be8e49d83a58b1fe7470c198e83689fdef46124809bc0f097b90a4187c582f",
+    "original-playwright-cli/page-2026-10-14T15-48-15-034Z.yml": "3d7ba8c7bbc9e0cb82514002968817980087a25c8e9c761d5b8451eb12aadb11",
+    "original-playwright-cli/page-2026-10-14T15-48-19-952Z.yml": "f07a57030461b9fc26a7dca55bcf729cb1c06e88793a65d3f89d5cbbf1c5ea8a",
+    "original-playwright-cli/page-2026-10-14T15-48-27-690Z.yml": "b18801be0e7f2801653f69b6f98a379c719a52d6f8983829f10a5e02effd5fd2",
+    "original-playwright-cli/page-2026-10-14T15-48-29-848Z.yml": "ef79c26989e75e61f7b314f72efd209553e39b44b70a99cdbbc79fa105c5de8e",
+    "original-playwright-cli/page-2026-10-14T15-48-37-919Z.yml": "bd40c0ec34a2b5dc403b284e7b6209e9cf49cd0e9e3c59c7c6a7370bd0ed9bce",
+    "original-playwright-cli/page-2026-10-14T15-48-39-251Z.yml": "ba3a8bf9d1e972f386bba0dc0c8f527de8dcb46286cfef2cbe8a7814c5a1ee8e",
+    "original-playwright-cli/page-2026-10-14T15-48-44-303Z.yml": "8f262219865d50ae5de4a48d5b71efc55f6c2d044df18d9b2be6b740b3e43a8d",
+    "original-playwright-cli/page-2026-10-14T15-48-52-978Z.yml": "1e8ca5579b1d08a168b4e760dfa7d75d15efa3d6d0bc427a25a6e02a3d5432e1",
+    "original-playwright-cli/page-2026-10-14T15-48-56-648Z.yml": "7b3f6ce312aab426c1806df9ddb4add6023877c7fab9a466873b9bd066a39a93",
+    "original-playwright-cli/page-2026-10-14T15-48-57-978Z.yml": "54116cd3b860209745d811c093389557e6291b0f01f2bc4a4a936a245af1baeb"
+  },
+  "adoptedHeadCI": "https://github.com/barocss/barocss/actions/runs/38589793890"
+}

@@ -1,0 +1,15 @@
+### Result
+[
+  {
+    "label": "Undo",
+    "disabled": false
+  },
+  {
+    "label": "Redo",
+    "disabled": true
+  }
+]
+### Ran Playwright code
+```js
+await page.evaluate('()=>[...document.querySelectorAll("button")].filter(e=>/Undo|Redo/.test(e.getAttribute("aria-label"))).map(e=>({label:e.getAttribute("aria-label"),disabled:e.disabled}))');
+```

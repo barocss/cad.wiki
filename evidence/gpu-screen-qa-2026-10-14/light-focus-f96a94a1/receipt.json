@@ -1,0 +1,323 @@
+{
+  "test": "Execute Tester real browser GPU screen follow-up on current develop",
+  "date_kst": "2026-10-14",
+  "source": {
+    "repository": "https://github.com/barocss/barocss",
+    "branch": "develop",
+    "commit": "f96a94a1e98e06d26693395d6d107d3d3f925022",
+    "route": "/material.html?workbench=lights",
+    "fixture": "apps/render-editor/public/reference-panel.barocad",
+    "fixture_sha256": "8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20"
+  },
+  "environment": {
+    "browser": "HeadlessChrome/155.0.0.0",
+    "host": "macOS Apple M3 Max",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3"
+    },
+    "app_status": "WebGPU · ready",
+    "product_source_edits": false
+  },
+  "observations": [
+    {
+      "name": "inspector_focus",
+      "result": "PASS_BOUNDED",
+      "details": "Body, Light, Camera and Scene targets retained the same mounted Canvas and accepted state. Body task Move/Rotate/Scale/Material opened with pointer and Tab/Enter; Back returned to overview. Light focus Canvas PNG matched baseline byte-for-byte."
+    },
+    {
+      "name": "focused_camera_keys",
+      "result": "PARTIAL",
+      "details": "With focus outside Canvas, key 1 kept Scene view. With Canvas focused, keys 1/3/7 each reached User view at Accepted 0. Top gave a distinct two-Surface image. Front and Right gave byte-identical empty frames because the horizontal fixture is edge-on from both directions, so their independent camera angles lack a pixel oracle. Scene camera returned to the baseline PNG byte-for-byte."
+    },
+    {
+      "name": "hidden_invalid_drafts",
+      "result": "PASS_BOUNDED",
+      "details": "Intensity 4 hidden under Body, Move X invalid hidden under Light, Scale X 0 hidden under Camera and Material amount 2 hidden under Scene each refused whole-scene Apply. Counts stayed 0 or 1 as applicable, WebGPU stayed ready, the Canvas retained prior pixels, and Review body routes restored the raw Move/Scale/Material values. Discard restored Move -900 and Scale 1."
+    },
+    {
+      "name": "accepted_material_and_history",
+      "result": "PASS_BOUNDED",
+      "details": "On selected Surface B, material override amount 0.75 to 0.5 applied at Accepted 2 and changed only Surface B pixels. Undo restored amount 0.75 and baseline PNG at Accepted 3. Redo restored amount 0.5 and applied PNG at Accepted 4.",
+      "changed_pixels": 12327,
+      "changed_bbox_inclusive": [
+        396,
+        198,
+        555,
+        284
+      ],
+      "pixel_samples_rgba": {
+        "300,250": {
+          "before": [
+            96,
+            102,
+            106,
+            255
+          ],
+          "after": [
+            96,
+            102,
+            106,
+            255
+          ]
+        },
+        "450,250": {
+          "before": [
+            65,
+            0,
+            108,
+            255
+          ],
+          "after": [
+            90,
+            0,
+            90,
+            255
+          ]
+        },
+        "100,250": {
+          "before": [
+            6,
+            10,
+            15,
+            255
+          ],
+          "after": [
+            6,
+            10,
+            15,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "name": "physical_body_picks",
+      "result": "PASS_BOUNDED",
+      "details": "Physical pointer down/up selected B then A at 1280x720, then B then A at 1440x600. Outliner pressed row and inspector heading matched each target; picking did not change accepted scene count."
+    },
+    {
+      "name": "layout",
+      "result": "PASS_BOUNDED",
+      "samples": [
+        {
+          "viewport": [
+            1280,
+            720
+          ],
+          "canvas_css_rect": [
+            202,
+            185.75,
+            756,
+            472.5
+          ],
+          "ratio": 1.6,
+          "backing": [
+            960,
+            600
+          ]
+        },
+        {
+          "viewport": [
+            1440,
+            600
+          ],
+          "canvas_css_rect": [
+            346.40625,
+            166,
+            627.1875,
+            391.984375
+          ],
+          "ratio": 1.6000318890261889,
+          "backing": [
+            960,
+            600
+          ]
+        }
+      ],
+      "details": "The same Canvas stayed mounted across inspector and body task changes and across resize."
+    },
+    {
+      "name": "help_point_dialog_and_kind_switch",
+      "result": "PASS_BOUNDED",
+      "details": "Help was opened and closed. Original control-point dialog owned Tab focus; Escape closed it and focus returned to its trigger, with the same Canvas and Accepted 4. A confirmed switch to a new point workspace created a new Canvas and reached WebGPU ready at Accepted 0."
+    }
+  ],
+  "cad_screen": {
+    "result": "PASS_BOUNDED",
+    "route": "http://127.0.0.1:52011/#/model",
+    "receipt": "../cad-context-f96a94a1/receipt.json",
+    "port_note": "Port 52010 was occupied by a different managed checkout. The independent pinned source was served on authorized alternate port 52011; the other server was untouched."
+  },
+  "images": {
+    "baseline-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "baseline-page.png": {
+      "bytes": 107199,
+      "width": 1280,
+      "height": 720,
+      "sha256": "336c1de6982e6420408c207f5b15acd8871fea04ca781e33d5177efc78ad87f6"
+    },
+    "corrected-applied-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "front-canvas.png": {
+      "bytes": 2331,
+      "width": 756,
+      "height": 474,
+      "sha256": "a168d00ac78ddaee22eaffe450d7d795296934403afd9f5d19f3a7d4b7429d72"
+    },
+    "front-page.png": {
+      "bytes": 84889,
+      "width": 1280,
+      "height": 720,
+      "sha256": "8315804dcd83f4f7a2f3f2c92831178f80280cf2257182ed7cbe3fda869f5cf7"
+    },
+    "help-page.png": {
+      "bytes": 159454,
+      "width": 1440,
+      "height": 600,
+      "sha256": "2c08405e9ff0ac42f00b1d4f75c767eeb6d74eb7c7df0df25b0608bafaf832dd"
+    },
+    "hidden-invalid-body-page.png": {
+      "bytes": 111225,
+      "width": 1280,
+      "height": 720,
+      "sha256": "38e534e6c0299236d79fc50a501e407a16c92d27c9ccbd0cf7c4cd52d6b158b0"
+    },
+    "light-focus-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "material-applied-canvas.png": {
+      "bytes": 3463,
+      "width": 756,
+      "height": 474,
+      "sha256": "620bb29fa25316e9ffe7502a6fc1cb2344845bb5f6223823ae5e87d672238594"
+    },
+    "material-applied-page.png": {
+      "bytes": 97544,
+      "width": 1280,
+      "height": 720,
+      "sha256": "7ecc2f52eb0daa0dc46222917256fc475605458beefd301513039760ba07c604"
+    },
+    "material-invalid-retained-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "material-invalid-routed-page.png": {
+      "bytes": 110075,
+      "width": 1280,
+      "height": 720,
+      "sha256": "b070d726ee223160400a189f94ae945bd52926416f2f27ae44aeda9f30d4d93d"
+    },
+    "material-redo-canvas.png": {
+      "bytes": 3463,
+      "width": 756,
+      "height": 474,
+      "sha256": "620bb29fa25316e9ffe7502a6fc1cb2344845bb5f6223823ae5e87d672238594"
+    },
+    "material-undo-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "move-invalid-routed-page.png": {
+      "bytes": 107846,
+      "width": 1280,
+      "height": 720,
+      "sha256": "7b8f66a772a550c5e88d96fbf6f6aca0b233d09762b45ad905262d7c1e519970"
+    },
+    "move-page.png": {
+      "bytes": 97665,
+      "width": 1280,
+      "height": 720,
+      "sha256": "2b0248078d73d4e348c3cac4adac23824ca3284eb50b82b1655b1113f89a00f6"
+    },
+    "point-dialog-page.png": {
+      "bytes": 121497,
+      "width": 1440,
+      "height": 600,
+      "sha256": "9e948a946daebb2f21b79e4e004ec4ff45a2524eee36ff1677ae83fcdb629e18"
+    },
+    "point-switch-page.png": {
+      "bytes": 99240,
+      "width": 1440,
+      "height": 600,
+      "sha256": "2388340118cf844dbaa4d0257cd54242195b9eb5be2086461d0a725235dc1c7f"
+    },
+    "refused-hidden-light-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "refused-hidden-light-page.png": {
+      "bytes": 114110,
+      "width": 1280,
+      "height": 720,
+      "sha256": "4538395c13a3dc77df448b45d80ee7820f2bf0bf9bc046cb60a73cb13c7f7550"
+    },
+    "right-canvas.png": {
+      "bytes": 2331,
+      "width": 756,
+      "height": 474,
+      "sha256": "a168d00ac78ddaee22eaffe450d7d795296934403afd9f5d19f3a7d4b7429d72"
+    },
+    "rotate-page.png": {
+      "bytes": 91138,
+      "width": 1280,
+      "height": 720,
+      "sha256": "64cccc422146b2840d8a18875dc8a6545f50ae9210fba1340baeffd8e0f6dc2e"
+    },
+    "scale-invalid-routed-page.png": {
+      "bytes": 106141,
+      "width": 1280,
+      "height": 720,
+      "sha256": "c6eddbcf89554a0c5ca6c0687dbc4a6f68e9df9d38e92bbc80b2fc49fc66f74f"
+    },
+    "scene-restored-canvas.png": {
+      "bytes": 3456,
+      "width": 756,
+      "height": 474,
+      "sha256": "3f78839cd62933e42f38df1d1e11baed050dfa6c2228330e18fbf3d8b6012c40"
+    },
+    "top-canvas.png": {
+      "bytes": 2447,
+      "width": 756,
+      "height": 474,
+      "sha256": "588ceff0eb9a9f5fccd8a9c05001882080cabfcdba2eea099e3b7f8ee8c5a63a"
+    },
+    "wide-low-page.png": {
+      "bytes": 99675,
+      "width": 1440,
+      "height": 600,
+      "sha256": "d50affb44be155556113a28333a4b4a8b9036686fbc20618a3cec6111e0b410b"
+    },
+    "wide-picked-b-page.png": {
+      "bytes": 99765,
+      "width": 1440,
+      "height": 600,
+      "sha256": "9f5d5643eddc93d42499e837eb836f8b350ba97b0a1debd2c38a6288cff7e945"
+    }
+  },
+  "limits": [
+    "one macOS host and one Headless Chrome browser",
+    "no device loss or remount",
+    "no normal Save/Open file repetition",
+    "front/right camera orientation is not established by distinct pixels on this flat fixture",
+    "no product release acceptance"
+  ]
+}

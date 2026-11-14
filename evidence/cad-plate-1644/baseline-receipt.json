@@ -1,0 +1,122 @@
+{
+  "schema": "cad-plate-1644-browser-v1",
+  "head": "c86e465702a3f57cea702943575e04f27abe53e2",
+  "dirty": "?? apps/cad-editor/flows/modeling-mounting-plate-current-browser-probe.mjs",
+  "node": "v22.22.0",
+  "port": 52394,
+  "headed": true,
+  "browser": "148.0.7778.96",
+  "result": "BASELINE_CAPTURED",
+  "stages": [
+    {
+      "name": "genuine-preset",
+      "sourceSHA256": "a4376d9dfd4ff26bc29d6b633879591ae40a2f25ffe04322dd3c1814f4745c84",
+      "sourceBytes": 538,
+      "outputs": [
+        "blank",
+        "plate"
+      ],
+      "parameters": {
+        "centerX": 40,
+        "centerY": 20,
+        "depth": 40,
+        "height": 8,
+        "radius": 5,
+        "width": 80
+      },
+      "visible": "plate",
+      "inspection": "Output bodies\nblank\n25600 / 1 mm³\nplate\nCertified volume unavailable\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+    },
+    {
+      "name": "hole-center-pick",
+      "selectedFace": false,
+      "inspection": "Output bodies\nblank\n25600 / 1 mm³\nplate\nCertified volume unavailable\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+    },
+    {
+      "name": "top-cap-pick",
+      "selectedFace": true,
+      "inspection": "Output bodies\nblank\n25600 / 1 mm³\nplate\nCertified volume unavailable\nSelected plate face\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+    },
+    {
+      "name": "top-cap-native-provenance",
+      "inspection": "Output bodies\nblank\n25600 / 1 mm³\nplate\nCertified volume unavailable\nSelected plate face\n\nNative body m2_body; face m2_body_face_z_max; surface m2_body_z_max_surface. Loops: m2_body_z_max_loop, m2_body_face_z_max_inner_loop. Edges: m2_body_e8, m2_body_e10, m2_body_e11, m2_body_e9, m2_body_hole_z_max_edge. This is an approximate sampled-triangle hit with original native face provenance, not a Solid certificate or a new BRep edge.\n\nHistory 1 / 1. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact."
+    },
+    {
+      "name": "top-view-output-swap",
+      "sourceSHA256": "a4376d9dfd4ff26bc29d6b633879591ae40a2f25ffe04322dd3c1814f4745c84"
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "baseline",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/baseline.png",
+      "sha256": "b27f8610a34a24dcc901b3f7824f12ebc94e8c372c7a641d321e8c280bf53c55",
+      "bytes": 156943,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "plate-top",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/plate-top.png",
+      "sha256": "7a02a8376a428a64ca1fa38d4ab8f7d3ae991aa05356d091ce13ee234ef5ef52",
+      "bytes": 145154,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "plate-top-picked",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/plate-top-picked.png",
+      "sha256": "93dea68632511fb9adb08219c53bed25b90a6ae7f706328a2e4f66a1827d3a3a",
+      "bytes": 205245,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "blank-top",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/blank-top.png",
+      "sha256": "a378b57e41013b68893ebe69c87d2fe4aee3131dcf0af38bf3057329b9a817da",
+      "bytes": 277961,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    },
+    {
+      "name": "plate-top-restored",
+      "path": "/Users/user/.codex/evidence/cad-plate-1644-c86e4657/baseline-005/plate-top-restored.png",
+      "sha256": "706b0ae97539e2c652906c2d083dd7eaddac3341263fd7b8af6875ab53b58b3d",
+      "bytes": 281536,
+      "canvas": {
+        "width": 2048,
+        "height": 1432,
+        "clientWidth": 1210,
+        "clientHeight": 716,
+        "webgl2": true,
+        "glError": 0
+      }
+    }
+  ],
+  "pageErrors": []
+}

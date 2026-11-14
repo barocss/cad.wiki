@@ -1,0 +1,246 @@
+{
+  "source_sha": "5b420f842687fa06ef4a47b13e4a4f8c80a950ea",
+  "date_kst": "2026-10-14",
+  "result": "PASS_BOUNDED",
+  "scope": "Render Editor point workspace: material copy, A translation reset, point-light duplicate",
+  "environment": {
+    "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "description": ""
+    },
+    "text": "BaroCSS\nLight workbench \u00b7 point\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nPoint light study\nFile loaded / download requested\nLight\nAdd point\nDuplicate light\nDisable light\nScene lights\n\n2 / 4 point\n\nPoint 1\npoint-1\nPoint 1 copy\npoint-2\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nPoint 1\nSelected authored light\nPoint light\npoint-1\nLabel\n Enabled\nPosition X\nPosition Y\nPosition Z\nLinear R\nLinear G\nLinear B\nRange\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 10\nWebGPU \u00b7 ready"
+  },
+  "adapter_probe_note": "Separate navigator.gpu.requestAdapter probe; actual app reports WebGPU ready.",
+  "product_code_edits": false,
+  "controlled_setup": {
+    "point_position": [
+      0,
+      -1,
+      0
+    ],
+    "range": 10,
+    "intensity": 0.35,
+    "ambient": 0,
+    "accepted_revision": 1
+  },
+  "cases": {
+    "material-copy": "Source B to destination A; stages at1, Apply2, Undo3, Redo4. Target material ID retained, revision0->1, source B unchanged; actual pixel difference confined to A.",
+    "reset": "Selected A origin-900->0; stages at4, Apply5, Undo6, Redo7. B and CAD/material/light/camera unchanged; pending Save excludes reset.",
+    "duplicate-light": "Point1 duplicated into draft Point2/Point1 copy at7, Apply8, Undo9, Redo10. Distinct ID and preserved numeric/enabled fields; original unchanged. Pending Save excludes second light."
+  },
+  "pixels": {
+    "material-copy": {
+      "changed_pixels": 12328,
+      "bbox": [
+        200,
+        198,
+        360,
+        285
+      ],
+      "canvas_size": [
+        756,
+        474
+      ],
+      "baseline_staged_undo_sha256": "539595f1905aa03839a177b27290b5723aa8f8a2bb64fa3256a7e89a3ff6bb42",
+      "applied_redo_sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "reset": {
+      "changed_pixels": 11535,
+      "bbox": [
+        200,
+        198,
+        436,
+        285
+      ],
+      "canvas_size": [
+        756,
+        474
+      ],
+      "baseline_staged_undo_sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2",
+      "applied_redo_sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "duplicate-light": {
+      "changed_pixels": 20220,
+      "bbox": [
+        300,
+        198,
+        556,
+        285
+      ],
+      "canvas_size": [
+        756,
+        474
+      ],
+      "baseline_staged_undo_sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec",
+      "applied_redo_sha256": "78d4aacc7e431c602719abb47b6f2eca7fb70f8caf3d8e08e0ee4eaa72782162"
+    }
+  },
+  "native_source_all_saved_states_equal": true,
+  "new_failure": null,
+  "console": "0 errors; WebGPU nonpreferred canvas-format extra-copy warning only",
+  "limits": [
+    "Point kind only; controlled illumination setup is part of this test.",
+    "Single host/browser and source-mode development consumer.",
+    "Initial reset rotation and scale already identity/unit; their nonidentity reset is untested.",
+    "No stale callbacks, maximum revision, four-light cap, file Open, device loss or performance qualification.",
+    "Actual saved files preserve accepted data; no manual OS file-picker or IME claim.",
+    "#1961 delayed Open bug remains a separate unresolved finding; Open not repeated here."
+  ],
+  "artifacts": {
+    "baseline.light-scene.json": {
+      "bytes": 3721,
+      "sha256": "d1d2e32b5bf3f5c53f59a5aa824163b96df828f8ca6b14b97550249ebe90dadd"
+    },
+    "console.log": {
+      "bytes": 466,
+      "sha256": "278d9ddfb756a36ec496294f6c50a97532ec8029c5233a8d44d2525b52b02256"
+    },
+    "duplicate-light-applied-canvas.png": {
+      "bytes": 11705,
+      "sha256": "78d4aacc7e431c602719abb47b6f2eca7fb70f8caf3d8e08e0ee4eaa72782162"
+    },
+    "duplicate-light-applied-page.png": {
+      "bytes": 89213,
+      "sha256": "099bdb523d5eb05ab3d2f1eafe173c76e3fff9113a8773b3642e2916e1b3afd4"
+    },
+    "duplicate-light-baseline-canvas.png": {
+      "bytes": 10552,
+      "sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "duplicate-light-baseline-page.png": {
+      "bytes": 88090,
+      "sha256": "25b4aff6935f1ca9d81a4d23c1fb95f430149ac1521c919cb41c66075efb788e"
+    },
+    "duplicate-light-redo-canvas.png": {
+      "bytes": 11705,
+      "sha256": "78d4aacc7e431c602719abb47b6f2eca7fb70f8caf3d8e08e0ee4eaa72782162"
+    },
+    "duplicate-light-redo-page.png": {
+      "bytes": 88273,
+      "sha256": "4237b1743604b10c2268249ce1963f0cafe97e2a1622aa6695d27ffffc57b94f"
+    },
+    "duplicate-light-staged-canvas.png": {
+      "bytes": 10552,
+      "sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "duplicate-light-staged-page.png": {
+      "bytes": 89756,
+      "sha256": "eee4a9cb72f5d0d29da66b322101494de4788f59b2f53d80b86f5566597b76d8"
+    },
+    "duplicate-light-undo-canvas.png": {
+      "bytes": 10552,
+      "sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "duplicate-light-undo-page.png": {
+      "bytes": 85390,
+      "sha256": "8860a3f41fb1b92747ecc1ff10636818a12c3c367455263d7a8a52e4cc5e587f"
+    },
+    "duplicate-pending.light-scene.json": {
+      "bytes": 3823,
+      "sha256": "b689b9776fbe98a7bd60d2624d7a8925aca64253f6605928a2aba4e4dd1e1d5f"
+    },
+    "duplicated-light.light-scene.json": {
+      "bytes": 3967,
+      "sha256": "3bad100a0de4389100c9955e0411d152279225c2ceb8362deef7b29de5686a0e"
+    },
+    "environment.json": {
+      "bytes": 1315,
+      "sha256": "637bba58c9571537c5e8f1dcdd1c65e92eee1b5a8479bcc07ec08f922c6c1618"
+    },
+    "material-baseline-canvas.png": {
+      "bytes": 13266,
+      "sha256": "539595f1905aa03839a177b27290b5723aa8f8a2bb64fa3256a7e89a3ff6bb42"
+    },
+    "material-baseline-page.png": {
+      "bytes": 109095,
+      "sha256": "bd0a83aad5be57b5c60023a4c97aa4a57718e1f19d4d4d9e70f968c2c73dde54"
+    },
+    "material-copy-applied-canvas.png": {
+      "bytes": 11408,
+      "sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "material-copy-applied-page.png": {
+      "bytes": 107132,
+      "sha256": "f75bfc6c1db087d124319dfa8374af8367d8fbe96571ad99a8fe41eb7323f1c0"
+    },
+    "material-copy-redo-canvas.png": {
+      "bytes": 11408,
+      "sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "material-copy-redo-page.png": {
+      "bytes": 106580,
+      "sha256": "823595f39c5fec89cdceedf8bd23a0d95b951d61e3d932c0a97e5e74ecbcdc70"
+    },
+    "material-copy-staged-canvas.png": {
+      "bytes": 13266,
+      "sha256": "539595f1905aa03839a177b27290b5723aa8f8a2bb64fa3256a7e89a3ff6bb42"
+    },
+    "material-copy-staged-page.png": {
+      "bytes": 114733,
+      "sha256": "4d4d045fe46dda9d2282dc61d8b3228e5591adcd15abb0014f6fe371983c5fd4"
+    },
+    "material-copy-undo-canvas.png": {
+      "bytes": 13266,
+      "sha256": "539595f1905aa03839a177b27290b5723aa8f8a2bb64fa3256a7e89a3ff6bb42"
+    },
+    "material-copy-undo-page.png": {
+      "bytes": 108450,
+      "sha256": "e8329bf06fc284c21b576b796d65aef85cd254bf69a6688a36c8cf341b045f77"
+    },
+    "material-copy.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "904a3674172b2fe94399f7b81143988a769968b19213956e701a5b62d8cf5db4"
+    },
+    "reset-applied-canvas.png": {
+      "bytes": 10552,
+      "sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "reset-applied-page.png": {
+      "bytes": 114840,
+      "sha256": "87d13224bcc73d5ad92a47cfac52632ae2b030c50f094fd75ad3f7407565513f"
+    },
+    "reset-baseline-canvas.png": {
+      "bytes": 11408,
+      "sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "reset-baseline-page.png": {
+      "bytes": 119904,
+      "sha256": "cbbabf3a91a191b2116c036834acbaa8fd34d92f75818dd2e58cbab9beaed1f7"
+    },
+    "reset-pending.light-scene.json": {
+      "bytes": 3827,
+      "sha256": "904a3674172b2fe94399f7b81143988a769968b19213956e701a5b62d8cf5db4"
+    },
+    "reset-redo-canvas.png": {
+      "bytes": 10552,
+      "sha256": "97f0a87d4a90586fd499515b8041e6736be5c4078978d33a13214fb9971a2fec"
+    },
+    "reset-redo-page.png": {
+      "bytes": 114908,
+      "sha256": "15f066d705809a004a7d3ffb9afbcb018a8868cada8b9184362ba4ffaf4f8e3f"
+    },
+    "reset-staged-canvas.png": {
+      "bytes": 11408,
+      "sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "reset-staged-page.png": {
+      "bytes": 120552,
+      "sha256": "52dca3c1467d3821115b25d8d572a86ea2d5e56a1eb96677956c5c5814ac2354"
+    },
+    "reset-undo-canvas.png": {
+      "bytes": 11408,
+      "sha256": "8d8a568a8919d82ec0bd3b5490d98b4d43ea659cf90e4594e001c9597c1d41a2"
+    },
+    "reset-undo-page.png": {
+      "bytes": 116285,
+      "sha256": "50f6899e68111fab51ab62d71bd31ba4f4475e63d694c3621401ac7d57299341"
+    },
+    "reset.light-scene.json": {
+      "bytes": 3823,
+      "sha256": "b689b9776fbe98a7bd60d2624d7a8925aca64253f6605928a2aba4e4dd1e1d5f"
+    }
+  }
+}

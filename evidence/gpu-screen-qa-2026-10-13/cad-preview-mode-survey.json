@@ -1,0 +1,68 @@
+{
+  "commit": "62affc3f5b001de0f72e71980a63fa55421517b6",
+  "browser": "Headless Chrome 147 / macOS Apple M3 Max",
+  "result": "10 CAD workspace modes visually captured; box edit tested separately",
+  "caveat": "First polygon-prism automated probe ended blank with GL 0x502 after the probe inspected hidden canvases. A fresh session and ordinary UI switch rendered it. This is an unqualified first probe, not a confirmed product defect.",
+  "modes": [
+    {
+      "mode": "revolve",
+      "image": "cad-preview-modes/revolve.png",
+      "image_sha256": "c74c9597b5ac6d53a23658703b927a8a904b094ae3b1384feb435ac88af6a8b7",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "surface",
+      "image": "cad-preview-modes/surface.png",
+      "image_sha256": "01e0fe0c88571f5918c80f988c6a1f0b71bee09c03fd075f44acfe13d64998e1",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "box",
+      "image": "cad-preview-modes/box.png",
+      "image_sha256": "da05d85e58f47b8b764d4d067db2fbda420de7e0ed10a37320fecdc8e4ee503c",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "polygon-prism",
+      "image": "cad-preview-modes/polygon-prism.png",
+      "image_sha256": "e50296cdc8871c41f682403094bc52ab123e26dc61de35486bc8a23f07ea8f3e",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "cutout-prism",
+      "image": "cad-preview-modes/cutout-prism.png",
+      "image_sha256": "59ad4fe1671b323d9fdbc28eaa92a2b44412698dd7ac9dc4bd29dd75095c864c",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "rectangle-features",
+      "image": "cad-preview-modes/rectangle-features.png",
+      "image_sha256": "889b9780665f68370b1f182922db8e1dcb4a021a12f4d36e0e00b9ce09933d57",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "circle-face",
+      "image": "cad-preview-modes/circle-face.png",
+      "image_sha256": "8956ae82cd4a075b62469720b620a74240043d8bb2a24e53a2eb96dfcf9bf720",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "circle-prism",
+      "image": "cad-preview-modes/circle-prism.png",
+      "image_sha256": "cc78618ce32ec4c0402208970af35020d8a7aec17b7031e74141453e4801ab5c",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "circle-features",
+      "image": "cad-preview-modes/circle-features.png",
+      "image_sha256": "8846ccf56d259daf6c53837a031dbcc5a3dcde541665c55bd934cda40edc0bb7",
+      "scope": "visual screen entry"
+    },
+    {
+      "mode": "driven-circle-features",
+      "image": "cad-preview-modes/driven-circle-features.png",
+      "image_sha256": "8245b811d8b1cf989fba7789aafad34f92c336d5ef814daf83768a69205f12a7",
+      "scope": "visual screen entry"
+    }
+  ]
+}

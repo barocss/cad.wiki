@@ -1,0 +1,131 @@
+{
+  "source_sha": "f7db10ea1fee31b7e1a450d25614cef9697a1743",
+  "date_kst": "2026-10-14",
+  "url": "http://127.0.0.1:52386/#/model",
+  "environment": {
+    "text": "\u2190 Projects\nbarocss\nModel a part\nCAD model \u00b7 mm\nDESIGN\nModeling\nMODEL\nCREATE\nMODIFY\nINSPECT\nFILE\nSelect a sketch or feature in the Browser\nBROWSER\nModel a part\nFeatures\n5\nSketch 01\nExtrude 01\nSketch 02\nExtrude 02\nDifference 01\nOutputs\n3\npart\nplate\ntool\nSelected part face \u00b7 approximate face selection\nInspect selection\nOutput bodies\npart\n5888 / 1 mm\u00b3\nplate\n6144 / 1 mm\u00b3\ntool\n256 / 1 mm\u00b3\nSelected part face\n\nNative orthogonal body m4_body0; generated panel m4_p23; source m4_s23, model parametric_face, surface m4_sf23. Contributing operand faces: b: m4b_src/m4b_gf4 (m4b_f4, m4b_s4). This is an approximate triangle hit with copied native lineage.\n\nHistory 3 / 3. Unsupported geometry or ambiguous edge selection is refused; the accepted model stays intact.\n\nSelect a feature to choose its next command\nFeature order \u00b7 read-only\nHistory 3 / 3\nAccepted model\nModel \u00b7 XYZ \u00b7 mm",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "webgl": {
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+      "error": 0
+    }
+  },
+  "product_code_edits": false,
+  "result": "PASS_BOUNDED_FOR_FACE_SELECTION; VISUAL_SHADING_UNRESOLVED",
+  "measurements": {
+    "6": {
+      "plate": 151,
+      "no hit": 7,
+      "wall-x": 12,
+      "wall-y": 34
+    },
+    "2": {
+      "plate": 151,
+      "no hit": 7,
+      "wall-x": 7,
+      "wall-y": 15,
+      "floor": 24
+    }
+  },
+  "raw_canvas_before_drag_wheel_sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b",
+  "face_interpretation": "Pinned box-shell.ts face order:0 X-min,3 Y-max,4 Z-min. Saved depth6 recipe has tool origin[8,8,2],sides[16,8,6]. Depth2 moves tool floor toZ6. The source mapping interprets actual UI lineage; not independent numerical certification.",
+  "points": {
+    "deep_x_wall": [
+      720,
+      340
+    ],
+    "deep_y_wall": [
+      760,
+      380
+    ],
+    "shallow_x_wall": [
+      730,
+      330
+    ],
+    "shallow_y_wall": [
+      740,
+      340
+    ],
+    "shallow_floor": [
+      730,
+      350
+    ]
+  },
+  "observations": [
+    "Depth6: two tool-contributed walls selectable; no floor hit in204 dense samples.",
+    "Depth2:12->7 X-wall samples,34->15 Y-wall samples,24 floor samples; UI volume5888/history3/3.",
+    "Undo restores depth6/5376/history2/3.",
+    "Canvas raw PNG bytes identical across drag and wheel; screenshot overlays can change due selection text and scrolling.",
+    "Existing #1867/#1826 cavity appearance gate remains open: flat fill hides interior shape.",
+    "First coarse sampling attempt stalled while waiting for absent detail locator; discarded and browser restarted. Completed sampling uses immediate read-only DOM observation."
+  ],
+  "limits": [
+    "Approximate triangle picking, not certified measurement.",
+    "Map shows sampled screen positions and source lineage; it is a diagnostic diagram, not modified product pixels.",
+    "Depth6 floor is unproven by these samples; no inference that geometry is absent.",
+    "No code changes, custom renderer, runtime camera setter or CSS relighting.",
+    "One browser/host, no physical device-loss or performance proof."
+  ],
+  "artifacts": {
+    "canvas-after-drag.png": {
+      "bytes": 39905,
+      "sha256": "62010ba3ca51eb27e03a5539087cd75b9098ff209e5fe243bc3ff48c2102e489"
+    },
+    "canvas-after-wheel.png": {
+      "bytes": 39843,
+      "sha256": "72ef4ce2ae831d1dc5eed6682962c786436cefd6317239aeaea9173f4b275f04"
+    },
+    "canvas-before.png": {
+      "bytes": 39877,
+      "sha256": "fed551f3128431fcba2b5ea9512a01f0d4525ea0de95e36806bc9d14445f757a"
+    },
+    "deep-x-wall.png": {
+      "bytes": 78351,
+      "sha256": "fb7d0bf3c107138138207673ec49079818cf650a63b33dcc4d4225a4c820e19f"
+    },
+    "deep-y-wall.png": {
+      "bytes": 78250,
+      "sha256": "1536edc2c82cd2e5120b919c3fec682f45bc53d0371499716cd9528ec336b8b4"
+    },
+    "dense-picks.json": {
+      "bytes": 58917,
+      "sha256": "555ed16d2230cf6c4fa30e2e365bfa32dbc51504d51c09c0fba5391ef3de3345"
+    },
+    "measured-face-map.png": {
+      "bytes": 35445,
+      "sha256": "7c0fb3c73b99b6cf415237a31e908ea9c0524b136a73afee383e60c0649249d1"
+    },
+    "pick-grid.json": {
+      "bytes": 12774,
+      "sha256": "c72e65117eeb30864836427b888f37e6e4fa7425d6ad9abb4bf7be61ef160558"
+    },
+    "raw-canvas-before.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "raw-canvas-drag.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "raw-canvas-wheel.png": {
+      "bytes": 14083,
+      "sha256": "38c568321e4c7026667bf96c9ef0604273ef02f2634491cd0258821ffafb3d4b"
+    },
+    "shallow-floor.png": {
+      "bytes": 78263,
+      "sha256": "acde8708ab025ecf9a4c8248740688064e7af50ef0207ffae66689e2d3d4f45c"
+    },
+    "shallow-picks.json": {
+      "bytes": 58932,
+      "sha256": "0de6fc43439f177dc0f76eabf8dceedef533fb2067ba75eed4fc4b954e2c0188"
+    },
+    "shallow-x-wall.png": {
+      "bytes": 78525,
+      "sha256": "b54a55dabd8ab22c1645faf7966e5c4c562c1b472c84d3ad27cff304f971b213"
+    },
+    "shallow-y-wall.png": {
+      "bytes": 78421,
+      "sha256": "a572fe89d68c285580bd092509b4c3190a854e3469475efb9450cd26e179d441"
+    }
+  }
+}

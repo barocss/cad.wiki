@@ -1,0 +1,30 @@
+{
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "device": "",
+    "description": ""
+  },
+  "status": [
+    "Draft discarded.",
+    "Accepted 2",
+    "WebGPU \u00b7 ready"
+  ],
+  "canvas": [
+    {
+      "width": 960,
+      "height": 600,
+      "rect": {
+        "x": 202,
+        "y": 185.75,
+        "width": 756,
+        "height": 472.5,
+        "top": 185.75,
+        "right": 958,
+        "bottom": 658.25,
+        "left": 202
+      }
+    }
+  ]
+}

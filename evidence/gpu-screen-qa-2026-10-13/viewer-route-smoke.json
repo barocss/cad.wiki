@@ -1,0 +1,327 @@
+{
+  "format": "barocss-gpu-screen-smoke",
+  "version": 0,
+  "developCommit": "62affc3f5b001de0f72e71980a63fa55421517b6",
+  "browser": "Headless Chrome 147 on macOS Apple M3 Max",
+  "scope": "route mount plus one WebGL2 readback; no edit, file, lifecycle or release acceptance",
+  "routes": [
+    {
+      "route": "viewer-assembly-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 1333,
+      "status": [
+        "Choice: 4 of 6 original instances; Apply accepts 1\u20134.",
+        "Ready: four selected instances from six original native instances, revision0."
+      ],
+      "screenshot": "viewer-routes/viewer-assembly-scene.png"
+    },
+    {
+      "route": "viewer-clear",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        400
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 0,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-clear.png"
+    },
+    {
+      "route": "viewer-cloth-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 228484,
+      "status": [
+        "Ready: genuine Physics step0, original qualified Surface, scale0.0013. Run proof when ready."
+      ],
+      "screenshot": "viewer-routes/viewer-cloth-scene.png"
+    },
+    {
+      "route": "viewer-curve-length",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 314,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-curve-length.png"
+    },
+    {
+      "route": "viewer-curve-scene",
+      "webgl2": true,
+      "backingPixels": [
+        720,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 25235,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-curve-scene.png"
+    },
+    {
+      "route": "viewer-document",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 921,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-document.png"
+    },
+    {
+      "route": "viewer-fluid-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 0,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-fluid-scene.png"
+    },
+    {
+      "route": "viewer-mixed-depth-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 29584,
+      "status": [
+        "Ready: original Sphere scene units, one rational original native Surface at0.001scene units/mm, translated behind Sphere."
+      ],
+      "screenshot": "viewer-routes/viewer-mixed-depth-scene.png"
+    },
+    {
+      "route": "viewer-mixed-material",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 13702,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-mixed-material.png"
+    },
+    {
+      "route": "viewer-model-set",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 5248,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-model-set.png"
+    },
+    {
+      "route": "viewer-model-set-urls",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 5248,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-model-set-urls.png"
+    },
+    {
+      "route": "viewer-motion-scene",
+      "webgl2": true,
+      "backingPixels": [
+        720,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 33067,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-motion-scene.png"
+    },
+    {
+      "route": "viewer-motion-transition",
+      "webgl2": true,
+      "backingPixels": [
+        720,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 33067,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-motion-transition.png"
+    },
+    {
+      "route": "viewer-multi-material",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 24623,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-multi-material.png"
+    },
+    {
+      "route": "viewer-native-bounds",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 17566,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-native-bounds.png"
+    },
+    {
+      "route": "viewer-native-scene-replacement",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 707,
+      "status": [
+        "No file choice.",
+        "No local file is accepted.",
+        "No IGES file choice.",
+        "No IGES file is accepted.",
+        "Current accepted document document_gpu_v2 \u00b7 revision 5 \u00b7 0 Surface materials \u00b7 constructor/default light",
+        "Select a visible original native Surface or Curve to frame.",
+        "Ready: revision5 original two-asset document, four posed bodies, three visible, exact saved camera."
+      ],
+      "screenshot": "viewer-routes/viewer-native-scene-replacement.png"
+    },
+    {
+      "route": "viewer-object-tree",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 422,
+      "status": [
+        "Loaded document revision 5."
+      ],
+      "screenshot": "viewer-routes/viewer-object-tree.png"
+    },
+    {
+      "route": "viewer-qualified-face-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 44135,
+      "status": [
+        "Select the first original point.",
+        "Select the first original angle point.",
+        "Select the first original normal point.",
+        "Showing 30 of 30 original geometries across 6 of 6 sources.",
+        "Select an original Surface or Curve for its parent Face color.",
+        "Original Faces ready. Inspect a current source from its row."
+      ],
+      "screenshot": "viewer-routes/viewer-qualified-face-scene.png"
+    },
+    {
+      "route": "viewer-scene",
+      "webgl2": true,
+      "backingPixels": [
+        720,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 33067,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-scene.png"
+    },
+    {
+      "route": "viewer-selected-uniform-curve-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 202,
+      "status": [
+        "Ready: complete four-object mixed source, only primary_quintic displayed with129 observations."
+      ],
+      "screenshot": "viewer-routes/viewer-selected-uniform-curve-scene.png"
+    },
+    {
+      "route": "viewer-shell-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 9926,
+      "status": [
+        "Loading original native graphs\u2026"
+      ],
+      "screenshot": "viewer-routes/viewer-shell-scene.png"
+    },
+    {
+      "route": "viewer-surface-area",
+      "webgl2": true,
+      "backingPixels": [
+        800,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 34222,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-surface-area.png"
+    },
+    {
+      "route": "viewer-surface-material",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 17885,
+      "status": [],
+      "screenshot": "viewer-routes/viewer-surface-material.png"
+    },
+    {
+      "route": "viewer-uniform-curve-scene",
+      "webgl2": true,
+      "backingPixels": [
+        640,
+        480
+      ],
+      "glError": 0,
+      "nonBackgroundPixelCount": 202,
+      "status": [
+        "Ready: original primary quintic,129 uniform observations. Native point queries remain original."
+      ],
+      "screenshot": "viewer-routes/viewer-uniform-curve-scene.png"
+    }
+  ]
+}

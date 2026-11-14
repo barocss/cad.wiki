@@ -1,0 +1,156 @@
+{
+  "schema": "cad-1653-physical-evidence-manifest-v1",
+  "head": "c997a35b7daaeacdee958920b47f50a529dcfd60",
+  "node": "v22.22.0",
+  "browser": "155.0.8059.40",
+  "result": "PASSED_BROWSER",
+  "sourceAndBuild": {
+    "worktree": "/tmp/barocss-1653-physical",
+    "cleanAtStart": true,
+    "commands": [
+      "pnpm install --frozen-lockfile",
+      "pnpm --filter @barocss/cad build:library",
+      "pnpm --filter @barocss/cad-editor build:library",
+      "pnpm --filter @barocss/cad-editor-app build"
+    ],
+    "allExit0": true
+  },
+  "observed": {
+    "baselineVolumeMM3": 5632,
+    "throughWindowVolumeMM3": 5120,
+    "centerPixelDepth4": [
+      149,
+      200,
+      231
+    ],
+    "centerPixelDepth8": [
+      44,
+      53,
+      63
+    ],
+    "changedCanvasPixels": 28137,
+    "webgl2AndZeroError": true,
+    "physicalDownloadBytes": 762,
+    "physicalDownloadSHA256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae",
+    "freshOpenAndDepth5ReeditVolumeMM3": 5504,
+    "pageErrors": []
+  },
+  "firstFailure": "first-failure/receipt.json: driver used the top-entry pocket label for toolY; corrected only the external evidence driver and reran; no product source edits",
+  "limits": [
+    "The UI exposes Top and Isometric views only; the depth-4 underside recess has no direct below-surface pixel view in this run. Its volume/source and top-face pick are observed, but its underside floor/walls remain native/CPU evidence.",
+    "File chooser was automated by Playwright with downloaded disk bytes; no manual operating-system dialog interaction.",
+    "Screenshots and center-pick are physical browser evidence, not a numerical native-geometry certificate."
+  ],
+  "files": [
+    {
+      "path": "compare-pixels.py",
+      "bytes": 3063,
+      "sha256": "b9b63fddb5bb9084f72258179decdcd1a4d2c99fb0a4ebe999597ff23b6e8e14"
+    },
+    {
+      "path": "driver.mjs",
+      "bytes": 16825,
+      "sha256": "43b410b94309c4b2c359f05949f10c3a9d7defa898cf9c0498faad49937c0be1"
+    },
+    {
+      "path": "first-failure/failure.png",
+      "bytes": 73910,
+      "sha256": "977064e98cb37ae59ac11ae48e18dd72d07ef172d317c12c92d2838036ca93e2"
+    },
+    {
+      "path": "first-failure/receipt.json",
+      "bytes": 4650,
+      "sha256": "d09c4cf078d225c907e5c6a7b1d15996f0d16d74695d22951a00fef8e51eee59"
+    },
+    {
+      "path": "run/cold-reedit-5-canvas.png",
+      "bytes": 27074,
+      "sha256": "0d1a9df4a54ec456b63740ee4204553147e87619c2bcb049623f9ead4849f7d0"
+    },
+    {
+      "path": "run/cold-reedit-5.png",
+      "bytes": 65941,
+      "sha256": "f078f66c3c7a56711bb7d468480f6b925a976cfe611c843259b506b3e363a470"
+    },
+    {
+      "path": "run/depth-4-baseline-canvas.png",
+      "bytes": 26886,
+      "sha256": "9f6152106d6493322702b1b6f9185b02dc53c3559747e5cbab4d4b52cf5358cc"
+    },
+    {
+      "path": "run/depth-4-baseline.png",
+      "bytes": 65677,
+      "sha256": "440150eb9936854645ebcc6f41877c6bea70ce40991837706c8de7abd977c898"
+    },
+    {
+      "path": "run/depth-4-source.cad.json",
+      "bytes": 762,
+      "sha256": "dac7b3c5b7c2e67d7783439ba0ec0957f7a434c62a74502bf47ce919c10a4e02"
+    },
+    {
+      "path": "run/depth-4-top-canvas.png",
+      "bytes": 23308,
+      "sha256": "ce2ed86db43673d70f2625968c59a557b02edc7b01ea81104cba14300593de50"
+    },
+    {
+      "path": "run/depth-4-top.png",
+      "bytes": 62012,
+      "sha256": "cb90b68e70e3fee7b3e29cb1c5e19676bdf0084cc28bd49eedb5bed14684052f"
+    },
+    {
+      "path": "run/depth-8-source.cad.json",
+      "bytes": 762,
+      "sha256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "path": "run/depth-8-window-canvas.png",
+      "bytes": 23520,
+      "sha256": "11826a99044f34f219e7a2ae3dbae3af505c66f2950230b21e7c4e24f513c14a"
+    },
+    {
+      "path": "run/depth-8-window.png",
+      "bytes": 62298,
+      "sha256": "17aca25c0fd9a9573011e58e5604daf88a0ed253b48c630643cda925810b1fba"
+    },
+    {
+      "path": "run/failure.png",
+      "bytes": 73910,
+      "sha256": "977064e98cb37ae59ac11ae48e18dd72d07ef172d317c12c92d2838036ca93e2"
+    },
+    {
+      "path": "run/fresh-reedit-depth-5.cad.json",
+      "bytes": 762,
+      "sha256": "3e7fd7fbd32ed48564c4bfac898a065abdef925250068dcd1bf76ecb82a35fac"
+    },
+    {
+      "path": "run/part.cad.json",
+      "bytes": 762,
+      "sha256": "e0acf8108f7ac0306ae1ced45b87ab840c9608c47e43f4c4cb9c8d68272a1aae"
+    },
+    {
+      "path": "run/pixel-comparison.json",
+      "bytes": 1800,
+      "sha256": "4243fb95edbb2273de298b546f9cfcf717a26039ef433e8060579c1b76f8ac1d"
+    },
+    {
+      "path": "run/receipt.json",
+      "bytes": 6589,
+      "sha256": "010d8e2aed3828cd7940d39d69de7906a03267710b56371a0b7e5fad31ae24d5"
+    },
+    {
+      "path": "run/refused-two-body-canvas.png",
+      "bytes": 29799,
+      "sha256": "08d73cf5125ab98dbcc562de1e46c4bc0e82007119c7d12acb649856848c5c17"
+    },
+    {
+      "path": "run/refused-two-body.png",
+      "bytes": 70786,
+      "sha256": "1aee13e8ec21d725e0e23fae76f94dfbefc0a3068da1b39a971816b0209b9c78"
+    },
+    {
+      "path": "run/server.log",
+      "bytes": 73,
+      "sha256": "7d6dd59cdb5d7d1f2e2479dc37adb7d1c6642264052882bc7a0f94781ae72ca0"
+    }
+  ]
+}

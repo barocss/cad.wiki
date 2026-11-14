@@ -1,0 +1,650 @@
+{
+  "ok": true,
+  "issue": 1375,
+  "head": "a82d8a994d7c40fcd474b7f0a365a7c9aaa8f9dd",
+  "mode": "compiled-package-real-chromium-webgl2-fixed-driver",
+  "url": "http://127.0.0.1:53209/",
+  "node": "v22.22.0",
+  "browserVersion": "155.0.8059.40",
+  "packageDist": {
+    "path": "/Users/user/.codex/worktrees/gpu-1375-material-determinism/barocss/packages/barocss-gpu/dist/index.js",
+    "sha256": "1353646cf2d8aa5fbf18c6b067993b223febcfc8f76435dd43432e550e963a7d",
+    "bytes": 1452208
+  },
+  "frame": {
+    "path": "/Users/user/.barocss-ai/v3/evidence-primitive-complete-mount-gpu/flow.first/ordinary-source.original-frame.json",
+    "sha256": "58aa98f76ee25552d515e10b9795e5c0f0b66480887ec5cb904118a1fd2eb2c7",
+    "bytes": 7645
+  },
+  "savedMaterials": {
+    "path": "/Users/user/.barocss-ai/v3/evidence-primitive-complete-mount-gpu/flow.first/ordinary-source.original-materials.json",
+    "sha256": "863c2719f480099139e1b3e4ec82dc226be59f6742e5ba7a5b01ce944ac287cf",
+    "entries": 2
+  },
+  "previousFailingReceipt": {
+    "path": "/tmp/barocss-1375-compiled-proof-20261014213927/compiled-result.json",
+    "sha256": "3fbaae4aa88a1963da2dbc682f65c5582d9466668b891f18e6ac4dd96e336bcf",
+    "preserved": true
+  },
+  "namespace": [
+    "AuthoredMaterialEvaluationDiagnosticCode",
+    "AuthoredMaterialEvaluationError",
+    "AxisBoxBooleanBufferError",
+    "BooleanShellRenderer",
+    "BooleanShellSceneRenderer",
+    "DirectionalLightShaderSourceError",
+    "EngineCameraRayDiagnosticCode",
+    "EngineCameraRayError",
+    "EngineLightingBindingsDiagnosticCode",
+    "EngineLightingBindingsError",
+    "EngineMaterialBindingsDiagnosticCode",
+    "EngineMaterialBindingsError",
+    "EngineOpacityBindingsDiagnosticCode",
+    "EngineOpacityBindingsError",
+    "EngineRaycastDiagnosticCode",
+    "EngineRaycastError",
+    "EngineRotationClipDiagnosticCode",
+    "EngineRotationClipError",
+    "EngineScaleClipDiagnosticCode",
+    "EngineScaleClipError",
+    "EngineSceneDiagnosticCode",
+    "EngineSceneError",
+    "EngineSceneFrustumDiagnosticCode",
+    "EngineSceneFrustumError",
+    "EngineSceneRenderer",
+    "EngineTextureBindingsDiagnosticCode",
+    "EngineTextureBindingsError",
+    "EngineTransformClipDiagnosticCode",
+    "EngineTransformClipError",
+    "EngineTranslationClipDiagnosticCode",
+    "EngineTranslationClipError",
+    "EngineUVTextureMaterialBindingsDiagnosticCode",
+    "EngineUVTextureMaterialBindingsError",
+    "EngineUVWebGPUDiagnosticCode",
+    "EngineUVWebGPUError",
+    "GPUError",
+    "GPU_LIMITS",
+    "MeshMaterialError",
+    "MeshRenderer",
+    "MeshSceneRenderer",
+    "MeshViewport",
+    "MixedDepthError",
+    "MixedDepthRenderer",
+    "MultiSurfaceWebGPUDiagnosticCode",
+    "MultiSurfaceWebGPUError",
+    "NativeDirectionalLightProgramWGSLError",
+    "NativeDirectionalLightWebGPUDiagnosticCode",
+    "NativeDirectionalLightWebGPUError",
+    "NativeDirectionalLightsDiagnosticCode",
+    "NativeDirectionalLightsError",
+    "NativePointLightProgramWGSLError",
+    "NativePointLightWebGPUDiagnosticCode",
+    "NativePointLightWebGPUError",
+    "NativePointLightsDiagnosticCode",
+    "NativePointLightsError",
+    "NativeSurfaceUV01BindingError",
+    "NativeSurfaceUV01FrameDiagnosticCode",
+    "NativeSurfaceUV01FrameError",
+    "NativeSurfaceUV01GeometryError",
+    "NativeSurfaceUV01ShaderSourceError",
+    "NativeSurfaceUV01WebGPUDiagnosticCode",
+    "NativeSurfaceUV01WebGPUError",
+    "PrimitiveBackendDiagnosticCode",
+    "PrimitiveBackendError",
+    "PrimitiveSceneRecoveryError",
+    "PrimitiveSceneRenderer",
+    "PrimitiveSceneRendererV1",
+    "PrimitiveSceneRendererV2",
+    "PrimitiveViewport",
+    "QualifiedFaceSceneError",
+    "QualifiedFaceSceneRenderer",
+    "SceneError",
+    "SceneParameterSourceError",
+    "SceneRenderer",
+    "SourceSceneBoundsDiagnosticCode",
+    "SourceSceneBoundsError",
+    "TriangleGeometryDiagnosticCode",
+    "TriangleGeometryError",
+    "UniformCurvePreviewError",
+    "compileAffineSceneSource",
+    "compileArithmeticAffineSceneSource",
+    "compileConditionalAffineSceneSource",
+    "compileDiscreteMeshMaterial",
+    "compileEngineUVMaterial",
+    "compileEngineUVRepeatingMaterial",
+    "compileEngineUVTextureMaterial",
+    "compileFiniteRepeatAffineSceneSource",
+    "compileGeneratedAffineSceneSource",
+    "compileGpu",
+    "compileMeshMaterial",
+    "compileMultiplicativeAffineSceneSource",
+    "compileNativeSurfaceUV01Material",
+    "compileOptionalRepeatedAffineSceneSource",
+    "compileParameterizedAffineSceneSource",
+    "compileScene",
+    "engineSceneWGSL",
+    "evaluateAuthoredMaterial",
+    "evaluateDiscreteAuthoredMaterial",
+    "lowerDiscreteMeshMaterial",
+    "lowerEngineUVMaterial",
+    "lowerEngineUVRepeatingMaterial",
+    "lowerEngineUVTextureMaterial",
+    "lowerEngineUVTextureMaterialWGSL",
+    "lowerEngineUVTextureProgramWGSL",
+    "lowerMeshMaterial",
+    "lowerMeshMaterialWGSL",
+    "lowerNativeSurfaceUV01Material",
+    "lowerNativeSurfaceUV01MaterialWGSL",
+    "lowerNativeSurfaceUV01ProgramWGSL",
+    "mountBooleanShell",
+    "mountBooleanShellScene",
+    "mountEngineScene",
+    "mountEngineUVTextureWebGPUViewport",
+    "mountMesh",
+    "mountMeshScene",
+    "mountMeshViewport",
+    "mountMixedDepthScene",
+    "mountMultiSurfaceWebGPUViewport",
+    "mountNativeDirectionalLightWebGPUViewport",
+    "mountNativePointLightWebGPUViewport",
+    "mountNativeSurfaceUV01WebGPUViewport",
+    "mountPrimitiveBackendViewport",
+    "mountPrimitiveScene",
+    "mountPrimitiveSceneFrame",
+    "mountPrimitiveSceneV1",
+    "mountPrimitiveSceneV2",
+    "mountPrimitiveViewport",
+    "mountPrimitiveViewportFrame",
+    "mountQualifiedFaceScene",
+    "mountScene",
+    "parseScene",
+    "prepareAxisBoxBooleanBuffers",
+    "prepareBooleanShellBuffers",
+    "prepareBoxGeometry",
+    "prepareCamera",
+    "prepareCapsuleGeometry",
+    "prepareConeGeometry",
+    "prepareCoplanarBooleanBuffers",
+    "prepareCylinderGeometry",
+    "prepareEngineCameraRay",
+    "prepareEngineDrawBatches",
+    "prepareEngineLightingBindings",
+    "prepareEngineMaterialBindings",
+    "prepareEngineOpacityBindings",
+    "prepareEngineScene",
+    "prepareEngineSceneFrustum",
+    "prepareEngineTextureBindings",
+    "prepareEngineUVMaterialBindings",
+    "prepareEngineUVRepeatingMaterialBindings",
+    "prepareEngineUVTextureMaterialBindings",
+    "prepareEngineWebGPUFrame",
+    "prepareKernelFacePreview",
+    "prepareMesh",
+    "prepareMixedDepthFrame",
+    "prepareNativeDirectionalLightProgramWGSL",
+    "prepareNativeDirectionalLightShaderSource",
+    "prepareNativeDirectionalLights",
+    "prepareNativePointLightProgramWGSL",
+    "prepareNativePointLights",
+    "prepareNativeSurfaceUV01Frame",
+    "prepareNativeSurfaceUV01Geometry",
+    "prepareNativeSurfaceUV01MaterialBinding",
+    "prepareNativeSurfaceUV01ShaderSource",
+    "preparePlaneGeometry",
+    "preparePrimitiveSceneFrame",
+    "prepareQualifiedFaceScene",
+    "prepareRoundedBoxGeometry",
+    "prepareSelectedUniformCurvePreview",
+    "prepareSourceSceneBounds",
+    "prepareSphereGeometry",
+    "prepareTorusGeometry",
+    "prepareTriangleGeometry",
+    "prepareTriangleGeometryWithNormals",
+    "prepareUniformCurvePreview",
+    "prepareWebGPUPrimitiveFrame",
+    "raycastEngineScene",
+    "resolveKernelFaceReference",
+    "sampleEngineRotationClip",
+    "sampleEngineScaleClip",
+    "sampleEngineTransformClip",
+    "sampleEngineTranslationClip",
+    "validateDiscreteMeshMaterialIR",
+    "validateEngineUVMaterialIR",
+    "validateEngineUVRepeatingMaterialIR",
+    "validateEngineUVTextureMaterialIR",
+    "validateMeshCamera",
+    "validateMeshMaterialIR",
+    "validateMeshOptions",
+    "validateNativeSurfaceUV01MaterialIR",
+    "validatePreviewPacket",
+    "validateSelectedUniformCurvePreview",
+    "validateUniformCurvePreview"
+  ],
+  "cases": {
+    "exactOriginalMount": {
+      "passed": true,
+      "entries": 2,
+      "materials": 2
+    },
+    "strictOriginalFile": {
+      "passed": true,
+      "mismatches": [],
+      "preflight": {
+        "passed": true,
+        "entries": 2,
+        "materials": 2,
+        "bufferBytes": 1584
+      },
+      "targetReads": 0
+    },
+    "firstCompleteFrame": {
+      "className": "PrimitiveSceneRendererV2",
+      "getContextCalls": 1,
+      "entries": 2,
+      "materials": 2,
+      "frameMaterials": 2,
+      "resources": {
+        "Buffer": {
+          "live": 6,
+          "created": 6,
+          "deleted": 0,
+          "peak": 6
+        },
+        "Program": {
+          "live": 2,
+          "created": 2,
+          "deleted": 0,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 2,
+          "created": 2,
+          "deleted": 0,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Renderbuffer": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      },
+      "pixels": {
+        "length": 307200,
+        "nonBackground": 76800,
+        "leftColorSum": [
+          572784,
+          781647,
+          1104177
+        ],
+        "rightColorSum": [
+          735282,
+          885891,
+          1147101
+        ]
+      },
+      "glError": 0
+    },
+    "dispose": {
+      "resources": {
+        "Buffer": {
+          "live": 0,
+          "created": 6,
+          "deleted": 6,
+          "peak": 6
+        },
+        "Program": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Renderbuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      },
+      "deleteOrder": [
+        "Shader",
+        "Shader",
+        "Shader",
+        "Shader",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Program",
+        "Program",
+        "Framebuffer",
+        "Renderbuffer",
+        "Texture"
+      ],
+      "glError": 0
+    },
+    "malformedPrePresentation": {
+      "targetReads": 0,
+      "errorName": "GPUError",
+      "message": "Material must reference a candidate-scene Surface",
+      "code": null,
+      "cause": null
+    },
+    "lateAllocationFailure": {
+      "errorName": "GPUError",
+      "message": "Cannot allocate primitive scene frame",
+      "code": null,
+      "cause": null,
+      "resources": {
+        "Buffer": {
+          "live": 0,
+          "created": 6,
+          "deleted": 6,
+          "peak": 6
+        },
+        "Program": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 0,
+          "created": 0,
+          "deleted": 0,
+          "peak": 0
+        },
+        "Renderbuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      },
+      "deleteOrder": [
+        "Shader",
+        "Shader",
+        "Shader",
+        "Shader",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Program",
+        "Program",
+        "Framebuffer",
+        "Renderbuffer"
+      ],
+      "glError": 0
+    },
+    "firstPresentationFailure": {
+      "errorName": "GPUError",
+      "message": "WebGL2 error 0x502",
+      "code": null,
+      "cause": null,
+      "resources": {
+        "Buffer": {
+          "live": 0,
+          "created": 6,
+          "deleted": 6,
+          "peak": 6
+        },
+        "Program": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Renderbuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      },
+      "deleteOrder": [
+        "Shader",
+        "Shader",
+        "Shader",
+        "Shader",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Buffer",
+        "Buffer",
+        "Buffer",
+        "VertexArray",
+        "Program",
+        "Program",
+        "Framebuffer",
+        "Renderbuffer",
+        "Texture"
+      ],
+      "glError": 1282
+    },
+    "contextUnavailable": {
+      "errorName": "GPUError",
+      "message": "WebGL2 is unavailable",
+      "code": null,
+      "cause": null,
+      "getContextCalls": 1
+    },
+    "contextLoss": {
+      "isContextLost": true,
+      "errorName": "GPUError",
+      "message": "WebGL2 context is lost; mount a new renderer",
+      "code": null,
+      "cause": null,
+      "disposeError": null,
+      "resources": {
+        "Buffer": {
+          "live": 6,
+          "created": 6,
+          "deleted": 0,
+          "peak": 6
+        },
+        "Program": {
+          "live": 2,
+          "created": 2,
+          "deleted": 0,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 2,
+          "created": 2,
+          "deleted": 0,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Renderbuffer": {
+          "live": 1,
+          "created": 1,
+          "deleted": 0,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      }
+    },
+    "duplicateOwner": {
+      "errorName": "GPUError",
+      "message": "Canvas already has a live complete primitive mount",
+      "code": null,
+      "cause": null,
+      "resources": {
+        "Buffer": {
+          "live": 0,
+          "created": 6,
+          "deleted": 6,
+          "peak": 6
+        },
+        "Program": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "VertexArray": {
+          "live": 0,
+          "created": 2,
+          "deleted": 2,
+          "peak": 2
+        },
+        "Framebuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Texture": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Renderbuffer": {
+          "live": 0,
+          "created": 1,
+          "deleted": 1,
+          "peak": 1
+        },
+        "Shader": {
+          "live": 0,
+          "created": 4,
+          "deleted": 4,
+          "peak": 2
+        }
+      }
+    }
+  },
+  "acceptance": {
+    "strictOriginalFile": true,
+    "firstCompleteTwoAssetMaterialFrame": true,
+    "malformedPrePresentationRefusal": true,
+    "lateAllocationCleanup": true,
+    "firstPresentationCleanup": true,
+    "contextUnavailable": true,
+    "contextLoss": true,
+    "normalDisposeCleanup": true,
+    "console0": true
+  },
+  "finalConsoleErrors": [],
+  "screenshots": {
+    "first": {
+      "path": "/tmp/barocss-1375-material-fix-proof-20261014220229/proof/compiled-first-frame-fixed.png",
+      "sha256": "52362b6a1b12934f4ffa39ffb46558bd801981c7e83317d5330633cdfcb56d43"
+    },
+    "page": {
+      "path": "/tmp/barocss-1375-material-fix-proof-20261014220229/proof/compiled-page-fixed.png",
+      "sha256": "52362b6a1b12934f4ffa39ffb46558bd801981c7e83317d5330633cdfcb56d43"
+    }
+  }
+}

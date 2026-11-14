@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:52387/material.html?workbench=lights",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+  "adapter": {
+    "vendor": "apple",
+    "architecture": "metal-3",
+    "description": ""
+  },
+  "text": "BaroCSS\nLight workbench \u00b7 point\nFile\nBack to materials\nNew directional\nNew point\nHelp\nImport legacy Native scene\nOpen\nSave accepted\nPoint light study\nFile loaded / download requested\nLight\nAdd point\nDuplicate light\nDisable light\nScene lights\n\n2 / 4 point\n\nPoint 1\npoint-1\nPoint 1 copy\npoint-2\nScene bodies\n\nChoose a row or click a visible body in the Canvas to edit its display transform and existing material.\n\nSurface A\nbody_preview_a\nSurface B\nbody_preview_b\nOrbit\nPan\n+\n\u2212\nFrame selected\nFrame all\nScene camera\nSet scene camera\nScene view\nBody\nLight\nCamera\nScene\nPoint 1\nSelected authored light\nPoint light\npoint-1\nLabel\n Enabled\nPosition X\nPosition Y\nPosition Z\nLinear R\nLinear G\nLinear B\nRange\nIntensity\nRemove light\nNo unapplied changes\nApply and Discard affect all scene drafts, including hidden sections.\nApply\nDiscard\nDownload requested for the accepted scene. Drafts are not saved.\nAccepted 10\nWebGPU \u00b7 ready"
+}
