@@ -19,7 +19,7 @@
 
 ## Actual language support and extension stages — 2026-10-11
 
-[Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) separates completed779/975/1305 uniform/local/scalar-colour expressions from new requirements. Float min/max/default, immutable float/colour locals and existing mix/smoothstep/math are reused. General authored vectors/unit types, user functions, noise, material texture-sampling expressions and layer/value-selection language need new exact contracts. Colour is not automatically a geometric vector; vec2 GLSL varying is not an authored type system.
+[Own language expansion roadmap](https://github.com/barocss/barocss/wiki/Own-3D-Language-Expansion-Roadmap) separates completed779/975/1305 uniform/local/scalar-colour expressions from new requirements. Float min/max/default, immutable float/colour locals and existing mix/smoothstep/math are reused. General authored vectors/unit types, user functions, noise, material texture-sampling expressions and layer/value-selection language need new exact contracts. Colour is not automatically a geometric vector; vec2 GLSL varying is not an authored type system.
 
 Reuse1184 texture ownership/sampling before syntax; freeze seed/domain/numeric/work for noise, acyclic functions and expansion ranges, colour-mask versus BSDF composition and explicit selection evaluation. No binary64/Float32 bit parity or lazy evaluation promise. Active1449 trusted source ABI and1445 authored lights retain their scopes; compiler/source proofs do not qualify link/frame/pixels. Existing original graphics denial and consumer stages remain separate.
 

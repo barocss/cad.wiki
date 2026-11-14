@@ -6,7 +6,7 @@
 
 The owner explicitly authorized two new packages, two new Execute Works and bounded multi-agent continuous delivery. Reusable modules: packages/barocss-cad-editor (@barocss/cad-editor) and packages/barocss-render-editor (@barocss/render-editor). Full shadcn applications: apps/cad-editor and apps/render-editor. Package pure session/controller APIs and reusable React bridges are separate from app menus, file picker/download, project routing, fixtures and workspace composition. Existing CAD examples and paused629 stay under their current owners. No old path transfer is implied.
 
-Publish precise [CAD Editor roadmap](CAD-Editor-Product-Roadmap) and [Render Editor roadmap](Render-Editor-Product-Roadmap) first, then create bounded startup/followup Issues and open the two authorized Works. Each Work uses at most two helpers with disjoint owned files, preserves peers' edits, and the primary alone runs combined build/actual flow and sends one immutable handoff. Every task/bug/adoption is an Issue. Authors maintain Wiki and choose ready work; sole Integration owns shared root/lock/dev scripts and serial adoption. Source-default/publishConfig-dist convention follows accepted1010. No registry publication or broad validation is authorized.
+Publish precise [CAD Editor roadmap](CAD-Editor-Product-Roadmap) and [Render Editor roadmap](https://github.com/barocss/barocss/wiki/Render-Editor-Product-Roadmap) first, then create bounded startup/followup Issues and open the two authorized Works. Each Work uses at most two helpers with disjoint owned files, preserves peers' edits, and the primary alone runs combined build/actual flow and sends one immutable handoff. Every task/bug/adoption is an Issue. Authors maintain Wiki and choose ready work; sole Integration owns shared root/lock/dev scripts and serial adoption. Source-default/publishConfig-dist convention follows accepted1010. No registry publication or broad validation is authorized.
 
 These current decisions supersede tentative example-host/old UI transfer proposals below. The first modules/apps remain planned until executed receipts exist.
 
@@ -14,7 +14,7 @@ Owner requested design consideration for two additional Execute lanes. [Planning
 
 ## Commercial product quality
 
-Both applications target commercial editors. [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract) defines refined task UI, contextual Help, staged feature and interaction inventory, reference research and evidence boundaries. Current prototypes remain limited executed checkpoints.
+Both applications target commercial editors. [Commercial Editor UI and UX Contract](https://github.com/barocss/barocss/wiki/Editor-Commercial-UX-Contract) defines refined task UI, contextual Help, staged feature and interaction inventory, reference research and evidence boundaries. Current prototypes remain limited executed checkpoints.
 
 ## Two authors, one Studio direction
 

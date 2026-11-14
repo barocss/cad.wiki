@@ -232,7 +232,7 @@ No broad suites/provider demos/integrated replay/packed801/editor Save/Open/reco
 
 ## Clean-parent preparation started — #1131
 
-Planning Wiki published **e4a8b493196d71fd094bce06be75e1a70ccb1194**: [detailed contract](https://github.com/barocss/barocss/wiki/Loader-Solid-Mass-Principal-Three), [ordered Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), Loader manual and3Dspec/backlog. Exact51 original pins and59 owned paths fixed before product code.
+Planning Wiki published **e4a8b493196d71fd094bce06be75e1a70ccb1194**: [detailed contract](https://github.com/barocss/cad/wiki/Loader-Solid-Mass-Principal-Three), [ordered Loader roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), Loader manual and3Dspec/backlog. Exact51 original pins and59 owned paths fixed before product code.
 
 Managed `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, branch `codex/issue-1131-solid-mass-principal-three`, **actual clean merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d**. Required1108beb947f9/11123cf86075/11181a348c77 confirmed ancestors. CurrentAGENTS/HANDOFF/COLLABORATION andeasylogic <cyberuls@gmail.com> checked. Node22 offline frozen install with ignore-scripts exit0, clean tree, protected root/lock/policy hashes frozen, own CAD/interopdist absent. Primary checkout remains unrelated codex/pr-feature-evidence91f027ce with its inherited .playwright-cli/; it was not used as the merged provider base or edited.
 

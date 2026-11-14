@@ -238,7 +238,7 @@ One future flow: complete Source0 larger than64KiB, Model16, weighted nonunit qu
 
 2026-10-11. Proposal only; no implementation, native/API execution, build, tests, commits or remote writes. This is the sole write. Preserve #1453 first-gate artifacts and all existing native/consumer work.
 
-Read the prior `math-source-plan.md`, the source author's `selected-source-contract.md`, and the [selected Wiki plan](https://github.com/barocss/barocss/wiki/CAD-Higher-Degree-Mixed-Document-Curve-Plan). The Wiki selects full-document higher-degree sampling and keeps Viewer/Editor acceptance separate. Local source still has cubic public sampling/splitting guards; this note does not claim a guard change has supplied the missing subdivision path.
+Read the prior `math-source-plan.md`, the source author's `selected-source-contract.md`, and the [selected Wiki plan](https://github.com/barocss/cad/wiki/CAD-Higher-Degree-Mixed-Document-Curve-Plan). The Wiki selects full-document higher-degree sampling and keeps Viewer/Editor acceptance separate. Local source still has cubic public sampling/splitting guards; this note does not claim a guard change has supplied the missing subdivision path.
 
 ## One actual complete input
 

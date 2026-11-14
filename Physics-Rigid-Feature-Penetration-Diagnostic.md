@@ -4,7 +4,7 @@ Issue [#1252](https://github.com/barocss/barocss/issues/1252).
 
 ## Current status: CLOSED scoped native task — merged; integration validation pending
 
-Parents: #1234 feature-aware global-world physical NO-GO, #1233 qualified feature geometry, engine#1179/family#660. Canonical [Physics-Product-Roadmap](https://github.com/barocss/barocss/wiki/Physics-Product-Roadmap). Duplicate search inspected existing PHYS-ENGINE-CONTACT issues and penetration issues; #1188 analyzes a different prior solver/phase campaign and does not cover this new accepted-state archive.
+Parents: #1234 feature-aware global-world physical NO-GO, #1233 qualified feature geometry, engine#1179/family#660. Canonical [Physics-Product-Roadmap](https://github.com/barocss/cad/wiki/Physics-Product-Roadmap). Duplicate search inspected existing PHYS-ENGINE-CONTACT issues and penetration issues; #1188 analyzes a different prior solver/phase campaign and does not cover this new accepted-state archive.
 
 ### Measured gap and question
 

@@ -31,7 +31,7 @@ Specification revision: **1 — 2026-10-08**. Author: Execute GPU, directly assi
 7. [Evidence-based Spatial/Interaction/Physics expansion](3D-Library-Expansion-Requirements).
 8. [Compiled library quickstart](3D-Library-Quickstart).
 
-Detailed current module ledgers: [Loader LDR-01..12](Loader-Manual), [Motion MOT-01..11](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](Canvas2D-Product-Specification). Their author-owned contracts are retained.
+Detailed current module ledgers: [Loader LDR-01..12](Loader-Manual), [Motion MOT-01..11](Motion-Manual), [Viewer v0](Viewer-v0-Contract), [Canvas2D product requirements](https://github.com/barocss/barocss/wiki/Canvas2D-Product-Specification). Their author-owned contracts are retained.
 
 [The previous specification](3D-Library-Specification-History-2026-10-08) preserves all earlier receipts. Historical task order and old pending-status tables are not the current contract.
 

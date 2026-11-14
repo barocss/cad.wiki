@@ -375,7 +375,7 @@ No local reusable corrector exists; finite3x3 factor/solve and deterministic his
 
 # #1426 seeded paired Surface branch: ONE real flow plan
 
-Read-only preparation, 2026-10-11. Read math-plan.md, source-plan.md and the published [paired Surface Wiki plan](https://github.com/barocss/barocss/wiki/CAD-Paired-Surface-Intersection-Branch-Plan). The Wiki describes a seeded local branch with both original UV maps and truthful refusal; it does not claim general discovery or trims. Current1433 proofs remain immutable. This external note is the only write; no product, native/API, build, syntax/test, commit or remote write occurred. Values/counters/API below remain a before-code proposal until the primary freezes them.
+Read-only preparation, 2026-10-11. Read math-plan.md, source-plan.md and the published [paired Surface Wiki plan](https://github.com/barocss/cad/wiki/CAD-Paired-Surface-Intersection-Branch-Plan). The Wiki describes a seeded local branch with both original UV maps and truthful refusal; it does not claim general discovery or trims. Current1433 proofs remain immutable. This external note is the only write; no product, native/API, build, syntax/test, commit or remote write occurred. Values/counters/API below remain a before-code proposal until the primary freezes them.
 
 ## Exact proposed boundary
 

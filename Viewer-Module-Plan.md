@@ -1220,7 +1220,7 @@ Readonly shared code reconciliation also confirms following exact immutable chil
 
 ## Current Root merge-priority checkpoint — 2026-10-10
 
-Actual feature chain through1123 is adopted without alignment/provider replay. Current Viewer library build first0. Current runtime/GL/context/file checks remain pending;1080 initial third-allocation retention anomaly unresolved. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+Actual feature chain through1123 is adopted without alignment/provider replay. Current Viewer library build first0. Current runtime/GL/context/file checks remain pending;1080 initial third-allocation retention anomaly unresolved. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
 
 
 ## Viewer #1166 contract frozen before implementation
@@ -1260,7 +1260,7 @@ Before-code1174 receipt: https://github.com/barocss/barocss/issues/1174#issuecom
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual1132/1137/1141/1145/1154/1157/1166 measurement chain and1063 Shellpick adopted in exact feature order. Current example/SDK runtime/GL/measurement pending;1174 WIP preserved. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual1132/1137/1141/1145/1154/1157/1166 measurement chain and1063 Shellpick adopted in exact feature order. Current example/SDK runtime/GL/measurement pending;1174 WIP preserved. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 
 ## Viewer #1174 native complete
@@ -1276,7 +1276,7 @@ After allstatefocusedduplicate search created [#1189](https://github.com/barocss
 
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
-1174 source-qualified screen inspection/helper extraction code adopted; exact native pixel picking and current runtime/GL not certified. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+1174 source-qualified screen inspection/helper extraction code adopted; exact native pixel picking and current runtime/GL not certified. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap).
 
 
 ## Immediate local adoption — #1189, 2026-10-10

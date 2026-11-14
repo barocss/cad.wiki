@@ -53,10 +53,10 @@ Full #1179/#660, general engine quality, Box3D parity, performance and release r
 
 ## Links
 
-[Roadmap](https://github.com/barocss/barocss/wiki/Physics-Product-Roadmap)
-[Detailed plan](https://github.com/barocss/barocss/wiki/Physics-Public-Disjoint-Hinge-Plan)
-[Native World](https://github.com/barocss/barocss/wiki/Physics-Hinge-World-Native-Result)
-[Recorded Viewer](https://github.com/barocss/barocss/wiki/Physics-Hinge-World-Recorded-Viewer-Result)
+[Roadmap](https://github.com/barocss/cad/wiki/Physics-Product-Roadmap)
+[Detailed plan](https://github.com/barocss/cad/wiki/Physics-Public-Disjoint-Hinge-Plan)
+[Native World](https://github.com/barocss/cad/wiki/Physics-Hinge-World-Native-Result)
+[Recorded Viewer](https://github.com/barocss/cad/wiki/Physics-Hinge-World-Recorded-Viewer-Result)
 
 All-state duplicate checks for HINGE2/public hinge/two disjoint hinge/multi-hinge/admission found no public delivery card. #1279 remains private reference; #1073 remains a distinct one-joint Viewer consumer.
 

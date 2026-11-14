@@ -17,7 +17,7 @@ const result = classifyPairedSurfaceMaterialBodyWorldPoints(
 
 [CAD-owned detailed product roadmap](CAD-Product-Roadmap) — stage outcomes, completion criteria, dependencies and next-Issue selection.
 
-[Solidcore 표준부품·나사산 조사](Solidcore-Fasteners-Research) — 고정 커밋 근거와 단계별 제안. 현재 CAD 기능 지원이나 외부 커널 채택 결정은 아니다.
+[Solidcore 표준부품·나사산 조사](https://github.com/barocss/barocss/wiki/Solidcore-Fasteners-Research) — 고정 커밋 근거와 단계별 제안. 현재 CAD 기능 지원이나 외부 커널 채택 결정은 아니다.
 
 ## Current requirement coverage —845
 

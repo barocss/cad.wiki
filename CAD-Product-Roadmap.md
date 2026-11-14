@@ -61,7 +61,7 @@ Status: **native qualified; serial adoption and named consumers pending**. CAD2 
 
 ## Root direction checkpoint — original B paired Faces, 2026-10-11 08:59 UTC
 
-CAD2 selected existing [#1519](https://github.com/barocss/barocss/issues/1519) and published its [before-code contract](https://github.com/barocss/barocss/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). It advances the original UV trim/split Face stage after adopted A-side #1511: actual original B XZ projection, positive original UB map, two complementary embedded Faces and native parameter binding. Shared cut remains parameterized by UA; B boundary Curves retain UB. Full original A/B sources, Models and both UVs remain authority. Static UV fractions are dimensionless diagnostics; native build/flow is unrun at this checkpoint.
+CAD2 selected existing [#1519](https://github.com/barocss/barocss/issues/1519) and published its [before-code contract](https://github.com/barocss/cad/wiki/CAD-Paired-B-UV-Complementary-Split-Faces-Contract). It advances the original UV trim/split Face stage after adopted A-side #1511: actual original B XZ projection, positive original UB map, two complementary embedded Faces and native parameter binding. Shared cut remains parameterized by UA; B boundary Curves retain UB. Full original A/B sources, Models and both UVs remain authority. Static UV fractions are dimensionless diagnostics; native build/flow is unrun at this checkpoint.
 
 This child does not complete sewn topology, Body/Solid or material Boolean. All 129 requirements and eight stages remain, followed by fillet/chamfer, hollow/thicken, direct Face edits, continuity and editable exchange. Existing #1519/#535/#536/#537 suffice; no duplicate Issue or imposed module order is needed. WebGPU #1512 keeps highest Integration priority; actual consumers and release remain separate.
 
@@ -79,7 +79,7 @@ Status at this checkpoint: **native qualified; serial adoption and actual GPU/Lo
 
 ## Root direction checkpoint — paired original-UV Face contract frozen, 2026-10-11 08:24 UTC
 
-CAD2 now implements OPEN [#1511](https://github.com/barocss/barocss/issues/1511) under its published [selected contract](https://github.com/barocss/barocss/wiki/CAD-Paired-UV-Complementary-Split-Faces-Selected-Contract), Wiki native `f157c0c`. This advances original-UV complementary embedded Faces on A's declared `[-1,.5]` U window and full V interval: 6 vertices, 7 World edges, 2 Faces and 8 Uses with opposite shared-cut orientation. One actual Source0/Model8 holds original A plus seven World Curves. Dimensionless UV DTOs and all complete #1499 A/B source/Model/UV authority remain separate and preserved.
+CAD2 now implements OPEN [#1511](https://github.com/barocss/barocss/issues/1511) under its published [selected contract](https://github.com/barocss/cad/wiki/CAD-Paired-UV-Complementary-Split-Faces-Selected-Contract), Wiki native `f157c0c`. This advances original-UV complementary embedded Faces on A's declared `[-1,.5]` U window and full V interval: 6 vertices, 7 World edges, 2 Faces and 8 Uses with opposite shared-cut orientation. One actual Source0/Model8 holds original A plus seven World Curves. Dimensionless UV DTOs and all complete #1499 A/B source/Model/UV authority remain separate and preserved.
 
 The former World-model proof interface gap is resolved before code: the private proof receives the complete adopted World source/Model8 and each Edge's actual qualified source reference. It must verify whole zero Surface/pcurve composition residuals and native graph closure; an old sampled tolerance or Model5 cast does not establish this certificate. Exact UV fractions 9/8 + 15/8 = 3 are parameter-domain areas, not physical area or material volume. Native build/flow/file/consumer completion is not yet established.
 
@@ -119,7 +119,7 @@ Adopted1426/e7bd5b93 supplies seeded paired-Surface station observations with ex
 
 ## Source language continuation — actual support and next stages
 
-[Own language expansion roadmap](Own-3D-Language-Expansion-Roadmap) records the current compiler exactly: Source0 literal Curve/Surface, Source1 Curve/open Extrude, Source2 typed length/scalar parameters and arithmetic via closed545. Parameters/units/references/cycle analysis already exist. Source3 named pure length/scalar function/call/default AST and IR3 are now native qualified by #1453 at f2200371; shared code is adopted at4f93558d; actual consumer use is pending. Conditional generation, comparison/Boolean AST and bounded count loops remain proposed #542/#533/#534 stages. Source0 literal writers cannot replace formula-generated coefficients while claiming Source2 intent survives.
+[Own language expansion roadmap](https://github.com/barocss/barocss/wiki/Own-3D-Language-Expansion-Roadmap) records the current compiler exactly: Source0 literal Curve/Surface, Source1 Curve/open Extrude, Source2 typed length/scalar parameters and arithmetic via closed545. Parameters/units/references/cycle analysis already exist. Source3 named pure length/scalar function/call/default AST and IR3 are now native qualified by #1453 at f2200371; shared code is adopted at4f93558d; actual consumer use is pending. Conditional generation, comparison/Boolean AST and bounded count loops remain proposed #542/#533/#534 stages. Source0 literal writers cannot replace formula-generated coefficients while claiming Source2 intent survives.
 
 Next parameter-document, function, condition/count and admitted-feature-registry contracts must freeze syntax/types/version/IDs/source mapping/work and a genuine compile/file flow before children start. Angle/frame and editor metadata stay explicit proposed semantics. Preserve1442/1440 and Split1437→1446; compiler planning is not a fixed priority override or an implemented feature. All129 commercial CAD requirements remain.
 
@@ -755,7 +755,7 @@ Integration adopted native1147 at d090c20a,1148 at e27d8699,1158 at cb9a06c2 and
 
 ## Current Root merge-priority checkpoint — 2026-10-10
 
-CAD1139/1147/1148/1158/1161 are actual Root code; original1148 payload remains. Current library build first0; individual numeric/source/file/runtime flows pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+CAD1139/1147/1148/1158/1161 are actual Root code; original1148 payload remains. Current library build first0; individual numeric/source/file/runtime flows pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
 
 ## Current shared library build compatibility
 
@@ -763,11 +763,11 @@ Integration reports first-pass Node22.22.0 affected CAD library build0 at08fd747
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plate certificate adopted. Parent false certification report remains. Current numerical/file/consumer checks pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plate certificate adopted. Parent false certification report remains. Current numerical/file/consumer checks pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
-1176 portable original-artifact API adopted; old strict rules/failures and original40 files preserved. First36 negative scope correction is explicit; consumer1162 still pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+1176 portable original-artifact API adopted; old strict rules/failures and original40 files preserved. First36 negative scope correction is explicit; consumer1162 still pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap).
 
 
 ## Immediate local adoption — #1190, 2026-10-10

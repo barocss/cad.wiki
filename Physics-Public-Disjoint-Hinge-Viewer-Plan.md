@@ -45,8 +45,8 @@ Exact Integration handoff and scoped receipts close only this host card. Mark cu
 
 ## Plan links and duplicate check
 
-[CPU public contract](https://github.com/barocss/barocss/wiki/Physics-Public-Disjoint-Hinge-Plan)
-[Live Viewer plan](https://github.com/barocss/barocss/wiki/Physics-Public-Disjoint-Hinge-Viewer-Plan)
-[Product roadmap](https://github.com/barocss/barocss/wiki/Physics-Product-Roadmap)
+[CPU public contract](https://github.com/barocss/cad/wiki/Physics-Public-Disjoint-Hinge-Plan)
+[Live Viewer plan](https://github.com/barocss/cad/wiki/Physics-Public-Disjoint-Hinge-Viewer-Plan)
+[Product roadmap](https://github.com/barocss/cad/wiki/Physics-Product-Roadmap)
 
 All-state searches public/disjoint/hinge/Viewer and HINGE2/Viewer found no live public four-body delivery card. Existing1073 original one-joint fixture was read directly; it is not replaced or closed by this card.

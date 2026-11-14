@@ -43,7 +43,7 @@ Affected GPU build and one short source/API/file/actual browser flow:
 - Save actual original source and cold-open, preserving names/IDs; dispose twice with live GL/console/owned resources evidence.
 - Ordinary source and actual compiled JS/declarations remain separately labelled; broader suites/readers/packed/gallery/Review remain deferred.
 
-Native proof, exact serial merge and later integrated screen/file checks are separate under [merge-first workflow](Integration-Merge-First-Workflow). The module chooses its next ready order; this candidate does not reopen completed work.
+Native proof, exact serial merge and later integrated screen/file checks are separate under [merge-first workflow](https://github.com/barocss/barocss/wiki/Integration-Merge-First-Workflow). The module chooses its next ready order; this candidate does not reopen completed work.
 
 
 # Frozen READY implementation — GPU1095

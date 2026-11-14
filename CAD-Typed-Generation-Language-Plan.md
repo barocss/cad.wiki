@@ -95,7 +95,7 @@ Local source agrees with that distinction. `model-compiler.ts:12–45` accepts o
 
 `index.ts:255–256` exports the actual #964 builder and validator. `linear-geometry-pattern.ts:129–225` reserves IDs and work before unchanged affine child calls, emits real native copies in one Model, and validates by whole rebuild. Reuse this operation where a bounded linear pattern meets the need. It does not establish arbitrary generation loops or persistent topological naming.
 
-The [native Model Wiki](https://github.com/barocss/barocss/wiki/CAD-Native-Model-Spec) separates source dialect, IR version and native Model version. Native Cartesian millimetres and kernel limits remain authoritative. Its dated gateway snapshot is context, not a current-head execution receipt.
+The [native Model Wiki](https://github.com/barocss/cad/wiki/CAD-Native-Model-Spec) separates source dialect, IR version and native Model version. Native Cartesian millimetres and kernel limits remain authoritative. Its dated gateway snapshot is context, not a current-head execution receipt.
 
 ## Staged language work to freeze before code
 

@@ -60,7 +60,7 @@ Integration alone adopts this exact183-path immutable delta once and announces i
 
 ## Final before-code contract — #1114 complete Boolean Three consumer
 
-Actual clean merged parent **1713840d7d0b34239580dbcac29aab3635b79ee0**, managed `/Users/user/.codex/worktrees/axis-box-boolean-three-1114/barocss`, branch `codex/issue-1114-axis-box-boolean-three`. This final contract plus [175input pins/183owned paths6092138061](https://github.com/barocss/barocss/issues/1114#issuecomment-6092138061) and [Loader Boolean Wiki](https://github.com/barocss/barocss/wiki/Loader-Axis-Box-Boolean-Three-Adoption) is frozen before product code. Actual1101/1105 APIs are merged; pending integration validation alone is not a start gate. No unmerged author-branch composition. Identity easylogic <cyberuls@gmail.com>; current AGENTS/HANDOFF inspected; Node22 offline frozen install0/tree clean/own dist absent/sharedbaseline unchanged. Native1106 completed6092117041/sole6746092117342; no duplicate1114 card.
+Actual clean merged parent **1713840d7d0b34239580dbcac29aab3635b79ee0**, managed `/Users/user/.codex/worktrees/axis-box-boolean-three-1114/barocss`, branch `codex/issue-1114-axis-box-boolean-three`. This final contract plus [175input pins/183owned paths6092138061](https://github.com/barocss/barocss/issues/1114#issuecomment-6092138061) and [Loader Boolean Wiki](https://github.com/barocss/cad/wiki/Loader-Axis-Box-Boolean-Three-Adoption) is frozen before product code. Actual1101/1105 APIs are merged; pending integration validation alone is not a start gate. No unmerged author-branch composition. Identity easylogic <cyberuls@gmail.com>; current AGENTS/HANDOFF inspected; Node22 offline frozen install0/tree clean/own dist absent/sharedbaseline unchanged. Native1106 completed6092117041/sole6746092117342; no duplicate1114 card.
 
 ### Exact input and API corrections
 
@@ -141,7 +141,7 @@ Native completion exact cleanparent→child183paths/actualfiles/firstfailures/re
 
 ## Selected #1114 — whole integer Boolean / Three preparation
 
-Status: **selected; final before-code preparation, product code not started**. Loader chooses this existing card after its #1106 native completion6092117041; no duplicate card or Planner approval gate. Detailed contract: [Loader-Axis-Box-Boolean-Three-Adoption](https://github.com/barocss/barocss/wiki/Loader-Axis-Box-Boolean-Three-Adoption). Current plan supersedes the earlier opt-in hidden-Line budget below; preserve that original history.
+Status: **selected; final before-code preparation, product code not started**. Loader chooses this existing card after its #1106 native completion6092117041; no duplicate card or Planner approval gate. Detailed contract: [Loader-Axis-Box-Boolean-Three-Adoption](https://github.com/barocss/cad/wiki/Loader-Axis-Box-Boolean-Three-Adoption). Current plan supersedes the earlier opt-in hidden-Line budget below; preserve that original history.
 
 ### Actual parent, inputs and ownership
 

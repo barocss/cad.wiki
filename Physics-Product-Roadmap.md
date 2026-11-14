@@ -1057,7 +1057,7 @@ Host981 exactec20329c->20626afe mergedba443963; all3293NEW owned modes/blobs mat
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual830privateaggregate/981clothhost/1065controllerhost/1179limitedrigidadmission adopted. OldNO-GO/selectedGO/nativehostGO separate; current runtime/numeric/cost/3D pending,not globalstability. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual830privateaggregate/981clothhost/1065controllerhost/1179limitedrigidadmission adopted. OldNO-GO/selectedGO/nativehostGO separate; current runtime/numeric/cost/3D pending,not globalstability. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 
 ## Current rigid-core result — 2026-10-10
@@ -1078,7 +1078,7 @@ Native1185 reference/evidence was adopted at **d2ad0f050c302e1d8082aedc48474064b
 
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
-1185 exact private eight-box bounded NO-GO reference adopted; public engine caps/stability not improved or certified by this result. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+1185 exact private eight-box bounded NO-GO reference adopted; public engine caps/stability not improved or certified by this result. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap).
 
 
 ## Actual phase diagnostic and next physical model

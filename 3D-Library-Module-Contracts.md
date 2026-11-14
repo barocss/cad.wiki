@@ -152,7 +152,7 @@ Current source exports Scene versions 0..4 with `unit:'logical-px'`, contextId a
 
 Valid: a version3 image node references a previously admitted owned RGBA asset with explicit sampling/source rectangle; a version4 glyph run uses declared atlas rectangles and text ranges. Invalid: missing assets, unsafe dimensions/rectangles, incompatible scene versions, invalid paths/clip transforms or a disposed/lost renderer. Transform, layer, nested frame clip, view pan/zoom and hit policies must match actual display; alpha/color/asset ownership are declared. Asset/node serialization and disposal are separate from a complete document/editor model.
 
-Supplied glyph quads do not establish shaping, font layout or editable text. SVG import, nonzero fills, exports, asset bundles, Boolean paths, host command/history/selection/text editing and measured scale work have separate #702–#710 cards. [Canvas2D product specification](Canvas2D-Product-Specification) owns their exact formats/limits; preserve its current author's edits.
+Supplied glyph quads do not establish shaping, font layout or editable text. SVG import, nonzero fills, exports, asset bundles, Boolean paths, host command/history/selection/text editing and measured scale work have separate #702–#710 cards. [Canvas2D product specification](https://github.com/barocss/barocss/wiki/Canvas2D-Product-Specification) owns their exact formats/limits; preserve its current author's edits.
 
 Acceptance: actual versioned scene/asset -> WebGL buffers/pixels/hit result, invalid scene/asset retention and resource lifecycle. Image/text browser decoding and general SVG support are not inferred from owned RGBA/atlas data.
 

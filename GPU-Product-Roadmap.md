@@ -595,7 +595,7 @@ Immediate next owned audit at shared656bb587 retains the real1147/1148 code-avai
 
 ## Current Root merge-priority checkpoint — 2026-10-10
 
-1152 and1164 bounded CPU/compiler/file acceptance passed at their recorded exact heads;1164 is CLOSED. Actual1144/1149/1159 code is adopted;1159 count suffix preserves full key equality. Current GPU library build first0; current example flows/GL/UI remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+1152 and1164 bounded CPU/compiler/file acceptance passed at their recorded exact heads;1164 is CLOSED. Actual1144/1149/1159 code is adopted;1159 count suffix preserves full key equality. Current GPU library build first0; current example flows/GL/UI remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
 
 ## Three completed examples now code adopted
 
@@ -615,7 +615,7 @@ Actuallatest1018/1019/999/1003 gate receipts were rechecked once: remainingcalle
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual1181geometry0/triangle typedbuffers adopted,57exports; originalandF32triangles checked and referenced65535/65536 boundary preserved. Currentflow/renderedparity pending;1182authoractive. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual1181geometry0/triangle typedbuffers adopted,57exports; originalandF32triangles checked and referenced65535/65536 boundary preserved. Currentflow/renderedparity pending;1182authoractive. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 ## Latest exact engine-scene adoption — 2026-10-10
 
@@ -631,7 +631,7 @@ Generic geometry #1181, hierarchical shared-resource scene #1182 and original-wo
 
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
-1187 CPU source-Number nearest front-triangle selection code adopted atop1182; current flow/GL pending, native63-export scope separate and browser denial preserved. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+1187 CPU source-Number nearest front-triangle selection code adopted atop1182; current flow/GL pending, native63-export scope separate and browser denial preserved. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap).
 
 ## New actual CAD Body availability — #1301
 

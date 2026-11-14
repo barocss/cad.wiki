@@ -349,7 +349,7 @@ This boundedpath is viable fromactualqualifiedproviders; exactschema/envelopes a
 
 # #1442 Line width/extrusion recipe graph: ONE real flow proposal
 
-Read-only preparation, 2026-10-11. Read [existing1442](https://github.com/barocss/barocss/issues/1442), its [Wiki plan](https://github.com/barocss/barocss/wiki/CAD-Line-Width-Extrusion-Recipe-Graph-Plan), actual1417/1433 source interfaces and the1395 graph/transaction pattern. Only this external note is written. No product/native/API/build/test/commit/remote-write or new agent action. All1437/1426/1433 proofs remain unchanged. Candidate scope is not code authorization.
+Read-only preparation, 2026-10-11. Read [existing1442](https://github.com/barocss/barocss/issues/1442), its [Wiki plan](https://github.com/barocss/cad/wiki/CAD-Line-Width-Extrusion-Recipe-Graph-Plan), actual1417/1433 source interfaces and the1395 graph/transaction pattern. Only this external note is written. No product/native/API/build/test/commit/remote-write or new agent action. All1437/1426/1433 proofs remain unchanged. Candidate scope is not code authorization.
 
 The Wiki requests a complete original Line/source feeding a width Face and a dependent extrusion, with selective updates and authored cold restore. It explicitly retains abstract Shell quality and separates validation from selective work. Existing1395 supplies transaction/codec patterns, not this graph's schema or providers. Do not clone its knot/Loft graph or call it with pretend feature nodes.
 

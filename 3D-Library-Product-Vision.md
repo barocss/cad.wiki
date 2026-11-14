@@ -24,7 +24,7 @@ Editor, gallery and demos are library consumers and verification applications. E
 | GPU | Own scene/compiler/shader generation, rendering, display camera/material/resource lifecycle | [GPU manual](GPU-Manual), [GPU compiler](GPU-Compiler-Pipeline) |
 | CAD | Authoritative geometry/topology, modelling and parametric/document APIs | [CAD manual](CAD-Manual), [CAD feature backlog](CAD-Feature-Backlog), [current document contract](CAD-Document-Contract) |
 | Loader | Native source/document loading, neutral owned results and declared renderer adapters | [Loader manual](Loader-Manual) |
-| Canvas2D | Own retained 2D rendering, display objects and declared document/interaction flows | [Canvas2D product specification](Canvas2D-Product-Specification) |
+| Canvas2D | Own retained 2D rendering, display objects and declared document/interaction flows | [Canvas2D product specification](https://github.com/barocss/barocss/wiki/Canvas2D-Product-Specification) |
 | Viewer | Public composition of our GPU and native Loader, camera/selection/measurement and direct display pose | [Viewer contract](Viewer-v0-Contract) |
 | Physics | Own fixed-step simulation, explicit collision proxies and consumers | [Physics manual](Physics-Manual), [Physics roadmap](Physics-Product-Roadmap) |
 

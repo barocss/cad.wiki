@@ -1,6 +1,6 @@
 # Exact cardinal-plane native Solid mirror — #1962
 
-[Issue1962](https://github.com/barocss/barocss/issues/1962), [normal PR1964](https://github.com/barocss/barocss/pull/1964). Source base is the adopted [cardinal rotation #1949](https://github.com/barocss/barocss/wiki/CAD-Cardinal-Rotation-1949), develop `5b420f842687fa06ef4a47b13e4a4f8c80a950ea`.
+[Issue1962](https://github.com/barocss/barocss/issues/1962), [normal PR1964](https://github.com/barocss/barocss/pull/1964). Source base is the adopted [cardinal rotation #1949](https://github.com/barocss/cad/wiki/CAD-Cardinal-Rotation-1949), develop `5b420f842687fa06ef4a47b13e4a4f8c80a950ea`.
 
 `shape.mirror({plane:'xy'|'xz'|'yz'})` actively reflects authored XYZ across a plane through the world origin. It supports a directly owned affine extrusion, including explicit `from`, or its complete one/two-chamfer prefix. The copy is terminal; the six-node envelope and existing native numerical/provider limits remain unchanged.
 

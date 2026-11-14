@@ -23,7 +23,7 @@ All six manifests at the fixed source SHA declare `private:false` and `publishCo
 | `@barocss/gpu` | root; explicit `./source` TypeScript entry for repository development | [GPU compiler](GPU-Compiler-Pipeline), [render/lifecycle](GPU-Manual-Rendering-and-Lifecycle) |
 | `@barocss/cad` | root | [CAD manual](CAD-Manual), [native source](CAD-Native-Model-Spec), [document](CAD-Document-Contract), [NURBS authoring](CAD-NURBS-Authoring-Contract) |
 | `@barocss/cad-interop` | root, `./native`, `./document`, `./three-document`, `./three`, `./babylon`, `./pixi3d`, `./model-set` | [Loader manual](Loader-Manual) records target versions, actual runs, frame/units and limits |
-| `@barocss/canvas2d` | root, `./document` | [Canvas2D product specification](Canvas2D-Product-Specification) and its linked implementation Issues |
+| `@barocss/canvas2d` | root, `./document` | [Canvas2D product specification](https://github.com/barocss/barocss/wiki/Canvas2D-Product-Specification) and its linked implementation Issues |
 | `@barocss/viewer` | root | [Viewer v0 contract](Viewer-v0-Contract) and actual consumer receipts |
 | `@barocss/physics` | root | [Physics manual](Physics-Manual), [Physics roadmap](Physics-Product-Roadmap) |
 

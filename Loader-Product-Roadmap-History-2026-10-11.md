@@ -746,7 +746,7 @@ Private config bundled optional Vite devtools resolution warning preserved; actu
 
 FIRST source CPU before own dist176src0dist; emitted176actualJS0ownsrc. Actual Node22 CADbuild/type andinteropbuild/type/lint all0; selectedstrictpublished168ownDts307peer/0diagnostic0sourcefallback/424emittedhashes. Actual headedChrome155/Pixi7.2.4/Pixi3D2.5/WebGL2 source andemitted wholeflows18source+5transport refusals→nonuniform→fresh7original+3publicsourceURLs→doublecleanup pass. Each page21realHTTPpins/27originalrequests/47GL0/runtime0/solefavicon404; actual10distinctMeshGeometryMaterial9roots/peak7pairs6roots/final0/eachdestroy1/callback4/caller0/nativeCPUaftercleanup exact. OriginalWorld385pixels/caller85green/frame651343266→1645282468/coldfullRGBA exact;5source/emitted native/attributes/context/history/fullRGBA phases match.6productphotos saved/viewed. All22 producthashes unchanged across gates/commit; ownservers/browsersclosed. Native CLI firstopen spelling failure and later firstsourcepage undefinedurl/aboutblank remain preserved; full fresh source flow passed with unchanged producthashes. Earlier private callerdepthmask failure repaired solely callerhost, noSDK/kernel repair. Current integrated replay andlaterprovider compatibility remain UNRUN.
 
-**#1213 and #1222 implementation deliveries CLOSED; deferred integrated acceptance remains #1254/#674.** [Current owner lifecycle](Issue-Delivery-and-Validation-Lifecycle), [explicit Loader acceptance index6096972855](https://github.com/barocss/barocss/issues/1254#issuecomment-6096972855). #1213 native29bef5c458d036e8dbbd0d49d02b8b47aefb2b94→0c31ef408302b33a4d19696983284779dc5ecb6a, exactadoption5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0; [closure6096968216](https://github.com/barocss/barocss/issues/1213#issuecomment-6096968216). #1222 native9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e→4a837fa48b3e74d81ec5e7a680f98935c4fbbd61, exactadoption71b78a8c805fbe0922b39aab160131581f321472, ownerauditCLOSED. Both have actual native affectedbuild/source+emitted realbrowser/cold/lifetime receipts. Closing the completed implementation is not currentRoot build/emitted/renderer/file/recovery/context/release acceptance; those are explicitly UNRUN here. Earlier OPEN/merge-only closure text below is historical and superseded by this owner lifecycle.
+**#1213 and #1222 implementation deliveries CLOSED; deferred integrated acceptance remains #1254/#674.** [Current owner lifecycle](https://github.com/barocss/barocss/wiki/Issue-Delivery-and-Validation-Lifecycle), [explicit Loader acceptance index6096972855](https://github.com/barocss/barocss/issues/1254#issuecomment-6096972855). #1213 native29bef5c458d036e8dbbd0d49d02b8b47aefb2b94→0c31ef408302b33a4d19696983284779dc5ecb6a, exactadoption5a4d02f6fe0062473cbf1dccd1dc7f54420b66d0; [closure6096968216](https://github.com/barocss/barocss/issues/1213#issuecomment-6096968216). #1222 native9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e→4a837fa48b3e74d81ec5e7a680f98935c4fbbd61, exactadoption71b78a8c805fbe0922b39aab160131581f321472, ownerauditCLOSED. Both have actual native affectedbuild/source+emitted realbrowser/cold/lifetime receipts. Closing the completed implementation is not currentRoot build/emitted/renderer/file/recovery/context/release acceptance; those are explicitly UNRUN here. Earlier OPEN/merge-only closure text below is historical and superseded by this owner lifecycle.
 
 **Next existing #1251 selected: original multi-span trim UVclassification beside a Three Support Surface.** [Detailed16originalpins/9queries/24paths/actualinputs/provider/start/finish](Loader-Multispan-Trim-UV-Three). Code availability1212/1215 exists; Root next fixes an actual clean integrated parent and privately proves whole saved/fresh native classifications, originaljoin semantics/successfulcap0 uncertainty and actualThree Surface-only camera/ownership before finalIssue/Wiki codefreeze. #1238 adoption and a Planner reply are not prerequisites for this independent card. No #1251 productcode or targetacceptance is claimed yet.
 
@@ -1628,7 +1628,7 @@ Commands: `node packages/barocss-cad-interop/examples/host-replacement-verify.mj
 
 ### Prepared #1033 — displayed part geometry replacement
 
-[New bounded Issue #1033](https://github.com/barocss/barocss/issues/1033). Stage 3/4 of the [Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), owned by Execute Loader under #658/#660. Advance preparation while upstream adoption is pending. Current owned #991 host replacement stays active; ready #1017 SDK entry reconciliation precedes this card. No code or target proof exists yet.
+[New bounded Issue #1033](https://github.com/barocss/barocss/issues/1033). Stage 3/4 of the [Loader roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), owned by Execute Loader under #658/#660. Advance preparation while upstream adoption is pending. Current owned #991 host replacement stays active; ready #1017 SDK entry reconciliation precedes this card. No code or target proof exists yet.
 
 Duplicate check: existing #872/#875 provide complete Three assembly display/HTTP transport, #879/#883 are other renderer consumers. CAD #1015 implements authored part geometry replacement. Viewer #997 provides selected-instance admission and placement inspection, a separate facade. No existing Loader leaf proves replacement of a complete displayed native part with changed coefficients and complete qualified repairs. This card reuses the existing APIs and creates no manager, parser or new renderer adapter API.
 
@@ -1693,7 +1693,7 @@ Ordinary source browser flow requires NO prebuild: prove it FIRST while neither 
 
 ### Selected #1038 — original Surface curvature beside admitted preview
 
-[New Issue #1038](https://github.com/barocss/barocss/issues/1038), selected after1017native completion. Execute Loader owns this Stage4 [roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap) child under #658/#660. Current #1017 has completed source browser and separate published JS/types gates; its native handoff remains separate. Planned #1033 waits for actual #1015 adoption. This is a ready independent follow-up after its final parent/path freeze, with no new library API or renderer/kernel change.
+[New Issue #1038](https://github.com/barocss/barocss/issues/1038), selected after1017native completion. Execute Loader owns this Stage4 [roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap) child under #658/#660. Current #1017 has completed source browser and separate published JS/types gates; its native handoff remains separate. Planned #1033 waits for actual #1015 adoption. This is a ready independent follow-up after its final parent/path freeze, with no new library API or renderer/kernel change.
 
 Duplicate audit: #984 delivers native local differential geometry. GPU #1009 is a Curve curvature-center consumer of its own engine. #757 is an earlier editor Surface point/D1 query. No existing Loader Issue supplies an original Surface U/V curvature readout beside an admitted Three Surface, with honest native-versus-preview refusal. Existing Loader source/pick/adapter APIs remain unchanged; this card is a runnable public consumer.
 
@@ -1763,7 +1763,7 @@ The two original producer files end in .source0.css. Standard Vite CSS transform
 
 ## Advance plan: native endpoint continuity beside unchanged Three Curve previews
 
-Loader Stage4 source-qualified native inspection child of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Current active #1038 Surface curvature stays first. #1033 assembly replacement waits accepted1015. This card is **prepared, dependency blocked**, not an active implementation or new CAD API. Duplicate audit: native CAD1031 provider, GPU1009 Curve curvature-center, Loader682 approximate Curve display association, Loader1038 Surface local curvature and editor757 Surface point inspection are distinct; no Loader two-original-endpoint C/G inspection consumer found by current all-Issue search.
+Loader Stage4 source-qualified native inspection child of [Loader Product Roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), under #658/#660. Current active #1038 Surface curvature stays first. #1033 assembly replacement waits accepted1015. This card is **prepared, dependency blocked**, not an active implementation or new CAD API. Duplicate audit: native CAD1031 provider, GPU1009 Curve curvature-center, Loader682 approximate Curve display association, Loader1038 Surface local curvature and editor757 Surface point inspection are distinct; no Loader two-original-endpoint C/G inspection consumer found by current all-Issue search.
 
 ## Actual provider and start gate
 
@@ -1878,7 +1878,7 @@ Private evidence: `/Users/user/.barocss-ai/v3/evidence-1033-loader/` (baseline/c
 
 ## Advance plan: qualified closed patch incidence beside original Three Face previews
 
-Stage4 consumer of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Prepared; provider dependency blocked.** Existing #1053 original endpoint continuity remains selected first. This card supplies an actual renderer consumer for new CAD #1057; it does not add a general Shell/Solid importer.
+Stage4 consumer of [Loader Product Roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Prepared; provider dependency blocked.** Existing #1053 original endpoint continuity remains selected first. This card supplies an actual renderer consumer for new CAD #1057; it does not add a general Shell/Solid importer.
 
 ### Duplicate check and actual dependency
 
@@ -2021,7 +2021,7 @@ Private evidence `/Users/user/.barocss-ai/v3/evidence-1053-loader/`: baseline/co
 
 ## Next ready plan: original native endpoint inspection in Babylon
 
-Stage4 engine parity child of [Loader Product Roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Provider ready; selected next after #1053 native work.** Original user requires reusable CAD loading in Three/Babylon/Pixi3D. Actual native inspection host acceptance is renderer-specific; #1053 Three evidence does not establish Babylon.
+Stage4 engine parity child of [Loader Product Roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), under #658/#660. Owner Execute Loader. **Provider ready; selected next after #1053 native work.** Original user requires reusable CAD loading in Three/Babylon/Pixi3D. Actual native inspection host acceptance is renderer-specific; #1053 Three evidence does not establish Babylon.
 
 ### Duplicate and dependency check
 
@@ -2132,7 +2132,7 @@ Fouractualmesh/geometry/automaticmaterials eachonce/finaldouble; geometry livebu
 
 ## Product purpose and roadmap
 
-Stage4 of [Loader product roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap): directly inspect original CAD endpoint continuity beside actual Pixi3D displays. Three #1053 and Babylon #1070 are separate native consumers; their pending branches are not prerequisites. #1008 SDK host is a different minimal-export contract. Current open/closed Issue and Wiki duplicate audit found no original endpoint Pixi3D consumer.
+Stage4 of [Loader product roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap): directly inspect original CAD endpoint continuity beside actual Pixi3D displays. Three #1053 and Babylon #1070 are separate native consumers; their pending branches are not prerequisites. #1008 SDK host is a different minimal-export contract. Current open/closed Issue and Wiki duplicate audit found no original endpoint Pixi3D consumer.
 
 ## Real inputs
 
@@ -2204,7 +2204,7 @@ Detachedcandidate two roots/nativequery+wholevalidator beforeattach/oldreleasebe
 
 ## Product purpose / next ready Loader scope
 
-Stage4 [Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap): inspect original native Surface curvature through a real Babylon host. Existing #1038 owns Three proof; its unmerged example is not a prerequisite. Current Issue/Wiki duplicate audit found no original Surface curvature Babylon consumer. Active #1074 finishes its own Pixi endpoint gate first; this card is prepared next. #1067 keeps its actual1057adoption wait.
+Stage4 [Loader roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap): inspect original native Surface curvature through a real Babylon host. Existing #1038 owns Three proof; its unmerged example is not a prerequisite. Current Issue/Wiki duplicate audit found no original Surface curvature Babylon consumer. Active #1074 finishes its own Pixi endpoint gate first; this card is prepared next. #1067 keeps its actual1057adoption wait.
 
 ## Authentic inputs and actual feasibility
 
@@ -2320,7 +2320,7 @@ Afterownedcompletion, Loaderselects prepared #1084 originalSurfacePixi3D after d
 
 ## Prepared next engine consumer / roadmap
 
-Stage4 [Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap): original native Surface curvature in a real Pixi3D host. Three1038 and Babylon1076 own their own examples/evidence, not a dependency for this consumer. Open/closed Issue/Wiki audit found no Pixi original Surface curvature card. This card is prepared for selection after current1076ownedwork. Pending1067/1078 stay on their actualproduceradoption gates.
+Stage4 [Loader roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap): original native Surface curvature in a real Pixi3D host. Three1038 and Babylon1076 own their own examples/evidence, not a dependency for this consumer. Open/closed Issue/Wiki audit found no Pixi original Surface curvature card. This card is prepared for selection after current1076ownedwork. Pending1067/1078 stay on their actualproduceradoption gates.
 
 ## Actual inputs
 
@@ -2541,7 +2541,7 @@ Eightactualrefusals/nativeDERIVATIVEcauseINPUT5/forgedTypeError2/spherepublicRan
 
 ## Prepared actual-source editing consumer
 
-Stage4 [Loader product roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap): load a complete original Source0 asset before/after public Surface literal editing, retaining native siblings, Unicode text and exactpatch provenance. CurrentIssue/Wiki audit found no Loader card for CAD1071 full-sourceSurfaceedit. Existing1033 is assemblypartreplacement;991 is host string edit/cancellation; editor1079 is another owner/host. Preservecurrent1084 thenexisting1067order; thiscard ispreparedfutureconsumer, no newruntimeAPI.
+Stage4 [Loader product roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap): load a complete original Source0 asset before/after public Surface literal editing, retaining native siblings, Unicode text and exactpatch provenance. CurrentIssue/Wiki audit found no Loader card for CAD1071 full-sourceSurfaceedit. Existing1033 is assemblypartreplacement;991 is host string edit/cancellation; editor1079 is another owner/host. Preservecurrent1084 thenexisting1067order; thiscard ispreparedfutureconsumer, no newruntimeAPI.
 
 ## Actual code and inputs
 
@@ -2706,7 +2706,7 @@ Private evidence: `/Users/user/.barocss-ai/v3/evidence-1100-loader/summary.json`
 
 ## Planned original trim UV classification consumer
 
-Stage 4 of [Loader product roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap). The host loads a complete original Source0 world Model, shows its whole untrimmed Support Surface through public Three loading, and inspects the original stored UV graph and exact native classification alongside it. Classification remains dimensionless native data. The display does not claim a trimmed mesh, binary face fill, ideal Plane side, world projection or Solid.
+Stage 4 of [Loader product roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap). The host loads a complete original Source0 world Model, shows its whole untrimmed Support Surface through public Three loading, and inspects the original stored UV graph and exact native classification alongside it. Classification remains dimensionless native data. The display does not claim a trimmed mesh, binary face fill, ideal Plane side, world projection or Solid.
 
 Duplicate audit found CAD1083/1098 producer cards and existing Loader1078 uniform core,1089 section context,1094 complete-source editing; none owns this input/target contract. Those existing cards retain their scopes and order. Current Loader order: finish1100, then1078; this card is prepared independent work for later selection.
 
@@ -3258,7 +3258,7 @@ Integration alone reconciles this exact parent→child44-path delta once and rec
 
 ## Clean-parent preparation started — #1131
 
-Planning Wiki published **e4a8b493196d71fd094bce06be75e1a70ccb1194**: [detailed contract](https://github.com/barocss/barocss/wiki/Loader-Solid-Mass-Principal-Three), [ordered Loader roadmap](https://github.com/barocss/barocss/wiki/Loader-Product-Roadmap), Loader manual and3Dspec/backlog. Exact51 original pins and59 owned paths fixed before product code.
+Planning Wiki published **e4a8b493196d71fd094bce06be75e1a70ccb1194**: [detailed contract](https://github.com/barocss/cad/wiki/Loader-Solid-Mass-Principal-Three), [ordered Loader roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap), Loader manual and3Dspec/backlog. Exact51 original pins and59 owned paths fixed before product code.
 
 Managed `/Users/user/.codex/worktrees/solid-mass-principal-three-1131/barocss`, branch `codex/issue-1131-solid-mass-principal-three`, **actual clean merged parent1b8707a887c29ca5bd007fe3e190f1f834aad78d**. Required1108beb947f9/11123cf86075/11181a348c77 confirmed ancestors. CurrentAGENTS/HANDOFF/COLLABORATION andeasylogic <cyberuls@gmail.com> checked. Node22 offline frozen install with ignore-scripts exit0, clean tree, protected root/lock/policy hashes frozen, own CAD/interopdist absent. Primary checkout remains unrelated codex/pr-feature-evidence91f027ce with its inherited .playwright-cli/; it was not used as the merged provider base or edited.
 
@@ -3332,15 +3332,15 @@ Record exactclean parent→child/59committedhashes withfirstNode/browser scope i
 
 ## Current Root merge-priority checkpoint — 2026-10-10
 
-Actual1151/1138/1142 code is adopted. Source/published maps33 retain all previous31 and add Babylon/Pixi uniform Curve entries. Current interop library build first0; current individual target checks remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
+Actual1151/1138/1142 code is adopted. Source/published maps33 retain all previous31 and add Babylon/Pixi uniform Curve entries. Current interop library build first0; current individual target checks remain pending. Exact head `08fd74740f7a8eddbe7bbed547b0ce713f61cd32`. [Exact merges, receipts and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Native first failures stay native; library build is not runtime/browser/release acceptance.
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual1160 selectedBabylon adopted with source/publishedmaps34.1162Arc browserOWNED mismatch64fields is real portability blocker; no completehandoff/forcedtolerance. Currenttarget/types pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual1160 selectedBabylon adopted with source/publishedmaps34.1162Arc browserOWNED mismatch64fields is real portability blocker; no completehandoff/forcedtolerance. Currenttarget/types pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
-1178 selected Pixi code adopted with35 source/published maps;1162 now has1176 API but no completed amended Three consumer. Original artifact/report and native/Node/browser scopes remain distinct. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+1178 selected Pixi code adopted with35 source/published maps;1162 now has1176 API but no completed amended Three consumer. Original artifact/report and native/Node/browser scopes remain distinct. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap).
 
 
 ## Immediate local adoption — #1162, 2026-10-10

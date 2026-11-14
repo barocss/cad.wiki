@@ -9,7 +9,7 @@ last_updated: 2026-10-17
 
 # CAD → Rendering connection: current supported boundary
 
-**Implemented in bounded native profiles; full M1 remains incomplete.** [Product roadmap](Rendering-Studio-Roadmap) · [Issue/Wiki index](Rendering-Studio-Backlog-Index) · [Source Issue #2097](https://github.com/barocss/barocss/issues/2097).
+**Implemented in bounded native profiles; full M1 remains incomplete.** [Product roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap) · [Issue/Wiki index](https://github.com/barocss/barocss/wiki/Rendering-Studio-Backlog-Index) · [Source Issue #2097](https://github.com/barocss/barocss/issues/2097).
 
 | Profile | Current native support | Remaining gate |
 |---|---|---|
@@ -27,7 +27,7 @@ New light authoring #2113 uses the existing Part profile and an explicit new aut
 <details>
 <summary>Original CAD connection planning specification — historical baseline</summary>
 
-> **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
+> **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](https://github.com/barocss/barocss/wiki/Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
 
 # CAD to Rendering connection plan
 

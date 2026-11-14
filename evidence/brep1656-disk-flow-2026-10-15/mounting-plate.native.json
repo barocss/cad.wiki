@@ -1,0 +1,1 @@
+{"schema":"barocss-stored-plate-hole-solid","version":0,"request":{"bodyId":"m2_body","featureId":"m2_hole","parameterIds":{"width":"m2_w","height":"m2_h","thickness":"m2_t","centerX":"m2_cx","centerY":"m2_cy","radius":"m2_r"},"widthMM":80,"heightMM":40,"thicknessMM":8,"centreMM":[40,20],"radiusMM":5}}

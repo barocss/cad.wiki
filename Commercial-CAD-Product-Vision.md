@@ -318,7 +318,7 @@ No repeat owner confirmation, standing Review, new Work/model/schedule/dependenc
 
 ## Owner-selected final target
 
-2026-10-06: the owner explicitly set a commercial-class CAD tool as the final objective and selected BOTH directions: parametric mechanical part design first, then NURBS curve/surface design. This vision and [live goal #503](https://github.com/barocss/barocss/issues/503) supersede older foundation-only goal wording. Earlier original-engine results remain valid evidence in [CSS GPU/CAD engine history](CSS-GPU-and-CAD-Engines).
+2026-10-06: the owner explicitly set a commercial-class CAD tool as the final objective and selected BOTH directions: parametric mechanical part design first, then NURBS curve/surface design. This vision and [live goal #503](https://github.com/barocss/barocss/issues/503) supersede older foundation-only goal wording. Earlier original-engine results remain valid evidence in [CSS GPU/CAD engine history](https://github.com/barocss/barocss/wiki/CSS-GPU-and-CAD-Engines).
 
 Users should design, dimension, modify, assemble, validate, save/reopen and exchange useful parts and freeform shapes in one coherent interactive tool. Original @barocss/cad native geometry/features and @barocss/gpu rendering form the foundation. CSS-shaped source and structured native data remain documented authoring interfaces; routine users operate modelling tools without having to hand-write CSS. Actual native geometry is authoritative and screen triangles are derived views.
 

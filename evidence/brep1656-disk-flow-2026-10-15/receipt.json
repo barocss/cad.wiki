@@ -1,0 +1,1079 @@
+{
+  "status": "PASS",
+  "testedHead": "2f6b34d562198db3f70984cca7a0df4324f37951",
+  "api": "packages/barocss-cad/dist/index.js",
+  "cadFile": {
+    "bytes": 538,
+    "sha256": "a4376d9dfd4ff26bc29d6b633879591ae40a2f25ffe04322dd3c1814f4745c84"
+  },
+  "nativeFile": {
+    "bytes": 304,
+    "sha256": "3da3cccdd5beacf83b9c638e7709d04c51ae47c5b33534eaf3a174b90b7cc52c"
+  },
+  "family": "restricted-stored-rational-plate-hole-solid",
+  "method": "stored-rational-family-proof",
+  "nativeReport": {
+    "kind": "restricted-stored-rational-plate-hole-solid",
+    "version": 0,
+    "lengthUnit": "mm",
+    "geometryAuthority": "stored-coefficient-mathematical-model",
+    "solid": true,
+    "topologyCertified": true,
+    "embeddedStoredGeometryCertified": true,
+    "materialComponentCount": 1,
+    "genus": 1,
+    "faceCount": 7,
+    "vertexCount": 10,
+    "edgeCount": 15,
+    "loopCount": 9,
+    "edgeUseCount": 30,
+    "planarFaces": [
+      {
+        "faceId": "m2_body_face_x_min",
+        "normalAxis": 0,
+        "normalSign": -1,
+        "useIds": [
+          "m2_body_face_x_min_use_0",
+          "m2_body_face_x_min_use_1",
+          "m2_body_face_x_min_use_2",
+          "m2_body_face_x_min_use_3"
+        ],
+        "poleCompositionCount": 8
+      },
+      {
+        "faceId": "m2_body_face_x_max",
+        "normalAxis": 0,
+        "normalSign": 1,
+        "useIds": [
+          "m2_body_face_x_max_use_0",
+          "m2_body_face_x_max_use_1",
+          "m2_body_face_x_max_use_2",
+          "m2_body_face_x_max_use_3"
+        ],
+        "poleCompositionCount": 8
+      },
+      {
+        "faceId": "m2_body_face_y_min",
+        "normalAxis": 1,
+        "normalSign": -1,
+        "useIds": [
+          "m2_body_face_y_min_use_0",
+          "m2_body_face_y_min_use_1",
+          "m2_body_face_y_min_use_2",
+          "m2_body_face_y_min_use_3"
+        ],
+        "poleCompositionCount": 8
+      },
+      {
+        "faceId": "m2_body_face_y_max",
+        "normalAxis": 1,
+        "normalSign": 1,
+        "useIds": [
+          "m2_body_face_y_max_use_0",
+          "m2_body_face_y_max_use_1",
+          "m2_body_face_y_max_use_2",
+          "m2_body_face_y_max_use_3"
+        ],
+        "poleCompositionCount": 8
+      },
+      {
+        "faceId": "m2_body_face_z_min",
+        "normalAxis": 2,
+        "normalSign": -1,
+        "useIds": [
+          "m2_body_face_z_min_use_0",
+          "m2_body_face_z_min_use_1",
+          "m2_body_face_z_min_use_2",
+          "m2_body_face_z_min_use_3",
+          "m2_body_face_z_min_inner_use"
+        ],
+        "poleCompositionCount": 17
+      },
+      {
+        "faceId": "m2_body_face_z_max",
+        "normalAxis": 2,
+        "normalSign": 1,
+        "useIds": [
+          "m2_body_face_z_max_use_0",
+          "m2_body_face_z_max_use_1",
+          "m2_body_face_z_max_use_2",
+          "m2_body_face_z_max_use_3",
+          "m2_body_face_z_max_inner_use"
+        ],
+        "poleCompositionCount": 17
+      }
+    ],
+    "ringProof": {
+      "bottomEdgeId": "m2_body_hole_z_min_edge",
+      "topEdgeId": "m2_body_hole_z_max_edge",
+      "storedMiddleWeight": 0.7071067811865476,
+      "quadrants": [
+        {
+          "index": 0,
+          "derivativeNumeratorsX": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "-5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "-31845258362628865",
+              "denominator": "4503599627370496"
+            }
+          ],
+          "derivativeNumeratorsY": [
+            {
+              "numerator": "31845258362628865",
+              "denominator": "4503599627370496"
+            },
+            {
+              "numerator": "5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "derivativeNumeratorsX": [
+            {
+              "numerator": "-31845258362628865",
+              "denominator": "4503599627370496"
+            },
+            {
+              "numerator": "-5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ],
+          "derivativeNumeratorsY": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "-5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "-31845258362628865",
+              "denominator": "4503599627370496"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "derivativeNumeratorsX": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "31845258362628865",
+              "denominator": "4503599627370496"
+            }
+          ],
+          "derivativeNumeratorsY": [
+            {
+              "numerator": "-31845258362628865",
+              "denominator": "4503599627370496"
+            },
+            {
+              "numerator": "-5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "derivativeNumeratorsX": [
+            {
+              "numerator": "31845258362628865",
+              "denominator": "4503599627370496"
+            },
+            {
+              "numerator": "5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ],
+          "derivativeNumeratorsY": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "5",
+              "denominator": "1"
+            },
+            {
+              "numerator": "31845258362628865",
+              "denominator": "4503599627370496"
+            }
+          ]
+        }
+      ]
+    },
+    "wallProof": {
+      "faceId": "m2_body_hole_wall",
+      "seamEdgeId": "m2_body_hole_wall_seam_edge",
+      "heightMM": 8
+    },
+    "vertexLinks": [
+      {
+        "vertexId": "m2_body_v0",
+        "germs": [
+          {
+            "edgeId": "m2_body_e0",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e1",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e2",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_min",
+            "loopId": "m2_body_x_min_loop",
+            "incomingUseId": "m2_body_face_x_min_use_3",
+            "outgoingUseId": "m2_body_face_x_min_use_0",
+            "from": {
+              "edgeId": "m2_body_e1",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e2",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_min",
+            "loopId": "m2_body_y_min_loop",
+            "incomingUseId": "m2_body_face_y_min_use_3",
+            "outgoingUseId": "m2_body_face_y_min_use_0",
+            "from": {
+              "edgeId": "m2_body_e2",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e0",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_min",
+            "loopId": "m2_body_z_min_loop",
+            "incomingUseId": "m2_body_face_z_min_use_3",
+            "outgoingUseId": "m2_body_face_z_min_use_0",
+            "from": {
+              "edgeId": "m2_body_e0",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e1",
+              "endpointIndex": 0
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e0",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e1",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e2",
+            "endpointIndex": 0
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v1",
+        "germs": [
+          {
+            "edgeId": "m2_body_e0",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e3",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e4",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_max",
+            "loopId": "m2_body_x_max_loop",
+            "incomingUseId": "m2_body_face_x_max_use_3",
+            "outgoingUseId": "m2_body_face_x_max_use_0",
+            "from": {
+              "edgeId": "m2_body_e4",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e3",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_min",
+            "loopId": "m2_body_y_min_loop",
+            "incomingUseId": "m2_body_face_y_min_use_0",
+            "outgoingUseId": "m2_body_face_y_min_use_1",
+            "from": {
+              "edgeId": "m2_body_e0",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e4",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_min",
+            "loopId": "m2_body_z_min_loop",
+            "incomingUseId": "m2_body_face_z_min_use_2",
+            "outgoingUseId": "m2_body_face_z_min_use_3",
+            "from": {
+              "edgeId": "m2_body_e3",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e0",
+              "endpointIndex": 1
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e0",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e4",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e3",
+            "endpointIndex": 0
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v2",
+        "germs": [
+          {
+            "edgeId": "m2_body_e1",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e5",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e6",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_min",
+            "loopId": "m2_body_x_min_loop",
+            "incomingUseId": "m2_body_face_x_min_use_2",
+            "outgoingUseId": "m2_body_face_x_min_use_3",
+            "from": {
+              "edgeId": "m2_body_e6",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e1",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_max",
+            "loopId": "m2_body_y_max_loop",
+            "incomingUseId": "m2_body_face_y_max_use_3",
+            "outgoingUseId": "m2_body_face_y_max_use_0",
+            "from": {
+              "edgeId": "m2_body_e5",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e6",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_min",
+            "loopId": "m2_body_z_min_loop",
+            "incomingUseId": "m2_body_face_z_min_use_0",
+            "outgoingUseId": "m2_body_face_z_min_use_1",
+            "from": {
+              "edgeId": "m2_body_e1",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e5",
+              "endpointIndex": 0
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e1",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e5",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e6",
+            "endpointIndex": 0
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v3",
+        "germs": [
+          {
+            "edgeId": "m2_body_e3",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e5",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e7",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_max",
+            "loopId": "m2_body_x_max_loop",
+            "incomingUseId": "m2_body_face_x_max_use_0",
+            "outgoingUseId": "m2_body_face_x_max_use_1",
+            "from": {
+              "edgeId": "m2_body_e3",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e7",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_max",
+            "loopId": "m2_body_y_max_loop",
+            "incomingUseId": "m2_body_face_y_max_use_2",
+            "outgoingUseId": "m2_body_face_y_max_use_3",
+            "from": {
+              "edgeId": "m2_body_e7",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e5",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_min",
+            "loopId": "m2_body_z_min_loop",
+            "incomingUseId": "m2_body_face_z_min_use_1",
+            "outgoingUseId": "m2_body_face_z_min_use_2",
+            "from": {
+              "edgeId": "m2_body_e5",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e3",
+              "endpointIndex": 1
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e3",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e7",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e5",
+            "endpointIndex": 1
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v4",
+        "germs": [
+          {
+            "edgeId": "m2_body_e2",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e8",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e9",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_min",
+            "loopId": "m2_body_x_min_loop",
+            "incomingUseId": "m2_body_face_x_min_use_0",
+            "outgoingUseId": "m2_body_face_x_min_use_1",
+            "from": {
+              "edgeId": "m2_body_e2",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e9",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_min",
+            "loopId": "m2_body_y_min_loop",
+            "incomingUseId": "m2_body_face_y_min_use_2",
+            "outgoingUseId": "m2_body_face_y_min_use_3",
+            "from": {
+              "edgeId": "m2_body_e8",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e2",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_max",
+            "loopId": "m2_body_z_max_loop",
+            "incomingUseId": "m2_body_face_z_max_use_3",
+            "outgoingUseId": "m2_body_face_z_max_use_0",
+            "from": {
+              "edgeId": "m2_body_e9",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e8",
+              "endpointIndex": 0
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e2",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e9",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e8",
+            "endpointIndex": 0
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v5",
+        "germs": [
+          {
+            "edgeId": "m2_body_e4",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e8",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e10",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_max",
+            "loopId": "m2_body_x_max_loop",
+            "incomingUseId": "m2_body_face_x_max_use_2",
+            "outgoingUseId": "m2_body_face_x_max_use_3",
+            "from": {
+              "edgeId": "m2_body_e10",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e4",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_min",
+            "loopId": "m2_body_y_min_loop",
+            "incomingUseId": "m2_body_face_y_min_use_1",
+            "outgoingUseId": "m2_body_face_y_min_use_2",
+            "from": {
+              "edgeId": "m2_body_e4",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e8",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_max",
+            "loopId": "m2_body_z_max_loop",
+            "incomingUseId": "m2_body_face_z_max_use_0",
+            "outgoingUseId": "m2_body_face_z_max_use_1",
+            "from": {
+              "edgeId": "m2_body_e8",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e10",
+              "endpointIndex": 0
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e4",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e8",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e10",
+            "endpointIndex": 0
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v6",
+        "germs": [
+          {
+            "edgeId": "m2_body_e6",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e9",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e11",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_min",
+            "loopId": "m2_body_x_min_loop",
+            "incomingUseId": "m2_body_face_x_min_use_1",
+            "outgoingUseId": "m2_body_face_x_min_use_2",
+            "from": {
+              "edgeId": "m2_body_e9",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e6",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_max",
+            "loopId": "m2_body_y_max_loop",
+            "incomingUseId": "m2_body_face_y_max_use_0",
+            "outgoingUseId": "m2_body_face_y_max_use_1",
+            "from": {
+              "edgeId": "m2_body_e6",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e11",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_max",
+            "loopId": "m2_body_z_max_loop",
+            "incomingUseId": "m2_body_face_z_max_use_2",
+            "outgoingUseId": "m2_body_face_z_max_use_3",
+            "from": {
+              "edgeId": "m2_body_e11",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_e9",
+              "endpointIndex": 1
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e6",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e11",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_e9",
+            "endpointIndex": 1
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_v7",
+        "germs": [
+          {
+            "edgeId": "m2_body_e7",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e10",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e11",
+            "endpointIndex": 1
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_x_max",
+            "loopId": "m2_body_x_max_loop",
+            "incomingUseId": "m2_body_face_x_max_use_1",
+            "outgoingUseId": "m2_body_face_x_max_use_2",
+            "from": {
+              "edgeId": "m2_body_e7",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e10",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_y_max",
+            "loopId": "m2_body_y_max_loop",
+            "incomingUseId": "m2_body_face_y_max_use_1",
+            "outgoingUseId": "m2_body_face_y_max_use_2",
+            "from": {
+              "edgeId": "m2_body_e11",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e7",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_face_z_max",
+            "loopId": "m2_body_z_max_loop",
+            "incomingUseId": "m2_body_face_z_max_use_1",
+            "outgoingUseId": "m2_body_face_z_max_use_2",
+            "from": {
+              "edgeId": "m2_body_e10",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_e11",
+              "endpointIndex": 1
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_e7",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e10",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_e11",
+            "endpointIndex": 1
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_hole_z_min_seam",
+        "germs": [
+          {
+            "edgeId": "m2_body_hole_z_min_edge",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_hole_z_min_edge",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_hole_wall_seam_edge",
+            "endpointIndex": 0
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_z_min",
+            "loopId": "m2_body_face_z_min_inner_loop",
+            "incomingUseId": "m2_body_face_z_min_inner_use",
+            "outgoingUseId": "m2_body_face_z_min_inner_use",
+            "from": {
+              "edgeId": "m2_body_hole_z_min_edge",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_hole_z_min_edge",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_hole_wall",
+            "loopId": "m2_body_hole_wall_loop",
+            "incomingUseId": "m2_body_hole_wall_right_use",
+            "outgoingUseId": "m2_body_hole_wall_bottom_use",
+            "from": {
+              "edgeId": "m2_body_hole_wall_seam_edge",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_hole_z_min_edge",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_hole_wall",
+            "loopId": "m2_body_hole_wall_loop",
+            "incomingUseId": "m2_body_hole_wall_bottom_use",
+            "outgoingUseId": "m2_body_hole_wall_left_use",
+            "from": {
+              "edgeId": "m2_body_hole_z_min_edge",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_hole_wall_seam_edge",
+              "endpointIndex": 0
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_hole_z_min_edge",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_hole_wall_seam_edge",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_hole_z_min_edge",
+            "endpointIndex": 1
+          }
+        ]
+      },
+      {
+        "vertexId": "m2_body_hole_z_max_seam",
+        "germs": [
+          {
+            "edgeId": "m2_body_hole_z_max_edge",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_hole_z_max_edge",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_hole_wall_seam_edge",
+            "endpointIndex": 1
+          }
+        ],
+        "corners": [
+          {
+            "faceId": "m2_body_face_z_max",
+            "loopId": "m2_body_face_z_max_inner_loop",
+            "incomingUseId": "m2_body_face_z_max_inner_use",
+            "outgoingUseId": "m2_body_face_z_max_inner_use",
+            "from": {
+              "edgeId": "m2_body_hole_z_max_edge",
+              "endpointIndex": 0
+            },
+            "to": {
+              "edgeId": "m2_body_hole_z_max_edge",
+              "endpointIndex": 1
+            }
+          },
+          {
+            "faceId": "m2_body_hole_wall",
+            "loopId": "m2_body_hole_wall_loop",
+            "incomingUseId": "m2_body_hole_wall_left_use",
+            "outgoingUseId": "m2_body_hole_wall_top_use",
+            "from": {
+              "edgeId": "m2_body_hole_wall_seam_edge",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_hole_z_max_edge",
+              "endpointIndex": 0
+            }
+          },
+          {
+            "faceId": "m2_body_hole_wall",
+            "loopId": "m2_body_hole_wall_loop",
+            "incomingUseId": "m2_body_hole_wall_top_use",
+            "outgoingUseId": "m2_body_hole_wall_right_use",
+            "from": {
+              "edgeId": "m2_body_hole_z_max_edge",
+              "endpointIndex": 1
+            },
+            "to": {
+              "edgeId": "m2_body_hole_wall_seam_edge",
+              "endpointIndex": 1
+            }
+          }
+        ],
+        "cycle": [
+          {
+            "edgeId": "m2_body_hole_z_max_edge",
+            "endpointIndex": 0
+          },
+          {
+            "edgeId": "m2_body_hole_z_max_edge",
+            "endpointIndex": 1
+          },
+          {
+            "edgeId": "m2_body_hole_wall_seam_edge",
+            "endpointIndex": 1
+          }
+        ]
+      }
+    ],
+    "faceAdjacency": [
+      {
+        "faceId": "m2_body_face_x_min",
+        "adjacentFaceIds": [
+          "m2_body_face_z_min",
+          "m2_body_face_y_min",
+          "m2_body_face_y_max",
+          "m2_body_face_z_max"
+        ]
+      },
+      {
+        "faceId": "m2_body_face_x_max",
+        "adjacentFaceIds": [
+          "m2_body_face_z_min",
+          "m2_body_face_y_min",
+          "m2_body_face_y_max",
+          "m2_body_face_z_max"
+        ]
+      },
+      {
+        "faceId": "m2_body_face_y_min",
+        "adjacentFaceIds": [
+          "m2_body_face_z_min",
+          "m2_body_face_x_min",
+          "m2_body_face_x_max",
+          "m2_body_face_z_max"
+        ]
+      },
+      {
+        "faceId": "m2_body_face_y_max",
+        "adjacentFaceIds": [
+          "m2_body_face_z_min",
+          "m2_body_face_x_min",
+          "m2_body_face_x_max",
+          "m2_body_face_z_max"
+        ]
+      },
+      {
+        "faceId": "m2_body_face_z_min",
+        "adjacentFaceIds": [
+          "m2_body_face_y_min",
+          "m2_body_face_x_min",
+          "m2_body_face_x_max",
+          "m2_body_face_y_max",
+          "m2_body_hole_wall"
+        ]
+      },
+      {
+        "faceId": "m2_body_face_z_max",
+        "adjacentFaceIds": [
+          "m2_body_face_y_min",
+          "m2_body_face_x_min",
+          "m2_body_face_x_max",
+          "m2_body_face_y_max",
+          "m2_body_hole_wall"
+        ]
+      },
+      {
+        "faceId": "m2_body_hole_wall",
+        "adjacentFaceIds": [
+          "m2_body_face_z_min",
+          "m2_body_face_z_max",
+          "m2_body_hole_wall"
+        ]
+      }
+    ],
+    "weightedEuler": 0,
+    "directCounts": {
+      "parentValidationCalls": 1,
+      "planarUseCount": 26,
+      "planarPoleCompositions": 66,
+      "wallUseCount": 4,
+      "cornerCount": 30,
+      "germCount": 30,
+      "rational": {
+        "operations": 25120,
+        "gcdSteps": 2283,
+        "floatSearchSteps": 0,
+        "floatConversions": 0,
+        "maximumObservedBits": 55
+      }
+    }
+  },
+  "physicalDiskRead": true,
+  "reportParity": true
+}

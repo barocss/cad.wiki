@@ -43,7 +43,7 @@ Qualification is DIAGNOSTIC_QUALIFIED only: nativeflow/copy/auth/tape/historical
 
 # #826 volume-phase input/facade contract — PLAN only
 
-상태: **Root 선택 전 계획**. 문서만 작성했다. 코드·World·kernel·rest preparation·reference·test 실행은 0회다. [현재 공개 계획](https://github.com/barocss/barocss/wiki/Physics-Soft-Continuum-Volume-Phase-Plan)을 읽었고 local plan과 일치했다. 새 2단계 진단은 compact 비용 개선과 별개다. 계산 권위는 원래 source `7cd449491a30ce1d655cd485a0c7051155a4221f`이며 compact scratch kernel로 대체하지 않는다.
+상태: **Root 선택 전 계획**. 문서만 작성했다. 코드·World·kernel·rest preparation·reference·test 실행은 0회다. [현재 공개 계획](https://github.com/barocss/cad/wiki/Physics-Soft-Continuum-Volume-Phase-Plan)을 읽었고 local plan과 일치했다. 새 2단계 진단은 compact 비용 개선과 별개다. 계산 권위는 원래 source `7cd449491a30ce1d655cd485a0c7051155a4221f`이며 compact scratch kernel로 대체하지 않는다.
 
 ## 1. 제안한 private API와 두 입력
 
